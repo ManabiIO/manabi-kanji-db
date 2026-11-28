@@ -1,0 +1,33 @@
+---
+id: visual-u2e8d-ka-radical
+kind: visual-name
+subject:
+  type: component
+  id: cmp-u2e8d
+revision: 4217fe43954b9a7c8281d7cbd0b5e0b0aa97e23baacd59fa9a4030874a3a8ee4
+localizedRevision: 6af86780b404a0e9e4a72aece677bf1eeb63dfba505dfb92f24c0f62b07fc047
+status: approved
+claimText: katakana ツ shape
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent /root/author_batch
+  type: agent
+  recordedAt: '2026-11-28'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=88; Radical=⺍ (U+2E8D); columns=Meaning
+- reference: kanjivg-5b66
+  claimField: subject
+  supportType: visible-japanese-form
+  selector: kvg:05b66-g2; strokes=kvg:05b66-s1,kvg:05b66-s2,kvg:05b66-s3
+review:
+  state: approved
+  reviewer: "OpenAI Codex agent /root/independent_review"
+  reviewedAt: "2026-11-28"
+  claimRevision: 4217fe43954b9a7c8281d7cbd0b5e0b0aa97e23baacd59fa9a4030874a3a8ee4
+  sourceRevision: "kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:57ef5295a6f44d63fa45a33654bfd4be0b53a9d3a7204e86531ed9fb47af8a65"
+  rationale: "The exact Kanji Alive literal match and pinned Japanese KanjiVG SVG hash, group ID, and complete stroke set were independently verified. Distinct forms ⻏ and ⻖ retain their separate source labels."

@@ -1,0 +1,45 @@
+---
+id: visual-u5f73-ka-radical
+kind: visual-name
+subject:
+  type: component
+  id: cmp-u5f73
+revision: b173941b406df9531dc139ecac8ee00b5803d9d8c8eef88e8dced036c85dfc62
+localizedRevision: 3e64cc41cf8e07b43936d7bc4eaf8bdb8e2abcec1f44c7b915ac0a0c27ebc41a
+status: approved
+claimText: step
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent /root/author_batch
+  type: agent
+  recordedAt: '2026-11-28'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=83; Radical=⼻ (U+2F3B); columns=Meaning
+- reference: kanji-alive-radicals-ids-csv
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: "CSV row 83; ID=82; Kangxi#=60; Codepoint=U+2F3B; Radical=⼻"
+- reference: kanjidic2-identity-snapshot
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: "character[literal='後']/radical/rad_value[@rad_type='classical'] = 60"
+- reference: kanjivg-5f8c
+  claimField: subject
+  supportType: japanese-radical-identification
+  selector: "kvg:05f8c-g1; element=彳; radical=general; strokes=kvg:05f8c-s1,kvg:05f8c-s2,kvg:05f8c-s3"
+- reference: kanjivg-5f85
+  claimField: subject
+  supportType: visible-japanese-form
+  selector: kvg:05f85-g1; strokes=kvg:05f85-s1,kvg:05f85-s2,kvg:05f85-s3
+review:
+  state: approved
+  reviewer: "OpenAI Codex agent /root/independent_review"
+  reviewedAt: "2026-11-28"
+  claimRevision: b173941b406df9531dc139ecac8ee00b5803d9d8c8eef88e8dced036c85dfc62
+  sourceRevision: "kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:ac1bf5273527e35fc15e1de34cc20c39af06416993d29d69432706a08848299b|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0e020bd9a1c567fcaa257fab34653fab47e5178e92365741dfe572279ea0bead|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b033007c9f9419bf0ed047bd6d2241623951894401fda2ce2d63981a1cd6cde4"
+  rationale: "Unicode 17 compatibility mapping, Kanji Alive row, pinned Japanese KanjiVG SVG hash, group ID, and complete stroke set were independently verified. Variant identity chains were checked; for 儿, cited visible form and radical evidence are distinguished."

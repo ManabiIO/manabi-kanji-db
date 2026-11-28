@@ -57,6 +57,16 @@ does not approve a source or claim. It never edits authored content.
   source material.
 - `schemas/` documents the YAML contracts.
 
+The reviewed English component-label set includes 80 additions for radical
+forms: 51 adaptations of Kanji Alive radical meanings, 13 exact Kanji Alive
+labels, and 16 labels supported by explicit Unicode 17 Kangxi-to-unified
+compatibility mappings. Each claim cites its source data and selected Japanese
+KanjiVG occurrence with the complete stroke set. These are project visual-name
+claims; imported Japanese radical readings remain separate from learner labels.
+Kanji Alive's CC BY 4.0 attribution and license scope are recorded in
+[`source-notices/README.md`](source-notices/README.md) and
+[`source-notices/KANJI-ALIVE-CC-BY-4.0.txt`](source-notices/KANJI-ALIVE-CC-BY-4.0.txt).
+
 Sources and user authored claims are separate: a source importer updates only
 its own `data/imports` area and never replaces content under `content/`.
 Translations point to one exact localized revision. Independently authored

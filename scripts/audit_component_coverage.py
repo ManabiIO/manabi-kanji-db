@@ -70,14 +70,16 @@ def inventory(database, baseline, decisions):
     radicals.update(unicodedata.normalize("NFKC", c) for c in tuple(radicals) if len(c) == 1 and
                     0x2F00 <= ord(c) <= 0x2FD5)
     labels = {r[0] for r in database.execute("""
-        SELECT c.subject_id FROM claim c JOIN localized_text t ON t.claim_id=c.id
-        WHERE c.kind='visual-name' AND c.subject_type='component' AND c.review_state='approved'
-          AND c.review_claim_revision=c.revision AND t.locale='en' AND t.stale=0
+        SELECT DISTINCT subject_id FROM current_approved_claim
+        WHERE kind='visual-name' AND subject_type='component' AND locale='en' AND target_language='ja'
     """)}
     named = collections.defaultdict(set)
     originals = collections.defaultdict(set)
     components = collections.defaultdict(set)
     unnamed = []
+    named_occurrences = 0
+    occurrences_with_labels = 0
+    characters_with_labels = set()
     rows = database.execute("""
         SELECT s.literal, o.occurrence_id, o.component_id, o.parent_id, o.visible_form,
                json_extract(o.source_attributes_json,'$.original'), json_array_length(o.stroke_ids_json)
@@ -92,6 +94,10 @@ def inventory(database, baseline, decisions):
             if parent is None:
                 continue
             if form:
+                named_occurrences += 1
+                if component in labels:
+                    occurrences_with_labels += 1
+                    characters_with_labels.add(literal)
                 named[form].add(literal)
                 components[form].add(component)
                 if original:
@@ -106,6 +112,9 @@ def inventory(database, baseline, decisions):
         "componentLabelReview": reviewed_label_disposition(database, decisions),
         "joyo": len(joyo),
         "namedForms": len(named),
+        "namedOccurrences": named_occurrences,
+        "namedOccurrencesWithReviewedEnglishVisualLabel": occurrences_with_labels,
+        "joyoCharactersWithReviewedEnglishVisualLabel": len(characters_with_labels),
         "formsWithReviewedEnglishVisualLabel": len(reviewed),
         "lookupGaps": uncovered,
         "formsWithoutReviewedEnglishVisualLabel": sorted(set(named) - set(reviewed)),
