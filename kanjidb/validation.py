@@ -405,7 +405,7 @@ def _validate_claim_graph(
             need(claim["translationOf"]["textRevision"] == base["localizedRevision"], root, f"translationOf.{cid}",
                  "approved translation is stale against its source text revision")
         if claim["kind"] == "mnemonic":
-            _validate_story(root, claim, by_id, structures, occurrences)
+            _validate_story(root, claim, by_id, structures, occurrences, refs)
 
     reviewed = load_reviewed_fingerprints(root)
     for claim in claims:
@@ -416,14 +416,45 @@ def _validate_claim_graph(
              "approved claim material or dependencies changed without a matching reviewed fingerprint")
 
 
-def _validate_story(root: Path, claim: dict, claims: dict[str, dict], structures: dict, occurrences: dict) -> None:
+def _story_occurrence_selector(structure: dict, occurrence: dict) -> str:
+    """Build the canonical selector for one exact SVG group and all its strokes."""
+    descendants = {occurrence["id"]}
+    changed = True
+    while changed:
+        changed = False
+        for candidate in structure["occurrences"]:
+            if candidate["parent"] in descendants and candidate["id"] not in descendants:
+                descendants.add(candidate["id"])
+                changed = True
+    strokes = sorted({
+        stroke
+        for candidate in structure["occurrences"]
+        if candidate["id"] in descendants
+        for stroke in candidate["strokeIDs"]
+    })
+    return f"{occurrence['sourceID']}; strokes={','.join(strokes)}"
+
+
+def _validate_story(
+    root: Path,
+    claim: dict,
+    claims: dict[str, dict],
+    structures: dict,
+    occurrences: dict,
+    refs: dict[str, dict],
+) -> None:
     cid = claim["id"]
     subject = claim["subject"]
     story = claim["story"]
     need(subject["type"] == "character", root, f"subject.{cid}", "mnemonics must target a character")
-    need(any(item["claimField"] == "story.targetReference" and item["reference"] == story["targetReference"]
-             and item["selector"] == story["targetSelector"] for item in claim["evidence"]),
+    target_evidence = [item for item in claim["evidence"] if item["claimField"] == "story.targetReference"]
+    need(len(target_evidence) == 1, root, f"story.{cid}.targetReference",
+         "must have exactly one exact target evidence binding")
+    target_item = target_evidence[0]
+    need(target_item["reference"] == story["targetReference"] and target_item["selector"] == story["targetSelector"],
          root, f"story.{cid}.targetSelector", "must match the exact cited target evidence")
+    need(target_item["supportType"] == "exact-source-meaning-selector",
+         root, f"story.{cid}.targetReference", "must use exact-source-meaning-selector evidence")
     seen: set[tuple[str, str]] = set()
     for i, binding in enumerate(story["occurrences"]):
         field = f"story.{cid}.occurrences[{i}]"
@@ -435,6 +466,19 @@ def _validate_story(root: Path, claim: dict, claims: dict[str, dict], structures
         need(occurrence is not None, root, f"{field}.occurrence", "unknown exact occurrence ID")
         need(key not in seen, root, f"{field}.occurrence", "duplicate occurrence binding")
         seen.add(key)
+        if claim["status"] in {"candidate", "approved"}:
+            matching_evidence = [item for item in claim["evidence"] if item["claimField"] == f"story.occurrences[{i}]"]
+            need(len(matching_evidence) == 1, root, f"{field}.evidence",
+                 "must have exactly one exact component-occurrence evidence binding")
+            evidence = matching_evidence[0]
+            need(evidence["reference"] == struct["reference"], root, f"{field}.evidence.reference",
+                 "must cite the exact source reference for the bound structure")
+            need(refs[evidence["reference"]]["source"].startswith("kanjivg-"), root, f"{field}.evidence.reference",
+                 "component-occurrence evidence must reference KanjiVG")
+            need(evidence["supportType"] == "exact-component-occurrence", root, f"{field}.evidence.supportType",
+                 "must use exact-component-occurrence evidence")
+            need(evidence["selector"] == _story_occurrence_selector(struct, occurrence), root, f"{field}.evidence.selector",
+                 "must identify this exact SVG group and its complete stroke set")
         crosswalk = binding["crosswalk"]
         actual_form, authored_form = occurrence["form"], binding["authoredForm"]
         need(authored_form == actual_form or crosswalk is not None, root, f"{field}.authoredForm",

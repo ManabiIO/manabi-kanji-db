@@ -296,6 +296,13 @@ def main() -> int:
                             **({"review": claim["review"]} if claim["review"]["state"] == "approved" else {})}
                            for claim in all_claims],
                 "targetSenseSelectors": sense_choices}
+    current_revisions = {claim["id"]: claim["revision"] for claim in all_claims}
+    revision_attributions = [
+        item for item in prior_manifest.get("revisionAttributions", [])
+        if item.get("claim") in current_revisions and item.get("revision") == current_revisions[item["claim"]]
+    ]
+    if revision_attributions:
+        manifest["revisionAttributions"] = sorted(revision_attributions, key=lambda item: item["claim"])
     if reviewed_claims:
         reviewed_labels = sum(c["kind"] == "visual-name" and c["review"]["state"] == "approved" for c in all_claims)
         reviewed_stories = sum(c["kind"] == "mnemonic" and c["review"]["state"] == "approved" for c in all_claims)

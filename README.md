@@ -85,6 +85,25 @@ join an occurrence claim's `(subject_structure_id, subject_id)` to
 `story_occurrence` to its versioned structure, occurrence ID, and reviewed label.
 For a citation, follow `claim_evidence.reference_id` to `reference` and then to `source`.
 
+To show a mnemonic with its component cues, select the story by character and
+locale, then follow each binding's `label_claim_id`. For example, the English
+stories for 明 and 胆 both contain a visible 月. The story for 明 selects “moon”
+and the story for 胆 selects “flesh”. Looking up labels by 月 alone would offer
+both cues for both stories. This query also returns two rows for the two 木 in 林.
+
+```sql
+SELECT m.subject_literal, m.id AS story_id, m.text AS story_text,
+       b.ordinal, b.structure_id, b.occurrence_id, o.visible_form,
+       cue.text AS component_cue
+FROM current_approved_claim AS m
+JOIN story_occurrence AS b ON b.claim_id = m.id
+JOIN occurrence AS o ON (o.structure_id, o.occurrence_id) = (b.structure_id, b.occurrence_id)
+JOIN current_approved_claim AS cue ON cue.id = b.label_claim_id AND cue.locale = m.locale
+WHERE m.subject_type = 'character' AND m.kind = 'mnemonic' AND m.locale = 'en'
+  AND m.subject_id IN ('明', '胆', '林')
+ORDER BY m.subject_literal, m.id, b.ordinal;
+```
+
 To find approved component-role claims by the exact visible form, use the indexed
 `approved_component_role` view. This reports reviewed semantic functions,
 historical phonetic roles, and modern Japanese sound clues attached to the exact
