@@ -102,8 +102,32 @@ lists every glyph occurrence, whether or not a reviewed claim assigns a function
 Join `claim_evidence` and `reference` by `claim_id` and `reference_id` to inspect
 the exact citation selectors behind each role.
 
+Approved reading examples are available in the `approved_reading_example`
+view. It exposes the attested word and whole-word reading, zero-based Unicode
+scalar offset, exact target ruby and reading, JMdict entry ID and applicable
+sense indices, and the JMdict/Furigana reference IDs and source row:
+
+```sql
+SELECT character_literal, word, word_reading, target_scalar_offset,
+       ruby, target_reading, jmdict_entry_id, applicable_sense_indices_json
+FROM approved_reading_example
+WHERE character_literal = '晴'
+ORDER BY word, word_reading;
+```
+
+The YAML contract retains its established selector strings for compatibility.
+Validation parses those selectors and checks the word, whole-word reading,
+target character, offset, ruby, and target reading against one another while
+leaving claim prose and locale independently authored. Only an exact
+single-character ruby span can support an individual character reading;
+grouped word-level ruby is not apportioned across characters. The verifier
+checks approved alignments against the exact pinned archives:
+`python scripts/verify_reading_examples.py JMdict_e.gz JmdictFurigana.json.zip`.
+
 Database schema version 5 adds the 2010 Jōyō Kanji appendix word-reading overlay
-and an indexed character-membership relation.
+and an indexed character-membership relation. Version 6 adds normalized
+word-reading alignments for approved reading examples while retaining the
+version 5 tables and views.
 `official_joyo_appendix_reading` retains the exact spelling, reading, source
 row ordinal, and whether the pair is primary, an alternate explicitly given in a note,
 or a printed example. Its `jmdict_entry_id` links to the matching JMdict entry

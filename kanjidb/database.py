@@ -10,10 +10,13 @@ import unicodedata
 from pathlib import Path
 from typing import Any
 
-from .validation import ValidationError, load_project, validate, need, exact_keys, nonempty, is_scalar
+from .validation import (
+    ValidationError, load_project, validate, need, exact_keys, nonempty, is_scalar,
+    parse_reading_example_evidence,
+)
 from .yamlio import load
 
-SCHEMA_VERSION = 5
+SCHEMA_VERSION = 6
 
 # Semantic checksum of the independently reviewed appendix and its exact source
 # pins. JSON serialization below deliberately ignores YAML formatting/comments.
@@ -174,6 +177,23 @@ CREATE TABLE claim_evidence(
   PRIMARY KEY(claim_id, reference_id, claim_field, support_type, selector)
 ) STRICT;
 CREATE INDEX claim_evidence_reference ON claim_evidence(reference_id);
+CREATE TABLE reading_example_alignment(
+  claim_id TEXT PRIMARY KEY REFERENCES claim(id),
+  word TEXT NOT NULL,
+  word_reading TEXT NOT NULL,
+  target_scalar_offset INTEGER NOT NULL CHECK(target_scalar_offset >= 0),
+  ruby TEXT NOT NULL CHECK(length(ruby) = 1),
+  target_reading TEXT NOT NULL,
+  jmdict_entry_id INTEGER NOT NULL CHECK(jmdict_entry_id > 0),
+  applicable_sense_indices_json TEXT NOT NULL CHECK(json_valid(applicable_sense_indices_json)),
+  jmdict_reference_id TEXT NOT NULL REFERENCES reference(id),
+  furigana_reference_id TEXT NOT NULL REFERENCES reference(id),
+  furigana_row INTEGER NOT NULL CHECK(furigana_row > 0)
+) STRICT;
+CREATE INDEX reading_example_word_lookup
+  ON reading_example_alignment(word, word_reading, target_scalar_offset);
+CREATE INDEX reading_example_jmdict_entry_lookup
+  ON reading_example_alignment(jmdict_entry_id, claim_id);
 CREATE TABLE story(
   claim_id TEXT PRIMARY KEY REFERENCES claim(id), target_reference_id TEXT NOT NULL REFERENCES reference(id), target_selector TEXT NOT NULL,
   originality TEXT NOT NULL, fictional INTEGER NOT NULL CHECK(fictional = 1), text_revision TEXT NOT NULL
@@ -197,6 +217,15 @@ CREATE VIEW current_approved_claim AS
   FROM claim c JOIN localized_text t ON t.claim_id=c.id
   WHERE c.status = 'approved' AND c.review_state = 'approved'
     AND c.review_claim_revision = c.revision AND t.stale = 0;
+CREATE VIEW approved_reading_example AS
+  SELECT c.id AS claim_id, c.subject_literal AS character_literal,
+         a.word, a.word_reading, a.target_scalar_offset, a.ruby, a.target_reading,
+         a.jmdict_entry_id, a.applicable_sense_indices_json,
+         a.jmdict_reference_id, a.furigana_reference_id, a.furigana_row,
+         c.locale, c.text
+  FROM current_approved_claim c
+  JOIN reading_example_alignment a ON a.claim_id=c.id
+  WHERE c.kind='reading-example';
 CREATE VIEW visible_component_occurrence AS
   SELECT s.literal, o.structure_id, o.occurrence_id, o.component_id, o.parent_id,
          o.visible_form, o.group_id, o.stroke_ids_json, o.source_attributes_json
@@ -657,6 +686,14 @@ def build(root: Path, output: Path) -> str:
                 for evidence in claim["evidence"]:
                     conn.execute("INSERT INTO claim_evidence VALUES (?,?,?,?,?)", (
                         claim["id"], evidence["reference"], evidence["claimField"], evidence["supportType"], evidence["selector"],
+                    ))
+                if claim["kind"] == "reading-example":
+                    alignment = parse_reading_example_evidence(claim, refs, root / "content" / f"{claim['id']}.yaml")
+                    conn.execute("INSERT INTO reading_example_alignment VALUES (?,?,?,?,?,?,?,?,?,?,?)", (
+                        claim["id"], alignment["word"], alignment["word_reading"], alignment["target_scalar_offset"],
+                        alignment["ruby"], alignment["target_reading"], alignment["jmdict_entry_id"],
+                        _json(alignment["applicable_sense_indices"]), alignment["jmdict_reference_id"],
+                        alignment["furigana_reference_id"], alignment["furigana_row"],
                     ))
                 if claim["kind"] == "mnemonic":
                     story = claim["story"]

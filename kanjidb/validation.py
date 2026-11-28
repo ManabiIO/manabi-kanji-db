@@ -18,6 +18,63 @@ REVIEW_STATES = {"pending", "approved", "rejected", "stale"}
 SHA256 = re.compile(r"[0-9a-f]{64}")
 REVIEWED_REVISIONS = Path("data/reviewed-claim-revisions.yaml")
 
+JMdict_PAIR_SUPPORT = "exact-jmdict-spelling-reading-pair"
+FURIGANA_RUBY_SUPPORT = "exact-single-character-ruby"
+
+
+def parse_reading_example_evidence(claim: dict, refs: dict[str, dict], path: Path) -> dict[str, Any]:
+    """Validate and normalize the established JMdict/Furigana selector contract."""
+    evidence = claim.get("evidence")
+    jmdict_rows = [item for item in evidence if item.get("supportType") == JMdict_PAIR_SUPPORT]
+    ruby_rows = [item for item in evidence if item.get("supportType") == FURIGANA_RUBY_SUPPORT]
+    need(len(jmdict_rows) == 1, path, "evidence", "reading-example requires exactly one exact JMdict spelling/reading pair")
+    need(len(ruby_rows) == 1, path, "evidence", "reading-example requires exactly one exact single-character ruby alignment")
+    jmdict, ruby = jmdict_rows[0], ruby_rows[0]
+    for label, item in (("JMdict", jmdict), ("Furigana", ruby)):
+        need(item.get("claimField") == "claimText", path, "evidence", f"{label} evidence must support claimText")
+        ref = refs.get(item.get("reference"))
+        need(ref is not None, path, "evidence", f"{label} evidence reference is unknown")
+        source = ref["source"]
+        if label == "JMdict":
+            need(source.startswith("jmdict-e-"), path, "evidence", "JMdict pair evidence must reference a JMdict source")
+        else:
+            need(source.startswith("jmdict-furigana-"), path, "evidence", "ruby evidence must reference a JmdictFurigana source")
+
+    pair = re.fullmatch(
+        r"ent_seq=([1-9][0-9]*); keb=([^;]+); reb=([^;]+); applicable sense indices=([1-9][0-9]*(?:,[1-9][0-9]*)*)",
+        jmdict["selector"],
+    )
+    need(pair is not None, path, "evidence", "JMdict selector must identify entry, spelling, reading, and applicable sense indices")
+    entry_id, word, word_reading = int(pair.group(1)), pair.group(2), pair.group(3)
+    sense_indices = [int(index) for index in pair.group(4).split(",")]
+    need(sense_indices == sorted(set(sense_indices)), path, "evidence", "JMdict sense indices must be positive, unique, and ordered")
+
+    alignment = re.fullmatch(
+        r"row=([1-9][0-9]*); text=([^;]+); reading=([^;]+); Unicode scalar index=(0|[1-9][0-9]*) \(zero-based\); ruby=([^;]+); rt=([^;]+)",
+        ruby["selector"],
+    )
+    need(alignment is not None, path, "evidence", "Furigana selector must identify row, word, reading, scalar offset, ruby, and target reading")
+    row, alignment_word, alignment_reading = int(alignment.group(1)), alignment.group(2), alignment.group(3)
+    offset, target_ruby, target_reading = int(alignment.group(4)), alignment.group(5), alignment.group(6)
+    subject = claim.get("subject", {})
+    literal = subject.get("literal") if subject.get("type") == "character" else None
+    need(alignment_word == word and alignment_reading == word_reading, path, "evidence", "JMdict and Furigana selectors must identify the same exact word and reading")
+    need(is_scalar(literal), path, "subject", "reading-example subject must be one character")
+    need(target_ruby == literal, path, "evidence", "Furigana ruby must be the claim's target character")
+    need(offset < len(word) and word[offset] == literal, path, "evidence", "Furigana scalar offset must point to the target character in the exact spelling")
+    return {
+        "jmdict_entry_id": entry_id,
+        "word": word,
+        "word_reading": word_reading,
+        "target_scalar_offset": offset,
+        "ruby": target_ruby,
+        "target_reading": target_reading,
+        "applicable_sense_indices": sense_indices,
+        "jmdict_reference_id": jmdict["reference"],
+        "furigana_reference_id": ruby["reference"],
+        "furigana_row": row,
+    }
+
 
 class ValidationError(ValueError):
     pass
@@ -154,39 +211,16 @@ def validate_claim(doc: Any, path: Path, refs: dict[str, dict]) -> dict:
     except ValueError as exc:
         raise ValidationError(f"{path}:author.recordedAt: must be YYYY-MM-DD") from exc
     need(doc.get("license") == "CC-BY-SA-4.0", path, "license", "new community content uses CC-BY-SA-4.0")
-    evidence = doc.get("evidence")
-    need(isinstance(evidence, list) and evidence, path, "evidence", "must bind this claim to at least one exact reference")
-    for i, item in enumerate(evidence):
-        field = f"evidence[{i}]"
-        exact_keys(item, {"reference", "claimField", "supportType", "selector"}, path, field)
-        ref = item.get("reference")
-        need(isinstance(ref, str) and ref in refs, path, f"{field}.reference", "unknown reference id")
-        nonempty(item.get("claimField"), path, f"{field}.claimField")
-        nonempty(item.get("supportType"), path, f"{field}.supportType")
-        nonempty(item.get("selector"), path, f"{field}.selector")
-    review = doc.get("review")
-    exact_keys(review, {"state", "reviewer", "reviewedAt", "claimRevision", "sourceRevision", "rationale"}, path, "review")
-    need(review.get("state") in REVIEW_STATES, path, "review.state", "unknown review state")
-    if doc["status"] == "approved":
-        need(review["state"] == "approved", path, "review.state", "approved status requires an approved review")
-    if review["state"] == "approved":
-        nonempty(review.get("reviewer"), path, "review.reviewer")
-        nonempty(review.get("reviewedAt"), path, "review.reviewedAt")
-        nonempty(review.get("claimRevision"), path, "review.claimRevision")
-        nonempty(review.get("sourceRevision"), path, "review.sourceRevision")
-        nonempty(review.get("rationale"), path, "review.rationale")
-        need(review.get("reviewer") != author.get("name"), path, "review.reviewer", "the reviewer must be a distinct person or review agent")
-    if doc["status"] == "approved":
-        need(review.get("claimRevision") == doc.get("revision"), path, "review.claimRevision", "approved review must bind the current claim revision")
-        expected_source_revision = source_revision(evidence, refs)
-        need(review.get("sourceRevision") == expected_source_revision, path, "review.sourceRevision", "approved review must bind the exact current evidence revisions")
     translation = doc.get("translationOf")
     if translation is not None:
         exact_keys(translation, {"claim", "locale", "textRevision"}, path, "translationOf")
         nonempty(translation.get("claim"), path, "translationOf.claim")
         validate_locale(translation.get("locale"), path, "translationOf.locale")
         nonempty(translation.get("textRevision"), path, "translationOf.textRevision")
-    if doc.get("kind") == "mnemonic":
+    evidence_fields = {"claimText", "subject"}
+    if subject_type == "occurrence":
+        evidence_fields.add("subject.occurrence")
+    if doc["kind"] == "mnemonic":
         exact_keys(doc.get("story"), {"locale", "originality", "targetReference", "targetSelector", "occurrences", "fiction", "textRevision"}, path, "story")
         story = doc["story"]
         validate_locale(story.get("locale"), path, "story.locale")
@@ -207,6 +241,38 @@ def validate_claim(doc: Any, path: Path, refs: dict[str, dict]) -> dict:
             need("crosswalk" in occurrence and (occurrence["crosswalk"] is None or isinstance(occurrence["crosswalk"], dict)),
                  path, f"story.occurrences[{i}].crosswalk", "must be null or an explicit crosswalk")
         need(doc.get("locale") == story.get("locale"), path, "locale", "must match the story locale")
+        evidence_fields.add("story.targetReference")
+        evidence_fields.update(f"story.occurrences[{i}]" for i in range(len(occurrences)))
+    evidence = doc.get("evidence")
+    need(isinstance(evidence, list) and evidence, path, "evidence", "must bind this claim to at least one exact reference")
+    for i, item in enumerate(evidence):
+        field = f"evidence[{i}]"
+        exact_keys(item, {"reference", "claimField", "supportType", "selector"}, path, field)
+        ref = item.get("reference")
+        need(isinstance(ref, str) and ref in refs, path, f"{field}.reference", "unknown reference id")
+        claim_field = item.get("claimField")
+        need(isinstance(claim_field, str) and claim_field in evidence_fields, path, f"{field}.claimField",
+             f"unsupported evidence target for this claim: {claim_field!r}")
+        nonempty(item.get("supportType"), path, f"{field}.supportType")
+        nonempty(item.get("selector"), path, f"{field}.selector")
+    if doc["kind"] == "reading-example":
+        parse_reading_example_evidence(doc, refs, path)
+    review = doc.get("review")
+    exact_keys(review, {"state", "reviewer", "reviewedAt", "claimRevision", "sourceRevision", "rationale"}, path, "review")
+    need(review.get("state") in REVIEW_STATES, path, "review.state", "unknown review state")
+    if doc["status"] == "approved":
+        need(review["state"] == "approved", path, "review.state", "approved status requires an approved review")
+    if review["state"] == "approved":
+        nonempty(review.get("reviewer"), path, "review.reviewer")
+        nonempty(review.get("reviewedAt"), path, "review.reviewedAt")
+        nonempty(review.get("claimRevision"), path, "review.claimRevision")
+        nonempty(review.get("sourceRevision"), path, "review.sourceRevision")
+        nonempty(review.get("rationale"), path, "review.rationale")
+        need(review.get("reviewer") != author.get("name"), path, "review.reviewer", "the reviewer must be a distinct person or review agent")
+    if doc["status"] == "approved":
+        need(review.get("claimRevision") == doc.get("revision"), path, "review.claimRevision", "approved review must bind the current claim revision")
+        expected_source_revision = source_revision(evidence, refs)
+        need(review.get("sourceRevision") == expected_source_revision, path, "review.sourceRevision", "approved review must bind the exact current evidence revisions")
     return doc
 
 
