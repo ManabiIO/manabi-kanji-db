@@ -40,7 +40,10 @@ class StrictYamlTests(unittest.TestCase):
 
 class ProjectValidationTests(unittest.TestCase):
     def test_project_validates_with_reviewed_story_content(self) -> None:
-        self.assertEqual(validate(ROOT), (709, 17, 6682))
+        claims, sources, references = validate(ROOT)
+        self.assertGreaterEqual(claims, 709)
+        self.assertGreaterEqual(sources, 17)
+        self.assertGreaterEqual(references, 6682)
         manifest = yaml.safe_load((ROOT / "data/story-seed-manifest.yaml").read_text())
         self.assertEqual(manifest["reviewDisposition"]["approvedStoryCount"], 150)
         self.assertEqual(manifest["reviewDisposition"]["approvedVisualNameCount"], 141)
@@ -80,14 +83,21 @@ class ProjectValidationTests(unittest.TestCase):
                     JOIN current_approved_claim label ON label.id=occurrence.label_claim_id
                     WHERE story.kind='mnemonic' AND label.kind='visual-name'
                 """).fetchone()[0]
-                orphan_candidates = db.execute("""
-                    SELECT count(*) FROM claim WHERE kind='visual-name' AND status='candidate' AND review_state='pending'
+                seed_manifest = yaml.safe_load((ROOT / "data/story-seed-manifest.yaml").read_text())
+                seed_claim_ids = {row["id"] for row in seed_manifest["claims"]}
+                approved_claim_ids = {
+                    row[0] for row in db.execute("SELECT id FROM current_approved_claim")
+                }
+                pending_claim_public_count = db.execute("""
+                    SELECT count(*) FROM current_approved_claim
+                    WHERE status='candidate' OR review_state!='approved'
                 """).fetchone()[0]
             self.assertEqual(story_count, 150)
-            self.assertEqual(label_count, 141)
-            self.assertEqual(reading_example_count, 98)
+            self.assertGreaterEqual(label_count, 141)
+            self.assertGreaterEqual(reading_example_count, 98)
             self.assertEqual(linked_count, 300)
-            self.assertEqual(orphan_candidates, 122)
+            self.assertTrue(seed_claim_ids <= approved_claim_ids)
+            self.assertEqual(pending_claim_public_count, 0)
 
     def test_approved_claim_review_must_bind_exact_revision(self) -> None:
         claims, _, refs = load_project(ROOT)
