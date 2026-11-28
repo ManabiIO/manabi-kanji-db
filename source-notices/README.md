@@ -15,7 +15,10 @@ fields or media. Each notice is retained beside a pinned source record in
   and meaning lists are not copied.
 - **Kanji Alive Japanese Radicals**: Kanji Alive, CC BY 4.0 for the radical
   language data. Radical names and variant relations are imported from the two
-  pinned CSV files. Mnemonic hints, images, animation and font files are
+  pinned CSV files. The project selected, shortened, or reworded English terms
+  from these exports for individual visual labels. Each adapted claim identifies
+  the source row and the Japanese glyph group used in review.
+  Mnemonic hints, images, animation and font files are
   excluded from this license scope.
 - **ManabiDictionaries editorial data v26**: project-authored explanatory data
   offered under CC BY-SA 4.0 in the donor's data distribution. Only eligible
