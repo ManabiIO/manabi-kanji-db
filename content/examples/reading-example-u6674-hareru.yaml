@@ -1,0 +1,34 @@
+---
+id: reading-example-u6674-hareru
+kind: reading-example
+subject:
+  type: character
+  literal: 晴
+  codepoint: U+6674
+revision: a6ecd4f3b3069a0c46497091123ed8cd8b33872dd1b5bd181186684696760aed
+localizedRevision: 4a518a64f43e421b6dd9a6e31c1f9118f7fe14be3b2f7efcdd79301c8af9e594
+status: approved
+claimText: In 晴れる (はれる), 晴 is read は.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent /root/author_batch
+  type: agent
+  recordedAt: '2026-11-28'
+license: CC-BY-SA-4.0
+evidence:
+- reference: jmdict-e-2026-11-27-spelling-reading
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1376470; keb=晴れる; reb=はれる; applicable sense indices=1,2,3,4
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=31979; text=晴れる; reading=はれる; Unicode scalar index=0 (zero-based); ruby=晴; rt=は
+review:
+  state: approved
+  reviewer: OpenAI Codex agent /root/independent_review
+  reviewedAt: '2026-11-28'
+  claimRevision: a6ecd4f3b3069a0c46497091123ed8cd8b33872dd1b5bd181186684696760aed
+  sourceRevision: jmdict-e-2026-11-27:2026-11-27:3e798b3387e5667f240732dda5b6f0541b77fa700da90f235d680ffbd709de43|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472
+  rationale: JMdict attests 晴れる with reading はれる and the cited applicable senses. The ruby row assigns は to 晴 and leaves れる as okurigana.

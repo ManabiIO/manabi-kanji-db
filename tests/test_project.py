@@ -121,7 +121,7 @@ class ProjectValidationTests(unittest.TestCase):
                     db, json.loads((ROOT / "data/coverage/component-label-review.json").read_text())
                 )
             self.assertGreaterEqual(story_count, 150)
-            self.assertEqual(label_count, 205)
+            self.assertEqual(label_count, 207)
             self.assertGreaterEqual(reading_example_count, 98)
             self.assertGreaterEqual(linked_count, 300)
             self.assertEqual(pending_claim_public_count, 0)
