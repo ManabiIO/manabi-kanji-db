@@ -2,6 +2,7 @@
 
 import argparse
 import collections
+from contextlib import closing
 import gzip
 import hashlib
 import itertools
@@ -114,6 +115,11 @@ def inventory(database, baseline, decisions):
     }
 
 
+def inventory_database(database_path, baseline, decisions):
+    with closing(sqlite3.connect(database_path.as_uri() + "?mode=ro", uri=True)) as database:
+        return inventory(database, baseline, decisions)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("database", type=Path)
@@ -132,8 +138,7 @@ if __name__ == "__main__":
     if output.is_symlink() or output.parent.resolve(strict=True) != (root / "data/coverage").resolve(strict=True):
         raise SystemExit("inventory output must be a non-symlink file directly under data/coverage")
     decisions = json.loads(review_path.resolve(strict=True).read_text())
-    with sqlite3.connect(database.as_uri() + "?mode=ro", uri=True) as db:
-        result = inventory(db, baseline, decisions)
+    result = inventory_database(database, baseline, decisions)
     encoded = (json.dumps(result, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
     fd, temporary = tempfile.mkstemp(prefix=".component-inventory-", dir=output.parent)
     try:

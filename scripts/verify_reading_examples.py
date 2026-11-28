@@ -9,6 +9,7 @@ import json
 import sys
 import xml.etree.ElementTree as ET
 import zipfile
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -44,31 +45,62 @@ def _applicable_senses(entry: ET.Element, word: str, reading: str) -> list[int]:
     return applicable
 
 
+def _verify_archive_pin(label: str, path: Path, reference_ids: set[str], sources: dict, refs: dict) -> None:
+    source_ids = {refs[ref_id]["source"] for ref_id in reference_ids}
+    if len(source_ids) != 1:
+        raise ValueError(f"approved reading examples must use exactly one pinned {label} source")
+    source_id = next(iter(source_ids))
+    source = sources[source_id]
+    digest = source.get("sha256")
+    for ref_id in sorted(reference_ids):
+        ref = refs[ref_id]
+        if ref.get("revision") != source["revision"]:
+            raise ValueError(f"{ref_id}: {label} reference revision differs from registered source {source_id}")
+        if ref.get("snapshotHash") != digest:
+            raise ValueError(f"{ref_id}: {label} reference SHA-256 differs from registered source {source_id}")
+    if _sha256(path) != digest:
+        raise ValueError(f"{label} archive SHA-256 differs from the registered source pin for {source_id}")
+
+
+def _furigana_member(ref_id: str, external_id: str) -> str:
+    archive_name, _, member = external_id.partition("!")
+    parts = [archive_name, *member.split("/")]
+    if (
+        "/" in archive_name or "\\" in external_id or "!" in member
+        or not archive_name.endswith(".zip") or not member.endswith(".json")
+        or any(ord(char) < 32 or ord(char) == 127 for char in external_id)
+        or any(part in {"", ".", ".."} or part != part.strip() or ":" in part for part in parts)
+    ):
+        raise ValueError(f"{ref_id}: malformed Furigana externalId {external_id!r}; expected archive.zip!relative/member.json")
+    return member
+
+
 def verify(jmdict_path: Path, furigana_path: Path) -> tuple[int, int]:
     claims, sources, refs = load_project(ROOT)
-    jmdict_source_ids = set()
-    furigana_source_ids = set()
+    jmdict_ref_ids: set[str] = set()
+    furigana_ref_ids: set[str] = set()
     wanted: dict[int, list[tuple[str, dict]]] = {}
-    alignments = {}
+    alignments: dict[str, dict] = {}
     for claim in claims:
         if claim["kind"] != "reading-example" or claim["status"] != "approved":
             continue
-        alignment = parse_reading_example_evidence(claim, refs, ROOT / "content" / f"{claim['id']}.yaml")
-        jmdict_source_id = refs[alignment["jmdict_reference_id"]]["source"]
-        furigana_source_id = refs[alignment["furigana_reference_id"]]["source"]
-        jmdict_source_ids.add(jmdict_source_id)
-        furigana_source_ids.add(furigana_source_id)
-        wanted.setdefault(alignment["jmdict_entry_id"], []).append((claim["id"], alignment))
-        alignments[claim["id"]] = (claim, alignment)
+        claim_id = claim["id"]
+        alignment = parse_reading_example_evidence(claim, refs, ROOT / "content" / f"{claim_id}.yaml")
+        jmdict_ref_ids.add(alignment["jmdict_reference_id"])
+        furigana_ref_ids.add(alignment["furigana_reference_id"])
+        wanted.setdefault(alignment["jmdict_entry_id"], []).append((claim_id, alignment))
+        alignments[claim_id] = alignment
 
-    if len(jmdict_source_ids) != 1 or len(furigana_source_ids) != 1:
-        raise ValueError("approved reading examples must use exactly one pinned JMdict source and one Furigana source")
-    jmdict_source = sources[next(iter(jmdict_source_ids))]
-    furigana_source = sources[next(iter(furigana_source_ids))]
-    if _sha256(jmdict_path) != jmdict_source.get("sha256"):
-        raise ValueError("JMdict archive SHA-256 differs from the registered source pin")
-    if _sha256(furigana_path) != furigana_source.get("sha256"):
-        raise ValueError("JmdictFurigana archive SHA-256 differs from the registered source pin")
+    _verify_archive_pin("JMdict", jmdict_path, jmdict_ref_ids, sources, refs)
+    _verify_archive_pin("JmdictFurigana", furigana_path, furigana_ref_ids, sources, refs)
+    member_by_ref = {
+        ref_id: _furigana_member(ref_id, refs[ref_id]["externalId"])
+        for ref_id in sorted(furigana_ref_ids)
+    }
+    alignments_by_member: dict[str, list[tuple[str, dict]]] = {}
+    for claim_id, alignment in alignments.items():
+        member = member_by_ref[alignment["furigana_reference_id"]]
+        alignments_by_member.setdefault(member, []).append((claim_id, alignment))
 
     found: dict[int, ET.Element] = {}
     with gzip.open(jmdict_path, "rb") as stream:
@@ -99,38 +131,44 @@ def verify(jmdict_path: Path, furigana_path: Path) -> tuple[int, int]:
         entry.clear()
 
     with zipfile.ZipFile(furigana_path) as archive:
-        furigana_ref = next(
-            ref for ref in refs.values()
-            if ref["source"] == next(iter(furigana_source_ids))
-        )
-        member = furigana_ref["externalId"].split("!", 1)[1]
-        rows = json.loads(archive.read(member).decode("utf-8-sig"))
-    for claim_id, (claim, alignment) in alignments.items():
-        row_index = alignment["furigana_row"] - 1
-        if not 0 <= row_index < len(rows):
-            errors.append(f"{claim_id}: Furigana row {alignment['furigana_row']} does not exist")
-            continue
-        row = rows[row_index]
-        if (row.get("text"), row.get("reading")) != (alignment["word"], alignment["word_reading"]):
-            errors.append(f"{claim_id}: Furigana row does not match the selected word and reading")
-            continue
-        if "".join(segment["ruby"] for segment in row["furigana"]) != alignment["word"]:
-            errors.append(f"{claim_id}: Furigana ruby spans do not reconstruct the spelling")
-            continue
-        if "".join(segment.get("rt") or segment["ruby"] for segment in row["furigana"]) != alignment["word_reading"]:
-            errors.append(f"{claim_id}: Furigana ruby readings do not reconstruct the reading")
-            continue
-        offset = 0
-        matches = []
-        for segment in row["furigana"]:
-            if offset == alignment["target_scalar_offset"] and (
-                segment["ruby"], segment.get("rt") or segment["ruby"]
-            ) == (alignment["ruby"], alignment["target_reading"]):
-                matches.append(segment)
-            offset += len(segment["ruby"])
-        if len(matches) != 1:
-            errors.append(f"{claim_id}: ruby row does not assign {alignment['target_reading']} to the selected target span")
-        del claim
+        member_counts = Counter(archive.namelist())
+        for member, selected in alignments_by_member.items():
+            ref_ids = ", ".join(sorted({alignment["furigana_reference_id"] for _, alignment in selected}))
+            if member_counts[member] == 0:
+                raise ValueError(f"{ref_ids}: Furigana ZIP member {member!r} does not exist")
+            if member_counts[member] != 1:
+                raise ValueError(f"{ref_ids}: Furigana ZIP member {member!r} is ambiguous")
+            try:
+                rows = json.loads(archive.read(member).decode("utf-8-sig"))
+            except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+                raise ValueError(f"{ref_ids}: Furigana ZIP member {member!r} is not valid UTF-8 JSON") from exc
+            if not isinstance(rows, list):
+                raise ValueError(f"{ref_ids}: Furigana ZIP member {member!r} must contain a JSON array")
+            for claim_id, alignment in selected:
+                row_index = alignment["furigana_row"] - 1
+                if not 0 <= row_index < len(rows):
+                    errors.append(f"{claim_id}: Furigana row {alignment['furigana_row']} does not exist")
+                    continue
+                row = rows[row_index]
+                if (row.get("text"), row.get("reading")) != (alignment["word"], alignment["word_reading"]):
+                    errors.append(f"{claim_id}: Furigana row does not match the selected word and reading")
+                    continue
+                if "".join(segment["ruby"] for segment in row["furigana"]) != alignment["word"]:
+                    errors.append(f"{claim_id}: Furigana ruby spans do not reconstruct the spelling")
+                    continue
+                if "".join(segment.get("rt") or segment["ruby"] for segment in row["furigana"]) != alignment["word_reading"]:
+                    errors.append(f"{claim_id}: Furigana ruby readings do not reconstruct the reading")
+                    continue
+                offset = 0
+                matches = []
+                for segment in row["furigana"]:
+                    if offset == alignment["target_scalar_offset"] and (
+                        segment["ruby"], segment.get("rt") or segment["ruby"]
+                    ) == (alignment["ruby"], alignment["target_reading"]):
+                        matches.append(segment)
+                    offset += len(segment["ruby"])
+                if len(matches) != 1:
+                    errors.append(f"{claim_id}: ruby row does not assign {alignment['target_reading']} to the selected target span")
     if errors:
         raise ValueError("\n".join(errors))
     return len(alignments), len(wanted)

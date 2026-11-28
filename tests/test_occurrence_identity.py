@@ -6,6 +6,7 @@ import tempfile
 import unittest
 from contextlib import closing
 from pathlib import Path
+from unittest.mock import patch
 
 import yaml
 
@@ -103,3 +104,17 @@ class OccurrenceIdentityTests(unittest.TestCase):
                     connection.execute("UPDATE claim SET subject_structure_id = NULL")
 
             self.assertEqual(release_manifest(root, database)["databaseSchemaVersion"], 6)
+
+            connections: list[sqlite3.Connection] = []
+            connect = sqlite3.connect
+
+            def capture(*args, **kwargs):
+                connection = connect(*args, **kwargs)
+                connections.append(connection)
+                return connection
+
+            with patch("kanjidb.release.sqlite3.connect", side_effect=capture):
+                manifest = release_manifest(root, database)
+            self.assertEqual(manifest["databaseSchemaVersion"], 6)
+            with self.assertRaises(sqlite3.ProgrammingError):
+                connections[0].execute("SELECT 1")

@@ -6,6 +6,7 @@ import os
 import sqlite3
 import tempfile
 import zipfile
+from contextlib import closing
 from pathlib import Path
 
 from .database import build
@@ -32,8 +33,10 @@ def _release_files(root: Path, database: Path) -> dict[str, bytes]:
     return files
 
 
-def release_manifest(root: Path, database: Path) -> dict:
-    with sqlite3.connect(database) as connection:
+def release_manifest(root: Path, database: Path, *, files: dict[str, bytes] | None = None) -> dict:
+    files = _release_files(root, database) if files is None else files
+    with closing(sqlite3.connect(":memory:")) as connection:
+        connection.deserialize(files["kanji.sqlite"])
         database_schema_version = connection.execute("PRAGMA user_version").fetchone()[0]
         counts = {}
         for table in ("character", "component", "structure", "occurrence", "claim", "story", "source", "reference",
@@ -44,7 +47,6 @@ def release_manifest(root: Path, database: Path) -> dict:
             counts[table] = connection.execute(f"SELECT count(*) FROM {table}").fetchone()[0]
         approved = connection.execute("SELECT count(*) FROM current_approved_claim").fetchone()[0]
         input_json = connection.execute("SELECT value FROM metadata WHERE key='inputManifest'").fetchone()[0]
-    files = _release_files(root, database)
     return {"schemaVersion": 1, "databaseSchemaVersion": database_schema_version, "databaseSHA256": _sha(files["kanji.sqlite"]),
             "databaseBytes": len(files["kanji.sqlite"]), "approvedLocalizedClaims": approved,
             "counts": counts, "inputFiles": json.loads(input_json),
@@ -67,7 +69,7 @@ def _zip_bytes(files: dict[str, bytes]) -> bytes:
 
 def package_database(root: Path, database: Path, output: Path) -> str:
     files = _release_files(root, database)
-    manifest = release_manifest(root, database)
+    manifest = release_manifest(root, database, files=files)
     files["release-manifest.json"] = (json.dumps(manifest, ensure_ascii=False, sort_keys=True, indent=2) + "\n").encode()
     checksums = "".join(f"{_sha(data)}  {name}\n" for name, data in sorted(files.items()))
     files["checksums.sha256"] = checksums.encode("utf-8")
