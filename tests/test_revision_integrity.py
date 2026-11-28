@@ -11,6 +11,7 @@ from kanjidb.validation import (
     _validate_claim_graph,
     claim_review_fingerprint,
     load_reviewed_fingerprints,
+    source_revision,
     validate_claim,
 )
 
@@ -24,13 +25,17 @@ class RevisionIntegrityTests(unittest.TestCase):
         self.refs = {"ref": {"source": "kanjivg-test", "revision": "1", "snapshotHash": "a" * 64, "locator": "old"}}
         self.character = {"type": "character", "literal": "泳", "codepoint": "U+6CF3"}
         self.component = {"type": "component", "id": "cmp-water"}
-        self.occurrence = {"id": "g1", "component": "cmp-water", "form": "氵", "attributes": {"original": "水"}}
+        self.occurrence = {
+            "id": "g1", "component": "cmp-water", "form": "氵", "parent": None,
+            "sourceID": "g1", "strokeIDs": ["s1"], "attributes": {"original": "水"},
+        }
         self.structure = {"id": "structure", "literal": "泳", "source": "kanjivg-test", "reference": "ref",
                           "occurrences": [self.occurrence]}
         self.imported = ([self.character], [self.component], [self.structure])
         self.label = self.claim("label", self.component, "visual-name")
         self.story = self.claim("story", self.character, "mnemonic")
         self.story["evidence"][0]["claimField"] = "story.targetReference"
+        self.story["evidence"][0]["supportType"] = "exact-source-meaning-selector"
         self.story["story"] = {
             "locale": "en", "originality": "original", "targetReference": "ref", "targetSelector": "selector",
             "occurrences": [{
@@ -38,6 +43,11 @@ class RevisionIntegrityTests(unittest.TestCase):
                 "crosswalk": {"fromCodepoint": "U+6C35", "toCodepoint": "U+6C34", "sourceAttribute": "original", "reference": "ref"},
             }], "fiction": True, "textRevision": "text-v1",
         }
+        self.story["evidence"].append({
+            "reference": "ref", "claimField": "story.occurrences[0]",
+            "supportType": "exact-component-occurrence", "selector": "g1; strokes=s1",
+        })
+        self.story["review"]["sourceRevision"] = source_revision(self.story["evidence"], self.refs)
 
     def claim(self, cid: str, subject: dict, kind: str, locale: str = "en") -> dict:
         return {
