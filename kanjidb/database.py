@@ -6,13 +6,25 @@ import os
 import re
 import sqlite3
 import tempfile
+import unicodedata
 from pathlib import Path
 from typing import Any
 
-from .validation import ValidationError, load_project, validate, need, exact_keys, nonempty
+from .validation import (
+    ValidationError, load_project, validate, need, exact_keys, nonempty, is_scalar,
+    parse_reading_example_evidence,
+)
 from .yamlio import load
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 6
+
+# Semantic checksum of the independently reviewed appendix and its exact source
+# pins. JSON serialization below deliberately ignores YAML formatting/comments.
+JOYO_APPENDIX_FINGERPRINT = "d970897b2954361a8a5721295a7ebfb417cec6ac92423cb5e06241ccfcd1dbad"
+JOYO_APPENDIX_SOURCE_IDS = {"joyo-appendix-2010", "jmdict-e-2026-11-27"}
+JOYO_APPENDIX_REFERENCE_IDS = {
+    "joyo-appendix-2010-appendix", "jmdict-e-2026-11-27-spelling-reading"
+}
 
 DDL = """
 PRAGMA foreign_keys = ON;
@@ -59,6 +71,7 @@ CREATE TABLE occurrence(
   FOREIGN KEY(structure_id, parent_id) REFERENCES occurrence(structure_id, occurrence_id)
 ) STRICT;
 CREATE INDEX occurrence_component ON occurrence(component_id);
+CREATE INDEX occurrence_visible_form_lookup ON occurrence(visible_form, structure_id, occurrence_id);
 CREATE TABLE radical_name(
   id TEXT PRIMARY KEY, literal TEXT NOT NULL, codepoint TEXT NOT NULL, kangxi_number TEXT,
   english_meaning TEXT, reading_kana TEXT, reading_romanized TEXT,
@@ -81,6 +94,37 @@ CREATE TABLE written_form_pair(
 ) STRICT;
 CREATE INDEX written_form_new ON written_form_pair(new_form);
 CREATE INDEX written_form_old ON written_form_pair(old_form);
+CREATE TABLE joyo_appendix_reading(
+  id TEXT PRIMARY KEY, spelling TEXT NOT NULL, reading TEXT NOT NULL,
+  source_row INTEGER NOT NULL, role TEXT NOT NULL CHECK(role IN ('primary','alternate','example')),
+  source_id TEXT NOT NULL REFERENCES source(id), source_revision TEXT NOT NULL,
+  reference_id TEXT NOT NULL REFERENCES reference(id),
+  UNIQUE(source_row, spelling, reading, role)
+) STRICT;
+CREATE INDEX joyo_appendix_spelling_reading ON joyo_appendix_reading(spelling, reading);
+CREATE TABLE joyo_appendix_character(
+  reading_id TEXT NOT NULL REFERENCES joyo_appendix_reading(id),
+  character_literal TEXT NOT NULL REFERENCES character(literal),
+  spelling_offset INTEGER NOT NULL CHECK(spelling_offset >= 0),
+  PRIMARY KEY(reading_id, spelling_offset)
+) STRICT;
+CREATE INDEX joyo_appendix_character_lookup
+  ON joyo_appendix_character(character_literal, reading_id, spelling_offset);
+CREATE TABLE joyo_appendix_jmdict_entry(
+  reading_id TEXT NOT NULL REFERENCES joyo_appendix_reading(id),
+  entry_id INTEGER NOT NULL CHECK(entry_id > 0),
+  reference_id TEXT NOT NULL REFERENCES reference(id),
+  PRIMARY KEY(reading_id, entry_id)
+) STRICT;
+CREATE INDEX joyo_appendix_jmdict_entry_lookup ON joyo_appendix_jmdict_entry(entry_id);
+CREATE VIEW official_joyo_appendix_reading AS
+  SELECT r.id, r.spelling, r.reading, r.source_row, r.role,
+         r.source_id, r.source_revision, r.reference_id,
+         j.entry_id AS jmdict_entry_id, j.reference_id AS jmdict_reference_id,
+         jr.source_id AS jmdict_source_id
+  FROM joyo_appendix_reading r
+  LEFT JOIN joyo_appendix_jmdict_entry j ON j.reading_id=r.id
+  LEFT JOIN reference jr ON jr.id=j.reference_id;
 CREATE TABLE intake(
   id TEXT PRIMARY KEY, kind TEXT NOT NULL, subject_json TEXT NOT NULL CHECK(json_valid(subject_json)),
   references_json TEXT NOT NULL CHECK(json_valid(references_json)), reason TEXT NOT NULL,
@@ -116,18 +160,40 @@ CREATE TABLE asset(
 CREATE INDEX asset_subject_kind_status ON asset(subject, kind, status);
 CREATE TABLE claim(
   id TEXT PRIMARY KEY, kind TEXT NOT NULL, subject_type TEXT NOT NULL, subject_id TEXT NOT NULL,
-  subject_literal TEXT, subject_codepoint TEXT, revision TEXT NOT NULL,
+  subject_structure_id TEXT, subject_literal TEXT, subject_codepoint TEXT, revision TEXT NOT NULL,
   status TEXT NOT NULL, target_language TEXT NOT NULL, author TEXT NOT NULL,
   license TEXT NOT NULL, review_state TEXT NOT NULL, reviewer TEXT, review_date TEXT,
-  review_claim_revision TEXT, review_source_revision TEXT, review_rationale TEXT
+  review_claim_revision TEXT, review_source_revision TEXT, review_rationale TEXT,
+  CHECK((subject_type = 'occurrence') = (subject_structure_id IS NOT NULL)),
+  FOREIGN KEY(subject_structure_id, subject_id) REFERENCES occurrence(structure_id, occurrence_id)
 ) STRICT;
 CREATE INDEX claim_subject_kind_status ON claim(subject_type, subject_id, kind, status);
+CREATE INDEX claim_occurrence_subject ON claim(subject_structure_id, subject_id) WHERE subject_type = 'occurrence';
+CREATE INDEX claim_approved_occurrence_role ON claim(subject_structure_id, subject_id, kind)
+  WHERE subject_type = 'occurrence' AND status = 'approved' AND review_state = 'approved';
 CREATE TABLE claim_evidence(
   claim_id TEXT NOT NULL REFERENCES claim(id), reference_id TEXT NOT NULL REFERENCES reference(id),
   claim_field TEXT NOT NULL, support_type TEXT NOT NULL, selector TEXT NOT NULL,
   PRIMARY KEY(claim_id, reference_id, claim_field, support_type, selector)
 ) STRICT;
 CREATE INDEX claim_evidence_reference ON claim_evidence(reference_id);
+CREATE TABLE reading_example_alignment(
+  claim_id TEXT PRIMARY KEY REFERENCES claim(id),
+  word TEXT NOT NULL,
+  word_reading TEXT NOT NULL,
+  target_scalar_offset INTEGER NOT NULL CHECK(target_scalar_offset >= 0),
+  ruby TEXT NOT NULL CHECK(length(ruby) = 1),
+  target_reading TEXT NOT NULL,
+  jmdict_entry_id INTEGER NOT NULL CHECK(jmdict_entry_id > 0),
+  applicable_sense_indices_json TEXT NOT NULL CHECK(json_valid(applicable_sense_indices_json)),
+  jmdict_reference_id TEXT NOT NULL REFERENCES reference(id),
+  furigana_reference_id TEXT NOT NULL REFERENCES reference(id),
+  furigana_row INTEGER NOT NULL CHECK(furigana_row > 0)
+) STRICT;
+CREATE INDEX reading_example_word_lookup
+  ON reading_example_alignment(word, word_reading, target_scalar_offset);
+CREATE INDEX reading_example_jmdict_entry_lookup
+  ON reading_example_alignment(jmdict_entry_id, claim_id);
 CREATE TABLE story(
   claim_id TEXT PRIMARY KEY REFERENCES claim(id), target_reference_id TEXT NOT NULL REFERENCES reference(id), target_selector TEXT NOT NULL,
   originality TEXT NOT NULL, fictional INTEGER NOT NULL CHECK(fictional = 1), text_revision TEXT NOT NULL
@@ -151,10 +217,29 @@ CREATE VIEW current_approved_claim AS
   FROM claim c JOIN localized_text t ON t.claim_id=c.id
   WHERE c.status = 'approved' AND c.review_state = 'approved'
     AND c.review_claim_revision = c.revision AND t.stale = 0;
+CREATE VIEW approved_reading_example AS
+  SELECT c.id AS claim_id, c.subject_literal AS character_literal,
+         a.word, a.word_reading, a.target_scalar_offset, a.ruby, a.target_reading,
+         a.jmdict_entry_id, a.applicable_sense_indices_json,
+         a.jmdict_reference_id, a.furigana_reference_id, a.furigana_row,
+         c.locale, c.text
+  FROM current_approved_claim c
+  JOIN reading_example_alignment a ON a.claim_id=c.id
+  WHERE c.kind='reading-example';
 CREATE VIEW visible_component_occurrence AS
   SELECT s.literal, o.structure_id, o.occurrence_id, o.component_id, o.parent_id,
          o.visible_form, o.group_id, o.stroke_ids_json, o.source_attributes_json
   FROM occurrence o JOIN structure s ON s.id=o.structure_id;
+CREATE VIEW approved_component_role AS
+  SELECT s.literal AS character_literal, o.structure_id, o.occurrence_id, o.component_id,
+         o.visible_form, c.kind AS role_kind, c.id AS claim_id, t.locale, t.text
+  FROM occurrence o
+  CROSS JOIN structure s ON s.id=o.structure_id
+  CROSS JOIN claim c ON c.subject_structure_id=o.structure_id AND c.subject_id=o.occurrence_id
+  JOIN localized_text t ON t.claim_id=c.id
+  WHERE c.subject_type='occurrence' AND c.status='approved' AND c.review_state='approved'
+    AND c.review_claim_revision=c.revision AND t.stale=0
+    AND c.kind IN ('semantic-function', 'historical-phonetic', 'modern-japanese-sound');
 CREATE VIEW candidate_component_relationship AS
   SELECT r.*, c.source_id, c.source_revision, c.reference_id, c.source_status, c.japanese_applicability, c.review_state
   FROM candidate_relation r JOIN imported_candidate c ON c.id=r.candidate_id
@@ -192,7 +277,70 @@ def input_manifest(root: Path) -> list[dict[str, str]]:
     return rows
 
 
-def _imports(root: Path, sources: dict[str, dict]) -> tuple[list[dict], list[dict], list[dict]]:
+def _load_joyo_appendix(root: Path, sources: dict[str, dict]) -> dict:
+    path = root / "data" / "joyo-appendix.yaml"
+    registered = bool(JOYO_APPENDIX_SOURCE_IDS & sources.keys())
+    need(path.exists() or not registered, path, "$",
+         "registered Jōyō appendix sources require the canonical appendix data file")
+    return load(path) if path.exists() else {"version": 1, "items": []}
+
+
+def _validate_joyo_appendix(root: Path, registry: dict, sources: dict[str, dict], refs: dict[str, dict], doc: dict) -> list[dict]:
+    path = root / "data" / "joyo-appendix.yaml"
+    exact_keys(doc, {"version", "items"}, path)
+    need(doc.get("version") == 1 and isinstance(doc.get("items"), list), path, "$", "requires version 1 and an items list")
+    joyo_ids: set[str] = set()
+    joyo_pairs: set[tuple[str, str]] = set()
+    joyo_source = "joyo-appendix-2010"
+    joyo_reference = "joyo-appendix-2010-appendix"
+    need(doc["items"] or joyo_source not in sources, path, "items",
+         "registered Jōyō appendix source requires its reviewed canonical rows")
+    if doc["items"]:
+        need(joyo_source in sources, path, "source", "official Jōyō appendix source is missing from the registry")
+        need(joyo_reference in refs and refs[joyo_reference]["source"] == joyo_source,
+             path, "reference", "official appendix reference is missing or belongs to another source")
+        need("jmdict-e-2026-11-27" in sources and "jmdict-e-2026-11-27-spelling-reading" in refs
+             and refs["jmdict-e-2026-11-27-spelling-reading"]["source"] == "jmdict-e-2026-11-27",
+             path, "entryIDs", "the pinned JMdict entry reference is missing from the registry")
+    for i, row in enumerate(doc["items"]):
+        field = f"items[{i}]"
+        exact_keys(row, {"id", "spelling", "reading", "sourceRow", "role", "entryIDs"}, path, field)
+        nonempty(row.get("id"), path, field + ".id")
+        need(re.fullmatch(r"joyo-appendix-[0-9]{3}(?:-[a-z]+)?", row["id"]) is not None,
+             path, field + ".id", "must use the stable joyo-appendix source-row ID format")
+        need(row["id"] not in joyo_ids, path, field + ".id", "duplicate appendix reading ID")
+        joyo_ids.add(row["id"])
+        need(isinstance(row.get("spelling"), str) and row["spelling"] and all(is_scalar(ch) for ch in row["spelling"]),
+             path, field + ".spelling", "must be a non-empty string of Unicode scalars")
+        need(not any(ch.isspace() for ch in row["spelling"]), path, field + ".spelling", "must not contain whitespace")
+        need(isinstance(row.get("reading"), str) and row["reading"] and all(is_scalar(ch) for ch in row["reading"]),
+             path, field + ".reading", "must be a non-empty string of Unicode scalars")
+        need(all(unicodedata.name(ch, "").startswith("HIRAGANA LETTER ") for ch in row["reading"]),
+             path, field + ".reading", "must contain only hiragana reading characters")
+        pair = (row["spelling"], row["reading"])
+        need(pair not in joyo_pairs, path, field, f"duplicate appendix spelling/reading pair {pair!r}")
+        joyo_pairs.add(pair)
+        need(type(row.get("sourceRow")) is int and 1 <= row["sourceRow"] <= 116, path, field + ".sourceRow",
+             "must identify a one-based appendix source-row ordinal")
+        need(row.get("role") in {"primary", "alternate", "example"}, path, field + ".role", "unknown appendix listing role")
+        need(isinstance(row.get("entryIDs"), list) and row["entryIDs"], path, field + ".entryIDs", "must link to exact JMdict entries")
+        need(all(type(entry_id) is int and entry_id > 0 for entry_id in row["entryIDs"]), path, field + ".entryIDs",
+             "JMdict entry IDs must be positive integers")
+        need(len(row["entryIDs"]) == len(set(row["entryIDs"])), path, field + ".entryIDs", "duplicate JMdict entry ID")
+    if doc["items"]:
+        semantic_material = {
+            "items": doc["items"],
+            "sources": sorted((row for row in registry["sources"] if row["id"] in JOYO_APPENDIX_SOURCE_IDS), key=lambda row: row["id"]),
+            "references": sorted((row for row in registry["references"] if row["id"] in JOYO_APPENDIX_REFERENCE_IDS), key=lambda row: row["id"]),
+        }
+        fingerprint = hashlib.sha256(json.dumps(semantic_material, ensure_ascii=False, sort_keys=True,
+                                                separators=(",", ":")).encode("utf-8")).hexdigest()
+        need(fingerprint == JOYO_APPENDIX_FINGERPRINT, path, "$",
+             "appendix rows or pinned source metadata differ from the independently reviewed canonical material")
+    return doc["items"]
+
+
+def _imports(root: Path, sources: dict[str, dict]) -> tuple[list[dict], list[dict], list[dict], list[dict], list[dict], list[dict]]:
     registry = load(root / "sources" / "registry.yaml")
     refs = {item["id"]: item for item in registry["references"]}
     characters = load(root / "data" / "characters.yaml") if (root / "data" / "characters.yaml").exists() else {"version": 1, "items": []}
@@ -200,7 +348,8 @@ def _imports(root: Path, sources: dict[str, dict]) -> tuple[list[dict], list[dic
     structures = load(root / "data" / "structures.yaml") if (root / "data" / "structures.yaml").exists() else {"version": 1, "items": []}
     radicals = load(root / "data" / "radicals.yaml") if (root / "data" / "radicals.yaml").exists() else {"version": 1, "items": []}
     written_forms = load(root / "data" / "written-forms.yaml") if (root / "data" / "written-forms.yaml").exists() else {"version": 1, "items": []}
-    for name, doc in (("characters", characters), ("components", components), ("structures", structures), ("radicals", radicals), ("written-forms", written_forms)):
+    joyo_readings = _load_joyo_appendix(root, sources)
+    for name, doc in (("characters", characters), ("components", components), ("structures", structures), ("radicals", radicals), ("written-forms", written_forms), ("joyo-appendix", joyo_readings)):
         p = root / "data" / f"{name}.yaml"
         exact_keys(doc, {"version", "items"}, p)
         need(doc.get("version") == 1 and isinstance(doc.get("items"), list), p, "$", "requires version 1 and an items list")
@@ -291,7 +440,9 @@ def _imports(root: Path, sources: dict[str, dict]) -> tuple[list[dict], list[dic
         need(row.get("sourceStatus") == "candidate" and row.get("officialStatus") == "unverified", p, f, "do not promote source categories to official status")
     if written_forms["items"]:
         need(len(written_forms["items"]) == 452, root / "data" / "written-forms.yaml", "items", "pinned intake must retain all 452 exact pairs")
-    return list(char_by_literal.values()), list(component_by_id.values()), list(structures_by_id.values()), radicals["items"], written_forms["items"]
+    joyo_readings["items"] = _validate_joyo_appendix(root, registry, sources, refs, joyo_readings)
+    return (list(char_by_literal.values()), list(component_by_id.values()), list(structures_by_id.values()),
+            radicals["items"], written_forms["items"], joyo_readings["items"])
 
 
 def _intake(root: Path, references: dict[str, dict]) -> list[dict]:
@@ -380,9 +531,17 @@ def _assets(root: Path, sources: dict[str, dict], refs: dict[str, dict]) -> list
             ref_id = row.get(ref_key)
             need(ref_id in refs and refs[ref_id]["source"] == row["source"], path, field + "." + ref_key,
                  "must resolve to this asset source")
+        media = refs[row["mediaReference"]]
+        if row["source"] == "kanji-alive-radical-media":
+            member_hash = re.search(r"(?:^|;\s*)memberSHA256=([0-9a-f]{64})(?:;|$)", row["selector"])
+            need(member_hash is not None and member_hash.group(1) == row["sha256"], path, field + ".selector",
+                 "the selected archive member hash must match the local asset bytes")
+        else:
+            need(row["sha256"] == media["snapshotHash"], path, field + ".mediaReference",
+                 "the media reference snapshot hash must match the local asset bytes")
         if row["source"] == "codh-tensho-v2-te00039":
-            media = refs[row["mediaReference"]]["url"]
-            need(media.startswith("https://codh.rois.ac.jp/tensho/book/TE00039/characters/") and
+            media_url = media["url"]
+            need(media_url.startswith("https://codh.rois.ac.jp/tensho/book/TE00039/characters/") and
                  "_TE00039_" in row["selector"], path, field + ".mediaReference",
                  "the scope of this source covers only crops from TE00039")
         need(row.get("status") == "candidate" and row.get("reviewState") == "pending-distinct-asset-review", path,
@@ -400,7 +559,8 @@ def build(root: Path, output: Path) -> str:
     claims, sources, refs = load_project(root)
     imported = _imports(root, sources)
     validate(root, preloaded=(claims, sources, refs, imported))
-    chars, components, structures, radicals, written_forms = imported
+    chars, components, structures, radicals, written_forms, joyo_readings = imported
+    character_literals = {item["literal"] for item in chars}
     intake = _intake(root, refs)
     imported_candidates = _imported_candidates(root, sources, refs)
     assets = _assets(root, sources, refs)
@@ -453,6 +613,22 @@ def build(root: Path, output: Path) -> str:
                     item["reference"], item["sourceStatus"], item["officialStatus"], int(item["newStructureAvailable"]),
                     int(item["oldStructureAvailable"]),
                 ))
+            for item in joyo_readings:
+                source_id = "joyo-appendix-2010"
+                reference_id = "joyo-appendix-2010-appendix"
+                conn.execute("INSERT INTO joyo_appendix_reading VALUES (?,?,?,?,?,?,?,?)", (
+                    item["id"], item["spelling"], item["reading"], item["sourceRow"], item["role"],
+                    source_id, sources[source_id]["revision"], reference_id,
+                ))
+                for spelling_offset, character_literal in enumerate(item["spelling"]):
+                    if character_literal in character_literals:
+                        conn.execute("INSERT INTO joyo_appendix_character VALUES (?,?,?)", (
+                            item["id"], character_literal, spelling_offset,
+                        ))
+                for entry_id in item["entryIDs"]:
+                    conn.execute("INSERT INTO joyo_appendix_jmdict_entry VALUES (?,?,?)", (
+                        item["id"], entry_id, "jmdict-e-2026-11-27-spelling-reading",
+                    ))
             for item in intake:
                 conn.execute("INSERT INTO intake VALUES (?,?,?,?,?,?,?,?)", (
                     item["id"], item["kind"], _json(item["subject"]), _json(item["references"]),
@@ -499,9 +675,10 @@ def build(root: Path, output: Path) -> str:
             for claim in claims:
                 review = claim["review"]
                 subject = claim["subject"]
-                subject_id = subject.get("id") or subject.get("literal") or subject.get("occurrence") or subject.get("structure")
-                conn.execute("INSERT INTO claim VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (
-                    claim["id"], claim["kind"], subject["type"], subject_id, subject.get("literal"), subject.get("codepoint"),
+                subject_id = subject.get("id") or subject.get("literal") or subject["occurrence"]
+                conn.execute("INSERT INTO claim VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (
+                    claim["id"], claim["kind"], subject["type"], subject_id, subject.get("structure"),
+                    subject.get("literal"), subject.get("codepoint"),
                     claim["revision"], claim["status"], claim["targetLanguage"],
                     claim["author"]["name"], claim["license"], review["state"], review.get("reviewer"),
                     review.get("reviewedAt"), review.get("claimRevision"), review.get("sourceRevision"), review.get("rationale"),
@@ -509,6 +686,14 @@ def build(root: Path, output: Path) -> str:
                 for evidence in claim["evidence"]:
                     conn.execute("INSERT INTO claim_evidence VALUES (?,?,?,?,?)", (
                         claim["id"], evidence["reference"], evidence["claimField"], evidence["supportType"], evidence["selector"],
+                    ))
+                if claim["kind"] == "reading-example":
+                    alignment = parse_reading_example_evidence(claim, refs, root / "content" / f"{claim['id']}.yaml")
+                    conn.execute("INSERT INTO reading_example_alignment VALUES (?,?,?,?,?,?,?,?,?,?,?)", (
+                        claim["id"], alignment["word"], alignment["word_reading"], alignment["target_scalar_offset"],
+                        alignment["ruby"], alignment["target_reading"], alignment["jmdict_entry_id"],
+                        _json(alignment["applicable_sense_indices"]), alignment["jmdict_reference_id"],
+                        alignment["furigana_reference_id"], alignment["furigana_row"],
                     ))
                 if claim["kind"] == "mnemonic":
                     story = claim["story"]

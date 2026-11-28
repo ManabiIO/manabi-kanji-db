@@ -5,10 +5,10 @@ subject:
   type: character
   literal: 析
   codepoint: U+6790
-revision: 9aca31434eb81f5f2d9023e33ea474fdcce4cbf526d0d8ec8b0363cff1ef758f
-localizedRevision: 096df9c2bad61953533d69b99cd7968132841337cd5456399753ba92a709914b
+revision: 1366a556491a3e25960a590438f2bad37927aac4347b0143a5b069279dd716a1
+localizedRevision: e1d5a77305582430708cf02cbf5800d7b58e6b835234d72a50487f44a96939c7
 status: approved
-claimText: The woodcutter used an ax to chop a hollow tree in two, and ten bats flew out.
+claimText: The woodcutter used an ax to split a tree so she could analyze its growth rings.
 targetLanguage: ja
 locale: en
 author:
@@ -20,7 +20,7 @@ evidence:
 - reference: kanjidic2-identity-snapshot
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='析']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='析']/reading_meaning/rmgroup[1]/meaning[4]
 - reference: kanjivg-6790
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -31,17 +31,18 @@ evidence:
   selector: kvg:06790-g2; strokes=kvg:06790-s5,kvg:06790-s6,kvg:06790-s7,kvg:06790-s8
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: 9aca31434eb81f5f2d9023e33ea474fdcce4cbf526d0d8ec8b0363cff1ef758f
+  reviewer: OpenAI Codex agent /root/independent_review
+  reviewedAt: '2026-11-28'
+  claimRevision: 1366a556491a3e25960a590438f2bad37927aac4347b0143a5b069279dd716a1
   sourceRevision: kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eef12c1dde7f692ac2e65d8f0ea312ffa4e23c3451eae094f1c51e9aadcc7c7b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eef12c1dde7f692ac2e65d8f0ea312ffa4e23c3451eae094f1c51e9aadcc7c7b
-  rationale: Approved as an original fictional mnemonic with an independently sourced Japanese target sense and
-    exact component occurrence evidence.
+  rationale: Reviewed by OpenAI Codex agent /root/independent_review on 2026-11-28 against the exact KANJIDIC2 meaning
+    selector character[literal='析']/reading_meaning/rmgroup[1]/meaning[4] and both bound KanjiVG groups and complete
+    stroke sets. The revised fictional wording cues 析’s selected meaning and preserves the reviewed component cues.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-identity-snapshot
-  targetSelector: character[literal='析']/reading_meaning/rmgroup[1]/meaning[1]
+  targetSelector: character[literal='析']/reading_meaning/rmgroup[1]/meaning[4]
   occurrences:
   - structure: kv-6790
     occurrence: kvg:06790-g1
@@ -54,4 +55,4 @@ story:
     authoredForm: 斤
     crosswalk: null
   fiction: true
-  textRevision: 096df9c2bad61953533d69b99cd7968132841337cd5456399753ba92a709914b
+  textRevision: e1d5a77305582430708cf02cbf5800d7b58e6b835234d72a50487f44a96939c7

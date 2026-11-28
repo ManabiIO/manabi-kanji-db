@@ -1,0 +1,45 @@
+---
+id: visual-u7247-ka-radical
+kind: visual-name
+subject:
+  type: component
+  id: cmp-u7247
+revision: 0124ab33ed45bd22ac4e5a9f8d08e6087e262508c58de1cc92a2dc2edb98962b
+localizedRevision: 179a2f702d5f3e94257d7d921d9e62e211a298e93c4e890b8f2ab5d74a25f96d
+status: approved
+claimText: split wood
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent /root/author_batch
+  type: agent
+  recordedAt: '2026-11-28'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=136; Radical=⽚ (U+2F5A); columns=Meaning
+- reference: kanji-alive-radicals-ids-csv
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: "CSV row 136; ID=135; Kangxi#=91; Codepoint=U+2F5A; Radical=⽚"
+- reference: kanjidic2-identity-snapshot
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: "character[literal='版']/radical/rad_value[@rad_type='classical'] = 91"
+- reference: kanjivg-7248
+  claimField: subject
+  supportType: japanese-radical-identification
+  selector: "kvg:07248-g1; element=片; radical=general; strokes=kvg:07248-s1,kvg:07248-s2,kvg:07248-s3,kvg:07248-s4"
+- reference: kanjivg-7248
+  claimField: subject
+  supportType: visible-japanese-form
+  selector: kvg:07248-g1; strokes=kvg:07248-s1,kvg:07248-s2,kvg:07248-s3,kvg:07248-s4
+review:
+  state: approved
+  reviewer: "OpenAI Codex agent /root/independent_review"
+  reviewedAt: "2026-11-28"
+  claimRevision: 0124ab33ed45bd22ac4e5a9f8d08e6087e262508c58de1cc92a2dc2edb98962b
+  sourceRevision: "kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:ac1bf5273527e35fc15e1de34cc20c39af06416993d29d69432706a08848299b|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:df1fc1615ac437d8efbbf05ff3a545cf2d1e2d0006b16e0e88e2fe37dc559bbe|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:df1fc1615ac437d8efbbf05ff3a545cf2d1e2d0006b16e0e88e2fe37dc559bbe"
+  rationale: "The Kanji Alive name row resolves to radical 91. KANJIDIC2 assigns that classical radical to 版, and KanjiVG identifies 片 as its radical in kvg:07248-g1. Group kvg:07248-g1 confirms the displayed component and its complete stroke set."

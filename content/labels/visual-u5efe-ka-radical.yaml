@@ -1,0 +1,45 @@
+---
+id: visual-u5efe-ka-radical
+kind: visual-name
+subject:
+  type: component
+  id: cmp-u5efe
+revision: ff19746681bfcdc08ba46956a4b5679ff56496caac5407ff743c8264795a8cde
+localizedRevision: b19f8bcc54d33255639a3d79f57a03edc8164d340eef6e40251f0dfa2da8cd1f
+status: approved
+claimText: folded hands
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent /root/author_batch
+  type: agent
+  recordedAt: '2026-11-28'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=75; Radical=⼶ (U+2F36); columns=Meaning
+- reference: kanji-alive-radicals-ids-csv
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: "CSV row 75; ID=74; Kangxi#=55; Codepoint=U+2F36; Radical=⼶"
+- reference: kanjidic2-identity-snapshot
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: "character[literal='弊']/radical/rad_value[@rad_type='classical'] = 55"
+- reference: kanjivg-5f0a
+  claimField: subject
+  supportType: japanese-radical-identification
+  selector: "kvg:05f0a-g10; element=廾; radical=general; strokes=kvg:05f0a-s13,kvg:05f0a-s14,kvg:05f0a-s15"
+- reference: kanjivg-5f01
+  claimField: subject
+  supportType: visible-japanese-form
+  selector: kvg:05f01-g2; strokes=kvg:05f01-s3,kvg:05f01-s4,kvg:05f01-s5
+review:
+  state: approved
+  reviewer: "OpenAI Codex agent /root/independent_review"
+  reviewedAt: "2026-11-28"
+  claimRevision: ff19746681bfcdc08ba46956a4b5679ff56496caac5407ff743c8264795a8cde
+  sourceRevision: "kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:ac1bf5273527e35fc15e1de34cc20c39af06416993d29d69432706a08848299b|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3c02e1b195fb2e2716812012ac673a537873fda3e6f73b19b7660b8af5a36ec2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:df49d887532cd3e20ff382a2f79e8785d77dcdb754f73daff1fc1f29003727ed"
+  rationale: "The Kanji Alive name row resolves to radical 55. KANJIDIC2 assigns that classical radical to 弊, and KanjiVG identifies 廾 as its radical in kvg:05f0a-g10. Group kvg:05f01-g2 confirms the displayed component and its complete stroke set."

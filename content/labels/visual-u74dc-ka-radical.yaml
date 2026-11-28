@@ -1,0 +1,49 @@
+---
+id: visual-u74dc-ka-radical
+kind: visual-name
+subject:
+  type: component
+  id: cmp-u74dc
+revision: 06760bfb0aa1cb1db3f547f4c4ec2b33dd82c0aba0fe861c42770ee98bb92e8f
+localizedRevision: a73860a05ec07cb9ce86d8022312d6e32e5048f44e33e3386cf1ce8a6dc4fe27
+status: approved
+claimText: melon
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent /root/author_batch
+  type: agent
+  recordedAt: '2026-11-28'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=225; Radical=⽠ (U+2F60); columns=Meaning
+- reference: kanji-alive-radicals-ids-csv
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: "CSV row 225; ID=224; Variant-of-ID=147; Codepoint=U+2F60; Radical=⽠"
+- reference: kanji-alive-radicals-ids-csv
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: "CSV row 148; ID=147; Kangxi#=97; Codepoint=U+E753; Radical="
+- reference: kanjidic2-identity-snapshot
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: "character[literal='瓜']/radical/rad_value[@rad_type='classical'] = 97"
+- reference: kanjivg-74dc
+  claimField: subject
+  supportType: japanese-radical-identification
+  selector: "kvg:074dc; element=瓜; radical=general; strokes=kvg:074dc-s1,kvg:074dc-s2,kvg:074dc-s3,kvg:074dc-s4,kvg:074dc-s5,kvg:074dc-s6"
+- reference: kanjivg-5b64
+  claimField: subject
+  supportType: visible-japanese-form
+  selector: kvg:05b64-g2; strokes=kvg:05b64-s4,kvg:05b64-s5,kvg:05b64-s6,kvg:05b64-s7,kvg:05b64-s8,kvg:05b64-s9
+review:
+  state: approved
+  reviewer: "OpenAI Codex agent /root/independent_review"
+  reviewedAt: "2026-11-28"
+  claimRevision: 06760bfb0aa1cb1db3f547f4c4ec2b33dd82c0aba0fe861c42770ee98bb92e8f
+  sourceRevision: "kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:ac1bf5273527e35fc15e1de34cc20c39af06416993d29d69432706a08848299b|kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:ac1bf5273527e35fc15e1de34cc20c39af06416993d29d69432706a08848299b|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:40e365ba8e555ee1895c1ad2bb94b51f87a79ba6704af7fe261a2e057494c02d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:de125d7762ad8319cee060746ead98468baa1148d2dadefcfb60da6c5366851b"
+  rationale: "The Kanji Alive name row resolves through variant ID 224 to parent ID 147 to radical 97. KANJIDIC2 assigns that classical radical to 瓜, and KanjiVG identifies 瓜 as its radical in kvg:074dc. Group kvg:05b64-g2 confirms the displayed component and its complete stroke set."

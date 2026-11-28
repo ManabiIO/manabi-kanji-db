@@ -1,0 +1,45 @@
+---
+id: visual-u8272-radical-cue
+kind: visual-name
+subject:
+  type: component
+  id: cmp-u8272
+revision: f488b8bf660c6118043cd87ec178e2749c8e8b3a51d4bb592000c141315243b1
+localizedRevision: 74284d9dcbcc09928ca5d7d6187270a62ac1b58ccdc4a44b81e47257ffa53b9e
+status: approved
+claimText: "color"
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent /root
+  type: agent
+  recordedAt: '2026-11-28'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-wording
+  selector: "CSV row 215; Radical=⾊ (U+2F8A); Meaning=color"
+- reference: kanji-alive-radicals-ids-csv
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: "CSV row 215; ID=214; Kangxi#=139; Codepoint=U+2F8A; Radical=⾊"
+- reference: kanjidic2-identity-snapshot
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: "character[literal='色']/radical/rad_value[@rad_type='classical'] = 139"
+- reference: kanjidic2-identity-snapshot
+  claimField: claimText
+  supportType: selected-japanese-meaning
+  selector: "character[literal='色']/reading_meaning/rmgroup[1]/meaning[1] = color"
+- reference: kanjivg-7d76
+  claimField: subject
+  supportType: visible-japanese-form
+  selector: "kvg:07d76-g2; strokes=kvg:07d76-s7,kvg:07d76-s8,kvg:07d76-s9,kvg:07d76-s10,kvg:07d76-s11,kvg:07d76-s12"
+review:
+  state: approved
+  reviewer: "OpenAI Codex agent /root/independent_review"
+  reviewedAt: "2026-11-28"
+  claimRevision: f488b8bf660c6118043cd87ec178e2749c8e8b3a51d4bb592000c141315243b1
+  sourceRevision: "kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:ac1bf5273527e35fc15e1de34cc20c39af06416993d29d69432706a08848299b|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:432241d9b36283e2f0ab8103e1e0e934e6f0656277b17ca6a4134fab49cc09bb"
+  rationale: "Both Kanji Alive CSV rows, the exact source and component codepoints, shared classical radical number against KANJIDIC2 and Unicode 17, cited English meaning, and complete stroke set of the selected non-root, non-split KanjiVG group in a jōyō character were independently checked. The claim adapts the source meaning as a component cue and cites the CC BY 4.0 radical data."

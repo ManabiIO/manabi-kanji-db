@@ -13,10 +13,19 @@ from kanjidb.validation import (
     load_reviewed_fingerprints,
     source_revision,
     validate_claim,
+    validate_url,
 )
 
 
 class RevisionIntegrityTests(unittest.TestCase):
+    def test_public_citation_urls(self) -> None:
+        for url in ("https://bad host/ref", "https://:443/ref", "https://host:99999/ref",
+                    "https://[broken/ref", "https://user:pass@host/ref", "https://host/%2",
+                    "https://host:/ref", "https://host\\path", "https://host/\nref"):
+            with self.subTest(url=url), self.assertRaisesRegex(ValidationError, "registry.yaml:url:"):
+                validate_url(url, Path("registry.yaml"), "url")
+        validate_url("https://例.jp:8443/wiki/%E6%B8%85?oldid=1#字源", Path("registry.yaml"), "url")
+
     def setUp(self) -> None:
         workspace = tempfile.TemporaryDirectory()
         self.addCleanup(workspace.cleanup)
@@ -25,10 +34,8 @@ class RevisionIntegrityTests(unittest.TestCase):
         self.refs = {"ref": {"source": "kanjivg-test", "revision": "1", "snapshotHash": "a" * 64, "locator": "old"}}
         self.character = {"type": "character", "literal": "泳", "codepoint": "U+6CF3"}
         self.component = {"type": "component", "id": "cmp-water"}
-        self.occurrence = {
-            "id": "g1", "component": "cmp-water", "form": "氵", "parent": None,
-            "sourceID": "g1", "strokeIDs": ["s1"], "attributes": {"original": "水"},
-        }
+        self.occurrence = {"id": "g1", "component": "cmp-water", "form": "氵", "parent": None,
+                           "sourceID": "g1", "strokeIDs": ["s1"], "attributes": {"original": "水"}}
         self.structure = {"id": "structure", "literal": "泳", "source": "kanjivg-test", "reference": "ref",
                           "occurrences": [self.occurrence]}
         self.imported = ([self.character], [self.component], [self.structure])
@@ -108,6 +115,67 @@ class RevisionIntegrityTests(unittest.TestCase):
         self.story["evidence"][0]["selector"] = "different target selector"
         with self.assertRaisesRegex(ValidationError, "review.story.*matching reviewed fingerprint"):
             self.validate_graph(self.story, self.label)
+
+    def test_story_requires_one_exact_occurrence_evidence_item(self) -> None:
+        self.story["status"] = "candidate"
+        self.pin(self.story, self.label)
+        self.story["evidence"] = self.story["evidence"][:1]
+        with self.assertRaisesRegex(ValidationError, r"story\.story\.occurrences\[0\]\.evidence: must have exactly one"):
+            self.validate_graph(self.story, self.label)
+
+    def test_story_occurrence_evidence_must_match_the_bound_group_and_strokes(self) -> None:
+        self.story["status"] = "candidate"
+        self.pin(self.story, self.label)
+        self.story["evidence"][1]["selector"] = "g2; strokes=s2"
+        with self.assertRaisesRegex(ValidationError, r"story\.story\.occurrences\[0\]\.evidence\.selector: must identify this exact"):
+            self.validate_graph(self.story, self.label)
+
+    def test_story_occurrence_evidence_must_use_the_structure_reference(self) -> None:
+        self.story["status"] = "candidate"
+        self.refs["other-ref"] = {**self.refs["ref"], "id": "other-ref"}
+        self.pin(self.story, self.label)
+        self.story["evidence"][1]["reference"] = "other-ref"
+        with self.assertRaisesRegex(ValidationError, r"story\.story\.occurrences\[0\]\.evidence\.reference: must cite the exact source"):
+            self.validate_graph(self.story, self.label)
+
+    def test_story_occurrence_evidence_requires_exact_component_support(self) -> None:
+        self.story["status"] = "candidate"
+        self.pin(self.story, self.label)
+        self.story["evidence"][1]["supportType"] = "selected-component-label"
+        with self.assertRaisesRegex(ValidationError, r"story\.story\.occurrences\[0\]\.evidence\.supportType: must use exact-component-occurrence"):
+            self.validate_graph(self.story, self.label)
+
+    def test_repeated_and_split_occurrences_keep_distinct_stroke_bindings(self) -> None:
+        self.story["status"] = "candidate"
+        second = {"id": "g2", "component": "cmp-water", "form": "氵", "parent": None,
+                  "sourceID": "g2", "strokeIDs": [], "attributes": {"element": "氵"}}
+        child = {"id": "g2-child", "component": "cmp-water", "form": "氵", "parent": "g2",
+                 "sourceID": "g2-child", "strokeIDs": ["s2", "s3"], "attributes": {"element": "氵"}}
+        self.structure["occurrences"].extend((second, child))
+        self.story["story"]["occurrences"].append({
+            "structure": "structure", "occurrence": "g2", "labelClaim": "label", "authoredForm": "氵", "crosswalk": None,
+        })
+        self.story["evidence"].append({
+            "reference": "ref", "claimField": "story.occurrences[1]",
+            "supportType": "exact-component-occurrence", "selector": "g2; strokes=s2,s3",
+        })
+        self.pin(self.story, self.label)
+        self.validate_graph(self.story, self.label)
+
+        self.story["evidence"][1]["selector"], self.story["evidence"][2]["selector"] = (
+            self.story["evidence"][2]["selector"], self.story["evidence"][1]["selector"]
+        )
+        with self.assertRaisesRegex(ValidationError, r"story\.story\.occurrences\[0\]\.evidence\.selector"):
+            self.validate_graph(self.story, self.label)
+
+    def test_stale_story_keeps_historical_occurrence_evidence(self) -> None:
+        self.refs["historic-ref"] = {**self.refs["ref"], "id": "historic-ref"}
+        self.story["status"] = "stale"
+        self.story["review"]["state"] = "stale"
+        self.story["evidence"][1]["reference"] = "historic-ref"
+        self.story["evidence"][1]["selector"] = "old-group; strokes=old-stroke"
+        self.pin(self.story, self.label)
+        self.validate_graph(self.story, self.label)
 
     def test_crosswalk_uses_the_bound_occurrences_original_form(self) -> None:
         self.story["status"] = self.label["status"] = "stale"

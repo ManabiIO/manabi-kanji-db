@@ -1,0 +1,45 @@
+---
+id: visual-u7acb-ka-radical
+kind: visual-name
+subject:
+  type: component
+  id: cmp-u7acb
+revision: 4f5f43b06ef56827b4be6ef8f92b64db48dfaae7066919b93fb5e95297a8e4a0
+localizedRevision: d37a24b801c6e2e338243b7361c5985e1d8e26bcf5555dd08cd8c969e01e1670
+status: approved
+claimText: stand
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent /root/author_batch
+  type: agent
+  recordedAt: '2026-11-28'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=177; Radical=⽴ (U+2F74); columns=Meaning
+- reference: kanji-alive-radicals-ids-csv
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: "CSV row 177; ID=176; Kangxi#=117; Codepoint=U+2F74; Radical=⽴"
+- reference: kanjidic2-identity-snapshot
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: "character[literal='立']/radical/rad_value[@rad_type='classical'] = 117"
+- reference: kanjivg-7acb
+  claimField: subject
+  supportType: japanese-radical-identification
+  selector: "kvg:07acb; element=立; radical=general; strokes=kvg:07acb-s1,kvg:07acb-s2,kvg:07acb-s3,kvg:07acb-s4,kvg:07acb-s5"
+- reference: kanjivg-89aa
+  claimField: subject
+  supportType: visible-japanese-form
+  selector: kvg:089aa-g2; strokes=kvg:089aa-s1,kvg:089aa-s2,kvg:089aa-s3,kvg:089aa-s4,kvg:089aa-s5
+review:
+  state: approved
+  reviewer: "OpenAI Codex agent /root/independent_review"
+  reviewedAt: "2026-11-28"
+  claimRevision: 4f5f43b06ef56827b4be6ef8f92b64db48dfaae7066919b93fb5e95297a8e4a0
+  sourceRevision: "kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:ac1bf5273527e35fc15e1de34cc20c39af06416993d29d69432706a08848299b|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:224f2680b122a583e9eeedc68f30083eff6b4db2422a6d1b4b143ff799bb604c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8340ea8711a57002db3dc3dd04d4d64bf3e7e93d9119c1d95565fbf38fb533c2"
+  rationale: "The Kanji Alive name row resolves to radical 117. KANJIDIC2 assigns that classical radical to 立, and KanjiVG identifies 立 as its radical in kvg:07acb. Group kvg:089aa-g2 confirms the displayed component and its complete stroke set."

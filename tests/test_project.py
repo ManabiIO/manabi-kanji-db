@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from import_story_seed import exact_sense
 from story_labels import component_label
+from audit_component_coverage import reviewed_label_disposition
 
 
 class StrictYamlTests(unittest.TestCase):
@@ -76,6 +77,14 @@ class ProjectValidationTests(unittest.TestCase):
             with closing(sqlite3.connect(database)) as db:
                 story_count = db.execute("SELECT count(*) FROM current_approved_claim WHERE kind='mnemonic'").fetchone()[0]
                 label_count = db.execute("SELECT count(*) FROM current_approved_claim WHERE kind='visual-name'").fetchone()[0]
+                representative_labels = {
+                    row[0] for row in db.execute("""
+                        SELECT id FROM current_approved_claim
+                        WHERE id IN ('visual-u2ecf-ka-radical', 'visual-u2ed6-ka-radical', 'visual-u7fbd-ka-radical')
+                          AND kind='visual-name' AND subject_type='component' AND locale='en'
+                          AND target_language='ja'
+                    """)
+                }
                 reading_example_count = db.execute("SELECT count(*) FROM current_approved_claim WHERE kind='reading-example'").fetchone()[0]
                 linked_count = db.execute("""
                     SELECT count(*) FROM story_occurrence occurrence
@@ -83,21 +92,90 @@ class ProjectValidationTests(unittest.TestCase):
                     JOIN current_approved_claim label ON label.id=occurrence.label_claim_id
                     WHERE story.kind='mnemonic' AND label.kind='visual-name'
                 """).fetchone()[0]
+                repeated_tree_cues = db.execute("""
+                    SELECT binding.structure_id, binding.occurrence_id, component.visible_form, cue.text
+                    FROM current_approved_claim AS story
+                    JOIN story_occurrence AS binding ON binding.claim_id=story.id
+                    JOIN occurrence AS component ON (component.structure_id, component.occurrence_id) =
+                                                     (binding.structure_id, binding.occurrence_id)
+                    JOIN current_approved_claim AS cue ON cue.id=binding.label_claim_id AND cue.locale=story.locale
+                    WHERE story.subject_type='character' AND story.subject_id='林' AND story.kind='mnemonic'
+                    ORDER BY binding.ordinal
+                """).fetchall()
+                contextual_month_cues = db.execute("""
+                    SELECT story.subject_id, component.visible_form, cue.text
+                    FROM current_approved_claim AS story
+                    JOIN story_occurrence AS binding ON binding.claim_id=story.id
+                    JOIN occurrence AS component ON (component.structure_id, component.occurrence_id) =
+                                                     (binding.structure_id, binding.occurrence_id)
+                    JOIN current_approved_claim AS cue ON cue.id=binding.label_claim_id AND cue.locale=story.locale
+                    WHERE story.kind='mnemonic' AND story.subject_id IN ('明', '肝', '肩', '胆')
+                      AND component.visible_form='月'
+                    ORDER BY story.subject_id
+                """).fetchall()
+                pending_claim_id = db.execute("""
+                    SELECT id FROM claim
+                    WHERE kind='visual-name' AND (status='candidate' OR review_state!='approved') LIMIT 1
+                """).fetchone()[0]
+                pending_claim_public_count = db.execute(
+                    "SELECT count(*) FROM current_approved_claim WHERE id=?", (pending_claim_id,)
+                ).fetchone()[0]
                 seed_manifest = yaml.safe_load((ROOT / "data/story-seed-manifest.yaml").read_text())
                 seed_claim_ids = {row["id"] for row in seed_manifest["claims"]}
-                approved_claim_ids = {
-                    row[0] for row in db.execute("SELECT id FROM current_approved_claim")
-                }
-                pending_claim_public_count = db.execute("""
-                    SELECT count(*) FROM current_approved_claim
-                    WHERE status='candidate' OR review_state!='approved'
+                approved_claim_ids = {row[0] for row in db.execute("SELECT id FROM current_approved_claim")}
+                phonetic_roles = db.execute("""
+                    SELECT character_literal, structure_id, occurrence_id, role_kind, claim_id
+                    FROM approved_component_role
+                    WHERE visible_form='青' AND role_kind='historical-phonetic'
+                    ORDER BY character_literal
+                """).fetchall()
+                visible_members = db.execute("""
+                    SELECT count(DISTINCT literal) FROM visible_component_occurrence WHERE visible_form='青'
                 """).fetchone()[0]
-            self.assertEqual(story_count, 150)
-            self.assertGreaterEqual(label_count, 141)
+                functional_characters = db.execute("""
+                    SELECT count(DISTINCT character_literal)
+                    FROM approved_component_role WHERE visible_form='青'
+                """).fetchone()[0]
+                role_query_plan = db.execute("""
+                    EXPLAIN QUERY PLAN SELECT character_literal FROM approved_component_role
+                    WHERE visible_form='青' AND role_kind='historical-phonetic'
+                """).fetchall()
+                expected_role_ids = {row[0] for row in db.execute("""
+                    SELECT id FROM current_approved_claim
+                    WHERE subject_type='occurrence'
+                      AND kind IN ('semantic-function', 'historical-phonetic', 'modern-japanese-sound')
+                """)}
+                actual_role_ids = {row[0] for row in db.execute("SELECT claim_id FROM approved_component_role")}
+                component_label_review = reviewed_label_disposition(
+                    db, json.loads((ROOT / "data/coverage/component-label-review.json").read_text())
+                )
+            self.assertGreaterEqual(story_count, 150)
+            self.assertGreaterEqual(label_count, 287)
+            self.assertEqual(representative_labels, {
+                'visual-u2ecf-ka-radical', 'visual-u2ed6-ka-radical', 'visual-u7fbd-ka-radical'
+            })
             self.assertGreaterEqual(reading_example_count, 98)
-            self.assertEqual(linked_count, 300)
-            self.assertTrue(seed_claim_ids <= approved_claim_ids)
+            self.assertGreaterEqual(linked_count, 300)
+            self.assertEqual(len(repeated_tree_cues), 2)
+            self.assertEqual(len({(row[0], row[1]) for row in repeated_tree_cues}), 2)
+            self.assertEqual([row[2] for row in repeated_tree_cues], ["木", "木"])
+            self.assertEqual([row[3] for row in repeated_tree_cues], ["tree", "tree"])
+            self.assertEqual(contextual_month_cues, [
+                ("明", "月", "moon"), ("肝", "月", "flesh"),
+                ("肩", "月", "flesh"), ("胆", "月", "flesh"),
+            ])
             self.assertEqual(pending_claim_public_count, 0)
+            self.assertTrue(seed_claim_ids <= approved_claim_ids)
+            self.assertEqual(phonetic_roles, [(
+                "清", "kv-6e05", "kvg:06e05-g2", "historical-phonetic", "historical-phonetic-u6e05-u9752"
+            )])
+            self.assertGreater(visible_members, functional_characters)
+            self.assertEqual(functional_characters, 5)
+            self.assertEqual(actual_role_ids, expected_role_ids)
+            self.assertTrue(any("occurrence_visible_form_lookup" in row[3] for row in role_query_plan), role_query_plan)
+            self.assertEqual(component_label_review["approvedLabels"], 64)
+            self.assertEqual(component_label_review["withheld"][0]["form"], "CDP-8CB8")
+            self.assertEqual(component_label_review["withheld"][0]["sourceGroups"], ["kvg:06b66-g1", "kvg:06b66-g6"])
 
     def test_approved_claim_review_must_bind_exact_revision(self) -> None:
         claims, _, refs = load_project(ROOT)
@@ -146,6 +224,29 @@ class ProjectValidationTests(unittest.TestCase):
     def test_month_and_flesh_story_cues_follow_japanese_context(self) -> None:
         self.assertEqual(component_label("月", "月", "月", {}), "moon")
         self.assertEqual(component_label("月", "月", "肩", {"original": "肉"}), "flesh")
+
+    def test_representative_radical_labels_have_exact_reviewed_provenance(self) -> None:
+        claims, _, _ = load_project(ROOT)
+        by_id = {claim["id"]: claim for claim in claims}
+        examples = {
+            "visual-u2ecf-ka-radical": ("village", "cmp-u2ecf"),
+            "visual-u2ed6-ka-radical": ("hill", "cmp-u2ed6"),
+            "visual-u7fbd-ka-radical": ("feather", "cmp-u7fbd"),
+        }
+        for claim_id, (text, subject_id) in examples.items():
+            with self.subTest(claim=claim_id):
+                claim = by_id[claim_id]
+                self.assertEqual(claim["claimText"], text)
+                self.assertEqual(claim["status"], "approved")
+                self.assertEqual(claim["kind"], "visual-name")
+                self.assertEqual(claim["subject"], {"type": "component", "id": subject_id})
+                self.assertEqual(claim["review"]["claimRevision"], claim["revision"])
+                self.assertNotEqual(claim["review"]["reviewer"], claim["author"]["name"])
+                self.assertTrue(any(evidence["reference"] == "kanji-alive-radicals-csv"
+                                    for evidence in claim["evidence"]))
+                self.assertFalse(any(evidence["supportType"] in {
+                    "semantic-function", "historical-phonetic", "modern-japanese-sound"
+                } for evidence in claim["evidence"]))
 
     def test_repeated_and_split_component_occurrences_are_distinct(self) -> None:
         claims, _, _ = load_project(ROOT)

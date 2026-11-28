@@ -1,0 +1,34 @@
+---
+id: reading-example-u8acb-fushin
+kind: reading-example
+subject:
+  type: character
+  literal: 請
+  codepoint: U+8ACB
+revision: d8ccaa1bebf2ab140e5301aa606a859fa12a885ad11f1e079b1118b29cb6e75d
+localizedRevision: addf173c5240da1b455042361cbea9508840d2ea85c77b4a5da8eca58e519463
+status: approved
+claimText: In 普請 (ふしん), 請 is read しん.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent /root/author_batch
+  type: agent
+  recordedAt: '2026-11-28'
+license: CC-BY-SA-4.0
+evidence:
+- reference: jmdict-e-2026-11-27-spelling-reading
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1497150; keb=普請; reb=ふしん; applicable sense indices=1,2
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=47868; text=普請; reading=ふしん; Unicode scalar index=1 (zero-based); ruby=請; rt=しん
+review:
+  state: approved
+  reviewer: OpenAI Codex agent /root/independent_review
+  reviewedAt: '2026-11-28'
+  claimRevision: d8ccaa1bebf2ab140e5301aa606a859fa12a885ad11f1e079b1118b29cb6e75d
+  sourceRevision: jmdict-e-2026-11-27:2026-11-27:3e798b3387e5667f240732dda5b6f0541b77fa700da90f235d680ffbd709de43|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472
+  rationale: JMdict attests 普請 with reading ふしん and the cited applicable senses. The ruby row reconstructs the word and isolates 請 as しん.
