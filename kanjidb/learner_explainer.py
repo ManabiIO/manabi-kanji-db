@@ -51,11 +51,13 @@ def donor_records(archive: ZipFile) -> dict[str, dict]:
     return records
 
 
-def apply_holds(record: dict, holds: list[tuple[str, str, str, str]]) -> None:
+def apply_holds(record: dict, holds: list[tuple[str, str, str] | tuple[str, str, str, str]]) -> None:
     """Withhold the held teaching claim without hiding independently attested readings."""
-    for kind, subject_type, subject_id, claim_id in holds:
+    for hold in holds:
+        kind, subject_type, subject_id = hold[:3]
+        claim_id = hold[3] if len(hold) == 4 else None
         if subject_type == "character":
-            if (DONOR_SHA256, record.get("character"), claim_id) in SUPERSEDED_DONOR_ORIGINS:
+            if claim_id and (DONOR_SHA256, record.get("character"), claim_id) in SUPERSEDED_DONOR_ORIGINS:
                 # The exact selector removal runs after status-sensitive holds.
                 continue
             record.pop("wholeCharacterLessons", None)
@@ -122,7 +124,7 @@ def remove_superseded_donor_origin(record: dict, donor_sha256: str, claim_ids: s
     return True
 
 
-def apply_editorial_holds(records: dict[str, dict], holds: dict[str, list[tuple[str, str, str, str]]],
+def apply_editorial_holds(records: dict[str, dict], holds: dict[str, list[tuple[str, str, str] | tuple[str, str, str, str]]],
                           donor_sha256: str, reviewed_claim_ids: set[str]) -> None:
     """Apply status-sensitive role holds and exact donor corrections to learner records."""
     for literal, record in records.items():
