@@ -209,6 +209,22 @@ sources:
   sha256: 3e798b3387e5667f240732dda5b6f0541b77fa700da90f235d680ffbd709de43
   acquisitionMethod: "Official EDRDG gzip archive, XML creation date and SHA-256 verified"
   retrievedAt: "2026-11-27T18:20:28Z"
+- id: joyo-main-table-2010
+  author: Agency for Cultural Affairs, Government of Japan
+  project: 常用漢字表 本表 (2010)
+  url: https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/pdf/joyokanjihyo_20101130.pdf
+  license: Public-Domain
+  licenseVersion: Japan Copyright Act Article 13
+  licenseEvidenceURL: https://laws.e-gov.go.jp/law/345AC0000000048#Mp-At_13
+  scope: Exact scalar pairs from the main table’s character column and physical PDF page numbers
+  attribution: Agency for Cultural Affairs, Government of Japan, 常用漢字表 (2010)
+  modifications: Matched parenthesized print forms to the written-form inventory without Unicode normalization
+  sourceLanguage: ja
+  upstream: []
+  revision: "2010-11-30"
+  sha256: d9f28aeb4ce8250dbde07de20ac66cca71805ba09d94e4942c752dffa84d8d42
+  acquisitionMethod: Official PDF verified by SHA-256; main table transcribed independently of the appendix
+  retrievedAt: "2026-11-29T17:59:34Z"
 - id: joyo-appendix-2010
   author: "Agency for Cultural Affairs, Government of Japan"
   project: "常用漢字表 付表 (2010)"
@@ -258,6 +274,38 @@ sources:
   acquisitionMethod: Verified cached UTF-8 passage bytes from revision-specific pages
   retrievedAt: '2026-11-27T00:00:00Z'
   sha256: 58cf079cc98f8a134d34ba8b7fd4d3c02f0a4f314fef460ac69abdd94231931a
+- id: cuhk-lexis-kanji-history
+  author: Chinese University of Hong Kong, Research Institute for the Humanities
+  project: 漢語多功能字庫 (Chinese Character Database)
+  url: https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/
+  license: LicenseRef-Citation-Only
+  licenseVersion: site terms as accessed 2026-11-29
+  licenseEvidenceURL: https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%83%83
+  scope: Factual citation to the 胃 formation passage only; no passage wording, images, or other database content redistributed
+  attribution: Chinese University of Hong Kong, Research Institute for the Humanities, 漢語多功能字庫
+  modifications: Independently authored English summary; no source text or images reproduced
+  sourceLanguage: zh
+  upstream: []
+  revision: page retrieved 2026-11-29
+  acquisitionMethod: Retrieved exact character page over HTTPS and recorded SHA-256
+  retrievedAt: '2026-11-29T17:03:00Z'
+  sha256: de58fae711d57cc47956d783bbc00f7a404dbbe2db3c07bdf92f90044650f9c2
+- id: kanjipedia
+  author: Japan Kanji Aptitude Testing Foundation
+  project: 漢字ペディア
+  url: https://www.kanjipedia.jp/
+  license: LicenseRef-Citation-Only
+  licenseVersion: site terms as accessed 2026-11-29
+  licenseEvidenceURL: https://www.kanjipedia.jp/kanji/0000141900
+  scope: Factual citations to the 胃 formation passage and the exact 買 component-form page only; no passage wording, images, or other database content redistributed
+  attribution: Japan Kanji Aptitude Testing Foundation, 漢字ペディア
+  modifications: Independently authored English summary; no source text or images reproduced
+  sourceLanguage: ja
+  upstream: []
+  revision: page retrieved 2026-11-29
+  acquisitionMethod: Retrieved exact character page over HTTPS and recorded SHA-256
+  retrievedAt: '2026-11-29T17:03:00Z'
+  sha256: 1603b3ed9c3656ddc2ce374429cfc424cf18e437cf92d4d9f506fb1605bc38b2
 - id: "codh-tensho-v2-te00039"
   author: "NIJL, CODH and DHII"
   project: "CODH 篆書字体データセット"
@@ -305,6 +353,26 @@ sources:
   acquisitionMethod: "Downloaded the dated dictionary JSONL and verified its exact SHA-256"
   retrievedAt: "2026-11-27T19:20:20.072Z"
 references:
+- id: cuhk-wei-form-history
+  source: cuhk-lexis-kanji-history
+  url: https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%83%83
+  externalId: 胃
+  locator: 形義源流通解; 金文 formation account and small-seal evolution
+  revision: page retrieved 2026-11-29
+  snapshotHash: de58fae711d57cc47956d783bbc00f7a404dbbe2db3c07bdf92f90044650f9c2
+  retrievedAt: '2026-11-29T17:03:00Z'
+  supports:
+  - Historical formation and interpretation of the bronze form and its grain-like interior marks
+- id: kanjipedia-wei-formation
+  source: kanjipedia
+  url: https://www.kanjipedia.jp/kanji/0000141900
+  externalId: 胃
+  locator: なりたち; formation entry and cited 角川新字源 改訂新版
+  revision: page retrieved 2026-11-29
+  snapshotHash: 1603b3ed9c3656ddc2ce374429cfc424cf18e437cf92d4d9f506fb1605bc38b2
+  retrievedAt: '2026-11-29T17:03:00Z'
+  supports:
+  - Factual corroboration that the upper form represents a container and 肉 identifies flesh
 - id: kanjidic2-identity-snapshot
   source: kanjidic2-2026-331
   url: https://www.edrdg.org/kanjidic/kanjidic2.xml.gz
@@ -65036,6 +65104,16 @@ references:
   retrievedAt: "2026-11-27T18:20:28Z"
   supports:
   - "Attested Japanese vocabulary spellings and matching readings, with applicable JMdict entry IDs"
+- id: joyo-main-table-2010-printed-forms
+  source: joyo-main-table-2010
+  url: https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/pdf/joyokanjihyo_20101130.pdf
+  externalId: joyokanjihyo_20101130.pdf
+  locator: Physical page 1, 表の見方及び使い方 §6; main-table character column on the physical page recorded for each pair
+  revision: "2010-11-30"
+  snapshotHash: d9f28aeb4ce8250dbde07de20ac66cca71805ba09d94e4942c752dffa84d8d42
+  retrievedAt: "2026-11-29T17:59:34Z"
+  supports:
+  - The parenthesized form is printed for reference as a 康熙字典体; this does not establish component roles
 - id: joyo-appendix-2010-appendix
   source: joyo-appendix-2010
   url: https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/pdf/joyokanjihyo_20101130.pdf
@@ -67127,3 +67205,14 @@ references:
   snapshotHash: "046249581c3414baa12b6eff4a8d3c31ef1be7f70634fe919dfa1c01e99ab3eb"
   retrievedAt: "2026-11-27T19:20:20.072Z"
   supports: ["Chinese source-reported component relationship candidate"]
+
+- id: kanjipedia-buy-form
+  source: kanjipedia
+  url: https://www.kanjipedia.jp/kanji/0005597500
+  externalId: 買
+  locator: なりたち; 買 formation account, stating 罒 is a changed form of 网 (net)
+  revision: page retrieved 2026-11-29
+  snapshotHash: 6352a8fc0c6664527d413db3393fb692e72f7d5000a79fd404fe97aaea05e985
+  retrievedAt: '2026-11-29T18:50:00Z'
+  supports:
+  - Factual corroboration of the visible 罒 form and its relationship to 网

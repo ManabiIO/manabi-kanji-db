@@ -1,15 +1,18 @@
 import gzip
 import json
+import copy
 from contextlib import closing
 from pathlib import Path
 import sqlite3
+import tempfile
 import unittest
 import xml.etree.ElementTree as ET
 import zlib
+from zipfile import ZipFile
 
-from kanjidb.learner_explainer import SCHEMA, apply_holds, story_matches_drawing, write_block
+from kanjidb.learner_explainer import SCHEMA, apply_editorial_holds, apply_holds, donor_records, story_matches_drawing, write_block
 from kanjidb.learner_geometry import read_geometry
-from kanjidb import learner, learner_kanjidic
+from kanjidb import database, learner, learner_explainer, learner_kanjidic
 from kanjidb.learner_kanjidic import character_record
 
 
@@ -105,15 +108,84 @@ class StandaloneDictionaryTests(unittest.TestCase):
                 "label": "コウ", "roleContent": {"Sound": {"explanation": "held wording"}},
                 "readingRelationship": {"readings": ["コウ"]}}
         record = {"components": [part]}
-        apply_holds(record, [("historical-phonetic", "occurrence", "g2")])
+        apply_holds(record, [("historical-phonetic", "occurrence", "g2", "held-sound")])
         self.assertIsNone(part["explanation"])
         self.assertIsNone(part["roleContent"]["Sound"]["explanation"])
         self.assertEqual(part["roles"], ["Sound"])
         self.assertEqual(part["label"], "コウ")
-        record.update(wholeCharacterLessons=[{"text": "held"}], takeaway={"kind": "picture"})
-        apply_holds(record, [("historical-origin", "character", "胃")])
-        self.assertNotIn("wholeCharacterLessons", record)
-        self.assertIsNone(record["takeaway"])
+        record.update(character="胃", wholeCharacterLessons=[{"text": "held"}], takeaway={"kind": "picture"})
+        apply_holds(record, [("historical-origin", "character", "胃", "donor-e627ef97818b01104da7ad5a")])
+        self.assertEqual(record["wholeCharacterLessons"], [{"text": "held"}])
+        self.assertEqual(record["takeaway"], {"kind": "picture"})
+
+    def test_superseded_wei_origin_is_removed_from_authentic_learner_database(self):
+        root = Path(__file__).resolve().parents[1]
+        donor_path = learner.source_path(Path("unused"), "kanji-explanations.zip")
+        donor_sha256 = learner.digest(donor_path)
+        self.assertEqual(donor_sha256, learner_explainer.DONOR_SHA256)
+        with tempfile.TemporaryDirectory() as temp:
+            research_path = Path(temp) / "review.sqlite"
+            database.build(root, research_path)
+            with ZipFile(donor_path) as archive:
+                originals = donor_records(archive)
+            old_lesson = next(lesson for lesson in originals["胃"]["wholeCharacterLessons"]
+                              if lesson["sourceURL"] ==
+                              "https://en.wiktionary.org/w/index.php?title=%E8%83%83&oldid=92754596#Glyph_origin")
+            self.assertTrue(old_lesson["text"])
+            self.assertTrue(old_lesson["compactText"])
+            self.assertNotEqual(old_lesson["text"], old_lesson["compactText"])
+
+            results = {}
+            origin_claim_id = "donor-e627ef97818b01104da7ad5a"
+            original_reviewed_claim_ids = {origin_claim_id}
+            for status in ("pending", "approved"):
+                research = sqlite3.connect(research_path)
+                if status == "pending":
+                    research.execute("UPDATE claim SET status='candidate' WHERE id=?", (origin_claim_id,))
+                    # Closing this connection rolls back the pending case before testing approval.
+                output = sqlite3.connect(":memory:")
+                output.executescript(SCHEMA)
+                learner.approved_projection(output, research)
+                projected = {literal: copy.deepcopy(originals[literal]) for literal in ("胃", "王")}
+                holds = ({"胃": [("historical-origin", "character", "胃", origin_claim_id)]}
+                         if status == "pending" else {})
+                apply_editorial_holds(projected, holds, donor_sha256, original_reviewed_claim_ids)
+                write_block(output, 0, [(ord(literal), record)
+                                        for literal, record in sorted(projected.items(), key=lambda pair: ord(pair[0]))])
+                rows = output.execute("""
+                    SELECT g.scalar,g.byte_offset,g.byte_length,b.payload
+                    FROM explainer_glyph g JOIN explainer_block b ON b.id=g.block_id
+                    WHERE g.scalar IN (?,?)
+                """, (ord("胃"), ord("王"))).fetchall()
+                for scalar, offset, length, compressed in rows:
+                    decoded = zlib.decompress(compressed, -15)
+                    results[(status, chr(scalar))] = json.loads(decoded[offset:offset + length])
+                claim_row = output.execute("SELECT id FROM approved_claim WHERE id=?", (origin_claim_id,)).fetchone()
+                citation_count = output.execute("""
+                    SELECT count(*) FROM claim_evidence e JOIN reference r ON r.id=e.reference_id
+                    WHERE e.claim_id=? AND e.claim_field='claimText'
+                """, (origin_claim_id,)).fetchone()[0]
+                results[(status, "claim")] = claim_row
+                results[(status, "citation_count")] = citation_count
+                output.close()
+                research.close()
+            for status in ("pending", "approved"):
+                stomach = results[(status, "胃")]
+                serialized = json.dumps(stomach, ensure_ascii=False)
+                self.assertNotIn(old_lesson["text"], serialized)
+                self.assertNotIn(old_lesson["compactText"], serialized)
+                self.assertNotIn(old_lesson["sourceURL"], serialized)
+                self.assertNotIn("approvedHistoricalOrigins", stomach)
+                unrelated = results[(status, "王")]
+                self.assertEqual(unrelated.get("wholeCharacterLessons"),
+                                 originals["王"].get("wholeCharacterLessons"))
+                self.assertEqual(unrelated.get("takeaway"), originals["王"].get("takeaway"))
+                if status == "pending":
+                    self.assertIsNone(results[(status, "claim")])
+                    self.assertEqual(results[(status, "citation_count")], 0)
+                else:
+                    self.assertEqual(results[(status, "claim")][0], origin_claim_id)
+                    self.assertEqual(results[(status, "citation_count")], 2)
 
     def test_hold_preserves_an_independently_reviewed_historical_sound_role(self):
         part = {"id": "g1", "groups": ["g1"], "shape": "𠩺", "roles": ["Sound"],
@@ -121,7 +193,7 @@ class StandaloneDictionaryTests(unittest.TestCase):
         evidence = {"status": "reviewed-override", "character": "釐",
                     "claims": [{"shape": "𠩺", "roles": ["Sound"], "changed": False}]}
         record = {"character": "釐", "components": [part], "formationEvidence": [evidence]}
-        apply_holds(record, [("historical-phonetic", "occurrence", "g1")])
+        apply_holds(record, [("historical-phonetic", "occurrence", "g1", "held-sound")])
         self.assertEqual(part["roles"], ["Sound"])
         self.assertIsNone(part["roleContent"]["Sound"]["explanation"])
 

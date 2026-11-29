@@ -45,6 +45,23 @@ The `asset` table contains the font, exportable notices and provenance.
 The SHA-256 of the finished SQLite is the download checksum. To update Reader,
 use `Scripts/install_learner_database.py` in ManabiDictionaries.
 
+### Inspecting learner coverage
+
+Run `python scripts/audit_component_coverage.py --learner dist/manabi-kanji.sqlite`
+to print a JSON report for Jōyō characters ordered by KANJIDIC2 frequency.
+Each entry gives its grade and the packaged evidence for meaning clues, useful
+sound clues, whole-character lessons and fictional memory aids. Formation
+review reasons identify cases that need a source or an exact Japanese occurrence.
+
+In `written_form_pair`, `official_status = 'joyo-listed-print-form'` means the
+main table places this exact pair together in the character column.
+`official_page` gives the physical PDF page and `official_reference_id` links
+to the government source. Section 6 of the table's instructions describes
+the parenthesized character as a historical print form. Each pair retains
+its original Wiktionary intake citation. Other pairs remain unverified.
+The transcription in `data/joyo-printed-form-pairs.tsv` preserves exact
+Unicode scalars, including compatibility characters.
+
 ### Updating the reading policy
 
 Routine builds use the checked-in `data/learner/reading-display.json`.

@@ -10,6 +10,7 @@ import json
 import os
 import sqlite3
 import tempfile
+import zlib
 import unicodedata
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -124,6 +125,64 @@ def inventory(database, baseline, decisions):
     }
 
 
+def learner_card_evidence(record):
+    parts = record.get("components", [])
+    meanings = []
+    sounds = []
+    for part in parts:
+        roles = part["roles"]
+        meaning = (part.get("roleContent") or {}).get("Meaning") or {}
+        label = (meaning.get("label") or "").strip()
+        if "Meaning" in roles and label:
+            meanings.append({"form": part["shape"], "group": part["id"], "label": label})
+        sound = part.get("readingRelationship") or {}
+        readings = sound.get("usefulReadings")
+        if readings is None:
+            readings = [sound["defaultReading"]] if sound.get("defaultReading") else []
+        if "Sound" in roles and readings:
+            sounds.append({"form": part["shape"], "group": part["id"], "readings": readings})
+    lessons = [lesson for lesson in record.get("wholeCharacterLessons") or []
+               if lesson["kind"] in {"picture", "formation"} and lesson.get("text")]
+    takeaway = record.get("takeaway") or {}
+    whole_lesson = bool(lessons or (takeaway.get("kind") in {"picture", "formation"} and takeaway.get("text")))
+    return {
+        "meaningParts": meanings,
+        "usefulSoundParts": sounds,
+        "wholeCharacterLesson": whole_lesson,
+        "fictionalMemoryAid": bool(record.get("memoryAid")),
+        "formationReviewReasons": sorted({reason for item in record.get("formationEvidence") or []
+                                          for reason in item.get("reasons") or []}),
+    }
+
+
+def learner_inventory(database):
+    """Report packaged evidence for Jōyō entries, independently of UI presentation."""
+    entries = {}
+    for scalar, payload in database.execute("SELECT scalar,payload FROM kanjidic_glyph"):
+        glyph = json.loads(zlib.decompress(payload, -15))
+        misc = glyph["misc"]
+        if misc.get("grade") in {1, 2, 3, 4, 5, 6, 8}:
+            entries[scalar] = {"character": glyph["literal"], "grade": misc["grade"],
+                               "frequencyRank": misc.get("frequency"), "explainer": None}
+    locations = database.execute("""
+        SELECT block_id,scalar,byte_offset,byte_length FROM explainer_glyph ORDER BY block_id,byte_offset
+    """)
+    for block_id, group in itertools.groupby(locations, key=lambda row: row[0]):
+        selected = [row for row in group if row[1] in entries]
+        if selected:
+            compressed, = database.execute("SELECT payload FROM explainer_block WHERE id=?", (block_id,)).fetchone()
+            block = zlib.decompress(compressed, -15)
+            for _, scalar, offset, length in selected:
+                record = json.loads(block[offset:offset + length])
+                if record["character"] != entries[scalar]["character"]:
+                    raise ValueError(f"learner glyph mismatch at U+{scalar:04X}")
+                entries[scalar]["explainer"] = learner_card_evidence(record)
+    ordered = sorted(entries.values(), key=lambda e: (e["frequencyRank"] is None,
+                                                       e["frequencyRank"] or 0, ord(e["character"])))
+    return {"scope": "Packaged Jōyō evidence, ordered by KANJIDIC2 frequency rank when present",
+            "characters": ordered}
+
+
 def inventory_database(database_path, baseline, decisions):
     with closing(sqlite3.connect(database_path.as_uri() + "?mode=ro", uri=True)) as database:
         return inventory(database, baseline, decisions)
@@ -132,10 +191,21 @@ def inventory_database(database_path, baseline, decisions):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("database", type=Path)
-    parser.add_argument("kanjidic2_gz", type=Path)
+    parser.add_argument("kanjidic2_gz", type=Path, nargs="?")
+    parser.add_argument("--learner", action="store_true",
+                        help="audit a packaged learner SQLite and print JSON to stdout")
     parser.add_argument("--review-decisions", type=Path, default=Path("data/coverage/component-label-review.json"))
     parser.add_argument("--output", type=Path, default=Path("data/coverage/component-inventory.json"))
     args = parser.parse_args()
+    if args.learner:
+        if args.kanjidic2_gz is not None:
+            parser.error("--learner uses the baseline inside the packaged SQLite")
+        path = args.database.resolve(strict=True)
+        with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as connection:
+            print(json.dumps(learner_inventory(connection), ensure_ascii=False, indent=2))
+        raise SystemExit(0)
+    if args.kanjidic2_gz is None:
+        parser.error("the research-database audit requires kanjidic2_gz")
     root = Path(__file__).resolve(strict=True).parents[1]
     review_path = args.review_decisions if args.review_decisions.is_absolute() else root / args.review_decisions
     for path in (args.database, args.kanjidic2_gz, review_path):

@@ -80,6 +80,7 @@ def approved_projection(conn, review):
             UNION SELECT reference_id FROM official_joyo_appendix_reading
             UNION SELECT jmdict_reference_id FROM official_joyo_appendix_reading
             UNION SELECT reference_id FROM written_form_pair
+            UNION SELECT official_reference_id FROM written_form_pair
         ) ORDER BY r.id""",
         "official_joyo_appendix_reading": "SELECT * FROM official_joyo_appendix_reading ORDER BY spelling,reading,jmdict_entry_id",
         "joyo_appendix_character": "SELECT * FROM joyo_appendix_character ORDER BY reading_id,spelling_offset",

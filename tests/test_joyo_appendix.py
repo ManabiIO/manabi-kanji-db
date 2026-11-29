@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from kanjidb.database import _load_joyo_appendix, _validate_joyo_appendix, build
+from kanjidb.learner import approved_projection
 from kanjidb.validation import ValidationError, validate_registry
 from kanjidb.yamlio import load
 from verify_joyo_jmdict import allowed_pairs
@@ -88,6 +89,21 @@ class JoyoAppendixTests(unittest.TestCase):
                 self.assertEqual(counts, {"alternate": 1, "example": 2, "primary": 123})
                 self.assertEqual(db.execute("SELECT count(*) FROM joyo_appendix_jmdict_entry").fetchone()[0], 126)
                 self.assertEqual(db.execute("SELECT count(*) FROM official_joyo_appendix_reading").fetchone()[0], 126)
+
+                with closing(sqlite3.connect(":memory:")) as learner:
+                    approved_projection(learner, db)
+                    for new, old, page in [("駅", "驛", 16), ("国", "國", 57), ("剤", "劑", 61)]:
+                        row = learner.execute("""
+                            SELECT p.official_status, p.official_page, r.source_id, p.source_id
+                            FROM written_form_pair p JOIN reference r ON r.id = p.official_reference_id
+                            WHERE p.new_form=? AND p.old_form=?
+                        """, (new, old)).fetchone()
+                        self.assertEqual(row, ("joyo-listed-print-form", page, "joyo-main-table-2010",
+                                               "wiktionary-written-forms"))
+                    self.assertEqual(learner.execute("""
+                        SELECT official_status, official_page, official_reference_id
+                        FROM written_form_pair WHERE new_form='侭' AND old_form='儘'
+                    """).fetchone(), ("unverified", None, None))
 
                 def entries(spelling: str, reading: str) -> list[int]:
                     return [row[0] for row in db.execute(

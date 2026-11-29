@@ -1,0 +1,42 @@
+---
+id: sound-u50cd-u52d5-dou
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-50cd
+  occurrence: kvg:050cd-g2
+revision: 35b848f76aaad6fd99a45d6c2a1dbd81327142f6dd951e6805ec3bdc12fd5164
+localizedRevision: 35b848f76aaad6fd99a45d6c2a1dbd81327142f6dd951e6805ec3bdc12fd5164
+status: approved
+claimText: 動 supplies the on reading ドウ, as in 労働（ろうどう）.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent /root/reading_evidence
+  type: agent
+  recordedAt: '2026-11-29'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-50cd
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kanji/050cd.svg#kvg:050cd-g2; kvg:element=動; kvg:phon=動; kvg:position=right
+- reference: kanjium-kanjidict
+  claimField: claimText
+  supportType: phonetic-family-membership
+  selector: line=2083; kanji=働; phonetic=動; type=Phono-semantic compound
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='働']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ドウ']
+- reference: jmdict-e-2026-11-27-spelling-reading
+  claimField: claimText
+  supportType: attested-word-reading-example
+  selector: ent_seq=1606450; keb=労働; reb=ろうどう; applicable sense indices=1,2
+review:
+  state: approved
+  reviewer: OpenAI Codex agent /root
+  reviewedAt: '2026-11-29'
+  claimRevision: 35b848f76aaad6fd99a45d6c2a1dbd81327142f6dd951e6805ec3bdc12fd5164
+  sourceRevision: jmdict-e-2026-11-27:2026-11-27:3e798b3387e5667f240732dda5b6f0541b77fa700da90f235d680ffbd709de43|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjium-data:9ebca4589565c696e7c39e089e2e928ad65f678c:78afcdee20b3291268ef1a85595b2e33c415547beb98b02413097ac759886419|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0198e16ce4a316ca5c0585bb2236d7cc02d14c7f6a7b96841509fb3ec15a9be5
+  rationale: The exact right-side 動 occurrence is the source-marked phonetic component; Kanjium and selected KANJIDIC2 reading evidence establish the Japanese sound, and JMdict confirms 労働（ろうどう）.
