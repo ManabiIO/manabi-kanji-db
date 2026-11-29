@@ -34,6 +34,31 @@ jobs:
           name: snapshot-${{ github.sha }}
           path: release/
           if-no-files-found: error
+  learner:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    # This image pins the SQLite writer and zlib used for reference releases.
+    container: python@sha256:1284ed9f6807edb3fb05db99bce501971395b964ea445bc6d19d4eb5712ffeb6
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build and compare two offline learner snapshots
+        run: |
+          set -eu
+          python -m pip install --only-binary=:all: -r requirements-lock.txt
+          python -m kanjidb fetch-learner-inputs --cache "$RUNNER_TEMP/kanji-inputs"
+          python -m kanjidb build-learner --cache "$RUNNER_TEMP/kanji-inputs" --output release/manabi-kanji.sqlite
+          python -m kanjidb build-learner --cache "$RUNNER_TEMP/kanji-inputs" --output "$RUNNER_TEMP/repeat.sqlite"
+          cmp release/manabi-kanji.sqlite "$RUNNER_TEMP/repeat.sqlite"
+          (cd release && sha256sum manabi-kanji.sqlite > learner-checksum.txt)
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: learner-${{ github.sha }}
+          path: release/
+          if-no-files-found: error
   publish:
     if: inputs.publish && github.ref == 'refs/heads/main'
     needs: qualify
