@@ -209,6 +209,22 @@ sources:
   sha256: 3e798b3387e5667f240732dda5b6f0541b77fa700da90f235d680ffbd709de43
   acquisitionMethod: "Official EDRDG gzip archive, XML creation date and SHA-256 verified"
   retrievedAt: "2026-11-27T18:20:28Z"
+- id: joyo-main-table-2010
+  author: Agency for Cultural Affairs, Government of Japan
+  project: 常用漢字表 本表 (2010)
+  url: https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/pdf/joyokanjihyo_20101130.pdf
+  license: Public-Domain
+  licenseVersion: Japan Copyright Act Article 13
+  licenseEvidenceURL: https://laws.e-gov.go.jp/law/345AC0000000048#Mp-At_13
+  scope: Exact scalar pairs from the main table’s character column and physical PDF page numbers
+  attribution: Agency for Cultural Affairs, Government of Japan, 常用漢字表 (2010)
+  modifications: Matched parenthesized print forms to the written-form inventory without Unicode normalization
+  sourceLanguage: ja
+  upstream: []
+  revision: "2010-11-30"
+  sha256: d9f28aeb4ce8250dbde07de20ac66cca71805ba09d94e4942c752dffa84d8d42
+  acquisitionMethod: Official PDF verified by SHA-256; main table transcribed independently of the appendix
+  retrievedAt: "2026-11-29T17:59:34Z"
 - id: joyo-appendix-2010
   author: "Agency for Cultural Affairs, Government of Japan"
   project: "常用漢字表 付表 (2010)"
@@ -65088,6 +65104,16 @@ references:
   retrievedAt: "2026-11-27T18:20:28Z"
   supports:
   - "Attested Japanese vocabulary spellings and matching readings, with applicable JMdict entry IDs"
+- id: joyo-main-table-2010-printed-forms
+  source: joyo-main-table-2010
+  url: https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/pdf/joyokanjihyo_20101130.pdf
+  externalId: joyokanjihyo_20101130.pdf
+  locator: Physical page 1, 表の見方及び使い方 §6; main-table character column on the physical page recorded for each pair
+  revision: "2010-11-30"
+  snapshotHash: d9f28aeb4ce8250dbde07de20ac66cca71805ba09d94e4942c752dffa84d8d42
+  retrievedAt: "2026-11-29T17:59:34Z"
+  supports:
+  - The parenthesized form is printed for reference as a 康熙字典体; this does not establish component roles
 - id: joyo-appendix-2010-appendix
   source: joyo-appendix-2010
   url: https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/pdf/joyokanjihyo_20101130.pdf

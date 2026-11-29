@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import csv
 import hashlib
 import json
 import os
@@ -90,6 +91,7 @@ CREATE TABLE written_form_pair(
   reference_id TEXT NOT NULL REFERENCES reference(id), source_status TEXT NOT NULL,
   official_status TEXT NOT NULL, new_structure_available INTEGER NOT NULL CHECK(new_structure_available IN (0,1)),
   old_structure_available INTEGER NOT NULL CHECK(old_structure_available IN (0,1)),
+  official_reference_id TEXT REFERENCES reference(id), official_page INTEGER,
   UNIQUE(new_codepoint, old_codepoint)
 ) STRICT;
 CREATE INDEX written_form_new ON written_form_pair(new_form);
@@ -256,7 +258,7 @@ def _json(value: Any) -> str:
 
 
 def input_files(root: Path) -> list[Path]:
-    paths = [root / "sources" / "registry.yaml"]
+    paths = [root / "sources" / "registry.yaml", root / "data" / "joyo-printed-form-pairs.tsv"]
     paths.extend(sorted((root / "content").rglob("*.yaml")))
     paths.extend(sorted((root / "data").rglob("*.yaml")))
     paths.extend(sorted((root / "intake").rglob("*.yaml")))
@@ -338,6 +340,30 @@ def _validate_joyo_appendix(root: Path, registry: dict, sources: dict[str, dict]
         need(fingerprint == JOYO_APPENDIX_FINGERPRINT, path, "$",
              "appendix rows or pinned source metadata differ from the independently reviewed canonical material")
     return doc["items"]
+
+
+def _bind_official_printed_forms(root, pairs, references):
+    """Attach the official main table independently of each pair's intake source."""
+    path = root / "data" / "joyo-printed-form-pairs.tsv"
+    reference_id = "joyo-main-table-2010-printed-forms"
+    if not path.exists() and reference_id not in references:
+        return
+    reference = references.get(reference_id) or {}
+    need(reference.get("source") == "joyo-main-table-2010" and
+         reference.get("snapshotHash") == "d9f28aeb4ce8250dbde07de20ac66cca71805ba09d94e4942c752dffa84d8d42",
+         path, "reference", "requires the exact 2010 main table")
+    need(path.is_file() and not path.is_symlink(), path, "rows", "expected a regular printed-form transcription")
+    data = path.read_bytes()
+    need(hashlib.sha256(data).hexdigest() == "c827664a50901a2a663c4d2d6229acc683686ac09ce816677631ec870a93d5df",
+         path, "rows", "official printed-form transcription has changed")
+    by_form = {(item["newForm"], item["oldForm"]): item for item in pairs}
+    for row in csv.DictReader(data.decode("utf-8").splitlines(), delimiter="\t"):
+        key = (row["new_form"], row["parenthesized_form"])
+        need(key in by_form, path, str(key), "exact official pair missing from the written-form inventory")
+        item = by_form[key]
+        item["officialStatus"] = "joyo-listed-print-form"
+        item["officialReference"] = reference_id
+        item["officialPage"] = int(row["physical_page"])
 
 
 def _imports(root: Path, sources: dict[str, dict]) -> tuple[list[dict], list[dict], list[dict], list[dict], list[dict], list[dict]]:
@@ -440,6 +466,7 @@ def _imports(root: Path, sources: dict[str, dict]) -> tuple[list[dict], list[dic
         need(row.get("sourceStatus") == "candidate" and row.get("officialStatus") == "unverified", p, f, "do not promote source categories to official status")
     if written_forms["items"]:
         need(len(written_forms["items"]) == 452, root / "data" / "written-forms.yaml", "items", "pinned intake must retain all 452 exact pairs")
+    _bind_official_printed_forms(root, written_forms["items"], refs)
     joyo_readings["items"] = _validate_joyo_appendix(root, registry, sources, refs, joyo_readings)
     return (list(char_by_literal.values()), list(component_by_id.values()), list(structures_by_id.values()),
             radicals["items"], written_forms["items"], joyo_readings["items"])
@@ -607,11 +634,11 @@ def build(root: Path, output: Path) -> str:
                     item["japaneseApplicability"],
                 ))
             for item in written_forms:
-                conn.execute("INSERT INTO written_form_pair VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (
+                conn.execute("INSERT INTO written_form_pair VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (
                     item["id"], item["newForm"], item["newCodepoint"], item["oldForm"], item["oldCodepoint"],
                     _json(item["categories"]), _json(item["sourceOccurrences"]), item["source"], item["revision"],
                     item["reference"], item["sourceStatus"], item["officialStatus"], int(item["newStructureAvailable"]),
-                    int(item["oldStructureAvailable"]),
+                    int(item["oldStructureAvailable"]), item.get("officialReference"), item.get("officialPage"),
                 ))
             for item in joyo_readings:
                 source_id = "joyo-appendix-2010"

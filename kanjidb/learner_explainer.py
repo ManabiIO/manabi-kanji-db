@@ -16,6 +16,12 @@ from .learner_geometry import KANJIVG_REVISION, read_geometry, verified_drawings
 
 DONOR_SHA256 = "707c16fb4fbf0ce4301052bdee86bf7effcd349c5006e7fd935e97062296134d"
 BLOCK_GLYPHS = 32
+# The approved editorial correction supersedes this exact selector in the
+# content-addressed donor. Keep other Wiktionary lessons available.
+SUPERSEDED_DONOR_ORIGINS = {
+    (DONOR_SHA256, "胃", "donor-e627ef97818b01104da7ad5a"):
+        "https://en.wiktionary.org/w/index.php?title=%E8%83%83&oldid=92754596#Glyph_origin",
+}
 SCHEMA = """
 CREATE TABLE explainer_block(id INTEGER PRIMARY KEY, decoded_size INTEGER NOT NULL, payload BLOB NOT NULL);
 CREATE TABLE explainer_glyph(scalar INTEGER PRIMARY KEY, block_id INTEGER NOT NULL REFERENCES explainer_block(id),
@@ -45,10 +51,13 @@ def donor_records(archive: ZipFile) -> dict[str, dict]:
     return records
 
 
-def apply_holds(record: dict, holds: list[tuple[str, str, str]]) -> None:
+def apply_holds(record: dict, holds: list[tuple[str, str, str, str]]) -> None:
     """Withhold the held teaching claim without hiding independently attested readings."""
-    for kind, subject_type, subject_id in holds:
+    for kind, subject_type, subject_id, claim_id in holds:
         if subject_type == "character":
+            if (DONOR_SHA256, record.get("character"), claim_id) in SUPERSEDED_DONOR_ORIGINS:
+                # The exact selector removal runs after status-sensitive holds.
+                continue
             record.pop("wholeCharacterLessons", None)
             if (record.get("takeaway") or {}).get("kind") in {"picture", "formation"}:
                 record["takeaway"] = None
@@ -84,6 +93,43 @@ def apply_holds(record: dict, holds: list[tuple[str, str, str]]) -> None:
                 record["takeaway"] = None
 
 
+def remove_superseded_donor_origin(record: dict, donor_sha256: str, claim_ids: set[str]) -> bool:
+    """Remove only the exact pinned donor passage superseded by editorial review."""
+    selector = next((url for (digest, literal, claim_id), url in SUPERSEDED_DONOR_ORIGINS.items()
+                     if digest == donor_sha256 and literal == record.get("character")
+                     and claim_id in claim_ids), None)
+    if selector is None:
+        return False
+
+    lessons = record.get("wholeCharacterLessons", [])
+    removed = [lesson for lesson in lessons if lesson.get("sourceURL") == selector]
+    if not removed:
+        return False
+    kept = [lesson for lesson in lessons if lesson.get("sourceURL") != selector]
+    if kept:
+        record["wholeCharacterLessons"] = kept
+    else:
+        record.pop("wholeCharacterLessons", None)
+
+    old_texts = {text for lesson in removed for text in (lesson.get("compactText"), lesson.get("text")) if text}
+    takeaway = record.get("takeaway") or {}
+    if takeaway.get("kind") in {lesson.get("kind") for lesson in removed} and takeaway.get("text") in old_texts:
+        record["takeaway"] = None
+    if "formationEvidence" in record:
+        record["formationEvidence"] = [item for item in record["formationEvidence"]
+                                        if item.get("sourceURL") != selector]
+    record["sourceURLs"] = [url for url in record.get("sourceURLs", []) if url != selector]
+    return True
+
+
+def apply_editorial_holds(records: dict[str, dict], holds: dict[str, list[tuple[str, str, str, str]]],
+                          donor_sha256: str, reviewed_claim_ids: set[str]) -> None:
+    """Apply status-sensitive role holds and exact donor corrections to learner records."""
+    for literal, record in records.items():
+        apply_holds(record, holds.get(literal, []))
+        remove_superseded_donor_origin(record, donor_sha256, reviewed_claim_ids)
+
+
 def story_matches_drawing(record, bindings):
     """A story reviewed on an earlier KanjiVG edition must still point to the same shapes."""
     groups = {group["id"]: group for group in record["groups"]}
@@ -98,6 +144,42 @@ def story_matches_drawing(record, bindings):
         if selector != f"{group_id}; strokes={','.join(stroke_ids)}":
             return False
     return True
+
+
+def apply_compact_selections(records, research, selections):
+    """A reviewed role is eligible for details; short card clues are selected separately."""
+    for selection in selections:
+        record = records.get(selection["character"])
+        if record is None:
+            continue
+        row = research.execute("""
+            SELECT r.text FROM approved_component_role r
+            JOIN current_approved_claim c ON c.id=r.claim_id AND c.locale=r.locale
+            WHERE r.claim_id=? AND c.revision=? AND r.character_literal=? AND r.occurrence_id=?
+              AND r.visible_form=? AND r.role_kind=? AND r.locale='en'
+        """, (selection["claim"], selection["revision"], selection["character"], selection["group"],
+              selection["form"], selection["kind"])).fetchone()
+        if row is None:
+            continue  # A withdrawn or revised claim needs a new compact selection.
+        part = next((p for p in record["components"] if p["id"] == selection["group"]), None)
+        if part is None or part["shape"] != selection["form"] or not part["strokes"]:
+            raise ValueError(f"compact selection does not match drawing: {selection['claim']}")
+        if part["roles"] != ["Part"]:
+            raise ValueError(f"compact selection would overwrite an existing role: {selection['claim']}")
+        if selection["kind"] == "semantic-function":
+            role, label = "Meaning", selection["label"]
+        elif selection["kind"] == "modern-japanese-sound":
+            role, label = "Sound", selection["reading"]
+            part["readingRelationship"] = {
+                "component": part["shape"], "readings": [label], "usefulReadings": [label],
+                "defaultReading": label, "usefulExamples": [selection["example"]],
+                "source": "Manabi Kanji DB reviewed occurrence: " + selection["claim"],
+                "sourceSHA256": selection["revision"],
+            }
+        else:
+            raise ValueError(f"unsupported compact role: {selection['kind']}")
+        part.update(roles=[role], label=label, explanation=row[0],
+                    roleContent={role: {"label": label, "explanation": row[0]}})
 
 
 def connect_new_shapes(records, new_drawings):
@@ -156,13 +238,14 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
                     conn.execute("INSERT INTO asset VALUES (?,?)", (name, archive.read(name)))
     holds = {}
     decisions = yaml.safe_load((root / "data/coverage/donor-claim-review.yaml").read_text())
+    reviewed_claim_ids = {item["id"] for item in decisions["holds"]}
     for item in decisions["holds"]:
         row = research.execute("SELECT kind,subject_type,subject_id,status FROM claim WHERE id=?",
                                (item["id"],)).fetchone()
         if row is None:
             raise ValueError("unknown donor editorial decision: " + item["id"])
         if row[3] != "approved":
-            holds.setdefault(item["literal"], []).append(tuple(row[:3]))
+            holds.setdefault(item["literal"], []).append((*row[:3], item["id"]))
     stories = {}
     for literal, claim_id, text in research.execute("""
         SELECT c.subject_literal,c.id,c.text FROM current_approved_claim c
@@ -207,11 +290,13 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
         raise ValueError("missing pinned geometry for existing explainer: " + "".join(sorted(original-seen)))
 
     connect_new_shapes(records, (records.keys() - original) | set(repairs))
+    selections = json.loads((root / "data/learner/compact-component-selections.json").read_text())
+    apply_compact_selections(records, research, selections)
     entries = []
     block_id = 0
     applied_stories = 0
+    apply_editorial_holds(records, holds, DONOR_SHA256, reviewed_claim_ids)
     for literal, record in sorted(records.items(), key=lambda item: ord(item[0])):
-        apply_holds(record, holds.get(literal, []))
         if literal in stories:
             text, bindings = stories[literal]
             if story_matches_drawing(record, bindings):

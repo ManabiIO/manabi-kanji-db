@@ -1,12 +1,16 @@
 from __future__ import annotations
 
+import json
 import sqlite3
 import tempfile
 import unittest
 from contextlib import closing
+from copy import deepcopy
+from zipfile import ZipFile
 from pathlib import Path
 
 from kanjidb.database import build
+from kanjidb.learner_explainer import apply_compact_selections, donor_records
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -42,6 +46,28 @@ class KanjiStomachBindingsTests(unittest.TestCase):
         ])
         self.assertIn(("jmdict-e-2026-11-27-spelling-reading",
                        "ent_seq=1606450; keb=労働; reb=ろうどう; applicable sense indices=1,2"), evidence)
+
+    def test_compact_selections_apply_to_the_pinned_drawing_and_honor_withholding(self):
+        donor = next((ROOT / "sources").glob("kanji-explanations-*.zip"))
+        with ZipFile(donor) as archive:
+            records = donor_records(archive)
+        selections = json.loads((ROOT / "data/learner/compact-component-selections.json").read_text())
+        person, movement = records["働"]["components"]
+        self.assertEqual((person["roles"], movement["roles"]), (["Part"], ["Part"]))
+        unchanged = {c: deepcopy(records[c]) for c in ("情", "株", "買", "三")}
+        with closing(sqlite3.connect(self.database)) as db:
+            revised = [dict(item, revision="superseded") for item in selections]
+            apply_compact_selections(records, db, revised)
+            self.assertEqual((person["roles"], movement["roles"]), (["Part"], ["Part"]))
+            apply_compact_selections(records, db, selections)
+        self.assertEqual(person["roleContent"]["Meaning"]["label"], "person")
+        self.assertEqual((movement["id"], movement["shape"], movement["roles"]),
+                         ("kvg:050cd-g2", "動", ["Sound"]))
+        sound = movement["readingRelationship"]
+        self.assertEqual(sound["usefulReadings"], ["ドウ"])
+        self.assertEqual(sound["usefulExamples"], [{"word": "労働", "reading": "ろうどう", "kanjiReading": "どう"}])
+        for character, expected in unchanged.items():
+            self.assertEqual(records[character], expected, character)
 
     def test_jou_detail_remains_projected_on_its_blue_occurrence(self) -> None:
         with closing(sqlite3.connect(self.database)) as db:
