@@ -29,9 +29,23 @@ def main() -> int:
     audit.add_argument("--offset", type=int, default=0, help="zero-based offset into the sorted reference list")
     package_parser = sub.add_parser("package", help="build the database and deterministic release archive")
     package_parser.add_argument("--output", type=Path, default=Path("dist/manabi-kanji-db-release.zip"))
+    fetch = sub.add_parser("fetch-learner-inputs", help="fetch and verify pinned learner inputs")
+    fetch.add_argument("--cache", type=Path, required=True)
+    learner = sub.add_parser("build-learner", help="build the standalone offline kanji dictionary")
+    learner.add_argument("--cache", type=Path, required=True)
+    learner.add_argument("--output", type=Path, default=Path("dist/manabi-kanji.sqlite"))
     args = parser.parse_args()
     root = Path.cwd()
     try:
+        if args.command == "fetch-learner-inputs":
+            from .learner import fetch_inputs
+            fetch_inputs(args.cache)
+            return 0
+        if args.command == "build-learner":
+            from .learner import build_learner
+            digest = build_learner(root, args.output, args.cache)
+            print(f"built {args.output} sha256={digest}")
+            return 0
         if args.command == "draft-history":
             from datetime import date
             import yaml

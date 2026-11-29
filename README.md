@@ -1,16 +1,75 @@
 # ManabiIO Kanji DB
 
-ManabiIO Kanji DB is a community maintained, open data overlay for kanji. It
-keeps Japanese glyph structure, component labels, occurrence roles, readings,
-historical evidence, and mnemonic stories traceable to their sources. The
-canonical authoring format is small YAML files; the release format is a
-deterministic, indexed SQLite snapshot.
+Manabi Kanji DB builds an offline kanji dictionary for Manabi Reader and a
+separate SQLite edition for research and editing. Both use exact Unicode
+scalar identities, including compatibility characters.
 
-The overlay identifies KANJIDIC2 entries by the exact literal Unicode scalar
-and its `U+` codepoint. It does not duplicate general readings, glosses,
-frequency, grades, strokes, or dictionary IDs. Claims identify the specific
-source, revision, selector and rights scope that supports them. Candidate or
-unresolved material remains out of the current approved learner view.
+## Build the Reader dictionary
+
+From a checkout with Python 3.11 or later and the dependencies in
+`requirements.txt`, run:
+
+```sh
+python -m kanjidb fetch-learner-inputs --cache ~/.cache/manabi-kanji
+python -m kanjidb build-learner --cache ~/.cache/manabi-kanji --output dist/manabi-kanji.sqlite
+```
+
+The first command verifies the dated official KANJIDIC2 XML and caches the
+pinned KanjiVG source and the content-addressed Reader explainer. The second
+command runs offline and prints the completed file's SHA-256. The compressed
+KANJIDIC2 source is retained in this repository because the official download
+changes daily. The resulting SQLite is self-contained.
+
+Open the file read-only. Verify the release SHA-256 and check
+`PRAGMA application_id` (`0x4D4B4442`) and `PRAGMA user_version` (1).
+Look up a Unicode scalar in `kanjidic_glyph` and inflate its raw DEFLATE
+payload to `decoded_size` bytes of UTF-8 JSON. It includes the grouped
+multilingual KANJIDIC2 entry and separately named Japanese reading-display
+overrides. `kanjidic_reading` indexes onyomi, kunyomi and name readings for reverse lookup. The original
+four-level JLPT number is preserved.
+
+For drawings and explanations, join `explainer_glyph.block_id` to
+`explainer_block.id`, inflate one block and read the JSON byte range starting
+at `byte_offset` for `byte_length` bytes. Some dictionary entries have no
+verified drawing. The geometry contains each displayed part's exact occurrence
+and strokes. `component_membership` indexes visible forms and separately
+indexes canonical components by their attested role. Approved fictional
+stories with matching source occurrences appear in the optional `memoryAid`
+field. Media previously packaged in Reader keep their individual source,
+attribution and qualification. An asset's presence in the research catalogue
+does not add it to the learner dictionary.
+
+The `asset` table contains the font, exportable notices and provenance.
+`manifest.json` there identifies the content generation and input hashes.
+The SHA-256 of the finished SQLite is the download checksum. To update Reader,
+use `Scripts/install_learner_database.py` in ManabiDictionaries.
+
+### Updating the reading policy
+
+Routine builds use the checked-in `data/learner/reading-display.json`.
+To regenerate it after an intentional source update, use the pinned
+ManabiDictionaries policy and its exact JMdict archive:
+
+```sh
+python scripts/generate_learner_reading_policy.py \
+  --policy-source /path/to/ManabiDictionaries \
+  --reading-cache /path/to/pinned-lexical-cache \
+  --kanjidic sources/kanjidic2-2026-332.xml.gz \
+  --output data/learner/reading-display.json
+```
+
+The manual main qualification workflow builds the learner file twice and compares the complete bytes.
+Its Linux/amd64 Python image is pinned by digest because the SQLite writer and zlib
+can change the download hash across environments. The learner artifact includes its checksum.
+
+## Research and authoring edition
+
+The `build` and `package` commands below create the research overlay. Its
+YAML files record Japanese glyph structures, component labels, occurrence
+roles, readings, historical evidence and mnemonic stories. The overlay joins
+to KANJIDIC2 by exact literal and codepoint. Claims identify the source
+revision, selector and rights scope. The approved learner views exclude
+unresolved candidates.
 
 ## Licenses
 
@@ -84,7 +143,7 @@ The [coverage manifests](data/coverage) identify imported donor rows, public pas
 component naming gaps, example-reading decisions, 181 independently approved donor claims,
 11 held revisions, and source candidates awaiting review.
 
-### Using a snapshot
+### Using a research snapshot
 
 Verify the archive checksums, then open the SQLite file read-only and check
 `PRAGMA user_version` against the supported `databaseSchemaVersion` in the
