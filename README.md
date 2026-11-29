@@ -14,11 +14,12 @@ python -m kanjidb fetch-learner-inputs --cache ~/.cache/manabi-kanji
 python -m kanjidb build-learner --cache ~/.cache/manabi-kanji --output dist/manabi-kanji.sqlite
 ```
 
-The first command verifies the dated official KANJIDIC2 XML and caches the
-pinned KanjiVG source and the content-addressed Reader explainer. The second
-command runs offline and prints the completed file's SHA-256. The compressed
-KANJIDIC2 source is retained in this repository because the official download
-changes daily. The resulting SQLite is self-contained.
+The first command verifies the checked-in KANJIDIC2 XML and content-addressed
+Reader explainer, then caches the pinned KanjiVG source. The second command runs
+offline and prints the completed file's SHA-256. These exact dictionary inputs
+are retained in this repository because the official KANJIDIC2 download changes
+daily and the versioned Reader archive is not reliably downloadable. The
+resulting SQLite is self-contained.
 
 Open the file read-only. Verify the release SHA-256 and check
 `PRAGMA application_id` (`0x4D4B4442`) and `PRAGMA user_version` (1).

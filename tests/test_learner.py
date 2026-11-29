@@ -9,11 +9,18 @@ import zlib
 
 from kanjidb.learner_explainer import SCHEMA, apply_holds, story_matches_drawing, write_block
 from kanjidb.learner_geometry import read_geometry
-from kanjidb import learner_kanjidic
+from kanjidb import learner, learner_kanjidic
 from kanjidb.learner_kanjidic import character_record
 
 
 class StandaloneDictionaryTests(unittest.TestCase):
+    def test_pinned_explainer_donor_is_a_checked_in_source(self):
+        root = Path(__file__).resolve().parents[1]
+        donor = learner.source_path(Path("unused"), "kanji-explanations.zip")
+        self.assertEqual(donor, root / "sources" / "kanji-explanations-"
+                         f"{learner.learner_explainer.DONOR_SHA256}.zip")
+        self.assertEqual(learner.digest(donor), learner.learner_explainer.DONOR_SHA256)
+
     def test_glossless_record_retains_readings_alternate_codes_and_reference_qualifiers(self):
         entry = ET.fromstring('''<character><literal>乁</literal><codepoint>
           <cp_value cp_type="ucs">4e41</cp_value><cp_value cp_type="jis213">2-01-01</cp_value>
