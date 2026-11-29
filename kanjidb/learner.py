@@ -28,6 +28,9 @@ INPUTS = {
 def source_path(cache, name):
     if name == "kanjidic2.xml.gz":
         return Path(__file__).resolve().parents[1] / "sources" / f"kanjidic2-{learner_kanjidic.VERSION}.xml.gz"
+    if name == "kanji-explanations.zip":
+        return (Path(__file__).resolve().parents[1] / "sources"
+                / f"kanji-explanations-{learner_explainer.DONOR_SHA256}.zip")
     return cache / INPUTS[name][0] / name
 
 
