@@ -61,8 +61,23 @@ def reading_frequency(matching: int, candidates: int, aligned: int) -> str | Non
     return "rarely"
 
 
+def sample_frequency(sample, base):
+    forms = sample["forms"]
+    candidates = sample["candidateCount"]
+    aligned = sample["alignedCount"]
+    if (type(candidates) is not int or type(aligned) is not int
+            or base not in forms or not 1 <= len(forms) <= 2
+            or any(type(count) is not int or count <= 0 for count in forms.values())
+            or not 0 < sum(forms.values()) <= aligned <= candidates):
+        raise ValueError("invalid compound-reading sample counts")
+    return reading_frequency(sum(forms.values()), candidates, aligned)
+
+
 def compound_reading_usage(root: Path, dictionary_characters: set[str]) -> dict:
     evidence = json.loads((root / "data/compound-reading-usage.json").read_text())
+    version = evidence["version"]
+    if version not in (1, 2):
+        raise ValueError("unsupported compound-reading evidence version")
     records = {}
     for character, observations in evidence["characters"].items():
         if character not in dictionary_characters:
@@ -71,20 +86,26 @@ def compound_reading_usage(root: Path, dictionary_characters: set[str]) -> dict:
         for sample in observations:
             reading = sample["reading"]
             forms = sample["forms"]
-            candidate_count = sample["candidateCount"]
-            aligned_count = sample["alignedCount"]
-            matching = sum(forms.values())
-            if (reading not in forms or not 1 <= len(forms) <= 2
-                    or any(type(count) is not int or count <= 0 for count in forms.values())
-                    or not 0 < matching <= aligned_count <= candidate_count):
-                raise ValueError(f"invalid compound-reading evidence for {character} {reading}")
-            frequency = reading_frequency(matching, candidate_count, aligned_count)
+            frequency = sample_frequency(sample, reading)
+            if version == 2:
+                novel = sample["novelSample"]
+                if (not frequency or novel["forms"].keys() != forms.keys()
+                        or frequency != sample_frequency(novel, reading)):
+                    raise ValueError(f"inconsistent compound-reading cohorts for {character} {reading}")
+                examples = sample["examples"]
+                if any(example.get("surfaceForm") not in forms for example in examples):
+                    raise ValueError(f"example pronunciation outside the sample for {character} {reading}")
             if frequency is not None:
                 readings.append({
                     "reading": reading,
                     "forms": [reading] + sorted(set(forms) - {reading}),
                     "frequency": frequency,
-                    "examples": sample["examples"],
+                    "examples": [
+                        {"word": example["word"], "reading": example["reading"]}
+                        for example in sample["examples"]
+                    ],
+                    **({"exampleSurfaceForms": [example["surfaceForm"] for example in sample["examples"]]}
+                       if version == 2 else {}),
                     "sources": evidence["sources"],
                 })
         if readings:

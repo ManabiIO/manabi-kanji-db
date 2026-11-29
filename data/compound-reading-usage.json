@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "sample": "All-kanji JMdict spelling/reading pairs with positive Jiten global rank up to 50000. Require unique JmdictFurigana alignment and a current applicable JMdict sense. Counts refer to distinct word forms, not usage tokens.",
+  "version": 2,
+  "sample": "Exact JMdict spelling and reading pairs for all-kanji words with one occurrence of the target glyph. Exclude archaic, obsolete, rare, and search-only forms using the later JMdict audit. Require adequate single-character furigana coverage and the same qualifier in the top 50,000 Jiten global and novel samples. Counts are distinct ranked dictionary forms.",
   "normalizedFactsSHA256": "de196aeef216c8a76445749c693175b111d1055e9d5cdfde7f4e4658029674a4",
   "referenceIDs": [
     "jiten-jue-common-readings",
@@ -21,6 +21,737 @@
     }
   ],
   "characters": {
+    "個": [
+      {
+        "reading": "コ",
+        "candidateCount": 27,
+        "alignedCount": 27,
+        "forms": {
+          "コ": 26
+        },
+        "examples": [
+          {
+            "word": "個人",
+            "reading": "こじん",
+            "surfaceForm": "コ"
+          },
+          {
+            "word": "個人的",
+            "reading": "こじんてき",
+            "surfaceForm": "コ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 28,
+          "alignedCount": 28,
+          "forms": {
+            "コ": 27
+          }
+        }
+      }
+    ],
+    "健": [
+      {
+        "reading": "ケン",
+        "candidateCount": 20,
+        "alignedCount": 19,
+        "forms": {
+          "ケン": 19
+        },
+        "examples": [
+          {
+            "word": "健康",
+            "reading": "けんこう",
+            "surfaceForm": "ケン"
+          },
+          {
+            "word": "健全",
+            "reading": "けんぜん",
+            "surfaceForm": "ケン"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 24,
+          "alignedCount": 23,
+          "forms": {
+            "ケン": 23
+          }
+        }
+      }
+    ],
+    "側": [
+      {
+        "reading": "ソク",
+        "candidateCount": 25,
+        "alignedCount": 25,
+        "forms": {
+          "ソク": 3,
+          "ソッ": 1
+        },
+        "examples": [
+          {
+            "word": "側面",
+            "reading": "そくめん",
+            "surfaceForm": "ソク"
+          },
+          {
+            "word": "側近",
+            "reading": "そっきん",
+            "surfaceForm": "ソッ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 32,
+          "alignedCount": 32,
+          "forms": {
+            "ソク": 5,
+            "ソッ": 2
+          }
+        }
+      }
+    ],
+    "像": [
+      {
+        "reading": "ゾウ",
+        "candidateCount": 22,
+        "alignedCount": 22,
+        "forms": {
+          "ゾウ": 22
+        },
+        "examples": [
+          {
+            "word": "想像",
+            "reading": "そうぞう",
+            "surfaceForm": "ゾウ"
+          },
+          {
+            "word": "映像",
+            "reading": "えいぞう",
+            "surfaceForm": "ゾウ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 25,
+          "alignedCount": 25,
+          "forms": {
+            "ゾウ": 25
+          }
+        }
+      }
+    ],
+    "優": [
+      {
+        "reading": "ユウ",
+        "candidateCount": 28,
+        "alignedCount": 28,
+        "forms": {
+          "ユウ": 27
+        },
+        "examples": [
+          {
+            "word": "優秀",
+            "reading": "ゆうしゅう",
+            "surfaceForm": "ユウ"
+          },
+          {
+            "word": "優先",
+            "reading": "ゆうせん",
+            "surfaceForm": "ユウ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 31,
+          "alignedCount": 31,
+          "forms": {
+            "ユウ": 30
+          }
+        }
+      }
+    ],
+    "判": [
+      {
+        "reading": "ハン",
+        "candidateCount": 26,
+        "alignedCount": 26,
+        "forms": {
+          "ハン": 15
+        },
+        "examples": [
+          {
+            "word": "判断",
+            "reading": "はんだん",
+            "surfaceForm": "ハン"
+          },
+          {
+            "word": "判明",
+            "reading": "はんめい",
+            "surfaceForm": "ハン"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 27,
+          "alignedCount": 27,
+          "forms": {
+            "ハン": 16
+          }
+        }
+      }
+    ],
+    "効": [
+      {
+        "reading": "コウ",
+        "candidateCount": 27,
+        "alignedCount": 27,
+        "forms": {
+          "コウ": 27
+        },
+        "examples": [
+          {
+            "word": "効果",
+            "reading": "こうか",
+            "surfaceForm": "コウ"
+          },
+          {
+            "word": "有効",
+            "reading": "ゆうこう",
+            "surfaceForm": "コウ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 32,
+          "alignedCount": 32,
+          "forms": {
+            "コウ": 32
+          }
+        }
+      }
+    ],
+    "味": [
+      {
+        "reading": "ミ",
+        "candidateCount": 60,
+        "alignedCount": 59,
+        "forms": {
+          "ミ": 53
+        },
+        "examples": [
+          {
+            "word": "意味",
+            "reading": "いみ",
+            "surfaceForm": "ミ"
+          },
+          {
+            "word": "興味",
+            "reading": "きょうみ",
+            "surfaceForm": "ミ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 61,
+          "alignedCount": 60,
+          "forms": {
+            "ミ": 54
+          }
+        }
+      }
+    ],
+    "園": [
+      {
+        "reading": "エン",
+        "candidateCount": 25,
+        "alignedCount": 25,
+        "forms": {
+          "エン": 24
+        },
+        "examples": [
+          {
+            "word": "公園",
+            "reading": "こうえん",
+            "surfaceForm": "エン"
+          },
+          {
+            "word": "学園",
+            "reading": "がくえん",
+            "surfaceForm": "エン"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 27,
+          "alignedCount": 27,
+          "forms": {
+            "エン": 26
+          }
+        }
+      }
+    ],
+    "型": [
+      {
+        "reading": "ケイ",
+        "candidateCount": 24,
+        "alignedCount": 24,
+        "forms": {
+          "ケイ": 7
+        },
+        "examples": [
+          {
+            "word": "体型",
+            "reading": "たいけい",
+            "surfaceForm": "ケイ"
+          },
+          {
+            "word": "典型的",
+            "reading": "てんけいてき",
+            "surfaceForm": "ケイ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 29,
+          "alignedCount": 29,
+          "forms": {
+            "ケイ": 10
+          }
+        }
+      }
+    ],
+    "壁": [
+      {
+        "reading": "ヘキ",
+        "candidateCount": 20,
+        "alignedCount": 20,
+        "forms": {
+          "ヘキ": 10
+        },
+        "examples": [
+          {
+            "word": "外壁",
+            "reading": "がいへき",
+            "surfaceForm": "ヘキ"
+          },
+          {
+            "word": "障壁",
+            "reading": "しょうへき",
+            "surfaceForm": "ヘキ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 21,
+          "alignedCount": 21,
+          "forms": {
+            "ヘキ": 10
+          }
+        }
+      }
+    ],
+    "客": [
+      {
+        "reading": "カク",
+        "candidateCount": 38,
+        "alignedCount": 38,
+        "forms": {
+          "カク": 3
+        },
+        "examples": [
+          {
+            "word": "刺客",
+            "reading": "しかく",
+            "surfaceForm": "カク"
+          },
+          {
+            "word": "旅客機",
+            "reading": "りょかくき",
+            "surfaceForm": "カク"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 44,
+          "alignedCount": 44,
+          "forms": {
+            "カク": 4
+          }
+        }
+      }
+    ],
+    "快": [
+      {
+        "reading": "カイ",
+        "candidateCount": 22,
+        "alignedCount": 22,
+        "forms": {
+          "カイ": 22
+        },
+        "examples": [
+          {
+            "word": "不快",
+            "reading": "ふかい",
+            "surfaceForm": "カイ"
+          },
+          {
+            "word": "愉快",
+            "reading": "ゆかい",
+            "surfaceForm": "カイ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 26,
+          "alignedCount": 26,
+          "forms": {
+            "カイ": 26
+          }
+        }
+      }
+    ],
+    "想": [
+      {
+        "reading": "ソウ",
+        "candidateCount": 39,
+        "alignedCount": 38,
+        "forms": {
+          "ソウ": 37
+        },
+        "examples": [
+          {
+            "word": "想像",
+            "reading": "そうぞう",
+            "surfaceForm": "ソウ"
+          },
+          {
+            "word": "予想",
+            "reading": "よそう",
+            "surfaceForm": "ソウ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 45,
+          "alignedCount": 44,
+          "forms": {
+            "ソウ": 43
+          }
+        }
+      }
+    ],
+    "感": [
+      {
+        "reading": "カン",
+        "candidateCount": 146,
+        "alignedCount": 146,
+        "forms": {
+          "カン": 146
+        },
+        "examples": [
+          {
+            "word": "感謝",
+            "reading": "かんしゃ",
+            "surfaceForm": "カン"
+          },
+          {
+            "word": "感情",
+            "reading": "かんじょう",
+            "surfaceForm": "カン"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 148,
+          "alignedCount": 148,
+          "forms": {
+            "カン": 148
+          }
+        }
+      }
+    ],
+    "抗": [
+      {
+        "reading": "コウ",
+        "candidateCount": 21,
+        "alignedCount": 21,
+        "forms": {
+          "コウ": 21
+        },
+        "examples": [
+          {
+            "word": "抵抗",
+            "reading": "ていこう",
+            "surfaceForm": "コウ"
+          },
+          {
+            "word": "対抗",
+            "reading": "たいこう",
+            "surfaceForm": "コウ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 23,
+          "alignedCount": 23,
+          "forms": {
+            "コウ": 23
+          }
+        }
+      }
+    ],
+    "持": [
+      {
+        "reading": "ジ",
+        "candidateCount": 24,
+        "alignedCount": 24,
+        "forms": {
+          "ジ": 21
+        },
+        "examples": [
+          {
+            "word": "維持",
+            "reading": "いじ",
+            "surfaceForm": "ジ"
+          },
+          {
+            "word": "支持",
+            "reading": "しじ",
+            "surfaceForm": "ジ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 23,
+          "alignedCount": 23,
+          "forms": {
+            "ジ": 21
+          }
+        }
+      }
+    ],
+    "指": [
+      {
+        "reading": "シ",
+        "candidateCount": 39,
+        "alignedCount": 39,
+        "forms": {
+          "シ": 28
+        },
+        "examples": [
+          {
+            "word": "指示",
+            "reading": "しじ",
+            "surfaceForm": "シ"
+          },
+          {
+            "word": "指摘",
+            "reading": "してき",
+            "surfaceForm": "シ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 47,
+          "alignedCount": 47,
+          "forms": {
+            "シ": 36
+          }
+        }
+      }
+    ],
+    "時": [
+      {
+        "reading": "ジ",
+        "candidateCount": 134,
+        "alignedCount": 125,
+        "forms": {
+          "ジ": 116
+        },
+        "examples": [
+          {
+            "word": "時間",
+            "reading": "じかん",
+            "surfaceForm": "ジ"
+          },
+          {
+            "word": "時代",
+            "reading": "じだい",
+            "surfaceForm": "ジ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 146,
+          "alignedCount": 136,
+          "forms": {
+            "ジ": 126
+          }
+        }
+      }
+    ],
+    "校": [
+      {
+        "reading": "コウ",
+        "candidateCount": 53,
+        "alignedCount": 53,
+        "forms": {
+          "コウ": 53
+        },
+        "examples": [
+          {
+            "word": "学校",
+            "reading": "がっこう",
+            "surfaceForm": "コウ"
+          },
+          {
+            "word": "高校",
+            "reading": "こうこう",
+            "surfaceForm": "コウ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 53,
+          "alignedCount": 53,
+          "forms": {
+            "コウ": 53
+          }
+        }
+      }
+    ],
+    "根": [
+      {
+        "reading": "コン",
+        "candidateCount": 28,
+        "alignedCount": 28,
+        "forms": {
+          "コン": 16
+        },
+        "examples": [
+          {
+            "word": "根拠",
+            "reading": "こんきょ",
+            "surfaceForm": "コン"
+          },
+          {
+            "word": "根性",
+            "reading": "こんじょう",
+            "surfaceForm": "コン"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 29,
+          "alignedCount": 29,
+          "forms": {
+            "コン": 15
+          }
+        }
+      }
+    ],
+    "格": [
+      {
+        "reading": "カク",
+        "candidateCount": 53,
+        "alignedCount": 53,
+        "forms": {
+          "カク": 48,
+          "カッ": 3
+        },
+        "examples": [
+          {
+            "word": "性格",
+            "reading": "せいかく",
+            "surfaceForm": "カク"
+          },
+          {
+            "word": "格好",
+            "reading": "かっこう",
+            "surfaceForm": "カッ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 59,
+          "alignedCount": 59,
+          "forms": {
+            "カク": 52,
+            "カッ": 3
+          }
+        }
+      }
+    ],
+    "案": [
+      {
+        "reading": "アン",
+        "candidateCount": 29,
+        "alignedCount": 28,
+        "forms": {
+          "アン": 28
+        },
+        "examples": [
+          {
+            "word": "案内",
+            "reading": "あんない",
+            "surfaceForm": "アン"
+          },
+          {
+            "word": "提案",
+            "reading": "ていあん",
+            "surfaceForm": "アン"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 35,
+          "alignedCount": 34,
+          "forms": {
+            "アン": 34
+          }
+        }
+      }
+    ],
+    "極": [
+      {
+        "reading": "キョク",
+        "candidateCount": 40,
+        "alignedCount": 40,
+        "forms": {
+          "キョク": 21,
+          "キョッ": 1
+        },
+        "examples": [
+          {
+            "word": "積極的",
+            "reading": "せっきょくてき",
+            "surfaceForm": "キョク"
+          },
+          {
+            "word": "極刑",
+            "reading": "きょっけい",
+            "surfaceForm": "キョッ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 42,
+          "alignedCount": 42,
+          "forms": {
+            "キョク": 21,
+            "キョッ": 2
+          }
+        }
+      }
+    ],
+    "機": [
+      {
+        "reading": "キ",
+        "candidateCount": 92,
+        "alignedCount": 92,
+        "forms": {
+          "キ": 92
+        },
+        "examples": [
+          {
+            "word": "機会",
+            "reading": "きかい",
+            "surfaceForm": "キ"
+          },
+          {
+            "word": "機能",
+            "reading": "きのう",
+            "surfaceForm": "キ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 107,
+          "alignedCount": 107,
+          "forms": {
+            "キ": 107
+          }
+        }
+      }
+    ],
     "決": [
       {
         "reading": "ケツ",
@@ -33,14 +764,792 @@
         "examples": [
           {
             "word": "解決",
-            "reading": "かいけつ"
+            "reading": "かいけつ",
+            "surfaceForm": "ケツ"
           },
           {
             "word": "決定",
-            "reading": "けってい"
+            "reading": "けってい",
+            "surfaceForm": "ケッ"
           }
-        ]
+        ],
+        "novelSample": {
+          "candidateCount": 45,
+          "alignedCount": 45,
+          "forms": {
+            "ケツ": 24,
+            "ケッ": 21
+          }
+        }
+      }
+    ],
+    "消": [
+      {
+        "reading": "ショウ",
+        "candidateCount": 37,
+        "alignedCount": 37,
+        "forms": {
+          "ショウ": 36
+        },
+        "examples": [
+          {
+            "word": "消滅",
+            "reading": "しょうめつ",
+            "surfaceForm": "ショウ"
+          },
+          {
+            "word": "解消",
+            "reading": "かいしょう",
+            "surfaceForm": "ショウ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 35,
+          "alignedCount": 35,
+          "forms": {
+            "ショウ": 34
+          }
+        }
+      }
+    ],
+    "爆": [
+      {
+        "reading": "バク",
+        "candidateCount": 36,
+        "alignedCount": 36,
+        "forms": {
+          "バク": 36
+        },
+        "examples": [
+          {
+            "word": "爆発",
+            "reading": "ばくはつ",
+            "surfaceForm": "バク"
+          },
+          {
+            "word": "爆弾",
+            "reading": "ばくだん",
+            "surfaceForm": "バク"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 37,
+          "alignedCount": 37,
+          "forms": {
+            "バク": 37
+          }
+        }
+      }
+    ],
+    "物": [
+      {
+        "reading": "ブツ",
+        "candidateCount": 180,
+        "alignedCount": 178,
+        "forms": {
+          "ブツ": 98,
+          "ブッ": 13
+        },
+        "examples": [
+          {
+            "word": "人物",
+            "reading": "じんぶつ",
+            "surfaceForm": "ブツ"
+          },
+          {
+            "word": "物騒",
+            "reading": "ぶっそう",
+            "surfaceForm": "ブッ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 195,
+          "alignedCount": 194,
+          "forms": {
+            "ブツ": 108,
+            "ブッ": 12
+          }
+        }
+      }
+    ],
+    "界": [
+      {
+        "reading": "カイ",
+        "candidateCount": 51,
+        "alignedCount": 51,
+        "forms": {
+          "カイ": 51
+        },
+        "examples": [
+          {
+            "word": "世界",
+            "reading": "せかい",
+            "surfaceForm": "カイ"
+          },
+          {
+            "word": "限界",
+            "reading": "げんかい",
+            "surfaceForm": "カイ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 53,
+          "alignedCount": 53,
+          "forms": {
+            "カイ": 53
+          }
+        }
+      }
+    ],
+    "百": [
+      {
+        "reading": "ビャク",
+        "candidateCount": 31,
+        "alignedCount": 29,
+        "forms": {
+          "ビャク": 2
+        },
+        "examples": [
+          {
+            "word": "何百",
+            "reading": "なんびゃく",
+            "surfaceForm": "ビャク"
+          },
+          {
+            "word": "三百",
+            "reading": "さんびゃく",
+            "surfaceForm": "ビャク"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 36,
+          "alignedCount": 32,
+          "forms": {
+            "ビャク": 2
+          }
+        }
+      }
+    ],
+    "神": [
+      {
+        "reading": "シン",
+        "candidateCount": 80,
+        "alignedCount": 75,
+        "forms": {
+          "シン": 56
+        },
+        "examples": [
+          {
+            "word": "精神",
+            "reading": "せいしん",
+            "surfaceForm": "シン"
+          },
+          {
+            "word": "精神的",
+            "reading": "せいしんてき",
+            "surfaceForm": "シン"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 93,
+          "alignedCount": 88,
+          "forms": {
+            "シン": 67
+          }
+        }
+      }
+    ],
+    "究": [
+      {
+        "reading": "キュウ",
+        "candidateCount": 25,
+        "alignedCount": 25,
+        "forms": {
+          "キュウ": 25
+        },
+        "examples": [
+          {
+            "word": "研究",
+            "reading": "けんきゅう",
+            "surfaceForm": "キュウ"
+          },
+          {
+            "word": "究極",
+            "reading": "きゅうきょく",
+            "surfaceForm": "キュウ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 23,
+          "alignedCount": 23,
+          "forms": {
+            "キュウ": 23
+          }
+        }
+      }
+    ],
+    "端": [
+      {
+        "reading": "タン",
+        "candidateCount": 38,
+        "alignedCount": 38,
+        "forms": {
+          "タン": 25
+        },
+        "examples": [
+          {
+            "word": "途端",
+            "reading": "とたん",
+            "surfaceForm": "タン"
+          },
+          {
+            "word": "先端",
+            "reading": "せんたん",
+            "surfaceForm": "タン"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 46,
+          "alignedCount": 46,
+          "forms": {
+            "タン": 32
+          }
+        }
+      }
+    ],
+    "職": [
+      {
+        "reading": "ショク",
+        "candidateCount": 44,
+        "alignedCount": 44,
+        "forms": {
+          "ショク": 43,
+          "ショッ": 1
+        },
+        "examples": [
+          {
+            "word": "職業",
+            "reading": "しょくぎょう",
+            "surfaceForm": "ショク"
+          },
+          {
+            "word": "職権乱用",
+            "reading": "しょっけんらんよう",
+            "surfaceForm": "ショッ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 48,
+          "alignedCount": 48,
+          "forms": {
+            "ショク": 47,
+            "ショッ": 1
+          }
+        }
+      }
+    ],
+    "花": [
+      {
+        "reading": "カ",
+        "candidateCount": 33,
+        "alignedCount": 31,
+        "forms": {
+          "カ": 8
+        },
+        "examples": [
+          {
+            "word": "花壇",
+            "reading": "かだん",
+            "surfaceForm": "カ"
+          },
+          {
+            "word": "花瓶",
+            "reading": "かびん",
+            "surfaceForm": "カ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 36,
+          "alignedCount": 34,
+          "forms": {
+            "カ": 8
+          }
+        }
+      }
+    ],
+    "落": [
+      {
+        "reading": "ラク",
+        "candidateCount": 33,
+        "alignedCount": 32,
+        "forms": {
+          "ラク": 30,
+          "ラッ": 2
+        },
+        "examples": [
+          {
+            "word": "落胆",
+            "reading": "らくたん",
+            "surfaceForm": "ラク"
+          },
+          {
+            "word": "落下",
+            "reading": "らっか",
+            "surfaceForm": "ラッ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 40,
+          "alignedCount": 38,
+          "forms": {
+            "ラク": 34,
+            "ラッ": 3
+          }
+        }
+      }
+    ],
+    "薄": [
+      {
+        "reading": "ハク",
+        "candidateCount": 22,
+        "alignedCount": 22,
+        "forms": {
+          "ハク": 7
+        },
+        "examples": [
+          {
+            "word": "薄情",
+            "reading": "はくじょう",
+            "surfaceForm": "ハク"
+          },
+          {
+            "word": "軽薄",
+            "reading": "けいはく",
+            "surfaceForm": "ハク"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 36,
+          "alignedCount": 36,
+          "forms": {
+            "ハク": 10
+          }
+        }
+      }
+    ],
+    "補": [
+      {
+        "reading": "ホ",
+        "candidateCount": 28,
+        "alignedCount": 28,
+        "forms": {
+          "ホ": 28
+        },
+        "examples": [
+          {
+            "word": "候補",
+            "reading": "こうほ",
+            "surfaceForm": "ホ"
+          },
+          {
+            "word": "補充",
+            "reading": "ほじゅう",
+            "surfaceForm": "ホ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 32,
+          "alignedCount": 32,
+          "forms": {
+            "ホ": 32
+          }
+        }
+      }
+    ],
+    "視": [
+      {
+        "reading": "シ",
+        "candidateCount": 52,
+        "alignedCount": 52,
+        "forms": {
+          "シ": 52
+        },
+        "examples": [
+          {
+            "word": "無視",
+            "reading": "むし",
+            "surfaceForm": "シ"
+          },
+          {
+            "word": "視線",
+            "reading": "しせん",
+            "surfaceForm": "シ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 53,
+          "alignedCount": 53,
+          "forms": {
+            "シ": 53
+          }
+        }
+      }
+    ],
+    "記": [
+      {
+        "reading": "キ",
+        "candidateCount": 44,
+        "alignedCount": 44,
+        "forms": {
+          "キ": 44
+        },
+        "examples": [
+          {
+            "word": "記憶",
+            "reading": "きおく",
+            "surfaceForm": "キ"
+          },
+          {
+            "word": "記録",
+            "reading": "きろく",
+            "surfaceForm": "キ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 41,
+          "alignedCount": 41,
+          "forms": {
+            "キ": 41
+          }
+        }
+      }
+    ],
+    "評": [
+      {
+        "reading": "ヒョウ",
+        "candidateCount": 21,
+        "alignedCount": 21,
+        "forms": {
+          "ヒョウ": 20
+        },
+        "examples": [
+          {
+            "word": "評価",
+            "reading": "ひょうか",
+            "surfaceForm": "ヒョウ"
+          },
+          {
+            "word": "評判",
+            "reading": "ひょうばん",
+            "surfaceForm": "ヒョウ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 23,
+          "alignedCount": 23,
+          "forms": {
+            "ヒョウ": 21
+          }
+        }
+      }
+    ],
+    "認": [
+      {
+        "reading": "ニン",
+        "candidateCount": 23,
+        "alignedCount": 23,
+        "forms": {
+          "ニン": 23
+        },
+        "examples": [
+          {
+            "word": "確認",
+            "reading": "かくにん",
+            "surfaceForm": "ニン"
+          },
+          {
+            "word": "認識",
+            "reading": "にんしき",
+            "surfaceForm": "ニン"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 24,
+          "alignedCount": 24,
+          "forms": {
+            "ニン": 24
+          }
+        }
+      }
+    ],
+    "語": [
+      {
+        "reading": "ゴ",
+        "candidateCount": 42,
+        "alignedCount": 42,
+        "forms": {
+          "ゴ": 38
+        },
+        "examples": [
+          {
+            "word": "英語",
+            "reading": "えいご",
+            "surfaceForm": "ゴ"
+          },
+          {
+            "word": "単語",
+            "reading": "たんご",
+            "surfaceForm": "ゴ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 47,
+          "alignedCount": 47,
+          "forms": {
+            "ゴ": 43
+          }
+        }
+      }
+    ],
+    "論": [
+      {
+        "reading": "ロン",
+        "candidateCount": 38,
+        "alignedCount": 37,
+        "forms": {
+          "ロン": 37
+        },
+        "examples": [
+          {
+            "word": "結論",
+            "reading": "けつろん",
+            "surfaceForm": "ロン"
+          },
+          {
+            "word": "反論",
+            "reading": "はんろん",
+            "surfaceForm": "ロン"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 43,
+          "alignedCount": 42,
+          "forms": {
+            "ロン": 42
+          }
+        }
+      }
+    ],
+    "識": [
+      {
+        "reading": "シキ",
+        "candidateCount": 34,
+        "alignedCount": 34,
+        "forms": {
+          "シキ": 34
+        },
+        "examples": [
+          {
+            "word": "意識",
+            "reading": "いしき",
+            "surfaceForm": "シキ"
+          },
+          {
+            "word": "知識",
+            "reading": "ちしき",
+            "surfaceForm": "シキ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 39,
+          "alignedCount": 39,
+          "forms": {
+            "シキ": 39
+          }
+        }
+      }
+    ],
+    "警": [
+      {
+        "reading": "ケイ",
+        "candidateCount": 34,
+        "alignedCount": 34,
+        "forms": {
+          "ケイ": 34
+        },
+        "examples": [
+          {
+            "word": "警察",
+            "reading": "けいさつ",
+            "surfaceForm": "ケイ"
+          },
+          {
+            "word": "警戒",
+            "reading": "けいかい",
+            "surfaceForm": "ケイ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 33,
+          "alignedCount": 33,
+          "forms": {
+            "ケイ": 33
+          }
+        }
+      }
+    ],
+    "議": [
+      {
+        "reading": "ギ",
+        "candidateCount": 27,
+        "alignedCount": 27,
+        "forms": {
+          "ギ": 27
+        },
+        "examples": [
+          {
+            "word": "不思議",
+            "reading": "ふしぎ",
+            "surfaceForm": "ギ"
+          },
+          {
+            "word": "会議",
+            "reading": "かいぎ",
+            "surfaceForm": "ギ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 30,
+          "alignedCount": 30,
+          "forms": {
+            "ギ": 30
+          }
+        }
+      }
+    ],
+    "資": [
+      {
+        "reading": "シ",
+        "candidateCount": 26,
+        "alignedCount": 26,
+        "forms": {
+          "シ": 26
+        },
+        "examples": [
+          {
+            "word": "資格",
+            "reading": "しかく",
+            "surfaceForm": "シ"
+          },
+          {
+            "word": "資料",
+            "reading": "しりょう",
+            "surfaceForm": "シ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 25,
+          "alignedCount": 25,
+          "forms": {
+            "シ": 25
+          }
+        }
+      }
+    ],
+    "賞": [
+      {
+        "reading": "ショウ",
+        "candidateCount": 23,
+        "alignedCount": 23,
+        "forms": {
+          "ショウ": 23
+        },
+        "examples": [
+          {
+            "word": "鑑賞",
+            "reading": "かんしょう",
+            "surfaceForm": "ショウ"
+          },
+          {
+            "word": "賞賛",
+            "reading": "しょうさん",
+            "surfaceForm": "ショウ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 22,
+          "alignedCount": 22,
+          "forms": {
+            "ショウ": 22
+          }
+        }
+      }
+    ],
+    "養": [
+      {
+        "reading": "ヨウ",
+        "candidateCount": 30,
+        "alignedCount": 30,
+        "forms": {
+          "ヨウ": 30
+        },
+        "examples": [
+          {
+            "word": "栄養",
+            "reading": "えいよう",
+            "surfaceForm": "ヨウ"
+          },
+          {
+            "word": "養子",
+            "reading": "ようし",
+            "surfaceForm": "ヨウ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 28,
+          "alignedCount": 28,
+          "forms": {
+            "ヨウ": 28
+          }
+        }
+      }
+    ],
+    "魔": [
+      {
+        "reading": "マ",
+        "candidateCount": 48,
+        "alignedCount": 48,
+        "forms": {
+          "マ": 48
+        },
+        "examples": [
+          {
+            "word": "邪魔",
+            "reading": "じゃま",
+            "surfaceForm": "マ"
+          },
+          {
+            "word": "魔法",
+            "reading": "まほう",
+            "surfaceForm": "マ"
+          }
+        ],
+        "novelSample": {
+          "candidateCount": 50,
+          "alignedCount": 50,
+          "forms": {
+            "マ": 50
+          }
+        }
       }
     ]
+  },
+  "inputs": {
+    "jmdictAuditXML": {
+      "url": "https://www.edrdg.org/pub/Nihongo/JMdict_e.gz",
+      "archiveSHA256": "e16010e7871d5edf4dcd2ee5c9eaa769bd2489395a2ae81a4366645de0b2ec26",
+      "xmlSHA256": "3214e9b77728d3d0e67a8bf5609d25b3bc8922e0103f1c5538fb74b078e81f41"
+    },
+    "learnerInputSHA256": "fcce5609293412b7e8abbb70e75200eff8f051a5b1b2e7f12b0f6abe7d3b1eb9"
   }
 }
