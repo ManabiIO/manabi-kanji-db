@@ -136,7 +136,7 @@ def validate_registry(doc: Any, path: Path) -> tuple[dict[str, dict], dict[str, 
         need(sid not in source_by_id, path, f"{field}.id", "duplicate source id")
         for key in ("author", "project", "license", "licenseVersion", "scope", "attribution", "modifications", "revision", "acquisitionMethod", "retrievedAt"):
             nonempty(source.get(key), path, f"{field}.{key}")
-        need(source.get("license") in {"CC-BY-SA", "CC-BY", "CC0", "Public-Domain", "MIT", "LicenseRef-ACC-Public-Domain-with-Fallback", "LicenseRef-GlyphWiki"}, path, f"{field}.license", "unknown license ID; define a scoped LicenseRef before importing")
+        need(source.get("license") in {"CC-BY-SA", "CC-BY", "CC0", "Public-Domain", "MIT", "LicenseRef-ACC-Public-Domain-with-Fallback", "LicenseRef-GlyphWiki", "LicenseRef-Citation-Only"}, path, f"{field}.license", "unknown license ID; define a scoped LicenseRef before importing")
         validate_url(source.get("url"), path, f"{field}.url")
         validate_url(source.get("licenseEvidenceURL"), path, f"{field}.licenseEvidenceURL")
         validate_locale(source.get("sourceLanguage"), path, f"{field}.sourceLanguage")

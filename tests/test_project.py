@@ -13,7 +13,7 @@ from pathlib import Path
 import yaml
 
 from kanjidb.database import _assets, _imported_candidates, build, input_files
-from kanjidb.validation import ValidationError, load_project, validate, validate_claim
+from kanjidb.validation import ValidationError, load_project, validate, validate_claim, validate_registry
 from kanjidb.yamlio import loads
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -40,6 +40,22 @@ class StrictYamlTests(unittest.TestCase):
 
 
 class ProjectValidationTests(unittest.TestCase):
+    def test_citation_only_license_ref_is_accepted_for_scoped_references(self) -> None:
+        source = {
+            "id": "citation-only-source", "author": "Test owner", "project": "Test source",
+            "url": "https://example.test/", "license": "LicenseRef-Citation-Only",
+            "licenseVersion": "citation-only", "licenseEvidenceURL": "https://example.test/character",
+            "scope": "Factual citation only; no source expression or assets redistributed",
+            "attribution": "Test owner", "modifications": "No source content copied",
+            "sourceLanguage": "en", "upstream": [], "revision": "rev-1", "sha256": None,
+            "acquisitionMethod": "test fixture", "retrievedAt": "2026-11-29T00:00:00Z",
+        }
+        sources, references = validate_registry(
+            {"version": 1, "sources": [source], "references": []}, Path("<test>")
+        )
+        self.assertIn("citation-only-source", sources)
+        self.assertEqual(references, {})
+
     def test_project_validates_with_reviewed_story_content(self) -> None:
         claims, sources, references = validate(ROOT)
         self.assertGreaterEqual(claims, 709)
