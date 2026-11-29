@@ -21,8 +21,9 @@ CREATE TABLE explainer_block(id INTEGER PRIMARY KEY, decoded_size INTEGER NOT NU
 CREATE TABLE explainer_glyph(scalar INTEGER PRIMARY KEY, block_id INTEGER NOT NULL REFERENCES explainer_block(id),
                              byte_offset INTEGER NOT NULL, byte_length INTEGER NOT NULL);
 CREATE TABLE asset(name TEXT PRIMARY KEY, data BLOB NOT NULL) WITHOUT ROWID;
+-- SQLite 3.40.1 reports false NULLs for secondary indexes on this WITHOUT ROWID table.
 CREATE TABLE component_membership(scalar INTEGER NOT NULL, group_id TEXT NOT NULL, form TEXT NOT NULL, canonical TEXT NOT NULL,
-                                  role TEXT NOT NULL, PRIMARY KEY(scalar, group_id, role)) WITHOUT ROWID;
+                                  role TEXT NOT NULL, PRIMARY KEY(scalar, group_id, role));
 CREATE INDEX component_by_form ON component_membership(form, scalar);
 CREATE INDEX component_by_role ON component_membership(canonical, role, scalar);
 """

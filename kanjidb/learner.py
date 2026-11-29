@@ -142,8 +142,16 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
             generation = digest(staged)
             manifest = compact_json({"generation": generation, "formatVersion": SCHEMA_VERSION, **info}).encode()
             conn.execute("INSERT INTO asset VALUES ('manifest.json',?)", (manifest,))
-            if conn.execute("PRAGMA integrity_check").fetchall() != [("ok",)] or conn.execute("PRAGMA foreign_key_check").fetchone():
-                raise ValueError("learner database failed integrity checks")
+            integrity_rows = conn.execute("PRAGMA integrity_check").fetchmany(10)
+            foreign_key_row = conn.execute("PRAGMA foreign_key_check").fetchone()
+            if integrity_rows != [("ok",)] or foreign_key_row:
+                page_size = conn.execute("PRAGMA page_size").fetchone()[0]
+                page_count = conn.execute("PRAGMA page_count").fetchone()[0]
+                raise ValueError(
+                    "learner database failed integrity checks: "
+                    f"sqlite={sqlite3.sqlite_version}, page_size={page_size}, page_count={page_count}, "
+                    f"integrity_check={integrity_rows!r}, foreign_key_check={foreign_key_row!r}"
+                )
             conn.commit()
         os.replace(staged, output)
     return digest(output)
