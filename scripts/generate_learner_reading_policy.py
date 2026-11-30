@@ -12,6 +12,49 @@ from kanjidb.learner_kanjidic import SHA256
 
 PIN = "796e891ec485bae8749fb6a6b660a0d632cc24d3"
 
+# These lexicons attest exact word-reading pairs for the characters, but do
+# not supply the independent current JMdict pairs and Jiten ranks required for
+# lower-frequency styling.  Do not hide a reading just because all pairs in
+# the pinned JMdict slice carry an old-use tag; keep these in the ordinary
+# reading list until stronger historical evidence exists.  The dictionary
+# entries are cited as evidence only; no proprietary wording is copied.
+REVIEWED_VISIBLE_READINGS = (
+    {
+        "character": "蔚", "kind": "onyomi", "reading": "ウツ",
+        "evidence": "Kanjipedia attests 蔚然(ウツゼン) and 蔚蔚(ウツウツ).",
+        "sources": ("https://www.kanjipedia.jp/kanji/0000341800",),
+    },
+    {
+        "character": "遑", "kind": "onyomi", "reading": "コウ",
+        "evidence": "Kanjipedia attests 遑遑(コウコウ).",
+        "sources": ("https://www.kanjipedia.jp/kanji/0002293900",),
+    },
+    {
+        "character": "謎", "kind": "onyomi", "reading": "メイ",
+        "evidence": "Kotobank attests 謎語(メイゴ); cited Japanese examples date to 1836 and 1902.",
+        "sources": (
+            "https://www.kanjipedia.jp/kanji/0005393600",
+            "https://kotobank.jp/word/%E8%AC%8E%E8%AA%9E-642955",
+        ),
+    },
+)
+
+
+def apply_reviewed_visible_readings(record):
+    """Do not style these readings without qualifying independent rank evidence."""
+    for reviewed in REVIEWED_VISIBLE_READINGS:
+        if record["literal"] != reviewed["character"]:
+            continue
+        kind, reading = reviewed["kind"], reviewed["reading"]
+        if reading not in record[kind]:
+            raise ValueError(f"reviewed current reading missing from KANJIDIC2: {record['literal']} {reading}")
+        style_key = kind + "DisplayStyles"
+        styles = record.get(style_key, {})
+        if styles.get(reading) == "historical":
+            styles.pop(reading)
+            if not styles:
+                record.pop(style_key, None)
+
 
 def main():
     parser = argparse.ArgumentParser()
@@ -47,6 +90,7 @@ def main():
             record[key] = [n.text for n in entry.findall(f"reading_meaning/rmgroup/reading[@r_type='{kind}']")]
         counts = len(record["onyomi"]), len(record["kunyomi"])
         apply_reading_display(record, display)
+        apply_reviewed_visible_readings(record)
         extra = {k: v for k, v in record.items() if k.endswith("DisplayStyles")}
         for key, name, count in zip(("onyomi", "kunyomi"), ("additionalOnyomi", "additionalKunyomi"), counts):
             if record[key][count:]:
