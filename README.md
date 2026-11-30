@@ -21,6 +21,14 @@ are retained in this repository because the official KANJIDIC2 download changes
 daily and the versioned Reader archive is not reliably downloadable. The
 resulting SQLite is self-contained.
 
+`radicalForms` indexes all 214 classical families using Unicode's pinned
+CJKRadicals crosswalk. Each family includes its canonical Japanese glyph and
+any separately sourced display variants. Up to three example characters are
+selected by their exact KANJIDIC2 classical-radical assignment, preferring
+ranked or graded records; these are family lookups, not claims that the radical
+is a semantic component in every example. Written-form pairs such as 竜/龍
+remain in their own classical families.
+
 Open the file read-only. Verify the release SHA-256 and check
 `PRAGMA application_id` (`0x4D4B4442`) and `PRAGMA user_version` (1).
 Look up a Unicode scalar in `kanjidic_glyph` and inflate its raw DEFLATE

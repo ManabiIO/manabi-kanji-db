@@ -159,6 +159,22 @@ sources:
   revision: Commons description revision 318110029
   acquisitionMethod: Per-file page and binary hash retained
   retrievedAt: '2026-11-27T07:57:00Z'
+- id: commons-sinica-chuan-oracle
+  author: Micheletb; inscription source Sinica 43.E993
+  project: 川 oracle-bone graph transcription
+  url: https://commons.wikimedia.org/wiki/File:川-oracle.svg
+  license: Public-Domain
+  licenseVersion: '1.0'
+  licenseEvidenceURL: https://commons.wikimedia.org/w/index.php?title=File%3A%E5%B7%9D-oracle.svg&oldid=1180605888
+  scope: Single 川 oracle-bone image traced by Micheletb from Sinica inscription 43.E993 (前4.13.3 合10161 賓組)
+  attribution: Micheletb via Wikimedia Commons; graph source Sinica Database 43.E993
+  modifications: Original SVG bytes retained; path data is embedded unchanged in the offline learner record
+  sourceLanguage: zh
+  upstream: []
+  revision: Commons description revision 1180605888; file upload 2019-05-08T05:32:51Z
+  acquisitionMethod: Exact Commons upload pinned by timestamp and SHA-256; inscription identity checked against Commons credit and Sinica record
+  retrievedAt: '2026-11-30T00:00:00Z'
+  sha256: ab53b9ee5d21822499b9f516f7c70f5825b2271304b5b5a6069c9b8976f5cd66
 - id: kanji-alive-radical-media
   author: Kanji Alive contributors
   project: Kanji Alive educational radical drawings
@@ -423,6 +439,358 @@ sources:
   sha256: e16010e7871d5edf4dcd2ee5c9eaa769bd2489395a2ae81a4366645de0b2ec26
   acquisitionMethod: Downloaded the official JMdict_e.gz endpoint and verified exact response SHA-256.
   retrievedAt: '2026-11-29T21:44:58Z'
+- id: unicode-cjk-radicals-17.0.0
+  author: Unicode, Inc.
+  project: Unicode Character Database, CJKRadicals.txt
+  url: https://www.unicode.org/Public/17.0.0/ucd/CJKRadicals.txt
+  license: LicenseRef-Unicode-3.0
+  licenseVersion: '3.0'
+  licenseEvidenceURL: https://www.unicode.org/license.txt
+  scope: CJK radical numbers 1 through 214 and their exact radical-block characters and unified-ideograph mappings; no extended radical numbers or descriptive labels
+  attribution: Unicode, Inc., CJKRadicals-17.0.0.txt; Unicode License V3
+  modifications: Parsed the three fields by explicit CJK radical number and joined to Kanji Alive head rows through their kangxiNumber field; no codepoint arithmetic or compatibility normalization used for family identity
+  sourceLanguage: und
+  upstream: []
+  revision: CJKRadicals-17.0.0.txt; 2025-05-07
+  sha256: 826f83be25cd18fb8a5015a514704504e1982e840ea14d058bf583e1cc620c83
+  acquisitionMethod: Downloaded the official Unicode Character Database text file and verified its SHA-256
+  retrievedAt: '2026-11-30T15:42:42Z'
+- id: kanjidic2-learner-examples-2026-332
+  author: Electronic Dictionary Research and Development Group and contributors
+  project: KANJIDIC2 learner examples
+  url: https://www.edrdg.org/kanjidic/kanjidic2.html
+  license: CC-BY-SA
+  licenseVersion: '4.0'
+  licenseEvidenceURL: https://www.edrdg.org/edrdg/licence.html
+  scope: Exact character identity, classical radical assignment, grade/frequency selection keys, and Japanese onyomi/kunyomi for a few example characters per radical family; no general meanings or full reading lists copied to radical metadata
+  attribution: EDRDG, KANJIDIC2; https://www.edrdg.org/edrdg/licence.html
+  modifications: Selected a maximum of three exact Japanese character records per classical radical number and retained their KANJIDIC onyomi/kunyomi only
+  sourceLanguage: ja
+  upstream: []
+  revision: file-4/database-2026-332
+  sha256: 65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4
+  acquisitionMethod: Official EDRDG compressed XML snapshot, verified against the learner dictionary pin
+  retrievedAt: '2026-11-30T16:06:26Z'
+- id: commons-u4eba-oracle-sinica
+  author: Wargaz
+  project: 人 Shang oracle-bone graph transcription
+  url: https://commons.wikimedia.org/wiki/File:%E4%BA%BA-oracle.svg
+  license: Public-Domain
+  licenseVersion: '1.0'
+  licenseEvidenceURL: https://commons.wikimedia.org/w/index.php?title=File:%E4%BA%BA-oracle.svg&oldid=1262886330
+  scope: Single 人 oracle-bone SVG transcription identified by Sinica font code 42.F47D; exact character and catalog
+    甲2940 · 合18901
+  attribution: Wargaz via Wikimedia Commons; Academia Sinica 小學堂 font code 42.F47D
+  modifications: Original SVG upload bytes are retained; learner vector paths normalize relative M/L/C commands to
+    absolute coordinates using exact decimal addition, without changing geometry.
+  sourceLanguage: zh
+  upstream:
+  - sinica-xiaoxuetang-query
+  revision: Commons description revision 1262886330; upload 2018-06-05T16:44:28Z
+  sha256: 1a9a6d7381c638355756b11d6784c9400ec47f64510e80327ed99406c6222843
+  acquisitionMethod: Pinned Commons file page, ACClicense fontcode/catalog identity, explicit public-domain statement,
+    and exact upload bytes; underlying Sinica query source is CC0 1.0.
+  retrievedAt: '2026-11-30T17:42:31Z'
+- id: commons-u5200-oracle-sinica
+  author: 沈澄心
+  project: 刀 Shang oracle-bone graph transcription
+  url: https://commons.wikimedia.org/wiki/File:%E5%88%80-oracle.svg
+  license: Public-Domain
+  licenseVersion: '1.0'
+  licenseEvidenceURL: https://commons.wikimedia.org/w/index.php?title=File:%E5%88%80-oracle.svg&oldid=1139351335
+  scope: Single 刀 oracle-bone SVG transcription identified by Sinica font code 42.E238; exact character and catalog
+    甲3085 · 合22474
+  attribution: 沈澄心 via Wikimedia Commons; Academia Sinica 小學堂 font code 42.E238
+  modifications: Original SVG upload bytes are retained; learner vector paths normalize relative M/L/C commands to
+    absolute coordinates using exact decimal addition, without changing geometry.
+  sourceLanguage: zh
+  upstream:
+  - sinica-xiaoxuetang-query
+  revision: Commons description revision 1139351335; upload 2025-10-12T13:05:50Z
+  sha256: 09621baf14dee610ed4162c8461f214cc977908b51669e9e37a6d9190f052c71
+  acquisitionMethod: Pinned Commons file page, ACClicense fontcode/catalog identity, explicit public-domain statement,
+    and exact upload bytes; underlying Sinica query source is CC0 1.0.
+  retrievedAt: '2026-11-30T17:42:31Z'
+- id: commons-u53e3-oracle-sinica
+  author: Wargaz
+  project: 口 Shang oracle-bone graph transcription
+  url: https://commons.wikimedia.org/wiki/File:%E5%8F%A3-oracle.svg
+  license: Public-Domain
+  licenseVersion: '1.0'
+  licenseEvidenceURL: https://commons.wikimedia.org/w/index.php?title=File:%E5%8F%A3-oracle.svg&oldid=453255727
+  scope: Single 口 oracle-bone SVG transcription identified by Sinica font code 41.E513; exact character and catalog
+    甲1193
+  attribution: Wargaz via Wikimedia Commons; Academia Sinica 小學堂 font code 41.E513
+  modifications: Original SVG upload bytes are retained; learner vector paths normalize relative M/L/C commands to
+    absolute coordinates using exact decimal addition, without changing geometry.
+  sourceLanguage: zh
+  upstream:
+  - sinica-xiaoxuetang-query
+  revision: Commons description revision 453255727; upload 2018-05-20T18:21:33Z
+  sha256: 7564f8278e39d8c9843247525f96a84dcdd6468a72517b980d8aa8329825e048
+  acquisitionMethod: Pinned Commons file page, ACClicense fontcode/catalog identity, explicit public-domain statement,
+    and exact upload bytes; underlying Sinica query source is CC0 1.0.
+  retrievedAt: '2026-11-30T17:42:31Z'
+- id: commons-u571f-oracle-sinica
+  author: Wargaz
+  project: 土 Shang oracle-bone graph transcription
+  url: https://commons.wikimedia.org/wiki/File:%E5%9C%9F-oracle.svg
+  license: Public-Domain
+  licenseVersion: '1.0'
+  licenseEvidenceURL: https://commons.wikimedia.org/w/index.php?title=File:%E5%9C%9F-oracle.svg&oldid=453255847
+  scope: Single 土 oracle-bone SVG transcription identified by Sinica font code 43.F2A9; exact character and catalog
+    前5.10.2 · 合8490
+  attribution: Wargaz via Wikimedia Commons; Academia Sinica 小學堂 font code 43.F2A9
+  modifications: Original SVG upload bytes are retained; learner vector paths normalize relative M/L/C commands to
+    absolute coordinates using exact decimal addition, without changing geometry.
+  sourceLanguage: zh
+  upstream:
+  - sinica-xiaoxuetang-query
+  revision: Commons description revision 453255847; upload 2018-01-07T07:28:09Z
+  sha256: 7a1e09cf2d8794e2c6c18bedc2a617e5ea8ff2320d93fd0b32176d6e46d7b89e
+  acquisitionMethod: Pinned Commons file page, ACClicense fontcode/catalog identity, explicit public-domain statement,
+    and exact upload bytes; underlying Sinica query source is CC0 1.0.
+  retrievedAt: '2026-11-30T17:42:31Z'
+- id: commons-u5927-oracle-sinica
+  author: Wargaz
+  project: 大 Shang oracle-bone graph transcription
+  url: https://commons.wikimedia.org/wiki/File:%E5%A4%A7-oracle.svg
+  license: Public-Domain
+  licenseVersion: '1.0'
+  licenseEvidenceURL: https://commons.wikimedia.org/w/index.php?title=File:%E5%A4%A7-oracle.svg&oldid=959448991
+  scope: Single 大 oracle-bone SVG transcription identified by Sinica font code 43.E628; exact character and catalog
+    林1.9.6
+  attribution: Wargaz via Wikimedia Commons; Academia Sinica 小學堂 font code 43.E628
+  modifications: Original SVG upload bytes are retained; learner vector paths normalize relative M/L/C commands to
+    absolute coordinates using exact decimal addition, without changing geometry.
+  sourceLanguage: zh
+  upstream:
+  - sinica-xiaoxuetang-query
+  revision: Commons description revision 959448991; upload 2018-05-19T04:00:05Z
+  sha256: 7ce896d42930d699e4734c70734c22924c87910892e336c913d255f5f708825b
+  acquisitionMethod: Pinned Commons file page, ACClicense fontcode/catalog identity, explicit public-domain statement,
+    and exact upload bytes; underlying Sinica query source is CC0 1.0.
+  retrievedAt: '2026-11-30T17:42:31Z'
+- id: commons-u5973-oracle-sinica
+  author: Wargaz
+  project: 女 Shang oracle-bone graph transcription
+  url: https://commons.wikimedia.org/wiki/File:%E5%A5%B3-oracle.svg
+  license: Public-Domain
+  licenseVersion: '1.0'
+  licenseEvidenceURL: https://commons.wikimedia.org/w/index.php?title=File:%E5%A5%B3-oracle.svg&oldid=904218954
+  scope: Single 女 oracle-bone SVG transcription identified by Sinica font code 43.EC6E; exact character and catalog
+    前7.36.1 · 合3298
+  attribution: Wargaz via Wikimedia Commons; Academia Sinica 小學堂 font code 43.EC6E
+  modifications: Original SVG upload bytes are retained; learner vector paths normalize relative M/L/C commands to
+    absolute coordinates using exact decimal addition, without changing geometry.
+  sourceLanguage: zh
+  upstream:
+  - sinica-xiaoxuetang-query
+  revision: Commons description revision 904218954; upload 2018-05-18T07:00:14Z
+  sha256: d6b59136817026892de9c2fca17ee771e72e8cf96e7e914f86c7ff6943681187
+  acquisitionMethod: Pinned Commons file page, ACClicense fontcode/catalog identity, explicit public-domain statement,
+    and exact upload bytes; underlying Sinica query source is CC0 1.0.
+  retrievedAt: '2026-11-30T17:42:31Z'
+- id: commons-u725b-oracle-sinica
+  author: Wargaz
+  project: 牛 Shang oracle-bone graph transcription
+  url: https://commons.wikimedia.org/wiki/File:%E7%89%9B-oracle.svg
+  license: Public-Domain
+  licenseVersion: '1.0'
+  licenseEvidenceURL: https://commons.wikimedia.org/w/index.php?title=File:%E7%89%9B-oracle.svg&oldid=457657499
+  scope: Single 牛 oracle-bone SVG transcription identified by Sinica font code 41.E431; exact character and catalog
+    乙6964 · 合9525
+  attribution: Wargaz via Wikimedia Commons; Academia Sinica 小學堂 font code 41.E431
+  modifications: Original SVG upload bytes are retained; learner vector paths normalize relative M/L/C commands to
+    absolute coordinates using exact decimal addition, without changing geometry.
+  sourceLanguage: zh
+  upstream:
+  - sinica-xiaoxuetang-query
+  revision: Commons description revision 457657499; upload 2018-05-17T01:51:26Z
+  sha256: 2165c80c272dd74b882ce1c08ca895907ba0bd7c467fe2d07bd48450e6f736a5
+  acquisitionMethod: Pinned Commons file page, ACClicense fontcode/catalog identity, explicit public-domain statement,
+    and exact upload bytes; underlying Sinica query source is CC0 1.0.
+  retrievedAt: '2026-11-30T17:42:31Z'
+- id: commons-u7389-oracle-sinica
+  author: Wargaz
+  project: 玉 Shang oracle-bone graph transcription
+  url: https://commons.wikimedia.org/wiki/File:%E7%8E%89-oracle.svg
+  license: Public-Domain
+  licenseVersion: '1.0'
+  licenseEvidenceURL: https://commons.wikimedia.org/w/index.php?title=File:%E7%8E%89-oracle.svg&oldid=457663218
+  scope: Single 玉 oracle-bone SVG transcription identified by Sinica font code 41.E21A; exact character and catalog
+    乙1144 · 合3990
+  attribution: Wargaz via Wikimedia Commons; Academia Sinica 小學堂 font code 41.E21A
+  modifications: Original SVG upload bytes are retained; learner vector paths normalize relative M/L/C commands to
+    absolute coordinates using exact decimal addition, without changing geometry.
+  sourceLanguage: zh
+  upstream:
+  - sinica-xiaoxuetang-query
+  revision: Commons description revision 457663218; upload 2018-11-21T13:05:58Z
+  sha256: 5ba86da83f4ef92053e0346519f35bea59f818e6f39f6db734ac013c06b1cf67
+  acquisitionMethod: Pinned Commons file page, ACClicense fontcode/catalog identity, explicit public-domain statement,
+    and exact upload bytes; underlying Sinica query source is CC0 1.0.
+  retrievedAt: '2026-11-30T17:42:31Z'
+- id: commons-u7530-oracle-sinica
+  author: Wargaz
+  project: 田 Shang oracle-bone graph transcription
+  url: https://commons.wikimedia.org/wiki/File:%E7%94%B0-oracle.svg
+  license: Public-Domain
+  licenseVersion: '1.0'
+  licenseEvidenceURL: https://commons.wikimedia.org/w/index.php?title=File:%E7%94%B0-oracle.svg&oldid=457670316
+  scope: Single 田 oracle-bone SVG transcription identified by Sinica font code 43.F31B; exact character and catalog
+    菁1.1 · 合6057
+  attribution: Wargaz via Wikimedia Commons; Academia Sinica 小學堂 font code 43.F31B
+  modifications: Original SVG upload bytes are retained; learner vector paths normalize relative M/L/C commands to
+    absolute coordinates using exact decimal addition, without changing geometry.
+  sourceLanguage: zh
+  upstream:
+  - sinica-xiaoxuetang-query
+  revision: Commons description revision 457670316; upload 2019-01-08T15:13:38Z
+  sha256: d25f2ec3d2ad5b7eea6e95660d3a015cc2c911d18910b8a30ab6e813c67162c3
+  acquisitionMethod: Pinned Commons file page, ACClicense fontcode/catalog identity, explicit public-domain statement,
+    and exact upload bytes; underlying Sinica query source is CC0 1.0.
+  retrievedAt: '2026-11-30T17:42:31Z'
+- id: commons-u77e2-oracle-sinica
+  author: Wargaz
+  project: 矢 Shang oracle-bone graph transcription
+  url: https://commons.wikimedia.org/wiki/File:%E7%9F%A2-oracle.svg
+  license: Public-Domain
+  licenseVersion: '1.0'
+  licenseEvidenceURL: https://commons.wikimedia.org/w/index.php?title=File:%E7%9F%A2-oracle.svg&oldid=1093507309
+  scope: Single 矢 oracle-bone SVG transcription identified by Sinica font code 42.E802; exact character and catalog
+    甲3117 · 合4787
+  attribution: Wargaz via Wikimedia Commons; Academia Sinica 小學堂 font code 42.E802
+  modifications: Original SVG upload bytes are retained; learner vector paths normalize relative M/L/C commands to
+    absolute coordinates using exact decimal addition, without changing geometry.
+  sourceLanguage: zh
+  upstream:
+  - sinica-xiaoxuetang-query
+  revision: Commons description revision 1093507309; upload 2018-05-15T22:20:51Z
+  sha256: 7c6d9b274716f82bc21e78ad7f3d17de0f14e9049b4a5fd5eedaaa7bad5d13c2
+  acquisitionMethod: Pinned Commons file page, ACClicense fontcode/catalog identity, explicit public-domain statement,
+    and exact upload bytes; underlying Sinica query source is CC0 1.0.
+  retrievedAt: '2026-11-30T17:42:31Z'
+- id: commons-u7f8a-oracle-sinica
+  author: Wargaz
+  project: 羊 Shang oracle-bone graph transcription
+  url: https://commons.wikimedia.org/wiki/File:%E7%BE%8A-oracle.svg
+  license: Public-Domain
+  licenseVersion: '1.0'
+  licenseEvidenceURL: https://commons.wikimedia.org/w/index.php?title=File:%E7%BE%8A-oracle.svg&oldid=1284176382
+  scope: Single 羊 oracle-bone SVG transcription identified by Sinica font code 41.F800; exact character and catalog
+    佚450 · 合33949
+  attribution: Wargaz via Wikimedia Commons; Academia Sinica 小學堂 font code 41.F800
+  modifications: Original SVG upload bytes are retained; learner vector paths normalize relative M/L/C commands to
+    absolute coordinates using exact decimal addition, without changing geometry.
+  sourceLanguage: zh
+  upstream:
+  - sinica-xiaoxuetang-query
+  revision: Commons description revision 1284176382; upload 2018-05-17T01:26:44Z
+  sha256: 3277061542835c2c04708a0d60414b8d00e2f97148d152677138818630d3611f
+  acquisitionMethod: Pinned Commons file page, ACClicense fontcode/catalog identity, explicit public-domain statement,
+    and exact upload bytes; underlying Sinica query source is CC0 1.0.
+  retrievedAt: '2026-11-30T17:42:31Z'
+- id: commons-u81ea-oracle-sinica
+  author: Wargaz
+  project: 自 Shang oracle-bone graph transcription
+  url: https://commons.wikimedia.org/wiki/File:%E8%87%AA-oracle.svg
+  license: Public-Domain
+  licenseVersion: '1.0'
+  licenseEvidenceURL: https://commons.wikimedia.org/w/index.php?title=File:%E8%87%AA-oracle.svg&oldid=926795597
+  scope: Single 自 oracle-bone SVG transcription identified by Sinica font code 41.F53A; exact character and catalog
+    菁5.1 · 合137
+  attribution: Wargaz via Wikimedia Commons; Academia Sinica 小學堂 font code 41.F53A
+  modifications: Original SVG upload bytes are retained; learner vector paths normalize relative M/L/C commands to
+    absolute coordinates using exact decimal addition, without changing geometry.
+  sourceLanguage: zh
+  upstream:
+  - sinica-xiaoxuetang-query
+  revision: Commons description revision 926795597; upload 2018-05-17T18:27:51Z
+  sha256: df1432fc104f35de510b70f75048e7584beb9e44ebba9238d4611bb5adde7d30
+  acquisitionMethod: Pinned Commons file page, ACClicense fontcode/catalog identity, explicit public-domain statement,
+    and exact upload bytes; underlying Sinica query source is CC0 1.0.
+  retrievedAt: '2026-11-30T17:42:31Z'
+- id: commons-u8eab-oracle-sinica
+  author: Frigoris
+  project: 身 Shang oracle-bone graph transcription
+  url: https://commons.wikimedia.org/wiki/File:%E8%BA%AB-oracle.svg
+  license: Public-Domain
+  licenseVersion: '1.0'
+  licenseEvidenceURL: https://commons.wikimedia.org/w/index.php?title=File:%E8%BA%AB-oracle.svg&oldid=500589997
+  scope: Single 身 oracle-bone SVG transcription identified by Sinica font code 44.E23D; exact character and catalog
+    合822正
+  attribution: Frigoris via Wikimedia Commons; Academia Sinica 小學堂 font code 44.E23D
+  modifications: Original SVG upload bytes are retained; learner vector paths normalize relative M/L/C commands to
+    absolute coordinates using exact decimal addition, without changing geometry.
+  sourceLanguage: zh
+  upstream:
+  - sinica-xiaoxuetang-query
+  revision: Commons description revision 500589997; upload 2020-10-24T16:30:48Z
+  sha256: 8ee783948ed2de09ec94320e5a722433fbf5045845c4b929d001bb87ad9c7c16
+  acquisitionMethod: Pinned Commons file page, ACClicense fontcode/catalog identity, explicit public-domain statement,
+    and exact upload bytes; underlying Sinica query source is CC0 1.0.
+  retrievedAt: '2026-11-30T17:42:31Z'
+- id: commons-u9577-oracle-sinica
+  author: Frigoris
+  project: 長 Shang oracle-bone graph transcription
+  url: https://commons.wikimedia.org/wiki/File:%E9%95%B7-oracle.svg
+  license: Public-Domain
+  licenseVersion: '1.0'
+  licenseEvidenceURL: https://commons.wikimedia.org/w/index.php?title=File:%E9%95%B7-oracle.svg&oldid=926970648
+  scope: Single 長 oracle-bone SVG transcription identified by Sinica font code 43.E211; exact character and catalog
+    後1.19.6 · 合27641
+  attribution: Frigoris via Wikimedia Commons; Academia Sinica 小學堂 font code 43.E211
+  modifications: Original SVG upload bytes are retained; learner vector paths normalize relative M/L/C commands to
+    absolute coordinates using exact decimal addition, without changing geometry.
+  sourceLanguage: zh
+  upstream:
+  - sinica-xiaoxuetang-query
+  revision: Commons description revision 926970648; upload 2020-10-07T09:43:41Z
+  sha256: 835108963c8e31b04354b14dc172984c9dd3ad2d8c5e219c60ee1b692658ee7c
+  acquisitionMethod: Pinned Commons file page, ACClicense fontcode/catalog identity, explicit public-domain statement,
+    and exact upload bytes; underlying Sinica query source is CC0 1.0.
+  retrievedAt: '2026-11-30T17:42:31Z'
+- id: commons-u96e8-oracle-sinica
+  author: Wargaz
+  project: 雨 Shang oracle-bone graph transcription
+  url: https://commons.wikimedia.org/wiki/File:%E9%9B%A8-oracle.svg
+  license: Public-Domain
+  licenseVersion: '1.0'
+  licenseEvidenceURL: https://commons.wikimedia.org/w/index.php?title=File:%E9%9B%A8-oracle.svg&oldid=950115564
+  scope: Single 雨 oracle-bone SVG transcription identified by Sinica font code 43.EA46; exact character and catalog
+    佚55
+  attribution: Wargaz via Wikimedia Commons; Academia Sinica 小學堂 font code 43.EA46
+  modifications: Original SVG upload bytes are retained; learner vector paths normalize relative M/L/C commands to
+    absolute coordinates using exact decimal addition, without changing geometry.
+  sourceLanguage: zh
+  upstream:
+  - sinica-xiaoxuetang-query
+  revision: Commons description revision 950115564; upload 2018-06-05T18:49:17Z
+  sha256: 13b3a745130260f43f04b93ac56032719418e3b08d4932e20333ae0f904ded63
+  acquisitionMethod: Pinned Commons file page, ACClicense fontcode/catalog identity, explicit public-domain statement,
+    and exact upload bytes; underlying Sinica query source is CC0 1.0.
+  retrievedAt: '2026-11-30T17:42:31Z'
+- id: commons-u9b5a-oracle-sinica
+  author: Wargaz
+  project: 魚 Shang oracle-bone graph transcription
+  url: https://commons.wikimedia.org/wiki/File:%E9%AD%9A-oracle.svg
+  license: Public-Domain
+  licenseVersion: '1.0'
+  licenseEvidenceURL: https://commons.wikimedia.org/w/index.php?title=File:%E9%AD%9A-oracle.svg&oldid=1175579642
+  scope: Single 魚 oracle-bone SVG transcription identified by Sinica font code 43.EAFC; exact character and catalog
+    前4.56.1 · 合10492
+  attribution: Wargaz via Wikimedia Commons; Academia Sinica 小學堂 font code 43.EAFC
+  modifications: Original SVG upload bytes are retained; learner vector paths normalize relative M/L/C commands to
+    absolute coordinates using exact decimal addition, without changing geometry.
+  sourceLanguage: zh
+  upstream:
+  - sinica-xiaoxuetang-query
+  revision: Commons description revision 1175579642; upload 2018-05-20T06:18:15Z
+  sha256: 67e8b30bf5fca681ee3aabad60a88fed54517c1e40d25ded338bc4caef611a89
+  acquisitionMethod: Pinned Commons file page, ACClicense fontcode/catalog identity, explicit public-domain statement,
+    and exact upload bytes; underlying Sinica query source is CC0 1.0.
+  retrievedAt: '2026-11-30T17:42:31Z'
 references:
 - id: cuhk-wei-form-history
   source: cuhk-lexis-kanji-history
@@ -67418,3 +67786,379 @@ references:
   retrievedAt: '2026-11-29T21:44:58Z'
   supports:
   - Audit that the applicable readings and senses for the selected common 決 pairs are not marked archaic
+- id: commons-u5ddd-oracle-sinica-description
+  source: commons-sinica-chuan-oracle
+  url: https://commons.wikimedia.org/w/index.php?title=File%3A%E5%B7%9D-oracle.svg&oldid=1180605888
+  externalId: File:川-oracle.svg
+  locator: description revision=1180605888; credit identifies Sinica 43.E993 (前4.13.3 合10161 賓組); description identifies the Shang oracle-bone transcription of 川
+  revision: '1180605888'
+  snapshotHash: 3c160db2cecbb7d6715d5253dbbf1ffefb1c83d90f29a05c3f106ca75994bd72
+  retrievedAt: '2026-11-30T00:00:00Z'
+  supports:
+  - Per-file identity, exact Sinica inscription attribution, and the public-domain grant
+- id: commons-u5ddd-oracle-sinica-binary
+  source: commons-sinica-chuan-oracle
+  url: https://upload.wikimedia.org/wikipedia/commons/c/c0/%E5%B7%9D-oracle.svg
+  externalId: File:川-oracle.svg
+  locator: file upload=2019-05-08T05:32:51Z; SHA-256=ab53b9ee5d21822499b9f516f7c70f5825b2271304b5b5a6069c9b8976f5cd66
+  revision: '2019-05-08T05:32:51Z'
+  snapshotHash: ab53b9ee5d21822499b9f516f7c70f5825b2271304b5b5a6069c9b8976f5cd66
+  retrievedAt: '2026-11-30T00:00:00Z'
+  supports:
+  - Exact selected SVG media bytes
+- id: unicode-cjk-radicals-17.0.0
+  source: unicode-cjk-radicals-17.0.0
+  url: https://www.unicode.org/Public/17.0.0/ucd/CJKRadicals.txt
+  externalId: CJKRadicals-17.0.0.txt
+  locator: Explicit radical-number fields 1 through 214; radical-block character and CJK unified-ideograph fields
+  revision: CJKRadicals-17.0.0.txt; 2025-05-07
+  snapshotHash: 826f83be25cd18fb8a5015a514704504e1982e840ea14d058bf583e1cc620c83
+  retrievedAt: '2026-11-30T15:42:42Z'
+  supports:
+  - Exact Unicode identity crosswalk from each classical radical number to its radical-block character and ideographic base form
+- id: kanjidic2-classical-radical-examples-2026-332
+  source: kanjidic2-learner-examples-2026-332
+  url: https://www.edrdg.org/kanjidic/kanjidic2.xml.gz
+  externalId: KANJIDIC2 2026-332 compressed XML
+  locator: header/database_version=2026-332; character/literal, radical/rad_value[@rad_type='classical'], misc/grade, misc/freq, and reading_meaning Japanese ja_on/ja_kun records
+  revision: file-4/database-2026-332
+  snapshotHash: 65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4
+  retrievedAt: '2026-11-30T16:06:26Z'
+  supports:
+  - Exact classical-radical classification and Japanese readings for compact example characters
+- id: commons-u4eba-oracle-sinica-svg-description
+  source: commons-u4eba-oracle-sinica
+  url: https://commons.wikimedia.org/w/index.php?title=File:%E4%BA%BA-oracle.svg&oldid=1262886330
+  externalId: File:人-oracle.svg
+  locator: Description revision 1262886330; ACClicense identifies 人, oracle-bone script, Sinica font code 42.F47D,
+    catalog 甲2940 · 合18901, and a public-domain release.
+  revision: '1262886330'
+  snapshotHash: af041e1c40929c8be8d0289fb1643304e57d42042a143b93c8d3a3ce0f3cd148
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact subject and script classification, Sinica record identity, and the file-specific public-domain release
+- id: commons-u4eba-oracle-sinica-svg-binary
+  source: commons-u4eba-oracle-sinica
+  url: https://upload.wikimedia.org/wikipedia/commons/c/cd/%E4%BA%BA-oracle.svg
+  externalId: File:人-oracle.svg
+  locator: Upload 2018-06-05T16:44:28Z; SHA-1 a4fc27bf679272792446036009dda6a46697885d; SHA-256 1a9a6d7381c638355756b11d6784c9400ec47f64510e80327ed99406c6222843
+  revision: '2018-06-05T16:44:28Z'
+  snapshotHash: 1a9a6d7381c638355756b11d6784c9400ec47f64510e80327ed99406c6222843
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact selected SVG upload bytes
+- id: commons-u5200-oracle-sinica-svg-description
+  source: commons-u5200-oracle-sinica
+  url: https://commons.wikimedia.org/w/index.php?title=File:%E5%88%80-oracle.svg&oldid=1139351335
+  externalId: File:刀-oracle.svg
+  locator: Description revision 1139351335; ACClicense identifies 刀, oracle-bone script, Sinica font code 42.E238,
+    catalog 甲3085 · 合22474, and a public-domain release.
+  revision: '1139351335'
+  snapshotHash: 683a33622841604628d8b50016edb3ae20b6107e848fb071d37694db778a8e29
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact subject and script classification, Sinica record identity, and the file-specific public-domain release
+- id: commons-u5200-oracle-sinica-svg-binary
+  source: commons-u5200-oracle-sinica
+  url: https://upload.wikimedia.org/wikipedia/commons/1/1d/%E5%88%80-oracle.svg
+  externalId: File:刀-oracle.svg
+  locator: Upload 2025-10-12T13:05:50Z; SHA-1 f13fdc8c8469a172a3f4e514a9ec5f33c9b8bbcc; SHA-256 09621baf14dee610ed4162c8461f214cc977908b51669e9e37a6d9190f052c71
+  revision: '2025-10-12T13:05:50Z'
+  snapshotHash: 09621baf14dee610ed4162c8461f214cc977908b51669e9e37a6d9190f052c71
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact selected SVG upload bytes
+- id: commons-u53e3-oracle-sinica-svg-description
+  source: commons-u53e3-oracle-sinica
+  url: https://commons.wikimedia.org/w/index.php?title=File:%E5%8F%A3-oracle.svg&oldid=453255727
+  externalId: File:口-oracle.svg
+  locator: Description revision 453255727; ACClicense identifies 口, oracle-bone script, Sinica font code 41.E513,
+    catalog 甲1193, and a public-domain release.
+  revision: '453255727'
+  snapshotHash: 4325c36902528ee52d4386dea40f386d8ff54a955a256bca098214c15b648dc9
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact subject and script classification, Sinica record identity, and the file-specific public-domain release
+- id: commons-u53e3-oracle-sinica-svg-binary
+  source: commons-u53e3-oracle-sinica
+  url: https://upload.wikimedia.org/wikipedia/commons/9/99/%E5%8F%A3-oracle.svg
+  externalId: File:口-oracle.svg
+  locator: Upload 2018-05-20T18:21:33Z; SHA-1 12517c4b27b91cd242a7254dd24a415f6b9995ed; SHA-256 7564f8278e39d8c9843247525f96a84dcdd6468a72517b980d8aa8329825e048
+  revision: '2018-05-20T18:21:33Z'
+  snapshotHash: 7564f8278e39d8c9843247525f96a84dcdd6468a72517b980d8aa8329825e048
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact selected SVG upload bytes
+- id: commons-u571f-oracle-sinica-svg-description
+  source: commons-u571f-oracle-sinica
+  url: https://commons.wikimedia.org/w/index.php?title=File:%E5%9C%9F-oracle.svg&oldid=453255847
+  externalId: File:土-oracle.svg
+  locator: Description revision 453255847; ACClicense identifies 土, oracle-bone script, Sinica font code 43.F2A9,
+    catalog 前5.10.2 · 合8490, and a public-domain release.
+  revision: '453255847'
+  snapshotHash: 53762b1b2012ae1cd8a08cdf131d61810c54c57d78430e057ddcd0ad5bcc3327
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact subject and script classification, Sinica record identity, and the file-specific public-domain release
+- id: commons-u571f-oracle-sinica-svg-binary
+  source: commons-u571f-oracle-sinica
+  url: https://upload.wikimedia.org/wikipedia/commons/3/33/%E5%9C%9F-oracle.svg
+  externalId: File:土-oracle.svg
+  locator: Upload 2018-01-07T07:28:09Z; SHA-1 497d51fd0fd6652844847665aef9879c7394b288; SHA-256 7a1e09cf2d8794e2c6c18bedc2a617e5ea8ff2320d93fd0b32176d6e46d7b89e
+  revision: '2018-01-07T07:28:09Z'
+  snapshotHash: 7a1e09cf2d8794e2c6c18bedc2a617e5ea8ff2320d93fd0b32176d6e46d7b89e
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact selected SVG upload bytes
+- id: commons-u5927-oracle-sinica-svg-description
+  source: commons-u5927-oracle-sinica
+  url: https://commons.wikimedia.org/w/index.php?title=File:%E5%A4%A7-oracle.svg&oldid=959448991
+  externalId: File:大-oracle.svg
+  locator: Description revision 959448991; ACClicense identifies 大, oracle-bone script, Sinica font code 43.E628,
+    catalog 林1.9.6, and a public-domain release.
+  revision: '959448991'
+  snapshotHash: 9b4c06871ca53849d93fc224dd85b596c4fee834ed8f46c728e9157b28f5fb5c
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact subject and script classification, Sinica record identity, and the file-specific public-domain release
+- id: commons-u5927-oracle-sinica-svg-binary
+  source: commons-u5927-oracle-sinica
+  url: https://upload.wikimedia.org/wikipedia/commons/a/a7/%E5%A4%A7-oracle.svg
+  externalId: File:大-oracle.svg
+  locator: Upload 2018-05-19T04:00:05Z; SHA-1 0f106015ee2aa7c3d354803c1fb47abb52fbffd6; SHA-256 7ce896d42930d699e4734c70734c22924c87910892e336c913d255f5f708825b
+  revision: '2018-05-19T04:00:05Z'
+  snapshotHash: 7ce896d42930d699e4734c70734c22924c87910892e336c913d255f5f708825b
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact selected SVG upload bytes
+- id: commons-u5973-oracle-sinica-svg-description
+  source: commons-u5973-oracle-sinica
+  url: https://commons.wikimedia.org/w/index.php?title=File:%E5%A5%B3-oracle.svg&oldid=904218954
+  externalId: File:女-oracle.svg
+  locator: Description revision 904218954; ACClicense identifies 女, oracle-bone script, Sinica font code 43.EC6E,
+    catalog 前7.36.1 · 合3298, and a public-domain release.
+  revision: '904218954'
+  snapshotHash: 8db90d067dafaa9f7dd54517d0021ca327881baffa7b7cf757604159a67c0b71
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact subject and script classification, Sinica record identity, and the file-specific public-domain release
+- id: commons-u5973-oracle-sinica-svg-binary
+  source: commons-u5973-oracle-sinica
+  url: https://upload.wikimedia.org/wikipedia/commons/4/46/%E5%A5%B3-oracle.svg
+  externalId: File:女-oracle.svg
+  locator: Upload 2018-05-18T07:00:14Z; SHA-1 e1c9006518c99fccadcee811e98ef4137c0f3af0; SHA-256 d6b59136817026892de9c2fca17ee771e72e8cf96e7e914f86c7ff6943681187
+  revision: '2018-05-18T07:00:14Z'
+  snapshotHash: d6b59136817026892de9c2fca17ee771e72e8cf96e7e914f86c7ff6943681187
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact selected SVG upload bytes
+- id: commons-u725b-oracle-sinica-svg-description
+  source: commons-u725b-oracle-sinica
+  url: https://commons.wikimedia.org/w/index.php?title=File:%E7%89%9B-oracle.svg&oldid=457657499
+  externalId: File:牛-oracle.svg
+  locator: Description revision 457657499; ACClicense identifies 牛, oracle-bone script, Sinica font code 41.E431,
+    catalog 乙6964 · 合9525, and a public-domain release.
+  revision: '457657499'
+  snapshotHash: 3ddd834598a6d629e740d735b17211971fd4bd58672eca26a38df703b10b74c4
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact subject and script classification, Sinica record identity, and the file-specific public-domain release
+- id: commons-u725b-oracle-sinica-svg-binary
+  source: commons-u725b-oracle-sinica
+  url: https://upload.wikimedia.org/wikipedia/commons/0/0c/%E7%89%9B-oracle.svg
+  externalId: File:牛-oracle.svg
+  locator: Upload 2018-05-17T01:51:26Z; SHA-1 ea7aa300cb6101941776e0af866ed0f08a718c89; SHA-256 2165c80c272dd74b882ce1c08ca895907ba0bd7c467fe2d07bd48450e6f736a5
+  revision: '2018-05-17T01:51:26Z'
+  snapshotHash: 2165c80c272dd74b882ce1c08ca895907ba0bd7c467fe2d07bd48450e6f736a5
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact selected SVG upload bytes
+- id: commons-u7389-oracle-sinica-svg-description
+  source: commons-u7389-oracle-sinica
+  url: https://commons.wikimedia.org/w/index.php?title=File:%E7%8E%89-oracle.svg&oldid=457663218
+  externalId: File:玉-oracle.svg
+  locator: Description revision 457663218; ACClicense identifies 玉, oracle-bone script, Sinica font code 41.E21A,
+    catalog 乙1144 · 合3990, and a public-domain release.
+  revision: '457663218'
+  snapshotHash: c546c2022c8b079e3aa55547a31459214b403a40f97f1af9799699b5679743d0
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact subject and script classification, Sinica record identity, and the file-specific public-domain release
+- id: commons-u7389-oracle-sinica-svg-binary
+  source: commons-u7389-oracle-sinica
+  url: https://upload.wikimedia.org/wikipedia/commons/4/4e/%E7%8E%89-oracle.svg
+  externalId: File:玉-oracle.svg
+  locator: Upload 2018-11-21T13:05:58Z; SHA-1 4cb6a562884688395319ae4dcf0e82ed30a3436c; SHA-256 5ba86da83f4ef92053e0346519f35bea59f818e6f39f6db734ac013c06b1cf67
+  revision: '2018-11-21T13:05:58Z'
+  snapshotHash: 5ba86da83f4ef92053e0346519f35bea59f818e6f39f6db734ac013c06b1cf67
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact selected SVG upload bytes
+- id: commons-u7530-oracle-sinica-svg-description
+  source: commons-u7530-oracle-sinica
+  url: https://commons.wikimedia.org/w/index.php?title=File:%E7%94%B0-oracle.svg&oldid=457670316
+  externalId: File:田-oracle.svg
+  locator: Description revision 457670316; ACClicense identifies 田, oracle-bone script, Sinica font code 43.F31B,
+    catalog 菁1.1 · 合6057, and a public-domain release.
+  revision: '457670316'
+  snapshotHash: 7e3feec664b7ba0b230c86318dd47dbccb85958c2b08c9c9516f4201869e36ca
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact subject and script classification, Sinica record identity, and the file-specific public-domain release
+- id: commons-u7530-oracle-sinica-svg-binary
+  source: commons-u7530-oracle-sinica
+  url: https://upload.wikimedia.org/wikipedia/commons/3/3f/%E7%94%B0-oracle.svg
+  externalId: File:田-oracle.svg
+  locator: Upload 2019-01-08T15:13:38Z; SHA-1 bd9d42baeb037590f01c725a6c7b4d6bacbca720; SHA-256 d25f2ec3d2ad5b7eea6e95660d3a015cc2c911d18910b8a30ab6e813c67162c3
+  revision: '2019-01-08T15:13:38Z'
+  snapshotHash: d25f2ec3d2ad5b7eea6e95660d3a015cc2c911d18910b8a30ab6e813c67162c3
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact selected SVG upload bytes
+- id: commons-u77e2-oracle-sinica-svg-description
+  source: commons-u77e2-oracle-sinica
+  url: https://commons.wikimedia.org/w/index.php?title=File:%E7%9F%A2-oracle.svg&oldid=1093507309
+  externalId: File:矢-oracle.svg
+  locator: Description revision 1093507309; ACClicense identifies 矢, oracle-bone script, Sinica font code 42.E802,
+    catalog 甲3117 · 合4787, and a public-domain release.
+  revision: '1093507309'
+  snapshotHash: e5a7b8ce3ace177ef9507b5545c97a8c1fda4a3a6d8e2f51e15c2de8714dfc52
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact subject and script classification, Sinica record identity, and the file-specific public-domain release
+- id: commons-u77e2-oracle-sinica-svg-binary
+  source: commons-u77e2-oracle-sinica
+  url: https://upload.wikimedia.org/wikipedia/commons/5/50/%E7%9F%A2-oracle.svg
+  externalId: File:矢-oracle.svg
+  locator: Upload 2018-05-15T22:20:51Z; SHA-1 598365034811b014929d069891ca3bbb7af1a5ed; SHA-256 7c6d9b274716f82bc21e78ad7f3d17de0f14e9049b4a5fd5eedaaa7bad5d13c2
+  revision: '2018-05-15T22:20:51Z'
+  snapshotHash: 7c6d9b274716f82bc21e78ad7f3d17de0f14e9049b4a5fd5eedaaa7bad5d13c2
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact selected SVG upload bytes
+- id: commons-u7f8a-oracle-sinica-svg-description
+  source: commons-u7f8a-oracle-sinica
+  url: https://commons.wikimedia.org/w/index.php?title=File:%E7%BE%8A-oracle.svg&oldid=1284176382
+  externalId: File:羊-oracle.svg
+  locator: Description revision 1284176382; ACClicense identifies 羊, oracle-bone script, Sinica font code 41.F800,
+    catalog 佚450 · 合33949, and a public-domain release.
+  revision: '1284176382'
+  snapshotHash: 4b256aff6afa2ca3c1cd717ed6d6f565c26a6f3071038e25612d6f7d9f245ba1
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact subject and script classification, Sinica record identity, and the file-specific public-domain release
+- id: commons-u7f8a-oracle-sinica-svg-binary
+  source: commons-u7f8a-oracle-sinica
+  url: https://upload.wikimedia.org/wikipedia/commons/f/f2/%E7%BE%8A-oracle.svg
+  externalId: File:羊-oracle.svg
+  locator: Upload 2018-05-17T01:26:44Z; SHA-1 852b7274905b516e7f14351252ac3404f31d98b2; SHA-256 3277061542835c2c04708a0d60414b8d00e2f97148d152677138818630d3611f
+  revision: '2018-05-17T01:26:44Z'
+  snapshotHash: 3277061542835c2c04708a0d60414b8d00e2f97148d152677138818630d3611f
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact selected SVG upload bytes
+- id: commons-u81ea-oracle-sinica-svg-description
+  source: commons-u81ea-oracle-sinica
+  url: https://commons.wikimedia.org/w/index.php?title=File:%E8%87%AA-oracle.svg&oldid=926795597
+  externalId: File:自-oracle.svg
+  locator: Description revision 926795597; ACClicense identifies 自, oracle-bone script, Sinica font code 41.F53A,
+    catalog 菁5.1 · 合137, and a public-domain release.
+  revision: '926795597'
+  snapshotHash: 7a4316b21cbdc22ec0198c5ca8d118c84a84e4a69075eefdb68e84b13fc7d891
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact subject and script classification, Sinica record identity, and the file-specific public-domain release
+- id: commons-u81ea-oracle-sinica-svg-binary
+  source: commons-u81ea-oracle-sinica
+  url: https://upload.wikimedia.org/wikipedia/commons/6/65/%E8%87%AA-oracle.svg
+  externalId: File:自-oracle.svg
+  locator: Upload 2018-05-17T18:27:51Z; SHA-1 7d69b7131a3f371db1fec7fa3d6637778681f8a1; SHA-256 df1432fc104f35de510b70f75048e7584beb9e44ebba9238d4611bb5adde7d30
+  revision: '2018-05-17T18:27:51Z'
+  snapshotHash: df1432fc104f35de510b70f75048e7584beb9e44ebba9238d4611bb5adde7d30
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact selected SVG upload bytes
+- id: commons-u8eab-oracle-sinica-svg-description
+  source: commons-u8eab-oracle-sinica
+  url: https://commons.wikimedia.org/w/index.php?title=File:%E8%BA%AB-oracle.svg&oldid=500589997
+  externalId: File:身-oracle.svg
+  locator: Description revision 500589997; ACClicense identifies 身, oracle-bone script, Sinica font code 44.E23D,
+    catalog 合822正, and a public-domain release.
+  revision: '500589997'
+  snapshotHash: c1693ff1fc25758da82fd753ef85613eb3d6114ec3a7cfa521e2bf828dc107d5
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact subject and script classification, Sinica record identity, and the file-specific public-domain release
+- id: commons-u8eab-oracle-sinica-svg-binary
+  source: commons-u8eab-oracle-sinica
+  url: https://upload.wikimedia.org/wikipedia/commons/2/2d/%E8%BA%AB-oracle.svg
+  externalId: File:身-oracle.svg
+  locator: Upload 2020-10-24T16:30:48Z; SHA-1 638c2ef40170fc78617a73b61d5a34620483c968; SHA-256 8ee783948ed2de09ec94320e5a722433fbf5045845c4b929d001bb87ad9c7c16
+  revision: '2020-10-24T16:30:48Z'
+  snapshotHash: 8ee783948ed2de09ec94320e5a722433fbf5045845c4b929d001bb87ad9c7c16
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact selected SVG upload bytes
+- id: commons-u9577-oracle-sinica-svg-description
+  source: commons-u9577-oracle-sinica
+  url: https://commons.wikimedia.org/w/index.php?title=File:%E9%95%B7-oracle.svg&oldid=926970648
+  externalId: File:長-oracle.svg
+  locator: Description revision 926970648; ACClicense identifies 長, oracle-bone script, Sinica font code 43.E211,
+    catalog 後1.19.6 · 合27641, and a public-domain release.
+  revision: '926970648'
+  snapshotHash: 93f35c5b872630d6c05c360b8975e49a5b3c7fcb55ad47db08197d30fdb3a4bc
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact subject and script classification, Sinica record identity, and the file-specific public-domain release
+- id: commons-u9577-oracle-sinica-svg-binary
+  source: commons-u9577-oracle-sinica
+  url: https://upload.wikimedia.org/wikipedia/commons/3/3f/%E9%95%B7-oracle.svg
+  externalId: File:長-oracle.svg
+  locator: Upload 2020-10-07T09:43:41Z; SHA-1 cf8c0e22d29e65775dd29191d9d24494bbafc79d; SHA-256 835108963c8e31b04354b14dc172984c9dd3ad2d8c5e219c60ee1b692658ee7c
+  revision: '2020-10-07T09:43:41Z'
+  snapshotHash: 835108963c8e31b04354b14dc172984c9dd3ad2d8c5e219c60ee1b692658ee7c
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact selected SVG upload bytes
+- id: commons-u96e8-oracle-sinica-svg-description
+  source: commons-u96e8-oracle-sinica
+  url: https://commons.wikimedia.org/w/index.php?title=File:%E9%9B%A8-oracle.svg&oldid=950115564
+  externalId: File:雨-oracle.svg
+  locator: Description revision 950115564; ACClicense identifies 雨, oracle-bone script, Sinica font code 43.EA46,
+    catalog 佚55, and a public-domain release.
+  revision: '950115564'
+  snapshotHash: be31aec71791c631236251f29f2535c488c30699a8b6e0b46d0ac678f17f4a3a
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact subject and script classification, Sinica record identity, and the file-specific public-domain release
+- id: commons-u96e8-oracle-sinica-svg-binary
+  source: commons-u96e8-oracle-sinica
+  url: https://upload.wikimedia.org/wikipedia/commons/d/d0/%E9%9B%A8-oracle.svg
+  externalId: File:雨-oracle.svg
+  locator: Upload 2018-06-05T18:49:17Z; SHA-1 f232d7f3eef38f17761138c567407e3019a9b72c; SHA-256 13b3a745130260f43f04b93ac56032719418e3b08d4932e20333ae0f904ded63
+  revision: '2018-06-05T18:49:17Z'
+  snapshotHash: 13b3a745130260f43f04b93ac56032719418e3b08d4932e20333ae0f904ded63
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact selected SVG upload bytes
+- id: commons-u9b5a-oracle-sinica-svg-description
+  source: commons-u9b5a-oracle-sinica
+  url: https://commons.wikimedia.org/w/index.php?title=File:%E9%AD%9A-oracle.svg&oldid=1175579642
+  externalId: File:魚-oracle.svg
+  locator: Description revision 1175579642; ACClicense identifies 魚, oracle-bone script, Sinica font code 43.EAFC,
+    catalog 前4.56.1 · 合10492, and a public-domain release.
+  revision: '1175579642'
+  snapshotHash: bc210e477440abd4a10922011ef891d93860c7fe636ac5892e6a1f0c14bb31e4
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact subject and script classification, Sinica record identity, and the file-specific public-domain release
+- id: commons-u9b5a-oracle-sinica-svg-binary
+  source: commons-u9b5a-oracle-sinica
+  url: https://upload.wikimedia.org/wikipedia/commons/8/8d/%E9%AD%9A-oracle.svg
+  externalId: File:魚-oracle.svg
+  locator: Upload 2018-05-20T06:18:15Z; SHA-1 c16e8c95ebcb978e5fbb378ab508f62999eaa77b; SHA-256 67e8b30bf5fca681ee3aabad60a88fed54517c1e40d25ded338bc4caef611a89
+  revision: '2018-05-20T06:18:15Z'
+  snapshotHash: 67e8b30bf5fca681ee3aabad60a88fed54517c1e40d25ded338bc4caef611a89
+  retrievedAt: '2026-11-30T17:42:31Z'
+  supports:
+  - Exact selected SVG upload bytes
