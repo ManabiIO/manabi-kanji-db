@@ -56,6 +56,22 @@ class ProjectValidationTests(unittest.TestCase):
         self.assertIn("citation-only-source", sources)
         self.assertEqual(references, {})
 
+    def test_unicode_license_ref_is_accepted_for_scoped_references(self) -> None:
+        source = {
+            "id": "unicode-ucd-source", "author": "Unicode, Inc.", "project": "Unicode Character Database",
+            "url": "https://www.unicode.org/Public/17.0.0/ucd/", "license": "LicenseRef-Unicode-3.0",
+            "licenseVersion": "3.0", "licenseEvidenceURL": "https://www.unicode.org/license.txt",
+            "scope": "Only exact Unicode data fields covered by the Unicode License V3",
+            "attribution": "Unicode, Inc.", "modifications": "Selected the exact scoped data fields",
+            "sourceLanguage": "und", "upstream": [], "revision": "17.0.0", "sha256": None,
+            "acquisitionMethod": "test fixture", "retrievedAt": "2026-11-30T00:00:00Z",
+        }
+        sources, references = validate_registry(
+            {"version": 1, "sources": [source], "references": []}, Path("<test>")
+        )
+        self.assertIn("unicode-ucd-source", sources)
+        self.assertEqual(references, {})
+
     def test_project_validates_with_reviewed_story_content(self) -> None:
         claims, sources, references = validate(ROOT)
         self.assertGreaterEqual(claims, 709)
