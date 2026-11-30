@@ -186,3 +186,46 @@ view box. It preserves the path geometry unchanged and omits the SVG wrapper,
 metadata and unused definitions; the original SVG and exact upload remain pinned
 in the source manifest. No historical date or formation role is inferred from
 this image.
+
+## Reviewed whole-character images used by radical contexts
+
+`data/learner/radical-art-review.yaml` records the distinct use review for ten
+exact-subject images attached to radical heads: 山, 川, 日, 月, 木, 水, 火,
+目, 馬, and 鳥. The selected bytes, source revisions, licenses, and attribution
+remain the same assets listed above and in `assets/assets.yaml`; no replacement
+or new image was imported. Each reviewed caption identifies only the exact
+character and script form. The review rejects component-role or formation
+claims that are not supplied by the cited whole-character source. Other asset
+catalogue entries remain candidates and are kept separate from the renderable
+historical-form metadata.
+
+The per-file notices above retain the rights route for the selected Commons
+images. 日 uses the pinned Shuowen seal-script SVG at Commons revision
+1181977724, with the per-file Sears acknowledgement and permission route.
+Attribution and license metadata travel with each learner historical-form
+record; no new in-product credit text is introduced.
+
+## Additional standalone radical-head artwork
+
+Sixteen modern Shang oracle-bone vector transcriptions have file-level source records. Twelve are included as whole-character comparisons for matching classical radical families. 人, 玉, 長, and 雨 remain candidates pending a separate visual check of the normalized vector against the catalog glyph. Their provenance is retained separately from renderable learner metadata, without vector paths. Every file is pinned by its Commons description revision and upload hash in `assets/assets.yaml` and `commons-assets-provenance.json`; its ACClicense record names the Sinica font code and catalog. Commons public-domain releases and the underlying Sinica CC0 1.0 query grant are recorded separately. Captions identify the script form only. No date, evolution sequence, etymology, or compound-component role is inferred. The exact subject-to-family matches are:
+
+| Radical | Glyph | Learner export | Sinica font code | Catalog | Commons description revision | SHA-256 |
+| ---: | --- | --- | --- | ---: | --- |
+| 9 | 人 | Held | 42.F47D | 甲2940 · 合18901 | 1262886330 | `1a9a6d7381c638355756b11d6784c9400ec47f64510e80327ed99406c6222843` |
+| 18 | 刀 | Included | 42.E238 | 甲3085 · 合22474 | 1139351335 | `09621baf14dee610ed4162c8461f214cc977908b51669e9e37a6d9190f052c71` |
+| 30 | 口 | Included | 41.E513 | 甲1193 | 453255727 | `7564f8278e39d8c9843247525f96a84dcdd6468a72517b980d8aa8329825e048` |
+| 32 | 土 | Included | 43.F2A9 | 前5.10.2 · 合8490 | 453255847 | `7a1e09cf2d8794e2c6c18bedc2a617e5ea8ff2320d93fd0b32176d6e46d7b89e` |
+| 37 | 大 | Included | 43.E628 | 林1.9.6 | 959448991 | `7ce896d42930d699e4734c70734c22924c87910892e336c913d255f5f708825b` |
+| 38 | 女 | Included | 43.EC6E | 前7.36.1 · 合3298 | 904218954 | `d6b59136817026892de9c2fca17ee771e72e8cf96e7e914f86c7ff6943681187` |
+| 93 | 牛 | Included | 41.E431 | 乙6964 · 合9525 | 457657499 | `2165c80c272dd74b882ce1c08ca895907ba0bd7c467fe2d07bd48450e6f736a5` |
+| 96 | 玉 | Held | 41.E21A | 乙1144 · 合3990 | 457663218 | `5ba86da83f4ef92053e0346519f35bea59f818e6f39f6db734ac013c06b1cf67` |
+| 102 | 田 | Included | 43.F31B | 菁1.1 · 合6057 | 457670316 | `d25f2ec3d2ad5b7eea6e95660d3a015cc2c911d18910b8a30ab6e813c67162c3` |
+| 111 | 矢 | Included | 42.E802 | 甲3117 · 合4787 | 1093507309 | `7c6d9b274716f82bc21e78ad7f3d17de0f14e9049b4a5fd5eedaaa7bad5d13c2` |
+| 123 | 羊 | Included | 41.F800 | 佚450 · 合33949 | 1284176382 | `3277061542835c2c04708a0d60414b8d00e2f97148d152677138818630d3611f` |
+| 132 | 自 | Included | 41.F53A | 菁5.1 · 合137 | 926795597 | `df1432fc104f35de510b70f75048e7584beb9e44ebba9238d4611bb5adde7d30` |
+| 158 | 身 | Included | 44.E23D | 合822正 | 500589997 | `8ee783948ed2de09ec94320e5a722433fbf5045845c4b929d001bb87ad9c7c16` |
+| 168 | 長 | Held | 43.E211 | 後1.19.6 · 合27641 | 926970648 | `835108963c8e31b04354b14dc172984c9dd3ad2d8c5e219c60ee1b692658ee7c` |
+| 173 | 雨 | Held | 43.EA46 | 佚55 | 950115564 | `13b3a745130260f43f04b93ac56032719418e3b08d4932e20333ae0f904ded63` |
+| 195 | 魚 | Included | 43.EAFC | 前4.56.1 · 合10492 | 1175579642 | `67e8b30bf5fca681ee3aabad60a88fed54517c1e40d25ded338bc4caef611a89` |
+
+Included images are displayed only beside their matching radical family; the four held candidates remain reference-only and cannot pass Reader display gating. The independent source review excluded 心 when a graph depicts 月, and excluded 走 when the graph depicts 夭. Neither rejected image is packaged.
