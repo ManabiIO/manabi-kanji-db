@@ -11,6 +11,7 @@ from contextlib import closing
 from urllib.request import urlopen
 
 from . import database, learner_explainer, learner_geometry, learner_kanjidic
+from .learner_metadata import ASSET_NAME, release_metadata
 from .learner_kanjidic import compact_json
 
 APPLICATION_ID = 0x4D4B4442  # MKDB
@@ -126,6 +127,7 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
             conn.executescript(f"PRAGMA page_size=4096; PRAGMA foreign_keys=ON; PRAGMA application_id={APPLICATION_ID}; PRAGMA user_version={SCHEMA_VERSION};")
             conn.executescript(learner_kanjidic.SCHEMA + learner_explainer.SCHEMA)
             literals = learner_kanjidic.import_baseline(conn, paths["kanjidic2.xml.gz"], policy["records"])
+            conn.execute("INSERT INTO asset VALUES (?,?)", (ASSET_NAME, release_metadata(root, literals)))
             approved_projection(conn, review)
             info = learner_explainer.import_explainer(conn, review, root, paths["kanji-explanations.zip"],
                                                       paths["kanjivg.tar.gz"], literals)
