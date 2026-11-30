@@ -113,8 +113,98 @@ def release_metadata(root: Path, dictionary_characters: set[str]) -> bytes:
         "jlptLevels": {character: level for character, level in levels.items()
                        if character in dictionary_characters},
         "radicalForms": radical_forms(root, radical_context, dictionary_characters),
+        "radicalDetails": radical_details(root),
         "compoundReadingUsage": compound_reading_usage(root, dictionary_characters),
     }, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
+
+
+RADICAL_POSITIONS = {
+    "へん": "left",
+    "つくり": "right",
+    "かんむり": "top",
+    "あし": "bottom",
+    "たれ": "upperLeft",
+    "にょう": "lowerLeft",
+    "かまえ": "enclosure",
+}
+
+
+def radical_display_overrides(root: Path) -> dict[tuple[str, str], dict]:
+    document = yamlio.load(root / "data/learner/radical-display.yaml")
+    if document.get("version") != 1 or not isinstance(document.get("forms"), list):
+        raise ValueError("invalid radical display metadata")
+    references = {item["id"] for item in yamlio.load(root / "sources/registry.yaml")["references"]}
+    overrides = {}
+    for item in document["forms"]:
+        if (not 1 <= item["radicalNumber"] <= 214 or len(item["glyph"]) != 1
+                or not item.get("displayName")):
+            raise ValueError("invalid radical display form")
+        for key in ("displayNameReferences", "positionReferences"):
+            citations = item.get(key)
+            if key == "positionReferences" and "positionKind" not in item:
+                continue
+            if (not isinstance(citations, list) or not citations
+                    or any(reference not in references for reference in citations)):
+                raise ValueError(f"invalid radical display citations: {key}")
+        if "positionKind" in item and item["positionKind"] not in RADICAL_POSITIONS.values():
+            raise ValueError("invalid radical position")
+        identity = (str(item["radicalNumber"]), item["glyph"])
+        if identity in overrides:
+            raise ValueError("duplicate radical display form")
+        overrides[identity] = {key: value for key, value in item.items()
+                               if key not in {"radicalNumber", "glyph"}}
+    return overrides
+
+
+def radical_details(root: Path) -> dict[str, list[dict[str, str | list[str]]]]:
+    """Return additive display details without changing the richer radicalForms API."""
+    rows = yamlio.load(root / "data/radicals.yaml")["items"]
+    overrides = radical_display_overrides(root)
+    base_numbers = {row["id"]: str(row["kangxiNumber"]) for row in rows if row.get("kangxiNumber")}
+    forms = {}
+    for row in rows:
+        if row["id"] not in base_numbers:
+            continue
+        number = base_numbers[row["id"]]
+        glyph = "青" if number == "174" else unicodedata.normalize("NFKC", chr(0x2F00 + int(number) - 1))
+        forms[number] = [{
+            "glyph": glyph,
+            "reading": row["readingKana"],
+            "meaning": row["englishMeaning"],
+            "meaningReferences": [row["reference"]],
+        }]
+    if set(forms) != {str(number) for number in range(1, 215)}:
+        raise ValueError("expected all 214 dictionary radicals")
+
+    for row in rows:
+        base_id = row.get("variantOfId")
+        if not base_id or not str(base_id).isdigit():
+            continue
+        number = base_numbers.get(f"ka-radical-{int(base_id):03d}")
+        if not number:
+            continue
+        glyph = unicodedata.normalize("NFKC", row["literal"])
+        if glyph == "⺡":
+            glyph = "氵"
+        reading = row.get("readingKana")
+        if len(glyph) != 1 or not reading or any(item["glyph"] == glyph for item in forms[number]):
+            continue
+        form = {"glyph": glyph, "reading": reading}
+        position = (row.get("positionJapanese") or "").split(",", 1)[0]
+        if kind := RADICAL_POSITIONS.get(position):
+            form["positionKind"] = kind
+            form["positionReferences"] = [row["reference"]]
+        form.update(overrides.pop((number, glyph), {}))
+        forms[number].append(form)
+
+    # Display names may also describe a canonical form, so apply remaining
+    # overrides after all source variants have been collected.
+    for number, entries in forms.items():
+        for entry in entries:
+            entry.update(overrides.pop((number, entry["glyph"]), {}))
+    if overrides:
+        raise ValueError(f"radical display overrides have no exported form: {sorted(overrides)}")
+    return forms
 
 
 def _unicode_radical_crosswalk(root: Path) -> dict[int, str]:

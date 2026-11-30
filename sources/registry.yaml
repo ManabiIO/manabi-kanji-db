@@ -384,6 +384,40 @@ sources:
   revision: retrieved-2026-11-29
   acquisitionMethod: Public pages accessed over HTTPS; exact response bytes hashed
   retrievedAt: '2026-11-29T20:50:00Z'
+- id: kotobank-citation-only
+  author: Shogakukan and Kotobank contributors
+  project: Kotobank · Digital Daijisen
+  url: https://kotobank.jp/
+  license: LicenseRef-Citation-Only
+  licenseVersion: factual citation only
+  licenseEvidenceURL: https://kotobank.jp/
+  scope: Factual lexical and radical claims cited by exact public page only; no wording, images, or other expressive
+    material redistributed.
+  attribution: Kotobank (Shogakukan), Digital Daijisen entry
+  modifications: Paraphrased factual claims; no page text or images copied.
+  sourceLanguage: ja
+  upstream: []
+  revision: retrieved-2026-11-30
+  sha256: null
+  acquisitionMethod: Public page accessed over HTTPS; exact response bytes hashed
+  retrievedAt: '2026-11-30T17:43:35Z'
+- id: jitenon-citation-only
+  author: Kanji Jiten Online contributors
+  project: 漢字辞典オンライン · Jitenon
+  url: https://kanji.jitenon.jp/
+  license: LicenseRef-Citation-Only
+  licenseVersion: factual citation only
+  licenseEvidenceURL: https://kanji.jitenon.jp/
+  scope: Factual lexical and radical claims cited by exact public page only; no wording, images, or other expressive
+    material redistributed.
+  attribution: 漢字辞典オンライン (Jitenon), linked radical pages
+  modifications: Paraphrased factual claims; no page text or images copied.
+  sourceLanguage: ja
+  upstream: []
+  revision: retrieved-2026-11-30
+  sha256: null
+  acquisitionMethod: Public page accessed over HTTPS; exact response bytes hashed
+  retrievedAt: '2026-11-30T17:43:35Z'
 - id: openjlpt-kanji-levels
   author: OpenJLPT contributors, based on Jonathan Waller's JLPT Resources
   project: OpenJLPT kanji level estimates
@@ -791,6 +825,22 @@ sources:
   acquisitionMethod: Pinned Commons file page, ACClicense fontcode/catalog identity, explicit public-domain statement,
     and exact upload bytes; underlying Sinica query source is CC0 1.0.
   retrievedAt: '2026-11-30T17:42:31Z'
+- id: natubunko-radicals-citation-only
+  author: Natubunko
+  project: Natubunko Japanese radical index
+  url: https://natubunko.net/mame/kotoba03.html
+  license: LicenseRef-Citation-Only
+  licenseVersion: factual citation only
+  licenseEvidenceURL: https://natubunko.net/mame/kotoba03.html
+  scope: Factual radical-name spellings cross-checked with the index and linked radical entries only.
+  attribution: Natubunko, 漢字部首
+  modifications: Short factual spellings only; no definitions, examples, or page text copied.
+  sourceLanguage: ja
+  upstream: []
+  revision: retrieved-2026-11-30
+  sha256: null
+  acquisitionMethod: Public index accessed over HTTPS and linked entries checked for the recorded reading.
+  retrievedAt: '2026-11-30T18:32:11.576Z'
 references:
 - id: cuhk-wei-form-history
   source: cuhk-lexis-kanji-history
@@ -67765,6 +67815,36 @@ references:
   retrievedAt: '2026-11-29T20:50:00Z'
   supports:
   - Factual citation identifying 水 as the dictionary radical and 氵 as its side form
+- id: kotobank-sanzui
+  source: kotobank-citation-only
+  url: https://kotobank.jp/word/%E4%B8%89%E6%B0%B4-69762
+  externalId: 三水
+  locator: デジタル大辞泉; three-dot water radical name and reading
+  revision: retrieved-2026-11-30
+  snapshotHash: 4e54abf17344e4d9a7f69240af770e2caa5743eb6a2489828a88f5e1f83f0370
+  retrievedAt: '2026-11-30T17:43:35Z'
+  supports:
+  - Japanese name 三水 and reading さんずい for the 氵 form
+- id: jitenon-shitamizu
+  source: jitenon-citation-only
+  url: https://kanji.jitenon.jp/cat/bushu04007/shitamizu
+  externalId: 氺（したみず）
+  locator: Radical page; lower-position form and examples including 泰
+  revision: retrieved-2026-11-30
+  snapshotHash: 5412731e4235ab4e6807c207c47073d029bba7a22ee84761bf1edc2f2596d7ea
+  retrievedAt: '2026-11-30T17:43:35Z'
+  supports:
+  - Japanese name 下水 and reading したみず; bottom form and 泰 example
+- id: kotobank-shitamizu
+  source: kotobank-citation-only
+  url: https://kotobank.jp/word/%E4%B8%8B%E6%B0%B4-490082
+  externalId: 下水
+  locator: デジタル大辞泉; name reading for 下水
+  revision: retrieved-2026-11-30
+  snapshotHash: 547bbdfd00145b189d644540ae1f4a8fef2f76fd1dab8ca363107428fffdd788
+  retrievedAt: '2026-11-30T17:43:35Z'
+  supports:
+  - Japanese name 下水 and reading したみず
 - id: jiten-jue-common-readings
   source: jiten-global-frequency-2026-10-31
   url: https://jiten.moe/frequency-dictionaries
@@ -68162,3 +68242,13 @@ references:
   retrievedAt: '2026-11-30T17:42:31Z'
   supports:
   - Exact selected SVG upload bytes
+- id: natubunko-radical-names
+  source: natubunko-radicals-citation-only
+  url: https://natubunko.net/mame/kotoba03.html
+  externalId: 漢字部首
+  locator: Radical entries in the index and its linked stroke-count pages, matched by radical identity and reading.
+  revision: retrieved-2026-11-30
+  snapshotHash: 76132a4306f161c0ca78cf385f75f664ce00a386d626d0e220c7a617b4f9ce34
+  retrievedAt: '2026-11-30T18:32:11.576Z'
+  supports:
+  - Conventional written forms of selected Japanese radical names.
