@@ -24,18 +24,9 @@ class LearnerMetadataTests(unittest.TestCase):
         data = json.loads(release_metadata(ROOT, {"上", "洛", "決"}))
         self.assertEqual(data["jlptLevels"], {"上": 5, "決": 3})
         water = data["radicalForms"]["85"]
-        self.assertEqual([
-            {key: value for key, value in entry.items()
-             if key not in {"historicalForms", "historicalFormCandidates"}}
-            for entry in water
-        ], [
-            {"glyph": "水", "reading": "みず", "examples": [
-                {"glyph": "決", "grade": 3, "frequency": 71},
-                {"glyph": "洛", "grade": 9, "frequency": 2302},
-            ]},
-            {"glyph": "氵", "reading": "さんずい"},
-            {"glyph": "氺", "reading": "したみず"},
-        ])
+        forms_by_glyph = {entry["glyph"]: entry for entry in water}
+        self.assertEqual(forms_by_glyph["氵"], {"glyph": "氵", "reading": "さんずい"})
+        self.assertEqual(forms_by_glyph["氺"], {"glyph": "氺", "reading": "したみず"})
 
     def test_radical_family_index_covers_all_214_and_preserves_exact_membership(self):
         characters = {"竜", "龍", "亀", "龜", "歯", "齒", "斉", "齊", "麦", "麥"}

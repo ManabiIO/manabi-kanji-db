@@ -10,6 +10,7 @@ import xml.etree.ElementTree as ET
 import zlib
 from zipfile import ZipFile
 
+from scripts.generate_learner_reading_policy import apply_reviewed_visible_readings
 from kanjidb.learner_explainer import SCHEMA, apply_editorial_holds, apply_holds, donor_records, story_matches_drawing, write_block
 from kanjidb.learner_geometry import read_geometry
 from kanjidb import database, learner, learner_explainer, learner_kanjidic
@@ -17,6 +18,44 @@ from kanjidb.learner_kanjidic import character_record
 
 
 class StandaloneDictionaryTests(unittest.TestCase):
+    def test_unranked_readings_remain_visible_without_frequency_styling(self):
+        root = Path(__file__).resolve().parents[1]
+        display = json.loads((root / "data/learner/reading-display.json").read_text())
+        expected = {
+            "蔚": ("onyomiDisplayStyles", "ウツ"),
+            "遑": ("onyomiDisplayStyles", "コウ"),
+            "謎": ("onyomiDisplayStyles", "メイ"),
+        }
+        for character, (field, reading) in expected.items():
+            with self.subTest(character=character, reading=reading):
+                self.assertNotIn(reading, display["records"].get(character, {}).get(field, {}))
+
+    def test_unaligned_daimai_reading_does_not_rank_bai(self):
+        root = Path(__file__).resolve().parents[1]
+        display = json.loads((root / "data/learner/reading-display.json").read_text())
+        # 大枚(たいまい) has 枚=マイ, not the exact reading 枚=バイ.
+        style = display["records"]["枚"]["onyomiDisplayStyles"]["バイ"]
+        self.assertNotEqual(style, "lowerFrequency")
+
+    def test_reviewed_readings_remove_only_historical_style(self):
+        for character, reading in (("蔚", "ウツ"), ("遑", "コウ"), ("謎", "メイ")):
+            with self.subTest(character=character, reading=reading):
+                record = {
+                    "literal": character,
+                    "onyomi": [reading],
+                    "onyomiDisplayStyles": {reading: "historical"},
+                }
+                apply_reviewed_visible_readings(record)
+                self.assertNotIn("onyomiDisplayStyles", record)
+
+                ranked = {
+                    "literal": character,
+                    "onyomi": [reading],
+                    "onyomiDisplayStyles": {reading: "lowerFrequency"},
+                }
+                apply_reviewed_visible_readings(ranked)
+                self.assertEqual(ranked["onyomiDisplayStyles"][reading], "lowerFrequency")
+
     def test_pinned_explainer_donor_is_a_checked_in_source(self):
         root = Path(__file__).resolve().parents[1]
         donor = learner.source_path(Path("unused"), "kanji-explanations.zip")
