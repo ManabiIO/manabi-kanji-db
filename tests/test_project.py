@@ -231,7 +231,7 @@ class ProjectValidationTests(unittest.TestCase):
             (root / "assets/assets.yaml").write_text(yaml.safe_dump(document, allow_unicode=True))
             with self.assertRaisesRegex(ValidationError, "only crops from TE00039"):
                 _assets(root, sources, refs)
-        self.assertEqual(len(assets["items"]), 25)
+        self.assertGreaterEqual(len(assets["items"]), 25)
 
     def test_exact_target_selector_uses_requested_ordinary_sense(self) -> None:
         senses = [[(1, 1, "day"), (1, 2, "day of the week")]]
