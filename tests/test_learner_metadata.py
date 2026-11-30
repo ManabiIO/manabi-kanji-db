@@ -23,10 +23,37 @@ class LearnerMetadataTests(unittest.TestCase):
     def test_modern_levels_keep_unassigned_characters_empty(self):
         data = json.loads(release_metadata(ROOT, {"上", "洛", "決"}))
         self.assertEqual(data["jlptLevels"], {"上": 5, "決": 3})
-        water = data["radicalForms"]["85"]
-        forms_by_glyph = {entry["glyph"]: entry for entry in water}
-        self.assertEqual(forms_by_glyph["氵"], {"glyph": "氵", "reading": "さんずい"})
-        self.assertEqual(forms_by_glyph["氺"], {"glyph": "氺", "reading": "したみず"})
+        water = data["radicalDetails"]["85"]
+        self.assertEqual(water, [
+            {"glyph": "水", "reading": "みず", "meaning": "water",
+             "meaningReferences": ["kanji-alive-radicals-csv"]},
+            {"glyph": "氵", "reading": "さんずい", "displayName": "三水",
+             "displayNameReferences": ["kotobank-sanzui", "kanjipedia-water-radical"],
+             "positionKind": "left", "positionExample": "決",
+             "positionReferences": ["kotobank-sanzui", "kanjipedia-water-radical"]},
+            {"glyph": "氺", "reading": "したみず", "displayName": "下水",
+             "displayNameReferences": ["kotobank-shitamizu", "kanjipedia-water-radical"],
+             "positionKind": "bottom", "positionExample": "泰",
+             "positionReferences": ["jitenon-shitamizu", "kanjipedia-water-radical"]},
+        ])
+
+    def test_all_radicals_and_distinct_variant_positions(self):
+        radicals = json.loads(release_metadata(ROOT, set()))["radicalDetails"]
+        self.assertEqual(set(radicals), {str(number) for number in range(1, 215)})
+        for forms in radicals.values():
+            self.assertTrue(forms[0]["meaning"])
+            self.assertEqual(len(forms), len({form["glyph"] for form in forms}))
+        self.assertEqual(radicals["174"][0]["glyph"], "青")
+        self.assertEqual(radicals["178"][0]["glyph"], "韋")
+
+        for number, glyph, placement in (
+            ("9", "⺅", "left"), ("9", "𠆢", "top"),
+            ("140", "⺾", "top"), ("163", "⻏", "right"), ("170", "⻖", "left"),
+        ):
+            form, = (form for form in radicals[number] if form["glyph"] == glyph)
+            self.assertEqual(form["positionKind"], placement)
+        hand, = (form for form in radicals["64"] if form["reading"] == "てへん")
+        self.assertEqual(hand["displayName"], "手偏")
 
     def test_radical_family_index_covers_all_214_and_preserves_exact_membership(self):
         characters = {"竜", "龍", "亀", "龜", "歯", "齒", "斉", "齊", "麦", "麥"}
