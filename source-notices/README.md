@@ -35,6 +35,10 @@ fields or media. Each notice is retained beside a pinned source record in
   `assets/historical-forms/` use the per-file public-domain dedication and
   fallback recorded in the preserved notice and permission file. 山-oracle.svg
   is Wargaz's separate public-domain transcription.
+- **川 oracle image**: one Commons public-domain transcription from the Sinica
+  CC0 inscription 43.E993 is recorded separately in
+  `HISTORICAL-FORMS-NOTICE.md`. It is not a Sears-derived asset and uses no
+  Sears permission.
 - **Kanji Alive drawings**: three modern teaching illustrations (山, 木, 貝)
   under CC BY 4.0. The exact attribution is in
   `KANJI-ALIVE-ANIMATIONS-NOTICE.md`; these are not historical forms. Hints,

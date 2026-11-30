@@ -32,7 +32,7 @@ class LearnerMetadataTests(unittest.TestCase):
         self.assertEqual(form["assetID"], "commons-u5ddd-oracle-sinica-svg")
         self.assertIn("43.E993", form["caption"])
         self.assertEqual(form["sourceSHA256"], "ab53b9ee5d21822499b9f516f7c70f5825b2271304b5b5a6069c9b8976f5cd66")
-        self.assertEqual(form["license"], "CC0 1.0")
+        self.assertEqual(form["license"], "Public domain")
         self.assertEqual(form["viewBox"], [0, 0, 300, 300])
         self.assertEqual(len(form["paths"]), 1)
         self.assertTrue(form["paths"][0].startswith("M"))

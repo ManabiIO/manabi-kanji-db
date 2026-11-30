@@ -165,3 +165,24 @@ has no painted effect because the path specifies no stroke. That inert width
 is omitted; black fill becomes app foreground color. No general style parsing
 or additional SVG elements, resources, transforms or path commands are admitted.
 山 retains its separate, unchanged bronze transcription, with its own Sears credit.
+
+## 川 oracle image: Commons public-domain transcription of a Sinica CC0 source
+
+The learner metadata includes one modern vector transcription of 川 from Sinica
+inscription 43.E993 (前4.13.3 合10161 賓組). Commons identifies the exact image as
+File:川-oracle.svg and credits that Sinica record. The creator is Micheletb;
+the original SVG is pinned as `assets/historical-forms/川-oracle.svg` with
+SHA-256 `ab53b9ee5d21822499b9f516f7c70f5825b2271304b5b5a6069c9b8976f5cd66`.
+
+Commons file description revision 1180605888 records the image-specific
+public-domain statement and says the underlying Sinica image is under CC0 1.0.
+Sinica's grant is documented at
+<https://xiaoxue.iis.sinica.edu.tw/License/License>. We acknowledge Micheletb
+via Wikimedia Commons and Sinica Database image 43.E993; no Sears attribution
+or permission is inferred for this work.
+
+The learner export embeds the single untransformed SVG path with its 300 by 300
+view box. It preserves the path geometry unchanged and omits the SVG wrapper,
+metadata and unused definitions; the original SVG and exact upload remain pinned
+in the source manifest. No historical date or formation role is inferred from
+this image.
