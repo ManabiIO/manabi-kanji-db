@@ -29,6 +29,7 @@ class LearnerMetadataTests(unittest.TestCase):
         self.assertEqual(radical["readingEvidence"], ["reading-example-u5ddd-donor-v26"])
         form, = radical["historicalForms"]
         self.assertEqual(form["kind"], "historical-transcription")
+        self.assertEqual(form["assetID"], "commons-u5ddd-oracle-sinica-svg")
         self.assertIn("43.E993", form["caption"])
         self.assertEqual(form["sourceSHA256"], "ab53b9ee5d21822499b9f516f7c70f5825b2271304b5b5a6069c9b8976f5cd66")
         self.assertEqual(form["license"], "CC0 1.0")

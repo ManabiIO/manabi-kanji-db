@@ -79,7 +79,7 @@ def _historical_form(root: Path, item: dict) -> dict:
     if len(paths) != 1 or paths[0].get("transform") or not paths[0].get("d"):
         raise ValueError("historical form must contain one untransformed vector path")
     return {
-        key: item[key] for key in ("kind", "title", "caption", "sourceURL", "sourceRevision",
+        key: item[key] for key in ("kind", "assetID", "title", "caption", "sourceURL", "sourceRevision",
                                    "sourceSHA256", "attribution", "license", "licenseURL")
     } | {"viewBox": [0, 0, 300, 300], "paths": [paths[0].get("d")]}
 
