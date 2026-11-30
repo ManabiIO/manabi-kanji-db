@@ -1,6 +1,8 @@
 """Prepare the optional metadata used by the Reader kanji dictionary."""
 import json
+import hashlib
 import unicodedata
+import xml.etree.ElementTree as ET
 from collections import defaultdict
 from pathlib import Path
 
@@ -15,15 +17,16 @@ def release_metadata(root: Path, dictionary_characters: set[str]) -> bytes:
     if any(len(character) != 1 or type(level) is not int or not 1 <= level <= 5
            for character, level in levels.items()):
         raise ValueError("invalid modern JLPT estimate")
+    radical_context = yamlio.load(root / "data/learner/radical-47.yaml")["radicals"]
     return json.dumps({
         "jlptLevels": {character: level for character, level in levels.items()
                        if character in dictionary_characters},
-        "radicalForms": radical_forms(root),
+        "radicalForms": radical_forms(root, radical_context),
         "compoundReadingUsage": compound_reading_usage(root, dictionary_characters),
     }, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
 
 
-def radical_forms(root: Path) -> dict[str, list[dict[str, str]]]:
+def radical_forms(root: Path, radical_context: dict | None = None) -> dict[str, list[dict[str, str]]]:
     rows = yamlio.load(root / "data/radicals.yaml")["items"]
     base_numbers = {row["id"]: row["kangxiNumber"] for row in rows if row.get("kangxiNumber")}
     forms = defaultdict(list)
@@ -42,7 +45,43 @@ def radical_forms(root: Path) -> dict[str, list[dict[str, str]]]:
         reading = row.get("readingKana")
         if len(glyph) == 1 and reading and all(item["glyph"] != glyph for item in forms[number]):
             forms[number].append({"glyph": glyph, "reading": reading})
-    return dict(forms)
+    result = dict(forms)
+    for number, context in (radical_context or {}).items():
+        number = str(number)
+        canonical = context["literal"]
+        matches = [item for item in result.get(number, []) if item["glyph"] == canonical]
+        entry = matches[0] if matches else {"glyph": canonical}
+        if matches:
+            result[number].remove(entry)
+        entry.update({key: context[key] for key in
+                      ("displayName", "meaning", "searchAliases", "readingEvidence", "relatedCharacters")})
+        # A verified modern Japanese name replaces the imported candidate reading
+        # for this one display form; other radical forms remain unchanged.
+        entry["reading"] = context["displayName"]
+        if context.get("historicalForms"):
+            entry["historicalForms"] = [_historical_form(root, item) for item in context["historicalForms"]]
+        result.setdefault(number, []).insert(0, entry)
+    return result
+
+
+def _historical_form(root: Path, item: dict) -> dict:
+    path = root / item["asset"]
+    if path.is_symlink() or not path.is_file() or not path.resolve(strict=True).is_relative_to(root.resolve(strict=True)):
+        raise ValueError("historical form asset must be a regular file inside the repository")
+    data = path.read_bytes()
+    digest = hashlib.sha256(data).hexdigest()
+    if digest != item["sourceSHA256"]:
+        raise ValueError("historical form asset bytes do not match the pinned source hash")
+    svg = ET.fromstring(data)
+    if svg.tag != "{http://www.w3.org/2000/svg}svg" or svg.get("viewBox") != "0 0 300 300":
+        raise ValueError("unsupported pinned historical form SVG geometry")
+    paths = svg.findall(".//{http://www.w3.org/2000/svg}path")
+    if len(paths) != 1 or paths[0].get("transform") or not paths[0].get("d"):
+        raise ValueError("historical form must contain one untransformed vector path")
+    return {
+        key: item[key] for key in ("kind", "title", "caption", "sourceURL", "sourceRevision",
+                                   "sourceSHA256", "attribution", "license", "licenseURL")
+    } | {"viewBox": [0, 0, 300, 300], "paths": [paths[0].get("d")]}
 
 
 def reading_frequency(matching: int, candidates: int, aligned: int) -> str | None:

@@ -19,6 +19,30 @@ class LearnerMetadataTests(unittest.TestCase):
             {"glyph": "氺", "reading": "したみず"},
         ])
 
+    def test_radical_47_uses_verified_japanese_name_and_explicit_history_link(self):
+        data = json.loads(release_metadata(ROOT, {"川", "州"}))
+        radical, = data["radicalForms"]["47"]
+        self.assertEqual(radical["glyph"], "川")
+        self.assertEqual(radical["reading"], "かわ")
+        self.assertEqual(radical["displayName"], "かわ")
+        self.assertEqual(radical["searchAliases"], ["巛", "⼮"])
+        self.assertEqual(radical["readingEvidence"], ["reading-example-u5ddd-donor-v26"])
+        form, = radical["historicalForms"]
+        self.assertEqual(form["kind"], "historical-transcription")
+        self.assertIn("43.E993", form["caption"])
+        self.assertEqual(form["sourceSHA256"], "ab53b9ee5d21822499b9f516f7c70f5825b2271304b5b5a6069c9b8976f5cd66")
+        self.assertEqual(form["license"], "CC0 1.0")
+        self.assertEqual(form["viewBox"], [0, 0, 300, 300])
+        self.assertEqual(len(form["paths"]), 1)
+        self.assertTrue(form["paths"][0].startswith("M"))
+        connection, = radical["relatedCharacters"]
+        self.assertEqual(connection["literal"], "州")
+        self.assertEqual(connection["relation"], "historical-context")
+        self.assertIn("not a claim that 川 is a semantic component", connection["rationale"])
+        self.assertEqual(connection["claimEvidence"], [
+            "donor-6e876288beac94d62e8eb88f", "donor-6fa2924aa1648c65690a8915",
+        ])
+
     def test_compound_evidence_contains_both_pronunciations(self):
         data = json.loads(release_metadata(ROOT, {"決", "洛"}))
         usage, = data["compoundReadingUsage"]["決"]
