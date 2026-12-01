@@ -24,8 +24,9 @@ class LearnerVerificationTests(unittest.TestCase):
         self.conn.execute("INSERT INTO kanjidic_glyph VALUES (?,?,?)", (
             scalar, len(raw), zlib.compress(raw, wbits=-15),
         ))
-        part = {"id": "left", "shape": "木", "roles": ["Meaning"]}
-        learner_explainer.write_block(self.conn, 0, [(scalar, {"character": literal, "components": [part]})])
+        part = {"id": "left", "shape": "木", "roles": ["Meaning"], "strokes": [0]}
+        self.record = {"character": literal, "strokes": [{"id": "s1", "path": "M0 0L1 1"}], "components": [part]}
+        learner_explainer.write_block(self.conn, 0, [(scalar, self.record)])
         self.conn.execute("INSERT INTO component_membership VALUES (?,?,?,?,?)", (
             scalar, "left", "木", "木", "Meaning",
         ))
@@ -51,6 +52,62 @@ class LearnerVerificationTests(unittest.TestCase):
         self.conn.execute("UPDATE explainer_glyph SET byte_offset=1")
         with self.assertRaisesRegex(ValueError, "invalid learner glyph range"):
             learner.verify_lookup_payloads(self.conn)
+
+    def replace_explainer_record(self, record):
+        raw = json.dumps(record).encode()
+        self.conn.execute("UPDATE explainer_block SET decoded_size=?, payload=?", (len(raw), zlib.compress(raw, wbits=-15)))
+        self.conn.execute("UPDATE explainer_glyph SET byte_length=?", (len(raw),))
+
+    def test_rejects_oversized_or_extended_deflate_streams(self):
+        original, = self.conn.execute("SELECT payload FROM explainer_block").fetchone()
+        for data, error in (
+            (original + b"trailer", "invalid DEFLATE payload for explainer block"),
+            (original + b"\0" * learner.MAX_EXPLAINER_BLOCK_BYTES, "invalid compressed size"),
+            (original[:-1], "invalid DEFLATE payload for explainer block"),
+        ):
+            with self.subTest(message=error, length=len(data)):
+                self.conn.execute("UPDATE explainer_block SET payload=?", (data,))
+                with self.assertRaisesRegex(ValueError, error):
+                    learner.verify_lookup_payloads(self.conn)
+        self.conn.execute("UPDATE explainer_block SET payload=?, decoded_size=1", (original,))
+        with self.assertRaisesRegex(ValueError, "DEFLATE payload exceeds declared size"):
+            learner.verify_lookup_payloads(self.conn)
+
+    def test_rejects_oversized_decoded_blocks_and_individual_cards(self):
+        for limit, error in (
+            (learner.MAX_EXPLAINER_BLOCK_BYTES, "invalid decoded size for explainer block"),
+            (learner.MAX_EXPLAINER_GLYPH_BYTES, "invalid learner glyph range"),
+        ):
+            with self.subTest(limit=limit):
+                self.replace_explainer_record(self.record | {"explanation": "a" * limit})
+                with self.assertRaisesRegex(ValueError, error):
+                    learner.verify_lookup_payloads(self.conn)
+
+    def test_rejects_cards_with_extra_strokes_or_invalid_indexes(self):
+        self.replace_explainer_record(self.record | {"strokes": self.record["strokes"] * (learner.MAX_EXPLAINER_STROKES + 1)})
+        with self.assertRaisesRegex(ValueError, "invalid learner strokes"):
+            learner.verify_lookup_payloads(self.conn)
+        part, = self.record["components"]
+        for index in (True, 0.5, -1, 1):
+            with self.subTest(index=index):
+                self.replace_explainer_record(self.record | {"components": [part | {"strokes": [index]}]})
+                with self.assertRaisesRegex(ValueError, "invalid learner component stroke indexes"):
+                    learner.verify_lookup_payloads(self.conn)
+
+    def test_rejects_oversized_learner_metadata_by_byte_count(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "learner.sqlite"
+            with closing(sqlite3.connect(path)) as conn:
+                conn.executescript(f"""
+                    PRAGMA application_id={learner.APPLICATION_ID};
+                    PRAGMA user_version={learner.SCHEMA_VERSION};
+                    CREATE TABLE asset(name TEXT PRIMARY KEY, data BLOB NOT NULL) WITHOUT ROWID;
+                """)
+                metadata = json.dumps({"note": "日" * (learner.MAX_LEARNER_METADATA_BYTES // 3)}, ensure_ascii=False)
+                conn.execute("INSERT INTO asset VALUES (?,?)", (learner.ASSET_NAME, metadata))
+                conn.commit()
+            with self.assertRaisesRegex(ValueError, f"{learner.ASSET_NAME} must contain 1 to {learner.MAX_LEARNER_METADATA_BYTES} bytes"):
+                learner.verify_learner(path, learner.digest(path))
 
     def test_rejects_component_index_disagreement_with_the_card(self):
         self.conn.execute("UPDATE component_membership SET role='Sound'")
