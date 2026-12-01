@@ -20,16 +20,16 @@ from kanjidb.learner_kanjidic import character_record
 class StandaloneDictionaryTests(unittest.TestCase):
     def test_selected_roles_connect_the_packaged_family_in_both_directions(self):
         root = Path(__file__).resolve().parents[1]
-        from kanjidb.learner import source_path
-        with ZipFile(source_path(root, "kanji-explanations.zip")) as archive:
+        with ZipFile(learner.source_path(root, "kanji-explanations.zip")) as archive:
             records = donor_records(archive)
         worker = records["働"]["components"][0]
         worker.update(canonical="人", roles=["Meaning"])
         neutral = copy.deepcopy(records["朋"])
-        learner_explainer.connect_selected_families(records, {("人", "Meaning")})
-        self.assertIn("作", worker["relatedByRole"]["Meaning"])
         person = next(part for part in records["作"]["components"] if part["canonical"] == "人")
-        self.assertIn("働", person["relatedByRole"]["Meaning"])
+        person["relatedByRole"]["Meaning"] = ["住", "代"]
+        learner_explainer.connect_selected_families(records, {("人", "Meaning"): {"働"}})
+        self.assertEqual(person["relatedByRole"]["Meaning"], ["住", "代", "働"])
+        self.assertIn("作", worker["relatedByRole"]["Meaning"])
         whole = next(use for use in records["人"]["usedAsComponent"] if use["role"] == "Meaning")
         self.assertIn("働", whole["characters"])
         self.assertEqual(records["朋"], neutral)
