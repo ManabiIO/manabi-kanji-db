@@ -128,6 +128,36 @@ class LearnerVerificationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "missing learner component membership"):
             learner.verify_lookup_payloads(self.conn)
 
+    def test_standalone_manifest_requires_a_lowercase_sha256_generation(self):
+        row, = self.conn.execute("SELECT data FROM asset WHERE name='manifest.json'").fetchone()
+        manifest = json.loads(row)
+        expected = learner.verify_lookup_payloads(self.conn)
+        with self.assertRaisesRegex(ValueError, "manifest generation"):
+            learner.verify_lookup_payloads(self.conn, require_generation=True)
+
+        for value in (123, "", "A" * 64, "g" * 64, "a" * 63, "a" * 65):
+            with self.subTest(value=value):
+                self.conn.execute("UPDATE asset SET data=? WHERE name='manifest.json'", (
+                    json.dumps(manifest | {"generation": value}),
+                ))
+                with self.assertRaisesRegex(ValueError, "manifest generation"):
+                    learner.verify_lookup_payloads(self.conn, require_generation=True)
+
+        self.conn.execute("UPDATE asset SET data=? WHERE name='manifest.json'", (
+            json.dumps(manifest | {"generation": "0123456789abcdef" * 4}),
+        ))
+        self.assertEqual(learner.verify_lookup_payloads(self.conn, require_generation=True), expected)
+
+    def test_rejects_empty_or_oversized_standalone_files_before_hashing(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "learner.sqlite"
+            for size in (0, learner.MAX_LEARNER_DATABASE_BYTES, learner.MAX_LEARNER_DATABASE_BYTES + 1):
+                with self.subTest(size=size):
+                    with path.open("wb") as stream:
+                        stream.truncate(size)
+                    with self.assertRaisesRegex(ValueError, "learner database size"):
+                        learner.verify_learner(path, "0" * 64)
+
     def test_rejects_wal_sidecars_beside_an_exact_main_file(self):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "learner.sqlite"
