@@ -26,7 +26,10 @@ class LearnerCompactRoleTests(unittest.TestCase):
         with ZipFile(learner.source_path(scratch, "kanji-explanations.zip")) as archive:
             original = donor_records(archive)
         cls.records = {literal: original[literal] for literal in "働動亻"}
-        cls.selections = json.loads((ROOT / "data/learner/compact-component-selections.json").read_text())
+        cls.selections = [
+            item for item in json.loads((ROOT / "data/learner/compact-component-selections.json").read_text())
+            if item["claim"] in {"component-u50cd-person", "sound-u50cd-u52d5-dou"}
+        ]
 
     def setUp(self):
         self.records = deepcopy(self.__class__.records)

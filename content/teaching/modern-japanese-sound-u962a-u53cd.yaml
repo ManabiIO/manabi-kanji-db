@@ -4,9 +4,9 @@ subject:
   type: occurrence
   structure: kv-962a
   occurrence: kvg:0962a-g2
-revision: 08de50d14649f2618dad75ead8544e59c2df0b83af832c8d72a50cca6cafee30
+revision: b70b6511f4ace8f015406f676fe32185f6af207aa78c8a5d90752782fc60c3d1
 localizedRevision: 08de50d14649f2618dad75ead8544e59c2df0b83af832c8d72a50cca6cafee30
-status: candidate
+status: approved
 claimText: 反 signals ハン in 阪, as in 阪神.
 targetLanguage: ja
 locale: en
@@ -31,7 +31,17 @@ evidence:
 - reference: jmdict-furigana-2.3.1-2026-10-25-ruby
   claimField: claimText
   supportType: exact-single-character-ruby
-  selector: row=21298; text=阪神; reading=はんしん; Unicode scalar index=0 (zero-based);
-    ruby=阪; rt=はん
+  selector: row=21298; text=阪神; reading=はんしん; Unicode scalar index=0 (zero-based); ruby=阪; rt=はん
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='阪']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ハン']
 review:
-  state: pending
+  state: approved
+  reviewer: OpenAI Codex independent dictionary-source review agent
+  reviewedAt: '2026-11-30'
+  claimRevision: b70b6511f4ace8f015406f676fe32185f6af207aa78c8a5d90752782fc60c3d1
+  sourceRevision: jmdict-e-2026-11-27:2026-11-27:3e798b3387e5667f240732dda5b6f0541b77fa700da90f235d680ffbd709de43|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjipedia:page
+    retrieved 2026-11-30:c66cf2038737a6da4fd756e4be3bb791aaad50d34aecf6ce7d665847460654d2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8f11a688b2ec7d6e5548e5b4cb329d14f0bf7ce197c50413e6fae641e9af0031
+  rationale: Independently checked the exact component occurrence, KANJIDIC2 on reading, and spelling/reading/ruby evidence
+    against the pinned sources; this is agent review, not human signoff.

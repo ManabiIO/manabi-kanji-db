@@ -18,6 +18,10 @@ CJK_RADICALS_SHA256 = "826f83be25cd18fb8a5015a514704504e1982e840ea14d058bf583e1c
 KANJIDIC_SHA256 = "65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4"
 
 
+def katakana(text):
+    return "".join(chr(ord(char) + 96) if "ぁ" <= char <= "ゖ" else char for char in text)
+
+
 def _normalize_svg_path(data: str) -> str:
     token_pattern = re.compile(r"[A-Za-z]|[-+]?(?:\d+\.\d*|\.\d+|\d+)(?:[eE][-+]?\d+)?")
     tokens = []
