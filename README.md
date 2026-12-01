@@ -120,6 +120,37 @@ their digest in the public filename.
 Its Linux/amd64 Python image is pinned by digest because the SQLite writer and zlib
 can change the download hash across environments. The learner artifact includes its checksum.
 
+### Published standalone learner artifact receipt
+
+The live Reader asset is
+[`manabi-kanji-ec6b7ae600625daac138f13022529d23b4da9dcb43d8c948f46b406f94cb813a.sqlite`](https://manabi.io/media/dictionaries/kanji/manabi-kanji-ec6b7ae600625daac138f13022529d23b4da9dcb43d8c948f46b406f94cb813a.sqlite),
+22,401,024 bytes with SHA-256
+`ec6b7ae600625daac138f13022529d23b4da9dcb43d8c948f46b406f94cb813a`.
+It is pinned by `ManabiDictionaries` commit
+`a252d8f1b1cf9341e92699b5898b0a58a320191d` in
+`Sources/ManabiDictionaries/DebugKanjiAssets.generated.swift`. The server
+returned HTTP 200 with the expected content length on 2026-12-01. The installed
+consumer copy passed `verify-learner`, including 783 metadata citations,
+13,108 dictionary records, 6,681 explainer glyphs, and 14,074 component
+memberships.
+
+Producer source is merged commit
+`97af7395b65629601cd964bb58989929c919bbbc` (tree
+`e166a441dd59ed1f3db4103f7f210debcafed62b`), the merge of [PR #17](https://github.com/ManabiIO/manabi-kanji-db/pull/17), whose head
+was `d40569ebe06ed54f926f34e200f4c3f823357327`. Two task-owned rebuilds of
+that exact source tree on macOS 27.0.1 arm64 using Python 3.14.6, PyYAML 6.0.3,
+SQLite 3.53.4, and zlib 1.2.12 were byte-identical to the live asset at the
+same SHA; the output passed `verify-learner`. The build inputs were
+KANJIDIC2 `65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4`,
+the explainer archive `707c16fb4fbf0ce4301052bdee86bf7effcd349c5006e7fd935e97062296134d`,
+and KanjiVG `6131533e905365c1c0b0aa763eb24c53483e12874e15b654c94f07b7bfd36365`.
+A separate rebuild with Python 3.13.5 and SQLite 3.47.1 produced SHA-256
+`cfb6591c08feb007ad6b87962e96890b3637cf854d23194b532c64b44a82ee5c` at the
+same file size and with the same validated records. Comparison found identical
+schema and table rows except for the manifest's `generation`; the 60 differing
+bytes were that field and SQLite's header writer-version bytes. This records
+why the SQLite writer version is part of the artifact identity.
+
 ## Research and authoring edition
 
 The `build` and `package` commands below create the research overlay. Its
