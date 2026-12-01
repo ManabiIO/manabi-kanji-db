@@ -45,9 +45,11 @@ class StandaloneDictionaryTests(unittest.TestCase):
             for selection in selections:
                 review.execute("UPDATE current_approved_claim SET text_revision=? WHERE id=?",
                                (selection["textRevision"], selection["claim"]))
-            learner_explainer.apply_history_selections(records, review, selections)
-            for c in records:
+            learner_explainer.apply_history_selections(records, review, selections, include_claim_id=True)
+            for selection in selections:
+                c = selection["character"]
                 self.assertEqual(records[c]["reviewedHistory"], {
+                    "claimID": selection["claim"],
                     "text": "Reviewed lesson", "sourceTitle": "漢字ペディア",
                     "sourceURL": "https://www.kanjipedia.jp/kanji/" + c,
                 })

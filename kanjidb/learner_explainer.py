@@ -172,7 +172,7 @@ def compact_selector(evidence, references, claim, support, source_prefix="", fie
     return rows[0]
 
 
-def apply_history_selections(records, research, selections):
+def apply_history_selections(records, research, selections, *, include_claim_id=False):
     """Add only independently approved, source-bound character history notes."""
     for selection in selections:
         row = research.execute("""
@@ -194,6 +194,8 @@ def apply_history_selections(records, research, selections):
             raise ValueError(f"competing history lessons for {selection['character']}")
         text, title, url = row
         record["reviewedHistory"] = {"text": text, "sourceTitle": title, "sourceURL": url}
+        if include_claim_id:
+            record["reviewedHistory"]["claimID"] = selection["claim"]
 
 
 def sound_example_rank(peer, part, reading):
@@ -491,7 +493,7 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
     apply_editorial_holds(records, holds, DONOR_SHA256, reviewed_claim_ids)
     connect_component_roles(records)
     history_selections = json.loads((root / "data/learner/history-selections.json").read_text())
-    apply_history_selections(records, research, history_selections)
+    apply_history_selections(records, research, history_selections, include_claim_id=True)
     select_family_previews(records, ranked_characters or set())
     for literal, record in sorted(records.items(), key=lambda item: ord(item[0])):
         if literal in stories:
