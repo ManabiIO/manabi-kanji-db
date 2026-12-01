@@ -1,0 +1,96 @@
+import json
+import sqlite3
+import tempfile
+import unittest
+from copy import deepcopy
+from pathlib import Path
+from zipfile import ZipFile
+
+from kanjidb import database, learner
+from kanjidb.learner_explainer import (
+    apply_compact_selections, connect_component_roles, donor_records,
+)
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class LearnerCompactRoleTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        scratch = Path(cls.enterClassContext(tempfile.TemporaryDirectory()))
+        research_path = scratch / "research.sqlite"
+        database.build(ROOT, research_path)
+        cls.research = sqlite3.connect(research_path)
+        cls.addClassCleanup(cls.research.close)
+        with ZipFile(learner.source_path(scratch, "kanji-explanations.zip")) as archive:
+            original = donor_records(archive)
+        cls.records = {literal: original[literal] for literal in "働動亻"}
+        cls.selections = json.loads((ROOT / "data/learner/compact-component-selections.json").read_text())
+
+    def setUp(self):
+        self.records = deepcopy(self.__class__.records)
+        self.addCleanup(self.research.rollback)
+
+    def test_compact_role_and_reverse_lists_use_approved_values(self):
+        apply_compact_selections(self.records, self.research, self.selections)
+        connect_component_roles(self.records)
+        meaning, sound = self.records["働"]["components"]
+        self.assertEqual((meaning["shape"], meaning["roles"], meaning["label"]), ("亻", ["Meaning"], "person"))
+        self.assertEqual((sound["shape"], sound["roles"], sound["label"]), ("動", ["Sound"], "ドウ"))
+        self.assertEqual(sound["readingRelationship"]["usefulExamples"], [
+            {"word": "労働", "reading": "ろうどう", "kanjiReading": "どう"},
+        ])
+        self.assertEqual(self.records["亻"]["usedAsComponent"], [{"role": "Meaning", "characters": ["働"]}])
+        self.assertEqual(self.records["動"]["usedAsComponent"], [{"role": "Sound", "characters": ["働"]}])
+
+    def test_selection_cannot_supply_unreviewed_display_values(self):
+        selection = next(item for item in self.selections if item["claim"] == "sound-u50cd-u52d5-dou")
+        for key, value in (("label", "unreviewed"), ("reading", "トウ"), ("example", {"word": "働く"})):
+            with self.subTest(key=key), self.assertRaisesRegex(ValueError, "select only a claim"):
+                apply_compact_selections(self.records, self.research, [{**selection, key: value}])
+
+    def test_stale_and_withdrawn_clues_are_omitted(self):
+        meaning, sound = self.records["働"]["components"]
+        self.research.execute("UPDATE claim SET status='withheld' WHERE id='component-u50cd-person'")
+        for stale_key in ("revision", "textRevision"):
+            with self.subTest(stale_key=stale_key):
+                selections = [
+                    ({**selection, stale_key: "0" * 64} if selection["claim"] == "sound-u50cd-u52d5-dou"
+                     else selection)
+                    for selection in self.selections
+                ]
+                apply_compact_selections(self.records, self.research, selections)
+                self.assertEqual((meaning["roles"], sound["roles"]), (["Part"], ["Part"]))
+
+    def test_exact_example_segment_must_match_the_reviewed_on_reading(self):
+        self.research.execute("""
+            UPDATE claim_evidence SET selector=replace(selector, 'rt=どう', 'rt=はたら')
+            WHERE claim_id='sound-u50cd-u52d5-dou' AND support_type='exact-single-character-ruby'
+        """)
+        with self.assertRaisesRegex(ValueError, "reviewed on reading does not match the exact example ruby"):
+            apply_compact_selections(self.records, self.research, self.selections)
+
+    def test_final_roles_remove_stale_links_keep_rank_and_deduplicate_repeated_occurrences(self):
+        def wood(roles, related, *, shape="木", canonical=None):
+            return {
+                "shape": shape, "canonical": canonical, "roles": roles, "related": related,
+                "relatedByRole": {"Meaning": related},
+            }
+
+        records = {
+            "木": {"components": [], "usedAsComponent": [
+                {"role": "Meaning", "characters": ["森", "休", "林", "林"]},
+                {"role": "Picture", "characters": ["休"]},
+            ]},
+            "林": {"components": [wood(["Meaning"], ["休", "林", "材"]), wood(["Meaning"], ["森"])]},
+            "森": {"components": [wood(["Meaning"], ["林"])], "usedAsComponent": []},
+            "材": {"components": [wood(["Meaning"], [], shape="朩", canonical="木")]},
+            "休": {"components": [wood(["Part"], ["森"])]},
+        }
+        connect_component_roles(records)
+        self.assertEqual(records["木"]["usedAsComponent"], [{"role": "Meaning", "characters": ["森", "林", "材"]}])
+        self.assertEqual(records["林"]["components"][0]["relatedByRole"], {"Meaning": ["材", "森"]})
+        self.assertEqual(records["林"]["components"][0]["related"], ["材", "森"])
+        self.assertEqual(records["休"]["components"][0]["relatedByRole"], {})
+        self.assertEqual(records["休"]["components"][0]["related"], [])

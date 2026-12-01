@@ -1,7 +1,7 @@
 """Generate individual kanji compound-reading evidence from pinned inputs.
 
 Run from the Manabi Kanji DB checkout with:
-python -m scripts.build_compound_reading_usage LEARNER.sqlite READING_FACTS.json.gz JMdict_e.xml OUTPUT.json
+python -m scripts.build_compound_reading_usage LEARNER.sqlite READING_FACTS.json.gz JMdict_e.gz OUTPUT.json
 """
 import argparse
 from collections import Counter, defaultdict
@@ -9,6 +9,7 @@ from contextlib import closing
 from dataclasses import dataclass, field
 import gzip
 import hashlib
+from io import BytesIO
 import json
 from pathlib import Path
 import sqlite3
@@ -16,9 +17,11 @@ import unicodedata
 import xml.etree.ElementTree as ET
 import zlib
 
+from kanjidb import yamlio
 from kanjidb.learner_metadata import reading_frequency
 
 
+JMDICT_AUDIT_REFERENCE = "jmdict-jue-nonarchaic-audit"
 RANK_LIMIT = 50_000
 RANKS = ("globalRank", "novelRank")
 OLD_SPELLING = {"word containing out-dated kanji or kanji usage", "rarely used kanji form", "search-only kanji form"}
@@ -75,10 +78,10 @@ def reading_selections(database):
     return selections
 
 
-def current_pairs(path, candidates):
+def current_pairs(xml, candidates):
     surfaces = {surface for surface, _ in candidates}
     modern = set()
-    parser = ET.iterparse(path, events=("start", "end"))
+    parser = ET.iterparse(xml, events=("start", "end"))
     _, root = next(parser)
     for event, entry in parser:
         if event != "end" or entry.tag != "entry":
@@ -202,6 +205,24 @@ def samples(facts, audit, selections):
     return dict(result)
 
 
+def load_lexical_audit(path, reference):
+    archive = path.read_bytes()
+    digest = hashlib.sha256(archive).hexdigest()
+    if digest != reference["snapshotHash"]:
+        raise ValueError(f"JMdict audit archive does not match reference {reference['id']}: {digest}")
+    try:
+        xml = gzip.decompress(archive)
+    except (OSError, EOFError, zlib.error) as exc:
+        raise ValueError("expected a gzipped JMdict XML archive") from exc
+    if not xml.startswith(b"<?xml"):
+        raise ValueError("JMdict archive must contain XML")
+    return BytesIO(xml), {
+        "url": reference["url"],
+        "archiveSHA256": digest,
+        "xmlSHA256": hashlib.sha256(xml).hexdigest(),
+    }
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("learner", "facts", "audit", "output"):
@@ -211,26 +232,28 @@ def main():
     output = args.output.absolute()
     if output.resolve() != output or any(output == source.resolve() for source in (args.learner, args.facts, args.audit)):
         parser.error("use a distinct output file without symlink components")
-    lexical_audit = args.audit.read_bytes()
+    registry = Path(__file__).resolve().parents[1] / "sources" / "registry.yaml"
+    reference = next(item for item in yamlio.load(registry)["references"]
+                     if item["id"] == JMDICT_AUDIT_REFERENCE)
+    try:
+        lexical_audit, audit_input = load_lexical_audit(args.audit, reference)
+    except (OSError, ValueError) as exc:
+        parser.error(str(exc))
     facts = args.facts.read_bytes()
-    if not lexical_audit.startswith(b"<?xml"):
-        parser.error("supply the decompressed JMdict_e.xml")
     with args.learner.open("rb") as database:
         learner_sha = hashlib.file_digest(database, "sha256").hexdigest()
     payload = {
         "version": 2,
         "sample": SAMPLE,
         "normalizedFactsSHA256": hashlib.sha256(facts).hexdigest(),
-        "referenceIDs": ["jiten-jue-common-readings", "jmdict-jue-nonarchaic-audit"],
+        "referenceIDs": ["jiten-jue-common-readings", JMDICT_AUDIT_REFERENCE],
         "sources": SOURCES,
         "inputs": {
-            "jmdictAuditXML": {
-                "url": "https://www.edrdg.org/pub/Nihongo/JMdict_e.gz",
-                "xmlSHA256": hashlib.sha256(lexical_audit).hexdigest(),
-            },
+            "jmdictAuditXML": audit_input,
             "learnerInputSHA256": learner_sha,
         },
-        "characters": samples(json.loads(gzip.decompress(facts))["pairs"], args.audit, reading_selections(args.learner)),
+        "characters": samples(json.loads(gzip.decompress(facts))["pairs"], lexical_audit,
+                              reading_selections(args.learner)),
     }
     output.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 

@@ -44,7 +44,18 @@ class LearnerMetadataTests(unittest.TestCase):
             self.assertTrue(forms[0]["meaning"])
             self.assertEqual(len(forms), len({form["glyph"] for form in forms}))
         self.assertEqual(radicals["174"][0]["glyph"], "青")
+        self.assertEqual(radicals["174"][0]["canonicalGlyph"], "靑")
+        self.assertIn("靑", {form["glyph"] for form in radicals["174"]})
         self.assertEqual(radicals["178"][0]["glyph"], "韋")
+        yokome, = (form for form in radicals["109"] if form["glyph"] == "\ue759")
+        self.assertEqual(yokome["displayNameReferences"], ["kanji-alive-yokome-eye-row", "kotobank-yokome"])
+        forms = json.loads(release_metadata(ROOT, set()))["radicalForms"]
+        for number in radicals:
+            self.assertEqual(
+                [(form["glyph"], form["reading"]) for form in radicals[number]],
+                [(form["glyph"], form["reading"]) for form in forms[number]],
+                number,
+            )
 
         for number, glyph, placement in (
             ("9", "⺅", "left"), ("9", "𠆢", "top"),
@@ -110,6 +121,8 @@ class LearnerMetadataTests(unittest.TestCase):
         self.assertEqual(radical["glyph"], "川")
         self.assertEqual(radical["reading"], "かわ")
         self.assertEqual(radical["displayName"], "かわ")
+        self.assertEqual(radical["displayNameReferences"], ["shoken-kawa-radical"])
+        self.assertEqual(radical["canonicalGlyph"], "巛")
         self.assertEqual(radical["searchAliases"], ["巛", "⼮"])
         self.assertEqual(radical["readingAliases"], [{"reading": "さんぼんがわ", "status": "candidate"}])
         self.assertEqual(radical["readingEvidence"], ["reading-example-u5ddd-donor-v26"])
