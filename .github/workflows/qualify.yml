@@ -48,13 +48,34 @@ jobs:
       - name: Build, compare, and qualify offline learner snapshots
         run: |
           set -eu
-          python -m pip install --only-binary=:all: -r requirements-lock.txt
+          python -m pip install --only-binary=:all: -r requirements-lock.txt "Brotli==1.2.0"
           python -m kanjidb fetch-learner-inputs --cache "$RUNNER_TEMP/kanji-inputs"
           python -m kanjidb build-learner --cache "$RUNNER_TEMP/kanji-inputs" --output release/manabi-kanji.sqlite
           python -m kanjidb build-learner --cache "$RUNNER_TEMP/kanji-inputs" --output "$RUNNER_TEMP/repeat.sqlite"
           cmp release/manabi-kanji.sqlite "$RUNNER_TEMP/repeat.sqlite"
-          (cd release && sha256sum manabi-kanji.sqlite > learner-checksum.txt)
-          install -D -m 0444 release/manabi-kanji.sqlite "$RUNNER_TEMP/installed/manabi-kanji.sqlite"
+          python - <<'PY'
+          import os
+          from pathlib import Path
+
+          import brotli
+
+          source = Path("release/manabi-kanji.sqlite")
+          raw = source.read_bytes()
+          payload = brotli.compress(raw, quality=9)
+          installed = brotli.decompress(payload)
+          if installed != raw:
+              raise SystemExit("Brotli round trip changed the SQLite bytes")
+          source.with_suffix(".sqlite.br").write_bytes(payload)
+          destination = Path(os.environ["RUNNER_TEMP"]) / "installed/manabi-kanji.sqlite"
+          destination.parent.mkdir(parents=True, exist_ok=True)
+          destination.write_bytes(installed)
+          PY
+          chmod 0444 "$RUNNER_TEMP/installed/manabi-kanji.sqlite"
+          (
+            cd release
+            sha256sum manabi-kanji.sqlite > learner-checksum.txt
+            sha256sum manabi-kanji.sqlite.br > learner-brotli-checksum.txt
+          )
           read -r checksum _ < release/learner-checksum.txt
           python -m kanjidb verify-learner "$RUNNER_TEMP/installed/manabi-kanji.sqlite" --sha256 "$checksum" --require-current-history-ids
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -83,14 +104,18 @@ jobs:
         run: |
           set -euo pipefail
           test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" = "$GITHUB_SHA"
-          (cd release && sha256sum --check --strict checksums.txt learner-checksum.txt)
+          (cd release && sha256sum --check --strict checksums.txt learner-checksum.txt learner-brotli-checksum.txt)
           read -r learner_sha _ < release/learner-checksum.txt
           learner_asset="manabi-kanji-${learner_sha}.sqlite"
+          read -r brotli_sha _ < release/learner-brotli-checksum.txt
           mv release/manabi-kanji.sqlite "release/$learner_asset"
+          mv release/manabi-kanji.sqlite.br "release/$learner_asset.br"
           printf '%s  %s\n' "$learner_sha" "$learner_asset" > release/learner-checksum.txt
+          printf '%s  %s\n' "$brotli_sha" "$learner_asset.br" > release/learner-brotli-checksum.txt
           gh release create "snapshot-$GITHUB_SHA" \
             release/manabi-kanji-db.zip release/checksums.txt \
             "release/$learner_asset" release/learner-checksum.txt \
+            "release/$learner_asset.br" release/learner-brotli-checksum.txt \
             --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
             --title "Kanji database snapshot ${GITHUB_SHA:0:12}" \
-            --notes "Generated from $GITHUB_SHA. Includes the research archive and standalone Reader SQLite, with SHA-256 checksums for both."
+            --notes "Generated from $GITHUB_SHA. Includes the research archive, standalone Reader SQLite, and its Brotli transfer, with SHA-256 checksums."

@@ -17,6 +17,7 @@ from .learner_metadata import (
     ASSET_NAME, COMPOUND_EVIDENCE_ASSET, project_compound_readings, release_metadata,
 )
 from .learner_kanjidic import compact_json
+from .validation import validate_url
 
 APPLICATION_ID = 0x4D4B4442  # MKDB
 SCHEMA_VERSION = 1
@@ -53,7 +54,7 @@ def digest(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
-def required_history_claim_ids(root: Path) -> dict[str, str]:
+def required_history_selections(root: Path) -> dict[str, dict]:
     selections = json.loads((root / "data/learner/history-selections.json").read_text())
     if not isinstance(selections, list):
         raise ValueError("learner history selections must be a list")
@@ -66,8 +67,34 @@ def required_history_claim_ids(root: Path) -> dict[str, str]:
             raise ValueError("learner history selection requires a character and claim ID")
         if character in result:
             raise ValueError(f"duplicate learner history selection for {character}")
-        result[character] = claim_id
+        result[character] = selection
     return result
+
+
+def required_history_claim_ids(root: Path) -> dict[str, str]:
+    return {character: selection["claim"] for character, selection in required_history_selections(root).items()}
+
+
+def required_history_projections(conn, selections):
+    projections = {}
+    for character, selection in selections.items():
+        claim_id = selection["claim"]
+        row = conn.execute("""
+            SELECT c.text, s.project, r.url FROM approved_claim c
+            JOIN claim_evidence e ON e.claim_id=c.id AND e.claim_field='claimText'
+            JOIN reference r ON r.id=e.reference_id
+            JOIN source s ON s.id=r.source_id
+            WHERE c.id=? AND c.subject_literal=? AND c.revision=? AND c.text_revision=? AND r.id=?
+              AND c.subject_type='character' AND c.kind='historical-origin' AND c.locale='en'
+              AND c.target_language='ja' AND c.status='approved' AND c.review_state='approved'
+              AND c.review_claim_revision=c.revision AND trim(e.selector) <> ''
+        """, (claim_id, character, selection["revision"], selection["textRevision"], selection["reference"])).fetchone()
+        if row is None or any(not isinstance(value, str) or not value.strip() for value in row):
+            raise ValueError(f"reviewed history for {character} lacks its approved claim and citation: {claim_id}")
+        text, title, url = row
+        validate_url(url, Path("learner SQLite"), f"reviewedHistory.{character}.sourceURL")
+        projections[character] = {"claimID": claim_id, "text": text, "sourceTitle": title, "sourceURL": url}
+    return projections
 
 
 def fetch_inputs(cache: Path):
@@ -301,13 +328,13 @@ def verify_learner(path: Path, expected_sha256: str, *, require_current_history_
             citations = list(metadata_citations(metadata))
             verify_compound_evidence(conn, metadata)
             verify_metadata_citations(conn, citations)
-            history_claim_ids = None
+            history_projections = None
             if require_current_history_ids:
                 root = Path(__file__).resolve().parents[1]
-                history_claim_ids = required_history_claim_ids(root)
+                history_projections = required_history_projections(conn, required_history_selections(root))
             lookup = verify_lookup_payloads(
                 conn, require_strokes=True, require_generation=True,
-                required_history_claim_ids=history_claim_ids,
+                required_history_projections=history_projections,
             )
             return {**result, "metadataCitations": len(citations), **lookup}
     except (sqlite3.DatabaseError, AttributeError, KeyError, TypeError) as exc:
@@ -345,8 +372,11 @@ def decode_lookup_payload(payload, size, label, *, max_decoded):
 
 
 def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=False,
-                           required_history_claim_ids=None):
+                           required_history_claim_ids=None, required_history_projections=None):
     """Read the same indexed records and compressed bytes as the consumer."""
+    if required_history_projections is not None:
+        required_history_claim_ids = {character: history["claimID"]
+                                      for character, history in required_history_projections.items()}
     row = conn.execute("SELECT data FROM asset WHERE name='manifest.json'").fetchone()
     if row is None:
         raise ValueError("learner snapshot lacks its manifest")
@@ -396,6 +426,10 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
                         f"reviewed history claim identity mismatch for {chr(scalar)}: "
                         f"expected {expected_history_claim_id!r}"
                     )
+                expected_history = (required_history_projections or {}).get(chr(scalar), {})
+                for field, value in expected_history.items():
+                    if history.get(field) != value:
+                        raise ValueError(f"reviewed history {field} does not match approved evidence for {chr(scalar)}")
                 seen_history_claim_ids.add(chr(scalar))
             strokes = record.get("strokes")
             if strokes is None and require_strokes:
