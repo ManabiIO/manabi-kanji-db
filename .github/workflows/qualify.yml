@@ -73,13 +73,24 @@ jobs:
         with:
           name: snapshot-${{ github.sha }}
           path: release
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: learner-${{ github.sha }}
+          path: release
       - name: Publish qualified bytes
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" = "$GITHUB_SHA"
-          (cd release && sha256sum --check checksums.txt)
-          gh release create "snapshot-$GITHUB_SHA" release/* --repo "$GITHUB_REPOSITORY" \
-            --target "$GITHUB_SHA" --title "Kanji database snapshot ${GITHUB_SHA:0:12}" \
-            --notes "Generated from $GITHUB_SHA. The archive contains the database, schemas, manifest, and license notices."
+          (cd release && sha256sum --check --strict checksums.txt learner-checksum.txt)
+          read -r learner_sha _ < release/learner-checksum.txt
+          learner_asset="manabi-kanji-${learner_sha}.sqlite"
+          mv release/manabi-kanji.sqlite "release/$learner_asset"
+          printf '%s  %s\n' "$learner_sha" "$learner_asset" > release/learner-checksum.txt
+          gh release create "snapshot-$GITHUB_SHA" \
+            release/manabi-kanji-db.zip release/checksums.txt \
+            "release/$learner_asset" release/learner-checksum.txt \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Kanji database snapshot ${GITHUB_SHA:0:12}" \
+            --notes "Generated from $GITHUB_SHA. Includes the research archive and standalone Reader SQLite, with SHA-256 checksums for both."

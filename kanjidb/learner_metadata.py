@@ -10,6 +10,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from . import yamlio
+from .validation import exact_keys, is_scalar, need, nonempty
 
 
 ASSET_NAME = "learner-metadata.json"
@@ -137,28 +138,50 @@ RADICAL_POSITIONS = {
 }
 
 
-def radical_display_overrides(root: Path) -> dict[tuple[str, str], dict]:
-    document = yamlio.load(root / "data/learner/radical-display.yaml")
-    if document.get("version") != 1 or not isinstance(document.get("forms"), list):
-        raise ValueError("invalid radical display metadata")
-    references = {item["id"] for item in yamlio.load(root / "sources/registry.yaml")["references"]}
+def radical_display_overrides(
+    root: Path, *, references: set[str] | None = None,
+) -> dict[tuple[str, str], dict]:
+    path = root / "data/learner/radical-display.yaml"
+    document = yamlio.load(path)
+    exact_keys(document, {"version", "forms"}, path)
+    need(type(document.get("version")) is int and document["version"] == 1, path, "version", "expected version 1")
+    need(isinstance(document.get("forms"), list), path, "forms", "expected a list of radical forms")
+    if references is None:
+        references = {item["id"] for item in yamlio.load(root / "sources/registry.yaml")["references"]}
+    fields = {
+        "radicalNumber", "glyph", "displayName", "displayNameReferences",
+        "positionKind", "positionExample", "positionReferences",
+    }
     overrides = {}
-    for item in document["forms"]:
-        if (not 1 <= item["radicalNumber"] <= 214 or len(item["glyph"]) != 1
-                or not item.get("displayName")):
-            raise ValueError("invalid radical display form")
-        for key in ("displayNameReferences", "positionReferences"):
+    for index, item in enumerate(document["forms"]):
+        location = f"forms[{index}]"
+        exact_keys(item, fields, path, location)
+        number = item.get("radicalNumber")
+        glyph = item.get("glyph")
+        need(type(number) is int and 1 <= number <= 214, path, f"{location}.radicalNumber",
+             "expected an integer from 1 to 214")
+        need(is_scalar(glyph), path, f"{location}.glyph", "expected one Unicode scalar")
+        nonempty(item.get("displayName"), path, f"{location}.displayName")
+
+        citation_fields = ["displayNameReferences"]
+        if "positionKind" in item:
+            need(item["positionKind"] in RADICAL_POSITIONS.values(), path, f"{location}.positionKind",
+                 "unknown radical position")
+            citation_fields.append("positionReferences")
+            if "positionExample" in item:
+                need(is_scalar(item["positionExample"]), path, f"{location}.positionExample",
+                     "expected one Unicode scalar")
+        else:
+            need(not {"positionExample", "positionReferences"} & item.keys(), path, location,
+                 "position example and references require positionKind")
+        for key in citation_fields:
             citations = item.get(key)
-            if key == "positionReferences" and "positionKind" not in item:
-                continue
-            if (not isinstance(citations, list) or not citations
-                    or any(reference not in references for reference in citations)):
-                raise ValueError(f"invalid radical display citations: {key}")
-        if "positionKind" in item and item["positionKind"] not in RADICAL_POSITIONS.values():
-            raise ValueError("invalid radical position")
-        identity = (str(item["radicalNumber"]), item["glyph"])
-        if identity in overrides:
-            raise ValueError("duplicate radical display form")
+            need(isinstance(citations, list) and citations
+                 and all(isinstance(ref, str) and ref in references for ref in citations)
+                 and len(citations) == len(set(citations)), path, f"{location}.{key}",
+                 "expected unique IDs from the source registry")
+        identity = (str(number), glyph)
+        need(identity not in overrides, path, location, "duplicate radical display form")
         overrides[identity] = {key: value for key, value in item.items()
                                if key not in {"radicalNumber", "glyph"}}
     return overrides
@@ -241,7 +264,8 @@ def _radical_family_examples(root: Path, dictionary_characters: set[str]) -> dic
 def radical_forms(root: Path, dictionary_characters: set[str] | None = None) -> dict[str, list[dict]]:
     rows = yamlio.load(root / "data/radicals.yaml")["items"]
     radical_context = yamlio.load(root / "data/learner/radical-47.yaml")["radicals"]
-    overrides = radical_display_overrides(root)
+    references = {item["id"]: item for item in yamlio.load(root / "sources/registry.yaml")["references"]}
+    overrides = radical_display_overrides(root, references=set(references))
     canonical_glyphs = _unicode_radical_crosswalk(root)
     base_rows = {int(row["kangxiNumber"]): row for row in rows
                  if row.get("kangxiNumber") and not row.get("variantOfId")}
@@ -314,7 +338,7 @@ def radical_forms(root: Path, dictionary_characters: set[str] | None = None) -> 
     if overrides:
         raise ValueError(f"radical display overrides have no exported form: {sorted(overrides)}")
 
-    for number, items in _reviewed_radical_art(root).items():
+    for number, items in _reviewed_radical_art(root, references).items():
         for item in items:
             entry = next((candidate for candidate in result.get(number, [])
                           if candidate["glyph"] == item["subject"]), None)
@@ -390,24 +414,48 @@ def _historical_form(root: Path, item: dict, status: str = "candidate") -> dict:
     return result
 
 
-def _reviewed_radical_art(root: Path) -> dict[str, list[dict]]:
+def _reviewed_radical_art(root: Path, references: dict[str, dict]) -> dict[str, list[dict]]:
     manifest = yamlio.load(root / "assets/assets.yaml")
     assets = {item["id"]: item for item in manifest["items"]}
-    review = yamlio.load(root / "data/learner/radical-art-review.yaml")
+    path = root / "data/learner/radical-art-review.yaml"
+    review = yamlio.load(path)
+    exact_keys(review, {"version", "reviewer", "reviewedAt", "items"}, path)
+    need(type(review.get("version")) is int and review["version"] == 2, path, "version", "expected version 2")
+    nonempty(review.get("reviewer"), path, "reviewer")
+    nonempty(review.get("reviewedAt"), path, "reviewedAt")
+    need(isinstance(review.get("items"), list), path, "items", "expected a list of art decisions")
     result = defaultdict(list)
     seen = set()
-    for item in review["items"]:
+    for index, item in enumerate(review["items"]):
+        location = f"items[{index}]"
+        exact_keys(item, {"radicalNumber", "assetID", "decision", "title", "caption", "evidence", "rationale",
+                          "reviewedSource"}, path, location)
         number = str(item["radicalNumber"])
-        asset_id = item["assetID"]
-        if asset_id in seen or asset_id not in assets:
-            raise ValueError("radical art review has a duplicate or unknown asset")
+        asset_id = item.get("assetID")
+        need(isinstance(asset_id, str) and asset_id in assets and asset_id not in seen, path, f"{location}.assetID",
+             "duplicate or unknown asset")
         seen.add(asset_id)
         asset = assets[asset_id]
-        if item.get("decision") not in {"include", "candidate"}:
-            raise ValueError("radical art review requires an include or candidate decision")
-        if item["decision"] == "include" and (not item.get("rationale") or set(item.get("evidence", [])) != {
-                asset["descriptionReference"], asset["mediaReference"]}):
-            raise ValueError("included radical art requires rationale and exact file references")
+        decision = item.get("decision")
+        need(decision in ("include", "candidate"), path, f"{location}.decision", "expected include or candidate")
+        if decision == "include":
+            nonempty(item.get("rationale"), path, f"{location}.rationale")
+            evidence = item.get("evidence")
+            expected = {asset["descriptionReference"], asset["mediaReference"]}
+            need(isinstance(evidence, list) and len(evidence) == len(expected)
+                 and all(isinstance(ref, str) and ref in expected and ref in references for ref in evidence)
+                 and set(evidence) == expected, path, f"{location}.evidence",
+                 "included art requires its exact description and media references")
+            reviewed_source = {
+                "assetRevision": asset["revision"],
+                "assetSHA256": asset["sha256"],
+                "references": {
+                    ref: {key: references[ref][key] for key in ("revision", "snapshotHash")}
+                    for ref in evidence
+                },
+            }
+            need(item.get("reviewedSource") == reviewed_source, path, f"{location}.reviewedSource",
+                 f"review for {asset_id} does not match the current asset and reference snapshots")
         result[number].append({
             "subject": asset["subject"],
             "kind": asset["kind"],
@@ -422,7 +470,7 @@ def _reviewed_radical_art(root: Path) -> dict[str, list[dict]]:
             "attribution": asset["attribution"],
             "license": asset["license"],
             "licenseURL": asset["licenseEvidenceURL"],
-            "decision": item["decision"],
+            "decision": decision,
         })
     return dict(result)
 
