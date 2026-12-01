@@ -18,6 +18,14 @@ from .learner_kanjidic import compact_json
 
 APPLICATION_ID = 0x4D4B4442  # MKDB
 SCHEMA_VERSION = 1
+# Limits from ManabiDictionaries' KanjidicStore and DebugKanjiExplanationStore.
+MAX_LEARNER_METADATA_BYTES = 256 * 1024
+MAX_KANJIDIC_GLYPH_BYTES = 64 * 1024
+MAX_KANJIDIC_COMPRESSED_BYTES = MAX_KANJIDIC_GLYPH_BYTES + 1024
+MAX_EXPLAINER_BLOCK_BYTES = 2 * 1024 * 1024
+MAX_EXPLAINER_GLYPH_BYTES = 200_000
+MAX_EXPLAINER_STROKES = 64
+
 INPUTS = {
     "kanjidic2.xml.gz": (learner_kanjidic.SHA256, "https://www.edrdg.org/kanjidic/kanjidic2.xml.gz"),
     "kanjivg.tar.gz": (learner_geometry.KANJIVG_SHA256,
@@ -236,29 +244,56 @@ def verify_learner(path: Path, expected_sha256: str) -> dict[str, int]:
                     or conn.execute("PRAGMA user_version").fetchone()[0] != SCHEMA_VERSION):
                 raise ValueError(f"{path}: unexpected learner SQLite identity or schema version")
             verify_integrity(conn)
-            row = conn.execute("SELECT data FROM asset WHERE name=?", (ASSET_NAME,)).fetchone()
+            row = conn.execute("""
+                SELECT CASE WHEN typeof(data) IN ('blob', 'text')
+                                 AND length(CAST(data AS BLOB)) BETWEEN 1 AND ?
+                            THEN CAST(data AS BLOB) END
+                FROM asset WHERE name=?
+            """, (MAX_LEARNER_METADATA_BYTES, ASSET_NAME)).fetchone()
             if row is None:
                 raise ValueError(f"{path}: missing {ASSET_NAME}")
+            if row[0] is None:
+                raise ValueError(f"{path}: {ASSET_NAME} must contain 1 to {MAX_LEARNER_METADATA_BYTES} bytes")
             metadata = json.loads(row[0])
             result = verify_radical_features(metadata)
             citations = list(metadata_citations(metadata))
             verify_metadata_citations(conn, citations)
-            return {**result, "metadataCitations": len(citations), **verify_lookup_payloads(conn)}
+            return {**result, "metadataCitations": len(citations), **verify_lookup_payloads(conn, require_strokes=True)}
     except (sqlite3.DatabaseError, AttributeError, KeyError, TypeError) as exc:
         raise ValueError(f"{path}: cannot qualify learner SQLite: {exc}") from exc
 
 
-def decode_lookup_payload(payload, size, label):
+def lookup_payload_rows(conn, table, key, max_compressed):
+    # Avoid materializing the compressed column in Python if Reader would reject it.
+    return conn.execute(f"""
+        SELECT {key}, decoded_size,
+               CASE WHEN typeof(payload) IN ('blob', 'text')
+                         AND length(CAST(payload AS BLOB)) BETWEEN 1 AND ?
+                    THEN CAST(payload AS BLOB) END
+        FROM {table}
+    """, (max_compressed,))
+
+
+def decode_lookup_payload(payload, size, label, *, max_decoded):
+    if type(size) is not int or not 0 < size <= max_decoded:
+        raise ValueError(f"invalid decoded size for {label}: expected 1 to {max_decoded} bytes")
+    if payload is None:
+        raise ValueError(f"invalid compressed size or storage type for {label}")
     try:
-        raw = zlib.decompress(payload, -15)
+        stream = zlib.decompressobj(-15)
+        raw = stream.decompress(payload, size + 1)
     except zlib.error as exc:
         raise ValueError(f"invalid DEFLATE payload for {label}") from exc
+    if len(raw) > size:
+        raise ValueError(f"DEFLATE payload exceeds declared size for {label}: {size} bytes")
+    if not stream.eof or stream.unused_data:
+        raise ValueError(f"invalid DEFLATE payload for {label}")
     if len(raw) != size:
         raise ValueError(f"incorrect decoded length for {label}: {len(raw)} != {size}")
     return raw
 
 
-def verify_lookup_payloads(conn):
+def verify_lookup_payloads(conn, *, require_strokes=False):
     """Read the same indexed records and compressed bytes as the consumer."""
     row = conn.execute("SELECT data FROM asset WHERE name='manifest.json'").fetchone()
     if row is None:
@@ -274,27 +309,43 @@ def verify_lookup_payloads(conn):
             raise ValueError(f"learner manifest {field} does not match {table}: {expected!r} != {actual}")
         counts[field] = actual
 
-    for scalar, size, payload in conn.execute("SELECT scalar,decoded_size,payload FROM kanjidic_glyph"):
+    for scalar, size, payload in lookup_payload_rows(conn, "kanjidic_glyph", "scalar", MAX_KANJIDIC_COMPRESSED_BYTES):
         character = chr(scalar)
-        record = json.loads(decode_lookup_payload(payload, size, f"dictionary glyph {character}"))
+        record = json.loads(decode_lookup_payload(
+            payload, size, f"dictionary glyph {character}", max_decoded=MAX_KANJIDIC_GLYPH_BYTES
+        ))
         if record.get("literal") != character:
             raise ValueError(f"dictionary glyph does not match its index for {character}")
 
     membership = set(conn.execute("SELECT scalar,group_id,form,canonical,role FROM component_membership"))
     membership_count = len(membership)
-    for block_id, size, payload in conn.execute("SELECT id,decoded_size,payload FROM explainer_block"):
-        block = decode_lookup_payload(payload, size, f"explainer block {block_id}")
+    for block_id, size, payload in lookup_payload_rows(conn, "explainer_block", "id", MAX_EXPLAINER_BLOCK_BYTES):
+        block = decode_lookup_payload(payload, size, f"explainer block {block_id}", max_decoded=MAX_EXPLAINER_BLOCK_BYTES)
         end = 0
         for scalar, offset, length in conn.execute("""
             SELECT scalar,byte_offset,byte_length FROM explainer_glyph WHERE block_id=? ORDER BY byte_offset
         """, (block_id,)):
-            if offset != end or length <= 0 or offset + length > len(block):
+            if offset != end or not 0 < length <= MAX_EXPLAINER_GLYPH_BYTES or offset + length > len(block):
                 raise ValueError(f"invalid learner glyph range for U+{scalar:04X} in block {block_id}")
             end = offset + length
             record = json.loads(block[offset:end])
             if record.get("character") != chr(scalar):
                 raise ValueError(f"explainer glyph does not match its index for U+{scalar:04X}")
+            strokes = record.get("strokes")
+            if strokes is None and require_strokes:
+                raise ValueError(f"missing learner strokes for U+{scalar:04X}")
+            if strokes is not None and (not isinstance(strokes, list) or len(strokes) > MAX_EXPLAINER_STROKES):
+                raise ValueError(f"invalid learner strokes for U+{scalar:04X}: maximum {MAX_EXPLAINER_STROKES}")
             for part in record["components"]:
+                indexes = part.get("strokes")
+                if indexes is None and require_strokes:
+                    raise ValueError(f"missing learner component stroke indexes for U+{scalar:04X} {part['id']}")
+                if indexes is not None and (
+                    not isinstance(indexes, list) or strokes is None or any(
+                        type(index) is not int or not 0 <= index < len(strokes) for index in indexes
+                    )
+                ):
+                    raise ValueError(f"invalid learner component stroke indexes for U+{scalar:04X} {part['id']}")
                 for role in part["roles"]:
                     member = (scalar, part["id"], part["shape"], learner_explainer.component_identity(part), role)
                     if member not in membership:
