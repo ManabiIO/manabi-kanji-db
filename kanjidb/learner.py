@@ -19,6 +19,7 @@ from .learner_kanjidic import compact_json
 APPLICATION_ID = 0x4D4B4442  # MKDB
 SCHEMA_VERSION = 1
 # Limits from ManabiDictionaries' KanjidicStore and DebugKanjiExplanationStore.
+MAX_LEARNER_DATABASE_BYTES = 64 * 1024 * 1024
 MAX_LEARNER_METADATA_BYTES = 256 * 1024
 MAX_KANJIDIC_GLYPH_BYTES = 64 * 1024
 MAX_KANJIDIC_COMPRESSED_BYTES = MAX_KANJIDIC_GLYPH_BYTES + 1024
@@ -231,6 +232,9 @@ def verify_learner(path: Path, expected_sha256: str) -> dict[str, int]:
         sidecar = path.with_name(path.name + suffix)
         if os.path.lexists(sidecar):
             raise ValueError(f"{path}: standalone learner SQLite has a sidecar: {sidecar.name}")
+    if not 0 < path.stat().st_size < MAX_LEARNER_DATABASE_BYTES:
+        raise ValueError(f"{path}: learner database size must be greater than zero and smaller than "
+                         f"{MAX_LEARNER_DATABASE_BYTES} bytes")
     actual = digest(path)
     if actual != expected_sha256.lower():
         raise ValueError(f"{path}: learner checksum mismatch, expected {expected_sha256}, got {actual}")
@@ -258,7 +262,8 @@ def verify_learner(path: Path, expected_sha256: str) -> dict[str, int]:
             result = verify_radical_features(metadata)
             citations = list(metadata_citations(metadata))
             verify_metadata_citations(conn, citations)
-            return {**result, "metadataCitations": len(citations), **verify_lookup_payloads(conn, require_strokes=True)}
+            lookup = verify_lookup_payloads(conn, require_strokes=True, require_generation=True)
+            return {**result, "metadataCitations": len(citations), **lookup}
     except (sqlite3.DatabaseError, AttributeError, KeyError, TypeError) as exc:
         raise ValueError(f"{path}: cannot qualify learner SQLite: {exc}") from exc
 
@@ -293,7 +298,7 @@ def decode_lookup_payload(payload, size, label, *, max_decoded):
     return raw
 
 
-def verify_lookup_payloads(conn, *, require_strokes=False):
+def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=False):
     """Read the same indexed records and compressed bytes as the consumer."""
     row = conn.execute("SELECT data FROM asset WHERE name='manifest.json'").fetchone()
     if row is None:
@@ -301,6 +306,10 @@ def verify_lookup_payloads(conn, *, require_strokes=False):
     manifest = json.loads(row[0])
     if manifest.get("formatVersion") != SCHEMA_VERSION:
         raise ValueError("learner snapshot manifest has the wrong format version")
+    if require_generation:
+        generation = manifest.get("generation")
+        if not isinstance(generation, str) or not re.fullmatch(r"[0-9a-f]{64}", generation):
+            raise ValueError("learner snapshot manifest generation must be 64 lowercase hexadecimal characters")
     counts = {}
     for field, table in (("dictionaryCharacters", "kanjidic_glyph"), ("glyphs", "explainer_glyph")):
         expected = manifest.get(field)
