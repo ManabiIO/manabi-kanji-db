@@ -258,7 +258,7 @@ def verify_learner(path: Path, expected_sha256: str) -> dict[str, int]:
             result = verify_radical_features(metadata)
             citations = list(metadata_citations(metadata))
             verify_metadata_citations(conn, citations)
-            return {**result, "metadataCitations": len(citations), **verify_lookup_payloads(conn)}
+            return {**result, "metadataCitations": len(citations), **verify_lookup_payloads(conn, require_strokes=True)}
     except (sqlite3.DatabaseError, AttributeError, KeyError, TypeError) as exc:
         raise ValueError(f"{path}: cannot qualify learner SQLite: {exc}") from exc
 
@@ -293,7 +293,7 @@ def decode_lookup_payload(payload, size, label, *, max_decoded):
     return raw
 
 
-def verify_lookup_payloads(conn):
+def verify_lookup_payloads(conn, *, require_strokes=False):
     """Read the same indexed records and compressed bytes as the consumer."""
     row = conn.execute("SELECT data FROM asset WHERE name='manifest.json'").fetchone()
     if row is None:
@@ -332,12 +332,18 @@ def verify_lookup_payloads(conn):
             if record.get("character") != chr(scalar):
                 raise ValueError(f"explainer glyph does not match its index for U+{scalar:04X}")
             strokes = record.get("strokes")
-            if not isinstance(strokes, list) or len(strokes) > MAX_EXPLAINER_STROKES:
+            if strokes is None and require_strokes:
+                raise ValueError(f"missing learner strokes for U+{scalar:04X}")
+            if strokes is not None and (not isinstance(strokes, list) or len(strokes) > MAX_EXPLAINER_STROKES):
                 raise ValueError(f"invalid learner strokes for U+{scalar:04X}: maximum {MAX_EXPLAINER_STROKES}")
             for part in record["components"]:
                 indexes = part.get("strokes")
-                if not isinstance(indexes, list) or any(
-                    type(index) is not int or not 0 <= index < len(strokes) for index in indexes
+                if indexes is None and require_strokes:
+                    raise ValueError(f"missing learner component stroke indexes for U+{scalar:04X} {part['id']}")
+                if indexes is not None and (
+                    not isinstance(indexes, list) or strokes is None or any(
+                        type(index) is not int or not 0 <= index < len(strokes) for index in indexes
+                    )
                 ):
                     raise ValueError(f"invalid learner component stroke indexes for U+{scalar:04X} {part['id']}")
                 for role in part["roles"]:

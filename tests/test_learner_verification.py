@@ -36,6 +36,20 @@ class LearnerVerificationTests(unittest.TestCase):
             "dictionaryCharacters": 1, "glyphs": 1, "componentMemberships": 1,
         })
 
+    def test_standalone_requires_strokes_while_helper_keeps_legacy_fixture_shape(self):
+        record = {"character": "林", "components": [{"id": "left", "shape": "木", "roles": ["Meaning"]}]}
+        self.replace_explainer_record(record)
+        self.assertEqual(learner.verify_lookup_payloads(self.conn), {
+            "dictionaryCharacters": 1, "glyphs": 1, "componentMemberships": 1,
+        })
+        with self.assertRaisesRegex(ValueError, "missing learner strokes"):
+            learner.verify_lookup_payloads(self.conn, require_strokes=True)
+
+        record["strokes"] = [{"id": "s1", "path": "M0 0L1 1"}]
+        self.replace_explainer_record(record)
+        with self.assertRaisesRegex(ValueError, "missing learner component stroke indexes"):
+            learner.verify_lookup_payloads(self.conn, require_strokes=True)
+
     def test_rejects_relationally_valid_sqlite_with_missing_explainer_index(self):
         self.conn.execute("DELETE FROM explainer_glyph")
         learner.verify_integrity(self.conn)
