@@ -18,6 +18,49 @@ from kanjidb.learner_kanjidic import character_record
 
 
 class StandaloneDictionaryTests(unittest.TestCase):
+    def test_selected_roles_connect_the_packaged_family_in_both_directions(self):
+        root = Path(__file__).resolve().parents[1]
+        from kanjidb.learner import source_path
+        with ZipFile(source_path(root, "kanji-explanations.zip")) as archive:
+            records = donor_records(archive)
+        worker = records["働"]["components"][0]
+        worker.update(canonical="人", roles=["Meaning"])
+        neutral = copy.deepcopy(records["朋"])
+        learner_explainer.connect_selected_families(records, {("人", "Meaning")})
+        self.assertIn("作", worker["relatedByRole"]["Meaning"])
+        person = next(part for part in records["作"]["components"] if part["canonical"] == "人")
+        self.assertIn("働", person["relatedByRole"]["Meaning"])
+        whole = next(use for use in records["人"]["usedAsComponent"] if use["role"] == "Meaning")
+        self.assertIn("働", whole["characters"])
+        self.assertEqual(records["朋"], neutral)
+
+    def test_proposed_side_form_connections_require_exact_review(self):
+        root = Path(__file__).resolve().parents[1]
+        selections = json.loads((root / "data/learner/compact-component-selections.json").read_text())
+        with ZipFile(learner.source_path(root, "kanji-explanations.zip")) as archive:
+            records = donor_records(archive)
+        controls = {literal: copy.deepcopy(records[literal]) for literal in "朋隣"}
+        with closing(sqlite3.connect(":memory:")) as review:
+            review.execute("CREATE TABLE approved_component_role(claim_id, character_literal, occurrence_id, visible_form, role_kind, locale, text)")
+            review.execute("CREATE TABLE current_approved_claim(id, revision, locale)")
+            self.assertFalse(learner_explainer.apply_compact_selections(records, review, selections))
+            for s in selections:
+                review.execute("INSERT INTO current_approved_claim VALUES (?, ?, 'en')", (s["claim"], s["revision"]))
+                review.execute("INSERT INTO approved_component_role VALUES (?, ?, ?, ?, ?, 'en', 'Fixture explanation')",
+                               (s["claim"], s["character"], s["group"], s["form"], s["kind"]))
+            families = learner_explainer.apply_compact_selections(records, review, selections)
+        learner_explainer.connect_selected_families(records, families)
+        for literal, identity, role, peer in [
+            ("胴", "肉", "Meaning", "肺"), ("腸", "肉", "Meaning", "胴"),
+            ("阪", "阜", "Meaning", "陵"), ("陵", "阜", "Meaning", "阪"),
+            ("郡", "邑", "Meaning", "都"), ("胴", "同", "Sound", "銅"),
+            ("阪", "反", "Sound", "坂"),
+        ]:
+            part = next(p for p in records[literal]["components"] if (p.get("canonical") or p["shape"]) == identity)
+            self.assertIn(peer, part["relatedByRole"][role])
+        for literal, expected in controls.items():
+            self.assertEqual(records[literal], expected)
+
     def test_unranked_readings_remain_visible_without_frequency_styling(self):
         root = Path(__file__).resolve().parents[1]
         display = json.loads((root / "data/learner/reading-display.json").read_text())

@@ -150,6 +150,7 @@ def story_matches_drawing(record, bindings):
 
 def apply_compact_selections(records, research, selections):
     """A reviewed role is eligible for details; short card clues are selected separately."""
+    selected_families = set()
     for selection in selections:
         record = records.get(selection["character"])
         if record is None:
@@ -182,6 +183,41 @@ def apply_compact_selections(records, research, selections):
             raise ValueError(f"unsupported compact role: {selection['kind']}")
         part.update(roles=[role], label=label, explanation=row[0],
                     roleContent={role: {"label": label, "explanation": row[0]}})
+
+        canonical = selection.get("canonical", part["shape"])
+        if canonical != part["shape"]:
+            if not any(group["id"] == part["id"] and group["attributes"].get("original") == canonical
+                       for group in record["groups"]):
+                raise ValueError(f"canonical identity does not match drawing: {selection['claim']}")
+            part["canonical"] = canonical
+        selected_families.add((canonical, role))
+    return selected_families
+
+
+def connect_selected_families(records, selected_families):
+    """Project reviewed roles onto the lists used by both ends of Reader navigation."""
+    for identity, role in sorted(selected_families):
+        occurrences = [(literal, part) for literal, record in sorted(records.items())
+                       for part in record["components"]
+                       if role in part["roles"] and (part.get("canonical") or part["shape"]) == identity]
+        if not occurrences:
+            continue
+        head = records.get(identity)
+        members = list(dict.fromkeys(literal for literal, _ in occurrences))
+        if head is not None:
+            uses = head.get("usedAsComponent") or []
+            use = next((item for item in uses if item["role"] == role), None)
+            if use is None:
+                use = {"role": role, "characters": []}
+                uses.append(use)
+            members = list(dict.fromkeys([c for c in use["characters"] if c in members] + members))
+            use["characters"] = members
+            head["usedAsComponent"] = uses
+        for literal, part in occurrences:
+            peers = [c for c in members if c != literal]
+            by_role = part.setdefault("relatedByRole", {})
+            by_role[role] = list(dict.fromkeys([c for c in by_role.get(role, []) if c in peers] + peers))
+            part["related"] = list(dict.fromkeys(part["related"] + by_role[role]))
 
 
 def connect_new_shapes(records, new_drawings):
@@ -293,11 +329,12 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
 
     connect_new_shapes(records, (records.keys() - original) | set(repairs))
     selections = json.loads((root / "data/learner/compact-component-selections.json").read_text())
-    apply_compact_selections(records, research, selections)
+    selected_families = apply_compact_selections(records, research, selections)
     entries = []
     block_id = 0
     applied_stories = 0
     apply_editorial_holds(records, holds, DONOR_SHA256, reviewed_claim_ids)
+    connect_selected_families(records, selected_families)
     for literal, record in sorted(records.items(), key=lambda item: ord(item[0])):
         if literal in stories:
             text, bindings = stories[literal]
