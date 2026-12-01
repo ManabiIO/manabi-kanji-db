@@ -279,6 +279,8 @@ def apply_compact_selections(records, research, selections):
         if row is None:
             continue  # A withdrawn or revised claim needs a new compact selection.
         literal, group_id, form, kind, text = row
+        if literal not in records:
+            continue  # Callers may project clues onto a deliberately partial record set.
         record = records.get(literal, {})
         part = next((p for p in record.get("components", []) if p["id"] == group_id), None)
         if part is None or part["shape"] != form or not part["strokes"]:
