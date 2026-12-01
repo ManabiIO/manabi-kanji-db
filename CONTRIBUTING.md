@@ -32,6 +32,11 @@ Specify the target language and reader locale separately. An English explanation
 
 ## Review and qualify
 
+For included historical radical art, record the reviewed asset digest and the
+revisions and hashes of its description and media references in
+`data/learner/radical-art-review.yaml`. Review the new evidence before updating
+those pins when the source changes.
+
 A different reviewer checks the cited evidence, Japanese applicability, rights, and usefulness of the actual wording. Record the reviewed revisions, date, reviewer identity and type, decision, and reason. Identify automated or agent review explicitly. Reassess approvals when the facts, evidence, labels, or text they depend on change.
 
 After an independent review approves a claim, record its exact fingerprint in `data/reviewed-claim-revisions.yaml` alongside the claim update. Compute it with `kanjidb.validation.claim_review_fingerprint`, passing the reviewed claim, claims by ID, registered references by ID, and imported structures by ID. The fingerprint binds the wording, citations, selectors, and any source text and labeled occurrences used by the claim. A change to those inputs requires a fresh review for each affected approved claim. While that review is pending, use `status: stale` and retain the historical review record. Rebuilding or importing claims does not renew approval.

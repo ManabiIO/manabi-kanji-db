@@ -8,6 +8,7 @@ from pathlib import Path
 import re
 import sqlite3
 import tempfile
+import zlib
 from contextlib import closing
 from urllib.request import urlopen
 
@@ -214,13 +215,18 @@ def verify_learner(path: Path, expected_sha256: str) -> dict[str, int]:
     """Qualify the exact standalone file a learner will open, without writing to it."""
     if not re.fullmatch(r"[0-9a-fA-F]{64}", expected_sha256):
         raise ValueError("expected a complete learner SHA-256")
+    path = path.resolve(strict=True)
+    for suffix in ("-wal", "-shm", "-journal"):
+        sidecar = path.with_name(path.name + suffix)
+        if os.path.lexists(sidecar):
+            raise ValueError(f"{path}: standalone learner SQLite has a sidecar: {sidecar.name}")
     actual = digest(path)
     if actual != expected_sha256.lower():
         raise ValueError(f"{path}: learner checksum mismatch, expected {expected_sha256}, got {actual}")
 
     # The released database is standalone. Qualify the hashed main file without
     # letting an adjacent journal or WAL change what SQLite reads.
-    uri = path.resolve(strict=True).as_uri() + "?mode=ro&immutable=1"
+    uri = path.as_uri() + "?mode=ro&immutable=1"
     try:
         with closing(sqlite3.connect(uri, uri=True)) as conn:
             if (conn.execute("PRAGMA application_id").fetchone()[0] != APPLICATION_ID
@@ -234,9 +240,69 @@ def verify_learner(path: Path, expected_sha256: str) -> dict[str, int]:
             result = verify_radical_features(metadata)
             citations = list(metadata_citations(metadata))
             verify_metadata_citations(conn, citations)
-            return {**result, "metadataCitations": len(citations)}
+            return {**result, "metadataCitations": len(citations), **verify_lookup_payloads(conn)}
     except (sqlite3.DatabaseError, AttributeError, KeyError, TypeError) as exc:
         raise ValueError(f"{path}: cannot qualify learner SQLite: {exc}") from exc
+
+
+def decode_lookup_payload(payload, size, label):
+    try:
+        raw = zlib.decompress(payload, -15)
+    except zlib.error as exc:
+        raise ValueError(f"invalid DEFLATE payload for {label}") from exc
+    if len(raw) != size:
+        raise ValueError(f"incorrect decoded length for {label}: {len(raw)} != {size}")
+    return raw
+
+
+def verify_lookup_payloads(conn):
+    """Read the same indexed records and compressed bytes as the consumer."""
+    row = conn.execute("SELECT data FROM asset WHERE name='manifest.json'").fetchone()
+    if row is None:
+        raise ValueError("learner snapshot lacks its manifest")
+    manifest = json.loads(row[0])
+    if manifest.get("formatVersion") != SCHEMA_VERSION:
+        raise ValueError("learner snapshot manifest has the wrong format version")
+    counts = {}
+    for field, table in (("dictionaryCharacters", "kanjidic_glyph"), ("glyphs", "explainer_glyph")):
+        expected = manifest.get(field)
+        actual = conn.execute(f"SELECT count(*) FROM {table}").fetchone()[0]
+        if type(expected) is not int or expected <= 0 or actual != expected:
+            raise ValueError(f"learner manifest {field} does not match {table}: {expected!r} != {actual}")
+        counts[field] = actual
+
+    for scalar, size, payload in conn.execute("SELECT scalar,decoded_size,payload FROM kanjidic_glyph"):
+        character = chr(scalar)
+        record = json.loads(decode_lookup_payload(payload, size, f"dictionary glyph {character}"))
+        if record.get("literal") != character:
+            raise ValueError(f"dictionary glyph does not match its index for {character}")
+
+    membership = set(conn.execute("SELECT scalar,group_id,form,canonical,role FROM component_membership"))
+    membership_count = len(membership)
+    for block_id, size, payload in conn.execute("SELECT id,decoded_size,payload FROM explainer_block"):
+        block = decode_lookup_payload(payload, size, f"explainer block {block_id}")
+        end = 0
+        for scalar, offset, length in conn.execute("""
+            SELECT scalar,byte_offset,byte_length FROM explainer_glyph WHERE block_id=? ORDER BY byte_offset
+        """, (block_id,)):
+            if offset != end or length <= 0 or offset + length > len(block):
+                raise ValueError(f"invalid learner glyph range for U+{scalar:04X} in block {block_id}")
+            end = offset + length
+            record = json.loads(block[offset:end])
+            if record.get("character") != chr(scalar):
+                raise ValueError(f"explainer glyph does not match its index for U+{scalar:04X}")
+            for part in record["components"]:
+                for role in part["roles"]:
+                    member = (scalar, part["id"], part["shape"], learner_explainer.component_identity(part), role)
+                    if member not in membership:
+                        raise ValueError(f"missing learner component membership for U+{scalar:04X} {part['id']} {role}")
+                    membership.remove(member)
+        if not end or end != len(block):
+            raise ValueError(f"unindexed bytes in learner explainer block {block_id}")
+    if membership:
+        scalar, group, _, _, role = min(membership)
+        raise ValueError(f"stale learner component membership for U+{scalar:04X} {group} {role}")
+    return {**counts, "componentMemberships": membership_count}
 
 
 def verify_radical_features(metadata):
@@ -261,7 +327,10 @@ def verify_radical_features(metadata):
             raise ValueError(f"learner snapshot lacks examples for radical family {number}")
         examples += len(entries[0]["examples"])
         art.extend(item for entry in entries for item in entry.get("historicalForms", []))
-    if not any(item.get("status") == "approved" and item.get("paths") and item.get("assetReferences")
-               for item in forms["47"][0].get("historicalForms", [])):
+    head = forms["47"][0]
+    if head["glyph"] != "川" or not any(
+        item.get("assetID") == "commons-u5ddd-oracle-sinica-svg" and item.get("status") == "approved"
+        and item.get("paths") and item.get("assetReferences") for item in head.get("historicalForms", [])
+    ):
         raise ValueError("learner snapshot lacks the approved, cited historical drawing for 川")
     return {"radicalFamilies": len(forms), "radicalExamples": examples, "historicalDrawings": len(art)}
