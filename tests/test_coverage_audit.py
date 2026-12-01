@@ -1,6 +1,10 @@
+import json
+import sqlite3
 import unittest
+import zlib
+from contextlib import closing
 
-from scripts.audit_component_coverage import learner_card_evidence
+from scripts.audit_component_coverage import learner_card_evidence, learner_inventory
 
 
 class LearnerCoverageTests(unittest.TestCase):
@@ -32,3 +36,50 @@ class LearnerCoverageTests(unittest.TestCase):
         evidence = learner_card_evidence(record)
         self.assertEqual(evidence["meaningParts"], [{"form": "日", "group": "left", "label": "day"}])
         self.assertEqual(evidence["usefulSoundParts"], [{"form": "寺", "group": "right", "readings": ["ジ"]}])
+
+    def test_history_family_previews_and_replacements_are_distinct(self):
+        record = {
+            "reviewedHistory": {"text": "An early form shows a person resting.",
+                               "claimID": "historical-origin-u5bbf", "sourceTitle": "CUHK",
+                               "sourceURL": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=宿"},
+            "wholeCharacterLessons": [{"kind": "history", "text": "A historical note."}],
+            "usedAsComponent": [{"role": "Sound", "previewCharacter": "忠", "previewClue": "チュウ"},
+                                {"role": "Meaning", "characters": ["他"]}],
+            "components": [{"id": "inner", "shape": "玉", "roles": ["Changed form"], "label": "replaces 或"}],
+        }
+        evidence = learner_card_evidence(record)
+        self.assertEqual(evidence["reviewedHistory"], record["reviewedHistory"])
+        self.assertEqual(evidence["historyLessons"], ["A historical note."])
+        self.assertEqual(evidence["familyPreviews"], [{"role": "Sound", "character": "忠", "clue": "チュウ"}])
+        self.assertEqual(evidence["changedFormLabels"], [{"form": "玉", "group": "inner", "label": "replaces 或"}])
+        self.assertFalse(evidence["wholeCharacterLesson"])
+        self.assertEqual(evidence["meaningParts"], [])
+
+    def test_summary_counts_overlaps_once_and_includes_entries_without_drawings(self):
+        def encode(value):
+            return json.dumps(value, ensure_ascii=False).encode()
+
+        def compress(raw):
+            compressor = zlib.compressobj(wbits=-15)
+            return compressor.compress(raw) + compressor.flush()
+
+        with closing(sqlite3.connect(":memory:")) as db:
+            db.executescript("""
+                CREATE TABLE kanjidic_glyph(scalar, payload);
+                CREATE TABLE explainer_glyph(block_id, scalar, byte_offset, byte_length);
+                CREATE TABLE explainer_block(id, payload);
+            """)
+            for literal, grade in (("社", 2), ("年", 1), ("朋", 9)):
+                glyph = {"literal": literal, "misc": {"grade": grade}}
+                db.execute("INSERT INTO kanjidic_glyph VALUES (?, ?)", (ord(literal), compress(encode(glyph))))
+            raw = encode({"character": "社", "reviewedHistory": {"text": "An origin note."},
+                          "wholeCharacterLessons": [{"kind": "history", "text": "First"},
+                                                   {"kind": "history", "text": "Second"}]})
+            db.execute("INSERT INTO explainer_block VALUES (?, ?)", (1, compress(raw)))
+            db.execute("INSERT INTO explainer_glyph VALUES (?, ?, ?, ?)", (1, ord("社"), 0, len(raw)))
+            report = learner_inventory(db)
+        self.assertEqual(report["characterCount"], 2)
+        self.assertEqual(report["charactersWithoutReportedFeatures"], 1)
+        self.assertEqual(report["charactersWithFeature"]["historyLessons"], 1)
+        self.assertEqual(report["charactersWithFeature"]["reviewedHistory"], 1)
+        self.assertEqual(report["charactersWithFeature"]["wholeCharacterLesson"], 0)

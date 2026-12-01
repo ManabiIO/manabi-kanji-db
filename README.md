@@ -59,7 +59,7 @@ the database checkout with the path Reader will open and the checksum from
 that revision's `learner-checksum.txt`.
 
 ```sh
-python -m kanjidb verify-learner /path/to/installed/manabi-kanji.sqlite --sha256 "$expected_sha256"
+python -m kanjidb verify-learner /path/to/installed/manabi-kanji.sqlite --sha256 "$expected_sha256" --require-current-history-ids
 ```
 
 The verifier opens that file read-only, checks SQLite integrity, and confirms
@@ -79,7 +79,12 @@ When the Japanese display glyph differs from the Unicode radical identity,
 Run `python scripts/audit_component_coverage.py --learner dist/manabi-kanji.sqlite`
 to print a JSON report for Jōyō characters ordered by KANJIDIC2 frequency.
 Each entry gives its grade and the packaged evidence for meaning clues, useful
-sound clues, whole-character lessons and fictional memory aids. Formation
+sound clues, whole-character lessons and fictional memory aids. It also reports
+reviewed histories, historical lessons, family previews and changed-form labels.
+For example, 中 can point to 忠 as a sound-family peer, and 国 can explain
+the replacement of 或 even when neither card has a meaning clue. The summary
+counts each character once per feature and lists how many have none of the
+reported features. Formation
 review reasons identify cases that need a source or an exact Japanese occurrence.
 
 In `written_form_pair`, `official_status = 'joyo-listed-print-form'` means the
@@ -109,6 +114,31 @@ Compound-reading frequency qualifiers are based on the share of distinct
 ranked compound spelling–reading pairs in the documented sample. Words often
 repeated in the corpus do not receive extra weight in that share. The audit
 records the exact JMdict archive and the XML inflated from that archive.
+
+Each qualifier in the SQLite asset `learner-metadata.json` names its `evidenceAsset`
+and `evidenceID` and includes both cohort summaries (`globalSample` and
+`novelSample`) and their source IDs (`compoundReadingReferences`). For example, `決/ケツ` selects the record with `reading = ケツ`
+in `characters["決"]` of `compound-reading-evidence.json`. Its global counts are
+in `candidateCount`, `alignedCount` and `forms`. The novel counts are in
+`novelSample`. Both use the rows in `cohortRows`. A non-null rank includes the
+pair in that cohort, a non-null `alignedReading` includes it in the aligned
+count, and `matchingForm` identifies a counted pronunciation.
+
+The evidence asset’s `sourceReferences` map resolves through the same SQLite
+`reference` and `source` tables as other citations. Match Jiten’s Word, Form
+and Rank to the row’s word, reading and cohort rank. The qualified JMdict entry
+has `ent_seq = entryID` and the one-based `qualifiedSense`. The matching
+JmdictFurigana record has the same text and reading. `factRow` is the one-based
+index in the pinned normalized facts’ `pairs` array. For 決定／けってい, for
+example, the October snapshot ranks the pair 1,902 globally and 2,380 in novels.
+JMdict entry 1254380, sense 1, admits the pair and the target span gives ケッ.
+
+To regenerate the checked-in file, run
+`python -m scripts.build_compound_reading_usage LEARNER.sqlite japanese-reading-facts.json.gz JMdict_e.gz OUTPUT.json`.
+The learner input SHA-256 and both JMdict audit hashes are recorded under
+`inputs`. The normalized facts and their four source hashes are checked before
+publication. Jiten and EDRDG’s download endpoints change over time, so replay
+requires the recorded snapshot bytes.
 
 The manual main qualification workflow compares two learner builds byte for
 byte, then runs the verifier on a copy of the file it uploads. Publication

@@ -13,7 +13,9 @@ from contextlib import closing
 from urllib.request import urlopen
 
 from . import database, learner_explainer, learner_geometry, learner_kanjidic
-from .learner_metadata import ASSET_NAME, release_metadata
+from .learner_metadata import (
+    ASSET_NAME, COMPOUND_EVIDENCE_ASSET, project_compound_readings, release_metadata,
+)
 from .learner_kanjidic import compact_json
 
 APPLICATION_ID = 0x4D4B4442  # MKDB
@@ -51,6 +53,23 @@ def digest(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
+def required_history_claim_ids(root: Path) -> dict[str, str]:
+    selections = json.loads((root / "data/learner/history-selections.json").read_text())
+    if not isinstance(selections, list):
+        raise ValueError("learner history selections must be a list")
+    result = {}
+    for selection in selections:
+        if not isinstance(selection, dict):
+            raise ValueError("learner history selection must be an object")
+        character, claim_id = selection.get("character"), selection.get("claim")
+        if not isinstance(character, str) or len(character) != 1 or not isinstance(claim_id, str) or not claim_id:
+            raise ValueError("learner history selection requires a character and claim ID")
+        if character in result:
+            raise ValueError(f"duplicate learner history selection for {character}")
+        result[character] = claim_id
+    return result
+
+
 def fetch_inputs(cache: Path):
     """Only acquisition touches the network. Never replace an existing pinned copy."""
     for name, (expected, url) in INPUTS.items():
@@ -73,6 +92,7 @@ def fetch_inputs(cache: Path):
 # Each metadata citation field identifies the table and column it links to.
 CITATION_TARGETS = {
     "assetReferences": ("reference", "id"),
+    "compoundReadingReferences": ("reference", "id"),
     "displayNameReferences": ("reference", "id"),
     "meaningReferences": ("reference", "id"),
     "positionReferences": ("reference", "id"),
@@ -95,6 +115,20 @@ def metadata_citations(value, location="learner-metadata.json"):
     elif isinstance(value, list):
         for index, child in enumerate(value):
             yield from metadata_citations(child, f"{location}[{index}]")
+
+
+def verify_compound_evidence(conn, metadata):
+    usage = metadata.get("compoundReadingUsage", {})
+    required = any("evidenceAsset" in reading or "evidenceID" in reading
+                   for readings in usage.values() for reading in readings)
+    row = conn.execute("SELECT data FROM asset WHERE name=?", (COMPOUND_EVIDENCE_ASSET,)).fetchone()
+    if not row and not required:
+        return  # Earlier metadata editions predate the independent evidence asset.
+    if not row:
+        raise ValueError(f"missing {COMPOUND_EVIDENCE_ASSET}")
+    evidence = json.loads(row[0])
+    if evidence["version"] != 3 or project_compound_readings(evidence, set(evidence["characters"])) != usage:
+        raise ValueError("compound-reading evidence does not match the shipped qualifiers")
 
 
 def verify_metadata_citations(conn, citations):
@@ -185,6 +219,10 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
             metadata = release_metadata(root, literals)
             conn.execute("INSERT INTO asset VALUES (?,?)", (ASSET_NAME, metadata))
             citations = list(metadata_citations(json.loads(metadata)))
+            evidence = json.loads((root / "data/compound-reading-usage.json").read_text())
+            if evidence["version"] == 3:
+                evidence["characters"] = {key: value for key, value in evidence["characters"].items() if key in literals}
+                conn.execute("INSERT INTO asset VALUES (?,?)", (COMPOUND_EVIDENCE_ASSET, compact_json(evidence).encode()))
             references = {ref for field, ref, _ in citations if CITATION_TARGETS[field][0] == "reference"}
             approved_projection(conn, review, references)
             verify_metadata_citations(conn, citations)
@@ -223,7 +261,7 @@ def verify_integrity(conn):
         )
 
 
-def verify_learner(path: Path, expected_sha256: str) -> dict[str, int]:
+def verify_learner(path: Path, expected_sha256: str, *, require_current_history_ids=False) -> dict[str, int]:
     """Qualify the exact standalone file a learner will open, without writing to it."""
     if not re.fullmatch(r"[0-9a-fA-F]{64}", expected_sha256):
         raise ValueError("expected a complete learner SHA-256")
@@ -261,8 +299,16 @@ def verify_learner(path: Path, expected_sha256: str) -> dict[str, int]:
             metadata = json.loads(row[0])
             result = verify_radical_features(metadata)
             citations = list(metadata_citations(metadata))
+            verify_compound_evidence(conn, metadata)
             verify_metadata_citations(conn, citations)
-            lookup = verify_lookup_payloads(conn, require_strokes=True, require_generation=True)
+            history_claim_ids = None
+            if require_current_history_ids:
+                root = Path(__file__).resolve().parents[1]
+                history_claim_ids = required_history_claim_ids(root)
+            lookup = verify_lookup_payloads(
+                conn, require_strokes=True, require_generation=True,
+                required_history_claim_ids=history_claim_ids,
+            )
             return {**result, "metadataCitations": len(citations), **lookup}
     except (sqlite3.DatabaseError, AttributeError, KeyError, TypeError) as exc:
         raise ValueError(f"{path}: cannot qualify learner SQLite: {exc}") from exc
@@ -298,7 +344,8 @@ def decode_lookup_payload(payload, size, label, *, max_decoded):
     return raw
 
 
-def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=False):
+def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=False,
+                           required_history_claim_ids=None):
     """Read the same indexed records and compressed bytes as the consumer."""
     row = conn.execute("SELECT data FROM asset WHERE name='manifest.json'").fetchone()
     if row is None:
@@ -328,6 +375,7 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
 
     membership = set(conn.execute("SELECT scalar,group_id,form,canonical,role FROM component_membership"))
     membership_count = len(membership)
+    seen_history_claim_ids = set()
     for block_id, size, payload in lookup_payload_rows(conn, "explainer_block", "id", MAX_EXPLAINER_BLOCK_BYTES):
         block = decode_lookup_payload(payload, size, f"explainer block {block_id}", max_decoded=MAX_EXPLAINER_BLOCK_BYTES)
         end = 0
@@ -340,6 +388,15 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
             record = json.loads(block[offset:end])
             if record.get("character") != chr(scalar):
                 raise ValueError(f"explainer glyph does not match its index for U+{scalar:04X}")
+            expected_history_claim_id = (required_history_claim_ids or {}).get(chr(scalar))
+            if expected_history_claim_id is not None:
+                history = record.get("reviewedHistory")
+                if not isinstance(history, dict) or history.get("claimID") != expected_history_claim_id:
+                    raise ValueError(
+                        f"reviewed history claim identity mismatch for {chr(scalar)}: "
+                        f"expected {expected_history_claim_id!r}"
+                    )
+                seen_history_claim_ids.add(chr(scalar))
             strokes = record.get("strokes")
             if strokes is None and require_strokes:
                 raise ValueError(f"missing learner strokes for U+{scalar:04X}")
@@ -362,6 +419,10 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
                     membership.remove(member)
         if not end or end != len(block):
             raise ValueError(f"unindexed bytes in learner explainer block {block_id}")
+    missing_history_claim_ids = set(required_history_claim_ids or {}) - seen_history_claim_ids
+    if missing_history_claim_ids:
+        missing = " ".join(sorted(missing_history_claim_ids))
+        raise ValueError(f"learner snapshot lacks selected reviewed history cards: {missing}")
     if membership:
         scalar, group, _, _, role = min(membership)
         raise ValueError(f"stale learner component membership for U+{scalar:04X} {group} {role}")
