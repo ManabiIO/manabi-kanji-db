@@ -22,7 +22,9 @@ JMdict_PAIR_SUPPORT = "exact-jmdict-spelling-reading-pair"
 FURIGANA_RUBY_SUPPORT = "exact-single-character-ruby"
 
 
-def parse_reading_example_evidence(claim: dict, refs: dict[str, dict], path: Path) -> dict[str, Any]:
+def parse_reading_example_evidence(
+    claim: dict, refs: dict[str, dict], path: Path, *, occurrence_literal: str | None = None,
+) -> dict[str, Any]:
     """Validate and normalize the established JMdict/Furigana selector contract."""
     evidence = claim.get("evidence")
     jmdict_rows = [item for item in evidence if item.get("supportType") == JMdict_PAIR_SUPPORT]
@@ -57,7 +59,9 @@ def parse_reading_example_evidence(claim: dict, refs: dict[str, dict], path: Pat
     row, alignment_word, alignment_reading = int(alignment.group(1)), alignment.group(2), alignment.group(3)
     offset, target_ruby, target_reading = int(alignment.group(4)), alignment.group(5), alignment.group(6)
     subject = claim.get("subject", {})
-    literal = subject.get("literal") if subject.get("type") == "character" else None
+    literal = occurrence_literal
+    if literal is None and subject.get("type") == "character":
+        literal = subject.get("literal")
     need(alignment_word == word and alignment_reading == word_reading, path, "evidence", "JMdict and Furigana selectors must identify the same exact word and reading")
     need(is_scalar(literal), path, "subject", "reading-example subject must be one character")
     need(target_ruby == literal, path, "evidence", "Furigana ruby must be the claim's target character")

@@ -369,7 +369,7 @@ sources:
   acquisitionMethod: "Downloaded the dated dictionary JSONL and verified its exact SHA-256"
   retrievedAt: "2026-11-27T19:20:20.072Z"
 - id: kanjipedia-citation-only
-  author: Gakken Co., Ltd. and Kanjipedia contributors
+  author: Japan Kanji Aptitude Testing Foundation
   project: Kanjipedia
   url: https://www.kanjipedia.jp/
   license: LicenseRef-Citation-Only
@@ -377,7 +377,7 @@ sources:
   licenseEvidenceURL: https://www.kanjipedia.jp/
   scope: Factual lexical and radical claims cited by exact public page only; no wording, images, or other expressive
     material redistributed.
-  attribution: Kanjipedia (Gakken Co., Ltd.), linked character and radical pages
+  attribution: Japan Kanji Aptitude Testing Foundation, 漢字ペディア. See each entry for separately credited sources such as KADOKAWA’s 角川新字源 改訂新版.
   modifications: Paraphrased factual claims; no page text or images copied.
   sourceLanguage: ja
   upstream: []
@@ -841,6 +841,21 @@ sources:
   sha256: null
   acquisitionMethod: Public index accessed over HTTPS and linked entries checked for the recorded reading.
   retrievedAt: '2026-11-30T18:32:11.576Z'
+- id: shoken-radicals-citation-only
+  author: International Association for the Promotion of Character Culture
+  project: 文字文化大辞典
+  url: https://dic.shoken.or.jp/radical/
+  license: LicenseRef-Citation-Only
+  licenseVersion: factual citation only
+  licenseEvidenceURL: https://dic.shoken.or.jp/radical/
+  scope: Factual Japanese radical names from the exact entry in the publisher’s radical index.
+  attribution: 国際文字文化普及協会, 文字文化大辞典
+  modifications: Factual readings only. No definitions, examples, or artwork reproduced.
+  sourceLanguage: ja
+  upstream: []
+  revision: retrieved-2026-11-30
+  acquisitionMethod: Publisher’s radical index retrieved and response bytes hashed.
+  retrievedAt: '2026-11-30T23:42:56Z'
 references:
 - id: cuhk-wei-form-history
   source: cuhk-lexis-kanji-history
@@ -67805,6 +67820,16 @@ references:
   retrievedAt: '2026-11-29T20:50:00Z'
   supports:
   - Factual lexical claim about 洛 and the historical sound element; ラク is cited as a separate Japanese on reading
+- id: kanjipedia-hataraku-formation
+  source: "kanjipedia-citation-only"
+  url: "https://www.kanjipedia.jp/kanji/0005278100"
+  externalId: "働"
+  locator: "Character entry 0005278100; なりたち section, attributed to KADOKAWA 角川新字源 改訂新版"
+  revision: "retrieved-2026-11-30"
+  snapshotHash: "327983d34548235d717918217c13c0a8fc12a00e1b18318d34f42e1636974f0a"
+  retrievedAt: "2026-11-30T23:46:58Z"
+  supports:
+  - "Factual formation evidence identifying 人 and 動 in 働; person is an independently authored English label"
 - id: kanjipedia-water-radical
   source: kanjipedia-citation-only
   url: https://www.kanjipedia.jp/sakuin/bushu/detail/4/85
@@ -68252,3 +68277,43 @@ references:
   retrievedAt: '2026-11-30T18:32:11.576Z'
   supports:
   - Conventional written forms of selected Japanese radical names.
+- id: shoken-kawa-radical
+  source: shoken-radicals-citation-only
+  url: https://dic.shoken.or.jp/radical/
+  externalId: 巛 川
+  locator: 3画 radical index row for 巛 川, listed readings かわ・まげかわ・まがりがわ
+  revision: retrieved-2026-11-30
+  snapshotHash: 1e36724c9c25644ced0f896b022412c5336c993118090a647231c7d4c105abdd
+  retrievedAt: '2026-11-30T23:42:56Z'
+  supports:
+  - Attestation of かわ as a Japanese name for the 巛 and 川 radical family.
+- id: kanji-alive-kawa-row
+  source: kanji-alive-radicals-v2.4
+  url: https://raw.githubusercontent.com/kanjialive/kanji-data-media/966def0104648e83c3f95538c414c4862cba1bbf/language-data/japanese-radicals.csv
+  externalId: japanese-radicals.csv ka-radical-064
+  locator: CSV line 65 including the header, 川 variant of ⼮ with meaning river and reading さんぼんがわ
+  revision: 966def0104648e83c3f95538c414c4862cba1bbf
+  snapshotHash: 7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0
+  retrievedAt: '2026-11-27T07:57:00Z'
+  supports:
+  - The English gloss and alternate Japanese reading of the exact 川 radical form.
+- id: kanji-alive-yokome-eye-row
+  source: kanji-alive-radicals-v2.4
+  url: https://raw.githubusercontent.com/kanjialive/kanji-data-media/966def0104648e83c3f95538c414c4862cba1bbf/language-data/japanese-radicals.csv
+  externalId: japanese-radicals.csv ka-radical-164
+  locator: CSV line 165 including the header, U+E759, named よこめ and listed under the 目 eye family
+  revision: 966def0104648e83c3f95538c414c4862cba1bbf
+  snapshotHash: 7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0
+  retrievedAt: '2026-11-27T07:57:00Z'
+  supports:
+  - Kanji Alive’s eye-family assignment and reading よこめ for this private-use variant.
+- id: kotobank-yokome
+  source: kotobank-citation-only
+  url: https://kotobank.jp/word/%E6%A8%AA%E7%9B%AE-146080
+  externalId: 横目
+  locator: Digital Daijisen headword よこめ【横目】 radical sense and 精選版 日本国語大辞典 radical entry
+  revision: retrieved-2026-11-30
+  snapshotHash: 71282103d5910908ac33405122f41411aa1dbb623039c08b4e0f9118e53b030a
+  retrievedAt: '2026-11-30T23:43:16Z'
+  supports:
+  - Attested spelling 横目 for the Japanese name よこめ and the distinction between 目 and 网 indexing.

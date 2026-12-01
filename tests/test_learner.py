@@ -184,7 +184,17 @@ class StandaloneDictionaryTests(unittest.TestCase):
                     # Closing this connection rolls back the pending case before testing approval.
                 output = sqlite3.connect(":memory:")
                 output.executescript(SCHEMA)
-                learner.approved_projection(output, research)
+                # The radical-name reference is used only in learner metadata.
+                only_in_metadata = "shoken-kawa-radical"
+                self.assertIsNone(research.execute(
+                    "SELECT 1 FROM claim_evidence WHERE reference_id=?", (only_in_metadata,)
+                ).fetchone())
+                learner.approved_projection(output, research, {only_in_metadata})
+                metadata = {"radicalForms": {"47": [{"displayNameReferences": [only_in_metadata]}]}}
+                learner.verify_metadata_citations(output, learner.metadata_citations(metadata))
+                output.execute("DELETE FROM reference WHERE id=?", (only_in_metadata,))
+                with self.assertRaisesRegex(ValueError, "unresolved learner citation.*radicalForms.47"):
+                    learner.verify_metadata_citations(output, learner.metadata_citations(metadata))
                 projected = {literal: copy.deepcopy(originals[literal]) for literal in ("胃", "王")}
                 holds = ({"胃": [("historical-origin", "character", "胃", origin_claim_id)]}
                          if status == "pending" else {})

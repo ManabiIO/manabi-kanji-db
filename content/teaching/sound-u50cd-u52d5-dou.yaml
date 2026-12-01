@@ -5,7 +5,7 @@ subject:
   type: occurrence
   structure: kv-50cd
   occurrence: kvg:050cd-g2
-revision: 35b848f76aaad6fd99a45d6c2a1dbd81327142f6dd951e6805ec3bdc12fd5164
+revision: 8a63fa9345294b6ee0bc3741f51a3acf2c490ec691f415eb937aade4b090982d
 localizedRevision: 35b848f76aaad6fd99a45d6c2a1dbd81327142f6dd951e6805ec3bdc12fd5164
 status: approved
 claimText: 動 supplies the on reading ドウ, as in 労働（ろうどう）.
@@ -31,12 +31,16 @@ evidence:
   selector: character[literal='働']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ドウ']
 - reference: jmdict-e-2026-11-27-spelling-reading
   claimField: claimText
-  supportType: attested-word-reading-example
+  supportType: exact-jmdict-spelling-reading-pair
   selector: ent_seq=1606450; keb=労働; reb=ろうどう; applicable sense indices=1,2
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=66730; text=労働; reading=ろうどう; Unicode scalar index=1 (zero-based); ruby=働; rt=どう
 review:
   state: approved
   reviewer: OpenAI Codex agent /root
-  reviewedAt: '2026-11-29'
-  claimRevision: 35b848f76aaad6fd99a45d6c2a1dbd81327142f6dd951e6805ec3bdc12fd5164
-  sourceRevision: jmdict-e-2026-11-27:2026-11-27:3e798b3387e5667f240732dda5b6f0541b77fa700da90f235d680ffbd709de43|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjium-data:9ebca4589565c696e7c39e089e2e928ad65f678c:78afcdee20b3291268ef1a85595b2e33c415547beb98b02413097ac759886419|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0198e16ce4a316ca5c0585bb2236d7cc02d14c7f6a7b96841509fb3ec15a9be5
-  rationale: The exact right-side 動 occurrence is the source-marked phonetic component; Kanjium and selected KANJIDIC2 reading evidence establish the Japanese sound, and JMdict confirms 労働（ろうどう）.
+  reviewedAt: '2026-11-30'
+  claimRevision: 8a63fa9345294b6ee0bc3741f51a3acf2c490ec691f415eb937aade4b090982d
+  sourceRevision: jmdict-e-2026-11-27:2026-11-27:3e798b3387e5667f240732dda5b6f0541b77fa700da90f235d680ffbd709de43|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjium-data:9ebca4589565c696e7c39e089e2e928ad65f678c:78afcdee20b3291268ef1a85595b2e33c415547beb98b02413097ac759886419|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0198e16ce4a316ca5c0585bb2236d7cc02d14c7f6a7b96841509fb3ec15a9be5
+  rationale: The exact right group is 動 and carries the phonetic attribute. KANJIDIC2 identifies 働 with on reading ドウ; the JMdict spelling and JmdictFurigana row align どう to 働 in 労働.

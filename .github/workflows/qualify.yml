@@ -45,7 +45,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
-      - name: Build and compare two offline learner snapshots
+      - name: Build, compare, and qualify offline learner snapshots
         run: |
           set -eu
           python -m pip install --only-binary=:all: -r requirements-lock.txt
@@ -54,6 +54,9 @@ jobs:
           python -m kanjidb build-learner --cache "$RUNNER_TEMP/kanji-inputs" --output "$RUNNER_TEMP/repeat.sqlite"
           cmp release/manabi-kanji.sqlite "$RUNNER_TEMP/repeat.sqlite"
           (cd release && sha256sum manabi-kanji.sqlite > learner-checksum.txt)
+          install -D -m 0444 release/manabi-kanji.sqlite "$RUNNER_TEMP/installed/manabi-kanji.sqlite"
+          read -r checksum _ < release/learner-checksum.txt
+          python -m kanjidb verify-learner "$RUNNER_TEMP/installed/manabi-kanji.sqlite" --sha256 "$checksum"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: learner-${{ github.sha }}
@@ -61,7 +64,7 @@ jobs:
           if-no-files-found: error
   publish:
     if: inputs.publish && github.ref == 'refs/heads/main'
-    needs: qualify
+    needs: [qualify, learner]
     runs-on: ubuntu-24.04
     permissions:
       contents: write

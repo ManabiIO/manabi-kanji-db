@@ -51,7 +51,20 @@ does not add it to the learner dictionary.
 The `asset` table contains the font, exportable notices and provenance.
 `manifest.json` there identifies the content generation and input hashes.
 The SHA-256 of the finished SQLite is the download checksum. To update Reader,
-use `Scripts/install_learner_database.py` in ManabiDictionaries.
+use `Scripts/install_learner_database.py` in ManabiDictionaries. After
+installing, run this from the database checkout with the path to the SQLite
+Reader will open and the checksum from that revision's `learner-checksum.txt`.
+
+```sh
+python -m kanjidb verify-learner /path/to/installed/manabi-kanji.sqlite --sha256 "$expected_sha256"
+```
+
+The verifier opens that file read-only, checks SQLite integrity, and confirms
+that all 214 radical families have consistent display records and examples,
+the 川 historical drawing is present, and metadata citations resolve within the
+database. The radical display head is the first form in both metadata views.
+When the Japanese display glyph differs from the Unicode radical identity,
+`canonicalGlyph` carries that identity, as in 川/巛 and 青/靑.
 
 ### Inspecting learner coverage
 
@@ -84,7 +97,14 @@ python scripts/generate_learner_reading_policy.py \
   --output data/learner/reading-display.json
 ```
 
-The manual main qualification workflow builds the learner file twice and compares the complete bytes.
+Compound-reading frequency qualifiers are based on the share of distinct
+ranked compound spelling–reading pairs in the documented sample. Words often
+repeated in the corpus do not receive extra weight in that share. The audit
+records the exact JMdict archive and the XML inflated from that archive.
+
+The manual main qualification workflow compares two learner builds byte for
+byte, then runs the verifier on a copy of the file it uploads. Publication
+requires both the research snapshot and the learner job to qualify.
 Its Linux/amd64 Python image is pinned by digest because the SQLite writer and zlib
 can change the download hash across environments. The learner artifact includes its checksum.
 

@@ -34,6 +34,9 @@ def main() -> int:
     learner = sub.add_parser("build-learner", help="build the standalone offline kanji dictionary")
     learner.add_argument("--cache", type=Path, required=True)
     learner.add_argument("--output", type=Path, default=Path("dist/manabi-kanji.sqlite"))
+    verify_learner_parser = sub.add_parser("verify-learner", help="qualify the exact installed learner SQLite")
+    verify_learner_parser.add_argument("path", type=Path)
+    verify_learner_parser.add_argument("--sha256", required=True, help="expected SHA-256 from qualification")
     args = parser.parse_args()
     root = Path.cwd()
     try:
@@ -45,6 +48,12 @@ def main() -> int:
             from .learner import build_learner
             digest = build_learner(root, args.output, args.cache)
             print(f"built {args.output} sha256={digest}")
+            return 0
+        if args.command == "verify-learner":
+            from .learner import verify_learner
+            results = verify_learner(args.path, args.sha256)
+            summary = ", ".join(f"{key}={count}" for key, count in results.items())
+            print(f"qualified {args.path} sha256={args.sha256.lower()} ({summary})")
             return 0
         if args.command == "draft-history":
             from datetime import date
