@@ -10,6 +10,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from . import yamlio
+from .validation import exact_keys, is_scalar, need, nonempty
 
 
 ASSET_NAME = "learner-metadata.json"
@@ -108,12 +109,20 @@ def release_metadata(root: Path, dictionary_characters: set[str]) -> bytes:
     if any(len(character) != 1 or type(level) is not int or not 1 <= level <= 5
            for character, level in levels.items()):
         raise ValueError("invalid modern JLPT estimate")
-    radical_context = yamlio.load(root / "data/learner/radical-47.yaml")["radicals"]
+    families = radical_forms(root, dictionary_characters=dictionary_characters)
+    detail_fields = {
+        "glyph", "canonicalGlyph", "reading", "meaning", "meaningReferences",
+        "displayName", "displayNameReferences", "positionKind", "positionExample",
+        "positionReferences", "searchAliases", "readingAliases",
+    }
     return json.dumps({
         "jlptLevels": {character: level for character, level in levels.items()
                        if character in dictionary_characters},
-        "radicalForms": radical_forms(root, radical_context, dictionary_characters),
-        "radicalDetails": radical_details(root),
+        "radicalForms": families,
+        "radicalDetails": {
+            number: [{key: value for key, value in form.items() if key in detail_fields} for form in forms]
+            for number, forms in families.items()
+        },
         "compoundReadingUsage": compound_reading_usage(root, dictionary_characters),
     }, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
 
@@ -129,82 +138,53 @@ RADICAL_POSITIONS = {
 }
 
 
-def radical_display_overrides(root: Path) -> dict[tuple[str, str], dict]:
-    document = yamlio.load(root / "data/learner/radical-display.yaml")
-    if document.get("version") != 1 or not isinstance(document.get("forms"), list):
-        raise ValueError("invalid radical display metadata")
-    references = {item["id"] for item in yamlio.load(root / "sources/registry.yaml")["references"]}
+def radical_display_overrides(
+    root: Path, *, references: set[str] | None = None,
+) -> dict[tuple[str, str], dict]:
+    path = root / "data/learner/radical-display.yaml"
+    document = yamlio.load(path)
+    exact_keys(document, {"version", "forms"}, path)
+    need(type(document.get("version")) is int and document["version"] == 1, path, "version", "expected version 1")
+    need(isinstance(document.get("forms"), list), path, "forms", "expected a list of radical forms")
+    if references is None:
+        references = {item["id"] for item in yamlio.load(root / "sources/registry.yaml")["references"]}
+    fields = {
+        "radicalNumber", "glyph", "displayName", "displayNameReferences",
+        "positionKind", "positionExample", "positionReferences",
+    }
     overrides = {}
-    for item in document["forms"]:
-        if (not 1 <= item["radicalNumber"] <= 214 or len(item["glyph"]) != 1
-                or not item.get("displayName")):
-            raise ValueError("invalid radical display form")
-        for key in ("displayNameReferences", "positionReferences"):
+    for index, item in enumerate(document["forms"]):
+        location = f"forms[{index}]"
+        exact_keys(item, fields, path, location)
+        number = item.get("radicalNumber")
+        glyph = item.get("glyph")
+        need(type(number) is int and 1 <= number <= 214, path, f"{location}.radicalNumber",
+             "expected an integer from 1 to 214")
+        need(is_scalar(glyph), path, f"{location}.glyph", "expected one Unicode scalar")
+        nonempty(item.get("displayName"), path, f"{location}.displayName")
+
+        citation_fields = ["displayNameReferences"]
+        if "positionKind" in item:
+            need(item["positionKind"] in RADICAL_POSITIONS.values(), path, f"{location}.positionKind",
+                 "unknown radical position")
+            citation_fields.append("positionReferences")
+            if "positionExample" in item:
+                need(is_scalar(item["positionExample"]), path, f"{location}.positionExample",
+                     "expected one Unicode scalar")
+        else:
+            need(not {"positionExample", "positionReferences"} & item.keys(), path, location,
+                 "position example and references require positionKind")
+        for key in citation_fields:
             citations = item.get(key)
-            if key == "positionReferences" and "positionKind" not in item:
-                continue
-            if (not isinstance(citations, list) or not citations
-                    or any(reference not in references for reference in citations)):
-                raise ValueError(f"invalid radical display citations: {key}")
-        if "positionKind" in item and item["positionKind"] not in RADICAL_POSITIONS.values():
-            raise ValueError("invalid radical position")
-        identity = (str(item["radicalNumber"]), item["glyph"])
-        if identity in overrides:
-            raise ValueError("duplicate radical display form")
+            need(isinstance(citations, list) and citations
+                 and all(isinstance(ref, str) and ref in references for ref in citations)
+                 and len(citations) == len(set(citations)), path, f"{location}.{key}",
+                 "expected unique IDs from the source registry")
+        identity = (str(number), glyph)
+        need(identity not in overrides, path, location, "duplicate radical display form")
         overrides[identity] = {key: value for key, value in item.items()
                                if key not in {"radicalNumber", "glyph"}}
     return overrides
-
-
-def radical_details(root: Path) -> dict[str, list[dict[str, str | list[str]]]]:
-    """Return additive display details without changing the richer radicalForms API."""
-    rows = yamlio.load(root / "data/radicals.yaml")["items"]
-    overrides = radical_display_overrides(root)
-    base_numbers = {row["id"]: str(row["kangxiNumber"]) for row in rows if row.get("kangxiNumber")}
-    forms = {}
-    for row in rows:
-        if row["id"] not in base_numbers:
-            continue
-        number = base_numbers[row["id"]]
-        glyph = "青" if number == "174" else unicodedata.normalize("NFKC", chr(0x2F00 + int(number) - 1))
-        forms[number] = [{
-            "glyph": glyph,
-            "reading": row["readingKana"],
-            "meaning": row["englishMeaning"],
-            "meaningReferences": [row["reference"]],
-        }]
-    if set(forms) != {str(number) for number in range(1, 215)}:
-        raise ValueError("expected all 214 dictionary radicals")
-
-    for row in rows:
-        base_id = row.get("variantOfId")
-        if not base_id or not str(base_id).isdigit():
-            continue
-        number = base_numbers.get(f"ka-radical-{int(base_id):03d}")
-        if not number:
-            continue
-        glyph = unicodedata.normalize("NFKC", row["literal"])
-        if glyph == "⺡":
-            glyph = "氵"
-        reading = row.get("readingKana")
-        if len(glyph) != 1 or not reading or any(item["glyph"] == glyph for item in forms[number]):
-            continue
-        form = {"glyph": glyph, "reading": reading}
-        position = (row.get("positionJapanese") or "").split(",", 1)[0]
-        if kind := RADICAL_POSITIONS.get(position):
-            form["positionKind"] = kind
-            form["positionReferences"] = [row["reference"]]
-        form.update(overrides.pop((number, glyph), {}))
-        forms[number].append(form)
-
-    # Display names may also describe a canonical form, so apply remaining
-    # overrides after all source variants have been collected.
-    for number, entries in forms.items():
-        for entry in entries:
-            entry.update(overrides.pop((number, entry["glyph"]), {}))
-    if overrides:
-        raise ValueError(f"radical display overrides have no exported form: {sorted(overrides)}")
-    return forms
 
 
 def _unicode_radical_crosswalk(root: Path) -> dict[int, str]:
@@ -281,9 +261,11 @@ def _radical_family_examples(root: Path, dictionary_characters: set[str]) -> dic
     }
 
 
-def radical_forms(root: Path, radical_context: dict | None = None,
-                  dictionary_characters: set[str] | None = None) -> dict[str, list[dict[str, str]]]:
+def radical_forms(root: Path, dictionary_characters: set[str] | None = None) -> dict[str, list[dict]]:
     rows = yamlio.load(root / "data/radicals.yaml")["items"]
+    radical_context = yamlio.load(root / "data/learner/radical-47.yaml")["radicals"]
+    references = {item["id"]: item for item in yamlio.load(root / "sources/registry.yaml")["references"]}
+    overrides = radical_display_overrides(root, references=set(references))
     canonical_glyphs = _unicode_radical_crosswalk(root)
     base_rows = {int(row["kangxiNumber"]): row for row in rows
                  if row.get("kangxiNumber") and not row.get("variantOfId")}
@@ -296,7 +278,12 @@ def radical_forms(root: Path, radical_context: dict | None = None,
         # placeholders) do not normalize to their ideographic display form.
         # Use Unicode's explicit family crosswalk rather than codepoint math or
         # compatibility normalization for the family head identity.
-        forms[str(number)].append({"glyph": canonical_glyphs[number], "reading": row["readingKana"]})
+        forms[str(number)].append({
+            "glyph": canonical_glyphs[number],
+            "reading": row["readingKana"],
+            "meaning": row["englishMeaning"],
+            "meaningReferences": [row["reference"]],
+        })
     for row in rows:
         base_id = row.get("variantOfId")
         if not base_id or not str(base_id).isdigit():
@@ -311,32 +298,47 @@ def radical_forms(root: Path, radical_context: dict | None = None,
             glyph = "氵"
         reading = row.get("readingKana")
         if len(glyph) == 1 and reading and all(item["glyph"] != glyph for item in forms[number]):
-            forms[number].append({"glyph": glyph, "reading": reading})
+            form = {"glyph": glyph, "reading": reading}
+            position = (row.get("positionJapanese") or "").split(",", 1)[0]
+            if kind := RADICAL_POSITIONS.get(position):
+                form["positionKind"] = kind
+                form["positionReferences"] = [row["reference"]]
+            forms[number].append(form)
     result = dict(forms)
     examples_by_number = _radical_family_examples(root, dictionary_characters or set())
-    for number, context in (radical_context or {}).items():
+    for number, context in radical_context.items():
         number = str(number)
         canonical = context["literal"]
         matches = [item for item in result.get(number, []) if item["glyph"] == canonical]
         entry = matches[0] if matches else {"glyph": canonical}
         if matches:
             result[number].remove(entry)
-        entry.update({key: context[key] for key in
-                      ("displayName", "meaning", "searchAliases", "readingEvidence", "relatedCharacters")})
-        if context.get("readingAliases"):
-            entry["readingAliases"] = context["readingAliases"]
-        if canonical == "川" and context.get("displayName") == "かわ":
-            imported = next((row["readingKana"] for row in rows
-                             if row["literal"] == canonical and row.get("readingKana") == "さんぼんがわ"), None)
-            if imported:
-                entry["readingAliases"] = [{"reading": imported, "status": "candidate"}]
+        entry.update({key: value for key, value in context.items()
+                      if key not in {"literal", "historicalForms"}})
         # A verified modern Japanese name replaces the imported candidate reading
         # for this one display form; other radical forms remain unchanged.
         entry["reading"] = context["displayName"]
         if context.get("historicalForms"):
             entry["historicalForms"] = [_historical_form(root, item, "candidate") for item in context["historicalForms"]]
-        result.setdefault(number, []).insert(0, entry)
-    for number, items in _reviewed_radical_art(root).items():
+        result[number].insert(0, entry)
+
+    # Use the Japanese display glyph for family 174 and keep the traditional
+    # glyph available as a separate form. Unicode family identity stays explicit.
+    traditional = result["174"][0]
+    modern = next((form for form in result["174"] if form["glyph"] == "青"), {"glyph": "青"})
+    if modern in result["174"]:
+        result["174"].remove(modern)
+    result["174"].insert(0, traditional | modern | {"searchAliases": [traditional["glyph"]]})
+    for number, entries in result.items():
+        canonical = canonical_glyphs[int(number)]
+        if entries[0]["glyph"] != canonical:
+            entries[0]["canonicalGlyph"] = canonical
+        for entry in entries:
+            entry.update(overrides.pop((number, entry["glyph"]), {}))
+    if overrides:
+        raise ValueError(f"radical display overrides have no exported form: {sorted(overrides)}")
+
+    for number, items in _reviewed_radical_art(root, references).items():
         for item in items:
             entry = next((candidate for candidate in result.get(number, [])
                           if candidate["glyph"] == item["subject"]), None)
@@ -364,13 +366,7 @@ def radical_forms(root: Path, radical_context: dict | None = None,
     # Attach examples after canonical head promotion so 川 (and any other
     # curated head) retains them when the imported radical row is replaced.
     for number, examples in examples_by_number.items():
-        canonical = (radical_context or {}).get(number, {}).get("literal")
-        if canonical is None:
-            canonical = canonical_glyphs[int(number)]
-        head = next((entry for entry in result.get(number, [])
-                     if entry["glyph"] == canonical), None)
-        if head is not None:
-            head["examples"] = examples
+        result[number][0]["examples"] = examples
     return result
 
 
@@ -414,28 +410,52 @@ def _historical_form(root: Path, item: dict, status: str = "candidate") -> dict:
     if len(paths) != 1 or paths[0].get("transform") or not paths[0].get("d"):
         raise ValueError("historical form must contain one untransformed vector path")
     path_data = _normalize_svg_path(paths[0].get("d"))
-    result = metadata | {"viewBox": bounds, "paths": [path_data]}
+    result = metadata | {"viewBox": bounds, "paths": [path_data], "assetReferences": item["assetReferences"]}
     return result
 
 
-def _reviewed_radical_art(root: Path) -> dict[str, list[dict]]:
+def _reviewed_radical_art(root: Path, references: dict[str, dict]) -> dict[str, list[dict]]:
     manifest = yamlio.load(root / "assets/assets.yaml")
     assets = {item["id"]: item for item in manifest["items"]}
-    review = yamlio.load(root / "data/learner/radical-art-review.yaml")
+    path = root / "data/learner/radical-art-review.yaml"
+    review = yamlio.load(path)
+    exact_keys(review, {"version", "reviewer", "reviewedAt", "items"}, path)
+    need(type(review.get("version")) is int and review["version"] == 2, path, "version", "expected version 2")
+    nonempty(review.get("reviewer"), path, "reviewer")
+    nonempty(review.get("reviewedAt"), path, "reviewedAt")
+    need(isinstance(review.get("items"), list), path, "items", "expected a list of art decisions")
     result = defaultdict(list)
     seen = set()
-    for item in review["items"]:
+    for index, item in enumerate(review["items"]):
+        location = f"items[{index}]"
+        exact_keys(item, {"radicalNumber", "assetID", "decision", "title", "caption", "evidence", "rationale",
+                          "reviewedSource"}, path, location)
         number = str(item["radicalNumber"])
-        asset_id = item["assetID"]
-        if asset_id in seen or asset_id not in assets:
-            raise ValueError("radical art review has a duplicate or unknown asset")
+        asset_id = item.get("assetID")
+        need(isinstance(asset_id, str) and asset_id in assets and asset_id not in seen, path, f"{location}.assetID",
+             "duplicate or unknown asset")
         seen.add(asset_id)
         asset = assets[asset_id]
-        if item.get("decision") not in {"include", "candidate"}:
-            raise ValueError("radical art review requires an include or candidate decision")
-        if item["decision"] == "include" and (not item.get("rationale") or set(item.get("evidence", [])) != {
-                asset["descriptionReference"], asset["mediaReference"]}):
-            raise ValueError("included radical art requires rationale and exact file references")
+        decision = item.get("decision")
+        need(decision in ("include", "candidate"), path, f"{location}.decision", "expected include or candidate")
+        if decision == "include":
+            nonempty(item.get("rationale"), path, f"{location}.rationale")
+            evidence = item.get("evidence")
+            expected = {asset["descriptionReference"], asset["mediaReference"]}
+            need(isinstance(evidence, list) and len(evidence) == len(expected)
+                 and all(isinstance(ref, str) and ref in expected and ref in references for ref in evidence)
+                 and set(evidence) == expected, path, f"{location}.evidence",
+                 "included art requires its exact description and media references")
+            reviewed_source = {
+                "assetRevision": asset["revision"],
+                "assetSHA256": asset["sha256"],
+                "references": {
+                    ref: {key: references[ref][key] for key in ("revision", "snapshotHash")}
+                    for ref in evidence
+                },
+            }
+            need(item.get("reviewedSource") == reviewed_source, path, f"{location}.reviewedSource",
+                 f"review for {asset_id} does not match the current asset and reference snapshots")
         result[number].append({
             "subject": asset["subject"],
             "kind": asset["kind"],
@@ -445,11 +465,12 @@ def _reviewed_radical_art(root: Path) -> dict[str, list[dict]]:
             "asset": asset["path"],
             "sourceURL": asset["licenseEvidenceURL"],
             "sourceRevision": asset["revision"],
+            "assetReferences": [asset["descriptionReference"], asset["mediaReference"]],
             "sourceSHA256": asset["sha256"],
             "attribution": asset["attribution"],
             "license": asset["license"],
             "licenseURL": asset["licenseEvidenceURL"],
-            "decision": item["decision"],
+            "decision": decision,
         })
     return dict(result)
 

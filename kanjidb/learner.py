@@ -5,8 +5,10 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import re
 import sqlite3
 import tempfile
+import zlib
 from contextlib import closing
 from urllib.request import urlopen
 
@@ -59,7 +61,46 @@ def fetch_inputs(cache: Path):
             os.replace(staged, destination)
 
 
-def approved_projection(conn, review):
+# Each metadata citation field identifies the table and column it links to.
+CITATION_TARGETS = {
+    "assetReferences": ("reference", "id"),
+    "displayNameReferences": ("reference", "id"),
+    "meaningReferences": ("reference", "id"),
+    "positionReferences": ("reference", "id"),
+    "readingEvidence": ("approved_reading_example", "claim_id"),
+    "claimEvidence": ("approved_claim", "id"),
+}
+
+
+def metadata_citations(value, location="learner-metadata.json"):
+    if isinstance(value, dict):
+        for field, child in value.items():
+            child_location = f"{location}.{field}"
+            if field not in CITATION_TARGETS:
+                yield from metadata_citations(child, child_location)
+                continue
+            if not isinstance(child, list) or not child or any(not isinstance(ref, str) or not ref for ref in child):
+                raise ValueError(f"expected citation IDs at {child_location}")
+            for ref in child:
+                yield field, ref, child_location
+    elif isinstance(value, list):
+        for index, child in enumerate(value):
+            yield from metadata_citations(child, f"{location}[{index}]")
+
+
+def verify_metadata_citations(conn, citations):
+    # References must also resolve to their attribution and license in source.
+    available = {}
+    for table, column in set(CITATION_TARGETS.values()):
+        query = (f"SELECT {column} FROM {table}" if table != "reference" else
+                 "SELECT r.id FROM reference r JOIN source s ON s.id=r.source_id")
+        available[table, column] = {row[0] for row in conn.execute(query)}
+    for field, ref, location in citations:
+        if ref not in available[CITATION_TARGETS[field]]:
+            raise ValueError(f"unresolved learner citation {ref!r} at {location}")
+
+
+def approved_projection(conn, review, metadata_references=()):
     # Use the research builder's eligibility views and preserve the exact claims,
     # bindings and citations. Unreviewed candidates never enter this export.
     queries = {
@@ -82,13 +123,15 @@ def approved_projection(conn, review):
             UNION SELECT jmdict_reference_id FROM official_joyo_appendix_reading
             UNION SELECT reference_id FROM written_form_pair
             UNION SELECT official_reference_id FROM written_form_pair
+            UNION SELECT value FROM json_each(?)
         ) ORDER BY r.id""",
         "official_joyo_appendix_reading": "SELECT * FROM official_joyo_appendix_reading ORDER BY spelling,reading,jmdict_entry_id",
         "joyo_appendix_character": "SELECT * FROM joyo_appendix_character ORDER BY reading_id,spelling_offset",
         "written_form_pair": "SELECT * FROM written_form_pair ORDER BY new_form,old_form",
     }
     for table, query in queries.items():
-        cursor = review.execute(query)
+        parameters = (json.dumps(sorted(metadata_references)),) if table == "reference" else ()
+        cursor = review.execute(query, parameters)
         columns = [col[0] for col in cursor.description]
         conn.execute(f"CREATE TABLE {table} ({','.join(columns)})")
         conn.executemany(f"INSERT INTO {table} VALUES ({','.join('?' for _ in columns)})", cursor)
@@ -127,8 +170,12 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
             conn.executescript(f"PRAGMA page_size=4096; PRAGMA foreign_keys=ON; PRAGMA application_id={APPLICATION_ID}; PRAGMA user_version={SCHEMA_VERSION};")
             conn.executescript(learner_kanjidic.SCHEMA + learner_explainer.SCHEMA)
             literals = learner_kanjidic.import_baseline(conn, paths["kanjidic2.xml.gz"], policy["records"])
-            conn.execute("INSERT INTO asset VALUES (?,?)", (ASSET_NAME, release_metadata(root, literals)))
-            approved_projection(conn, review)
+            metadata = release_metadata(root, literals)
+            conn.execute("INSERT INTO asset VALUES (?,?)", (ASSET_NAME, metadata))
+            citations = list(metadata_citations(json.loads(metadata)))
+            references = {ref for field, ref, _ in citations if CITATION_TARGETS[field][0] == "reference"}
+            approved_projection(conn, review, references)
+            verify_metadata_citations(conn, citations)
             info = learner_explainer.import_explainer(conn, review, root, paths["kanji-explanations.zip"],
                                                       paths["kanjivg.tar.gz"], literals)
             info.update(inputHashes={k: pin[0] for k, pin in INPUTS.items()}, dictionaryCharacters=len(literals))
@@ -145,16 +192,145 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
             generation = digest(staged)
             manifest = compact_json({"generation": generation, "formatVersion": SCHEMA_VERSION, **info}).encode()
             conn.execute("INSERT INTO asset VALUES ('manifest.json',?)", (manifest,))
-            integrity_rows = conn.execute("PRAGMA integrity_check").fetchmany(10)
-            foreign_key_row = conn.execute("PRAGMA foreign_key_check").fetchone()
-            if integrity_rows != [("ok",)] or foreign_key_row:
-                page_size = conn.execute("PRAGMA page_size").fetchone()[0]
-                page_count = conn.execute("PRAGMA page_count").fetchone()[0]
-                raise ValueError(
-                    "learner database failed integrity checks: "
-                    f"sqlite={sqlite3.sqlite_version}, page_size={page_size}, page_count={page_count}, "
-                    f"integrity_check={integrity_rows!r}, foreign_key_check={foreign_key_row!r}"
-                )
+            verify_integrity(conn)
             conn.commit()
         os.replace(staged, output)
     return digest(output)
+
+
+def verify_integrity(conn):
+    integrity_rows = conn.execute("PRAGMA integrity_check").fetchmany(10)
+    foreign_key_row = conn.execute("PRAGMA foreign_key_check").fetchone()
+    if integrity_rows != [("ok",)] or foreign_key_row:
+        page_size = conn.execute("PRAGMA page_size").fetchone()[0]
+        page_count = conn.execute("PRAGMA page_count").fetchone()[0]
+        raise ValueError(
+            "learner database failed integrity checks: "
+            f"sqlite={sqlite3.sqlite_version}, page_size={page_size}, page_count={page_count}, "
+            f"integrity_check={integrity_rows!r}, foreign_key_check={foreign_key_row!r}"
+        )
+
+
+def verify_learner(path: Path, expected_sha256: str) -> dict[str, int]:
+    """Qualify the exact standalone file a learner will open, without writing to it."""
+    if not re.fullmatch(r"[0-9a-fA-F]{64}", expected_sha256):
+        raise ValueError("expected a complete learner SHA-256")
+    path = path.resolve(strict=True)
+    for suffix in ("-wal", "-shm", "-journal"):
+        sidecar = path.with_name(path.name + suffix)
+        if os.path.lexists(sidecar):
+            raise ValueError(f"{path}: standalone learner SQLite has a sidecar: {sidecar.name}")
+    actual = digest(path)
+    if actual != expected_sha256.lower():
+        raise ValueError(f"{path}: learner checksum mismatch, expected {expected_sha256}, got {actual}")
+
+    # The released database is standalone. Qualify the hashed main file without
+    # letting an adjacent journal or WAL change what SQLite reads.
+    uri = path.as_uri() + "?mode=ro&immutable=1"
+    try:
+        with closing(sqlite3.connect(uri, uri=True)) as conn:
+            if (conn.execute("PRAGMA application_id").fetchone()[0] != APPLICATION_ID
+                    or conn.execute("PRAGMA user_version").fetchone()[0] != SCHEMA_VERSION):
+                raise ValueError(f"{path}: unexpected learner SQLite identity or schema version")
+            verify_integrity(conn)
+            row = conn.execute("SELECT data FROM asset WHERE name=?", (ASSET_NAME,)).fetchone()
+            if row is None:
+                raise ValueError(f"{path}: missing {ASSET_NAME}")
+            metadata = json.loads(row[0])
+            result = verify_radical_features(metadata)
+            citations = list(metadata_citations(metadata))
+            verify_metadata_citations(conn, citations)
+            return {**result, "metadataCitations": len(citations), **verify_lookup_payloads(conn)}
+    except (sqlite3.DatabaseError, AttributeError, KeyError, TypeError) as exc:
+        raise ValueError(f"{path}: cannot qualify learner SQLite: {exc}") from exc
+
+
+def decode_lookup_payload(payload, size, label):
+    try:
+        raw = zlib.decompress(payload, -15)
+    except zlib.error as exc:
+        raise ValueError(f"invalid DEFLATE payload for {label}") from exc
+    if len(raw) != size:
+        raise ValueError(f"incorrect decoded length for {label}: {len(raw)} != {size}")
+    return raw
+
+
+def verify_lookup_payloads(conn):
+    """Read the same indexed records and compressed bytes as the consumer."""
+    row = conn.execute("SELECT data FROM asset WHERE name='manifest.json'").fetchone()
+    if row is None:
+        raise ValueError("learner snapshot lacks its manifest")
+    manifest = json.loads(row[0])
+    if manifest.get("formatVersion") != SCHEMA_VERSION:
+        raise ValueError("learner snapshot manifest has the wrong format version")
+    counts = {}
+    for field, table in (("dictionaryCharacters", "kanjidic_glyph"), ("glyphs", "explainer_glyph")):
+        expected = manifest.get(field)
+        actual = conn.execute(f"SELECT count(*) FROM {table}").fetchone()[0]
+        if type(expected) is not int or expected <= 0 or actual != expected:
+            raise ValueError(f"learner manifest {field} does not match {table}: {expected!r} != {actual}")
+        counts[field] = actual
+
+    for scalar, size, payload in conn.execute("SELECT scalar,decoded_size,payload FROM kanjidic_glyph"):
+        character = chr(scalar)
+        record = json.loads(decode_lookup_payload(payload, size, f"dictionary glyph {character}"))
+        if record.get("literal") != character:
+            raise ValueError(f"dictionary glyph does not match its index for {character}")
+
+    membership = set(conn.execute("SELECT scalar,group_id,form,canonical,role FROM component_membership"))
+    membership_count = len(membership)
+    for block_id, size, payload in conn.execute("SELECT id,decoded_size,payload FROM explainer_block"):
+        block = decode_lookup_payload(payload, size, f"explainer block {block_id}")
+        end = 0
+        for scalar, offset, length in conn.execute("""
+            SELECT scalar,byte_offset,byte_length FROM explainer_glyph WHERE block_id=? ORDER BY byte_offset
+        """, (block_id,)):
+            if offset != end or length <= 0 or offset + length > len(block):
+                raise ValueError(f"invalid learner glyph range for U+{scalar:04X} in block {block_id}")
+            end = offset + length
+            record = json.loads(block[offset:end])
+            if record.get("character") != chr(scalar):
+                raise ValueError(f"explainer glyph does not match its index for U+{scalar:04X}")
+            for part in record["components"]:
+                for role in part["roles"]:
+                    member = (scalar, part["id"], part["shape"], learner_explainer.component_identity(part), role)
+                    if member not in membership:
+                        raise ValueError(f"missing learner component membership for U+{scalar:04X} {part['id']} {role}")
+                    membership.remove(member)
+        if not end or end != len(block):
+            raise ValueError(f"unindexed bytes in learner explainer block {block_id}")
+    if membership:
+        scalar, group, _, _, role = min(membership)
+        raise ValueError(f"stale learner component membership for U+{scalar:04X} {group} {role}")
+    return {**counts, "componentMemberships": membership_count}
+
+
+def verify_radical_features(metadata):
+    expected_families = {str(number) for number in range(1, 215)}
+    forms = metadata.get("radicalForms", {})
+    details = metadata.get("radicalDetails", {})
+    if set(forms) != expected_families or set(details) != expected_families:
+        raise ValueError("learner snapshot must have all 214 radical families and their display details")
+    art = []
+    examples = 0
+    fields = ("glyph", "canonicalGlyph", "reading", "displayName")
+    for number, entries in forms.items():
+        detail_entries = details[number]
+        identities = [tuple(item.get(key) for key in fields) for item in entries]
+        detail_identities = [tuple(item.get(key) for key in fields) for item in detail_entries]
+        if (not identities or any(not glyph or not reading for glyph, _, reading, _ in identities)
+                or identities != detail_identities):
+            raise ValueError(f"learners see inconsistent radical display forms in family {number}")
+        if not detail_entries[0].get("meaning") or not detail_entries[0].get("meaningReferences"):
+            raise ValueError(f"learner snapshot lacks a cited gloss for radical family {number}")
+        if not entries[0].get("examples"):
+            raise ValueError(f"learner snapshot lacks examples for radical family {number}")
+        examples += len(entries[0]["examples"])
+        art.extend(item for entry in entries for item in entry.get("historicalForms", []))
+    head = forms["47"][0]
+    if head["glyph"] != "川" or not any(
+        item.get("assetID") == "commons-u5ddd-oracle-sinica-svg" and item.get("status") == "approved"
+        and item.get("paths") and item.get("assetReferences") for item in head.get("historicalForms", [])
+    ):
+        raise ValueError("learner snapshot lacks the approved, cited historical drawing for 川")
+    return {"radicalFamilies": len(forms), "radicalExamples": examples, "historicalDrawings": len(art)}

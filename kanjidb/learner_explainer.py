@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import sqlite3
 import struct
 import zlib
@@ -13,6 +14,7 @@ from zipfile import ZipFile
 import yaml
 
 from .learner_geometry import KANJIVG_REVISION, read_geometry, verified_drawings
+from .validation import parse_reading_example_evidence
 
 DONOR_SHA256 = "707c16fb4fbf0ce4301052bdee86bf7effcd349c5006e7fd935e97062296134d"
 BLOCK_GLYPHS = 32
@@ -148,83 +150,137 @@ def story_matches_drawing(record, bindings):
     return True
 
 
+def reviewed_compact_evidence(research, claim):
+    evidence = []
+    references = {}
+    for ref, field, support, selector, source, snapshot_hash in research.execute("""
+        SELECT e.reference_id,e.claim_field,e.support_type,e.selector,r.source_id,r.snapshot_hash
+        FROM claim_evidence e JOIN reference r ON r.id=e.reference_id
+        WHERE e.claim_id=?
+    """, (claim,)):
+        evidence.append({"reference": ref, "claimField": field, "supportType": support, "selector": selector})
+        references[ref] = {"source": source, "snapshotHash": snapshot_hash}
+    return evidence, references
+
+
+def compact_selector(evidence, references, claim, support, source_prefix="", field="claimText"):
+    rows = [item for item in evidence if item["supportType"] == support and item["claimField"] == field
+            and references[item["reference"]]["source"].startswith(source_prefix)]
+    if len(rows) != 1:
+        raise ValueError(f"{claim}: expected one reviewed {support} binding")
+    return rows[0]
+
+
 def apply_compact_selections(records, research, selections):
-    """A reviewed role is eligible for details; short card clues are selected separately."""
-    selected_families = defaultdict(set)
+    """Project exact display values from the selected approved claim and its evidence."""
+    path = Path("data/learner/compact-component-selections.json")
     for selection in selections:
-        record = records.get(selection["character"])
-        if record is None:
-            continue
+        if (not isinstance(selection, dict) or set(selection) != {"claim", "revision", "textRevision"}
+                or any(not isinstance(value, str) for value in selection.values())):
+            raise ValueError(f"{path}: select only a claim and its semantic and localized revisions")
+        claim = selection["claim"]
         row = research.execute("""
-            SELECT r.text FROM approved_component_role r
+            SELECT r.character_literal, o.group_id, r.visible_form, r.role_kind, r.text
+            FROM approved_component_role r
             JOIN current_approved_claim c ON c.id=r.claim_id AND c.locale=r.locale
-            WHERE r.claim_id=? AND c.revision=? AND r.character_literal=? AND r.occurrence_id=?
-              AND r.visible_form=? AND r.role_kind=? AND r.locale='en'
-        """, (selection["claim"], selection["revision"], selection["character"], selection["group"],
-              selection["form"], selection["kind"])).fetchone()
+            JOIN occurrence o ON o.structure_id=r.structure_id AND o.occurrence_id=r.occurrence_id
+            WHERE r.claim_id=? AND c.revision=? AND c.text_revision=? AND r.locale='en'
+        """, (claim, selection["revision"], selection["textRevision"])).fetchone()
         if row is None:
             continue  # A withdrawn or revised claim needs a new compact selection.
-        part = next((p for p in record["components"] if p["id"] == selection["group"]), None)
-        if part is None or part["shape"] != selection["form"] or not part["strokes"]:
-            raise ValueError(f"compact selection does not match drawing: {selection['claim']}")
+        literal, group_id, form, kind, text = row
+        record = records.get(literal, {})
+        part = next((p for p in record.get("components", []) if p["id"] == group_id), None)
+        if part is None or part["shape"] != form or not part["strokes"]:
+            raise ValueError(f"compact selection does not match drawing: {claim}")
         if part["roles"] != ["Part"]:
-            raise ValueError(f"compact selection would overwrite an existing role: {selection['claim']}")
-        if selection["kind"] == "semantic-function":
-            role, label = "Meaning", selection["label"]
-        elif selection["kind"] == "modern-japanese-sound":
-            role, label = "Sound", selection["reading"]
+            raise ValueError(f"compact selection would overwrite an existing role: {claim}")
+
+        evidence, references = reviewed_compact_evidence(research, claim)
+        drawing = compact_selector(evidence, references, claim, "exact-component-occurrence",
+                                   "kanjivg-", field="subject.occurrence")
+        if references[drawing["reference"]]["snapshotHash"] != record["sourceSHA256"]:
+            raise ValueError(f"compact selection drawing differs from its reviewed source: {claim}")
+        if kind == "semantic-function":
+            role = "Meaning"
+            binding = compact_selector(evidence, references, claim, "selected-semantic-label")
+            label_match = re.fullmatch(r"[^;]+; component=([^;]); label=([^;]+)", binding["selector"])
+            group = next((g for g in record["groups"] if g["id"] == group_id), None)
+            authored_form = group["attributes"].get("original", form) if group else None
+            if not label_match or label_match[1] != authored_form or not label_match[2].strip():
+                raise ValueError(f"{claim}: reviewed label must identify the authored form in the selected group")
+            label = label_match[2]
+        elif kind == "modern-japanese-sound":
+            role = "Sound"
+            binding = compact_selector(evidence, references, claim, "selected-japanese-on-reading", "kanjidic2-")
+            reading = re.fullmatch(
+                r"character\[literal='([^']+)'\]/reading_meaning/rmgroup/reading\[@r_type='ja_on' and text\(\)='([^']+)'\]",
+                binding["selector"],
+            )
+            if not reading or reading[1] != literal:
+                raise ValueError(f"{claim}: reviewed on reading must identify the selected character")
+            label = reading[2]
+            example = parse_reading_example_evidence({"evidence": evidence}, references, path,
+                                                     occurrence_literal=literal)
+            hiragana = "".join(chr(ord(char) - 96) if "ァ" <= char <= "ヶ" else char for char in label)
+            if hiragana != example["target_reading"]:
+                raise ValueError(f"{claim}: reviewed on reading does not match the exact example ruby")
             part["readingRelationship"] = {
                 "component": part["shape"], "readings": [label], "usefulReadings": [label],
-                "defaultReading": label, "usefulExamples": [selection["example"]],
-                "source": "Manabi Kanji DB reviewed occurrence: " + selection["claim"],
+                "defaultReading": label, "usefulExamples": [{
+                    "word": example["word"], "reading": example["word_reading"],
+                    "kanjiReading": example["target_reading"],
+                }],
+                "source": "Manabi Kanji DB reviewed occurrence: " + claim,
                 "sourceSHA256": selection["revision"],
             }
         else:
-            raise ValueError(f"unsupported compact role: {selection['kind']}")
-        part.update(roles=[role], label=label, explanation=row[0],
-                    roleContent={role: {"label": label, "explanation": row[0]}})
-
-        canonical = selection.get("canonical") or part.get("canonical") or part["shape"]
-        if canonical != part["shape"]:
-            if not any(group["id"] == part["id"] and group["attributes"].get("original") == canonical
-                       for group in record["groups"]):
-                raise ValueError(f"canonical identity does not match drawing: {selection['claim']}")
-            part["canonical"] = canonical
-        selected_families[canonical, role].add(record["character"])
-    return selected_families
+            raise ValueError(f"unsupported compact role: {kind}")
+        part.update(roles=[role], label=label, explanation=text,
+                    roleContent={role: {"label": label, "explanation": text}})
 
 
-def connect_selected_families(records, selected_families):
-    """Project reviewed roles onto the lists used by both ends of Reader navigation."""
-    occurrences = defaultdict(list)
-    for literal, record in sorted(records.items()):
+def component_identity(part):
+    return part.get("canonical") or part["shape"]
+
+
+def ranked_members(preferred, members):
+    retained = dict.fromkeys(literal for literal in preferred if literal in members)
+    return [*retained, *sorted(members - retained.keys())]
+
+
+def connect_component_roles(records):
+    """Rebuild both embedded indexes using final card roles and SQL component identity."""
+    learner_roles = ("Meaning", "Sound", "Picture")
+    members = defaultdict(set)
+    for literal, record in records.items():
         for part in record["components"]:
-            identity = part.get("canonical") or part["shape"]
             for role in part["roles"]:
-                if (identity, role) in selected_families:
-                    occurrences[identity, role].append((literal, part))
+                if role in learner_roles:
+                    members[component_identity(part), role].add(literal)
 
-    for (identity, role), parts in occurrences.items():
-        members = list(dict.fromkeys(literal for literal, _ in parts))
-        added = [literal for literal in members if literal in selected_families[identity, role]]
-        head = records.get(identity)
-        if head is not None:
-            uses = head.get("usedAsComponent") or []
-            use = next((item for item in uses if item["role"] == role), None)
-            if use is None:
-                use = {"role": role, "characters": members.copy()}
-                uses.append(use)
-            ranked = [literal for literal in use["characters"] if literal in members]
-            members = list(dict.fromkeys(ranked + members))
-            use["characters"] = list(dict.fromkeys(use["characters"] + added))
-            head["usedAsComponent"] = uses
-        for literal, part in parts:
-            # Preserve ranked donor choices between existing occurrences.
-            candidates = members if literal in added else added
-            peers = [other for other in candidates if other != literal]
-            by_role = part.setdefault("relatedByRole", {})
-            by_role[role] = list(dict.fromkeys(by_role.get(role, []) + peers))
-            part["related"] = list(dict.fromkeys(part["related"] + peers))
+    for literal, record in records.items():
+        previous = {entry["role"]: entry["characters"] for entry in record.get("usedAsComponent", [])}
+        usages = []
+        for role in learner_roles:
+            characters = members[literal, role] - {literal}
+            if characters:
+                usages.append({"role": role, "characters": ranked_members(previous.get(role, []), characters)})
+        if usages or "usedAsComponent" in record:
+            record["usedAsComponent"] = usages
+        for part in record["components"]:
+            related = set()
+            previous = part.get("relatedByRole", {})
+            by_role = {}
+            for role in learner_roles:
+                if role not in part["roles"]:
+                    continue
+                characters = members[component_identity(part), role] - {literal}
+                by_role[role] = ranked_members(previous.get(role, []), characters)
+                related.update(characters)
+            if by_role or "relatedByRole" in part:
+                part["relatedByRole"] = by_role
+            part["related"] = ranked_members(part.get("related", []), related)
 
 
 def connect_new_shapes(records, new_drawings):
@@ -336,12 +392,12 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
 
     connect_new_shapes(records, (records.keys() - original) | set(repairs))
     selections = json.loads((root / "data/learner/compact-component-selections.json").read_text())
-    selected_families = apply_compact_selections(records, research, selections)
+    apply_compact_selections(records, research, selections)
     entries = []
     block_id = 0
     applied_stories = 0
     apply_editorial_holds(records, holds, DONOR_SHA256, reviewed_claim_ids)
-    connect_selected_families(records, selected_families)
+    connect_component_roles(records)
     for literal, record in sorted(records.items(), key=lambda item: ord(item[0])):
         if literal in stories:
             text, bindings = stories[literal]
@@ -350,7 +406,7 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
                 applied_stories += 1
         for part in record["components"]:
             conn.executemany("INSERT INTO component_membership VALUES (?,?,?,?,?)",
-                             [(ord(literal), part["id"], part["shape"], part.get("canonical") or part["shape"], role)
+                             [(ord(literal), part["id"], part["shape"], component_identity(part), role)
                               for role in part["roles"]])
         entries.append((ord(literal), record))
         if len(entries) == BLOCK_GLYPHS:

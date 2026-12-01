@@ -1,10 +1,14 @@
 import json
 import unittest
+from copy import deepcopy
 from pathlib import Path
+from unittest.mock import patch
 
 from kanjidb.learner_metadata import (
-    _normalize_svg_path, reading_frequency, radical_forms, release_metadata, sample_frequency,
+    _normalize_svg_path, _reviewed_radical_art, radical_display_overrides, radical_forms,
+    reading_frequency, release_metadata, sample_frequency,
 )
+from kanjidb.yamlio import load
 from scripts.build_compound_reading_usage import can_geminate
 
 
@@ -44,7 +48,18 @@ class LearnerMetadataTests(unittest.TestCase):
             self.assertTrue(forms[0]["meaning"])
             self.assertEqual(len(forms), len({form["glyph"] for form in forms}))
         self.assertEqual(radicals["174"][0]["glyph"], "青")
+        self.assertEqual(radicals["174"][0]["canonicalGlyph"], "靑")
+        self.assertIn("靑", {form["glyph"] for form in radicals["174"]})
         self.assertEqual(radicals["178"][0]["glyph"], "韋")
+        yokome, = (form for form in radicals["109"] if form["glyph"] == "\ue759")
+        self.assertEqual(yokome["displayNameReferences"], ["kanji-alive-yokome-eye-row", "kotobank-yokome"])
+        forms = json.loads(release_metadata(ROOT, set()))["radicalForms"]
+        for number in radicals:
+            self.assertEqual(
+                [(form["glyph"], form["reading"]) for form in radicals[number]],
+                [(form["glyph"], form["reading"]) for form in forms[number]],
+                number,
+            )
 
         for number, glyph, placement in (
             ("9", "⺅", "left"), ("9", "𠆢", "top"),
@@ -54,6 +69,48 @@ class LearnerMetadataTests(unittest.TestCase):
             self.assertEqual(form["positionKind"], placement)
         hand, = (form for form in radicals["64"] if form["reading"] == "てへん")
         self.assertEqual(hand["displayName"], "手偏")
+
+    def test_display_overrides_reject_extra_fields_and_unbound_positions(self):
+        base = {
+            "radicalNumber": 163, "glyph": "⻏", "displayName": "大里",
+            "displayNameReferences": ["right-radical"],
+        }
+        for change, error in (
+            ({"reading": "さんずい"}, "unknown field.*reading"),
+            ({"radicalNumber": True}, "expected an integer"),
+            ({"displayName": ["大里"]}, "nonempty string"),
+            ({"displayNameReferences": [["right-radical"]]}, "unique IDs"),
+            ({"displayNameReferences": ["right-radical", "right-radical"]}, "unique IDs"),
+            ({"positionExample": "都"}, "require positionKind"),
+            ({"positionReferences": ["right-radical"]}, "require positionKind"),
+            ({"positionKind": "right", "positionExample": "東京都"}, "one Unicode scalar"),
+            ({"positionKind": "right"}, "positionReferences.*unique IDs"),
+        ):
+            document = {"version": 1, "forms": [base | change]}
+            with self.subTest(change=change), patch("kanjidb.learner_metadata.yamlio.load", return_value=document):
+                with self.assertRaisesRegex(ValueError, error):
+                    radical_display_overrides(ROOT, references={"right-radical"})
+
+    def test_radical_art_review_rejects_changed_asset_or_reference_snapshot(self):
+        manifest_path = ROOT / "assets/assets.yaml"
+        manifest = load(manifest_path)
+        references = {item["id"]: item for item in load(ROOT / "sources/registry.yaml")["references"]}
+        for field, value in (("revision", "superseded"), ("snapshotHash", "0" * 64)):
+            ref = "commons-u5ddd-oracle-sinica-description"
+            changed_references = references | {ref: references[ref] | {field: value}}
+            with self.subTest(field=field), self.assertRaisesRegex(ValueError, "does not match.*snapshots"):
+                _reviewed_radical_art(ROOT, changed_references)
+
+        changed_manifest = deepcopy(manifest)
+        asset = next(item for item in changed_manifest["items"] if item["id"] == "commons-u5ddd-oracle-sinica-svg")
+        asset["sha256"] = "0" * 64
+        binary = asset["mediaReference"]
+        changed_references = references | {binary: references[binary] | {"snapshotHash": asset["sha256"]}}
+        with patch("kanjidb.learner_metadata.yamlio.load",
+                   side_effect=lambda path: changed_manifest if path == manifest_path else load(path)):
+            with self.assertRaisesRegex(ValueError, "does not match.*snapshots"):
+                _reviewed_radical_art(ROOT, changed_references)
+
 
     def test_radical_family_index_covers_all_214_and_preserves_exact_membership(self):
         characters = {"竜", "龍", "亀", "龜", "歯", "齒", "斉", "齊", "麦", "麥"}
@@ -110,6 +167,8 @@ class LearnerMetadataTests(unittest.TestCase):
         self.assertEqual(radical["glyph"], "川")
         self.assertEqual(radical["reading"], "かわ")
         self.assertEqual(radical["displayName"], "かわ")
+        self.assertEqual(radical["displayNameReferences"], ["shoken-kawa-radical"])
+        self.assertEqual(radical["canonicalGlyph"], "巛")
         self.assertEqual(radical["searchAliases"], ["巛", "⼮"])
         self.assertEqual(radical["readingAliases"], [{"reading": "さんぼんがわ", "status": "candidate"}])
         self.assertEqual(radical["readingEvidence"], ["reading-example-u5ddd-donor-v26"])
