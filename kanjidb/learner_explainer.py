@@ -13,6 +13,7 @@ from zipfile import ZipFile
 
 import yaml
 
+from .learner_metadata import katakana
 from .learner_geometry import KANJIVG_REVISION, read_geometry, verified_drawings
 from .validation import parse_reading_example_evidence
 
@@ -171,6 +172,95 @@ def compact_selector(evidence, references, claim, support, source_prefix="", fie
     return rows[0]
 
 
+def apply_history_selections(records, research, selections):
+    """Add only independently approved, source-bound character history notes."""
+    for selection in selections:
+        row = research.execute("""
+            SELECT c.text, source.project, ref.url FROM current_approved_claim c
+            JOIN claim_evidence e ON e.claim_id=c.id
+            JOIN reference ref ON ref.id=e.reference_id
+            JOIN source ON source.id=ref.source_id
+            WHERE c.id=? AND c.revision=? AND c.text_revision=? AND c.subject_literal=?
+              AND c.subject_type='character' AND c.kind='historical-origin' AND c.locale='en'
+              AND e.claim_field='claimText' AND e.reference_id=?
+        """, (selection["claim"], selection["revision"], selection["textRevision"],
+              selection["character"], selection["reference"])).fetchone()
+        if row is None:
+            continue
+        record = records[selection["character"]]
+        if record.get("reviewedHistory") or any(
+            lesson["kind"] == "history" for lesson in record.get("wholeCharacterLessons") or []
+        ):
+            raise ValueError(f"competing history lessons for {selection['character']}")
+        text, title, url = row
+        record["reviewedHistory"] = {"text": text, "sourceTitle": title, "sourceURL": url}
+
+
+def sound_example_rank(peer, part, reading):
+    relationship = part.get("readingRelationship") or {}
+    examples = {(example["word"], example.get("reading")) for example in relationship.get("usefulExamples") or []
+                if katakana(example["kanjiReading"]) == reading}
+    ranks = []
+    for item in (relationship.get("readingPattern") or {}).get("examples") or []:
+        surface, position = item["surface"], item["position"]
+        if (item["character"] == peer and 0 <= position < len(surface) and surface[position] == peer
+                and katakana(item["alignedReading"]) == reading and (surface, item["reading"]) in examples
+                and item["rank"] > 0):
+            ranks.append(item["rank"])
+    return min(ranks, default=float("inf"))
+
+
+def family_preview_clue(peer, part, role):
+    if role == "Meaning":
+        label = (part.get("roleContent") or {}).get(role, {}).get("label")
+        if not label and part.get("roles") == ["Meaning"]:
+            label = part.get("label")
+        return (label or "").strip()
+    relationship = part.get("readingRelationship") or {}
+    reading = relationship.get("defaultReading")
+    if reading and any(peer in example["word"] and katakana(example["kanjiReading"]) == reading
+                       for example in relationship.get("usefulExamples") or []):
+        return reading
+    return None
+
+
+def select_family_previews(records, ranked_characters):
+    """Choose one useful family link, preferring a ranked exact sound example."""
+    for literal, record in records.items():
+        for use in record.get("usedAsComponent") or []:
+            use.pop("previewCharacter", None)
+            use.pop("previewClue", None)
+            role = use["role"]
+            if role not in {"Meaning", "Sound"}:
+                continue
+            best = None
+            for peer in use["characters"]:
+                if peer == literal or peer not in ranked_characters:
+                    continue
+                for part in records.get(peer, {}).get("components", []):
+                    if ((part.get("canonical") or part["shape"]) != literal
+                            or role not in part["roles"] or not part["strokes"]):
+                        continue
+                    if role == "Meaning":
+                        label = (part.get("roleContent") or {}).get(role, {}).get("label")
+                        if not label and part["roles"] == ["Meaning"]:
+                            label = part.get("label")
+                        rank = 0
+                    else:
+                        rel = part.get("readingRelationship") or {}
+                        label = rel.get("defaultReading")
+                        if not label or not any(peer in ex["word"] and katakana(ex["kanjiReading"]) == label
+                                                for ex in rel.get("usefulExamples") or []):
+                            continue
+                        rank = sound_example_rank(peer, part, label)
+                    if label and (best is None or rank < best[0]):
+                        best = rank, peer, label
+                if role == "Meaning" and best:
+                    break
+            if best:
+                _, use["previewCharacter"], use["previewClue"] = best
+
+
 def apply_compact_selections(records, research, selections):
     """Project exact display values from the selected approved claim and its evidence."""
     path = Path("data/learner/compact-component-selections.json")
@@ -189,6 +279,8 @@ def apply_compact_selections(records, research, selections):
         if row is None:
             continue  # A withdrawn or revised claim needs a new compact selection.
         literal, group_id, form, kind, text = row
+        if literal not in records:
+            continue  # Callers may project clues onto a deliberately partial record set.
         record = records.get(literal, {})
         part = next((p for p in record.get("components", []) if p["id"] == group_id), None)
         if part is None or part["shape"] != form or not part["strokes"]:
@@ -203,13 +295,12 @@ def apply_compact_selections(records, research, selections):
             raise ValueError(f"compact selection drawing differs from its reviewed source: {claim}")
         if kind == "semantic-function":
             role = "Meaning"
-            binding = compact_selector(evidence, references, claim, "selected-semantic-label")
-            label_match = re.fullmatch(r"[^;]+; component=([^;]); label=([^;]+)", binding["selector"])
-            group = next((g for g in record["groups"] if g["id"] == group_id), None)
-            authored_form = group["attributes"].get("original", form) if group else None
-            if not label_match or label_match[1] != authored_form or not label_match[2].strip():
-                raise ValueError(f"{claim}: reviewed label must identify the authored form in the selected group")
-            label = label_match[2]
+            label_match = re.search(r"\bmeaning\s+([^.;]+?)(?:[.;]|$)", text, re.IGNORECASE)
+            if label_match is None:
+                label_match = re.search(r"\bmeans\s+([^.;]+?)(?:\s+in\b|[.;]|$)", text, re.IGNORECASE)
+            if label_match is None:
+                raise ValueError(f"{claim}: reviewed semantic wording must state a compact meaning")
+            label = re.sub(r"^(?:a|an|the)\s+", "", label_match[1].strip(), flags=re.IGNORECASE)
         elif kind == "modern-japanese-sound":
             role = "Sound"
             binding = compact_selector(evidence, references, claim, "selected-japanese-on-reading", "kanjidic2-")
@@ -324,7 +415,8 @@ def write_block(conn, block_id, entries):
 
 
 def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, root: Path,
-                     donor_path: Path, kanjivg_path: Path, literals: set[str]) -> dict:
+                     donor_path: Path, kanjivg_path: Path, literals: set[str],
+                     ranked_characters: set[str] | None = None) -> dict:
     """Both inputs are content addressed; the completed file has no runtime archive dependency."""
     with donor_path.open("rb") as donor:
         if hashlib.file_digest(donor, "sha256").hexdigest() != DONOR_SHA256:
@@ -398,6 +490,9 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
     applied_stories = 0
     apply_editorial_holds(records, holds, DONOR_SHA256, reviewed_claim_ids)
     connect_component_roles(records)
+    history_selections = json.loads((root / "data/learner/history-selections.json").read_text())
+    apply_history_selections(records, research, history_selections)
+    select_family_previews(records, ranked_characters or set())
     for literal, record in sorted(records.items(), key=lambda item: ord(item[0])):
         if literal in stories:
             text, bindings = stories[literal]

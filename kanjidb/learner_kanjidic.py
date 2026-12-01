@@ -66,7 +66,7 @@ def character_record(entry):
     }
 
 
-def import_baseline(conn, archive: Path, display: dict):
+def import_baseline(conn, archive: Path, display: dict, *, ranked_characters=None):
     with archive.open("rb") as source:
         if hashlib.file_digest(source, "sha256").hexdigest() != SHA256:
             raise ValueError("unexpected KANJIDIC2 archive; use the pinned snapshot")
@@ -84,6 +84,8 @@ def import_baseline(conn, archive: Path, display: dict):
         if literal in literals:
             raise ValueError(f"duplicate KANJIDIC2 entry for {literal}")
         literals.add(literal)
+        if ranked_characters is not None and record["misc"]["frequency"] is not None:
+            ranked_characters.add(literal)
         record.update(display.get(literal, {}))
         raw = compact_json(record).encode("utf-8")
         packed = zlib.compress(raw, level=9, wbits=-15)

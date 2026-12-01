@@ -169,7 +169,10 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
         with closing(sqlite3.connect(staged)) as conn, closing(sqlite3.connect(review_path)) as review:
             conn.executescript(f"PRAGMA page_size=4096; PRAGMA foreign_keys=ON; PRAGMA application_id={APPLICATION_ID}; PRAGMA user_version={SCHEMA_VERSION};")
             conn.executescript(learner_kanjidic.SCHEMA + learner_explainer.SCHEMA)
-            literals = learner_kanjidic.import_baseline(conn, paths["kanjidic2.xml.gz"], policy["records"])
+            ranked_characters = set()
+            literals = learner_kanjidic.import_baseline(
+                conn, paths["kanjidic2.xml.gz"], policy["records"], ranked_characters=ranked_characters
+            )
             metadata = release_metadata(root, literals)
             conn.execute("INSERT INTO asset VALUES (?,?)", (ASSET_NAME, metadata))
             citations = list(metadata_citations(json.loads(metadata)))
@@ -177,7 +180,7 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
             approved_projection(conn, review, references)
             verify_metadata_citations(conn, citations)
             info = learner_explainer.import_explainer(conn, review, root, paths["kanji-explanations.zip"],
-                                                      paths["kanjivg.tar.gz"], literals)
+                                                      paths["kanjivg.tar.gz"], literals, ranked_characters)
             info.update(inputHashes={k: pin[0] for k, pin in INPUTS.items()}, dictionaryCharacters=len(literals))
             conn.execute("INSERT INTO metadata VALUES ('explainer',?)", (compact_json(info),))
             for path in sorted((root / "source-notices").rglob("*")):

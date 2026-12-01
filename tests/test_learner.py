@@ -18,6 +18,104 @@ from kanjidb.learner_kanjidic import character_record
 
 
 class StandaloneDictionaryTests(unittest.TestCase):
+    def test_text_history_requires_matching_review_and_preserves_sound_family(self):
+        root = Path(__file__).resolve().parents[1]
+        selections = json.loads((root / "data/learner/history-selections.json").read_text())
+        with ZipFile(learner.source_path(root, "kanji-explanations.zip")) as archive:
+            original = donor_records(archive)
+        records = {s["character"]: copy.deepcopy(original[s["character"]]) for s in selections}
+        with closing(sqlite3.connect(":memory:")) as review:
+            review.executescript("""
+                CREATE TABLE current_approved_claim(id, revision, text_revision, subject_literal,
+                    subject_type, kind, locale, text);
+                CREATE TABLE source(id, project);
+                INSERT INTO source VALUES ('kanjipedia', '漢字ペディア');
+                CREATE TABLE reference(id, source_id, url);
+                CREATE TABLE claim_evidence(claim_id, reference_id, claim_field);
+            """)
+            for s in selections:
+                review.execute("INSERT INTO reference VALUES (?, 'kanjipedia', ?)",
+                               (s["reference"], "https://www.kanjipedia.jp/kanji/" + s["character"]))
+                review.execute("INSERT INTO claim_evidence VALUES (?, ?, 'claimText')", (s["claim"], s["reference"]))
+                review.execute("""INSERT INTO current_approved_claim VALUES (?, ?, 'stale', ?,
+                    'character','historical-origin','en','Reviewed lesson')""",
+                    (s["claim"], s["revision"], s["character"]))
+            learner_explainer.apply_history_selections(records, review, selections)
+            self.assertTrue(all(records[c] == original[c] for c in records))
+            for selection in selections:
+                review.execute("UPDATE current_approved_claim SET text_revision=? WHERE id=?",
+                               (selection["textRevision"], selection["claim"]))
+            learner_explainer.apply_history_selections(records, review, selections)
+            for c in records:
+                self.assertEqual(records[c]["reviewedHistory"], {
+                    "text": "Reviewed lesson", "sourceTitle": "漢字ペディア",
+                    "sourceURL": "https://www.kanjipedia.jp/kanji/" + c,
+                })
+                self.assertEqual(records[c]["components"], original[c]["components"])
+                self.assertEqual(records[c]["usedAsComponent"], original[c]["usedAsComponent"])
+                self.assertEqual(records[c]["sourceURLs"], original[c]["sourceURLs"])
+
+    def test_family_preview_requires_ranked_receiver_with_matching_role_and_reading(self):
+        def part(role, reading=None, examples=()):
+            return {"shape": "方", "roles": [role], "strokes": [0],
+                    "readingRelationship": {"defaultReading": reading, "usefulExamples": list(examples)}}
+
+        members = ["舫", "坊", "仿", "訪"]
+        family = {"role": "Sound", "characters": members.copy()}
+        records = {"方": {"usedAsComponent": [family]},
+                   "舫": {"components": [part("Sound", "ホウ")]},
+                   "坊": {"components": [part("Sound", "ホウ", [{"word": "坊主", "kanjiReading": "ぼう"}])]},
+                   "仿": {"components": [part("Part")]},
+                   "訪": {"components": [part("Sound", "ホウ", [{"word": "訪問", "kanjiReading": "ほう"}])]}}
+        learner_explainer.select_family_previews(records, {"坊", "仿"})
+        self.assertNotIn("previewCharacter", family)
+        learner_explainer.select_family_previews(records, {"坊", "仿", "訪"})
+        self.assertEqual(family["previewCharacter"], "訪")
+        self.assertEqual(family["previewClue"], "ホウ")
+        self.assertEqual(family["characters"], members)
+        records["訪"]["components"][0]["readingRelationship"]["usefulExamples"] = [{"word": "方向", "kanjiReading": "ほう"}]
+        learner_explainer.select_family_previews(records, {"訪"})
+        self.assertNotIn("previewCharacter", family)
+        self.assertNotIn("previewClue", family)
+
+    def test_sound_preview_prefers_the_better_attested_exact_word_reading(self):
+        def receiver(peer, word, reading, rank):
+            return {"components": [{"shape": "中", "roles": ["Sound"], "strokes": [0],
+                    "readingRelationship": {"defaultReading": "チュウ",
+                        "usefulExamples": [{"word": word, "reading": reading, "kanjiReading": "ちゅう"}],
+                        "readingPattern": {"examples": [{"surface": word, "reading": reading,
+                            "alignedReading": "ちゅう", "character": peer, "position": 0, "rank": rank}]}}}]}
+
+        family = {"role": "Sound", "characters": ["仲", "忠"]}
+        records = {"中": {"usedAsComponent": [family]}, "仲": receiver("仲", "仲裁", "ちゅうさい", 13684),
+                   "忠": receiver("忠", "忠告", "ちゅうこく", 3470)}
+        learner_explainer.select_family_previews(records, {"仲", "忠"})
+        self.assertEqual(family["previewCharacter"], "忠")
+        for field, wrong in [("reading", "べつ"), ("position", 1), ("rank", 0)]:
+            row = records["忠"]["components"][0]["readingRelationship"]["readingPattern"]["examples"][0]
+            original = row[field]
+            row[field] = wrong
+            learner_explainer.select_family_previews(records, {"仲", "忠"})
+            self.assertEqual(family["previewCharacter"], "仲")
+            row[field] = original
+        self.assertEqual(family["characters"], ["仲", "忠"])
+
+    def test_meaning_preview_uses_the_label_for_its_role(self):
+        part = {"roles": ["Meaning", "Sound"], "label": "セイ"}
+        self.assertFalse(learner_explainer.family_preview_clue("清", part, "Meaning"))
+        part["roleContent"] = {"Meaning": {"label": "clear"}}
+        self.assertEqual(learner_explainer.family_preview_clue("清", part, "Meaning"), "clear")
+
+    def test_compact_selection_contract_contains_only_reviewed_claim_revisions(self):
+        root = Path(__file__).resolve().parents[1]
+        selections = json.loads((root / "data/learner/compact-component-selections.json").read_text())
+        self.assertTrue(selections)
+        for selection in selections:
+            with self.subTest(claim=selection["claim"]):
+                self.assertEqual(set(selection), {"claim", "revision", "textRevision"})
+                self.assertRegex(selection["revision"], r"^[0-9a-f]{64}$")
+                self.assertRegex(selection["textRevision"], r"^[0-9a-f]{64}$")
+
     def test_unranked_readings_remain_visible_without_frequency_styling(self):
         root = Path(__file__).resolve().parents[1]
         display = json.loads((root / "data/learner/reading-display.json").read_text())

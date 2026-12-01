@@ -1,0 +1,47 @@
+id: modern-japanese-sound-u80f4-u540c
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-80f4
+  occurrence: kvg:080f4-g2
+revision: 463f1cae240a3cdbf21a03b439f93095f61a319e8a976a202f52a415706ee5ce
+localizedRevision: 4ef66205e98373481773710a3cd0ae5e9e93ff1c5b1e8e8a44f36adaa011c6de
+status: approved
+claimText: 同 signals ドウ in 胴, as in 胴体.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex occurrence audit
+  type: agent
+  recordedAt: '2026-11-30'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-80f4
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:080f4-g2
+- reference: kanjipedia-u80f4
+  claimField: claimText
+  supportType: japanese-dictionary-formation
+  selector: なりたち and 音・意味
+- reference: jmdict-e-2026-11-27-spelling-reading
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1454050; keb=胴体; reb=どうたい; applicable sense indices=1,2
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=42185; text=胴体; reading=どうたい; Unicode scalar index=0 (zero-based); ruby=胴; rt=どう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='胴']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ドウ']
+review:
+  state: approved
+  reviewer: OpenAI Codex independent dictionary-source review agent
+  reviewedAt: '2026-11-30'
+  claimRevision: 463f1cae240a3cdbf21a03b439f93095f61a319e8a976a202f52a415706ee5ce
+  sourceRevision: jmdict-e-2026-11-27:2026-11-27:3e798b3387e5667f240732dda5b6f0541b77fa700da90f235d680ffbd709de43|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjipedia:page
+    retrieved 2026-11-30:0f0f5b36d5cc845955bfba2ba6c530a19c6761fc905a9bee9587f98171404de8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d1f3d28dd4979a4c95d2b913d5161b9b77a8f00bb6d157d5ffd9ee70057ac141
+  rationale: Independently checked the exact component occurrence, KANJIDIC2 on reading, and spelling/reading/ruby evidence
+    against the pinned sources; this is agent review, not human signoff.
