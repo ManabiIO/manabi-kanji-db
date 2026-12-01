@@ -2,11 +2,13 @@ import json
 import sqlite3
 import tempfile
 import unittest
+import zlib
 from copy import deepcopy
 from pathlib import Path
+from unittest.mock import patch
 from zipfile import ZipFile
 
-from kanjidb import database, learner
+from kanjidb import database, learner, learner_explainer
 from kanjidb.learner_explainer import (
     apply_compact_selections, connect_component_roles, donor_records,
 )
@@ -25,7 +27,7 @@ class LearnerCompactRoleTests(unittest.TestCase):
         cls.addClassCleanup(cls.research.close)
         with ZipFile(learner.source_path(scratch, "kanji-explanations.zip")) as archive:
             original = donor_records(archive)
-        cls.records = {literal: original[literal] for literal in "働動亻"}
+        cls.records = {literal: original[literal] for literal in "働動亻男力"}
         cls.selections = json.loads((ROOT / "data/learner/compact-component-selections.json").read_text())
 
     def setUp(self):
@@ -44,6 +46,114 @@ class LearnerCompactRoleTests(unittest.TestCase):
         self.assertEqual(self.records["亻"]["usedAsComponent"], [{"role": "Meaning", "characters": ["働"]}])
         self.assertEqual(self.records["動"]["usedAsComponent"], [{"role": "Sound", "characters": ["働"]}])
 
+    def test_reviewed_male_occurrence_replaces_exact_legacy_meaning_and_updates_reverse_preview(self):
+        selection = next(item for item in self.selections if item["claim"] == "semantic-function-u7537-u529b")
+        apply_compact_selections(self.records, self.research, [selection])
+        component = next(part for part in self.records["男"]["components"] if part["shape"] == "力")
+        self.assertEqual((component["roles"], component["label"]), (["Meaning"], "tilling tool"))
+
+        connect_component_roles(self.records)
+        learner_explainer.select_family_previews(self.records, {"男"})
+        family = next(use for use in self.records["力"]["usedAsComponent"] if use["role"] == "Meaning")
+        self.assertEqual((family["previewCharacter"], family["previewClue"]), ("男", "tilling tool"))
+
+        wrong_label = {**selection, "replaces": {"role": "Meaning", "label": "another meaning"}}
+        with self.assertRaisesRegex(ValueError, "replacement no longer matches"):
+            apply_compact_selections(self.records, self.research, [wrong_label])
+
+    def test_withdrawn_or_unselected_male_role_never_restores_donor_strength(self):
+        selection = next(item for item in self.selections if item["claim"] == "semantic-function-u7537-u529b")
+        cases = (([{**selection, "revision": "0" * 64}], "stale"), ([selection], "withdrawn"), ([], "deleted"))
+        for candidate, condition in cases:
+            with self.subTest(condition=condition):
+                records = deepcopy(self.records)
+                records["男"]["memoryAid"] = "fiction remains independent"
+                if condition == "withdrawn":
+                    self.research.execute("UPDATE claim SET status='candidate' WHERE id=?", (selection["claim"],))
+                apply_compact_selections(records, self.research, candidate)
+                self.research.execute("UPDATE claim SET status='approved' WHERE id=?", (selection["claim"],))
+                connect_component_roles(records)
+                part = next(item for item in records["男"]["components"] if item["id"] == "kvg:07537-g2")
+                self.assertEqual(part["roles"], ["Part"])
+                self.assertIsNone(part["label"])
+                self.assertEqual(records["男"]["memoryAid"], "fiction remains independent")
+                family = next(use for use in records["力"]["usedAsComponent"] if use["role"] == "Meaning")
+                self.assertNotIn("男", family["characters"])
+
+    def test_normal_explainer_export_keeps_male_neutral_when_selection_is_stale_or_deleted(self):
+        donor_path = learner.source_path(ROOT, "kanji-explanations.zip")
+        cache = Path.home() / ".cache/manabi-kanji"
+        kanjivg_path = learner.source_path(cache, "kanjivg.tar.gz").resolve(strict=True)
+        if kanjivg_path.is_symlink():
+            self.fail("pinned KanjiVG cache must be a regular file")
+        with ZipFile(donor_path) as archive:
+            original = donor_records(archive)
+        subset = {character: deepcopy(original[character]) for character in ("男", "力", "動")}
+        male_claim = "historical-origin-u7537"
+        role_claim = "semantic-function-u7537-u529b"
+        donor_claim = "donor-2309499731cf457fe54014f0"
+        old_url = "https://en.wiktionary.org/w/index.php?title=%E7%94%B7&oldid=92739176#Glyph_origin"
+
+        for condition in ("stale", "deleted"):
+            with self.subTest(condition=condition), tempfile.TemporaryDirectory() as scratch:
+                project = Path(scratch)
+                for relative in ("data/coverage/donor-claim-review.yaml",
+                                 "data/learner/compact-component-selections.json",
+                                 "data/learner/history-selections.json"):
+                    target = project / relative
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    target.write_text((ROOT / relative).read_text())
+
+                selections_path = project / "data/learner/compact-component-selections.json"
+                selections = json.loads(selections_path.read_text())
+                if condition == "stale":
+                    for selection in selections:
+                        if selection["claim"] == role_claim:
+                            selection["revision"] = "0" * 64
+                else:
+                    selections = [selection for selection in selections if selection["claim"] != role_claim]
+                selections_path.write_text(json.dumps(selections, ensure_ascii=False, indent=2) + "\n")
+
+                history_path = project / "data/learner/history-selections.json"
+                history = [selection for selection in json.loads(history_path.read_text())
+                           if selection["character"] in subset and selection["character"] != "男"]
+                history_path.write_text(json.dumps(history, ensure_ascii=False, indent=2) + "\n")
+
+                with sqlite3.connect(":memory:") as research, sqlite3.connect(":memory:") as output:
+                    self.research.backup(research)
+                    research.execute("UPDATE claim SET status='candidate' WHERE id IN (?, ?)",
+                                     (male_claim, role_claim))
+                    research.execute("UPDATE claim SET status='candidate' WHERE id=?", (donor_claim,))
+                    output.executescript(learner_explainer.SCHEMA)
+                    with patch.object(learner_explainer, "donor_records", return_value=deepcopy(subset)):
+                        learner_explainer.import_explainer(
+                            output, research, project, donor_path, kanjivg_path,
+                            set(subset), ranked_characters={"男"},
+                        )
+
+                    def record_for(character):
+                        block_id, offset, length = output.execute(
+                            "SELECT block_id,byte_offset,byte_length FROM explainer_glyph WHERE scalar=?",
+                            (ord(character),),
+                        ).fetchone()
+                        payload, = output.execute("SELECT payload FROM explainer_block WHERE id=?", (block_id,)).fetchone()
+                        decoded = zlib.decompress(payload, -15)
+                        return json.loads(decoded[offset:offset + length])
+
+                    male = record_for("男")
+                    force = record_for("力")
+                    tool = next(part for part in male["components"] if part["id"] == "kvg:07537-g2")
+                    self.assertEqual((tool["roles"], tool["label"]), (["Part"], None))
+                    self.assertTrue(male["memoryAid"])
+                    self.assertIsNone(male.get("reviewedHistory"))
+                    self.assertFalse(any(item.get("sourceURL") == old_url
+                                         for item in male.get("wholeCharacterLessons", [])))
+                    self.assertNotIn(old_url, male["sourceURLs"])
+                    meaning_use = next(item for item in force["usedAsComponent"] if item["role"] == "Meaning")
+                    self.assertIn("動", meaning_use["characters"])
+                    self.assertNotIn("男", meaning_use["characters"])
+                    self.assertNotEqual(meaning_use.get("previewCharacter"), "男")
+
     def test_selection_cannot_supply_unreviewed_display_values(self):
         selection = next(item for item in self.selections if item["claim"] == "sound-u50cd-u52d5-dou")
         for key, value in (("label", "unreviewed"), ("reading", "トウ"), ("example", {"word": "働く"})):
@@ -55,10 +165,12 @@ class LearnerCompactRoleTests(unittest.TestCase):
         self.research.execute("UPDATE claim SET status='withheld' WHERE id='component-u50cd-person'")
         for stale_key in ("revision", "textRevision"):
             with self.subTest(stale_key=stale_key):
+                selections = [selection for selection in self.selections
+                              if selection["claim"] in {"component-u50cd-person", "sound-u50cd-u52d5-dou"}]
                 selections = [
                     ({**selection, stale_key: "0" * 64} if selection["claim"] == "sound-u50cd-u52d5-dou"
                      else selection)
-                    for selection in self.selections
+                    for selection in selections
                 ]
                 apply_compact_selections(self.records, self.research, selections)
                 self.assertEqual((meaning["roles"], sound["roles"]), (["Part"], ["Part"]))

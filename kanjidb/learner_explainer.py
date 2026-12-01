@@ -24,6 +24,8 @@ BLOCK_GLYPHS = 32
 SUPERSEDED_DONOR_ORIGINS = {
     (DONOR_SHA256, "胃", "donor-e627ef97818b01104da7ad5a"):
         "https://en.wiktionary.org/w/index.php?title=%E8%83%83&oldid=92754596#Glyph_origin",
+    (DONOR_SHA256, "男", "donor-2309499731cf457fe54014f0"):
+        "https://en.wiktionary.org/w/index.php?title=%E7%94%B7&oldid=92739176#Glyph_origin",
 }
 SCHEMA = """
 CREATE TABLE explainer_block(id INTEGER PRIMARY KEY, decoded_size INTEGER NOT NULL, payload BLOB NOT NULL);
@@ -267,9 +269,18 @@ def apply_compact_selections(records, research, selections):
     """Project exact display values from the selected approved claim and its evidence."""
     path = Path("data/learner/compact-component-selections.json")
     for selection in selections:
-        if (not isinstance(selection, dict) or set(selection) != {"claim", "revision", "textRevision"}
-                or any(not isinstance(value, str) for value in selection.values())):
+        required = {"claim", "revision", "textRevision"}
+        if (not isinstance(selection, dict) or not required <= set(selection)
+                or set(selection) - required - {"replaces"}
+                or any(not isinstance(selection[key], str) for key in required)):
             raise ValueError(f"{path}: select only a claim and its semantic and localized revisions")
+        replaces = selection.get("replaces")
+        if replaces is not None and (
+            not isinstance(replaces, dict) or set(replaces) != {"role", "label"}
+            or replaces.get("role") != "Meaning"
+            or not isinstance(replaces.get("label"), str) or not replaces["label"]
+        ):
+            raise ValueError(f"{path}: role replacement must name one exact existing meaning role and label")
         claim = selection["claim"]
         row = research.execute("""
             SELECT r.character_literal, o.group_id, r.visible_form, r.role_kind, r.text
@@ -287,6 +298,13 @@ def apply_compact_selections(records, research, selections):
         part = next((p for p in record.get("components", []) if p["id"] == group_id), None)
         if part is None or part["shape"] != form or not part["strokes"]:
             raise ValueError(f"compact selection does not match drawing: {claim}")
+        if replaces is not None:
+            old_content = (part.get("roleContent") or {}).get(replaces["role"]) or {}
+            if (kind != "semantic-function" or part["roles"] != [replaces["role"]]
+                    or part.get("label") != replaces["label"]
+                    or old_content.get("label") != replaces["label"]):
+                raise ValueError(f"compact selection replacement no longer matches the recorded role: {claim}")
+            part.update(roles=["Part"], label=None, explanation=None, roleContent={}, related=[], relatedByRole={})
         if part["roles"] != ["Part"]:
             raise ValueError(f"compact selection would overwrite an existing role: {claim}")
 
@@ -331,6 +349,15 @@ def apply_compact_selections(records, research, selections):
             raise ValueError(f"unsupported compact role: {kind}")
         part.update(roles=[role], label=label, explanation=text,
                     roleContent={role: {"label": label, "explanation": text}})
+
+    # This exact donor role was independently corrected for 男. Suppress the
+    # pinned label even when its replacement selection is absent, stale, or withdrawn.
+    record = records.get("男")
+    if record is not None:
+        part = next((item for item in record.get("components", [])
+                     if item.get("id") == "kvg:07537-g2" and item.get("shape") == "力"), None)
+        if part is not None and part.get("roles") == ["Meaning"] and part.get("label") == "strength":
+            part.update(roles=["Part"], label=None, explanation=None, roleContent={}, related=[], relatedByRole={})
 
 
 def component_identity(part):

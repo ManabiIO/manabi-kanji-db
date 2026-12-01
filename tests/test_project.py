@@ -93,10 +93,10 @@ class ProjectValidationTests(unittest.TestCase):
         manifest = yaml.safe_load((ROOT / "data/coverage/donor-claim-review.yaml").read_text())
         revisions = yaml.safe_load((ROOT / "data/reviewed-claim-revisions.yaml").read_text())["revisions"]
         approved = manifest["approvedClaims"]
-        self.assertEqual(manifest["counts"], {"reviewedCandidates": 192, "approved": 181, "heldForRevision": 11})
+        self.assertEqual(manifest["counts"], {"reviewedCandidates": 192, "approved": 180, "heldForRevision": 12})
         self.assertEqual(len(approved), len(set(approved)))
         self.assertTrue(set(approved) <= revisions.keys())
-        self.assertEqual(len(manifest["holds"]), 11)
+        self.assertEqual(len(manifest["holds"]), 12)
 
     def test_upstream_source_snapshots_are_excluded_from_build_inputs(self) -> None:
         paths = input_files(ROOT)

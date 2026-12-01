@@ -365,6 +365,7 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
             raise ValueError(f"learner manifest {field} does not match {table}: {expected!r} != {actual}")
         counts[field] = actual
 
+    expected_readings = set()
     for scalar, size, payload in lookup_payload_rows(conn, "kanjidic_glyph", "scalar", MAX_KANJIDIC_COMPRESSED_BYTES):
         character = chr(scalar)
         record = json.loads(decode_lookup_payload(
@@ -372,6 +373,16 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
         ))
         if record.get("literal") != character:
             raise ValueError(f"dictionary glyph does not match its index for {character}")
+        expected_readings.update(kanjidic_reading_rows(record, scalar))
+
+    actual_readings = set(conn.execute("SELECT reading,kind,scalar FROM kanjidic_reading"))
+    if actual_readings != expected_readings:
+        missing = sorted(expected_readings - actual_readings)
+        extra = sorted(actual_readings - expected_readings)
+        raise ValueError(
+            "learner reading index differs from dictionary payload: "
+            f"missing={format_reading_difference(missing)}; extra={format_reading_difference(extra)}"
+        )
 
     membership = set(conn.execute("SELECT scalar,group_id,form,canonical,role FROM component_membership"))
     membership_count = len(membership)
@@ -427,6 +438,49 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
         scalar, group, _, _, role = min(membership)
         raise ValueError(f"stale learner component membership for U+{scalar:04X} {group} {role}")
     return {**counts, "componentMemberships": membership_count}
+
+
+def kanjidic_reading_rows(record, scalar):
+    """Return the reverse-index rows derived from one lossless dictionary record."""
+    result = set()
+
+    def add(values, kind, location):
+        if not isinstance(values, list):
+            raise ValueError(f"invalid {location} readings for U+{scalar:04X}")
+        for value in values:
+            if not isinstance(value, str) or not value:
+                raise ValueError(f"invalid {location} reading for U+{scalar:04X}")
+            result.add((value, kind, scalar))
+
+    reading_meaning = record.get("readingMeaning")
+    if reading_meaning is not None:
+        if not isinstance(reading_meaning, dict):
+            raise ValueError(f"invalid reading meaning for U+{scalar:04X}")
+        groups = reading_meaning.get("groups", [])
+        if not isinstance(groups, list):
+            raise ValueError(f"invalid reading groups for U+{scalar:04X}")
+        for group in groups:
+            if not isinstance(group, dict) or not isinstance(group.get("readings", []), list):
+                raise ValueError(f"invalid reading group for U+{scalar:04X}")
+            for reading in group.get("readings", []):
+                if not isinstance(reading, dict):
+                    raise ValueError(f"invalid reading entry for U+{scalar:04X}")
+                kind = reading.get("type")
+                if kind in ("ja_on", "ja_kun"):
+                    add([reading.get("value")], kind, kind)
+        add(reading_meaning.get("nanori", []), "nanori", "nanori")
+
+    add(record.get("additionalOnyomi", []), "ja_on", "additionalOnyomi")
+    add(record.get("additionalKunyomi", []), "ja_kun", "additionalKunyomi")
+    return result
+
+
+def format_reading_difference(rows):
+    if not rows:
+        return "[]"
+    reading, kind, scalar = rows[0]
+    suffix = f" (and {len(rows) - 1} more)" if len(rows) > 1 else ""
+    return f"[{reading!r}, {kind!r}, U+{scalar:04X}]{suffix}"
 
 
 def verify_radical_features(metadata):

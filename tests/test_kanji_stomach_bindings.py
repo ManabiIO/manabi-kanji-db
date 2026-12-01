@@ -50,7 +50,9 @@ class KanjiStomachBindingsTests(unittest.TestCase):
     def test_compact_selections_apply_to_the_pinned_drawing_and_honor_withholding(self):
         donor = next((ROOT / "sources").glob("kanji-explanations-*.zip"))
         with ZipFile(donor) as archive:
-            records = donor_records(archive)
+            source_records = donor_records(archive)
+        records = {character: source_records[character]
+                   for character in ("働", "情", "株", "買", "三")}
         selections = json.loads((ROOT / "data/learner/compact-component-selections.json").read_text())
         person, movement = records["働"]["components"]
         self.assertEqual((person["roles"], movement["roles"]), (["Part"], ["Part"]))
