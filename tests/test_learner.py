@@ -45,6 +45,11 @@ class StandaloneDictionaryTests(unittest.TestCase):
             for selection in selections:
                 review.execute("UPDATE current_approved_claim SET text_revision=? WHERE id=?",
                                (selection["textRevision"], selection["claim"]))
+            legacy_records = {s["character"]: copy.deepcopy(original[s["character"]]) for s in selections}
+            learner_explainer.apply_history_selections(legacy_records, review, selections)
+            for selection in selections:
+                self.assertEqual(set(legacy_records[selection["character"]]["reviewedHistory"]),
+                                 {"text", "sourceTitle", "sourceURL"})
             learner_explainer.apply_history_selections(records, review, selections, include_claim_id=True)
             for selection in selections:
                 c = selection["character"]
