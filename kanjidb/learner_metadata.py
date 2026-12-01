@@ -6,7 +6,7 @@ import unicodedata
 import re
 from decimal import Decimal, InvalidOperation
 import xml.etree.ElementTree as ET
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 from . import yamlio
@@ -14,6 +14,14 @@ from .validation import exact_keys, is_scalar, need, nonempty
 
 
 ASSET_NAME = "learner-metadata.json"
+COMPOUND_EVIDENCE_ASSET = "compound-reading-evidence.json"
+COMPOUND_SOURCE_REFERENCES = {
+    "globalRank": "compound-jiten-global-ranks",
+    "novelRank": "compound-jiten-novel-ranks",
+    "permittedPair": "compound-jmdict-permitted-pairs",
+    "qualifiedSense": "compound-jmdict-qualified-pairs",
+    "alignedReading": "compound-furigana-alignments",
+}
 CJK_RADICALS_SHA256 = "826f83be25cd18fb8a5015a514704504e1982e840ea14d058bf583e1cc620c83"
 KANJIDIC_SHA256 = "65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4"
 
@@ -507,11 +515,49 @@ def sample_frequency(sample, base):
     return reading_frequency(sum(forms.values()), candidates, aligned)
 
 
+def validate_compound_rows(character, sample):
+    rows = sample["cohortRows"]
+    pairs = {}
+    fact_rows = set()
+    for row in rows:
+        word, reading = row["word"], row["reading"]
+        pair = word, reading
+        ranks = [row[key] for key in ("globalRank", "novelRank") if row[key] is not None]
+        if (word.count(character) != 1 or not reading or pair in pairs
+                or type(row["factRow"]) is not int or row["factRow"] < 1 or row["factRow"] in fact_rows
+                or not ranks or any(type(rank) is not int or not 1 <= rank <= 50_000 for rank in ranks)
+                or not re.fullmatch(r"[1-9][0-9]*", row["entryID"])
+                or type(row["qualifiedSense"]) is not int or row["qualifiedSense"] < 1
+                or (row["alignedReading"] is not None and not (isinstance(row["alignedReading"], str) and row["alignedReading"]))
+                or (row["matchingForm"] is not None and
+                    (row["matchingForm"] != row["alignedReading"] or row["matchingForm"] not in sample["forms"]))):
+            raise ValueError(f"invalid compound-reading row for {character} {sample['reading']}: {pair}")
+        pairs[pair] = row
+        fact_rows.add(row["factRow"])
+    for key, cohort in (("globalRank", sample), ("novelRank", sample["novelSample"])):
+        ranked = [row for row in rows if row[key] is not None]
+        matches = Counter(row["matchingForm"] for row in ranked)
+        if (len(ranked) != cohort["candidateCount"]
+                or sum(bool(row["alignedReading"]) for row in ranked) != cohort["alignedCount"]
+                or any(matches[form] != count for form, count in cohort["forms"].items())):
+            raise ValueError(f"compound-reading rows disagree with {key} counts for {character} {sample['reading']}")
+    for example in sample["examples"]:
+        row = pairs.get((example["word"], example["reading"]))
+        if not row or row["globalRank"] is None or row["matchingForm"] != example["surfaceForm"]:
+            raise ValueError(f"compound-reading example missing from global cohort for {character}")
+
+
 def compound_reading_usage(root: Path, dictionary_characters: set[str]) -> dict:
     evidence = json.loads((root / "data/compound-reading-usage.json").read_text())
+    return project_compound_readings(evidence, dictionary_characters)
+
+
+def project_compound_readings(evidence, dictionary_characters):
     version = evidence["version"]
-    if version not in (1, 2):
+    if version not in (1, 2, 3):
         raise ValueError("unsupported compound-reading evidence version")
+    if version == 3 and evidence["sourceReferences"] != COMPOUND_SOURCE_REFERENCES:
+        raise ValueError("unregistered compound-reading source references")
     records = {}
     for character, observations in evidence["characters"].items():
         if character not in dictionary_characters:
@@ -521,7 +567,9 @@ def compound_reading_usage(root: Path, dictionary_characters: set[str]) -> dict:
             reading = sample["reading"]
             forms = sample["forms"]
             frequency = sample_frequency(sample, reading)
-            if version == 2:
+            if version == 3:
+                validate_compound_rows(character, sample)
+            if version >= 2:
                 novel = sample["novelSample"]
                 if (not frequency or novel["forms"].keys() != forms.keys()
                         or frequency != sample_frequency(novel, reading)):
@@ -539,7 +587,12 @@ def compound_reading_usage(root: Path, dictionary_characters: set[str]) -> dict:
                         for example in sample["examples"]
                     ],
                     **({"exampleSurfaceForms": [example["surfaceForm"] for example in sample["examples"]]}
-                       if version == 2 else {}),
+                       if version >= 2 else {}),
+                    **({"evidenceAsset": COMPOUND_EVIDENCE_ASSET,
+                        "evidenceID": f"{character}/{reading}",
+                        "compoundReadingReferences": list(COMPOUND_SOURCE_REFERENCES.values()),
+                        "globalSample": {key: sample[key] for key in ("candidateCount", "alignedCount", "forms")},
+                        "novelSample": sample["novelSample"]} if version == 3 else {}),
                     "sources": evidence["sources"],
                 })
         if readings:

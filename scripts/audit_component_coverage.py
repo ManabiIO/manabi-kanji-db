@@ -129,12 +129,15 @@ def learner_card_evidence(record):
     parts = record.get("components", [])
     meanings = []
     sounds = []
+    changed_forms = []
     for part in parts:
         roles = part["roles"]
         meaning = (part.get("roleContent") or {}).get("Meaning") or {}
         label = (meaning.get("label") or "").strip()
         if "Meaning" in roles and label:
             meanings.append({"form": part["shape"], "group": part["id"], "label": label})
+        if "Changed form" in roles and part.get("label"):
+            changed_forms.append({"form": part["shape"], "group": part["id"], "label": part["label"]})
         sound = part.get("readingRelationship") or {}
         readings = sound.get("usefulReadings")
         if readings is None:
@@ -145,11 +148,19 @@ def learner_card_evidence(record):
                if lesson["kind"] in {"picture", "formation"} and lesson.get("text")]
     takeaway = record.get("takeaway") or {}
     whole_lesson = bool(lessons or (takeaway.get("kind") in {"picture", "formation"} and takeaway.get("text")))
+    history = record.get("reviewedHistory") or {}
     return {
         "meaningParts": meanings,
         "usefulSoundParts": sounds,
         "wholeCharacterLesson": whole_lesson,
         "fictionalMemoryAid": bool(record.get("memoryAid")),
+        "reviewedHistory": history if history.get("text") else None,
+        "historyLessons": [lesson["text"] for lesson in record.get("wholeCharacterLessons") or []
+                           if lesson["kind"] == "history" and lesson.get("text")],
+        "familyPreviews": [{"role": use["role"], "character": use["previewCharacter"], "clue": use["previewClue"]}
+                           for use in record.get("usedAsComponent") or []
+                           if use.get("previewCharacter") and use.get("previewClue")],
+        "changedFormLabels": changed_forms,
         "formationReviewReasons": sorted({reason for item in record.get("formationEvidence") or []
                                           for reason in item.get("reasons") or []}),
     }
@@ -179,8 +190,20 @@ def learner_inventory(database):
                 entries[scalar]["explainer"] = learner_card_evidence(record)
     ordered = sorted(entries.values(), key=lambda e: (e["frequencyRank"] is None,
                                                        e["frequencyRank"] or 0, ord(e["character"])))
+    features = ("meaningParts", "usefulSoundParts", "wholeCharacterLesson", "fictionalMemoryAid",
+                "reviewedHistory", "historyLessons", "familyPreviews", "changedFormLabels")
+    counts = dict.fromkeys(features, 0)
+    without_features = 0
+    for entry in ordered:
+        evidence = entry["explainer"] or {}
+        present = [field for field in features if evidence.get(field)]
+        if not present:
+            without_features += 1
+        for field in present:
+            counts[field] += 1
     return {"scope": "Packaged Jōyō evidence, ordered by KANJIDIC2 frequency rank when present",
-            "characters": ordered}
+            "characterCount": len(ordered), "charactersWithFeature": counts,
+            "charactersWithoutReportedFeatures": without_features, "characters": ordered}
 
 
 def inventory_database(database_path, baseline, decisions):

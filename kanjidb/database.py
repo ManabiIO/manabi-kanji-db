@@ -699,6 +699,8 @@ def build(root: Path, output: Path) -> str:
                     item["attribution"], item["status"], item["reviewState"], item["scriptLabel"], item["selector"],
                     int(item["dateIsUploadDateOnly"]),
                 ))
+            # Establish the full claim identity set before writing rows with claim
+            # foreign keys (including stories that bind a later-sorting label).
             for claim in claims:
                 review = claim["review"]
                 subject = claim["subject"]
@@ -710,6 +712,8 @@ def build(root: Path, output: Path) -> str:
                     claim["author"]["name"], claim["license"], review["state"], review.get("reviewer"),
                     review.get("reviewedAt"), review.get("claimRevision"), review.get("sourceRevision"), review.get("rationale"),
                 ))
+
+            for claim in claims:
                 for evidence in claim["evidence"]:
                     conn.execute("INSERT INTO claim_evidence VALUES (?,?,?,?,?)", (
                         claim["id"], evidence["reference"], evidence["claimField"], evidence["supportType"], evidence["selector"],
@@ -732,6 +736,10 @@ def build(root: Path, output: Path) -> str:
                             claim["id"], ordinal, occurrence["structure"], occurrence["occurrence"], occurrence["labelClaim"],
                             occurrence["authoredForm"], _json(occurrence["crosswalk"]) if occurrence["crosswalk"] else None,
                         ))
+
+            # Translation rows can sort before their source claim. Insert localized text
+            # only after every referenced claim exists, so valid input order is irrelevant.
+            for claim in claims:
                 translation = claim.get("translationOf") or {}
                 locale = claim.get("locale")
                 text_revision = claim["localizedRevision"]

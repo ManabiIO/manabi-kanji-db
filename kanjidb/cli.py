@@ -37,6 +37,10 @@ def main() -> int:
     verify_learner_parser = sub.add_parser("verify-learner", help="qualify the exact installed learner SQLite")
     verify_learner_parser.add_argument("path", type=Path)
     verify_learner_parser.add_argument("--sha256", required=True, help="expected SHA-256 from qualification")
+    verify_learner_parser.add_argument(
+        "--require-current-history-ids", action="store_true",
+        help="require every currently selected reviewed-history claim identity",
+    )
     args = parser.parse_args()
     root = Path.cwd()
     try:
@@ -51,7 +55,10 @@ def main() -> int:
             return 0
         if args.command == "verify-learner":
             from .learner import verify_learner
-            results = verify_learner(args.path, args.sha256)
+            results = verify_learner(
+                args.path, args.sha256,
+                require_current_history_ids=args.require_current_history_ids,
+            )
             summary = ", ".join(f"{key}={count}" for key, count in results.items())
             print(f"qualified {args.path} sha256={args.sha256.lower()} ({summary})")
             return 0

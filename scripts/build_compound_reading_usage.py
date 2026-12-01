@@ -18,10 +18,17 @@ import xml.etree.ElementTree as ET
 import zlib
 
 from kanjidb import yamlio
-from kanjidb.learner_metadata import reading_frequency
+from kanjidb.learner_metadata import COMPOUND_SOURCE_REFERENCES, reading_frequency
 
 
-JMDICT_AUDIT_REFERENCE = "jmdict-jue-nonarchaic-audit"
+JMDICT_AUDIT_REFERENCE = COMPOUND_SOURCE_REFERENCES["qualifiedSense"]
+FACTS_SHA256 = "de196aeef216c8a76445749c693175b111d1055e9d5cdfde7f4e4658029674a4"
+FACT_INPUTS = {
+    "jiten-global.csv": "globalRank",
+    "jiten-novel.csv": "novelRank",
+    "JMdict_e.gz": "permittedPair",
+    "JmdictFurigana-2.3.1+2026-10-25.json.zip": "alignedReading",
+}
 RANK_LIMIT = 50_000
 RANKS = ("globalRank", "novelRank")
 OLD_SPELLING = {"word containing out-dated kanji or kanji usage", "rarely used kanji form", "search-only kanji form"}
@@ -78,9 +85,9 @@ def reading_selections(database):
     return selections
 
 
-def current_pairs(xml, candidates):
+def current_pairs(xml, candidates, *, with_locators=False):
     surfaces = {surface for surface, _ in candidates}
-    modern = set()
+    modern = {}
     parser = ET.iterparse(xml, events=("start", "end"))
     _, root = next(parser)
     for event, entry in parser:
@@ -93,8 +100,8 @@ def current_pairs(xml, candidates):
         }
         if spellings:
             senses = [
-                ({tag.text for tag in sense.findall("stagk")}, {tag.text for tag in sense.findall("stagr")})
-                for sense in entry.findall("sense")
+                (number, {tag.text for tag in sense.findall("stagk")}, {tag.text for tag in sense.findall("stagr")})
+                for number, sense in enumerate(entry.findall("sense"), start=1)
                 if not OLD_SENSE.intersection(tag.text for tag in sense.findall("misc"))
             ]
             for reading in entry.findall("r_ele"):
@@ -105,13 +112,13 @@ def current_pairs(xml, candidates):
                 allowed = {tag.text for tag in reading.findall("re_restr")}
                 for surface in (spellings & allowed if allowed else spellings):
                     pair = surface, kana
-                    if pair in candidates and any(
-                        (not written or surface in written) and (not heard or kana in heard)
-                        for written, heard in senses
-                    ):
-                        modern.add(pair)
+                    if pair in candidates and pair not in modern:
+                        for number, written, heard in senses:
+                            if (not written or surface in written) and (not heard or kana in heard):
+                                modern[pair] = (entry.findtext("ent_seq"), number)
+                                break
         root.clear()
-    return modern
+    return modern if with_locators else set(modern)
 
 
 def can_geminate(base, observed, following):
@@ -153,16 +160,17 @@ class Cohort:
 
 def samples(facts, audit, selections):
     admitted = [
-        word for word in facts
+        (row, word) for row, word in enumerate(facts, start=1)
         if any(0 < (word[name] or 0) <= RANK_LIMIT for name in RANKS)
         and len(word["surface"]) >= 2
         and all(char == "々" or unicodedata.name(char, "").startswith("CJK UNIFIED IDEOGRAPH-")
                 for char in word["surface"])
         and any(char in selections for char in word["surface"])
     ]
-    modern = current_pairs(audit, {(word["surface"], word["reading"]) for word in admitted})
+    modern = current_pairs(audit, {(word["surface"], word["reading"]) for _, word in admitted}, with_locators=True)
+    rows = defaultdict(list)
     measurements = defaultdict(lambda: (Cohort(), Cohort()))
-    for word in admitted:
+    for row, word in admitted:
         surface = word["surface"]
         if (surface, word["reading"]) not in modern:
             continue
@@ -178,6 +186,14 @@ def samples(facts, audit, selections):
             parents = [base for base in inventory if can_geminate(base, observed, following)] if observed not in inventory else []
             for reading in useful:
                 matches = observed == reading or parents == [reading]
+                entry, sense = modern[surface, word["reading"]]
+                rows[char, reading].append({
+                    "factRow": row, "word": surface, "reading": word["reading"],
+                    **{key: word[key] if 0 < (word[key] or 0) <= RANK_LIMIT else None for key in RANKS},
+                    "entryID": entry, "qualifiedSense": sense,
+                    "alignedReading": katakana(observed) if observed else None,
+                    "matchingForm": katakana(observed) if matches else None,
+                })
                 for key, cohort in zip(RANKS, measurements[char, reading]):
                     rank = word[key]
                     if rank and 0 < rank <= RANK_LIMIT:
@@ -191,6 +207,10 @@ def samples(facts, audit, selections):
         qualifier = global_.qualifier(forms)
         if not qualifier or qualifier != novel.qualifier(forms):
             continue
+        counted_forms = {katakana(form) for form in forms}
+        for row in rows[character, base]:
+            if row["matchingForm"] not in counted_forms:
+                row["matchingForm"] = None
         examples = [
             {"word": word, "reading": reading, "surfaceForm": katakana(form)}
             for form in forms
@@ -201,6 +221,7 @@ def samples(facts, audit, selections):
             **global_.sample(forms),
             "examples": examples,
             "novelSample": novel.sample(forms),
+            "cohortRows": rows[character, base],
         })
     return dict(result)
 
@@ -233,26 +254,32 @@ def main():
     if output.resolve() != output or any(output == source.resolve() for source in (args.learner, args.facts, args.audit)):
         parser.error("use a distinct output file without symlink components")
     registry = Path(__file__).resolve().parents[1] / "sources" / "registry.yaml"
-    reference = next(item for item in yamlio.load(registry)["references"]
-                     if item["id"] == JMDICT_AUDIT_REFERENCE)
+    references = {item["id"]: item for item in yamlio.load(registry)["references"]}
+    reference = references[JMDICT_AUDIT_REFERENCE]
     try:
         lexical_audit, audit_input = load_lexical_audit(args.audit, reference)
     except (OSError, ValueError) as exc:
         parser.error(str(exc))
     facts = args.facts.read_bytes()
+    if hashlib.sha256(facts).hexdigest() != FACTS_SHA256:
+        parser.error("normalized reading facts do not match the pinned archive")
+    normalized = json.loads(gzip.decompress(facts))
+    pins = {name: references[COMPOUND_SOURCE_REFERENCES[role]]["snapshotHash"] for name, role in FACT_INPUTS.items()}
+    if normalized["sourceHashes"] != pins:
+        parser.error("normalized reading facts disagree with the registered input snapshots")
     with args.learner.open("rb") as database:
         learner_sha = hashlib.file_digest(database, "sha256").hexdigest()
     payload = {
-        "version": 2,
+        "version": 3,
         "sample": SAMPLE,
         "normalizedFactsSHA256": hashlib.sha256(facts).hexdigest(),
-        "referenceIDs": ["jiten-jue-common-readings", JMDICT_AUDIT_REFERENCE],
+        "sourceReferences": COMPOUND_SOURCE_REFERENCES,
         "sources": SOURCES,
         "inputs": {
             "jmdictAuditXML": audit_input,
             "learnerInputSHA256": learner_sha,
         },
-        "characters": samples(json.loads(gzip.decompress(facts))["pairs"], lexical_audit,
+        "characters": samples(normalized["pairs"], lexical_audit,
                               reading_selections(args.learner)),
     }
     output.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

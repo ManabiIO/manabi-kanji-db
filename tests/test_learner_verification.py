@@ -36,6 +36,84 @@ class LearnerVerificationTests(unittest.TestCase):
             "dictionaryCharacters": 1, "glyphs": 1, "componentMemberships": 1,
         })
 
+    def test_producer_selected_history_claim_ids_are_required(self):
+        root = Path(__file__).resolve().parents[1]
+        expected = learner.required_history_claim_ids(root)
+        self.assertEqual(set(expected), {"采", "朋", "宿", "会", "年", "政", "社"})
+
+        self.conn.execute("DELETE FROM explainer_glyph")
+        self.conn.execute("DELETE FROM explainer_block")
+        self.conn.execute("DELETE FROM component_membership")
+        self.conn.execute("DELETE FROM kanjidic_glyph")
+        self.conn.execute("UPDATE asset SET data=? WHERE name='manifest.json'", (
+            json.dumps({"formatVersion": learner.SCHEMA_VERSION,
+                        "dictionaryCharacters": len(expected), "glyphs": len(expected)}),
+        ))
+        records = {
+            character: {
+                "character": character,
+                "reviewedHistory": {"claimID": claim_id, "text": "Reviewed lesson"},
+                "strokes": [],
+                "components": [],
+            }
+            for character, claim_id in expected.items()
+        }
+        for character in expected:
+            raw = json.dumps({"literal": character}).encode()
+            self.conn.execute("INSERT INTO kanjidic_glyph VALUES (?,?,?)", (
+                ord(character), len(raw), zlib.compress(raw, wbits=-15),
+            ))
+
+        def write_records(cards):
+            self.conn.execute("DELETE FROM explainer_glyph")
+            self.conn.execute("DELETE FROM explainer_block")
+            learner_explainer.write_block(
+                self.conn, 0, [(ord(character), record) for character, record in cards.items()]
+            )
+
+        write_records(records)
+        expected_counts = {
+            "dictionaryCharacters": len(expected), "glyphs": len(expected), "componentMemberships": 0,
+        }
+        self.assertEqual(learner.verify_lookup_payloads(
+            self.conn, required_history_claim_ids=expected,
+        ), expected_counts)
+
+        missing_character = "社"
+        missing_records = {key: dict(value) for key, value in records.items() if key != missing_character}
+        self.conn.execute("UPDATE asset SET data=? WHERE name='manifest.json'", (
+            json.dumps({"formatVersion": learner.SCHEMA_VERSION,
+                        "dictionaryCharacters": len(expected), "glyphs": len(missing_records)}),
+        ))
+        write_records(missing_records)
+        with self.assertRaisesRegex(ValueError, "lacks selected reviewed history cards: 社"):
+            learner.verify_lookup_payloads(self.conn, required_history_claim_ids=expected)
+        self.conn.execute("UPDATE asset SET data=? WHERE name='manifest.json'", (
+            json.dumps({"formatVersion": learner.SCHEMA_VERSION,
+                        "dictionaryCharacters": len(expected), "glyphs": len(expected)}),
+        ))
+        write_records(records)
+
+        for character, claim_id in expected.items():
+            for invalid_history in (
+                {"claimID": "wrong-claim-id"},
+                None,
+            ):
+                with self.subTest(character=character, invalid_history=invalid_history):
+                    invalid_records = {key: dict(value) for key, value in records.items()}
+                    invalid_records[character] = dict(records[character])
+                    if invalid_history is None:
+                        invalid_records[character].pop("reviewedHistory")
+                    else:
+                        invalid_records[character]["reviewedHistory"] = invalid_history
+                    write_records(invalid_records)
+                    with self.assertRaisesRegex(ValueError, f"reviewed history claim identity mismatch for {character}"):
+                        learner.verify_lookup_payloads(
+                            self.conn, required_history_claim_ids=expected,
+                        )
+            records[character]["reviewedHistory"]["claimID"] = claim_id
+        write_records(records)
+
     def test_standalone_requires_strokes_while_helper_keeps_legacy_fixture_shape(self):
         record = {"character": "林", "components": [{"id": "left", "shape": "木", "roles": ["Meaning"]}]}
         self.replace_explainer_record(record)

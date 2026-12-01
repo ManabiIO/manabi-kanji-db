@@ -297,7 +297,7 @@ sources:
   license: LicenseRef-Citation-Only
   licenseVersion: site terms as accessed 2026-11-29
   licenseEvidenceURL: https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%83%83
-  scope: Factual citations to the 胃, 采, 孝, 朋, and 宿 formation pages only; no passage wording, images, or other database content redistributed
+  scope: Factual citations to the 胃, 采, 孝, 朋, 宿, 會, 年, 政, and 社 formation pages only; no passage wording, images, or other database content redistributed
   attribution: Chinese University of Hong Kong, Research Institute for the Humanities, 漢語多功能字庫
   modifications: Independently authored English summary; no source text or images reproduced
   sourceLanguage: zh
@@ -313,7 +313,7 @@ sources:
   license: LicenseRef-Citation-Only
   licenseVersion: site terms as accessed 2026-11-29
   licenseEvidenceURL: https://www.kanjipedia.jp/kanji/0000141900
-  scope: Factual citations to the 胃, 買, 胴, 腸, 阪, 郡, 陵, 采, 孝, 朋, and 宿 pages only; no passage wording, images, or other database content redistributed
+  scope: Factual citations to the 胃, 買, 胴, 腸, 阪, 郡, 陵, 采, 孝, 朋, 宿, 会, 年, 政, and 社 pages only; no passage wording, images, or other database content redistributed
   attribution: Japan Kanji Aptitude Testing Foundation, 漢字ペディア
   modifications: Independently authored English summary; no source text or images reproduced
   sourceLanguage: ja
@@ -462,8 +462,7 @@ sources:
   license: CC-BY-SA
   licenseVersion: '4.0'
   licenseEvidenceURL: https://www.edrdg.org/edrdg/licence.html
-  scope: Checked whether the 47 selected exact 決 spelling/reading pairs are tagged as archaic in readings or applicable
-    senses; no glosses or dictionary text redistributed.
+  scope: Eligibility of exact ranked compound spellings and readings under form, reading and sense restrictions.
   attribution: JMdict, EDRDG and contributors; https://www.edrdg.org/edrdg/licence.html
   modifications: The latest pinned aligned pairs were checked against permitted reading and sense restrictions;
     this later snapshot is used only for the archaic-status audit.
@@ -872,6 +871,38 @@ sources:
   acquisitionMethod: SHA-256 of the exact raw JavaScript file at the pinned commit
   retrievedAt: '2026-11-30'
   sha256: aedba488f43ad7049c17aed4c9ac819ac46565061e36c60b6f3db2ee70419f53
+- id: jiten-novel-frequency-2026-10-31
+  author: Jitensoft
+  project: Jiten novel frequency dictionary
+  url: https://jiten.moe/frequency-dictionaries
+  license: CC-BY-SA
+  licenseVersion: '4.0'
+  licenseEvidenceURL: https://jiten.moe/terms
+  scope: Selected exact Word/Form/Rank triples with rank 1–50000 from the novel list.
+  attribution: Jiten frequency data, Jitensoft, CC BY-SA 4.0
+  modifications: Retained the minimum rank per spelling and reading among eligible compound words.
+  sourceLanguage: ja
+  upstream: []
+  revision: 2026-10-31 pinned source snapshot
+  sha256: 9502d8e51918d45780334122e6f8e1d13916394e7bfbd1726206f741637dea9b
+  acquisitionMethod: Captured the official novel frequency CSV and verified its SHA-256.
+  retrievedAt: '2026-10-31T15:02:38.388Z'
+- id: jmdict-e-2026-10-31
+  author: Electronic Dictionary Research and Development Group and JMdict contributors
+  project: JMdict English-edition XML
+  url: https://www.edrdg.org/jmdict/j_jmdict.html
+  license: CC-BY-SA
+  licenseVersion: '4.0'
+  licenseEvidenceURL: https://www.edrdg.org/edrdg/licence.html
+  scope: Permitted spelling and reading pairs used to construct normalized Japanese reading facts.
+  attribution: JMdict, EDRDG and contributors, CC BY-SA 4.0
+  modifications: Selected exact keb and reb pairs after applying reading restrictions.
+  sourceLanguage: ja
+  upstream: []
+  revision: "2026-10-31"
+  sha256: 7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb
+  acquisitionMethod: Downloaded the official JMdict_e.gz and verified the archive SHA-256.
+  retrievedAt: '2026-10-31T14:54:19.513Z'
 references:
 - id: cuhk-wei-form-history
   source: cuhk-lexis-kanji-history
@@ -68493,3 +68524,133 @@ references:
   retrievedAt: '2026-12-01T01:49:21.361Z'
   supports:
   - A person resting on a mat and the sense of lodging.
+- id: kanjipedia-u4f1a
+  source: kanjipedia
+  url: https://www.kanjipedia.jp/kanji/0000756800
+  externalId: 会
+  locator: "なりたち, 旧字 會"
+  revision: page retrieved 2026-12-01
+  snapshotHash: adffdc863349aa164995854768e7d6249aa3f16fe882ef8bb6bdc7590df384f1
+  retrievedAt: "2026-12-01T17:38:32.120Z"
+  supports:
+  - "Older Japanese form 會 and the image of a lid fitted over a vessel."
+- id: cuhk-formation-u4f1a
+  source: cuhk-lexis-kanji-history
+  url: https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%9C%83
+  externalId: 會
+  locator: "形義通解, 會"
+  revision: page retrieved 2026-12-01
+  snapshotHash: 51dd1a2bd4964f924969bc3fa8f23dd605b234ac49cfa66a37da5a1d367eb69a
+  retrievedAt: "2026-12-01T17:38:32.120Z"
+  supports:
+  - "Early 會 forms with a lid and vessel, expressing coming together."
+- id: kanjipedia-u5e74
+  source: kanjipedia
+  url: https://www.kanjipedia.jp/kanji/0005481100
+  externalId: 年
+  locator: "なりたち"
+  revision: page retrieved 2026-12-01
+  snapshotHash: 81fa3ccee9ea106fb4c161c5c9f164513174fbe4ffffa14ed0d9ca654856180b
+  retrievedAt: "2026-12-01T17:38:32.120Z"
+  supports:
+  - "Early person-and-grain forms and the link between ripening and the year."
+- id: cuhk-formation-u5e74
+  source: cuhk-lexis-kanji-history
+  url: https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%B9%B4
+  externalId: 年
+  locator: "形義通解, 年"
+  revision: page retrieved 2026-12-01
+  snapshotHash: 530a65c49b82546d2961fe6732f3bf32c159cf0f7eea38d474e7e15f8de6781c
+  retrievedAt: "2026-12-01T17:38:32.120Z"
+  supports:
+  - "Early person-and-grain forms, harvest, and a proposed link to measuring years."
+- id: kanjipedia-u653f
+  source: kanjipedia
+  url: https://www.kanjipedia.jp/kanji/0003873300
+  externalId: 政
+  locator: "なりたち"
+  revision: page retrieved 2026-12-01
+  snapshotHash: 00c7a5d9741500e6fe27b8429441208f416ddc3bb16ae1448cb1577efc2234f6
+  retrievedAt: "2026-12-01T17:38:32.120Z"
+  supports:
+  - "The analysis of 政 as 攴 and 正, with 正 contributing sound."
+- id: cuhk-formation-u653f
+  source: cuhk-lexis-kanji-history
+  url: https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%94%BF
+  externalId: 政
+  locator: "形義通解, 政"
+  revision: page retrieved 2026-12-01
+  snapshotHash: 1dd22a5b1462d4642a8c10c4de071b3f99e27dc6f776e0ad5ec969e0fa372a69
+  retrievedAt: "2026-12-01T17:38:32.120Z"
+  supports:
+  - "Bronze forms, the hand with a stick, and the sound contribution of 正."
+- id: kanjipedia-u793e
+  source: kanjipedia
+  url: https://www.kanjipedia.jp/kanji/0002966000
+  externalId: 社
+  locator: "なりたち"
+  revision: page retrieved 2026-12-01
+  snapshotHash: b1047c9b7d9bc7ad0c802e656847d44a28f84cbcd75bb0cefca537ccbe7daf9d
+  retrievedAt: "2026-12-01T17:38:32.120Z"
+  supports:
+  - "The traditional analysis with 示 and 土 and the worship of the land god."
+- id: cuhk-formation-u793e
+  source: cuhk-lexis-kanji-history
+  url: https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%A4%BE
+  externalId: 社
+  locator: "形義通解, 社"
+  revision: page retrieved 2026-12-01
+  snapshotHash: 4aae9141f8d639f34ba4248c28b067cc7ca14219fd6645b1667146b26ebfbb1a
+  retrievedAt: "2026-12-01T17:38:32.120Z"
+  supports:
+  - "The traditional analysis with 示 and 土 and the land god in local rites."
+- id: compound-jiten-global-ranks
+  source: jiten-global-frequency-2026-10-31
+  url: "https://api.jiten.moe/api/frequency-list/download?downloadType=csv"
+  externalId: "jiten-global.csv"
+  locator: "CSV row where Word=word, Form=reading, Rank=globalRank in the cited character and reading’s cohortRows."
+  revision: "2026-10-31 pinned source snapshot"
+  snapshotHash: 88f4cf8351546652e1881f812195d48ab40c83158b3dd5b9fbc1265945ee4940
+  retrievedAt: '2026-10-31T15:02:38.388Z'
+  supports:
+  - "Exact ranked dictionary word types in the top 50000 of the global list."
+- id: compound-jiten-novel-ranks
+  source: jiten-novel-frequency-2026-10-31
+  url: "https://api.jiten.moe/api/frequency-list/download?downloadType=csv&mediaType=Novel"
+  externalId: "jiten-novel.csv"
+  locator: "CSV row where Word=word, Form=reading, Rank=novelRank in the cited character and reading’s cohortRows."
+  revision: "2026-10-31 pinned source snapshot"
+  snapshotHash: 9502d8e51918d45780334122e6f8e1d13916394e7bfbd1726206f741637dea9b
+  retrievedAt: '2026-10-31T15:02:38.388Z'
+  supports:
+  - "Exact ranked dictionary word types in the top 50000 of the novel list."
+- id: compound-jmdict-permitted-pairs
+  source: jmdict-e-2026-10-31
+  url: "https://www.edrdg.org/pub/Nihongo/JMdict_e.gz"
+  externalId: "JMdict_e.gz"
+  locator: "Permitted k_ele/keb=word and r_ele/reb=reading in each cohort row, respecting re_restr."
+  revision: "2026-10-31"
+  snapshotHash: 7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb
+  retrievedAt: '2026-10-31T14:54:19.513Z'
+  supports:
+  - "Written-form and reading eligibility in the October normalized facts."
+- id: compound-jmdict-qualified-pairs
+  source: jmdict-e-2026-11-29-archaic-status-audit
+  url: "https://www.edrdg.org/pub/Nihongo/JMdict_e.gz"
+  externalId: "JMdict_e.gz"
+  locator: "entry/ent_seq=entryID, k_ele/keb=word, r_ele/reb=reading and one-based sense[qualifiedSense] in each cohort row."
+  revision: "snapshot-2026-11-29"
+  snapshotHash: e16010e7871d5edf4dcd2ee5c9eaa769bd2489395a2ae81a4366645de0b2ec26
+  retrievedAt: '2026-11-29T21:44:58Z'
+  supports:
+  - "The qualifying spelling, reading and applicable nonarchaic sense for each ranked pair."
+- id: compound-furigana-alignments
+  source: jmdict-furigana-2.3.1-2026-10-25
+  url: "https://github.com/Doublevil/JmdictFurigana/releases/download/2.3.1%2B2026-10-25/JmdictFurigana.json.zip"
+  externalId: "JmdictFurigana.json"
+  locator: "Rows with text=word and reading=reading. The single-glyph ruby span for the target character yields alignedReading in katakana when one unique segmentation is available."
+  revision: "2.3.1+2026-10-25"
+  snapshotHash: e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472
+  retrievedAt: '2026-11-27T18:20:28Z'
+  supports:
+  - "Coverage and per-character pronunciation alignment within exactly matched compound words."
