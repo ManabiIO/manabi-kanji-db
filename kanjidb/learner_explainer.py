@@ -41,6 +41,25 @@ def load_donor_review_decisions(root: Path):
     return yaml.safe_load(manifest_bytes), addendum
 
 
+def load_history_selections(root: Path):
+    manifest_path = root / "data/learner/history-selections.json"
+    addendum_path = root / "data/learner/history-selections-addendum-2026-12-01.yaml"
+    manifest_bytes = manifest_path.read_bytes()
+    addendum = yaml.safe_load(addendum_path.read_text())
+    fingerprint = hashlib.sha256(manifest_bytes).hexdigest()
+    if (addendum.get("baseManifest") != "data/learner/history-selections.json"
+            or addendum.get("baseFingerprint") != fingerprint):
+        raise ValueError(f"{addendum_path}: history addendum does not match its base selections")
+    selections = json.loads(manifest_bytes)
+    if not isinstance(selections, list) or not isinstance(addendum.get("selections"), list):
+        raise ValueError(f"{addendum_path}: history selections must be lists")
+    merged = selections + addendum["selections"]
+    characters = [selection.get("character") for selection in merged if isinstance(selection, dict)]
+    if len(characters) != len(merged) or len(set(characters)) != len(characters):
+        raise ValueError(f"{addendum_path}: duplicate or malformed history character selection")
+    return merged
+
+
 def apply_component_holds(records, holds):
     """Neutralize only donor roles pinned by source, character, and occurrence."""
     for hold in holds:
@@ -528,7 +547,7 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
     applied_stories = 0
     apply_editorial_holds(records, holds, DONOR_SHA256, reviewed_claim_ids)
     connect_component_roles(records)
-    history_selections = json.loads((root / "data/learner/history-selections.json").read_text())
+    history_selections = load_history_selections(root)
     apply_history_selections(records, research, history_selections, include_claim_id=True)
     select_family_previews(records, ranked_characters or set())
     for literal, record in sorted(records.items(), key=lambda item: ord(item[0])):

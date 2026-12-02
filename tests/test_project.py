@@ -13,7 +13,7 @@ from pathlib import Path
 import yaml
 
 from kanjidb.database import _assets, _imported_candidates, build, input_files
-from kanjidb.learner_explainer import load_donor_review_decisions
+from kanjidb.learner_explainer import load_donor_review_decisions, load_history_selections
 from kanjidb.validation import ValidationError, load_project, validate, validate_claim, validate_registry
 from kanjidb.yamlio import loads
 
@@ -126,6 +126,22 @@ class ProjectValidationTests(unittest.TestCase):
         self.assertTrue(role_hold["rationale"])
         self.assertEqual(role_hold["reviewedAt"], "2026-12-01")
         self.assertTrue(role_hold["reviewer"])
+
+    def test_history_addendum_preserves_original_selection_receipt(self) -> None:
+        selections_path = ROOT / "data/learner/history-selections.json"
+        addendum_path = ROOT / "data/learner/history-selections-addendum-2026-12-01.yaml"
+        base = json.loads(selections_path.read_text())
+        addendum = yaml.safe_load(addendum_path.read_text())
+        current = load_history_selections(ROOT)
+
+        self.assertEqual(addendum["baseFingerprint"],
+                         "e8b4859de85dea0c8e0ea9a3ea1ca8c75388c963cd4a2c0c2e11411d2b737dc1")
+        self.assertEqual([(item["character"], item["claim"]) for item in current[:len(base)]],
+                         [(item["character"], item["claim"]) for item in base])
+        self.assertEqual({item["character"] for item in current[len(base):]},
+                         {"後", "生", "間", "男", "発"})
+        self.assertEqual(addendum["reviewedAt"], "2026-12-01")
+        self.assertTrue(addendum["reviewer"])
 
     def test_upstream_source_snapshots_are_excluded_from_build_inputs(self) -> None:
         paths = input_files(ROOT)

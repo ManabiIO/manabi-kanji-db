@@ -119,8 +119,7 @@ class LearnerCompactRoleTests(unittest.TestCase):
                 project = Path(scratch)
                 for relative in ("data/coverage/donor-claim-review.yaml",
                                  "data/coverage/donor-claim-review-addendum-2026-12-01.yaml",
-                                 "data/learner/compact-component-selections.json",
-                                 "data/learner/history-selections.json"):
+                                 "data/learner/compact-component-selections.json"):
                     target = project / relative
                     target.parent.mkdir(parents=True, exist_ok=True)
                     target.write_text((ROOT / relative).read_text())
@@ -141,10 +140,8 @@ class LearnerCompactRoleTests(unittest.TestCase):
                     selections = [selection for selection in selections if selection["claim"] != role_claim]
                 selections_path.write_text(json.dumps(selections, ensure_ascii=False, indent=2) + "\n")
 
-                history_path = project / "data/learner/history-selections.json"
-                history = [selection for selection in json.loads(history_path.read_text())
+                history = [selection for selection in learner_explainer.load_history_selections(ROOT)
                            if selection["character"] in subset and selection["character"] != "男"]
-                history_path.write_text(json.dumps(history, ensure_ascii=False, indent=2) + "\n")
 
                 with sqlite3.connect(":memory:") as research, sqlite3.connect(":memory:") as output:
                     self.research.backup(research)
@@ -154,7 +151,8 @@ class LearnerCompactRoleTests(unittest.TestCase):
                     output.executescript(learner_explainer.SCHEMA)
                     with (patch.object(learner_explainer, "donor_records", return_value=deepcopy(subset)),
                           patch.object(learner_explainer, "verified_drawings",
-                                       return_value=iter((character, fixture_svg) for character in subset))):
+                                       return_value=iter((character, fixture_svg) for character in subset)),
+                          patch.object(learner_explainer, "load_history_selections", return_value=history)):
                         learner_explainer.import_explainer(
                             output, research, project, donor_path, Path("fixture-kanjivg.tar.gz"),
                             set(subset), ranked_characters={"男"},

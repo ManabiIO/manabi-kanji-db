@@ -70,6 +70,16 @@ def required_history_claim_ids(root: Path) -> dict[str, str]:
     return result
 
 
+def required_current_history_claim_ids(root: Path) -> dict[str, str]:
+    result = {}
+    for selection in learner_explainer.load_history_selections(root):
+        character, claim_id = selection.get("character"), selection.get("claim")
+        if not isinstance(character, str) or len(character) != 1 or not isinstance(claim_id, str) or not claim_id:
+            raise ValueError("learner history selection requires a character and claim ID")
+        result[character] = claim_id
+    return result
+
+
 def fetch_inputs(cache: Path):
     """Only acquisition touches the network. Never replace an existing pinned copy."""
     for name, (expected, url) in INPUTS.items():
@@ -304,7 +314,7 @@ def verify_learner(path: Path, expected_sha256: str, *, require_current_history_
             history_claim_ids = None
             if require_current_history_ids:
                 root = Path(__file__).resolve().parents[1]
-                history_claim_ids = required_history_claim_ids(root)
+                history_claim_ids = required_current_history_claim_ids(root)
             lookup = verify_lookup_payloads(
                 conn, require_strokes=True, require_generation=True,
                 required_history_claim_ids=history_claim_ids,

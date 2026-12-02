@@ -102,7 +102,9 @@ class LearnerVerificationTests(unittest.TestCase):
 
     def test_producer_selected_history_claim_ids_are_required(self):
         root = Path(__file__).resolve().parents[1]
-        expected = learner.required_history_claim_ids(root)
+        historical_receipt = learner.required_history_claim_ids(root)
+        self.assertEqual(set(historical_receipt), {"采", "朋", "宿", "会", "年", "政", "社"})
+        expected = learner.required_current_history_claim_ids(root)
         self.assertEqual(set(expected), {"采", "朋", "宿", "会", "年", "政", "社", "後", "生", "間", "男", "発"})
 
         self.conn.execute("DELETE FROM explainer_glyph")
