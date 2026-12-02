@@ -141,14 +141,21 @@ publication. Jiten and EDRDG’s download endpoints change over time, so replay
 requires the recorded snapshot bytes.
 
 The manual main qualification workflow compares two learner builds byte for
-byte, then runs the verifier on a copy of the file it uploads. Publication
-requires both the research snapshot and the learner job to qualify. When
-publishing is selected, the GitHub release includes
-`manabi-kanji-<sha256>.sqlite`, `learner-checksum.txt`, the research archive,
-and its checksum. The learner database keeps the qualified bytes and carries
-their digest in the public filename.
-Its Linux/amd64 Python image is pinned by digest because the SQLite writer and zlib
-can change the download hash across environments. The learner artifact includes its checksum.
+byte, compresses them with the pinned Brotli encoder, and runs the verifier
+on the decoded copy after confirming byte equality. Publication requires both
+the research and learner jobs to qualify. With publication selected, GitHub
+includes the research archive and checksum, `manabi-kanji-<sha256>.sqlite`,
+its `manabi-kanji-<sha256>.sqlite.br` transfer, and a checksum file for each
+learner asset. Both learner filenames use the SHA-256 of the raw SQLite;
+`learner-brotli-checksum.txt` records the compressed bytes' separate hash.
+
+Reader's Downloadables client inflates the `.br` object before verifying the
+installed SQLite checksum. Serve that object directly without HTTP
+`Content-Encoding`. Keep the raw asset available for existing pins and
+offline consumers.
+
+The Linux/amd64 Python image is pinned by digest because the SQLite writer
+and zlib can change the raw download hash across environments.
 
 ### Published standalone learner artifact receipt
 
