@@ -28,7 +28,7 @@ class LearnerCompactRoleTests(unittest.TestCase):
         cls.addClassCleanup(cls.research.close)
         with ZipFile(learner.source_path(scratch, "kanji-explanations.zip")) as archive:
             original = donor_records(archive)
-        cls.records = {literal: original[literal] for literal in "働動亻男力"}
+        cls.records = {literal: original[literal] for literal in "働動亻男力肉月胴腸阜阪陵邑郡人老孝子社示明肝"}
         cls.selections = json.loads((ROOT / "data/learner/compact-component-selections.json").read_text())
 
     def setUp(self):
@@ -44,8 +44,35 @@ class LearnerCompactRoleTests(unittest.TestCase):
         self.assertEqual(sound["readingRelationship"]["usefulExamples"], [
             {"word": "労働", "reading": "ろうどう", "kanjiReading": "どう"},
         ])
+        self.assertEqual(self.records["人"]["usedAsComponent"], [{"role": "Meaning", "characters": ["働"]}])
         self.assertEqual(self.records["亻"]["usedAsComponent"], [{"role": "Meaning", "characters": ["働"]}])
         self.assertEqual(self.records["動"]["usedAsComponent"], [{"role": "Sound", "characters": ["働"]}])
+
+    def test_semantic_roles_index_the_reviewed_component_separately_from_its_visible_form(self):
+        apply_compact_selections(self.records, self.research, self.selections)
+        connect_component_roles(self.records)
+        expected = {
+            "胴": ("月", "肉", "Meaning", "flesh"),
+            "腸": ("月", "肉", "Meaning", "flesh"),
+            "阪": ("⻖", "阜", "Meaning", "hill"),
+            "陵": ("⻖", "阜", "Meaning", "hill"),
+            "郡": ("⻏", "邑", "Meaning", "settlement"),
+            "働": ("亻", "人", "Meaning", "person"),
+        }
+        for character, (shape, canonical, role, label) in expected.items():
+            with self.subTest(character=character):
+                part = next(item for item in self.records[character]["components"] if item["shape"] == shape)
+                self.assertEqual((part.get("canonical"), part["roles"], part["label"]),
+                                 (canonical, [role], label))
+                family = next(item for item in self.records[canonical]["usedAsComponent"]
+                              if item["role"] == role)
+                self.assertIn(character, family["characters"])
+
+        moon = next(item for item in self.records["明"]["components"] if item["shape"] == "月")
+        self.assertIsNone(moon.get("canonical"))
+        self.assertNotIn("Meaning", moon["roles"])
+        flesh_family = next(item for item in self.records["肉"]["usedAsComponent"] if item["role"] == "Meaning")
+        self.assertNotIn("明", flesh_family["characters"])
 
     def test_reviewed_male_occurrence_replaces_exact_legacy_meaning_and_updates_reverse_preview(self):
         selection = next(item for item in self.selections if item["claim"] == "semantic-function-u7537-u529b")
@@ -186,6 +213,13 @@ class LearnerCompactRoleTests(unittest.TestCase):
         for key, value in (("label", "unreviewed"), ("reading", "トウ"), ("example", {"word": "働く"})):
             with self.subTest(key=key), self.assertRaisesRegex(ValueError, "select only a claim"):
                 apply_compact_selections(self.records, self.research, [{**selection, key: value}])
+
+    def test_canonical_component_must_match_the_pinned_occurrence_attributes(self):
+        selection = next(item for item in self.selections if item["claim"] == "semantic-function-u7537-u529b")
+        part = next(item for item in self.records["男"]["components"] if item["id"] == "kvg:07537-g2")
+        part["canonical"] = "男"
+        with self.assertRaisesRegex(ValueError, "conflicts with exact drawing attributes"):
+            apply_compact_selections(self.records, self.research, [selection])
 
     def test_stale_and_withdrawn_clues_are_omitted(self):
         meaning, sound = self.records["働"]["components"]

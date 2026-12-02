@@ -376,7 +376,8 @@ def apply_compact_selections(records, research, selections, *, project_root=None
             raise ValueError(f"{path}: select only a claim and its semantic and localized revisions")
         claim = selection["claim"]
         row = research.execute("""
-            SELECT r.character_literal, o.group_id, r.visible_form, r.role_kind, r.text
+            SELECT r.character_literal, o.group_id, r.visible_form, r.role_kind, r.text,
+                   o.source_attributes_json
             FROM approved_component_role r
             JOIN current_approved_claim c ON c.id=r.claim_id AND c.locale=r.locale
             JOIN occurrence o ON o.structure_id=r.structure_id AND o.occurrence_id=r.occurrence_id
@@ -384,7 +385,7 @@ def apply_compact_selections(records, research, selections, *, project_root=None
         """, (claim, selection["revision"], selection["textRevision"])).fetchone()
         if row is None:
             continue  # A withdrawn or revised claim needs a new compact selection.
-        literal, group_id, form, kind, text = row
+        literal, group_id, form, kind, text, source_attributes_json = row
         if literal not in records:
             continue  # Callers may project clues onto a deliberately partial record set.
         record = records.get(literal, {})
@@ -393,6 +394,21 @@ def apply_compact_selections(records, research, selections, *, project_root=None
             raise ValueError(f"compact selection does not match drawing: {claim}")
         if part["roles"] != ["Part"]:
             raise ValueError(f"compact selection would overwrite an existing role: {claim}")
+        if kind == "semantic-function":
+            source_attributes = json.loads(source_attributes_json)
+            drawing_component = source_attributes.get("original") or source_attributes.get("element")
+            if (not isinstance(drawing_component, str) or len(drawing_component) != 1
+                    or 0xD800 <= ord(drawing_component) <= 0xDFFF
+                    or drawing_component not in text):
+                raise ValueError(
+                    f"{claim}: reviewed wording does not establish an exact component from the pinned drawing"
+                )
+            if part.get("canonical") not in (None, drawing_component):
+                raise ValueError(
+                    f"{claim}: selected canonical component conflicts with exact drawing attributes "
+                    f"({drawing_component!r})"
+                )
+            part["canonical"] = drawing_component
 
         evidence, references = reviewed_compact_evidence(research, claim)
         drawing = compact_selector(evidence, references, claim, "exact-component-occurrence",
@@ -447,20 +463,27 @@ def ranked_members(preferred, members):
 
 
 def connect_component_roles(records):
-    """Rebuild both embedded indexes using final card roles and SQL component identity."""
+    """Rebuild embedded indexes with canonical identity and visible-form compatibility."""
     learner_roles = ("Meaning", "Sound", "Picture")
     members = defaultdict(set)
+    visible_members = defaultdict(set)
     for literal, record in records.items():
         for part in record["components"]:
             for role in part["roles"]:
                 if role in learner_roles:
-                    members[component_identity(part), role].add(literal)
+                    identity = component_identity(part)
+                    members[identity, role].add(literal)
+                    if identity != part["shape"]:
+                        visible_members[part["shape"], role].add(literal)
 
     for literal, record in records.items():
         previous = {entry["role"]: entry["characters"] for entry in record.get("usedAsComponent", [])}
         usages = []
         for role in learner_roles:
-            characters = members[literal, role] - {literal}
+            # `usedAsComponent` predates canonical identities and is consumed by
+            # visible-shape lookup. Retain that reverse relationship alongside
+            # the new canonical family instead of making old cards disappear.
+            characters = (members[literal, role] | visible_members[literal, role]) - {literal}
             if characters:
                 usages.append({"role": role, "characters": ranked_members(previous.get(role, []), characters)})
         if usages or "usedAsComponent" in record:

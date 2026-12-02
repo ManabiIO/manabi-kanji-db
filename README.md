@@ -42,7 +42,19 @@ For drawings and explanations, join `explainer_glyph.block_id` to
 at `byte_offset` for `byte_length` bytes. Some dictionary entries have no
 verified drawing. The geometry contains each displayed part's exact occurrence
 and strokes. `component_membership` indexes visible forms and separately
-indexes canonical components by their attested role. Approved fictional
+indexes canonical components by their attested role. `form` is the drawn shape;
+`canonical` preserves a reviewed component identity when it differs, such as 月
+as 肉 in 胴 and 腸. A moon-shaped occurrence remains indexed as 月. Query the
+canonical identity and role without losing the displayed form:
+
+```sql
+SELECT char(scalar) AS character, form, group_id
+FROM component_membership
+WHERE canonical = '肉' AND role = 'Meaning'
+ORDER BY scalar;
+```
+
+Approved fictional
 stories with matching source occurrences appear in the optional `memoryAid`
 field. Media previously packaged in Reader keep their individual source,
 attribution and qualification. An asset's presence in the research catalogue
