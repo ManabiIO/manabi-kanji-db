@@ -36,10 +36,76 @@ class LearnerVerificationTests(unittest.TestCase):
             "dictionaryCharacters": 1, "glyphs": 1, "componentMemberships": 1,
         })
 
+    def test_dictionary_reading_index_matches_grouped_and_supplemental_readings(self):
+        literal = "林"
+        scalar = ord(literal)
+        record = {
+            "literal": literal,
+            "readingMeaning": {
+                "groups": [{"readings": [
+                    {"type": "ja_on", "value": "リン"},
+                    {"type": "ja_kun", "value": "はやし"},
+                    {"type": "pinyin", "value": "lín"},
+                ]}],
+                "nanori": ["しげ"],
+            },
+            "additionalOnyomi": ["リン", "シン"],
+            "additionalKunyomi": ["はやし", "りん"],
+        }
+        self.replace_dictionary_record(scalar, record)
+
+        supplemental = "𠮟"
+        supplemental_scalar = ord(supplemental)
+        supplemental_record = {
+            "literal": supplemental,
+            "readingMeaning": {"groups": [{"readings": [{"type": "ja_on", "value": "シツ"}]}],
+                               "nanori": ["しかる"]},
+            "additionalKunyomi": ["しか.る"],
+        }
+        self.replace_dictionary_record(supplemental_scalar, supplemental_record)
+        self.conn.execute("UPDATE asset SET data=? WHERE name='manifest.json'", (
+            json.dumps({"formatVersion": learner.SCHEMA_VERSION, "dictionaryCharacters": 2, "glyphs": 1}),
+        ))
+
+        expected = {
+            ("リン", "ja_on", scalar), ("はやし", "ja_kun", scalar), ("しげ", "nanori", scalar),
+            ("シン", "ja_on", scalar), ("りん", "ja_kun", scalar),
+            ("シツ", "ja_on", supplemental_scalar), ("しかる", "nanori", supplemental_scalar),
+            ("しか.る", "ja_kun", supplemental_scalar),
+        }
+
+        def replace_readings(rows):
+            self.conn.execute("DELETE FROM kanjidic_reading")
+            self.conn.executemany("INSERT INTO kanjidic_reading VALUES (?,?,?)", sorted(rows))
+
+        replace_readings(expected)
+        self.assertEqual(learner.verify_lookup_payloads(self.conn), {
+            "dictionaryCharacters": 2, "glyphs": 1, "componentMemberships": 1,
+        })
+
+        with self.subTest(index="missing"):
+            replace_readings(expected - {("しげ", "nanori", scalar)})
+            with self.assertRaisesRegex(ValueError, "missing=.*'しげ', 'nanori', U\\+6797"):
+                learner.verify_lookup_payloads(self.conn)
+
+        with self.subTest(index="wrong kind"):
+            wrong_kind = expected - {("シツ", "ja_on", supplemental_scalar)}
+            wrong_kind.add(("シツ", "ja_kun", supplemental_scalar))
+            replace_readings(wrong_kind)
+            with self.assertRaisesRegex(ValueError, "missing=.*'シツ', 'ja_on', U\\+20B9F"):
+                learner.verify_lookup_payloads(self.conn)
+
+        with self.subTest(index="extra"):
+            replace_readings(expected | {("ウ", "ja_on", scalar)})
+            with self.assertRaisesRegex(ValueError, "extra=.*'ウ', 'ja_on', U\\+6797"):
+                learner.verify_lookup_payloads(self.conn)
+
     def test_producer_selected_history_claim_ids_are_required(self):
         root = Path(__file__).resolve().parents[1]
-        expected = learner.required_history_claim_ids(root)
-        self.assertEqual(set(expected), {"采", "朋", "宿", "会", "年", "政", "社"})
+        historical_receipt = learner.required_history_claim_ids(root)
+        self.assertEqual(set(historical_receipt), {"采", "朋", "宿", "会", "年", "政", "社"})
+        expected = learner.required_current_history_claim_ids(root)
+        self.assertEqual(set(expected), {"采", "朋", "宿", "会", "年", "政", "社", "後", "生", "間", "男", "発"})
 
         self.conn.execute("DELETE FROM explainer_glyph")
         self.conn.execute("DELETE FROM explainer_block")
@@ -188,6 +254,16 @@ class LearnerVerificationTests(unittest.TestCase):
         raw = json.dumps(record).encode()
         self.conn.execute("UPDATE explainer_block SET decoded_size=?, payload=?", (len(raw), zlib.compress(raw, wbits=-15)))
         self.conn.execute("UPDATE explainer_glyph SET byte_length=?", (len(raw),))
+
+    def replace_dictionary_record(self, scalar, record):
+        raw = json.dumps(record, ensure_ascii=False).encode()
+        packed = zlib.compress(raw, wbits=-15)
+        existing = self.conn.execute("SELECT 1 FROM kanjidic_glyph WHERE scalar=?", (scalar,)).fetchone()
+        if existing:
+            self.conn.execute("UPDATE kanjidic_glyph SET decoded_size=?,payload=? WHERE scalar=?",
+                              (len(raw), packed, scalar))
+        else:
+            self.conn.execute("INSERT INTO kanjidic_glyph VALUES (?,?,?)", (scalar, len(raw), packed))
 
     def test_rejects_oversized_or_extended_deflate_streams(self):
         original, = self.conn.execute("SELECT payload FROM explainer_block").fetchone()

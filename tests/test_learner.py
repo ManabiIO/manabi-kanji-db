@@ -62,6 +62,32 @@ class StandaloneDictionaryTests(unittest.TestCase):
                 self.assertEqual(records[c]["usedAsComponent"], original[c]["usedAsComponent"])
                 self.assertEqual(records[c]["sourceURLs"], original[c]["sourceURLs"])
 
+    def test_superseded_male_origin_stays_withheld_if_its_replacement_is_withdrawn(self):
+        root = Path(__file__).resolve().parents[1]
+        donor_path = learner.source_path(Path("unused"), "kanji-explanations.zip")
+        with ZipFile(donor_path) as archive:
+            original = donor_records(archive)
+        record = copy.deepcopy(original["男"])
+        old_url = "https://en.wiktionary.org/w/index.php?title=%E7%94%B7&oldid=92739176#Glyph_origin"
+        self.assertTrue(any(lesson.get("sourceURL") == old_url for lesson in record["wholeCharacterLessons"]))
+
+        claim_id = "donor-2309499731cf457fe54014f0"
+        apply_editorial_holds(
+            {"男": record},
+            {"男": [("historical-origin", "character", "男", claim_id)]},
+            learner_explainer.DONOR_SHA256,
+            {claim_id},
+        )
+        self.assertFalse(any(lesson.get("sourceURL") == old_url for lesson in record.get("wholeCharacterLessons", [])))
+        self.assertNotIn(old_url, record["sourceURLs"])
+        self.assertIsNone(record.get("takeaway"))
+        self.assertFalse(any(item.get("sourceURL") == old_url for item in record.get("formationEvidence", [])))
+
+        with closing(sqlite3.connect(":memory:")) as research:
+            learner_explainer.apply_history_selections(record and {"男": record}, research, [])
+        self.assertIsNone(record.get("reviewedHistory"))
+        self.assertNotIn("wholeCharacterLessons", record)
+
     def test_family_preview_requires_ranked_receiver_with_matching_role_and_reading(self):
         def part(role, reading=None, examples=()):
             return {"shape": "方", "roles": [role], "strokes": [0],

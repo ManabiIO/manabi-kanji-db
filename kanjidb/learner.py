@@ -72,7 +72,32 @@ def required_history_selections(root: Path) -> dict[str, dict]:
 
 
 def required_history_claim_ids(root: Path) -> dict[str, str]:
-    return {character: selection["claim"] for character, selection in required_history_selections(root).items()}
+    selections = json.loads((root / "data/learner/history-selections.json").read_text())
+    if not isinstance(selections, list):
+        raise ValueError("learner history selections must be a list")
+    result = {}
+    for selection in selections:
+        if not isinstance(selection, dict):
+            raise ValueError("learner history selection must be an object")
+        character, claim_id = selection.get("character"), selection.get("claim")
+        if not isinstance(character, str) or len(character) != 1 or not isinstance(claim_id, str) or not claim_id:
+            raise ValueError("learner history selection requires a character and claim ID")
+        if character in result:
+            raise ValueError(f"duplicate learner history selection for {character}")
+        result[character] = claim_id
+    return result
+
+
+def required_current_history_selections(root: Path) -> dict[str, dict]:
+    result = {}
+    for selection in learner_explainer.load_history_selections(root):
+        character, claim_id = selection.get("character"), selection.get("claim")
+        if not isinstance(character, str) or len(character) != 1 or not isinstance(claim_id, str) or not claim_id:
+            raise ValueError("learner history selection requires a character and claim ID")
+        if character in result:
+            raise ValueError(f"duplicate learner history selection for {character}")
+        result[character] = selection
+    return result
 
 
 def required_history_projections(conn, selections):
@@ -95,6 +120,11 @@ def required_history_projections(conn, selections):
         validate_url(url, Path("learner SQLite"), f"reviewedHistory.{character}.sourceURL")
         projections[character] = {"claimID": claim_id, "text": text, "sourceTitle": title, "sourceURL": url}
     return projections
+
+
+def required_current_history_claim_ids(root: Path) -> dict[str, str]:
+    return {character: selection["claim"]
+            for character, selection in required_current_history_selections(root).items()}
 
 
 def fetch_inputs(cache: Path):
@@ -331,7 +361,7 @@ def verify_learner(path: Path, expected_sha256: str, *, require_current_history_
             history_projections = None
             if require_current_history_ids:
                 root = Path(__file__).resolve().parents[1]
-                history_projections = required_history_projections(conn, required_history_selections(root))
+                history_projections = required_history_projections(conn, required_current_history_selections(root))
             lookup = verify_lookup_payloads(
                 conn, require_strokes=True, require_generation=True,
                 required_history_projections=history_projections,
@@ -395,6 +425,7 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
             raise ValueError(f"learner manifest {field} does not match {table}: {expected!r} != {actual}")
         counts[field] = actual
 
+    expected_readings = set()
     for scalar, size, payload in lookup_payload_rows(conn, "kanjidic_glyph", "scalar", MAX_KANJIDIC_COMPRESSED_BYTES):
         character = chr(scalar)
         record = json.loads(decode_lookup_payload(
@@ -402,6 +433,16 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
         ))
         if record.get("literal") != character:
             raise ValueError(f"dictionary glyph does not match its index for {character}")
+        expected_readings.update(kanjidic_reading_rows(record, scalar))
+
+    actual_readings = set(conn.execute("SELECT reading,kind,scalar FROM kanjidic_reading"))
+    if actual_readings != expected_readings:
+        missing = sorted(expected_readings - actual_readings)
+        extra = sorted(actual_readings - expected_readings)
+        raise ValueError(
+            "learner reading index differs from dictionary payload: "
+            f"missing={format_reading_difference(missing)}; extra={format_reading_difference(extra)}"
+        )
 
     membership = set(conn.execute("SELECT scalar,group_id,form,canonical,role FROM component_membership"))
     membership_count = len(membership)
@@ -461,6 +502,49 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
         scalar, group, _, _, role = min(membership)
         raise ValueError(f"stale learner component membership for U+{scalar:04X} {group} {role}")
     return {**counts, "componentMemberships": membership_count}
+
+
+def kanjidic_reading_rows(record, scalar):
+    """Return the reverse-index rows derived from one lossless dictionary record."""
+    result = set()
+
+    def add(values, kind, location):
+        if not isinstance(values, list):
+            raise ValueError(f"invalid {location} readings for U+{scalar:04X}")
+        for value in values:
+            if not isinstance(value, str) or not value:
+                raise ValueError(f"invalid {location} reading for U+{scalar:04X}")
+            result.add((value, kind, scalar))
+
+    reading_meaning = record.get("readingMeaning")
+    if reading_meaning is not None:
+        if not isinstance(reading_meaning, dict):
+            raise ValueError(f"invalid reading meaning for U+{scalar:04X}")
+        groups = reading_meaning.get("groups", [])
+        if not isinstance(groups, list):
+            raise ValueError(f"invalid reading groups for U+{scalar:04X}")
+        for group in groups:
+            if not isinstance(group, dict) or not isinstance(group.get("readings", []), list):
+                raise ValueError(f"invalid reading group for U+{scalar:04X}")
+            for reading in group.get("readings", []):
+                if not isinstance(reading, dict):
+                    raise ValueError(f"invalid reading entry for U+{scalar:04X}")
+                kind = reading.get("type")
+                if kind in ("ja_on", "ja_kun"):
+                    add([reading.get("value")], kind, kind)
+        add(reading_meaning.get("nanori", []), "nanori", "nanori")
+
+    add(record.get("additionalOnyomi", []), "ja_on", "additionalOnyomi")
+    add(record.get("additionalKunyomi", []), "ja_kun", "additionalKunyomi")
+    return result
+
+
+def format_reading_difference(rows):
+    if not rows:
+        return "[]"
+    reading, kind, scalar = rows[0]
+    suffix = f" (and {len(rows) - 1} more)" if len(rows) > 1 else ""
+    return f"[{reading!r}, {kind!r}, U+{scalar:04X}]{suffix}"
 
 
 def verify_radical_features(metadata):

@@ -1,0 +1,20 @@
+version: 1
+reviewer: OpenAI Codex independent editorial review (/root/formation_second_read)
+reviewedAt: '2026-12-01'
+baseManifest: data/coverage/donor-claim-review.yaml
+baseFingerprint: a363d93d970cdd290f026674a97767c879e9c568590b096ba22088401e426e48
+claimHolds:
+- id: donor-2309499731cf457fe54014f0
+  literal: 男
+  kind: historical-origin
+  rationale: The Nov 27 receipt approved the donor wording from its cited passage. The later reviewed Japanese formation accounts identify 力 in 男 as a tilling tool, so suppress the donor origin while retaining its text, citation, and historical receipt.
+componentHolds:
+- sourceSHA256: d817d29345fa070ce0d17e0533f8bb0b472a87c7053c46898f99e2875a220d50
+  character: 男
+  occurrence: kvg:07537-g2
+  visibleForm: 力
+  role: Meaning
+  label: strength
+  reviewer: OpenAI Codex independent editorial review (/root/formation_second_read)
+  reviewedAt: '2026-12-01'
+  rationale: The exact donor occurrence label is superseded by the independently reviewed semantic claim that 力 is a tilling tool in 男. Neutralize the donor label before projecting compact selections so stale or withdrawn selections cannot restore it.
