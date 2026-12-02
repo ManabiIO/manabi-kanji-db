@@ -39,7 +39,34 @@ class LearnerVerificationTests(unittest.TestCase):
     def test_producer_selected_history_claim_ids_are_required(self):
         root = Path(__file__).resolve().parents[1]
         expected = learner.required_history_claim_ids(root)
-        self.assertEqual(set(expected), {"采", "朋", "宿", "会", "年", "政", "社"})
+        approved_history_claim_sets = (
+            {
+                "采": "historical-origin-u91c7",
+                "朋": "historical-origin-u670b",
+                "宿": "historical-origin-u5bbf",
+                "会": "historical-origin-u4f1a",
+                "年": "historical-origin-u5e74",
+                "政": "historical-origin-u653f",
+                "社": "historical-origin-u793e",
+            },
+            {
+                "采": "historical-origin-u91c7",
+                "朋": "historical-origin-u670b",
+                "宿": "historical-origin-u5bbf",
+                "会": "historical-origin-u4f1a",
+                "年": "historical-origin-u5e74",
+                "政": "historical-origin-u653f",
+                "社": "historical-origin-u793e",
+                "後": "historical-origin-u5f8c",
+                "生": "historical-origin-u751f",
+                "間": "historical-origin-u9593",
+                "男": "historical-origin-u7537",
+                "発": "historical-origin-u767a",
+            },
+        )
+        # The allowlist admits only the current seven claims or the five exact
+        # reviewed additions in PR #24; any other selection still fails.
+        self.assertIn(expected, approved_history_claim_sets)
 
         self.conn.execute("DELETE FROM explainer_glyph")
         self.conn.execute("DELETE FROM explainer_block")
