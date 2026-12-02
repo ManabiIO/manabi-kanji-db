@@ -160,6 +160,28 @@ class ProjectValidationTests(unittest.TestCase):
                               ("前", "historical-origin-u524d", "cuhk-formation-u524d"),
                               ("民", "historical-origin-u6c11", "cuhk-formation-u6c11"),
                           ])
+        dec2b = yaml.safe_load((ROOT / "data/learner/history-selections-addendum-2026-12-02b.yaml").read_text())
+        self.assertEqual(len(current), 20)
+        self.assertEqual([(item["character"], item["claim"], item["reference"])
+                          for item in dec2b["selections"]], [
+                              ("五", "historical-origin-u4e94", "cuhk-formation-u4e94"),
+                              ("対", "historical-origin-u5bfe", "cuhk-formation-u5c0d"),
+                              ("党", "historical-origin-u515a", "cuhk-formation-u9ee8"),
+                              ("合", "historical-origin-u5408", "cuhk-formation-u5408"),
+                              ("市", "historical-origin-u5e02", "cuhk-formation-u5e02"),
+                          ])
+        approved_history = {
+            "五": "Some scholars read two crossed strokes in oracle-bone inscriptions as an early way to write five. In Japanese today, 五つ (いつつ) means “five things.”",
+            "対": "Modern Japanese 対 is a shorter form of 對. In early texts, 對 could mean “to reply,” a sense you still see in 応対 (“responding to someone”).",
+            "党": "The older form 黨 has 黑 at the bottom. 黨 once named a local group of families, and the group sense is familiar from 政党 (“political party”).",
+            "合": "One oracle-bone inscription uses 合 for joining a group. That sense is familiar from 合流, which can describe two rivers joining.",
+            "市": "A bronze inscription uses 市 for “market,” and the same sense appears in the Man’yōshū. It survives in 朝市 (あさいち), “morning market.”",
+        }
+        for selection in dec2b["selections"]:
+            claim = yaml.safe_load((ROOT / "content/teaching" / f"{selection['claim']}.yaml").read_text())
+            self.assertEqual(claim["claimText"], approved_history[selection["character"]])
+            self.assertEqual(selection["revision"], claim["revision"])
+            self.assertEqual(selection["textRevision"], claim["localizedRevision"])
         amended_texts = {
             "男": "Early forms of 男 combine a field with a tool for tilling soil. In modern 男, the bottom component 力 comes from that tool shape.",
             "後": "One interpretation of an early form of 後 sees a foot tied with cord, suggesting falling behind.",
@@ -190,7 +212,11 @@ class ProjectValidationTests(unittest.TestCase):
             manifest = learner / "history-selections.json"
             manifest.write_text(json.dumps(base, ensure_ascii=False, indent=2) + "\n")
             fingerprint = hashlib.sha256(manifest.read_bytes()).hexdigest()
-            for date, character in (("2026-12-01", "二"), ("2026-12-02", "三")):
+            for filename, date, character in (
+                ("2026-12-01", "2026-12-01", "二"),
+                ("2026-12-02", "2026-12-02", "三"),
+                ("2026-12-02b", "2026-12-02", "四"),
+            ):
                 batch = {
                     "version": 1,
                     "reviewer": "Independent reviewer",
@@ -205,10 +231,19 @@ class ProjectValidationTests(unittest.TestCase):
                         "reference": f"kanjipedia-u{ord(character):04x}",
                     }],
                 }
-                (learner / f"history-selections-addendum-{date}.yaml").write_text(
+                (learner / f"history-selections-addendum-{filename}.yaml").write_text(
                     yaml.safe_dump(batch, allow_unicode=True, sort_keys=False)
                 )
-            self.assertEqual([item["character"] for item in load_history_selections(root)], ["一", "二", "三"])
+            self.assertEqual([item["character"] for item in load_history_selections(root)], ["一", "二", "三", "四"])
+
+            same_day_path = learner / "history-selections-addendum-2026-12-02b.yaml"
+            same_day = yaml.safe_load(same_day_path.read_text())
+            same_day["selections"][0]["character"] = "三"
+            same_day_path.write_text(yaml.safe_dump(same_day, allow_unicode=True, sort_keys=False))
+            with self.assertRaisesRegex(ValueError, "duplicate or malformed history character selection"):
+                load_history_selections(root)
+            same_day["selections"][0]["character"] = "四"
+            same_day_path.write_text(yaml.safe_dump(same_day, allow_unicode=True, sort_keys=False))
 
             addendum_path = learner / "history-selections-addendum-2026-12-01.yaml"
             original = addendum_path.read_text()
@@ -243,7 +278,7 @@ class ProjectValidationTests(unittest.TestCase):
                     "reviewer": "Independent reviewer", "reviewedAt": "2024-02-29",
                 }
                 addendum_path.write_text(yaml.safe_dump(leap_day, allow_unicode=True, sort_keys=False))
-                self.assertEqual([item["character"] for item in load_history_selections(root)], ["一", "二", "三"])
+                self.assertEqual([item["character"] for item in load_history_selections(root)], ["一", "二", "三", "四"])
             with self.subTest(invalid="unknown selection field"):
                 malformed = copy.deepcopy(valid)
                 malformed["selections"][0]["unexpected"] = True
