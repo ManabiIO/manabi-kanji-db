@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import copy
+import hashlib
 import sqlite3
 import json
 import shutil
@@ -138,8 +139,17 @@ class ProjectValidationTests(unittest.TestCase):
                          "e8b4859de85dea0c8e0ea9a3ea1ca8c75388c963cd4a2c0c2e11411d2b737dc1")
         self.assertEqual([(item["character"], item["claim"]) for item in current[:len(base)]],
                          [(item["character"], item["claim"]) for item in base])
-        self.assertEqual({item["character"] for item in current[len(base):]},
+        dec1 = current[len(base):len(base) + len(addendum["selections"])]
+        self.assertEqual(dec1, addendum["selections"])
+        self.assertEqual({item["character"] for item in dec1},
                          {"後", "生", "間", "男", "発"})
+        for later_path in sorted(ROOT.glob("data/learner/history-selections-addendum-*.yaml")):
+            later = yaml.safe_load(later_path.read_text())
+            self.assertEqual(later["baseManifest"], "data/learner/history-selections.json")
+            self.assertEqual(later["baseFingerprint"], hashlib.sha256(selections_path.read_bytes()).hexdigest())
+            self.assertTrue(later["reviewer"])
+            self.assertRegex(later["reviewedAt"], r"^\d{4}-\d{2}-\d{2}$")
+            self.assertTrue(later["selections"])
         self.assertEqual(addendum["reviewedAt"], "2026-12-01")
         self.assertTrue(addendum["reviewer"])
         amended_texts = {
@@ -159,6 +169,35 @@ class ProjectValidationTests(unittest.TestCase):
                 self.assertEqual(selection["textRevision"], claim["localizedRevision"])
                 self.assertEqual(selection["revisionReview"]["reviewedAt"], "2026-12-02")
                 self.assertEqual(selection["revisionReview"]["reviewer"], claim["review"]["reviewer"])
+
+    def test_history_selection_loader_accepts_independently_pinned_batches(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            learner = root / "data/learner"
+            learner.mkdir(parents=True)
+            base = [{"character": "一", "claim": "historical-origin-u4e00"}]
+            manifest = learner / "history-selections.json"
+            manifest.write_text(json.dumps(base, ensure_ascii=False, indent=2) + "\n")
+            fingerprint = hashlib.sha256(manifest.read_bytes()).hexdigest()
+            for date, character in (("2026-12-01", "二"), ("2026-12-02", "三")):
+                batch = {
+                    "version": 1,
+                    "reviewer": "Independent reviewer",
+                    "reviewedAt": date,
+                    "baseManifest": "data/learner/history-selections.json",
+                    "baseFingerprint": fingerprint,
+                    "selections": [{
+                        "character": character,
+                        "claim": f"historical-origin-u{ord(character):04x}",
+                        "revision": "1" * 64,
+                        "textRevision": "2" * 64,
+                        "reference": f"kanjipedia-u{ord(character):04x}",
+                    }],
+                }
+                (learner / f"history-selections-addendum-{date}.yaml").write_text(
+                    yaml.safe_dump(batch, allow_unicode=True, sort_keys=False)
+                )
+            self.assertEqual([item["character"] for item in load_history_selections(root)], ["一", "二", "三"])
 
     def test_upstream_source_snapshots_are_excluded_from_build_inputs(self) -> None:
         paths = input_files(ROOT)
