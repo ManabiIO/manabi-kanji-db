@@ -463,20 +463,27 @@ def ranked_members(preferred, members):
 
 
 def connect_component_roles(records):
-    """Rebuild both embedded indexes using final card roles and SQL component identity."""
+    """Rebuild embedded indexes with canonical identity and visible-form compatibility."""
     learner_roles = ("Meaning", "Sound", "Picture")
     members = defaultdict(set)
+    visible_members = defaultdict(set)
     for literal, record in records.items():
         for part in record["components"]:
             for role in part["roles"]:
                 if role in learner_roles:
-                    members[component_identity(part), role].add(literal)
+                    identity = component_identity(part)
+                    members[identity, role].add(literal)
+                    if identity != part["shape"]:
+                        visible_members[part["shape"], role].add(literal)
 
     for literal, record in records.items():
         previous = {entry["role"]: entry["characters"] for entry in record.get("usedAsComponent", [])}
         usages = []
         for role in learner_roles:
-            characters = members[literal, role] - {literal}
+            # `usedAsComponent` predates canonical identities and is consumed by
+            # visible-shape lookup. Retain that reverse relationship alongside
+            # the new canonical family instead of making old cards disappear.
+            characters = (members[literal, role] | visible_members[literal, role]) - {literal}
             if characters:
                 usages.append({"role": role, "characters": ranked_members(previous.get(role, []), characters)})
         if usages or "usedAsComponent" in record:

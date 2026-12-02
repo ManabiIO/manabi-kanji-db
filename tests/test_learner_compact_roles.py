@@ -45,6 +45,7 @@ class LearnerCompactRoleTests(unittest.TestCase):
             {"word": "労働", "reading": "ろうどう", "kanjiReading": "どう"},
         ])
         self.assertEqual(self.records["人"]["usedAsComponent"], [{"role": "Meaning", "characters": ["働"]}])
+        self.assertEqual(self.records["亻"]["usedAsComponent"], [{"role": "Meaning", "characters": ["働"]}])
         self.assertEqual(self.records["動"]["usedAsComponent"], [{"role": "Sound", "characters": ["働"]}])
 
     def test_semantic_roles_index_the_reviewed_component_separately_from_its_visible_form(self):
