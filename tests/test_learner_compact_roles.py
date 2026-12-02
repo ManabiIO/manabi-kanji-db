@@ -1,4 +1,5 @@
 import json
+import hashlib
 import sqlite3
 import tempfile
 import unittest
@@ -101,13 +102,13 @@ class LearnerCompactRoleTests(unittest.TestCase):
 
     def test_normal_explainer_export_keeps_male_neutral_when_selection_is_stale_or_deleted(self):
         donor_path = learner.source_path(ROOT, "kanji-explanations.zip")
-        cache = Path.home() / ".cache/manabi-kanji"
-        kanjivg_path = learner.source_path(cache, "kanjivg.tar.gz").resolve(strict=True)
-        if kanjivg_path.is_symlink():
-            self.fail("pinned KanjiVG cache must be a regular file")
+        fixture_svg = b"<svg xmlns='http://www.w3.org/2000/svg'/>"
+        fixture_hash = hashlib.sha256(fixture_svg).hexdigest()
         with ZipFile(donor_path) as archive:
             original = donor_records(archive)
         subset = {character: deepcopy(original[character]) for character in ("男", "力", "動")}
+        for record in subset.values():
+            record["sourceSHA256"] = fixture_hash
         male_claim = "historical-origin-u7537"
         role_claim = "semantic-function-u7537-u529b"
         donor_claim = "donor-2309499731cf457fe54014f0"
@@ -123,6 +124,12 @@ class LearnerCompactRoleTests(unittest.TestCase):
                     target = project / relative
                     target.parent.mkdir(parents=True, exist_ok=True)
                     target.write_text((ROOT / relative).read_text())
+
+                addendum_path = project / "data/coverage/donor-claim-review-addendum-2026-12-01.yaml"
+                addendum_path.write_text(addendum_path.read_text().replace(
+                    "d817d29345fa070ce0d17e0533f8bb0b472a87c7053c46898f99e2875a220d50",
+                    fixture_hash,
+                ))
 
                 selections_path = project / "data/learner/compact-component-selections.json"
                 selections = json.loads(selections_path.read_text())
@@ -145,9 +152,11 @@ class LearnerCompactRoleTests(unittest.TestCase):
                                      (male_claim, role_claim))
                     research.execute("UPDATE claim SET status='candidate' WHERE id=?", (donor_claim,))
                     output.executescript(learner_explainer.SCHEMA)
-                    with patch.object(learner_explainer, "donor_records", return_value=deepcopy(subset)):
+                    with (patch.object(learner_explainer, "donor_records", return_value=deepcopy(subset)),
+                          patch.object(learner_explainer, "verified_drawings",
+                                       return_value=iter((character, fixture_svg) for character in subset))):
                         learner_explainer.import_explainer(
-                            output, research, project, donor_path, kanjivg_path,
+                            output, research, project, donor_path, Path("fixture-kanjivg.tar.gz"),
                             set(subset), ranked_characters={"男"},
                         )
 
