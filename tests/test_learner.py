@@ -145,7 +145,11 @@ class StandaloneDictionaryTests(unittest.TestCase):
         self.assertTrue(selections)
         for selection in selections:
             with self.subTest(claim=selection["claim"]):
-                self.assertEqual(set(selection), {"claim", "revision", "textRevision"})
+                expected_keys = {"claim", "revision", "textRevision"}
+                if selection["claim"].startswith("semantic-function-") or selection["claim"] == "component-u50cd-person":
+                    expected_keys.add("canonicalComponent")
+                    self.assertEqual(len(selection["canonicalComponent"]), 1)
+                self.assertEqual(set(selection), expected_keys)
                 self.assertRegex(selection["revision"], r"^[0-9a-f]{64}$")
                 self.assertRegex(selection["textRevision"], r"^[0-9a-f]{64}$")
 

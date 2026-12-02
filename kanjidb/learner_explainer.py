@@ -371,12 +371,20 @@ def apply_compact_selections(records, research, selections, *, project_root=None
         component_holds = addendum["componentHolds"]
     apply_component_holds(records, component_holds)
     for selection in selections:
-        if (not isinstance(selection, dict) or set(selection) != {"claim", "revision", "textRevision"}
-                or any(not isinstance(value, str) for value in selection.values())):
+        required = {"claim", "revision", "textRevision"}
+        if (not isinstance(selection, dict)
+                or not required <= set(selection)
+                or not set(selection) <= required | {"canonicalComponent"}
+                or any(not isinstance(selection[field], str) for field in required)
+                or ("canonicalComponent" in selection
+                    and (not isinstance(selection["canonicalComponent"], str)
+                         or len(selection["canonicalComponent"]) != 1
+                         or 0xD800 <= ord(selection["canonicalComponent"]) <= 0xDFFF))):
             raise ValueError(f"{path}: select only a claim and its semantic and localized revisions")
         claim = selection["claim"]
         row = research.execute("""
-            SELECT r.character_literal, o.group_id, r.visible_form, r.role_kind, r.text
+            SELECT r.character_literal, o.group_id, r.visible_form, r.role_kind, r.text,
+                   o.source_attributes_json
             FROM approved_component_role r
             JOIN current_approved_claim c ON c.id=r.claim_id AND c.locale=r.locale
             JOIN occurrence o ON o.structure_id=r.structure_id AND o.occurrence_id=r.occurrence_id
@@ -384,7 +392,7 @@ def apply_compact_selections(records, research, selections, *, project_root=None
         """, (claim, selection["revision"], selection["textRevision"])).fetchone()
         if row is None:
             continue  # A withdrawn or revised claim needs a new compact selection.
-        literal, group_id, form, kind, text = row
+        literal, group_id, form, kind, text, source_attributes_json = row
         if literal not in records:
             continue  # Callers may project clues onto a deliberately partial record set.
         record = records.get(literal, {})
@@ -393,6 +401,22 @@ def apply_compact_selections(records, research, selections, *, project_root=None
             raise ValueError(f"compact selection does not match drawing: {claim}")
         if part["roles"] != ["Part"]:
             raise ValueError(f"compact selection would overwrite an existing role: {claim}")
+        canonical_component = selection.get("canonicalComponent")
+        if kind == "semantic-function":
+            if canonical_component is None or canonical_component not in text:
+                raise ValueError(f"{claim}: selected canonical component must appear in reviewed wording")
+            source_attributes = json.loads(source_attributes_json)
+            drawing_component = source_attributes.get("original") or source_attributes.get("element")
+            if canonical_component != drawing_component:
+                raise ValueError(
+                    f"{claim}: selected canonical component conflicts with exact drawing attributes "
+                    f"({drawing_component!r})"
+                )
+            if part.get("canonical") not in (None, canonical_component):
+                raise ValueError(f"{claim}: selected canonical component conflicts with the pinned drawing")
+            part["canonical"] = canonical_component
+        elif canonical_component is not None:
+            raise ValueError(f"{claim}: canonical component selections apply only to semantic functions")
 
         evidence, references = reviewed_compact_evidence(research, claim)
         drawing = compact_selector(evidence, references, claim, "exact-component-occurrence",
