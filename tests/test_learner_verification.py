@@ -106,6 +106,9 @@ class LearnerVerificationTests(unittest.TestCase):
         self.assertEqual(set(historical_receipt), {"采", "朋", "宿", "会", "年", "政", "社"})
         expected = learner.required_current_history_claim_ids(root)
         self.assertEqual(set(expected), {"采", "朋", "宿", "会", "年", "政", "社", "後", "生", "間", "男", "発"})
+        selections = learner.required_current_history_selections(root)
+        self.assertEqual(set(selections), set(expected))
+        self.assertEqual({character: selection["claim"] for character, selection in selections.items()}, expected)
 
         self.conn.execute("DELETE FROM explainer_glyph")
         self.conn.execute("DELETE FROM explainer_block")
@@ -138,6 +141,7 @@ class LearnerVerificationTests(unittest.TestCase):
             )
 
         write_records(records)
+
         expected_counts = {
             "dictionaryCharacters": len(expected), "glyphs": len(expected), "componentMemberships": 0,
         }
@@ -179,6 +183,45 @@ class LearnerVerificationTests(unittest.TestCase):
                         )
             records[character]["reviewedHistory"]["claimID"] = claim_id
         write_records(records)
+
+    def test_selected_history_must_display_the_exact_approved_text_and_citation(self):
+        self.conn.executescript("""
+            CREATE TABLE approved_claim(id, subject_literal, revision, text_revision, subject_type,
+                                        kind, locale, target_language, status, review_state, review_claim_revision, text);
+            CREATE TABLE claim_evidence(claim_id, claim_field, reference_id, selector);
+            CREATE TABLE reference(id, source_id, url);
+            CREATE TABLE source(id, project);
+            INSERT INTO approved_claim VALUES ('lesson', '林', 'rev', 'text-rev', 'character',
+                    'historical-origin', 'en', 'ja', 'approved', 'approved', 'rev', 'Reviewed history');
+            INSERT INTO claim_evidence VALUES ('lesson', 'claimText', 'ref', 'formation');
+            INSERT INTO reference VALUES ('ref', 'source', 'https://example.org/history');
+            INSERT INTO source VALUES ('source', 'Dictionary');
+        """)
+        selections = {"林": {"claim": "lesson", "reference": "ref", "revision": "rev", "textRevision": "text-rev"}}
+        projections = learner.required_history_projections(self.conn, selections)
+        exact_history = {"claimID": "lesson", "text": "Reviewed history", "sourceTitle": "Dictionary",
+                         "sourceURL": "https://example.org/history"}
+        self.assertEqual(projections, {"林": exact_history})
+        self.replace_explainer_record(self.record | {"reviewedHistory": exact_history})
+        self.assertEqual(learner.verify_lookup_payloads(self.conn, required_history_projections=projections), {
+            "dictionaryCharacters": 1, "glyphs": 1, "componentMemberships": 1,
+        })
+        for field, value in (("text", "Stale text"), ("sourceTitle", "Different dictionary"),
+                             ("sourceURL", "https://example.org/other")):
+            with self.subTest(field=field):
+                self.replace_explainer_record(self.record | {"reviewedHistory": exact_history | {field: value}})
+                with self.assertRaisesRegex(ValueError, f"reviewed history {field} does not match approved evidence"):
+                    learner.verify_lookup_payloads(self.conn, required_history_projections=projections)
+
+        for mutation in ("UPDATE approved_claim SET text_revision='old'", "DELETE FROM claim_evidence",
+                         "DELETE FROM reference", "DELETE FROM source"):
+            with self.subTest(mutation=mutation):
+                self.conn.execute("SAVEPOINT broken_history")
+                self.conn.execute(mutation)
+                with self.assertRaisesRegex(ValueError, "lacks its approved claim and citation"):
+                    learner.required_history_projections(self.conn, selections)
+                self.conn.execute("ROLLBACK TO broken_history")
+                self.conn.execute("RELEASE broken_history")
 
     def test_standalone_requires_strokes_while_helper_keeps_legacy_fixture_shape(self):
         record = {"character": "林", "components": [{"id": "left", "shape": "木", "roles": ["Meaning"]}]}
