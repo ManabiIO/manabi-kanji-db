@@ -16,6 +16,11 @@ CREATE TABLE kanjidic_glyph(scalar INTEGER PRIMARY KEY,decoded_size INTEGER NOT 
                             payload BLOB NOT NULL);
 CREATE TABLE kanjidic_reading(reading TEXT NOT NULL,kind TEXT NOT NULL,
     scalar INTEGER NOT NULL REFERENCES kanjidic_glyph(scalar),PRIMARY KEY(reading,kind,scalar)) WITHOUT ROWID;
+CREATE TABLE kanjidic_classical_radical(
+    scalar INTEGER PRIMARY KEY REFERENCES kanjidic_glyph(scalar),
+    radical_number INTEGER NOT NULL CHECK(radical_number BETWEEN 1 AND 214)
+) STRICT;
+CREATE INDEX kanjidic_by_classical_radical ON kanjidic_classical_radical(radical_number, scalar);
 """
 
 
@@ -66,6 +71,13 @@ def character_record(entry):
     }
 
 
+def classical_radical(record):
+    values = [r["value"] for r in record.get("radicals", []) if r["type"] == "classical"]
+    if len(values) != 1 or type(values[0]) is not int or not 1 <= values[0] <= 214:
+        raise ValueError(f"{record['literal']}: expected one KANJIDIC2 classical radical number")
+    return values[0]
+
+
 def import_baseline(conn, archive: Path, display: dict, *, ranked_characters=None):
     with archive.open("rb") as source:
         if hashlib.file_digest(source, "sha256").hexdigest() != SHA256:
@@ -90,6 +102,8 @@ def import_baseline(conn, archive: Path, display: dict, *, ranked_characters=Non
         raw = compact_json(record).encode("utf-8")
         packed = zlib.compress(raw, level=9, wbits=-15)
         conn.execute("INSERT INTO kanjidic_glyph VALUES (?,?,?)", (scalar, len(raw), packed))
+        family = classical_radical(record)
+        conn.execute("INSERT INTO kanjidic_classical_radical VALUES (?,?)", (scalar, family))
         readings = {}
         rm = record["readingMeaning"] or {}
         for group in rm.get("groups", []):

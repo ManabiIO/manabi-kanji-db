@@ -48,6 +48,57 @@ class LearnerCompactRoleTests(unittest.TestCase):
         self.assertEqual(self.records["亻"]["usedAsComponent"], [{"role": "Meaning", "characters": ["働"]}])
         self.assertEqual(self.records["動"]["usedAsComponent"], [{"role": "Sound", "characters": ["働"]}])
 
+    def test_positional_person_alias_does_not_merge_other_visible_shapes(self):
+        def part(shape, canonical, role="Meaning"):
+            return {"shape": shape, "canonical": canonical, "roles": [role], "visibleRelated": []}
+
+        records = {character: {"components": []} for character in "人亻月肉王玉金水"}
+        records.update({
+            "働": {"components": [part("亻", "人")]},
+            "休": {"components": [part("亻", "人")]},
+            "囚": {"components": [part("人", "人")]},
+            "伴": {"components": [part("亻", "人", "Sound")]},
+            "仮": {"components": [part("亻", "匕")]},
+            "明": {"components": [part("月", "月")]},
+            "腸": {"components": [part("月", "肉")]},
+            "胴": {"components": [part("月", "肉")]},
+            "肝": {"components": [part("月", "肉")]},
+            "閏": {"components": [part("王", "王")]},
+            "珍": {"components": [part("王", "玉")]},
+            "鈴": {"components": [part("金", "金")]},
+            "淦": {"components": [part("金", "水")]},
+        })
+        records["月"]["usedAsComponent"] = [{"role": "Meaning", "characters": ["腸", "胴", "肝", "明"]}]
+        connect_component_roles(records)
+
+        def uses(character):
+            return records[character]["usedAsComponent"]
+
+        self.assertEqual(uses("人"), [{"role": "Meaning", "characters": ["休", "働", "囚"]},
+                                     {"role": "Sound", "characters": ["伴"]}])
+        self.assertEqual(uses("亻"), [{"role": "Meaning", "characters": ["休", "働"]}])
+        self.assertEqual(uses("月"), [{"role": "Meaning", "characters": ["明"]}])
+        self.assertEqual(set(uses("肉")[0]["characters"]), {"腸", "胴", "肝"})
+        self.assertEqual(uses("王"), [{"role": "Meaning", "characters": ["閏"]}])
+        self.assertEqual(uses("玉"), [{"role": "Meaning", "characters": ["珍"]}])
+        self.assertEqual(uses("金"), [{"role": "Meaning", "characters": ["鈴"]}])
+        self.assertEqual(uses("水"), [{"role": "Meaning", "characters": ["淦"]}])
+        self.assertEqual(records["働"]["components"][0]["relatedByRole"], {"Meaning": ["休", "囚"]})
+        self.assertEqual(set(records["腸"]["components"][0]["relatedByRole"]["Meaning"]), {"肝", "胴"})
+        self.assertEqual(records["珍"]["components"][0]["relatedByRole"], {"Meaning": []})
+
+        for form, visible in [("月", {"明", "腸", "胴", "肝"}), ("王", {"閏", "珍"}),
+                              ("金", {"鈴", "淦"})]:
+            with self.subTest(form=form):
+                drawings = deepcopy(records)
+                learner_explainer.connect_new_shapes(drawings, set(drawings))
+                matches = {character for character, record in drawings.items()
+                           if any(p["shape"] == form for p in record["components"])}
+                self.assertEqual(matches, visible)
+                for character in visible:
+                    neighbors = drawings[character]["components"][0]["visibleRelated"]
+                    self.assertEqual(set(neighbors), visible - {character})
+
     def test_semantic_roles_index_the_reviewed_component_separately_from_its_visible_form(self):
         apply_compact_selections(self.records, self.research, self.selections)
         connect_component_roles(self.records)

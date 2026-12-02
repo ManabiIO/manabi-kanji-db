@@ -166,20 +166,66 @@ def learner_card_evidence(record):
     }
 
 
-def learner_inventory(database):
-    """Report packaged evidence for Jōyō entries, independently of UI presentation."""
+def learner_inventory(database, *, all_entries=False):
+    """Count exact dictionary scalars, keeping explainer-only glyphs outside the denominator."""
+    joyo_grades = {1, 2, 3, 4, 5, 6, 8}
+    if all_entries:
+        example_characters = {row[0] for row in database.execute(
+            "SELECT DISTINCT character_literal FROM approved_reading_example"
+        )}
+        objects = {row[0] for row in database.execute("""
+            SELECT name FROM sqlite_schema WHERE name IN (
+                'official_joyo_main_table_reading', 'historical_form_reference'
+            )
+        """)}
+        official_example_scalars = set()
+        if "official_joyo_main_table_reading" in objects:
+            official_example_scalars = {row[0] for row in database.execute("""
+                SELECT DISTINCT d.scalar
+                FROM official_joyo_main_table_reading r
+                JOIN kanjidic_glyph d ON d.scalar = unicode(r.character_literal)
+                WHERE r.example_text IS NOT NULL
+            """)}
+        codh_reference_scalars = set()
+        if "historical_form_reference" in objects:
+            codh_reference_scalars = {row[0] for row in database.execute("""
+                SELECT DISTINCT d.scalar
+                FROM historical_form_reference r
+                JOIN kanjidic_glyph d USING (scalar)
+                WHERE r.work_id = 'TE00039'
+            """)}
+    cohort_totals = {}
+    drawings_outside_dictionary = 0
     entries = {}
     for scalar, payload in database.execute("SELECT scalar,payload FROM kanjidic_glyph"):
         glyph = json.loads(zlib.decompress(payload, -15))
         misc = glyph["misc"]
-        if misc.get("grade") in {1, 2, 3, 4, 5, 6, 8}:
-            entries[scalar] = {"character": glyph["literal"], "grade": misc["grade"],
+        if all_entries or misc.get("grade") in joyo_grades:
+            entries[scalar] = {"character": glyph["literal"], "grade": misc.get("grade"),
                                "frequencyRank": misc.get("frequency"), "explainer": None}
+            if all_entries:
+                rm = glyph.get("readingMeaning") or {}
+                groups = rm.get("groups", [])
+                features = {
+                    "baselineJapaneseReading": bool(rm.get("nanori") or any(
+                        r["type"] in {"ja_on", "ja_kun"} and r["value"]
+                        for group in groups for r in group["readings"])),
+                    "baselineEnglishGloss": any(m["lang"] == "en" and m["value"]
+                                                for group in groups for m in group["meanings"]),
+                    "classicalRadical": any(r["type"] == "classical" for r in glyph.get("radicals", [])),
+                    "approvedReadingExample": glyph["literal"] in example_characters,
+                    "officialJoyoMainTableExample": scalar in official_example_scalars,
+                    "codhSealScriptReference": scalar in codh_reference_scalars,
+                }
+                entries[scalar]["dictionaryFeatures"] = features
     locations = database.execute("""
         SELECT block_id,scalar,byte_offset,byte_length FROM explainer_glyph ORDER BY block_id,byte_offset
     """)
     for block_id, group in itertools.groupby(locations, key=lambda row: row[0]):
-        selected = [row for row in group if row[1] in entries]
+        rows = list(group)
+        selected = [row for row in rows if row[1] in entries]
+        if all_entries:
+            drawings_outside_dictionary += len(rows) - len(selected)
         if selected:
             compressed, = database.execute("SELECT payload FROM explainer_block WHERE id=?", (block_id,)).fetchone()
             block = zlib.decompress(compressed, -15)
@@ -187,7 +233,19 @@ def learner_inventory(database):
                 record = json.loads(block[offset:offset + length])
                 if record["character"] != entries[scalar]["character"]:
                     raise ValueError(f"learner glyph mismatch at U+{scalar:04X}")
-                entries[scalar]["explainer"] = learner_card_evidence(record)
+                evidence = learner_card_evidence(record)
+                entries[scalar]["explainer"] = evidence
+                if all_entries:
+                    parts = record.get("components", [])
+                    example = record.get("example") or {}
+                    evidence.update({
+                        "drawing": bool(record.get("strokes")),
+                        "drawnComponents": bool(parts),
+                        "componentLabel": any(part.get("label") for part in parts),
+                        "reviewedRadicalVisualName": any(part.get("visualNameClaim") for part in parts),
+                        "cardVocabularyExample": bool(example.get("word") and example.get("reading")),
+                        "historicalFormOnCard": bool(record.get("historicalForms")),
+                    })
     ordered = sorted(entries.values(), key=lambda e: (e["frequencyRank"] is None,
                                                        e["frequencyRank"] or 0, ord(e["character"])))
     features = ("meaningParts", "usefulSoundParts", "wholeCharacterLesson", "fictionalMemoryAid",
@@ -201,6 +259,23 @@ def learner_inventory(database):
             without_features += 1
         for field in present:
             counts[field] += 1
+    if all_entries:
+        for entry in ordered:
+            grade = entry["grade"]
+            cohort = f"grade-{grade}" if grade is not None else "ungraded"
+            for key in ("all", "joyo" if grade in joyo_grades else "outside-joyo", cohort):
+                summary = cohort_totals.setdefault(key, collections.Counter())
+                summary["characters"] += 1
+                evidence = entry["explainer"] or {}
+                for field, value in entry["dictionaryFeatures"].items():
+                    summary[field] += int(bool(value))
+                for field in (*features, "drawing", "drawnComponents", "componentLabel",
+                              "reviewedRadicalVisualName", "cardVocabularyExample", "historicalFormOnCard"):
+                    summary[field] += int(bool(evidence.get(field)))
+                summary["withoutLegacyCardFeatures"] += int(not any(evidence.get(f) for f in features))
+        return {"scope": "All exact scalars in the packaged KANJIDIC2 baseline",
+                "cohorts": cohort_totals, "explainerGlyphsOutsideDictionary": drawings_outside_dictionary,
+                "characters": ordered}
     return {"scope": "Packaged Jōyō evidence, ordered by KANJIDIC2 frequency rank when present",
             "characterCount": len(ordered), "charactersWithFeature": counts,
             "charactersWithoutReportedFeatures": without_features, "characters": ordered}
@@ -219,13 +294,22 @@ if __name__ == "__main__":
                         help="audit a packaged learner SQLite and print JSON to stdout")
     parser.add_argument("--review-decisions", type=Path, default=Path("data/coverage/component-label-review.json"))
     parser.add_argument("--output", type=Path, default=Path("data/coverage/component-inventory.json"))
+    parser.add_argument("--all-dictionary", action="store_true",
+                        help="with --learner, include all KANJIDIC2 grades and ungraded characters")
+    parser.add_argument("--summary-only", action="store_true",
+                        help="with --learner, omit individual character records")
     args = parser.parse_args()
+    if (args.all_dictionary or args.summary_only) and not args.learner:
+        parser.error("--all-dictionary and --summary-only require --learner")
     if args.learner:
         if args.kanjidic2_gz is not None:
             parser.error("--learner uses the baseline inside the packaged SQLite")
         path = args.database.resolve(strict=True)
         with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as connection:
-            print(json.dumps(learner_inventory(connection), ensure_ascii=False, indent=2))
+            report = learner_inventory(connection, all_entries=args.all_dictionary)
+            if args.summary_only:
+                report.pop("characters")
+            print(json.dumps(report, ensure_ascii=False, indent=2))
         raise SystemExit(0)
     if args.kanjidic2_gz is None:
         parser.error("the research-database audit requires kanjidic2_gz")

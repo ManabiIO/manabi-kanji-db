@@ -83,3 +83,32 @@ class LearnerCoverageTests(unittest.TestCase):
         self.assertEqual(report["charactersWithFeature"]["historyLessons"], 1)
         self.assertEqual(report["charactersWithFeature"]["reviewedHistory"], 1)
         self.assertEqual(report["charactersWithFeature"]["wholeCharacterLesson"], 0)
+
+    def test_all_dictionary_counts_official_examples_and_codh_by_distinct_scalar(self):
+        with closing(sqlite3.connect(":memory:")) as db:
+            db.executescript("""
+                CREATE TABLE kanjidic_glyph(scalar INTEGER PRIMARY KEY, payload);
+                CREATE TABLE explainer_glyph(block_id, scalar, byte_offset, byte_length);
+                CREATE TABLE approved_reading_example(character_literal);
+                CREATE TABLE official_joyo_main_table_reading(character_literal, example_text);
+                CREATE TABLE historical_reference_occurrence(scalar, work_id);
+                CREATE VIEW historical_form_reference AS SELECT * FROM historical_reference_occurrence;
+                INSERT INTO official_joyo_main_table_reading VALUES ('行','行脚'),('行','行為'),('朕',NULL),('川','小川');
+                INSERT INTO historical_reference_occurrence VALUES
+                    (unicode('行'),'TE00039'),(unicode('朋'),'TE00039'),(unicode('朋'),'TE00039'),
+                    (unicode('川'),'TE00039'),(unicode('朕'),'another-book');
+            """)
+            for literal, grade in (("行", 2), ("朕", 8), ("朋", 9)):
+                glyph = {"literal": literal, "misc": {"grade": grade}}
+                payload = zlib.compress(json.dumps(glyph).encode(), wbits=-15)
+                db.execute("INSERT INTO kanjidic_glyph VALUES (?, ?)", (ord(literal), payload))
+            report = learner_inventory(db, all_entries=True)
+            self.assertEqual(report["cohorts"]["all"]["officialJoyoMainTableExample"], 1)
+            self.assertEqual(report["cohorts"]["all"]["codhSealScriptReference"], 2)
+            self.assertEqual(report["cohorts"]["joyo"]["codhSealScriptReference"], 1)
+            self.assertEqual(report["cohorts"]["outside-joyo"]["codhSealScriptReference"], 1)
+            self.assertTrue(all(entry["explainer"] is None for entry in report["characters"]))
+            db.executescript("DROP TABLE official_joyo_main_table_reading; DROP VIEW historical_form_reference;")
+            legacy = learner_inventory(db, all_entries=True)
+            self.assertEqual(legacy["cohorts"]["all"]["officialJoyoMainTableExample"], 0)
+            self.assertEqual(legacy["cohorts"]["all"]["codhSealScriptReference"], 0)

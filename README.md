@@ -71,7 +71,9 @@ the database checkout with the path Reader will open and the checksum from
 that revision's `learner-checksum.txt`.
 
 ```sh
-python -m kanjidb verify-learner /path/to/installed/manabi-kanji.sqlite --sha256 "$expected_sha256" --require-current-history-ids
+python -m kanjidb verify-learner /path/to/installed/manabi-kanji.sqlite --sha256 "$expected_sha256" \
+  --require-current-history-ids --require-visual-names \
+  --require-official-joyo-examples --require-historical-references
 ```
 
 The verifier opens that file read-only, checks SQLite integrity, and confirms
@@ -80,7 +82,9 @@ the 川 historical drawing is present, and metadata citations resolve within the
 database. It also decodes every dictionary and explainer record, checks their
 indexes against the manifest and compressed payloads, and compares the component
 membership index with the actual cards. Qualify the standalone SQLite without
-adjacent SQLite journal, WAL, or shared-memory files.
+adjacent SQLite journal, WAL, or shared-memory files. The current-projection
+flags require these new layers. When qualifying an older snapshot, use the
+checksum from its own release and omit the current-projection flags.
 
 The radical display head is the first form in both metadata views.
 When the Japanese display glyph differs from the Unicode radical identity,
@@ -107,6 +111,61 @@ the parenthesized character as a historical print form. Each pair retains
 its original Wiktionary intake citation. Other pairs remain unverified.
 The transcription in `data/joyo-printed-form-pairs.tsv` preserves exact
 Unicode scalars, including compatibility characters.
+
+Meaning, sound and picture families use canonical component identities. The
+Meaning reverse lookup for the positional person radical 亻 also lists cards
+whose person component is drawn as 亻 and identified as 人. Use
+`component_membership.form` or the drawing’s `visibleRelated` field to find
+glyphs that share a visible shape.
+
+The `--all-dictionary --summary-only` options on the learner audit count all exact
+KANJIDIC2 scalars. The report includes the jōyō and outside-jōyō totals and
+individual grade cohorts. It counts each character once per feature. Features
+can overlap. Drawings outside the dictionary are counted separately. A card
+vocabulary example, a reading example with an approved aligned citation,
+and a third-column official Jōyō example have separate counts. CODH seal-script
+references are counted once per exact character scalar, including entries with
+no drawing or explainer card. Historical art in radical metadata is outside
+the per-character historical-form count.
+
+To find all dictionary members of a classical radical family, including entries
+without drawings, query `kanjidic_classical_radical` by `radical_number`.
+For example, `SELECT char(scalar) FROM kanjidic_classical_radical WHERE radical_number=75 ORDER BY scalar`
+lists the tree family. Use the same number to read the cited teaching name in
+`learner-metadata.json` under `radicalDetails`. The assignment comes from the
+pinned dictionary's `radical/rad_value[@rad_type='classical']` for that literal.
+
+Some drawn parts also carry an English visual name. The optional
+`visualNameClaim` on a component identifies its approved English visual-name
+claim in `approved_claim` and its sources through `claim_evidence`. The part
+retains its `Part` role, original group ID and strokes. Projection requires general naming evidence and a single marked Japanese radical
+group whose exact form belongs to the same classical family. Split groups, variants, competing names and reviewed holds
+stay out of this projection.
+
+### Historical print references
+
+The SQLite view `historical_form_reference` indexes CODH’s seal-script
+examples from the 1873 Chen Changzhi print of 說文解字, TE00039. Query by the
+exact Unicode scalar in `kanjidic_glyph`. A character can have more than one
+occurrence. Each row gives the original scan and crop coordinates, a CODH
+description page, the crop URL, and work-level license and attribution.
+This source applies even when the character has no KanjiVG drawing.
+
+The layer records CODH’s assignment in this edition. The selected dataset
+includes editorial assignments and may use approximate head-character
+matches. Use the contextual description and the original scan for each
+reference. The learner packages the reference metadata, with images linked
+at the provider. The catalogue leaves one crop’s dimensions unspecified, and
+the view returns null dimensions for that row. The layer does not establish
+Japanese etymology, modern usage or a sequence between forms. The notice is
+stored as `source-notices/CODH-TE00039-history.txt`.
+
+```sql
+SELECT description_url, media_url, original_scan_url, x, y, width, height
+FROM historical_form_reference
+WHERE scalar = 0x4E0B
+ORDER BY work_id, scan_id, x, y;
+```
 
 ### Updating the reading policy
 
@@ -387,6 +446,52 @@ JOIN joyo_appendix_reading AS r ON r.id = c.reading_id
 WHERE c.character_literal = '日'
 ORDER BY r.spelling, c.spelling_offset, r.reading;
 ```
+
+### Official Jōyō main-table vocabulary
+
+Research schema version 7 and the standalone learner database include all
+2,136 characters from the 2010 Cabinet Notification main table, with 4,388
+character-reading rows and 4,378 rows with printed examples. The
+`official_joyo_main_table_reading` table stores the on or kun label under
+which each example group appears. `example_text` preserves the complete
+group with its punctuation, phrases, printed annotations and source line
+breaks. Treat `character_reading` as a label for the individual kanji.
+The table supplies no separate whole-word pronunciation, dictionary sense,
+frequency or character alignment. Use `official_joyo_appendix_reading`
+for the separately attested word readings in the appendix.
+
+`is_indented = 1` preserves the notification's one-character indent for
+special or narrowly used readings. The notification says these generally
+apply only to the named prefecture when the remarks identify a prefecture.
+`official_joyo_main_table_entry.notes` preserves the corresponding fourth
+column at the character level, including distinctions between kanji, variant
+pronunciations, prefecture names and printed-form references. The third
+column is empty for ten reading rows, where `example_text` is NULL.
+The gaps occur under 茨 いばら, 岡 おか, 宮 ク, 京 ケイ, 埼 さい, 升 ショウ,
+朕 チン, 栃 とち, 阜 フ and 弥 や.
+
+The indexed lookup below returns the groups for the character heading you
+select, in source order. `pdf_page` counts physical pages starting at 1,
+`pdf_page_row` counts character headings within that page and
+`reading_ordinal` counts readings within the character. The entry also keeps
+the HTML source line, and each reading records its one-based line in the
+reading cell and the first line of its example group in the example cell.
+The two entry reference IDs join to `reference.id`.
+
+```sql
+SELECT r.character_reading, r.reading_kind, r.is_indented, r.example_text,
+       e.notes, e.pdf_page, e.pdf_page_row, r.reading_ordinal
+FROM official_joyo_main_table_reading AS r
+JOIN official_joyo_main_table_entry AS e USING (character_literal)
+WHERE r.character_literal = '行'
+ORDER BY r.reading_ordinal;
+```
+
+Reproduce and compare the canonical TSV from a saved copy of the pinned
+official index with
+`python -m kanjidb import-joyo-main-table official-reading-index.html --check`.
+See the source notice for the exact snapshots and verification procedure.
+[Official Jōyō vocabulary source notice](source-notices/JOYO-MAIN-TABLE-VOCABULARY.md)
 
 Initial structural coverage follows the pinned KanjiVG release and the
 KANJIDIC2 identity baseline. Each release includes the generated database,

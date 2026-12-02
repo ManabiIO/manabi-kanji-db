@@ -31,6 +31,26 @@ class LearnerVerificationTests(unittest.TestCase):
             scalar, "left", "木", "木", "Meaning",
         ))
 
+    def test_legacy_optional_projections_are_allowed_and_current_flags_require_each(self):
+        with closing(sqlite3.connect(":memory:")) as legacy:
+            legacy.executescript("""
+                CREATE TABLE asset(name TEXT PRIMARY KEY, data BLOB);
+                INSERT INTO asset VALUES ('manifest.json','{}');
+            """)
+            root = Path(__file__).resolve().parents[1]
+            self.assertEqual(learner.verify_optional_projections(legacy, root), {})
+            for option, message in (
+                ("require_visual_names", "visual-name projection"),
+                ("require_official_joyo_examples", "Jōyō main-table schema"),
+                ("require_historical_references", "historical reference schema"),
+            ):
+                with self.subTest(option=option), self.assertRaisesRegex(ValueError, message):
+                    learner.verify_optional_projections(legacy, root, **{option: True})
+
+            legacy.execute("UPDATE asset SET data='{\"joyoMainTableCharacters\": 2136}'")
+            with self.assertRaisesRegex(ValueError, "Jōyō main-table schema"):
+                learner.verify_optional_projections(legacy, root)
+
     def test_checks_complete_lookup_payloads(self):
         self.assertEqual(learner.verify_lookup_payloads(self.conn), {
             "dictionaryCharacters": 1, "glyphs": 1, "componentMemberships": 1,

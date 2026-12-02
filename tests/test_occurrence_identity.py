@@ -10,7 +10,7 @@ from unittest.mock import patch
 
 import yaml
 
-from kanjidb.database import build
+from kanjidb.database import SCHEMA_VERSION, build
 from kanjidb.release import release_manifest
 from kanjidb.validation import REVIEWED_REVISIONS, claim_review_fingerprint, source_revision
 
@@ -81,10 +81,10 @@ class OccurrenceIdentityTests(unittest.TestCase):
             build(root, database)
 
             with closing(sqlite3.connect(database)) as connection:
-                self.assertEqual(connection.execute("PRAGMA user_version").fetchone(), (6,))
+                self.assertEqual(connection.execute("PRAGMA user_version").fetchone(), (SCHEMA_VERSION,))
                 self.assertEqual(connection.execute(
                     "SELECT value FROM metadata WHERE key = 'schemaVersion'"
-                ).fetchone(), ("6",))
+                ).fetchone(), (str(SCHEMA_VERSION),))
                 self.assertEqual(connection.execute(
                     "SELECT count(*) FROM occurrence WHERE occurrence_id = 'g1'"
                 ).fetchone(), (2,))
@@ -103,7 +103,7 @@ class OccurrenceIdentityTests(unittest.TestCase):
                 with self.assertRaises(sqlite3.IntegrityError):
                     connection.execute("UPDATE claim SET subject_structure_id = NULL")
 
-            self.assertEqual(release_manifest(root, database)["databaseSchemaVersion"], 6)
+            self.assertEqual(release_manifest(root, database)["databaseSchemaVersion"], 7)
 
             connections: list[sqlite3.Connection] = []
             connect = sqlite3.connect
@@ -115,6 +115,6 @@ class OccurrenceIdentityTests(unittest.TestCase):
 
             with patch("kanjidb.release.sqlite3.connect", side_effect=capture):
                 manifest = release_manifest(root, database)
-            self.assertEqual(manifest["databaseSchemaVersion"], 6)
+            self.assertEqual(manifest["databaseSchemaVersion"], 7)
             with self.assertRaises(sqlite3.ProgrammingError):
                 connections[0].execute("SELECT 1")

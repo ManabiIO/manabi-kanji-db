@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from kanjidb.database import build
+from kanjidb.database import SCHEMA_VERSION, build
 from kanjidb.validation import ValidationError, load_project, parse_reading_example_evidence, validate_claim
 
 
@@ -90,7 +90,7 @@ class ReadingExampleTests(unittest.TestCase):
             database = Path(temp) / "kanji.sqlite"
             build(ROOT, database)
             with closing(sqlite3.connect(database)) as db:
-                self.assertEqual(db.execute("PRAGMA user_version").fetchone(), (6,))
+                self.assertEqual(db.execute("PRAGMA user_version").fetchone(), (SCHEMA_VERSION,))
                 self.assertEqual(db.execute("SELECT count(*) FROM approved_reading_example").fetchone()[0], 106)
                 self.assertEqual(db.execute(
                     "SELECT character_literal, word, word_reading, target_scalar_offset, ruby, target_reading, "

@@ -1,6 +1,23 @@
 ---
 version: 1
 sources:
+- id: codh-tensho-v2-te00039-reference-index
+  author: NIJL, CODH and DHII
+  project: CODH 篆書字体データセット
+  url: https://codh.rois.ac.jp/tensho/book/TE00039/
+  license: CC-BY-SA
+  licenseVersion: '4.0'
+  licenseEvidenceURL: https://codh.rois.ac.jp/tensho/#license
+  scope: Exact assigned Unicode, coordinate, and linked-print references from the CC BY-SA TE00039 edition only. No crop or original scan bytes.
+  attribution: NIJL, CODH and DHII, 篆書字体データセット v2, DOI 10.20676/00000390. The Kyoto University Institute for Research in Humanities holds the original, and the Digital Library of Classical Chinese Books publishes the scans.
+  modifications: Verified and indexed original Unicode assignments and coordinates. Added lookup links and intersected the assignments with the learner's KANJIDIC2 scalars.
+  sourceLanguage: ja
+  upstream:
+  - 說文解字十五卷 坿 通檢十四卷末一卷, 1873 Chen Changzhi edition
+  revision: v2/TE00039
+  acquisitionMethod: Retrieved the publisher index, archive directory and small metadata members. The build verifies their exact pins and complete set correspondence.
+  retrievedAt: '2026-12-02T20:48:22Z'
+  sha256: null
 - id: kanjivg-r20260714
   author: Ulrich Apel and KanjiVG contributors
   project: KanjiVG
@@ -232,15 +249,32 @@ sources:
   license: Public-Domain
   licenseVersion: Japan Copyright Act Article 13
   licenseEvidenceURL: https://laws.e-gov.go.jp/law/345AC0000000048#Mp-At_13
-  scope: Exact scalar pairs from the main table’s character column and physical PDF page numbers
+  scope: "Exact scalar pairs from the main table’s character column and its on/kun reading labels, reading indentation, vocabulary examples, remarks and physical PDF page numbers"
   attribution: Agency for Cultural Affairs, Government of Japan, 常用漢字表 (2010)
-  modifications: Matched parenthesized print forms to the written-form inventory without Unicode normalization
+  modifications: "Matched parenthesized print forms without Unicode normalization; cross-checked reading groups, example spellings, and remarks with the Agency’s on/kun index and recorded physical page locators"
   sourceLanguage: ja
   upstream: []
   revision: "2010-11-30"
   sha256: d9f28aeb4ce8250dbde07de20ac66cca71805ba09d94e4942c752dffa84d8d42
   acquisitionMethod: Official PDF verified by SHA-256; main table transcribed independently of the appendix
   retrievedAt: "2026-11-29T17:59:34Z"
+- id: "joyo-main-table-2010-reading-index"
+  author: "Agency for Cultural Affairs, Government of Japan"
+  project: "常用漢字表の音訓索引"
+  url: "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/kanji/joyokanjisakuin/index.html"
+  license: "Public-Domain"
+  licenseVersion: "Japan Copyright Act Article 13"
+  licenseEvidenceURL: "https://laws.e-gov.go.jp/law/345AC0000000048#Mp-At_13"
+  scope: "Only the 2010 Cabinet Notification main-table readings, example spellings and remarks displayed in the official index, with source line locators"
+  attribution: "Agency for Cultural Affairs, Government of Japan, 常用漢字表 (2010) and 常用漢字表の音訓索引"
+  modifications: "Decoded the index table cells, removed layout whitespace, and cross-checked character order, reading indentation, example groups and remarks against the Cabinet Notification"
+  sourceLanguage: "ja"
+  upstream:
+  - "joyo-main-table-2010"
+  revision: "2024-03-18"
+  sha256: "33cb7b99d88d069a5e6e228a71f587285c9fa3cc6937e74022928524569f26f3"
+  acquisitionMethod: "Official Agency for Cultural Affairs HTML, HTTP Last-Modified date and SHA-256 verified"
+  retrievedAt: "2026-12-02T20:41:03Z"
 - id: joyo-appendix-2010
   author: "Agency for Cultural Affairs, Government of Japan"
   project: "常用漢字表 付表 (2010)"
@@ -937,6 +971,16 @@ sources:
   sha256: null
 
 references:
+- id: codh-te00039-history-index
+  source: codh-tensho-v2-te00039-reference-index
+  url: https://codh.rois.ac.jp/tensho/book/TE00039/
+  externalId: TE00039
+  locator: CODH work-level book index and code-point frequency table
+  revision: v2/TE00039
+  snapshotHash: 6857ea245aa36d42671ae401ec791657bb07e60ec9b5217aa3681ef71e0bb3c5
+  retrievedAt: '2026-12-02T20:48:22Z'
+  supports:
+  - Work scope, rights, source metadata, assigned Unicode scalars and occurrence totals.
 - id: cuhk-wei-form-history
   source: cuhk-lexis-kanji-history
   url: https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%83%83
@@ -65698,6 +65742,26 @@ references:
   retrievedAt: "2026-11-29T17:59:34Z"
   supports:
   - The parenthesized form is printed for reference as a 康熙字典体; this does not establish component roles
+- id: "joyo-main-table-2010-vocabulary"
+  source: "joyo-main-table-2010"
+  url: "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/pdf/joyokanjihyo_20101130.pdf"
+  externalId: "joyokanjihyo_20101130.pdf"
+  locator: "Physical pages 2–3, 表の見方及び使い方 §§7–12; physical pages 11–161, 本表 character row and 音訓, 例 and 備考 columns"
+  revision: "2010-11-30"
+  snapshotHash: "d9f28aeb4ce8250dbde07de20ac66cca71805ba09d94e4942c752dffa84d8d42"
+  retrievedAt: "2026-12-02T20:41:03Z"
+  supports:
+  - "Official main-table reading labels, one-character reading indentation, example spellings grouped under their character reading, and row remarks"
+- id: "joyo-main-table-2010-vocabulary-index"
+  source: "joyo-main-table-2010-reading-index"
+  url: "https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/kanji/joyokanjisakuin/index.html"
+  externalId: "index.html#urlist"
+  locator: "Table #urlist, tbody rows 1–2136, HTML source lines 143–2278; per-column line ordinals count source br elements"
+  revision: "2024-03-18"
+  snapshotHash: "33cb7b99d88d069a5e6e228a71f587285c9fa3cc6937e74022928524569f26f3"
+  retrievedAt: "2026-12-02T20:41:03Z"
+  supports:
+  - "HTML transcription of the official main-table reading labels, example spelling groups and remarks; exact source row and cell line coordinates"
 - id: joyo-appendix-2010-appendix
   source: joyo-appendix-2010
   url: https://www.bunka.go.jp/kokugo_nihongo/sisaku/joho/joho/kijun/naikaku/pdf/joyokanjihyo_20101130.pdf
