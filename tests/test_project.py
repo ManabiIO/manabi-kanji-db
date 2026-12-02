@@ -331,6 +331,17 @@ class ProjectValidationTests(unittest.TestCase):
                     WHERE visible_form='青' AND role_kind='historical-phonetic'
                     ORDER BY character_literal
                 """).fetchall()
+                added_kanji_claim = db.execute("""
+                    SELECT role.claim_id, claim.text
+                    FROM approved_component_role AS role
+                    JOIN current_approved_claim AS claim ON claim.id=role.claim_id
+                    WHERE role.character_literal='語' AND role.occurrence_id='kvg:08a9e-g3'
+                      AND role.role_kind='historical-phonetic'
+                """).fetchall()
+                refined_story_texts = db.execute("""
+                    SELECT subject_id, text FROM current_approved_claim
+                    WHERE id IN ('story-en-u4f11', 'story-en-u8a9e') ORDER BY subject_id
+                """).fetchall()
                 visible_members = db.execute("""
                     SELECT count(DISTINCT literal) FROM visible_component_occurrence WHERE visible_form='青'
                 """).fetchone()[0]
@@ -371,6 +382,13 @@ class ProjectValidationTests(unittest.TestCase):
             self.assertEqual(phonetic_roles, [(
                 "清", "kv-6e05", "kvg:06e05-g2", "historical-phonetic", "historical-phonetic-u6e05-u9752"
             )])
+            self.assertEqual(added_kanji_claim, [(
+                "historical-phonetic-u8a9e-u543e", "In 語, 吾 was used for its sound."
+            )])
+            self.assertEqual(refined_story_texts, [
+                ("休", "After the climb, a cyclist rests with her back against a tree."),
+                ("語", 'I point to myself. My first word in a new language is "I."'),
+            ])
             self.assertGreater(visible_members, functional_characters)
             self.assertEqual(functional_characters, 5)
             self.assertEqual(actual_role_ids, expected_role_ids)
