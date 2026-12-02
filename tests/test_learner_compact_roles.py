@@ -215,9 +215,10 @@ class LearnerCompactRoleTests(unittest.TestCase):
 
     def test_canonical_component_must_match_the_pinned_occurrence_attributes(self):
         selection = next(item for item in self.selections if item["claim"] == "semantic-function-u7537-u529b")
+        part = next(item for item in self.records["男"]["components"] if item["id"] == "kvg:07537-g2")
+        part["canonical"] = "男"
         with self.assertRaisesRegex(ValueError, "conflicts with exact drawing attributes"):
-            apply_compact_selections(self.records, self.research,
-                                     [{**selection, "canonicalComponent": "男"}])
+            apply_compact_selections(self.records, self.research, [selection])
 
     def test_stale_and_withdrawn_clues_are_omitted(self):
         meaning, sound = self.records["働"]["components"]
