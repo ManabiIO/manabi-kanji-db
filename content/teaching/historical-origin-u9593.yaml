@@ -4,16 +4,17 @@ subject:
   type: character
   literal: 間
   codepoint: U+9593
-revision: 7bb279b521d44293ce70e643a5f6146aae8072978273f7c2ea5f4ca6a48e5337
-localizedRevision: 9cb6433e1341a211d54ae64df9b3c272e9e345ff3985ef450ecd88b50836a420
+revision: a3ff64423faa1f774037be422130cf584097b7f16f9dc640501eeaacb8f3e99d
+localizedRevision: 32ee3aad170563e35956bdad7ae282da196c4521007da769a5d4432b11d95f60
 status: approved
-claimText: The form 閒 pictured moonlight through a gap in a gate. Modern Japanese 間 writes 日 inside 門.
+claimText: A traditional reading of 閒 sees moonlight through a gap in a gate. The form used in Japanese
+  today, 間, has 日 inside 門.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex formation research (/root/sol_corroboration_dec)
+  name: OpenAI Codex formation research (/root)
   type: agent
-  recordedAt: '2026-12-01'
+  recordedAt: '2026-12-02'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjipedia-u9593
@@ -28,12 +29,16 @@ evidence:
   claimField: claimText
   supportType: visible-structure
   selector: kvg:09593-g1 (門); kvg:09593-g4 (日)
+- reference: cuhk-formation-u9593-moonlight
+  claimField: claimText
+  supportType: formation-account
+  selector: 形義通解, 閒
 review:
   state: approved
-  reviewer: OpenAI Codex independent editorial review (/root agent)
-  reviewedAt: '2026-12-01'
-  claimRevision: 7bb279b521d44293ce70e643a5f6146aae8072978273f7c2ea5f4ca6a48e5337
-  rationale: The sources identify the moon in 閒. The Japanese glyph contains 日 and 門 at the cited groups. The text
-    makes no claim about when the 日 form first appeared.
-  sourceRevision: enwiktionary-glyph-origin:95947421:7b8648a2516b5350c7b8c2cb7079579fee4c87abd4a2658102c2dba14c8b2bed|kanjipedia:page
+  reviewer: OpenAI Codex independent editorial review (/root/formation_second_read)
+  reviewedAt: '2026-12-02'
+  claimRevision: a3ff64423faa1f774037be422130cf584097b7f16f9dc640501eeaacb8f3e99d
+  rationale: Kanjipedia supports moonlight in 閒 and KanjiVG verifies 日 in modern 間. CUHK independently
+    describes moonlight through the gap in the gate.
+  sourceRevision: cuhk-lexis-kanji-history:page retrieved 2026-12-02:902e614aacced548c89e7849ed8ac3d0bb18556832a349a95cb31bb80443855c|enwiktionary-glyph-origin:95947421:7b8648a2516b5350c7b8c2cb7079579fee4c87abd4a2658102c2dba14c8b2bed|kanjipedia:page
     retrieved 2026-12-01:c19673e8d875f061a2e73d16f6c818467af376f13a8549735e89330d35adc627|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:150c46920c85cea9b2537bdb6ac4241c778bd11be2a04e59e80729ccdb58bdfd

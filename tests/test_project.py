@@ -142,6 +142,23 @@ class ProjectValidationTests(unittest.TestCase):
                          {"後", "生", "間", "男", "発"})
         self.assertEqual(addendum["reviewedAt"], "2026-12-01")
         self.assertTrue(addendum["reviewer"])
+        amended_texts = {
+            "男": "Early forms of 男 combine a field with a tool for tilling soil. In modern 男, the bottom component 力 comes from that tool shape.",
+            "後": "One interpretation of an early form of 後 sees a foot tied with cord, suggesting falling behind.",
+            "間": "A traditional reading of 閒 sees moonlight through a gap in a gate. The form used in Japanese today, 間, has 日 inside 門.",
+        }
+        for selection in current:
+            character = selection["character"]
+            if character not in amended_texts:
+                continue
+            with self.subTest(character=character):
+                claim = yaml.safe_load((ROOT / "content/teaching" / f"{selection['claim']}.yaml").read_text())
+                self.assertEqual(claim["status"], "approved")
+                self.assertEqual(claim["claimText"], amended_texts[character])
+                self.assertEqual(selection["revision"], claim["revision"])
+                self.assertEqual(selection["textRevision"], claim["localizedRevision"])
+                self.assertEqual(selection["revisionReview"]["reviewedAt"], "2026-12-02")
+                self.assertEqual(selection["revisionReview"]["reviewer"], claim["review"]["reviewer"])
 
     def test_upstream_source_snapshots_are_excluded_from_build_inputs(self) -> None:
         paths = input_files(ROOT)

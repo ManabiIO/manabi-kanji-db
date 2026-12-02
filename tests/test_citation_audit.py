@@ -39,7 +39,7 @@ class FakeResponse:
 
 
 class CitationAuditTests(unittest.TestCase):
-    def run_audit(self, url: str, response: FakeResponse) -> dict:
+    def run_audit(self, url: str, response: FakeResponse, revision: str = "rev-1") -> dict:
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             output = root / "queue.json"
@@ -55,7 +55,7 @@ class CitationAuditTests(unittest.TestCase):
                 }],
                 "references": [{
                     "id": "test-reference", "source": "test-source", "url": url,
-                    "externalId": "test", "locator": "exact test locator", "revision": "rev-1",
+                    "externalId": "test", "locator": "exact test locator", "revision": revision,
                     "snapshotHash": hashlib.sha256(response.body).hexdigest(), "retrievedAt": "2026-11-27T00:00:00Z",
                     "supports": ["test citation audit"],
                 }],
@@ -75,15 +75,123 @@ class CitationAuditTests(unittest.TestCase):
         self.assertEqual(item["finalURL"], "https://example.test/ShowImage.ashx?character=%E6%97%A5")
         self.assertEqual(item["contentType"], "image/png")
 
-    def test_revision_page_audit_records_redirect_destination_without_claiming_hash_match(self) -> None:
+    def test_revision_page_redirect_to_different_revision_preserves_transport_fields_and_requires_review(self) -> None:
         page = b"<html>current page</html>"
         response = FakeResponse(page, "text/html", "https://example.test/wiki?oldid=18")
         item = self.run_audit("https://example.test/wiki?oldid=17", response)
         self.assertEqual(item["result"], "retrieved-revision-page")
-        self.assertFalse(item["hashCompared"])
+        self.assertEqual(item["revisionPinStatus"], "changed")
+        self.assertEqual(item["reviewDisposition"], "manual-review-required")
         self.assertEqual(item["finalURL"], "https://example.test/wiki?oldid=18")
         self.assertEqual(item["contentType"], "text/html")
+        self.assertIn("manual review required", item["reviewReason"])
         self.assertEqual(item["responseSHA256"], hashlib.sha256(page).hexdigest())
+        self.assertFalse(item["hashCompared"])
+
+    def test_revision_pinned_page_accepts_equivalent_permanent_link_and_marks_transport_only(self) -> None:
+        page = b"<html>pinned revision</html>"
+        response = FakeResponse(page, "text/html", "https://example.test/wiki/Special:PermanentLink/17")
+        item = self.run_audit("https://example.test/wiki?oldid=17", response)
+
+        self.assertEqual(item["result"], "retrieved-revision-page")
+        self.assertEqual(item["revisionPinStatus"], "matched")
+        self.assertEqual(item["requestedRevision"], "17")
+        self.assertIn("transport check only", item["reviewReason"])
+        self.assertFalse(item["reviewedByHuman"])
+
+    def test_revision_pin_recognizes_title_query_permanent_link_and_numeric_equivalence(self) -> None:
+        response = FakeResponse(b"page", "text/html",
+                                "https://example.test/w/index.php?title=Special%3APermanentLink%2F17")
+        item = self.run_audit("https://example.test/w/index.php?oldid=0017", response)
+
+        self.assertEqual(item["result"], "retrieved-revision-page")
+        self.assertEqual(item["revisionPinStatus"], "matched")
+        self.assertEqual(item["requestedRevision"], "17")
+
+    def test_revision_pin_recognizes_permalink_shortcut(self) -> None:
+        item = self.run_audit("https://example.test/wiki?oldid=17",
+                              FakeResponse(b"page", "text/html", "https://example.test/wiki/Special:Permalink/17"))
+        self.assertEqual(item["revisionPinStatus"], "matched")
+
+    def test_revision_pin_does_not_match_arbitrary_article_path_text(self) -> None:
+        item = self.run_audit("https://example.test/articles/Special:PermanentLink/17-explained",
+                              FakeResponse(b"page", "text/html", "https://example.test/articles/Special:PermanentLink/17-explained"))
+        self.assertNotIn("revisionPinStatus", item)
+        self.assertEqual(item["result"], "retrieved-revision-page")
+
+    def test_revision_pinned_redirect_to_newer_revision_requires_manual_review(self) -> None:
+        item = self.run_audit("https://example.test/wiki?oldid=17",
+                              FakeResponse(b"page", "text/html", "https://example.test/wiki?oldid=18"))
+
+        self.assertEqual(item["result"], "retrieved-revision-page")
+        self.assertEqual(item["revisionPinStatus"], "changed")
+        self.assertEqual(item["reviewDisposition"], "manual-review-required")
+        self.assertIn("manual review required", item["reviewReason"])
+        self.assertFalse(item["reviewedByHuman"])
+        self.assertIn("responseSHA256", item)
+        self.assertFalse(item["hashCompared"])
+
+    def test_revision_pinned_redirect_that_drops_revision_requires_manual_review(self) -> None:
+        item = self.run_audit("https://example.test/wiki?oldid=17",
+                              FakeResponse(b"page", "text/html", "https://example.test/wiki/Article"))
+
+        self.assertEqual(item["result"], "retrieved-revision-page")
+        self.assertEqual(item["revisionPinStatus"], "lost")
+        self.assertEqual(item["reviewDisposition"], "manual-review-required")
+
+    def test_revision_pinned_cross_wiki_redirect_requires_manual_review_even_for_raw_bytes(self) -> None:
+        item = self.run_audit("https://example.test/wiki?oldid=17",
+                              FakeResponse(b"image", "image/png", "https://other.example/wiki?oldid=17"))
+
+        self.assertEqual(item["result"], "revision-pin-review-required")
+        self.assertEqual(item["revisionPinStatus"], "cross-wiki")
+        self.assertEqual(item["reviewDisposition"], "manual-review-required")
+        self.assertNotIn("hashMatches", item)
+
+    def test_conflicting_revision_identifiers_require_manual_review(self) -> None:
+        item = self.run_audit("https://example.test/wiki?oldid=17&oldid=18",
+                              FakeResponse(b"page", "text/html", "https://example.test/wiki?oldid=17"))
+
+        self.assertEqual(item["result"], "retrieved-revision-page")
+        self.assertEqual(item["revisionPinStatus"], "ambiguous")
+        self.assertEqual(item["reviewDisposition"], "manual-review-required")
+
+    def test_noncanonical_revision_selectors_require_manual_review(self) -> None:
+        for selector in ("oldid=0", "oldid=１７", "oldid=17&direction=next",
+                         "oldid=17&direction=cur", "oldid=17&diff=18"):
+            with self.subTest(selector=selector):
+                item = self.run_audit("https://example.test/wiki?" + selector,
+                                      FakeResponse(b"page", "text/html", "https://example.test/wiki?oldid=17"))
+                self.assertEqual(item["result"], "retrieved-revision-page")
+                self.assertEqual(item["revisionPinStatus"], "ambiguous")
+                self.assertEqual(item["reviewDisposition"], "manual-review-required")
+
+    def test_registry_revision_must_match_the_numeric_url_pin(self) -> None:
+        item = self.run_audit("https://example.test/wiki?oldid=17",
+                              FakeResponse(b"page", "text/html", "https://example.test/wiki?oldid=17"),
+                              revision="18")
+        self.assertEqual(item["revisionPinStatus"], "changed")
+        self.assertEqual(item["reviewDisposition"], "manual-review-required")
+
+    def test_numeric_registry_revision_missing_from_url_requires_review(self) -> None:
+        item = self.run_audit("https://example.test/wiki/Article",
+                              FakeResponse(b"page", "text/html", "https://example.test/wiki/Article"),
+                              revision="17")
+        self.assertEqual(item["revisionPinStatus"], "lost")
+        self.assertEqual(item["reviewDisposition"], "manual-review-required")
+
+    def test_unpinned_url_with_mediawiki_modifiers_keeps_legacy_result(self) -> None:
+        url = "https://example.test/wiki/Article?diff=1&direction=next"
+        item = self.run_audit(url, FakeResponse(b"page", "text/html", url))
+        self.assertEqual(item["result"], "retrieved-revision-page")
+        self.assertNotIn("revisionPinStatus", item)
+
+    def test_unpinned_ordinary_page_keeps_legacy_result_shape(self) -> None:
+        item = self.run_audit("https://example.test/wiki/Article",
+                              FakeResponse(b"page", "text/html", "https://example.test/wiki/Article"))
+
+        self.assertEqual(item["result"], "retrieved-revision-page")
+        self.assertNotIn("revisionPinStatus", item)
 
     def test_dong_dump_is_streamed_past_the_rendered_page_limit(self) -> None:
         url = "https://data.dong-chinese.com/dump/dictionary_char_2025-12-27.jsonl"
