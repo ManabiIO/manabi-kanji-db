@@ -49,6 +49,13 @@ python -m unittest discover -s tests
 python -m kanjidb verify-reproducible
 ```
 
+For revision-pinned MediaWiki citations, preserve the same wiki and numeric
+revision through redirects. The citation audit recognizes `oldid` and
+`Special:PermanentLink/<revision>` forms. A matching redirect only confirms the
+revision identifier; review the cited passage and its support for the claim
+separately. Changed, missing, ambiguous, and cross-wiki destinations require
+manual review before treating retrieval as successful.
+
 Maintainers dispatch **Validate a pull request** from main with the PR number and its full current head SHA. Check that the successful `kanji-db/manual-validation` status belongs to the revision being merged. Repeat after any push to that PR. A schema migration may need staged backward compatibility so the trusted validator can check the submitted content.
 
 **Qualify and optionally publish main** runs on manual dispatch. Publishing defaults to off. Select it to release a qualified main snapshot and its checksums.

@@ -227,6 +227,11 @@ python -m kanjidb audit-citations --refresh
 Validation and build share the same strict YAML reader and semantic checks.
 The citation refresh command creates a finite review queue; retrieval success
 does not approve a source or claim. It never edits authored content.
+For MediaWiki URLs pinned with `oldid` or `Special:PermanentLink/<revision>`,
+the queue also checks that redirects retain the same wiki and revision ID.
+Changed, lost, ambiguous, or cross-wiki pins are marked for manual review;
+even a matching pin verifies transport identity only, not the cited passage or
+the claim's truth.
 
 ## Data layout
 
