@@ -7,9 +7,9 @@ sourceInputs:
 - batch: story-cue-candidates.tsv
   sha256: d4e4a5bf0aad1cec9e1d433f5c3d3b0fac6ea6dd9b72f6cffab41b0957f4fdd2
 - batch: story-seed-40
-  sha256: bb94fef7867086647a20bf3ebb688075fecd6d0b7ec73a91641ccf69fc592d64
+  sha256: 98f1558b747c1a53eaf4037619b2db31369accb5ea576ecb6cf86362dad91526
 - batch: story-seed-110
-  sha256: 6f6c9b65045adeb7ee82652c55ea78ee7b64c0910f97adb3c60d404a54442b42
+  sha256: 051825aeb5e21e70cbc18f7b4acc8c28882cd99876f35be96ad62f9ee0a755c1
 storyCount: 150
 distinctComponentLabelClaims: 141
 claims:
@@ -1707,16 +1707,16 @@ claims:
       dictionary meaning or historical component function is asserted.
 - id: story-en-u8a9e
   kind: mnemonic
-  revision: c5f2f2d750ec832c6a91972ac7646d62ad6f559e548cbc473fc8eb78e8ca002e
-  localizedRevision: 4d678685394fdf81f09d68c568db14c5598fd6775f9aa2f68a3137dbf10d7e55
+  revision: 8893c22f9d215eff305398ae79a251eb5b7677302f152bed5bc7f0081c7560b1
+  localizedRevision: 2476f8aa64e2807c4eb27bc97288916e485cd2e946d353a05cf83b474182f99f
   review:
     state: approved
-    reviewer: OpenAI Codex agent /root/sources
-    reviewedAt: '2026-11-27'
-    claimRevision: c5f2f2d750ec832c6a91972ac7646d62ad6f559e548cbc473fc8eb78e8ca002e
+    reviewer: OpenAI Codex agent /root/source_review
+    reviewedAt: '2026-12-02'
+    claimRevision: 8893c22f9d215eff305398ae79a251eb5b7677302f152bed5bc7f0081c7560b1
     sourceRevision: kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d6cfb91c7a71ca3886ec59ba01ba48b975973e1256cfbfc1769b75b44d2dfd8c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d6cfb91c7a71ca3886ec59ba01ba48b975973e1256cfbfc1769b75b44d2dfd8c
-    rationale: Approved as an original fictional mnemonic with an independently sourced Japanese target sense and
-      exact component occurrence evidence.
+    rationale: Independent review confirmed the shorter fictional cue still evokes the selected Japanese meaning,
+      uses both exact component occurrences, and makes no unsupported historical claim.
 - id: story-en-u8a71
   kind: mnemonic
   revision: f5ac89b55a5ab3dfbe9c403d265cea0921812ef8a6ee0d7f57e969831b5d96c6
@@ -2227,16 +2227,16 @@ claims:
       exact component occurrence evidence.
 - id: story-en-u4f11
   kind: mnemonic
-  revision: 81e9883c247421da3f79f2829fe6b541f61f6ead7817c3ff5c9f75d8f6788748
-  localizedRevision: f655ab7fee0a9680e7fd4affe2065575d336bf2b3265b2751f01455862469058
+  revision: 1e71e12ba47b8b13730bdcadaa5ce08f21ddeecfb349d1d53573ede6c447feb1
+  localizedRevision: 450db3d93ccbc0bea5a06bb0ed7a12af9511450297da16f02e6b38c7f163bbfd
   review:
     state: approved
-    reviewer: OpenAI Codex agent /root/sources
-    reviewedAt: '2026-11-27'
-    claimRevision: 81e9883c247421da3f79f2829fe6b541f61f6ead7817c3ff5c9f75d8f6788748
+    reviewer: OpenAI Codex agent /root/source_review
+    reviewedAt: '2026-12-02'
+    claimRevision: 1e71e12ba47b8b13730bdcadaa5ce08f21ddeecfb349d1d53573ede6c447feb1
     sourceRevision: kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be956019696c26e090b62cc30f9eeece24cc6134bbc4282ca6d7754a1d3c73c1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be956019696c26e090b62cc30f9eeece24cc6134bbc4282ca6d7754a1d3c73c1
-    rationale: Approved as an original fictional mnemonic with an independently sourced Japanese target sense and
-      exact component occurrence evidence.
+    rationale: Independent review confirmed the shorter fictional cue still evokes the selected Japanese meaning,
+      uses both exact component occurrences, and makes no unsupported historical claim.
 - id: story-en-u4f53
   kind: mnemonic
   revision: 13be37dcda2fac5ea00d102e98642ee4b6ed26273bf63ff22b2af73b9547add0
@@ -6150,10 +6150,12 @@ revisionAttributions:
 reviewDisposition:
   reviewers:
   - OpenAI Codex agent /root/independent_review
+  - OpenAI Codex agent /root/source_review
   - OpenAI Codex agent /root/sources
   reviewedAt:
   - '2026-11-27'
   - '2026-11-28'
+  - '2026-12-02'
   result: approved
   approvedStoryCount: 150
   approvedVisualNameCount: 141
