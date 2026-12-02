@@ -105,7 +105,9 @@ class LearnerVerificationTests(unittest.TestCase):
         historical_receipt = learner.required_history_claim_ids(root)
         self.assertEqual(set(historical_receipt), {"采", "朋", "宿", "会", "年", "政", "社"})
         expected = learner.required_current_history_claim_ids(root)
-        self.assertEqual(set(expected), {"采", "朋", "宿", "会", "年", "政", "社", "後", "生", "間", "男", "発"})
+        current_selections = learner_explainer.load_history_selections(root)
+        self.assertEqual(set(expected), {selection["character"] for selection in current_selections})
+        self.assertEqual(expected, {selection["character"]: selection["claim"] for selection in current_selections})
 
         self.conn.execute("DELETE FROM explainer_glyph")
         self.conn.execute("DELETE FROM explainer_block")

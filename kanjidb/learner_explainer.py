@@ -16,6 +16,7 @@ import yaml
 from .learner_metadata import katakana
 from .learner_geometry import KANJIVG_REVISION, read_geometry, verified_drawings
 from .validation import parse_reading_example_evidence
+from .yamlio import load
 
 DONOR_SHA256 = "707c16fb4fbf0ce4301052bdee86bf7effcd349c5006e7fd935e97062296134d"
 BLOCK_GLYPHS = 32
@@ -53,8 +54,9 @@ def load_history_selections(root: Path):
     if not addendum_paths:
         raise ValueError("data/learner: missing reviewed history selection addendum")
     for addendum_path in addendum_paths:
-        addendum = yaml.safe_load(addendum_path.read_text())
+        addendum = load(addendum_path)
         if (not isinstance(addendum, dict)
+                or set(addendum) != {"version", "reviewer", "reviewedAt", "baseManifest", "baseFingerprint", "selections"}
                 or addendum.get("version") != 1
                 or not isinstance(addendum.get("reviewer"), str)
                 or not addendum["reviewer"].strip()
@@ -64,20 +66,34 @@ def load_history_selections(root: Path):
                 or addendum.get("baseFingerprint") != fingerprint):
             raise ValueError(f"{addendum_path}: history addendum does not match its base selections")
         batch = addendum.get("selections")
-        if not isinstance(batch, list):
-            raise ValueError(f"{addendum_path}: history selections must be a list")
+        if not isinstance(batch, list) or not batch:
+            raise ValueError(f"{addendum_path}: history selections must be a nonempty list")
         for selection in batch:
+            required = {"character", "claim", "revision", "textRevision", "reference"}
+            optional = {"revisionReview"}
             if (not isinstance(selection, dict)
+                    or not required <= set(selection)
+                    or not set(selection) <= required | optional
                     or not isinstance(selection.get("character"), str)
                     or len(selection["character"]) != 1
+                    or 0xD800 <= ord(selection["character"]) <= 0xDFFF
                     or not isinstance(selection.get("claim"), str)
-                    or not selection["claim"]
+                    or not re.fullmatch(r"[a-z0-9]+(?:[-.][a-z0-9]+)*", selection["claim"])
                     or not isinstance(selection.get("reference"), str)
-                    or not selection["reference"]
+                    or not re.fullmatch(r"[a-z0-9]+(?:[-.][a-z0-9]+)*", selection["reference"])
                     or any(not isinstance(selection.get(field), str)
                            or not re.fullmatch(r"[0-9a-f]{64}", selection[field])
                            for field in ("revision", "textRevision"))):
                 raise ValueError(f"{addendum_path}: malformed reviewed history selection")
+            revision_review = selection.get("revisionReview")
+            if "revisionReview" in selection and (
+                    not isinstance(revision_review, dict)
+                    or set(revision_review) != {"reviewer", "reviewedAt"}
+                    or not isinstance(revision_review.get("reviewer"), str)
+                    or not revision_review["reviewer"].strip()
+                    or not isinstance(revision_review.get("reviewedAt"), str)
+                    or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", revision_review["reviewedAt"])):
+                raise ValueError(f"{addendum_path}: malformed history selection revision review")
         merged.extend(batch)
     characters = [selection.get("character") for selection in merged if isinstance(selection, dict)]
     if len(characters) != len(merged) or len(set(characters)) != len(characters):
