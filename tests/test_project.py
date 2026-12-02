@@ -212,6 +212,20 @@ class ProjectValidationTests(unittest.TestCase):
                 addendum_path.write_text(yaml.safe_dump(malformed, allow_unicode=True, sort_keys=False))
                 with self.assertRaisesRegex(ValueError, "history addendum"):
                     load_history_selections(root)
+            with self.subTest(invalid="impossible batch review date"):
+                malformed = copy.deepcopy(valid)
+                malformed["reviewedAt"] = "2026-02-31"
+                addendum_path.write_text(yaml.safe_dump(malformed, allow_unicode=True, sort_keys=False))
+                with self.assertRaisesRegex(ValueError, "history addendum"):
+                    load_history_selections(root)
+            with self.subTest(valid="leap day batch review date"):
+                leap_day = copy.deepcopy(valid)
+                leap_day["reviewedAt"] = "2024-02-29"
+                leap_day["selections"][0]["revisionReview"] = {
+                    "reviewer": "Independent reviewer", "reviewedAt": "2024-02-29",
+                }
+                addendum_path.write_text(yaml.safe_dump(leap_day, allow_unicode=True, sort_keys=False))
+                self.assertEqual([item["character"] for item in load_history_selections(root)], ["一", "二", "三"])
             with self.subTest(invalid="unknown selection field"):
                 malformed = copy.deepcopy(valid)
                 malformed["selections"][0]["unexpected"] = True
@@ -222,6 +236,14 @@ class ProjectValidationTests(unittest.TestCase):
                 malformed = copy.deepcopy(valid)
                 malformed["selections"][0]["revisionReview"] = {
                     "reviewer": "Independent reviewer", "reviewedAt": "2026-12-02", "unexpected": True,
+                }
+                addendum_path.write_text(yaml.safe_dump(malformed, allow_unicode=True, sort_keys=False))
+                with self.assertRaisesRegex(ValueError, "malformed history selection revision review"):
+                    load_history_selections(root)
+            with self.subTest(invalid="impossible revision review date"):
+                malformed = copy.deepcopy(valid)
+                malformed["selections"][0]["revisionReview"] = {
+                    "reviewer": "Independent reviewer", "reviewedAt": "2026-02-31",
                 }
                 addendum_path.write_text(yaml.safe_dump(malformed, allow_unicode=True, sort_keys=False))
                 with self.assertRaisesRegex(ValueError, "malformed history selection revision review"):

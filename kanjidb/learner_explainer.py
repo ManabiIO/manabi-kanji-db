@@ -8,6 +8,7 @@ import sqlite3
 import struct
 import zlib
 from collections import defaultdict
+from datetime import date
 from pathlib import Path
 from zipfile import ZipFile
 
@@ -20,6 +21,17 @@ from .yamlio import load
 
 DONOR_SHA256 = "707c16fb4fbf0ce4301052bdee86bf7effcd349c5006e7fd935e97062296134d"
 BLOCK_GLYPHS = 32
+
+
+def is_valid_iso_date(value: object) -> bool:
+    if not isinstance(value, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+        return False
+    try:
+        date.fromisoformat(value)
+    except ValueError:
+        return False
+    return True
+
 # The approved editorial correction supersedes this exact selector in the
 # content-addressed donor. Keep other Wiktionary lessons available.
 SUPERSEDED_DONOR_ORIGINS = {
@@ -60,8 +72,7 @@ def load_history_selections(root: Path):
                 or addendum.get("version") != 1
                 or not isinstance(addendum.get("reviewer"), str)
                 or not addendum["reviewer"].strip()
-                or not isinstance(addendum.get("reviewedAt"), str)
-                or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", addendum["reviewedAt"])
+                or not is_valid_iso_date(addendum.get("reviewedAt"))
                 or addendum.get("baseManifest") != "data/learner/history-selections.json"
                 or addendum.get("baseFingerprint") != fingerprint):
             raise ValueError(f"{addendum_path}: history addendum does not match its base selections")
@@ -91,8 +102,7 @@ def load_history_selections(root: Path):
                     or set(revision_review) != {"reviewer", "reviewedAt"}
                     or not isinstance(revision_review.get("reviewer"), str)
                     or not revision_review["reviewer"].strip()
-                    or not isinstance(revision_review.get("reviewedAt"), str)
-                    or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", revision_review["reviewedAt"])):
+                    or not is_valid_iso_date(revision_review.get("reviewedAt"))):
                 raise ValueError(f"{addendum_path}: malformed history selection revision review")
         merged.extend(batch)
     characters = [selection.get("character") for selection in merged if isinstance(selection, dict)]
