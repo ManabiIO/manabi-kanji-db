@@ -13,6 +13,7 @@ from pathlib import Path
 import yaml
 
 from kanjidb.database import _assets, _imported_candidates, build, input_files
+from kanjidb.learner_explainer import load_donor_review_decisions, load_history_selections
 from kanjidb.validation import ValidationError, load_project, validate, validate_claim, validate_registry
 from kanjidb.yamlio import loads
 
@@ -97,6 +98,50 @@ class ProjectValidationTests(unittest.TestCase):
         self.assertEqual(len(approved), len(set(approved)))
         self.assertTrue(set(approved) <= revisions.keys())
         self.assertEqual(len(manifest["holds"]), 11)
+
+    def test_donor_review_addendum_preserves_receipt_and_holds_current_candidate(self) -> None:
+        manifest, addendum = load_donor_review_decisions(ROOT)
+        claim_id = "donor-2309499731cf457fe54014f0"
+        donor_claim = yaml.safe_load((ROOT / f"content/donor/{claim_id}.yaml").read_text())
+
+        self.assertIn(claim_id, manifest["approvedClaims"])
+        self.assertNotIn(claim_id, {item["id"] for item in manifest["holds"]})
+        self.assertEqual(addendum["reviewedAt"], "2026-12-01")
+        self.assertTrue(addendum["reviewer"])
+        self.assertEqual(addendum["baseFingerprint"],
+                         "a363d93d970cdd290f026674a97767c879e9c568590b096ba22088401e426e48")
+        self.assertEqual([(item["id"], item["literal"], item["kind"])
+                          for item in addendum["claimHolds"]],
+                         [(claim_id, "男", "historical-origin")])
+        self.assertTrue(addendum["claimHolds"][0]["rationale"])
+        self.assertEqual(donor_claim["status"], "candidate")
+        self.assertEqual(donor_claim["review"]["state"], "approved")
+        self.assertEqual(len(addendum["componentHolds"]), 1)
+        role_hold = addendum["componentHolds"][0]
+        self.assertEqual((role_hold["sourceSHA256"], role_hold["character"],
+                          role_hold["occurrence"], role_hold["visibleForm"],
+                          role_hold["role"], role_hold["label"]),
+                         ("d817d29345fa070ce0d17e0533f8bb0b472a87c7053c46898f99e2875a220d50",
+                          "男", "kvg:07537-g2", "力", "Meaning", "strength"))
+        self.assertTrue(role_hold["rationale"])
+        self.assertEqual(role_hold["reviewedAt"], "2026-12-01")
+        self.assertTrue(role_hold["reviewer"])
+
+    def test_history_addendum_preserves_original_selection_receipt(self) -> None:
+        selections_path = ROOT / "data/learner/history-selections.json"
+        addendum_path = ROOT / "data/learner/history-selections-addendum-2026-12-01.yaml"
+        base = json.loads(selections_path.read_text())
+        addendum = yaml.safe_load(addendum_path.read_text())
+        current = load_history_selections(ROOT)
+
+        self.assertEqual(addendum["baseFingerprint"],
+                         "e8b4859de85dea0c8e0ea9a3ea1ca8c75388c963cd4a2c0c2e11411d2b737dc1")
+        self.assertEqual([(item["character"], item["claim"]) for item in current[:len(base)]],
+                         [(item["character"], item["claim"]) for item in base])
+        self.assertEqual({item["character"] for item in current[len(base):]},
+                         {"後", "生", "間", "男", "発"})
+        self.assertEqual(addendum["reviewedAt"], "2026-12-01")
+        self.assertTrue(addendum["reviewer"])
 
     def test_upstream_source_snapshots_are_excluded_from_build_inputs(self) -> None:
         paths = input_files(ROOT)

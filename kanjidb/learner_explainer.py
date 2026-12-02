@@ -24,7 +24,54 @@ BLOCK_GLYPHS = 32
 SUPERSEDED_DONOR_ORIGINS = {
     (DONOR_SHA256, "胃", "donor-e627ef97818b01104da7ad5a"):
         "https://en.wiktionary.org/w/index.php?title=%E8%83%83&oldid=92754596#Glyph_origin",
+    (DONOR_SHA256, "男", "donor-2309499731cf457fe54014f0"):
+        "https://en.wiktionary.org/w/index.php?title=%E7%94%B7&oldid=92739176#Glyph_origin",
 }
+
+
+def load_donor_review_decisions(root: Path):
+    manifest_path = root / "data/coverage/donor-claim-review.yaml"
+    addendum_path = root / "data/coverage/donor-claim-review-addendum-2026-12-01.yaml"
+    manifest_bytes = manifest_path.read_bytes()
+    addendum = yaml.safe_load(addendum_path.read_text())
+    fingerprint = hashlib.sha256(manifest_bytes).hexdigest()
+    if (addendum.get("baseManifest") != "data/coverage/donor-claim-review.yaml"
+            or addendum.get("baseFingerprint") != fingerprint):
+        raise ValueError(f"{addendum_path}: donor review addendum does not match its historical receipt")
+    return yaml.safe_load(manifest_bytes), addendum
+
+
+def load_history_selections(root: Path):
+    manifest_path = root / "data/learner/history-selections.json"
+    addendum_path = root / "data/learner/history-selections-addendum-2026-12-01.yaml"
+    manifest_bytes = manifest_path.read_bytes()
+    addendum = yaml.safe_load(addendum_path.read_text())
+    fingerprint = hashlib.sha256(manifest_bytes).hexdigest()
+    if (addendum.get("baseManifest") != "data/learner/history-selections.json"
+            or addendum.get("baseFingerprint") != fingerprint):
+        raise ValueError(f"{addendum_path}: history addendum does not match its base selections")
+    selections = json.loads(manifest_bytes)
+    if not isinstance(selections, list) or not isinstance(addendum.get("selections"), list):
+        raise ValueError(f"{addendum_path}: history selections must be lists")
+    merged = selections + addendum["selections"]
+    characters = [selection.get("character") for selection in merged if isinstance(selection, dict)]
+    if len(characters) != len(merged) or len(set(characters)) != len(characters):
+        raise ValueError(f"{addendum_path}: duplicate or malformed history character selection")
+    return merged
+
+
+def apply_component_holds(records, holds):
+    """Neutralize only donor roles pinned by source, character, and occurrence."""
+    for hold in holds:
+        record = records.get(hold["character"])
+        if record is None or record.get("sourceSHA256") != hold["sourceSHA256"]:
+            continue
+        part = next((item for item in record.get("components", [])
+                     if item.get("id") == hold["occurrence"] and item.get("shape") == hold["visibleForm"]), None)
+        content = ((part or {}).get("roleContent") or {}).get(hold["role"]) or {}
+        if (part is not None and part.get("roles") == [hold["role"]]
+                and part.get("label") == hold["label"] and content.get("label") == hold["label"]):
+            part.update(roles=["Part"], label=None, explanation=None, roleContent={}, related=[], relatedByRole={})
 SCHEMA = """
 CREATE TABLE explainer_block(id INTEGER PRIMARY KEY, decoded_size INTEGER NOT NULL, payload BLOB NOT NULL);
 CREATE TABLE explainer_glyph(scalar INTEGER PRIMARY KEY, block_id INTEGER NOT NULL REFERENCES explainer_block(id),
@@ -263,9 +310,15 @@ def select_family_previews(records, ranked_characters):
                 _, use["previewCharacter"], use["previewClue"] = best
 
 
-def apply_compact_selections(records, research, selections):
+def apply_compact_selections(records, research, selections, *, project_root=None, component_holds=None):
     """Project exact display values from the selected approved claim and its evidence."""
     path = Path("data/learner/compact-component-selections.json")
+    if project_root is None:
+        project_root = Path(__file__).resolve().parents[1]
+    if component_holds is None:
+        _, addendum = load_donor_review_decisions(project_root)
+        component_holds = addendum["componentHolds"]
+    apply_component_holds(records, component_holds)
     for selection in selections:
         if (not isinstance(selection, dict) or set(selection) != {"claim", "revision", "textRevision"}
                 or any(not isinstance(value, str) for value in selection.values())):
@@ -432,9 +485,10 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
                 if name not in {"explanations.bin.deflate", "manifest.json", "README.md", "coverage.json"}:
                     conn.execute("INSERT INTO asset VALUES (?,?)", (name, archive.read(name)))
     holds = {}
-    decisions = yaml.safe_load((root / "data/coverage/donor-claim-review.yaml").read_text())
-    reviewed_claim_ids = {item["id"] for item in decisions["holds"]}
-    for item in decisions["holds"]:
+    decisions, addendum = load_donor_review_decisions(root)
+    claim_holds = decisions["holds"] + addendum["claimHolds"]
+    reviewed_claim_ids = {item["id"] for item in claim_holds}
+    for item in claim_holds:
         row = research.execute("SELECT kind,subject_type,subject_id,status FROM claim WHERE id=?",
                                (item["id"],)).fetchone()
         if row is None:
@@ -486,13 +540,14 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
 
     connect_new_shapes(records, (records.keys() - original) | set(repairs))
     selections = json.loads((root / "data/learner/compact-component-selections.json").read_text())
-    apply_compact_selections(records, research, selections)
+    apply_compact_selections(records, research, selections, project_root=root,
+                             component_holds=addendum["componentHolds"])
     entries = []
     block_id = 0
     applied_stories = 0
     apply_editorial_holds(records, holds, DONOR_SHA256, reviewed_claim_ids)
     connect_component_roles(records)
-    history_selections = json.loads((root / "data/learner/history-selections.json").read_text())
+    history_selections = load_history_selections(root)
     apply_history_selections(records, research, history_selections, include_claim_id=True)
     select_family_previews(records, ranked_characters or set())
     for literal, record in sorted(records.items(), key=lambda item: ord(item[0])):
