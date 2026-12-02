@@ -152,10 +152,21 @@ class ProjectValidationTests(unittest.TestCase):
             self.assertTrue(later["selections"])
         self.assertEqual(addendum["reviewedAt"], "2026-12-01")
         self.assertTrue(addendum["reviewer"])
+        dec2 = yaml.safe_load((ROOT / "data/learner/history-selections-addendum-2026-12-02.yaml").read_text())
+        self.assertEqual(dec2["reviewer"], "OpenAI Codex independent editorial review (/root/formation_second_read)")
+        self.assertEqual([(item["character"], item["claim"], item["reference"])
+                          for item in dec2["selections"]], [
+                              ("事", "historical-origin-u4e8b", "cuhk-formation-u4e8b"),
+                              ("前", "historical-origin-u524d", "cuhk-formation-u524d"),
+                              ("民", "historical-origin-u6c11", "cuhk-formation-u6c11"),
+                          ])
         amended_texts = {
             "男": "Early forms of 男 combine a field with a tool for tilling soil. In modern 男, the bottom component 力 comes from that tool shape.",
             "後": "One interpretation of an early form of 後 sees a foot tied with cord, suggesting falling behind.",
             "間": "A traditional reading of 閒 sees moonlight through a gap in a gate. The form used in Japanese today, 間, has 日 inside 門.",
+            "事": "An early written form was shared by 事, 史, 吏, and 使. Bronze inscriptions already use 事 for official duties, a sense still visible in 事務 (“office work”).",
+            "前": "An early form of 前, 歬, meant “to go forward.” Bronze inscriptions also use the character for “earlier,” a sense familiar from 前回 (“last time”).",
+            "民": "Early bronze forms of 民 include an eye shape. By then, 民 was used for “the people,” the sense in 住民 (“residents”).",
         }
         for selection in current:
             character = selection["character"]
@@ -212,6 +223,13 @@ class ProjectValidationTests(unittest.TestCase):
                 addendum_path.write_text(yaml.safe_dump(malformed, allow_unicode=True, sort_keys=False))
                 with self.assertRaisesRegex(ValueError, "history addendum"):
                     load_history_selections(root)
+            for invalid_version in (True, 1.0):
+                with self.subTest(invalid=f"non-integer batch version {invalid_version!r}"):
+                    malformed = copy.deepcopy(valid)
+                    malformed["version"] = invalid_version
+                    addendum_path.write_text(yaml.safe_dump(malformed, allow_unicode=True, sort_keys=False))
+                    with self.assertRaisesRegex(ValueError, "history addendum"):
+                        load_history_selections(root)
             with self.subTest(invalid="impossible batch review date"):
                 malformed = copy.deepcopy(valid)
                 malformed["reviewedAt"] = "2026-02-31"
