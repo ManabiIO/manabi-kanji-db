@@ -199,6 +199,57 @@ class ProjectValidationTests(unittest.TestCase):
                 )
             self.assertEqual([item["character"] for item in load_history_selections(root)], ["一", "二", "三"])
 
+            addendum_path = learner / "history-selections-addendum-2026-12-01.yaml"
+            original = addendum_path.read_text()
+            valid = yaml.safe_load(original)
+            with self.subTest(invalid="duplicate batch key"):
+                addendum_path.write_text(original + "version: 1\n")
+                with self.assertRaisesRegex(ValueError, "duplicate key"):
+                    load_history_selections(root)
+            with self.subTest(invalid="unknown batch field"):
+                malformed = copy.deepcopy(valid)
+                malformed["unexpected"] = True
+                addendum_path.write_text(yaml.safe_dump(malformed, allow_unicode=True, sort_keys=False))
+                with self.assertRaisesRegex(ValueError, "history addendum"):
+                    load_history_selections(root)
+            with self.subTest(invalid="impossible batch review date"):
+                malformed = copy.deepcopy(valid)
+                malformed["reviewedAt"] = "2026-02-31"
+                addendum_path.write_text(yaml.safe_dump(malformed, allow_unicode=True, sort_keys=False))
+                with self.assertRaisesRegex(ValueError, "history addendum"):
+                    load_history_selections(root)
+            with self.subTest(valid="leap day batch review date"):
+                leap_day = copy.deepcopy(valid)
+                leap_day["reviewedAt"] = "2024-02-29"
+                leap_day["selections"][0]["revisionReview"] = {
+                    "reviewer": "Independent reviewer", "reviewedAt": "2024-02-29",
+                }
+                addendum_path.write_text(yaml.safe_dump(leap_day, allow_unicode=True, sort_keys=False))
+                self.assertEqual([item["character"] for item in load_history_selections(root)], ["一", "二", "三"])
+            with self.subTest(invalid="unknown selection field"):
+                malformed = copy.deepcopy(valid)
+                malformed["selections"][0]["unexpected"] = True
+                addendum_path.write_text(yaml.safe_dump(malformed, allow_unicode=True, sort_keys=False))
+                with self.assertRaisesRegex(ValueError, "malformed reviewed history selection"):
+                    load_history_selections(root)
+            with self.subTest(invalid="unknown revision review field"):
+                malformed = copy.deepcopy(valid)
+                malformed["selections"][0]["revisionReview"] = {
+                    "reviewer": "Independent reviewer", "reviewedAt": "2026-12-02", "unexpected": True,
+                }
+                addendum_path.write_text(yaml.safe_dump(malformed, allow_unicode=True, sort_keys=False))
+                with self.assertRaisesRegex(ValueError, "malformed history selection revision review"):
+                    load_history_selections(root)
+            with self.subTest(invalid="impossible revision review date"):
+                malformed = copy.deepcopy(valid)
+                malformed["selections"][0]["revisionReview"] = {
+                    "reviewer": "Independent reviewer", "reviewedAt": "2026-02-31",
+                }
+                addendum_path.write_text(yaml.safe_dump(malformed, allow_unicode=True, sort_keys=False))
+                with self.assertRaisesRegex(ValueError, "malformed history selection revision review"):
+                    load_history_selections(root)
+            addendum_path.write_text(original)
+
     def test_upstream_source_snapshots_are_excluded_from_build_inputs(self) -> None:
         paths = input_files(ROOT)
         self.assertFalse(any("source-files" in path.parts for path in paths))
