@@ -145,11 +145,7 @@ class StandaloneDictionaryTests(unittest.TestCase):
         self.assertTrue(selections)
         for selection in selections:
             with self.subTest(claim=selection["claim"]):
-                required = {"claim", "revision", "textRevision"}
-                self.assertTrue(required <= set(selection))
-                self.assertLessEqual(set(selection), required | {"replaces"})
-                if "replaces" in selection:
-                    self.assertEqual(selection["replaces"], {"role": "Meaning", "label": "strength"})
+                self.assertEqual(set(selection), {"claim", "revision", "textRevision"})
                 self.assertRegex(selection["revision"], r"^[0-9a-f]{64}$")
                 self.assertRegex(selection["textRevision"], r"^[0-9a-f]{64}$")
 

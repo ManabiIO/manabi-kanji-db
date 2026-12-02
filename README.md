@@ -259,8 +259,10 @@ source backed labels.
 The [reuse catalogue](sources/reuse-scopes.json) records field and asset restrictions across
 45 researched sources. The [registry](sources/registry.yaml) records the pins used by the database.
 The [coverage manifests](data/coverage) identify imported donor rows, public passage bindings,
-component naming gaps, example-reading decisions, 180 independently approved donor claims,
-12 held revisions, and source candidates awaiting review.
+component naming gaps, example-reading decisions, 181 claims approved and 11 held in the Nov 27
+donor review receipt, and source candidates awaiting review. The Dec 1 donor-review addendum
+preserves that receipt and records the later hold on 男's donor origin and its exact 力 occurrence.
+The current learner disposition therefore has 180 approved donor lessons and 12 held revisions.
 
 ### Using a research snapshot
 

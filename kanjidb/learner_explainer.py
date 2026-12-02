@@ -27,6 +27,32 @@ SUPERSEDED_DONOR_ORIGINS = {
     (DONOR_SHA256, "男", "donor-2309499731cf457fe54014f0"):
         "https://en.wiktionary.org/w/index.php?title=%E7%94%B7&oldid=92739176#Glyph_origin",
 }
+
+
+def load_donor_review_decisions(root: Path):
+    manifest_path = root / "data/coverage/donor-claim-review.yaml"
+    addendum_path = root / "data/coverage/donor-claim-review-addendum-2026-12-01.yaml"
+    manifest_bytes = manifest_path.read_bytes()
+    addendum = yaml.safe_load(addendum_path.read_text())
+    fingerprint = hashlib.sha256(manifest_bytes).hexdigest()
+    if (addendum.get("baseManifest") != "data/coverage/donor-claim-review.yaml"
+            or addendum.get("baseFingerprint") != fingerprint):
+        raise ValueError(f"{addendum_path}: donor review addendum does not match its historical receipt")
+    return yaml.safe_load(manifest_bytes), addendum
+
+
+def apply_component_holds(records, holds):
+    """Neutralize only donor roles pinned by source, character, and occurrence."""
+    for hold in holds:
+        record = records.get(hold["character"])
+        if record is None or record.get("sourceSHA256") != hold["sourceSHA256"]:
+            continue
+        part = next((item for item in record.get("components", [])
+                     if item.get("id") == hold["occurrence"] and item.get("shape") == hold["visibleForm"]), None)
+        content = ((part or {}).get("roleContent") or {}).get(hold["role"]) or {}
+        if (part is not None and part.get("roles") == [hold["role"]]
+                and part.get("label") == hold["label"] and content.get("label") == hold["label"]):
+            part.update(roles=["Part"], label=None, explanation=None, roleContent={}, related=[], relatedByRole={})
 SCHEMA = """
 CREATE TABLE explainer_block(id INTEGER PRIMARY KEY, decoded_size INTEGER NOT NULL, payload BLOB NOT NULL);
 CREATE TABLE explainer_glyph(scalar INTEGER PRIMARY KEY, block_id INTEGER NOT NULL REFERENCES explainer_block(id),
@@ -265,22 +291,19 @@ def select_family_previews(records, ranked_characters):
                 _, use["previewCharacter"], use["previewClue"] = best
 
 
-def apply_compact_selections(records, research, selections):
+def apply_compact_selections(records, research, selections, *, project_root=None, component_holds=None):
     """Project exact display values from the selected approved claim and its evidence."""
     path = Path("data/learner/compact-component-selections.json")
+    if project_root is None:
+        project_root = Path(__file__).resolve().parents[1]
+    if component_holds is None:
+        _, addendum = load_donor_review_decisions(project_root)
+        component_holds = addendum["componentHolds"]
+    apply_component_holds(records, component_holds)
     for selection in selections:
-        required = {"claim", "revision", "textRevision"}
-        if (not isinstance(selection, dict) or not required <= set(selection)
-                or set(selection) - required - {"replaces"}
-                or any(not isinstance(selection[key], str) for key in required)):
+        if (not isinstance(selection, dict) or set(selection) != {"claim", "revision", "textRevision"}
+                or any(not isinstance(value, str) for value in selection.values())):
             raise ValueError(f"{path}: select only a claim and its semantic and localized revisions")
-        replaces = selection.get("replaces")
-        if replaces is not None and (
-            not isinstance(replaces, dict) or set(replaces) != {"role", "label"}
-            or replaces.get("role") != "Meaning"
-            or not isinstance(replaces.get("label"), str) or not replaces["label"]
-        ):
-            raise ValueError(f"{path}: role replacement must name one exact existing meaning role and label")
         claim = selection["claim"]
         row = research.execute("""
             SELECT r.character_literal, o.group_id, r.visible_form, r.role_kind, r.text
@@ -298,13 +321,6 @@ def apply_compact_selections(records, research, selections):
         part = next((p for p in record.get("components", []) if p["id"] == group_id), None)
         if part is None or part["shape"] != form or not part["strokes"]:
             raise ValueError(f"compact selection does not match drawing: {claim}")
-        if replaces is not None:
-            old_content = (part.get("roleContent") or {}).get(replaces["role"]) or {}
-            if (kind != "semantic-function" or part["roles"] != [replaces["role"]]
-                    or part.get("label") != replaces["label"]
-                    or old_content.get("label") != replaces["label"]):
-                raise ValueError(f"compact selection replacement no longer matches the recorded role: {claim}")
-            part.update(roles=["Part"], label=None, explanation=None, roleContent={}, related=[], relatedByRole={})
         if part["roles"] != ["Part"]:
             raise ValueError(f"compact selection would overwrite an existing role: {claim}")
 
@@ -349,15 +365,6 @@ def apply_compact_selections(records, research, selections):
             raise ValueError(f"unsupported compact role: {kind}")
         part.update(roles=[role], label=label, explanation=text,
                     roleContent={role: {"label": label, "explanation": text}})
-
-    # This exact donor role was independently corrected for 男. Suppress the
-    # pinned label even when its replacement selection is absent, stale, or withdrawn.
-    record = records.get("男")
-    if record is not None:
-        part = next((item for item in record.get("components", [])
-                     if item.get("id") == "kvg:07537-g2" and item.get("shape") == "力"), None)
-        if part is not None and part.get("roles") == ["Meaning"] and part.get("label") == "strength":
-            part.update(roles=["Part"], label=None, explanation=None, roleContent={}, related=[], relatedByRole={})
 
 
 def component_identity(part):
@@ -459,9 +466,10 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
                 if name not in {"explanations.bin.deflate", "manifest.json", "README.md", "coverage.json"}:
                     conn.execute("INSERT INTO asset VALUES (?,?)", (name, archive.read(name)))
     holds = {}
-    decisions = yaml.safe_load((root / "data/coverage/donor-claim-review.yaml").read_text())
-    reviewed_claim_ids = {item["id"] for item in decisions["holds"]}
-    for item in decisions["holds"]:
+    decisions, addendum = load_donor_review_decisions(root)
+    claim_holds = decisions["holds"] + addendum["claimHolds"]
+    reviewed_claim_ids = {item["id"] for item in claim_holds}
+    for item in claim_holds:
         row = research.execute("SELECT kind,subject_type,subject_id,status FROM claim WHERE id=?",
                                (item["id"],)).fetchone()
         if row is None:
@@ -513,7 +521,8 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
 
     connect_new_shapes(records, (records.keys() - original) | set(repairs))
     selections = json.loads((root / "data/learner/compact-component-selections.json").read_text())
-    apply_compact_selections(records, research, selections)
+    apply_compact_selections(records, research, selections, project_root=root,
+                             component_holds=addendum["componentHolds"])
     entries = []
     block_id = 0
     applied_stories = 0

@@ -57,9 +57,28 @@ class LearnerCompactRoleTests(unittest.TestCase):
         family = next(use for use in self.records["力"]["usedAsComponent"] if use["role"] == "Meaning")
         self.assertEqual((family["previewCharacter"], family["previewClue"]), ("男", "tilling tool"))
 
-        wrong_label = {**selection, "replaces": {"role": "Meaning", "label": "another meaning"}}
-        with self.assertRaisesRegex(ValueError, "replacement no longer matches"):
-            apply_compact_selections(self.records, self.research, [wrong_label])
+        with self.assertRaisesRegex(ValueError, "select only a claim"):
+            apply_compact_selections(self.records, self.research, [{**selection, "displayValue": "strength"}])
+
+    def test_stale_first_pass_neutralizes_donor_then_current_selection_applies(self):
+        selection = next(item for item in self.selections if item["claim"] == "semantic-function-u7537-u529b")
+        part = next(item for item in self.records["男"]["components"] if item["id"] == "kvg:07537-g2")
+        self.assertEqual((part["roles"], part["label"]), (["Meaning"], "strength"))
+        apply_compact_selections(self.records, self.research, [{**selection, "revision": "0" * 64}])
+        self.assertEqual((part["roles"], part["label"]), (["Part"], None))
+        apply_compact_selections(self.records, self.research, [selection])
+        self.assertEqual((part["roles"], part["label"]), (["Meaning"], "tilling tool"))
+
+    def test_component_hold_requires_the_exact_source_and_occurrence(self):
+        _, addendum = learner_explainer.load_donor_review_decisions(ROOT)
+        hold = addendum["componentHolds"][0]
+        for change in ({"sourceSHA256": "0" * 64}, {"occurrence": "kvg:07537-g1"},
+                       {"visibleForm": "田"}, {"label": "labor"}):
+            with self.subTest(change=change):
+                records = deepcopy(self.records)
+                part = next(item for item in records["男"]["components"] if item["id"] == "kvg:07537-g2")
+                apply_compact_selections(records, self.research, [], component_holds=[{**hold, **change}])
+                self.assertEqual((part["roles"], part["label"]), (["Meaning"], "strength"))
 
     def test_withdrawn_or_unselected_male_role_never_restores_donor_strength(self):
         selection = next(item for item in self.selections if item["claim"] == "semantic-function-u7537-u529b")
@@ -98,6 +117,7 @@ class LearnerCompactRoleTests(unittest.TestCase):
             with self.subTest(condition=condition), tempfile.TemporaryDirectory() as scratch:
                 project = Path(scratch)
                 for relative in ("data/coverage/donor-claim-review.yaml",
+                                 "data/coverage/donor-claim-review-addendum-2026-12-01.yaml",
                                  "data/learner/compact-component-selections.json",
                                  "data/learner/history-selections.json"):
                     target = project / relative
