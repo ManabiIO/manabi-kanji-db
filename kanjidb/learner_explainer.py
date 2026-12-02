@@ -43,20 +43,45 @@ def load_donor_review_decisions(root: Path):
 
 def load_history_selections(root: Path):
     manifest_path = root / "data/learner/history-selections.json"
-    addendum_path = root / "data/learner/history-selections-addendum-2026-12-01.yaml"
     manifest_bytes = manifest_path.read_bytes()
-    addendum = yaml.safe_load(addendum_path.read_text())
-    fingerprint = hashlib.sha256(manifest_bytes).hexdigest()
-    if (addendum.get("baseManifest") != "data/learner/history-selections.json"
-            or addendum.get("baseFingerprint") != fingerprint):
-        raise ValueError(f"{addendum_path}: history addendum does not match its base selections")
     selections = json.loads(manifest_bytes)
-    if not isinstance(selections, list) or not isinstance(addendum.get("selections"), list):
-        raise ValueError(f"{addendum_path}: history selections must be lists")
-    merged = selections + addendum["selections"]
+    if not isinstance(selections, list):
+        raise ValueError(f"{manifest_path}: history selections must be a list")
+    fingerprint = hashlib.sha256(manifest_bytes).hexdigest()
+    merged = list(selections)
+    addendum_paths = sorted((root / "data/learner").glob("history-selections-addendum-*.yaml"))
+    if not addendum_paths:
+        raise ValueError("data/learner: missing reviewed history selection addendum")
+    for addendum_path in addendum_paths:
+        addendum = yaml.safe_load(addendum_path.read_text())
+        if (not isinstance(addendum, dict)
+                or addendum.get("version") != 1
+                or not isinstance(addendum.get("reviewer"), str)
+                or not addendum["reviewer"].strip()
+                or not isinstance(addendum.get("reviewedAt"), str)
+                or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", addendum["reviewedAt"])
+                or addendum.get("baseManifest") != "data/learner/history-selections.json"
+                or addendum.get("baseFingerprint") != fingerprint):
+            raise ValueError(f"{addendum_path}: history addendum does not match its base selections")
+        batch = addendum.get("selections")
+        if not isinstance(batch, list):
+            raise ValueError(f"{addendum_path}: history selections must be a list")
+        for selection in batch:
+            if (not isinstance(selection, dict)
+                    or not isinstance(selection.get("character"), str)
+                    or len(selection["character"]) != 1
+                    or not isinstance(selection.get("claim"), str)
+                    or not selection["claim"]
+                    or not isinstance(selection.get("reference"), str)
+                    or not selection["reference"]
+                    or any(not isinstance(selection.get(field), str)
+                           or not re.fullmatch(r"[0-9a-f]{64}", selection[field])
+                           for field in ("revision", "textRevision"))):
+                raise ValueError(f"{addendum_path}: malformed reviewed history selection")
+        merged.extend(batch)
     characters = [selection.get("character") for selection in merged if isinstance(selection, dict)]
     if len(characters) != len(merged) or len(set(characters)) != len(characters):
-        raise ValueError(f"{addendum_path}: duplicate or malformed history character selection")
+        raise ValueError("data/learner: duplicate or malformed history character selection")
     return merged
 
 
