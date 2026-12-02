@@ -31,7 +31,6 @@ def is_valid_iso_date(value: object) -> bool:
     except ValueError:
         return False
     return True
-
 # The approved editorial correction supersedes this exact selector in the
 # content-addressed donor. Keep other Wiktionary lessons available.
 SUPERSEDED_DONOR_ORIGINS = {
@@ -69,7 +68,8 @@ def load_history_selections(root: Path):
         addendum = load(addendum_path)
         if (not isinstance(addendum, dict)
                 or set(addendum) != {"version", "reviewer", "reviewedAt", "baseManifest", "baseFingerprint", "selections"}
-                or addendum.get("version") != 1
+                or type(addendum.get("version")) is not int
+                or addendum["version"] != 1
                 or not isinstance(addendum.get("reviewer"), str)
                 or not addendum["reviewer"].strip()
                 or not is_valid_iso_date(addendum.get("reviewedAt"))
