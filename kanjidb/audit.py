@@ -59,6 +59,19 @@ def _same_revision_wiki(requested_url: str, final_url: str) -> bool:
     )
 
 
+def _is_mediawiki_url(url: str) -> bool:
+    parts = urlsplit(url)
+    host = (parts.hostname or "").casefold().rstrip(".")
+    if any(host == domain or host.endswith("." + domain) for domain in
+           ("wikimedia.org", "wikipedia.org", "wiktionary.org", "mediawiki.org")):
+        return True
+    path = unquote(parts.path).casefold()
+    return (path.startswith("/wiki/") or path.endswith("/w/index.php")
+            or _REVISION_PATH.fullmatch(path) is not None
+            or any(_REVISION_PATH.fullmatch("/wiki/" + title) for title in
+                   parse_qs(parts.query, keep_blank_values=True).get("title", [])))
+
+
 def _revision_pin_result(requested_url: str, final_url: str, registered_revision: str) -> tuple[str, str | None, str | None]:
     """Classify redirects of a revision-pinned URL before treating bytes as retrieved."""
     requested_id, requested_error = _revision_pin(requested_url)
@@ -69,7 +82,7 @@ def _revision_pin_result(requested_url: str, final_url: str, registered_revision
         expected_id = registered_revision.lstrip("0") or "0"
         if expected_id == "0":
             expected_id = None
-    if expected_id is not None and requested_id is None:
+    if expected_id is not None and requested_id is None and _is_mediawiki_url(requested_url):
         return "lost", expected_id, "registered numeric revision is missing from the source URL; manual review required"
     if requested_id is None:
         return "unrecognized", None, None

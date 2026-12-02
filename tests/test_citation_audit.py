@@ -180,6 +180,14 @@ class CitationAuditTests(unittest.TestCase):
         self.assertEqual(item["revisionPinStatus"], "lost")
         self.assertEqual(item["reviewDisposition"], "manual-review-required")
 
+    def test_numeric_non_wiki_release_revision_keeps_raw_hash_verification(self) -> None:
+        url = "https://example.test/releases/2026/data.csv"
+        item = self.run_audit(url, FakeResponse(b"pinned release bytes", "application/octet-stream", url),
+                              revision="2026")
+        self.assertEqual(item["result"], "retrieved-raw-snapshot")
+        self.assertTrue(item["hashMatches"])
+        self.assertNotIn("revisionPinStatus", item)
+
     def test_unpinned_url_with_mediawiki_modifiers_keeps_legacy_result(self) -> None:
         url = "https://example.test/wiki/Article?diff=1&direction=next"
         item = self.run_audit(url, FakeResponse(b"page", "text/html", url))
