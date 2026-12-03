@@ -103,6 +103,8 @@ counts each character once per feature and lists how many have none of the
 reported features. Formation
 review reasons identify cases that need a source or an exact Japanese occurrence.
 
+In the all-dictionary audit, each card’s `displayedOriginClaims` lists approved English origin claim IDs whose text appears on that character’s picture, formation, or history lesson. The cohort count includes each character once. A dedicated history entry also has to identify the matching claim. Historical image references are counted separately.
+
 In `written_form_pair`, `official_status = 'joyo-listed-print-form'` means the
 main table places this exact pair together in the character column.
 `official_page` gives the physical PDF page and `official_reference_id` links
@@ -145,6 +147,13 @@ claim in `approved_claim` and its sources through `claim_evidence`. The part
 retains its `Part` role, original group ID and strokes. Projection requires general naming evidence and a single marked Japanese radical
 group whose exact form belongs to the same classical family. Split groups, variants, competing names and reviewed holds
 stay out of this projection.
+
+Selected component meaning and sound clues carry `claimID`, `claimRevision`, and
+`textRevision` alongside their label and explanation in `roleContent[role]`.
+For example, the meaning clue for 言 in 読 links to `semantic-function-u8aad-u8a00`.
+Look up the English row in `approved_claim` using the ID and both revisions,
+then follow `claim_evidence` to the cited passage and drawing occurrence.
+Consumers of earlier snapshots should treat these three fields as optional.
 
 ### Historical print references
 

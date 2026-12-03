@@ -129,12 +129,34 @@ class LearnerCompactRoleTests(unittest.TestCase):
                                    and (other_part.get("canonical") or other_part["shape"]) == canonical})
                 self.assertEqual(part["relatedByRole"].get("Meaning", []), siblings)
 
+    def test_selection_errors_identify_the_file_row_and_field(self):
+        with tempfile.TemporaryDirectory() as scratch:
+            root = Path(scratch)
+            path = root / "data/learner/compact-component-selections.json"
+            path.parent.mkdir(parents=True)
+            valid = {"claim": "reviewed-claim", "revision": "a" * 64, "textRevision": "b" * 64}
+            for field, invalid in (("claim", []), ("claim", "not an ID"), ("revision", "typo"), ("textRevision", 7)):
+                with self.subTest(field=field, invalid=invalid):
+                    path.write_text(json.dumps([{**valid, field: invalid}]), encoding="utf-8")
+                    with self.assertRaises(ValueError) as error:
+                        learner_explainer.load_compact_component_selections(root)
+                    self.assertIn(f"{path}[0].{field}", str(error.exception))
+
     def test_compact_role_and_reverse_lists_use_approved_values(self):
         apply_compact_selections(self.records, self.research, self.selections)
         connect_component_roles(self.records)
         meaning, sound = self.records["働"]["components"]
         self.assertEqual((meaning["shape"], meaning["roles"], meaning["label"]), ("亻", ["Meaning"], "person"))
         self.assertEqual((sound["shape"], sound["roles"], sound["label"]), ("動", ["Sound"], "ドウ"))
+        for part, role, claim_id in ((meaning, "Meaning", "component-u50cd-person"),
+                                     (sound, "Sound", "sound-u50cd-u52d5-dou")):
+            content = part["roleContent"][role]
+            self.assertEqual(content["claimID"], claim_id)
+            row = self.research.execute("""
+                SELECT text FROM current_approved_claim
+                WHERE id=? AND revision=? AND text_revision=? AND locale='en'
+            """, (claim_id, content["claimRevision"], content["textRevision"])).fetchone()
+            self.assertEqual(row, (content["explanation"],))
         self.assertEqual(sound["readingRelationship"]["usefulExamples"], [
             {"word": "労働", "reading": "ろうどう", "kanjiReading": "どう"},
         ])

@@ -84,6 +84,39 @@ class LearnerCoverageTests(unittest.TestCase):
         self.assertEqual(report["charactersWithFeature"]["reviewedHistory"], 1)
         self.assertEqual(report["charactersWithFeature"]["wholeCharacterLesson"], 0)
 
+    def test_origin_coverage_matches_approved_text_on_the_same_english_card(self):
+        with closing(sqlite3.connect(":memory:")) as db:
+            db.executescript("""
+                CREATE TABLE kanjidic_glyph(scalar INTEGER PRIMARY KEY, payload);
+                CREATE TABLE explainer_glyph(block_id, scalar, byte_offset, byte_length);
+                CREATE TABLE explainer_block(id, payload);
+                CREATE TABLE approved_reading_example(character_literal);
+                CREATE TABLE approved_claim(subject_literal, id, text, kind, subject_type, target_language, locale);
+                INSERT INTO approved_claim VALUES
+                    ('上','above','A mark above a line.','historical-origin','character','ja','en'),
+                    ('下','below','An older sentence.','historical-origin','character','ja','en'),
+                    ('一','one','One stroke.','historical-origin','character','ja','en'),
+                    ('上','false-locale','A mark above a line.','historical-origin','character','ja','fr'),
+                    ('下','fiction','A new sentence.','mnemonic','character','ja','en');
+            """)
+            for i, (literal, card) in enumerate((
+                ("上", {"wholeCharacterLessons": [{"kind": "formation", "text": "A mark above a line."}],
+                       "takeaway": {"kind": "formation", "text": "A mark above a line."}}),
+                ("下", {"reviewedHistory": {"claimID": "below", "text": "A new sentence."},
+                       "takeaway": {"kind": "picture", "text": "A mark above a line."}}),
+                ("一", {"reviewedHistory": {"claimID": "one", "text": "One stroke."}}),
+            )):
+                glyph = {"literal": literal, "misc": {"grade": 1}}
+                db.execute("INSERT INTO kanjidic_glyph VALUES (?, ?)",
+                           (ord(literal), zlib.compress(json.dumps(glyph).encode(), wbits=-15)))
+                payload = json.dumps({"character": literal, **card}).encode()
+                db.execute("INSERT INTO explainer_block VALUES (?, ?)", (i, zlib.compress(payload, wbits=-15)))
+                db.execute("INSERT INTO explainer_glyph VALUES (?, ?, 0, ?)", (i, ord(literal), len(payload)))
+            report = learner_inventory(db, all_entries=True)
+            shown = {item["character"]: item["explainer"]["displayedOriginClaims"] for item in report["characters"]}
+            self.assertEqual(shown, {"上": ["above"], "下": [], "一": ["one"]})
+            self.assertEqual(report["cohorts"]["all"]["displayedOriginClaims"], 2)
+
     def test_all_dictionary_counts_official_examples_and_codh_by_distinct_scalar(self):
         with closing(sqlite3.connect(":memory:")) as db:
             db.executescript("""
