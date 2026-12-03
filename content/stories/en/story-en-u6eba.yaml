@@ -1,0 +1,57 @@
+---
+id: story-en-u6eba
+kind: mnemonic
+subject:
+  type: character
+  literal: 溺
+  codepoint: U+6EBA
+revision: 37b5ce012cb470423191f4a14e8e7dc329dd66d6bb162e14127052f794b81cfd
+localizedRevision: aa8f36304f80782d98dd499563d5d143c8dcc9e7a0b16091ad1e140076c93a54
+status: approved
+claimText: A boy slips into deep water and starts to go under. The archer holds out her bow and pulls him clear
+  before he drowns.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='溺']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6eba
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06eba-g1; strokes=kvg:06eba-s1,kvg:06eba-s2,kvg:06eba-s3
+- reference: kanjivg-6eba
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06eba-g3; strokes=kvg:06eba-s4,kvg:06eba-s5,kvg:06eba-s6
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 37b5ce012cb470423191f4a14e8e7dc329dd66d6bb162e14127052f794b81cfd
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:864d814b0862be98794989ceb2033d9fcc32aa1d6568123228d204595c1d956f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:864d814b0862be98794989ceb2033d9fcc32aa1d6568123228d204595c1d956f
+  rationale: The water pulls the boy beneath it and the bow provides the object that prevents drowning.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='溺']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6eba
+    occurrence: kvg:06eba-g1
+    labelClaim: visual-u6c35-water
+    authoredForm: 氵
+    crosswalk: null
+  - structure: kv-6eba
+    occurrence: kvg:06eba-g3
+    labelClaim: visual-u5f13-radical-cue
+    authoredForm: 弓
+    crosswalk: null
+  fiction: true
+  textRevision: aa8f36304f80782d98dd499563d5d143c8dcc9e7a0b16091ad1e140076c93a54

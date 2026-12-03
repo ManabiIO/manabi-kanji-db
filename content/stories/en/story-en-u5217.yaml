@@ -1,0 +1,57 @@
+---
+id: story-en-u5217
+kind: mnemonic
+subject:
+  type: character
+  literal: 列
+  codepoint: U+5217
+revision: de2a4ca09a56eb9e8045530c7e9ee1df848d92622efc7da5550eafacf4bcea56
+localizedRevision: 606cebd6f90648811eafbee0a499e5b22b2d05409ec3353aebf5505ea1f21ff0
+status: approved
+claimText: At evening, the baker uses one knife to cut a row of identical slits across the loaf, then sends it into
+  the oven.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='列']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-5217
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05217-g4; strokes=kvg:05217-s5,kvg:05217-s6
+- reference: kanjivg-5217
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05217-g3; strokes=kvg:05217-s2,kvg:05217-s3,kvg:05217-s4
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: de2a4ca09a56eb9e8045530c7e9ee1df848d92622efc7da5550eafacf4bcea56
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7ee1b01fbfea4301df141279ad6e95eb5acf762266046dbbc5f4e96b606dd54a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7ee1b01fbfea4301df141279ad6e95eb5acf762266046dbbc5f4e96b606dd54a
+  rationale: The knife makes a visible row of evenly repeated cuts in the loaf during evening baking.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='列']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-5217
+    occurrence: kvg:05217-g4
+    labelClaim: visual-u5202-knife
+    authoredForm: 刂
+    crosswalk: null
+  - structure: kv-5217
+    occurrence: kvg:05217-g3
+    labelClaim: visual-u5915-evening
+    authoredForm: 夕
+    crosswalk: null
+  fiction: true
+  textRevision: 606cebd6f90648811eafbee0a499e5b22b2d05409ec3353aebf5505ea1f21ff0

@@ -1,0 +1,58 @@
+---
+id: story-en-u731c
+kind: mnemonic
+subject:
+  type: character
+  literal: 猜
+  codepoint: U+731C
+revision: c08dadceb8e11096c377c542f91a7858833362805d4c605798deb5249369d7cd
+localizedRevision: bfa684eb3c53421fb04cf699b6c097c0ed0ba225d09dfa0709e6c20be6958ea7
+status: approved
+claimText: The beast turns blue with jealousy when its neighbor wins a ribbon. It stands in front of the photo so
+  no one can see the winner.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='猜']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-731c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0731c-g2; strokes=kvg:0731c-s10,kvg:0731c-s11,kvg:0731c-s4,kvg:0731c-s5,kvg:0731c-s6,kvg:0731c-s7,kvg:0731c-s8,kvg:0731c-s9
+- reference: kanjivg-731c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0731c-g1; strokes=kvg:0731c-s1,kvg:0731c-s2,kvg:0731c-s3
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: c08dadceb8e11096c377c542f91a7858833362805d4c605798deb5249369d7cd
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4c548ac4c814c96a1ea0c8e66d6010e033fd6fc0910eb95ab3a9ca12ac4f3cab|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4c548ac4c814c96a1ea0c8e66d6010e033fd6fc0910eb95ab3a9ca12ac4f3cab
+  rationale: The blue change dramatizes the beast's jealousy, and its attempt to hide the winner makes that emotion
+    recognizable.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='猜']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-731c
+    occurrence: kvg:0731c-g2
+    labelClaim: visual-u9752-blue
+    authoredForm: 青
+    crosswalk: null
+  - structure: kv-731c
+    occurrence: kvg:0731c-g1
+    labelClaim: visual-u2ea8-ka-radical
+    authoredForm: ⺨
+    crosswalk: null
+  fiction: true
+  textRevision: bfa684eb3c53421fb04cf699b6c097c0ed0ba225d09dfa0709e6c20be6958ea7

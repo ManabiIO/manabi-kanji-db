@@ -1,0 +1,57 @@
+---
+id: story-en-u9855
+kind: mnemonic
+subject:
+  type: character
+  literal: 顕
+  codepoint: U+9855
+revision: 308849c86d434b546967fb74df2b5ba113e724c72f9b497db2cbd33eeeb45bdb
+localizedRevision: d41ad1f3696200200d664255099fe1cf452a4417c0fb72387aff6a7c0aee377f
+status: approved
+claimText: My shell picture looks blank indoors. In the sun a blue spiral appears, starting at the smallest shell
+  and spreading outward.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='顕']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-9855
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09855-g6; strokes=kvg:09855-s12,kvg:09855-s13,kvg:09855-s14,kvg:09855-s15,kvg:09855-s16,kvg:09855-s17,kvg:09855-s18
+- reference: kanjivg-9855
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09855-g2; strokes=kvg:09855-s1,kvg:09855-s2,kvg:09855-s3,kvg:09855-s4
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 308849c86d434b546967fb74df2b5ba113e724c72f9b497db2cbd33eeeb45bdb
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:11ac05aff0109a3a5d415d3ada4d030c5244e794abdb0012c492f76ed25e86e1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:11ac05aff0109a3a5d415d3ada4d030c5244e794abdb0012c492f76ed25e86e1
+  rationale: The sun reveals a spiral in the otherwise blank shell picture, supplying a clear appearance.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='顕']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-9855
+    occurrence: kvg:09855-g6
+    labelClaim: visual-u8c9d-shell
+    authoredForm: 貝
+    crosswalk: null
+  - structure: kv-9855
+    occurrence: kvg:09855-g2
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  fiction: true
+  textRevision: d41ad1f3696200200d664255099fe1cf452a4417c0fb72387aff6a7c0aee377f

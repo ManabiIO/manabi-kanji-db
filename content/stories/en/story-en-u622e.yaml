@@ -1,0 +1,57 @@
+---
+id: story-en-u622e
+kind: mnemonic
+subject:
+  type: character
+  literal: 戮
+  codepoint: U+622E
+revision: 807c48492c7fb62721f8e0abbcb6e4253390a2aba75dd2f310f0ea9a2a8f4ed4
+localizedRevision: fcce999d751204b170f74a71a4566e0f60bd8baa4093c47608b3e84ede6c03e7
+status: approved
+claimText: A feather drops from the giant bird in the puppet play. The hero catches it on a prop spear and uses
+  the spear to kill the cardboard monster.
+targetLanguage: ja
+locale: en
+author:
+  name: Codex mnemonic draft author I
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='戮']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-622e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0622e-g6; strokes=kvg:0622e-s12,kvg:0622e-s13,kvg:0622e-s14,kvg:0622e-s15
+- reference: kanjivg-622e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0622e-g2; strokes=kvg:0622e-s1,kvg:0622e-s2,kvg:0622e-s3,kvg:0622e-s4,kvg:0622e-s5,kvg:0622e-s6
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 807c48492c7fb62721f8e0abbcb6e4253390a2aba75dd2f310f0ea9a2a8f4ed4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1f1ac9907079843f793ec87db838b11f2ab65a174100707b177633b6c9337bf9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1f1ac9907079843f793ec87db838b11f2ab65a174100707b177633b6c9337bf9
+  rationale: The feather caught on the spear introduces a distinct prop before the pretend killing occurs.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='戮']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-622e
+    occurrence: kvg:0622e-g6
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
+  - structure: kv-622e
+    occurrence: kvg:0622e-g2
+    labelClaim: visual-u7fbd-ka-radical
+    authoredForm: 羽
+    crosswalk: null
+  fiction: true
+  textRevision: fcce999d751204b170f74a71a4566e0f60bd8baa4093c47608b3e84ede6c03e7

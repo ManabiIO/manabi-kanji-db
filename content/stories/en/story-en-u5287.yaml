@@ -1,0 +1,57 @@
+---
+id: story-en-u5287
+kind: mnemonic
+subject:
+  type: character
+  literal: 劇
+  codepoint: U+5287
+revision: 13827c960202187653abccb2b339741eb18e06139229ee91d16e3c670bc26398
+localizedRevision: 7b05dcfa7b33d4c3ccaa8bf037cce04f2093352f1937f375b9b686c965c3804b
+status: approved
+claimText: In the school play, the pig waves a cardboard knife. The audience laughs when it folds right in half
+  against the stage curtain.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='劇']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-5287
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05287-g7; strokes=kvg:05287-s14,kvg:05287-s15
+- reference: kanjivg-5287
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05287-g6; strokes=kvg:05287-s10,kvg:05287-s11,kvg:05287-s12,kvg:05287-s13,kvg:05287-s7,kvg:05287-s8,kvg:05287-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 13827c960202187653abccb2b339741eb18e06139229ee91d16e3c670bc26398
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f881f82be4f8640c51a696941fa959df07496dbe8e665411ecdcdf72652d935|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f881f82be4f8640c51a696941fa959df07496dbe8e665411ecdcdf72652d935
+  rationale: The pig's folding cardboard knife and the audience's laughter place the action inside a play.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='劇']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-5287
+    occurrence: kvg:05287-g7
+    labelClaim: visual-u5202-knife
+    authoredForm: 刂
+    crosswalk: null
+  - structure: kv-5287
+    occurrence: kvg:05287-g6
+    labelClaim: visual-u8c55-pig
+    authoredForm: 豕
+    crosswalk: null
+  fiction: true
+  textRevision: 7b05dcfa7b33d4c3ccaa8bf037cce04f2093352f1937f375b9b686c965c3804b

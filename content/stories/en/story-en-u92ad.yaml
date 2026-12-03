@@ -1,0 +1,57 @@
+---
+id: story-en-u92ad
+kind: mnemonic
+subject:
+  type: character
+  literal: 銭
+  codepoint: U+92AD
+revision: 8610c2e1b395507f9e20c8fc36bde31a8b6500ce785028c56b0864e87d5ec669
+localizedRevision: ebaab0ec1f00f8dcfb8ece09f33273776a6cd99a382c3726c68c1c4af6749e24
+status: approved
+claimText: A smith presses a spear design into a metal coin. A shopkeeper knows which side is up by feeling the
+  tiny raised point.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='銭']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-92ad
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:092ad-g1; strokes=kvg:092ad-s1,kvg:092ad-s2,kvg:092ad-s3,kvg:092ad-s4,kvg:092ad-s5,kvg:092ad-s6,kvg:092ad-s7,kvg:092ad-s8
+- reference: kanjivg-92ad
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:092ad-g6; strokes=kvg:092ad-s11,kvg:092ad-s12,kvg:092ad-s13,kvg:092ad-s14
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 8610c2e1b395507f9e20c8fc36bde31a8b6500ce785028c56b0864e87d5ec669
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e4d8c07046c3788283b462c712a7f7197c4c8677067648295049f86b22e193e6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e4d8c07046c3788283b462c712a7f7197c4c8677067648295049f86b22e193e6
+  rationale: The metal coin's raised spear design marks one face and makes it recognizable by touch.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='銭']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-92ad
+    occurrence: kvg:092ad-g1
+    labelClaim: visual-u91d1-metal
+    authoredForm: 金
+    crosswalk: null
+  - structure: kv-92ad
+    occurrence: kvg:092ad-g6
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
+  fiction: true
+  textRevision: ebaab0ec1f00f8dcfb8ece09f33273776a6cd99a382c3726c68c1c4af6749e24

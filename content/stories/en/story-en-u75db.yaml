@@ -1,0 +1,57 @@
+---
+id: story-en-u75db
+kind: mnemonic
+subject:
+  type: character
+  literal: 痛
+  codepoint: U+75DB
+revision: 173c17c873df7932b0409b9cfde496263cf4bdc6ee27ac60e8145e82200d187a
+localizedRevision: 2d398f55b5c341e86e51bd180e45b7b4b0b6862d8d78c213234ed2a2f841abab
+status: approved
+claimText: While I'm sick the nurse tells me to use a bell. The pain in my throat makes ringing it much easier than
+  calling.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='痛']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-75db
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:075db-g1; strokes=kvg:075db-s1,kvg:075db-s2,kvg:075db-s3,kvg:075db-s4,kvg:075db-s5
+- reference: kanjivg-75db
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:075db-g4; strokes=kvg:075db-s10,kvg:075db-s11,kvg:075db-s12,kvg:075db-s8,kvg:075db-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 173c17c873df7932b0409b9cfde496263cf4bdc6ee27ac60e8145e82200d187a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b340f3ff3301bd03f708010a67a68e2af8436cf1863af4285bb4594e452c8bca|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b340f3ff3301bd03f708010a67a68e2af8436cf1863af4285bb4594e452c8bca
+  rationale: The sickness creates real throat pain, which explains why the patient uses the bell instead of speaking.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='痛']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-75db
+    occurrence: kvg:075db-g1
+    labelClaim: visual-u7592-ka-radical
+    authoredForm: 疒
+    crosswalk: null
+  - structure: kv-75db
+    occurrence: kvg:075db-g4
+    labelClaim: visual-u7528-radical-cue
+    authoredForm: 用
+    crosswalk: null
+  fiction: true
+  textRevision: 2d398f55b5c341e86e51bd180e45b7b4b0b6862d8d78c213234ed2a2f841abab

@@ -1,0 +1,57 @@
+---
+id: story-en-u868a
+kind: mnemonic
+subject:
+  type: character
+  literal: 蚊
+  codepoint: U+868A
+revision: 88741e96a32d76a801f42f05fb6ce1d2cdd0ba2255fc589562e006c2081bf978
+localizedRevision: e13b88d92693559d23f150732b8ebeeacbf459bd93823d544058580371c60939
+status: approved
+claimText: My letter ends in a crooked line. A whining insect has just bitten my writing hand. I slap the mosquito
+  and leave an inky palm print.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蚊']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-868a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0868a-g1; strokes=kvg:0868a-s1,kvg:0868a-s2,kvg:0868a-s3,kvg:0868a-s4,kvg:0868a-s5,kvg:0868a-s6
+- reference: kanjivg-868a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0868a-g5; strokes=kvg:0868a-s10,kvg:0868a-s7,kvg:0868a-s8,kvg:0868a-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: 88741e96a32d76a801f42f05fb6ce1d2cdd0ba2255fc589562e006c2081bf978
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c619c7d344602676246305cd438e12331236be261ebd3d8269e9c509eaf7b1b8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c619c7d344602676246305cd438e12331236be261ebd3d8269e9c509eaf7b1b8
+  rationale: The letter records the interruption, and the insect's whine and bite make the mosquito the cause.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蚊']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-868a
+    occurrence: kvg:0868a-g1
+    labelClaim: visual-u866b-radical-cue
+    authoredForm: 虫
+    crosswalk: null
+  - structure: kv-868a
+    occurrence: kvg:0868a-g5
+    labelClaim: visual-u6587-radical-cue
+    authoredForm: 文
+    crosswalk: null
+  fiction: true
+  textRevision: e13b88d92693559d23f150732b8ebeeacbf459bd93823d544058580371c60939

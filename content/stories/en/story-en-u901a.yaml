@@ -1,0 +1,56 @@
+---
+id: story-en-u901a
+kind: mnemonic
+subject:
+  type: character
+  literal: 通
+  codepoint: U+901A
+revision: ffb7318afc48369bf22694ab6ac6dfbefbd399008448f9de9f7d80613e488071
+localizedRevision: e9130bc01f99b0dbf905cda9cd002e0694abdb072e11dee00de8c2facf48ccff
+status: approved
+claimText: You can walk up to the turnstile all you like. To pass through, you have to use the brass token.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='通']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-901a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0901a-g4; strokes=kvg:0901a-s10,kvg:0901a-s8,kvg:0901a-s9
+- reference: kanjivg-901a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0901a-g3; strokes=kvg:0901a-s3,kvg:0901a-s4,kvg:0901a-s5,kvg:0901a-s6,kvg:0901a-s7
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: ffb7318afc48369bf22694ab6ac6dfbefbd399008448f9de9f7d80613e488071
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7a3131ee562b0dd45cc7fdb67f459893be5903ca332c5af49725cca8658874b6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7a3131ee562b0dd45cc7fdb67f459893be5903ca332c5af49725cca8658874b6
+  rationale: Walking up to the turnstile and using a token changes approach into actual passage.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='通']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-901a
+    occurrence: kvg:0901a-g4
+    labelClaim: visual-u2ecc-walk
+    authoredForm: ⻌
+    crosswalk: null
+  - structure: kv-901a
+    occurrence: kvg:0901a-g3
+    labelClaim: visual-u7528-radical-cue
+    authoredForm: 用
+    crosswalk: null
+  fiction: true
+  textRevision: e9130bc01f99b0dbf905cda9cd002e0694abdb072e11dee00de8c2facf48ccff

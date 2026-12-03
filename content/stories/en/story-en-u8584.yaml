@@ -1,0 +1,57 @@
+---
+id: story-en-u8584
+kind: mnemonic
+subject:
+  type: character
+  literal: 薄
+  codepoint: U+8584
+revision: a868ee1b0b2e768b9f10508513688d70d11cf9ae44ba8a96150dd3cdb9744479
+localizedRevision: 3cae8a71a356c69dd282efd25dff60a1d41ed39e3715e99de7d7e988e5096b20
+status: approved
+claimText: Muddy water pours across the grass. When clean rain dilutes the puddle, green blades show through the
+  brown.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='薄']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8584
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08584-g1; strokes=kvg:08584-s1,kvg:08584-s2,kvg:08584-s3
+- reference: kanjivg-8584
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08584-g3; strokes=kvg:08584-s4,kvg:08584-s5,kvg:08584-s6
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: a868ee1b0b2e768b9f10508513688d70d11cf9ae44ba8a96150dd3cdb9744479
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6606ada2ce6281f0b99fe54fc3231610035efc1c0f1e3e63c8bf1dcfd40dd23f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6606ada2ce6281f0b99fe54fc3231610035efc1c0f1e3e63c8bf1dcfd40dd23f
+  rationale: Clear water dilutes the muddy puddle until grass shows through it.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='薄']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8584
+    occurrence: kvg:08584-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-8584
+    occurrence: kvg:08584-g3
+    labelClaim: visual-u6c35-water
+    authoredForm: 氵
+    crosswalk: null
+  fiction: true
+  textRevision: 3cae8a71a356c69dd282efd25dff60a1d41ed39e3715e99de7d7e988e5096b20

@@ -1,0 +1,57 @@
+---
+id: story-en-u8fa3
+kind: mnemonic
+subject:
+  type: character
+  literal: 辣
+  codepoint: U+8FA3
+revision: 29d65acf40c2428c09b972f026392541864b6de857f8c099d938c6bf3b2a976f
+localizedRevision: 8ef4f0ef25cdc3720785fa65efc9e124e605321d5bc55f5b5c00166555340840
+status: approved
+claimText: The chef drops ten peppers into the pot. One spoonful leaves my mouth burning. This soup is entirely
+  too spicy for me.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='辣']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-8fa3
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08fa3-g8; strokes=kvg:08fa3-s10,kvg:08fa3-s11,kvg:08fa3-s9
+- reference: kanjivg-8fa3
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08fa3-g5; strokes=kvg:08fa3-s6,kvg:08fa3-s7
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 29d65acf40c2428c09b972f026392541864b6de857f8c099d938c6bf3b2a976f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d441e49b5af5f7c9a46a416a7b2abe92deee33aef9908202c9943b0b518926c5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d441e49b5af5f7c9a46a416a7b2abe92deee33aef9908202c9943b0b518926c5
+  rationale: Ten peppers lead to a burning mouth, making the soup’s spiciness the direct result.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='辣']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-8fa3
+    occurrence: kvg:08fa3-g8
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-8fa3
+    occurrence: kvg:08fa3-g5
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  fiction: true
+  textRevision: 8ef4f0ef25cdc3720785fa65efc9e124e605321d5bc55f5b5c00166555340840

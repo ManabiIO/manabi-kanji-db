@@ -1,0 +1,57 @@
+---
+id: story-en-u888b
+kind: mnemonic
+subject:
+  type: character
+  literal: 袋
+  codepoint: U+888B
+revision: 9d422334bad5205a0862eb44068e74b905108919b36108abc56a74e71964c2a8
+localizedRevision: 49099d82d10160d73b38775a8783a3576271726420dcf7667d6f44a1a7f47486
+status: approved
+claimText: A traveler turns an old shirt into a bag by sewing the hem shut. Her friend puts the supplies in before
+  she knots the sleeves.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='袋']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-888b
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0888b-g5; strokes=kvg:0888b-s10,kvg:0888b-s11,kvg:0888b-s6,kvg:0888b-s7,kvg:0888b-s8,kvg:0888b-s9
+- reference: kanjivg-888b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0888b-g2; strokes=kvg:0888b-s1,kvg:0888b-s2
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 9d422334bad5205a0862eb44068e74b905108919b36108abc56a74e71964c2a8
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:43ef0ee6b273ff9f6a4d8ec0b86117e4b0622f1bfa78b7baae5714ab1f734eb5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:43ef0ee6b273ff9f6a4d8ec0b86117e4b0622f1bfa78b7baae5714ab1f734eb5
+  rationale: One person sews the old clothing into a functional bag and the other loads it.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='袋']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-888b
+    occurrence: kvg:0888b-g5
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衣
+    crosswalk: null
+  - structure: kv-888b
+    occurrence: kvg:0888b-g2
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
+  fiction: true
+  textRevision: 49099d82d10160d73b38775a8783a3576271726420dcf7667d6f44a1a7f47486

@@ -1,0 +1,57 @@
+---
+id: story-en-u7206
+kind: mnemonic
+subject:
+  type: character
+  literal: 爆
+  codepoint: U+7206
+revision: 952ccc874644ad530bcb5e0d9addfa808c593169b7dd3af523df5741d0187c06
+localizedRevision: 0f03e5e8e90da0adec437a94f9aa773fc09f6e551773026c7084ee79cf8bdabf
+status: approved
+claimText: The fire warms eight kernels in the pan. They pop one by one, and the eighth flips the loose lid onto
+  the counter.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='爆']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-7206
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07206-g1; strokes=kvg:07206-s1,kvg:07206-s2,kvg:07206-s3,kvg:07206-s4
+- reference: kanjivg-7206
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07206-g7; strokes=kvg:07206-s13,kvg:07206-s14
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 952ccc874644ad530bcb5e0d9addfa808c593169b7dd3af523df5741d0187c06
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7a5943548a53a1e415738d1242322b426d3c26410b7427881f0b4b0b85529266|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7a5943548a53a1e415738d1242322b426d3c26410b7427881f0b4b0b85529266
+  rationale: Fire makes the kernels pop individually, with the final one visibly moving the lid.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='爆']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-7206
+    occurrence: kvg:07206-g1
+    labelClaim: visual-u706b-fire
+    authoredForm: 火
+    crosswalk: null
+  - structure: kv-7206
+    occurrence: kvg:07206-g7
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
+  fiction: true
+  textRevision: 0f03e5e8e90da0adec437a94f9aa773fc09f6e551773026c7084ee79cf8bdabf

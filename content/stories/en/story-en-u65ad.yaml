@@ -1,0 +1,57 @@
+---
+id: story-en-u65ad
+kind: mnemonic
+subject:
+  type: character
+  literal: 断
+  codepoint: U+65AD
+revision: b04c2c0725e5bf34ef95aca1505288c3cd32be9986be1d5098cbbaf4bd4070dc
+localizedRevision: d3581bdd253abbc2808f8b6e8f31c45a0379a521bb65b1453bc961a93787e6c6
+status: approved
+claimText: The cook uses an ax to cut through a giant block of pressed rice, splitting it neatly into two white
+  slabs.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='断']/reading_meaning/rmgroup[1]/meaning[10]
+- reference: kanjivg-65ad
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:065ad-g3; strokes=kvg:065ad-s10,kvg:065ad-s11,kvg:065ad-s8,kvg:065ad-s9
+- reference: kanjivg-65ad
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:065ad-g2; strokes=kvg:065ad-s1,kvg:065ad-s2,kvg:065ad-s3,kvg:065ad-s4,kvg:065ad-s5,kvg:065ad-s6
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: b04c2c0725e5bf34ef95aca1505288c3cd32be9986be1d5098cbbaf4bd4070dc
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ea2ff9b6791e738941d2e07e1d1b932d7ec2c9a184a6c82b3a07f44e6d8ce834|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ea2ff9b6791e738941d2e07e1d1b932d7ec2c9a184a6c82b3a07f44e6d8ce834
+  rationale: The ax splits the block of rice, making both the act of cutting and the result visible.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='断']/reading_meaning/rmgroup[1]/meaning[10]
+  occurrences:
+  - structure: kv-65ad
+    occurrence: kvg:065ad-g3
+    labelClaim: visual-u65a4-ax
+    authoredForm: 斤
+    crosswalk: null
+  - structure: kv-65ad
+    occurrence: kvg:065ad-g2
+    labelClaim: visual-u7c73-radical-cue
+    authoredForm: 米
+    crosswalk: null
+  fiction: true
+  textRevision: d3581bdd253abbc2808f8b6e8f31c45a0379a521bb65b1453bc961a93787e6c6

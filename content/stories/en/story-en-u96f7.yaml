@@ -1,0 +1,57 @@
+---
+id: story-en-u96f7
+kind: mnemonic
+subject:
+  type: character
+  literal: 雷
+  codepoint: U+96F7
+revision: 97c265e45024d6b3c41092717a8dc877d35311b8e91a7410f7dc167d9322b6dc
+localizedRevision: a4df3e63bbfb06595c279f2d5c8fcf5141a486c4e7ce8799101ce78056732aa6
+status: approved
+claimText: Rain drums on the flooded rice field. Then a crack of thunder shakes the water, leaving rings even where
+  no drops fall.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='雷']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-96f7
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:096f7-g2; strokes=kvg:096f7-s10,kvg:096f7-s11,kvg:096f7-s12,kvg:096f7-s13,kvg:096f7-s9
+- reference: kanjivg-96f7
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:096f7-g1; strokes=kvg:096f7-s1,kvg:096f7-s2,kvg:096f7-s3,kvg:096f7-s4,kvg:096f7-s5,kvg:096f7-s6,kvg:096f7-s7,kvg:096f7-s8
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: 97c265e45024d6b3c41092717a8dc877d35311b8e91a7410f7dc167d9322b6dc
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:313d0be81db8fd7b71230fa260e62bb43420b9141308b540260abfecadd6135e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:313d0be81db8fd7b71230fa260e62bb43420b9141308b540260abfecadd6135e
+  rationale: The rain establishes the storm over the rice field, and the thunder adds a distinct visible vibration.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='雷']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-96f7
+    occurrence: kvg:096f7-g2
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  - structure: kv-96f7
+    occurrence: kvg:096f7-g1
+    labelClaim: visual-u96e8-radical-cue
+    authoredForm: 雨
+    crosswalk: null
+  fiction: true
+  textRevision: a4df3e63bbfb06595c279f2d5c8fcf5141a486c4e7ce8799101ce78056732aa6

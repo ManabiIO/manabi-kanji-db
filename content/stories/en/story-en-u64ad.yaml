@@ -1,0 +1,57 @@
+---
+id: story-en-u64ad
+kind: mnemonic
+subject:
+  type: character
+  literal: 播
+  codepoint: U+64AD
+revision: db6576ca45f7f7844d8d8bd78034ff4e9ebf11776d5860bc32b7b4198e412b6c
+localizedRevision: 9bdc3de86a9c0d48dc6d9f61b00ecc57c219d468c91c912e76f8124110d2d052
+status: approved
+claimText: A hand scatters seed in a straight line across the rice field. The next rain settles every seed into
+  the mud.
+targetLanguage: ja
+locale: en
+author:
+  name: Codex mnemonic draft author I
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='播']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-64ad
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:064ad-g1; strokes=kvg:064ad-s1,kvg:064ad-s2,kvg:064ad-s3
+- reference: kanjivg-64ad
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:064ad-g6; strokes=kvg:064ad-s11,kvg:064ad-s12,kvg:064ad-s13,kvg:064ad-s14,kvg:064ad-s15
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: db6576ca45f7f7844d8d8bd78034ff4e9ebf11776d5860bc32b7b4198e412b6c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0e88887996ead6f5fb92f77b29a4f8e508bca9db5d2078c61d04785b5af4087f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0e88887996ead6f5fb92f77b29a4f8e508bca9db5d2078c61d04785b5af4087f
+  rationale: The hand sows seeds across the rice field and the next rain seats them in the soil.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='播']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-64ad
+    occurrence: kvg:064ad-g1
+    labelClaim: visual-u624c-hand
+    authoredForm: 扌
+    crosswalk: null
+  - structure: kv-64ad
+    occurrence: kvg:064ad-g6
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  fiction: true
+  textRevision: 9bdc3de86a9c0d48dc6d9f61b00ecc57c219d468c91c912e76f8124110d2d052

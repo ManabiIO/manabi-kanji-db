@@ -1,0 +1,57 @@
+---
+id: story-en-u9001
+kind: mnemonic
+subject:
+  type: character
+  literal: 送
+  codepoint: U+9001
+revision: 2dc239f5ef6845c19508ac7347315aef8fcec717356886d20c8a091d294de529
+localizedRevision: 3a8dd3c330303c9379b92f1192e8038f69919d1806438fba8218e543a9c95f07
+status: approved
+claimText: At the post office I walk the big parcel right onto the freight scale. It takes half a sheet of stamps
+  to send it.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='送']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-9001
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09001-g4; strokes=kvg:09001-s7,kvg:09001-s8,kvg:09001-s9
+- reference: kanjivg-9001
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09001-g3; strokes=kvg:09001-s4,kvg:09001-s5,kvg:09001-s6
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 2dc239f5ef6845c19508ac7347315aef8fcec717356886d20c8a091d294de529
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:35a793164043c5461b43aeb0c0a026b37b314b759e59d8449ae8b82f5c37ebfd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:35a793164043c5461b43aeb0c0a026b37b314b759e59d8449ae8b82f5c37ebfd
+  rationale: The sender walks a conspicuously big parcel to the scale and buys postage to send it.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='送']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-9001
+    occurrence: kvg:09001-g4
+    labelClaim: visual-u2ecc-walk
+    authoredForm: ⻌
+    crosswalk: null
+  - structure: kv-9001
+    occurrence: kvg:09001-g3
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
+  fiction: true
+  textRevision: 3a8dd3c330303c9379b92f1192e8038f69919d1806438fba8218e543a9c95f07

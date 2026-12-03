@@ -1,0 +1,57 @@
+---
+id: story-en-u8457
+kind: mnemonic
+subject:
+  type: character
+  literal: 著
+  codepoint: U+8457
+revision: 8620774c4861a51e9fd9fa972b547714c2764fb18cb015172c1c41815da987db
+localizedRevision: d1e520dcefc13a6a2606da409be9b074bbb34ab18f058380d0d2a6cdef1f4f14
+status: approved
+claimText: She writes in the grass until the sun moves off her page. Then she shifts the blanket and keeps going
+  without losing the sentence.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='著']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-8457
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08457-g1; strokes=kvg:08457-s1,kvg:08457-s2,kvg:08457-s3
+- reference: kanjivg-8457
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08457-g5; strokes=kvg:08457-s10,kvg:08457-s11,kvg:08457-s8,kvg:08457-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 8620774c4861a51e9fd9fa972b547714c2764fb18cb015172c1c41815da987db
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f120cfe6d162b32629cd98525711760708c271e60e26b7dcf46cb9f047f0feb6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f120cfe6d162b32629cd98525711760708c271e60e26b7dcf46cb9f047f0feb6
+  rationale: She writes in the grass and follows the sunlight before continuing the very same sentence.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='著']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-8457
+    occurrence: kvg:08457-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-8457
+    occurrence: kvg:08457-g5
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  fiction: true
+  textRevision: d1e520dcefc13a6a2606da409be9b074bbb34ab18f058380d0d2a6cdef1f4f14

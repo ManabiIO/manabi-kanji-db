@@ -1,0 +1,57 @@
+---
+id: story-en-u7d76
+kind: mnemonic
+subject:
+  type: character
+  literal: 絶
+  codepoint: U+7D76
+revision: 36603b59fcc4162f5d72a50fd9a04b26e94d6f461b0e9cce287ba6c9d7bdc413
+localizedRevision: 86ea6433398fc18255e453509556aaad094708b15e2f7f03a1c4d9e5660b99b7
+status: approved
+claimText: The kite pulls a rainbow-colored thread tighter and tighter. It finally severs where the color changes
+  from red to green.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='絶']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-7d76
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07d76-g1; strokes=kvg:07d76-s1,kvg:07d76-s2,kvg:07d76-s3,kvg:07d76-s4,kvg:07d76-s5,kvg:07d76-s6
+- reference: kanjivg-7d76
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07d76-g2; strokes=kvg:07d76-s10,kvg:07d76-s11,kvg:07d76-s12,kvg:07d76-s7,kvg:07d76-s8,kvg:07d76-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: 36603b59fcc4162f5d72a50fd9a04b26e94d6f461b0e9cce287ba6c9d7bdc413
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:432241d9b36283e2f0ab8103e1e0e934e6f0656277b17ca6a4134fab49cc09bb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:432241d9b36283e2f0ab8103e1e0e934e6f0656277b17ca6a4134fab49cc09bb
+  rationale: The thread snaps under tension right at a visible color boundary.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='絶']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-7d76
+    occurrence: kvg:07d76-g1
+    labelClaim: visual-u7cf8-thread
+    authoredForm: 糸
+    crosswalk: null
+  - structure: kv-7d76
+    occurrence: kvg:07d76-g2
+    labelClaim: visual-u8272-radical-cue
+    authoredForm: 色
+    crosswalk: null
+  fiction: true
+  textRevision: 86ea6433398fc18255e453509556aaad094708b15e2f7f03a1c4d9e5660b99b7

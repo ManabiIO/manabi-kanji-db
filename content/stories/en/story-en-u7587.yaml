@@ -1,0 +1,57 @@
+---
+id: story-en-u7587
+kind: mnemonic
+subject:
+  type: character
+  literal: 疇
+  codepoint: U+7587
+revision: e35df2df04b973137f4e3bca1ceb6c77f13246eed9bc462d759738ac55fcfd7a
+localizedRevision: c3d344a911e6134db9a647d1363a7c5357692cdecb0cd13937e97dca5fe6849d
+status: approved
+claimText: The farmer calls out the names above the rice plots. Every plot with the same name holds rice of the
+  same kind.
+targetLanguage: ja
+locale: en
+author:
+  name: Codex mnemonic draft author I
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='疇']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-7587
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07587-g1; strokes=kvg:07587-s1,kvg:07587-s2,kvg:07587-s3,kvg:07587-s4,kvg:07587-s5
+- reference: kanjivg-7587
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07587-g7; strokes=kvg:07587-s14,kvg:07587-s15,kvg:07587-s16
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: e35df2df04b973137f4e3bca1ceb6c77f13246eed9bc462d759738ac55fcfd7a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7df1c77895085996e0169b64b8fe8f9e83a79ec436b4ad8e88d2074767622173|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7df1c77895085996e0169b64b8fe8f9e83a79ec436b4ad8e88d2074767622173
+  rationale: The farmer’s spoken labels identify plots containing the same kind of rice.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='疇']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-7587
+    occurrence: kvg:07587-g1
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  - structure: kv-7587
+    occurrence: kvg:07587-g7
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: c3d344a911e6134db9a647d1363a7c5357692cdecb0cd13937e97dca5fe6849d

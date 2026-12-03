@@ -1,0 +1,57 @@
+---
+id: story-en-u59eb
+kind: mnemonic
+subject:
+  type: character
+  literal: 姫
+  codepoint: U+59EB
+revision: 5163eae69c6650f195cda045c35a353ce717dd66ef5d7961b65848bd398d1826
+localizedRevision: 85467b31e8ac698cc6eb18bc67fb3210bc0d8229b5b15568f13d2cff6ed6d08b
+status: approved
+claimText: The royal retainer holds a muddy boot while the woman fits a glass slipper. The retainer bows when he
+  recognizes the missing princess.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='姫']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-59eb
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:059eb-g1; strokes=kvg:059eb-s1,kvg:059eb-s2,kvg:059eb-s3
+- reference: kanjivg-59eb
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:059eb-g2; strokes=kvg:059eb-s10,kvg:059eb-s4,kvg:059eb-s5,kvg:059eb-s6,kvg:059eb-s7,kvg:059eb-s8,kvg:059eb-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: 5163eae69c6650f195cda045c35a353ce717dd66ef5d7961b65848bd398d1826
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bf8f1e06a32caa24c8a21a429a4e84f5bb9c8420ed15b8ce68c77761e29dd6df|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bf8f1e06a32caa24c8a21a429a4e84f5bb9c8420ed15b8ce68c77761e29dd6df
+  rationale: The woman fits the glass slipper, and the retainer's bow marks the moment he recognizes the princess.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='姫']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-59eb
+    occurrence: kvg:059eb-g1
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  - structure: kv-59eb
+    occurrence: kvg:059eb-g2
+    labelClaim: visual-u81e3-radical-cue
+    authoredForm: 臣
+    crosswalk: null
+  fiction: true
+  textRevision: 85467b31e8ac698cc6eb18bc67fb3210bc0d8229b5b15568f13d2cff6ed6d08b

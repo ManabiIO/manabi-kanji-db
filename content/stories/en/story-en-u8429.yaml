@@ -1,0 +1,57 @@
+---
+id: story-en-u8429
+kind: mnemonic
+subject:
+  type: character
+  literal: 萩
+  codepoint: U+8429
+revision: 9f78120d5126b73b34fcaa756e89420c20735abe55b2773e81565e1046a7efbe
+localizedRevision: ee976d3e88436fd11ce9b4638d3d80fc1ea55bb4b717b242d897eea3fc6a6ef9
+status: approved
+claimText: Purple bush clover leans across the grass at the edge of the grain field. The grain is cut, but its drooping
+  flowers stay standing.
+targetLanguage: ja
+locale: en
+author:
+  name: Codex mnemonic draft author I
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='萩']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8429
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08429-g1; strokes=kvg:08429-s1,kvg:08429-s2,kvg:08429-s3
+- reference: kanjivg-8429
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08429-g4; strokes=kvg:08429-s4,kvg:08429-s5,kvg:08429-s6,kvg:08429-s7,kvg:08429-s8
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 9f78120d5126b73b34fcaa756e89420c20735abe55b2773e81565e1046a7efbe
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9d6fc12bfd8208e5f85c644197e9a0ec4c3778e30cf916f11b830ba341d65fa9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9d6fc12bfd8208e5f85c644197e9a0ec4c3778e30cf916f11b830ba341d65fa9
+  rationale: The bush clover’s drooping purple flowers survive as the surrounding grain is cut.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='萩']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8429
+    occurrence: kvg:08429-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-8429
+    occurrence: kvg:08429-g4
+    labelClaim: visual-u79be-grain
+    authoredForm: 禾
+    crosswalk: null
+  fiction: true
+  textRevision: ee976d3e88436fd11ce9b4638d3d80fc1ea55bb4b717b242d897eea3fc6a6ef9

@@ -1,0 +1,57 @@
+---
+id: story-en-u60a3
+kind: mnemonic
+subject:
+  type: character
+  literal: 患
+  codepoint: U+60A3
+revision: 729d6c7ac26a7ab893e1c22128dc976581408a0b39a29319c64dce1d1f2ac1c0
+localizedRevision: 86777bca58cf81cc419d74183bf75941dbaeeca6366c76af4ebbcd98e1aa978b
+status: approved
+claimText: Her mouth goes dry whenever the heart condition flares up. She sits still until the racing pulse returns
+  to normal.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='患']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-60a3
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:060a3-g6; strokes=kvg:060a3-s10,kvg:060a3-s11,kvg:060a3-s8,kvg:060a3-s9
+- reference: kanjivg-60a3
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:060a3-g2; strokes=kvg:060a3-s1,kvg:060a3-s2,kvg:060a3-s3
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 729d6c7ac26a7ab893e1c22128dc976581408a0b39a29319c64dce1d1f2ac1c0
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4d0a5e45d84952aaf2e40aadf9c0a1b8594b352b928296d9a40b30bde3af860f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4d0a5e45d84952aaf2e40aadf9c0a1b8594b352b928296d9a40b30bde3af860f
+  rationale: The mouth's dryness accompanies a repeated episode of the heart condition.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='患']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-60a3
+    occurrence: kvg:060a3-g6
+    labelClaim: visual-u5fc3-heart
+    authoredForm: 心
+    crosswalk: null
+  - structure: kv-60a3
+    occurrence: kvg:060a3-g2
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 86777bca58cf81cc419d74183bf75941dbaeeca6366c76af4ebbcd98e1aa978b

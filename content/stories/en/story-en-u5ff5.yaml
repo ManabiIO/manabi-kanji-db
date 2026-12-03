@@ -1,0 +1,57 @@
+---
+id: story-en-u5ff5
+kind: mnemonic
+subject:
+  type: character
+  literal: 念
+  codepoint: U+5FF5
+revision: d8a661ad120670bd25e4ba13223c922ca39fba6aaa40768ccc43fb8adc3fa288
+localizedRevision: 30a738b33f852a9841d880eb71b4510718a7f83de4681b0cec1604872ddb097a
+status: approved
+claimText: A person cuts a heart from red paper, writes one wish inside and folds it shut before hanging it from
+  the wishing tree.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='念']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5ff5
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05ff5-g5; strokes=kvg:05ff5-s5,kvg:05ff5-s6,kvg:05ff5-s7,kvg:05ff5-s8
+- reference: kanjivg-5ff5
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05ff5-g2; strokes=kvg:05ff5-s1,kvg:05ff5-s2
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: d8a661ad120670bd25e4ba13223c922ca39fba6aaa40768ccc43fb8adc3fa288
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:601765adb9c8127356f5f68a174f14ce1bdd7a94621edb6ea8e4a6dbcd4f1561|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:601765adb9c8127356f5f68a174f14ce1bdd7a94621edb6ea8e4a6dbcd4f1561
+  rationale: A person folds a specific wish into a paper heart and hangs it up, giving the wish a physical home.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='念']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5ff5
+    occurrence: kvg:05ff5-g5
+    labelClaim: visual-u5fc3-heart
+    authoredForm: 心
+    crosswalk: null
+  - structure: kv-5ff5
+    occurrence: kvg:05ff5-g2
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  fiction: true
+  textRevision: 30a738b33f852a9841d880eb71b4510718a7f83de4681b0cec1604872ddb097a

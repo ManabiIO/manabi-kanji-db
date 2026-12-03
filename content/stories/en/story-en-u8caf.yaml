@@ -1,0 +1,57 @@
+---
+id: story-en-u8caf
+kind: mnemonic
+subject:
+  type: character
+  literal: 貯
+  codepoint: U+8CAF
+revision: 689324026a8f50493c42bf7b448052c803447f312f0147c3b4c4053c8ee13d63
+localizedRevision: 690cb175e233bb01a5dc13714b86322c3554f5a3acda5093f8264904c4eb4b8a
+status: approved
+claimText: The child hides her shell savings under a loose tile in the roof. She only takes one out to pay for her
+  grandmother’s present.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='貯']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8caf
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08caf-g1; strokes=kvg:08caf-s1,kvg:08caf-s2,kvg:08caf-s3,kvg:08caf-s4,kvg:08caf-s5,kvg:08caf-s6,kvg:08caf-s7
+- reference: kanjivg-8caf
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08caf-g5; strokes=kvg:08caf-s10,kvg:08caf-s8,kvg:08caf-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 689324026a8f50493c42bf7b448052c803447f312f0147c3b4c4053c8ee13d63
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e408dcab512545efadc4558e0e299ab42604ec56a3d24f86d3891e55a76302d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e408dcab512545efadc4558e0e299ab42604ec56a3d24f86d3891e55a76302d
+  rationale: The roof conceals the child's accumulated shells and lets her retrieve exactly one for a purchase.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='貯']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8caf
+    occurrence: kvg:08caf-g1
+    labelClaim: visual-u8c9d-shell
+    authoredForm: 貝
+    crosswalk: null
+  - structure: kv-8caf
+    occurrence: kvg:08caf-g5
+    labelClaim: visual-u5b80-roof
+    authoredForm: 宀
+    crosswalk: null
+  fiction: true
+  textRevision: 690cb175e233bb01a5dc13714b86322c3554f5a3acda5093f8264904c4eb4b8a

@@ -1,0 +1,57 @@
+---
+id: story-en-u72a0
+kind: mnemonic
+subject:
+  type: character
+  literal: 犠
+  codepoint: U+72A0
+revision: 83bf2d6d4926c2437ac7525d75955a924cab304e139f76c8d55f6738cdd72f62
+localizedRevision: 7f60ff479b76fa54ffb50dafb8a71563df60bcf482a8f702c1fcd64e68d3f48c
+status: approved
+claimText: In the pageant, the priest sacrifices a wooden cow and sheep. Both props disappear through a trapdoor
+  while the choir sings.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='犠']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-72a0
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:072a0-g1; strokes=kvg:072a0-s1,kvg:072a0-s2,kvg:072a0-s3,kvg:072a0-s4
+- reference: kanjivg-72a0
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:072a0-g3; strokes=kvg:072a0-s10,kvg:072a0-s5,kvg:072a0-s6,kvg:072a0-s7,kvg:072a0-s8,kvg:072a0-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 83bf2d6d4926c2437ac7525d75955a924cab304e139f76c8d55f6738cdd72f62
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58590f35a92297a019a98a8263fc41ead85bf1293e61238b7c725289da1cc327|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58590f35a92297a019a98a8263fc41ead85bf1293e61238b7c725289da1cc327
+  rationale: Both cow and sheep are deliberately given up in a staged sacrifice, and the trapdoor confirms the effect.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='犠']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-72a0
+    occurrence: kvg:072a0-g1
+    labelClaim: visual-u725b-radical-cue
+    authoredForm: 牛
+    crosswalk: null
+  - structure: kv-72a0
+    occurrence: kvg:072a0-g3
+    labelClaim: visual-u7f8a-sheep
+    authoredForm: 羊
+    crosswalk: null
+  fiction: true
+  textRevision: 7f60ff479b76fa54ffb50dafb8a71563df60bcf482a8f702c1fcd64e68d3f48c

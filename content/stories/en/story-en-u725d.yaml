@@ -1,0 +1,57 @@
+---
+id: story-en-u725d
+kind: mnemonic
+subject:
+  type: character
+  literal: 牝
+  codepoint: U+725D
+revision: e20dea98f5d91262bb5c0ca9792779973ba64abd4e1663ce495af93b814c60ba
+localizedRevision: 689dd20cb38f80051ae184e91f1108f52afb78d9f07ff5094d23d63ba13b9cc4
+status: approved
+claimText: The vet feeds the cow medicine from a spoon, then marks her chart “female.” Her newborn calf tries to
+  lick the spoon clean.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='牝']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-725d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0725d-g2; strokes=kvg:0725d-s5,kvg:0725d-s6
+- reference: kanjivg-725d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0725d-g1; strokes=kvg:0725d-s1,kvg:0725d-s2,kvg:0725d-s3,kvg:0725d-s4
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: e20dea98f5d91262bb5c0ca9792779973ba64abd4e1663ce495af93b814c60ba
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ad5248c7362d0154058942f1eb63b36c541435cfd97ab688462a61dd812b1c1d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ad5248c7362d0154058942f1eb63b36c541435cfd97ab688462a61dd812b1c1d
+  rationale: The spoon delivers medicine to the cow, and the calf places female in the intended animal context.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='牝']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-725d
+    occurrence: kvg:0725d-g2
+    labelClaim: visual-u5315-spoon
+    authoredForm: 匕
+    crosswalk: null
+  - structure: kv-725d
+    occurrence: kvg:0725d-g1
+    labelClaim: visual-u725b-radical-cue
+    authoredForm: 牛
+    crosswalk: null
+  fiction: true
+  textRevision: 689dd20cb38f80051ae184e91f1108f52afb78d9f07ff5094d23d63ba13b9cc4

@@ -1,0 +1,57 @@
+---
+id: story-en-u96b7
+kind: mnemonic
+subject:
+  type: character
+  literal: 隷
+  codepoint: U+96B7
+revision: 5ae6c4d1f31e776d199a0bf0fdaf9e05cbe247f61c5b5de955748552ef453558
+localizedRevision: bbb8f7670af5e95e097cfcac1469255118119a4e949d061e7f4196166fcd5e4c
+status: approved
+claimText: The samurai’s servant polishes the altar every morning. His master checks the brass for fingerprints
+  before letting him sit down.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='隷']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-96b7
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:096b7-g2; strokes=kvg:096b7-s1,kvg:096b7-s2,kvg:096b7-s3
+- reference: kanjivg-96b7
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:096b7-g3; strokes=kvg:096b7-s4,kvg:096b7-s5,kvg:096b7-s6,kvg:096b7-s7,kvg:096b7-s8
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: 5ae6c4d1f31e776d199a0bf0fdaf9e05cbe247f61c5b5de955748552ef453558
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:41eccb56eb4f427f7ab981a9af73c86806268de0ee2e43af9639f5ab15ce030f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:41eccb56eb4f427f7ab981a9af73c86806268de0ee2e43af9639f5ab15ce030f
+  rationale: The servant works for the samurai by maintaining the altar, making the assigned role concrete.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='隷']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-96b7
+    occurrence: kvg:096b7-g2
+    labelClaim: visual-u58eb-samurai
+    authoredForm: 士
+    crosswalk: null
+  - structure: kv-96b7
+    occurrence: kvg:096b7-g3
+    labelClaim: visual-u793a-ka-radical
+    authoredForm: 示
+    crosswalk: null
+  fiction: true
+  textRevision: bbb8f7670af5e95e097cfcac1469255118119a4e949d061e7f4196166fcd5e4c

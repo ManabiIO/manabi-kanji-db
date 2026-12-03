@@ -1,0 +1,57 @@
+---
+id: story-en-u5265
+kind: mnemonic
+subject:
+  type: character
+  literal: 剥
+  codepoint: U+5265
+revision: ef8d2b2b73acef3b85d736694d319c90105078983dba4915119c3929cb58180f
+localizedRevision: 20734f72445e738daf444ce120214c1c0d8028cef9ffc84d65aa88647f7f821c
+status: approved
+claimText: The cook dips a peach in hot water, then lifts the softened skin with a knife. It peels away in one long
+  ribbon.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='剥']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-5265
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05265-g4; strokes=kvg:05265-s10,kvg:05265-s9
+- reference: kanjivg-5265
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05265-g3; strokes=kvg:05265-s4,kvg:05265-s5,kvg:05265-s6,kvg:05265-s7,kvg:05265-s8
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: ef8d2b2b73acef3b85d736694d319c90105078983dba4915119c3929cb58180f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:521c9cfa039e32bbe85c1e0f0f97b99c2124cc43c3bdc64cebf9248a803d54e8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:521c9cfa039e32bbe85c1e0f0f97b99c2124cc43c3bdc64cebf9248a803d54e8
+  rationale: The water loosens the peach skin and the knife lifts it in one long peel.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='剥']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-5265
+    occurrence: kvg:05265-g4
+    labelClaim: visual-u5202-knife
+    authoredForm: 刂
+    crosswalk: null
+  - structure: kv-5265
+    occurrence: kvg:05265-g3
+    labelClaim: visual-u6c3a-ka-radical
+    authoredForm: 氺
+    crosswalk: null
+  fiction: true
+  textRevision: 20734f72445e738daf444ce120214c1c0d8028cef9ffc84d65aa88647f7f821c

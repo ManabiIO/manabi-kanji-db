@@ -1,0 +1,57 @@
+---
+id: story-en-u811a
+kind: mnemonic
+subject:
+  type: character
+  literal: 脚
+  codepoint: U+811A
+revision: 0fa4479cd3bfcb018e9b411f91c849ed21232cedb55ff3df008a21e4d645552b
+localizedRevision: 68016de6e616991d70edb8ba0c444a1d17a5907ad9ad87f2401b2941c58a40e1
+status: approved
+claimText: A doctor seals the private exam room before checking a bruised leg. The marks in the flesh match the
+  shape of the bicycle pedal.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='脚']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-811a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0811a-g1; strokes=kvg:0811a-s1,kvg:0811a-s2,kvg:0811a-s3,kvg:0811a-s4
+- reference: kanjivg-811a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0811a-g5; strokes=kvg:0811a-s8,kvg:0811a-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 0fa4479cd3bfcb018e9b411f91c849ed21232cedb55ff3df008a21e4d645552b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b853fb1f589efd4bcffd190bd95929eae7f12e99de621607e853a757f52d8f9a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b853fb1f589efd4bcffd190bd95929eae7f12e99de621607e853a757f52d8f9a
+  rationale: The private examination exposes flesh where the pedal left a pattern specifically on the leg.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='脚']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-811a
+    occurrence: kvg:0811a-g1
+    labelClaim: visual-u6708-flesh
+    authoredForm: 月
+    crosswalk: null
+  - structure: kv-811a
+    occurrence: kvg:0811a-g5
+    labelClaim: visual-u53b6-private
+    authoredForm: 厶
+    crosswalk: null
+  fiction: true
+  textRevision: 68016de6e616991d70edb8ba0c444a1d17a5907ad9ad87f2401b2941c58a40e1

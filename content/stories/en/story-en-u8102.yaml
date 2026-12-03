@@ -1,0 +1,57 @@
+---
+id: story-en-u8102
+kind: mnemonic
+subject:
+  type: character
+  literal: 脂
+  codepoint: U+8102
+revision: 9ba6ecd23986b691532dcb0da00f81fdf00cc77fb05d710bf795b923a2498571
+localizedRevision: 05bba8af08966c3325bdbe21cd8bc0c8f23df9c44842f0381327f46fa7ea8350
+status: approved
+claimText: The meat tastes delicious, but the grease from one bite coats my fingers. I need a cloth before I can
+  hold the plate again.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='脂']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-8102
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08102-g2; strokes=kvg:08102-s10,kvg:08102-s5,kvg:08102-s6,kvg:08102-s7,kvg:08102-s8,kvg:08102-s9
+- reference: kanjivg-8102
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08102-g1; strokes=kvg:08102-s1,kvg:08102-s2,kvg:08102-s3,kvg:08102-s4
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: 9ba6ecd23986b691532dcb0da00f81fdf00cc77fb05d710bf795b923a2498571
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55dd1f21f5072ddad56b46ae491fff2199491fabef55a09f0c5d3fb5ed0534ed|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55dd1f21f5072ddad56b46ae491fff2199491fabef55a09f0c5d3fb5ed0534ed
+  rationale: The delicious meat releases visible grease that changes what the narrator can do with their hands.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='脂']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-8102
+    occurrence: kvg:08102-g2
+    labelClaim: visual-u65e8-delicious
+    authoredForm: 旨
+    crosswalk: null
+  - structure: kv-8102
+    occurrence: kvg:08102-g1
+    labelClaim: visual-u6708-flesh
+    authoredForm: 月
+    crosswalk: null
+  fiction: true
+  textRevision: 05bba8af08966c3325bdbe21cd8bc0c8f23df9c44842f0381327f46fa7ea8350

@@ -1,0 +1,57 @@
+---
+id: story-en-u9870
+kind: mnemonic
+subject:
+  type: character
+  literal: 顰
+  codepoint: U+9870
+revision: ace9f1909794074e035314381db9b29c59b907dc693e94355a364d45d992f9aa
+localizedRevision: 70536ddebe18b5c2efbc81c2226150e7622a3a1c5c9c70447a8db2e6e98ec21a
+status: approved
+claimText: A farmer in the rice field steps barefoot on a sharp shell. You can see the scowl under her straw hat
+  from across the paddies.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='顰']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-9870
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09870-g15; strokes=kvg:09870-s18,kvg:09870-s19,kvg:09870-s20,kvg:09870-s21,kvg:09870-s22
+- reference: kanjivg-9870
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09870-g9; strokes=kvg:09870-s10,kvg:09870-s11,kvg:09870-s12,kvg:09870-s13,kvg:09870-s14,kvg:09870-s15,kvg:09870-s16
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: ace9f1909794074e035314381db9b29c59b907dc693e94355a364d45d992f9aa
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:42022b96ab684529c65ebbca3a32eacd8fa0b319757a4f3984ee74df2f8c5dc4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:42022b96ab684529c65ebbca3a32eacd8fa0b319757a4f3984ee74df2f8c5dc4
+  rationale: The sharp shell in the rice field causes a visible scowl that can be read from far away.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='顰']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-9870
+    occurrence: kvg:09870-g15
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  - structure: kv-9870
+    occurrence: kvg:09870-g9
+    labelClaim: visual-u8c9d-shell
+    authoredForm: 貝
+    crosswalk: null
+  fiction: true
+  textRevision: 70536ddebe18b5c2efbc81c2226150e7622a3a1c5c9c70447a8db2e6e98ec21a

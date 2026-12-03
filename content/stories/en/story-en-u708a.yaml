@@ -1,0 +1,57 @@
+---
+id: story-en-u708a
+kind: mnemonic
+subject:
+  type: character
+  literal: 炊
+  codepoint: U+708A
+revision: cf735753e8bca69d24ce4528bf63acef4225be87ea0fab88cfb646134e5b2b70
+localizedRevision: c9a31511a5816db47fd1549e66721d064ae3d7e4206e57558b39c2f2cbc7f1e6
+status: approved
+claimText: The sleepy cook yawns while the fire heats the pot. By the time she’s fully awake, the rice has cooked
+  and the lid is rattling.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='炊']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-708a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0708a-g1; strokes=kvg:0708a-s1,kvg:0708a-s2,kvg:0708a-s3,kvg:0708a-s4
+- reference: kanjivg-708a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0708a-g2; strokes=kvg:0708a-s5,kvg:0708a-s6,kvg:0708a-s7,kvg:0708a-s8
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: cf735753e8bca69d24ce4528bf63acef4225be87ea0fab88cfb646134e5b2b70
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c6d9ad1c881bd3df893263b8f1cfdfb09692788ccdb9de9dfb7cd741e0b6e813|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c6d9ad1c881bd3df893263b8f1cfdfb09692788ccdb9de9dfb7cd741e0b6e813
+  rationale: The yawning cook waits while fire cooks the rice and the rattling lid gives a clear endpoint.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='炊']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-708a
+    occurrence: kvg:0708a-g1
+    labelClaim: visual-u706b-fire
+    authoredForm: 火
+    crosswalk: null
+  - structure: kv-708a
+    occurrence: kvg:0708a-g2
+    labelClaim: visual-u6b20-ka-radical
+    authoredForm: 欠
+    crosswalk: null
+  fiction: true
+  textRevision: c9a31511a5816db47fd1549e66721d064ae3d7e4206e57558b39c2f2cbc7f1e6

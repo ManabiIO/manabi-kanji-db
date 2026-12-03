@@ -1,0 +1,57 @@
+---
+id: story-en-u5b09
+kind: mnemonic
+subject:
+  type: character
+  literal: 嬉
+  codepoint: U+5B09
+revision: 0e541ed63a822c3cdf48ab558c5f13657a947df1c3c60af579e32ff07d7b53c0
+localizedRevision: fe48099ff67a2fe191cfd6fbaff8091dbdc686921ebb0fbcdea51e2437a4860b
+status: approved
+claimText: A woman kisses her good-luck charm when the letter arrives. She’s so glad she reads her acceptance aloud
+  twice to the empty kitchen.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='嬉']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5b09
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05b09-g1; strokes=kvg:05b09-s1,kvg:05b09-s2,kvg:05b09-s3
+- reference: kanjivg-5b09
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05b09-g3; strokes=kvg:05b09-s4,kvg:05b09-s5,kvg:05b09-s6,kvg:05b09-s7,kvg:05b09-s8,kvg:05b09-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 0e541ed63a822c3cdf48ab558c5f13657a947df1c3c60af579e32ff07d7b53c0
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eaac5cb1ab9080cae3bb767577269798c18ff62f45372b1e6b01338fcc3c1122|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eaac5cb1ab9080cae3bb767577269798c18ff62f45372b1e6b01338fcc3c1122
+  rationale: The woman's charm and acceptance letter explain her visibly glad response.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='嬉']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5b09
+    occurrence: kvg:05b09-g1
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  - structure: kv-5b09
+    occurrence: kvg:05b09-g3
+    labelClaim: visual-u5409-good-luck
+    authoredForm: 吉
+    crosswalk: null
+  fiction: true
+  textRevision: fe48099ff67a2fe191cfd6fbaff8091dbdc686921ebb0fbcdea51e2437a4860b

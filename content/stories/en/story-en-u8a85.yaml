@@ -1,0 +1,57 @@
+---
+id: story-en-u8a85
+kind: mnemonic
+subject:
+  type: character
+  literal: 誅
+  codepoint: U+8A85
+revision: cf918d60722109f715def7143e1bdc6df42af891c500b6b9af5a5582371c6f72
+localizedRevision: 0b15f2288d8734d148586760d99ef502d647c16ba2ac1779f824040f3de26b86
+status: approved
+claimText: The clerk reads the ruler's final words beneath the old court tree. The story's accused man hears that
+  the sentence is death.
+targetLanguage: ja
+locale: en
+author:
+  name: Codex mnemonic draft author I
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='誅']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8a85
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08a85-g1; strokes=kvg:08a85-s1,kvg:08a85-s2,kvg:08a85-s3,kvg:08a85-s4,kvg:08a85-s5,kvg:08a85-s6,kvg:08a85-s7
+- reference: kanjivg-8a85
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08a85-g5; strokes=kvg:08a85-s10,kvg:08a85-s11,kvg:08a85-s12,kvg:08a85-s13
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: cf918d60722109f715def7143e1bdc6df42af891c500b6b9af5a5582371c6f72
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:392d04ff0a6d8fea485c0d09a9aab2df878e6224be77323e6ec3bea09669624f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:392d04ff0a6d8fea485c0d09a9aab2df878e6224be77323e6ec3bea09669624f
+  rationale: The spoken death sentence beneath the court tree makes the penalty explicit.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='誅']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8a85
+    occurrence: kvg:08a85-g1
+    labelClaim: visual-u8a00-word
+    authoredForm: 言
+    crosswalk: null
+  - structure: kv-8a85
+    occurrence: kvg:08a85-g5
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  fiction: true
+  textRevision: 0b15f2288d8734d148586760d99ef502d647c16ba2ac1779f824040f3de26b86

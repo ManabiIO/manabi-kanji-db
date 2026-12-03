@@ -1,0 +1,58 @@
+---
+id: story-en-u904b
+kind: mnemonic
+subject:
+  type: character
+  literal: 運
+  codepoint: U+904B
+revision: 33dc963ec964e69f97cf1d2656f0e9a65180ba66e114a864f94b63955dc2348a
+localizedRevision: 3a952c89e6163f4143575bccac5289c45079f7597dc8da2067c2270ce3445226
+status: approved
+claimText: My toy car has to cross town. I walk it onto a model ferry, which transports it across the harbor on
+  its tiny deck.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='運']/reading_meaning/rmgroup[1]/meaning[6]
+- reference: kanjivg-904b
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0904b-g4; strokes=kvg:0904b-s10,kvg:0904b-s11,kvg:0904b-s12
+- reference: kanjivg-904b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0904b-g3; strokes=kvg:0904b-s3,kvg:0904b-s4,kvg:0904b-s5,kvg:0904b-s6,kvg:0904b-s7,kvg:0904b-s8,kvg:0904b-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 33dc963ec964e69f97cf1d2656f0e9a65180ba66e114a864f94b63955dc2348a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b6f4c2f0f67f4fd10631390bd1e2960cf248d4e26bf2933b03dfc0520409c0ff|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b6f4c2f0f67f4fd10631390bd1e2960cf248d4e26bf2933b03dfc0520409c0ff
+  rationale: The toy car is walked onto the ferry and then transported across the harbor, separating the loading
+    action from the target.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='運']/reading_meaning/rmgroup[1]/meaning[6]
+  occurrences:
+  - structure: kv-904b
+    occurrence: kvg:0904b-g4
+    labelClaim: visual-u2ecc-walk
+    authoredForm: ⻌
+    crosswalk: null
+  - structure: kv-904b
+    occurrence: kvg:0904b-g3
+    labelClaim: visual-u8eca-car
+    authoredForm: 車
+    crosswalk: null
+  fiction: true
+  textRevision: 3a952c89e6163f4143575bccac5289c45079f7597dc8da2067c2270ce3445226

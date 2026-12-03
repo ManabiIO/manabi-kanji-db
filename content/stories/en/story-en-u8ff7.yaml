@@ -1,0 +1,57 @@
+---
+id: story-en-u8ff7
+kind: mnemonic
+subject:
+  type: character
+  literal: 迷
+  codepoint: U+8FF7
+revision: 6aaae297ef3515d8a9f3a222b825c9df618b9599836b92efc4ead30757d88dfe
+localizedRevision: 11af98fb9a754abcd90d8d31031aba9154ba3c5a06f9b521c40c1290573cdf28
+status: approved
+claimText: A hiker drops rice as she walks, hoping to mark the trail. Sparrows eat the trail and she gets lost on
+  the way back.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='迷']/reading_meaning/rmgroup[1]/meaning[4]
+- reference: kanjivg-8ff7
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08ff7-g2; strokes=kvg:08ff7-s7,kvg:08ff7-s8,kvg:08ff7-s9
+- reference: kanjivg-8ff7
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08ff7-g1; strokes=kvg:08ff7-s1,kvg:08ff7-s2,kvg:08ff7-s3,kvg:08ff7-s4,kvg:08ff7-s5,kvg:08ff7-s6
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: 6aaae297ef3515d8a9f3a222b825c9df618b9599836b92efc4ead30757d88dfe
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d3a735681096458f407a8f5c936b0c6a81b577a8a4557b7a3c753b11e498af8a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d3a735681096458f407a8f5c936b0c6a81b577a8a4557b7a3c753b11e498af8a
+  rationale: The walk leaves rice as a route marker until birds eat it and the hiker loses the way back.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='迷']/reading_meaning/rmgroup[1]/meaning[4]
+  occurrences:
+  - structure: kv-8ff7
+    occurrence: kvg:08ff7-g2
+    labelClaim: visual-u2ecc-walk
+    authoredForm: ⻌
+    crosswalk: null
+  - structure: kv-8ff7
+    occurrence: kvg:08ff7-g1
+    labelClaim: visual-u7c73-radical-cue
+    authoredForm: 米
+    crosswalk: null
+  fiction: true
+  textRevision: 11af98fb9a754abcd90d8d31031aba9154ba3c5a06f9b521c40c1290573cdf28

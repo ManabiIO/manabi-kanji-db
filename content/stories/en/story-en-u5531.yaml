@@ -1,0 +1,57 @@
+---
+id: story-en-u5531
+kind: mnemonic
+subject:
+  type: character
+  literal: 唱
+  codepoint: U+5531
+revision: 14da8e851d2ca65d8f19020a16f64129d2eaa4c55594c88eb49b2ea756705eac
+localizedRevision: abbb0a3cde63c5daf74523c181b0364cce52fba21f16a384fd157ece99786ed3
+status: approved
+claimText: At sunrise one mouth starts the chant. By the time the sun clears the wall, every dancer is repeating
+  the same line.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='唱']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5531
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05531-g1; strokes=kvg:05531-s1,kvg:05531-s2,kvg:05531-s3
+- reference: kanjivg-5531
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05531-g3; strokes=kvg:05531-s4,kvg:05531-s5,kvg:05531-s6,kvg:05531-s7
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 14da8e851d2ca65d8f19020a16f64129d2eaa4c55594c88eb49b2ea756705eac
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bb0eb926c1350771ed3ab6aaafac941b4218ee28f5284753ee86bbb6479318c7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bb0eb926c1350771ed3ab6aaafac941b4218ee28f5284753ee86bbb6479318c7
+  rationale: One mouth starts the chant at sunrise, and the returning line spreads to the entire group.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='唱']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5531
+    occurrence: kvg:05531-g1
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-5531
+    occurrence: kvg:05531-g3
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  fiction: true
+  textRevision: abbb0a3cde63c5daf74523c181b0364cce52fba21f16a384fd157ece99786ed3

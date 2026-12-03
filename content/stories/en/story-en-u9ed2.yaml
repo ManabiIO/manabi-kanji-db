@@ -1,0 +1,57 @@
+---
+id: story-en-u9ed2
+kind: mnemonic
+subject:
+  type: character
+  literal: 黒
+  codepoint: U+9ED2
+revision: db1b17fb25d3062e84cf3463233d3beb124745312e90e561d16b1128400013d2
+localizedRevision: ea87e45edce61e37526b719aa1052406f8e123bbad023c91da48c1679f94d6ed
+status: approved
+claimText: After the village cookfire goes out, its charcoal is so black that a dropped button disappears among
+  the coals.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='黒']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-9ed2
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09ed2-g3; strokes=kvg:09ed2-s10,kvg:09ed2-s11,kvg:09ed2-s8,kvg:09ed2-s9
+- reference: kanjivg-9ed2
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09ed2-g1; strokes=kvg:09ed2-s1,kvg:09ed2-s2,kvg:09ed2-s3,kvg:09ed2-s4,kvg:09ed2-s5,kvg:09ed2-s6,kvg:09ed2-s7
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: db1b17fb25d3062e84cf3463233d3beb124745312e90e561d16b1128400013d2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:441bf7cb833ca862b3e42e32bb6001882aa74a46110bb5fc529e6a6cff473ac5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:441bf7cb833ca862b3e42e32bb6001882aa74a46110bb5fc529e6a6cff473ac5
+  rationale: The village fire produces black charcoal deep enough in color to swallow the button visually.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='黒']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-9ed2
+    occurrence: kvg:09ed2-g3
+    labelClaim: visual-u706c-fire
+    authoredForm: 灬
+    crosswalk: null
+  - structure: kv-9ed2
+    occurrence: kvg:09ed2-g1
+    labelClaim: visual-u91cc-radical-cue
+    authoredForm: 里
+    crosswalk: null
+  fiction: true
+  textRevision: ea87e45edce61e37526b719aa1052406f8e123bbad023c91da48c1679f94d6ed

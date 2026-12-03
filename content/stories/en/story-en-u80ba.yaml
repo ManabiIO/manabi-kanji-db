@@ -1,0 +1,56 @@
+---
+id: story-en-u80ba
+kind: mnemonic
+subject:
+  type: character
+  literal: 肺
+  codepoint: U+80BA
+revision: 27607f8b1da38789b1b7392a7a0c0685976ece0d7249ee888438c8426051785d
+localizedRevision: 89bfe96ce7f29d8fba026a4348f74584da46a659134f1223c0fb3c481914479f
+status: approved
+claimText: The model's cloth chest rises. Open it and two flesh-colored lungs swell visibly with each breath.
+targetLanguage: ja
+locale: en
+author:
+  name: Codex mnemonic draft author I
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='肺']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-80ba
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:080ba-g1; strokes=kvg:080ba-s1,kvg:080ba-s2,kvg:080ba-s3,kvg:080ba-s4
+- reference: kanjivg-80ba
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:080ba-g4; strokes=kvg:080ba-s7,kvg:080ba-s8,kvg:080ba-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 27607f8b1da38789b1b7392a7a0c0685976ece0d7249ee888438c8426051785d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dc6b24686683960fc9692a2490ec73e899d181a7d2b80e17c32541ebc56cd5db|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dc6b24686683960fc9692a2490ec73e899d181a7d2b80e17c32541ebc56cd5db
+  rationale: The cloth model opens to show lungs expanding together on each breath.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='肺']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-80ba
+    occurrence: kvg:080ba-g1
+    labelClaim: visual-u6708-flesh
+    authoredForm: 月
+    crosswalk: null
+  - structure: kv-80ba
+    occurrence: kvg:080ba-g4
+    labelClaim: visual-u5dfe-radical-cue
+    authoredForm: 巾
+    crosswalk: null
+  fiction: true
+  textRevision: 89bfe96ce7f29d8fba026a4348f74584da46a659134f1223c0fb3c481914479f

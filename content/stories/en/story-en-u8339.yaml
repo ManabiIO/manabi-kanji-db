@@ -1,0 +1,57 @@
+---
+id: story-en-u8339
+kind: mnemonic
+subject:
+  type: character
+  literal: 茹
+  codepoint: U+8339
+revision: e6274835c68c6bd2beee9b49cdfd264ef4fc6168c0506165bd1ccf15e61e72b2
+localizedRevision: 4e8e3e9ec98eb00744e83f9e5d5625b138928cb3deb3b5d6eb92af87967ae24a
+status: approved
+claimText: A woman boils a bundle of edible shoots that look like thick grass. As the water bubbles, the stems soften
+  and turn deep green.
+targetLanguage: ja
+locale: en
+author:
+  name: Codex mnemonic draft author I
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='茹']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8339
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08339-g1; strokes=kvg:08339-s1,kvg:08339-s2,kvg:08339-s3
+- reference: kanjivg-8339
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08339-g3; strokes=kvg:08339-s4,kvg:08339-s5,kvg:08339-s6
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: e6274835c68c6bd2beee9b49cdfd264ef4fc6168c0506165bd1ccf15e61e72b2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:df58558ae119b3b1693f2a8d451787635ec3a0cf7822844974b11b47ad171e6c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:df58558ae119b3b1693f2a8d451787635ec3a0cf7822844974b11b47ad171e6c
+  rationale: The woman boils the grasslike shoots until their stems soften and change color.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='茹']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8339
+    occurrence: kvg:08339-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-8339
+    occurrence: kvg:08339-g3
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  fiction: true
+  textRevision: 4e8e3e9ec98eb00744e83f9e5d5625b138928cb3deb3b5d6eb92af87967ae24a

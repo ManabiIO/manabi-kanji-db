@@ -1,0 +1,58 @@
+---
+id: story-en-u5411
+kind: mnemonic
+subject:
+  type: character
+  literal: 向
+  codepoint: U+5411
+revision: bc8dd1eecb9939a1e487c449b1a83d63c775b2ef2f8c7e71f41f1c55ae5da15a
+localizedRevision: 455a74782c60487507bf621f7261aa90832c81aa89db1520b998dd973da08e28
+status: approved
+claimText: The cardboard doorway has no bottom bar. Sweep its curtain left and the dancer turns in the open frame
+  until she is facing you.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='向']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-5411
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05411-g2; strokes=kvg:05411-s1
+- reference: kanjivg-5411
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05411-g3; strokes=kvg:05411-s2,kvg:05411-s3
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: bc8dd1eecb9939a1e487c449b1a83d63c775b2ef2f8c7e71f41f1c55ae5da15a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9fbda620cb95dacddf8c5c5b4480d19152edb284871a33d329e7f7e6066eab5b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9fbda620cb95dacddf8c5c5b4480d19152edb284871a33d329e7f7e6066eab5b
+  rationale: The leftward curtain sweep gives the dancer a reason to turn in the open-bottom doorway, completing
+    the facing action.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='向']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-5411
+    occurrence: kvg:05411-g2
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  - structure: kv-5411
+    occurrence: kvg:05411-g3
+    labelClaim: visual-u5182-stroke-cue
+    authoredForm: 冂
+    crosswalk: null
+  fiction: true
+  textRevision: 455a74782c60487507bf621f7261aa90832c81aa89db1520b998dd973da08e28

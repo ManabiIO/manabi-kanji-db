@@ -1,0 +1,57 @@
+---
+id: story-en-u8239
+kind: mnemonic
+subject:
+  type: character
+  literal: 船
+  codepoint: U+8239
+revision: 3a141448a7129e989993b22b706cfb19e5eab3fe839f0f048d55a75301c96093
+localizedRevision: e984ee80488b9a5c5ca6db85f15fa00fe369832eb7eb130e0f3cbbf73d671dbd
+status: approved
+claimText: Eight oars stick into the water from one narrow boat. One rower stops, and the bow immediately swings
+  away from the dock.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='船']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-8239
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08239-g1; strokes=kvg:08239-s1,kvg:08239-s2,kvg:08239-s3,kvg:08239-s4,kvg:08239-s5,kvg:08239-s6
+- reference: kanjivg-8239
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08239-g3; strokes=kvg:08239-s7,kvg:08239-s8
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 3a141448a7129e989993b22b706cfb19e5eab3fe839f0f048d55a75301c96093
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e2a3933066bfaae52833e22d976fce444f6d769bb860fc3939d617e7a682f27|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e2a3933066bfaae52833e22d976fce444f6d769bb860fc3939d617e7a682f27
+  rationale: The eight oars visibly propel a single boat, whose motion changes when a rower stops.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='船']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-8239
+    occurrence: kvg:08239-g1
+    labelClaim: visual-u821f-radical-cue
+    authoredForm: 舟
+    crosswalk: null
+  - structure: kv-8239
+    occurrence: kvg:08239-g3
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
+  fiction: true
+  textRevision: e984ee80488b9a5c5ca6db85f15fa00fe369832eb7eb130e0f3cbbf73d671dbd

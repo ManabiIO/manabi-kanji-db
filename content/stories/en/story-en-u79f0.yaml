@@ -1,0 +1,57 @@
+---
+id: story-en-u79f0
+kind: mnemonic
+subject:
+  type: character
+  literal: 称
+  codepoint: U+79F0
+revision: 1fadcbdf82b4395b3c5b4c06f6c0009ae413874449c173af5e683a0956e59d3d
+localizedRevision: ff091ce617af2c7f0743763f8f47513a32bc91c676d56d8ec6dec0f11f97a78b
+status: approved
+claimText: The shopkeeper writes each grain’s name on a small tag. Without them, the barrels of millet and short-grain
+  rice look the same.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='称']/reading_meaning/rmgroup[1]/meaning[4]
+- reference: kanjivg-79f0
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:079f0-g1; strokes=kvg:079f0-s1,kvg:079f0-s2,kvg:079f0-s3,kvg:079f0-s4,kvg:079f0-s5
+- reference: kanjivg-79f0
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:079f0-g7; strokes=kvg:079f0-s10,kvg:079f0-s8,kvg:079f0-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 1fadcbdf82b4395b3c5b4c06f6c0009ae413874449c173af5e683a0956e59d3d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:62442e382ecf46c74712a50e024a90d159ecaec73f3e99eced08e0e854853acc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:62442e382ecf46c74712a50e024a90d159ecaec73f3e99eced08e0e854853acc
+  rationale: Small tags distinguish grains that would otherwise look alike and give each an exact name.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='称']/reading_meaning/rmgroup[1]/meaning[4]
+  occurrences:
+  - structure: kv-79f0
+    occurrence: kvg:079f0-g1
+    labelClaim: visual-u79be-grain
+    authoredForm: 禾
+    crosswalk: null
+  - structure: kv-79f0
+    occurrence: kvg:079f0-g7
+    labelClaim: visual-u5c0f-radical-cue
+    authoredForm: 小
+    crosswalk: null
+  fiction: true
+  textRevision: ff091ce617af2c7f0743763f8f47513a32bc91c676d56d8ec6dec0f11f97a78b

@@ -1,0 +1,57 @@
+---
+id: story-en-u500b
+kind: mnemonic
+subject:
+  type: character
+  literal: 個
+  codepoint: U+500B
+revision: 445b1d5741c0fd564d9896c70883643bccd119ced628699ec18d603ff9fab296
+localizedRevision: 2a5bb1dde170e853bdbc08bc1c50fe07a1c4908a8c1713e78f633e29c219a9bc
+status: approved
+claimText: Ten people share one enormous pie. To give each person an individual serving, the baker cuts ten little
+  pies from its crust.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='個']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-500b
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0500b-g1; strokes=kvg:0500b-s1,kvg:0500b-s2
+- reference: kanjivg-500b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0500b-g5; strokes=kvg:0500b-s5,kvg:0500b-s6
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 445b1d5741c0fd564d9896c70883643bccd119ced628699ec18d603ff9fab296
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8188009ee17d890ba585ca119ca9c160d88945115e00573d82ecd4af58385e2b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8188009ee17d890ba585ca119ca9c160d88945115e00573d82ecd4af58385e2b
+  rationale: Ten people and ten servings show the difference between a shared pie and each individual portion.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='個']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-500b
+    occurrence: kvg:0500b-g1
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
+  - structure: kv-500b
+    occurrence: kvg:0500b-g5
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  fiction: true
+  textRevision: 2a5bb1dde170e853bdbc08bc1c50fe07a1c4908a8c1713e78f633e29c219a9bc

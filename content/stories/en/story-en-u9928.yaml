@@ -1,0 +1,57 @@
+---
+id: story-en-u9928
+kind: mnemonic
+subject:
+  type: character
+  literal: 館
+  codepoint: U+9928
+revision: 674c32e150729557a7967a42797ae62e65bb8180f1d8f0c83cb48a4f530277e3
+localizedRevision: b3e43ab80b9c3591c0c87bc362e0d67eb18dfe601184ca5785d2b73aa4d03cb2
+status: approved
+claimText: A roof covers row after row of food stalls. I lose sight of the entrance before I reach the last kitchen
+  in the building.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='館']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-9928
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09928-g1; strokes=kvg:09928-s1,kvg:09928-s2,kvg:09928-s3,kvg:09928-s4,kvg:09928-s5,kvg:09928-s6,kvg:09928-s7,kvg:09928-s8
+- reference: kanjivg-9928
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09928-g3; strokes=kvg:09928-s10,kvg:09928-s11,kvg:09928-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 674c32e150729557a7967a42797ae62e65bb8180f1d8f0c83cb48a4f530277e3
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bac064af3aed543d3ce70838e20fc3586dc56f781ab9d000d928fd40fb497edd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bac064af3aed543d3ce70838e20fc3586dc56f781ab9d000d928fd40fb497edd
+  rationale: The food stalls all fit beneath one roof, and the hidden entrance gives the building scale.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='館']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-9928
+    occurrence: kvg:09928-g1
+    labelClaim: visual-u98df-radical-cue
+    authoredForm: 飠
+    crosswalk: null
+  - structure: kv-9928
+    occurrence: kvg:09928-g3
+    labelClaim: visual-u5b80-roof
+    authoredForm: 宀
+    crosswalk: null
+  fiction: true
+  textRevision: b3e43ab80b9c3591c0c87bc362e0d67eb18dfe601184ca5785d2b73aa4d03cb2

@@ -1,0 +1,57 @@
+---
+id: story-en-u5076
+kind: mnemonic
+subject:
+  type: character
+  literal: 偶
+  codepoint: U+5076
+revision: ab5e2bacd7515cdd90bc6266e9ab95c17c9949a43c13601fd3d9a8a9583c3675
+localizedRevision: 3f3eaf089e7f8f0dfed977fa61ec454c74002d2248a3966123a918557c05443b
+status: approved
+claimText: A person lifts a mirror to check her hair and accidentally catches the sun. A spot of light wakes the
+  cat across the room.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='偶']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5076
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05076-g1; strokes=kvg:05076-s1,kvg:05076-s2
+- reference: kanjivg-5076
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05076-g3; strokes=kvg:05076-s3,kvg:05076-s4,kvg:05076-s5,kvg:05076-s6
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: ab5e2bacd7515cdd90bc6266e9ab95c17c9949a43c13601fd3d9a8a9583c3675
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:409f9a3df31aaecf0bfa860a78712bfe7ceeb440b35c1a9c2a1c8b9de1e90adf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:409f9a3df31aaecf0bfa860a78712bfe7ceeb440b35c1a9c2a1c8b9de1e90adf
+  rationale: The person's mirror redirects the sun unintentionally and wakes the cat.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='偶']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5076
+    occurrence: kvg:05076-g1
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
+  - structure: kv-5076
+    occurrence: kvg:05076-g3
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  fiction: true
+  textRevision: 3f3eaf089e7f8f0dfed977fa61ec454c74002d2248a3966123a918557c05443b

@@ -1,0 +1,57 @@
+---
+id: story-en-u716e
+kind: mnemonic
+subject:
+  type: character
+  literal: 煮
+  codepoint: U+716E
+revision: f08d5d029c87cbfd0f6910d73be32e2b0b656f1e91279ae537e9c4612f40109d
+localizedRevision: eda8eb0fb7f1c0cb791643a1561f05c5462e4adbdd9e169651b9ee0e3e012808
+status: approved
+claimText: We leave water over the fire at noon. Before the sun reaches the chimney, the pot boils hard enough to
+  knock its lid sideways.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='煮']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-716e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0716e-g5; strokes=kvg:0716e-s10,kvg:0716e-s11,kvg:0716e-s12,kvg:0716e-s9
+- reference: kanjivg-716e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0716e-g4; strokes=kvg:0716e-s5,kvg:0716e-s6,kvg:0716e-s7,kvg:0716e-s8
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: f08d5d029c87cbfd0f6910d73be32e2b0b656f1e91279ae537e9c4612f40109d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c33d2f09bb3c16aa8a06504bc04369fe0831ed08ece500aa18ebdcd550cb384f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c33d2f09bb3c16aa8a06504bc04369fe0831ed08ece500aa18ebdcd550cb384f
+  rationale: The sun measures the interval while the fire brings water to a boil strong enough to move the lid.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='煮']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-716e
+    occurrence: kvg:0716e-g5
+    labelClaim: visual-u706c-fire
+    authoredForm: 灬
+    crosswalk: null
+  - structure: kv-716e
+    occurrence: kvg:0716e-g4
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  fiction: true
+  textRevision: eda8eb0fb7f1c0cb791643a1561f05c5462e4adbdd9e169651b9ee0e3e012808

@@ -1,0 +1,57 @@
+---
+id: story-en-u900f
+kind: mnemonic
+subject:
+  type: character
+  literal: 透
+  codepoint: U+900F
+revision: b5c341ae83a3365c2d25298052d24eac1921800875c2847230ce72121e264a70
+localizedRevision: c87983cb3b90b72dc60b5fdd34ece5e25fe1179b632569c83979cbf85de1e3b6
+status: approved
+claimText: I walk the length of the grain mill watching the filter shake. Fine meal comes through one side and whole
+  grains spill from the other.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='透']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-900f
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0900f-g7; strokes=kvg:0900f-s10,kvg:0900f-s8,kvg:0900f-s9
+- reference: kanjivg-900f
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0900f-g2; strokes=kvg:0900f-s1,kvg:0900f-s2,kvg:0900f-s3,kvg:0900f-s4,kvg:0900f-s5
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: b5c341ae83a3365c2d25298052d24eac1921800875c2847230ce72121e264a70
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c67c794609efe10ef885388ec70b7e01a5db2e556b1931ec7ce99ec93b8d40be|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c67c794609efe10ef885388ec70b7e01a5db2e556b1931ec7ce99ec93b8d40be
+  rationale: Walking the mill exposes both sides of the filter, letting the learner see the grain separation.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='透']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-900f
+    occurrence: kvg:0900f-g7
+    labelClaim: visual-u2ecc-walk
+    authoredForm: ⻌
+    crosswalk: null
+  - structure: kv-900f
+    occurrence: kvg:0900f-g2
+    labelClaim: visual-u79be-grain
+    authoredForm: 禾
+    crosswalk: null
+  fiction: true
+  textRevision: c87983cb3b90b72dc60b5fdd34ece5e25fe1179b632569c83979cbf85de1e3b6
