@@ -5,20 +5,20 @@ subject:
   type: character
   literal: 銅
   codepoint: U+9285
-revision: 467a51f5597ab922d3472150330aebadaed1b3ca03dd63eb7232fd39e03428b6
-localizedRevision: 8637f7390ac464b0dc568677f067c58860886f5eeac0ce701c9731afd4b09c6e
+revision: 2bcd2fb30502fe78bba58782740edc9debae30f00bd53cb80821676d22d2a390
+localizedRevision: 95cb674d2ab7298ac57575beea773ea7fa8603dc041f870fe4cec05f28028cfb
 status: approved
-claimText: A locksmith dropped two keys made from the same metal in a fountain and came back to find copper-colored
-  fish.
+claimText: 'The coppersmith shaves a curl from a pipe and another from a kettle. She hammers the reddish curls into
+  one rivet: the same metal, copper.'
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent /root/stories
+  name: OpenAI Codex (/root)
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-03'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-identity-snapshot
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
   selector: character[literal='銅']/reading_meaning/rmgroup[1]/meaning[1]
@@ -32,16 +32,16 @@ evidence:
   selector: kvg:09285-g2; strokes=kvg:09285-s10,kvg:09285-s11,kvg:09285-s12,kvg:09285-s13,kvg:09285-s14,kvg:09285-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: 467a51f5597ab922d3472150330aebadaed1b3ca03dd63eb7232fd39e03428b6
-  sourceRevision: kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c34230d150fe67603c96da6bca0fe15eaf0a91a647cb3c295c80775df2221b14|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c34230d150fe67603c96da6bca0fe15eaf0a91a647cb3c295c80775df2221b14
-  rationale: Approved as an original fictional mnemonic with an independently sourced Japanese target sense and
-    exact component occurrence evidence.
+  reviewer: OpenAI Codex (/root/mnemonic_qa)
+  reviewedAt: '2026-12-03T19:32:36.950Z'
+  claimRevision: 2bcd2fb30502fe78bba58782740edc9debae30f00bd53cb80821676d22d2a390
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c34230d150fe67603c96da6bca0fe15eaf0a91a647cb3c295c80775df2221b14|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c34230d150fe67603c96da6bca0fe15eaf0a91a647cb3c295c80775df2221b14
+  rationale: Copper is physically identified as the same metal across two objects. The join gives both cues a reason
+    to be there and avoids reducing copper to a shade.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-identity-snapshot
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
   targetSelector: character[literal='銅']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9285
@@ -55,4 +55,4 @@ story:
     authoredForm: 同
     crosswalk: null
   fiction: true
-  textRevision: 8637f7390ac464b0dc568677f067c58860886f5eeac0ce701c9731afd4b09c6e
+  textRevision: 95cb674d2ab7298ac57575beea773ea7fa8603dc041f870fe4cec05f28028cfb

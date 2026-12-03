@@ -79,7 +79,8 @@ jobs:
           read -r checksum _ < release/learner-checksum.txt
           python -m kanjidb verify-learner "$RUNNER_TEMP/installed/manabi-kanji.sqlite" --sha256 "$checksum" \
             --require-current-history-ids --require-visual-names \
-            --require-official-joyo-examples --require-historical-references
+            --require-official-joyo-examples --require-historical-references --require-historical-catalogue \
+            --require-priority-cohort --require-japanese-structure
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: learner-${{ github.sha }}

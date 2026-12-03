@@ -9,6 +9,7 @@ import zipfile
 from contextlib import closing
 from pathlib import Path
 
+from .codh_catalogue import input_paths as codh_catalogue_input_paths
 from .codh_history import input_paths as codh_input_paths
 from .database import build
 from .joyo_main_table import CANONICAL_PATH, ENTRY_TABLE, READING_TABLE
@@ -33,7 +34,7 @@ def _release_files(root: Path, database: Path) -> dict[str, bytes]:
     canonical = root / CANONICAL_PATH
     if canonical.is_file():
         files[CANONICAL_PATH] = canonical.read_bytes()
-    for path in codh_input_paths(root):
+    for path in codh_input_paths(root) + codh_catalogue_input_paths(root):
         if path.is_file() and not path.is_symlink():
             files[path.relative_to(root).as_posix()] = path.read_bytes()
     files["sources/registry.yaml"] = (root / "sources/registry.yaml").read_bytes()

@@ -26,9 +26,19 @@ Keep imported assertions and editorial changes in their respective collections. 
 
 ## Write labels, stories and translations
 
-For a new visual nickname, cite the Japanese glyph and exact occurrence that makes the name recognizable. For a mnemonic, choose a sourced meaning or reading, bind the labeled occurrences visible in the chosen glyph, and write a short scene that calls the target to mind. Credit its author and state whether it is original or adapted. Adaptations require a compatible grant and precise attribution. An original story has no external source for its fictional events.
+For worked examples and the editorial recall check, see the [mnemonic review guide](docs/mnemonic-review.md).
+
+For a new visual nickname, cite the Japanese glyph and exact occurrence that makes the name recognizable. For a mnemonic, choose a sourced meaning or reading, bind the labeled occurrences visible in the chosen glyph, and write a short scene that calls the target to mind. Credit its author and state whether it is original or adapted. Adaptations require a compatible grant and precise attribution. An original story has no external source for its fictional events. Do not copy scenes or signature hooks from competing mnemonic products. Make the visible cue lead to the selected target, and keep a meaning story distinct from reading support and etymology. The story should rely on the actual bound occurrences, including repeated or nested groups. Review the completed text with its exact source selector and occurrence bindings before approval.
 
 Specify the target language and reader locale separately. An English explanation can describe Japanese using Japanese-language evidence. When translating, identify the exact revision of the localized text you translated. A change to that text requires a stale designation until the translation is checked again. Independently authored localized wording has its own revision history.
+
+## Mnemonic editorial rubric
+
+- Hide the meaning label and check whether the scene retrieves the selected target. Each visible cue should cause, change, or distinguish the outcome.
+- Check each exact glyph occurrence against the scene, including repeated and nested groups. Count repeated forms separately when the count matters, as in the three 車 occurrences in 轟.
+- Keep meaning, reading, and formation claims distinct. A meaning story needs a selected meaning source; a pronunciation cue needs an exact Japanese reading source; neither implies historical component function.
+- Compare nearby forms and likely competing answers. Revise when another target is easier to retrieve than the selected one.
+- Use original scenes and wording. Do not reuse a competitor’s story, distinctive setup, or signature hook. Record comparisons by public reference and describe only the design choice being assessed.
 
 ## Review and qualify
 
@@ -40,6 +50,8 @@ those pins when the source changes.
 A different reviewer checks the cited evidence, Japanese applicability, rights, and usefulness of the actual wording. Record the reviewed revisions, date, reviewer identity and type, decision, and reason. Identify automated or agent review explicitly. Reassess approvals when the facts, evidence, labels, or text they depend on change.
 
 After an independent review approves a claim, record its exact fingerprint in `data/reviewed-claim-revisions.yaml` alongside the claim update. Compute it with `kanjidb.validation.claim_review_fingerprint`, passing the reviewed claim, claims by ID, registered references by ID, and imported structures by ID. The fingerprint binds the wording, citations, selectors, and any source text and labeled occurrences used by the claim. A change to those inputs requires a fresh review for each affected approved claim. While that review is pending, use `status: stale` and retain the historical review record. Rebuilding or importing claims does not renew approval.
+
+The seed importer also applies `data/mnemonic-approval-receipt.json`. Keep the receipt, source TSVs, and generated claims together so an import reproduces the reviewed text, exact target selector, author credit, and approval fingerprint.
 
 Run the shared validator and tests from the repository root.
 

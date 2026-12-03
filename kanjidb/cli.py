@@ -50,6 +50,12 @@ def main() -> int:
                                        help="require the pinned official Jōyō main-table examples")
     verify_learner_parser.add_argument("--require-historical-references", action="store_true",
                                        help="require the pinned CODH historical references")
+    verify_learner_parser.add_argument("--require-historical-catalogue", action="store_true",
+                                       help="require the all-dictionary CODH historical print catalogue")
+    verify_learner_parser.add_argument("--require-priority-cohort", action="store_true",
+                                       help="require the frozen Jōyō and frequent non-Jōyō priority index")
+    verify_learner_parser.add_argument("--require-japanese-structure", action="store_true",
+                                       help="require the pinned Japanese-source IDS structure index")
     args = parser.parse_args()
     root = Path.cwd()
     try:
@@ -70,6 +76,9 @@ def main() -> int:
                 require_visual_names=args.require_visual_names,
                 require_official_joyo_examples=args.require_official_joyo_examples,
                 require_historical_references=args.require_historical_references,
+                require_historical_catalogue=args.require_historical_catalogue,
+                require_priority_cohort=args.require_priority_cohort,
+                require_japanese_structure=args.require_japanese_structure,
             )
             summary = ", ".join(f"{key}={count}" for key, count in results.items())
             print(f"qualified {args.path} sha256={args.sha256.lower()} ({summary})")

@@ -176,16 +176,47 @@ def displayed_origin_claims(record, claims):
             (history.get("claimID") == claim_id and history.get("text") == text)]
 
 
-def learner_inventory(database, *, all_entries=False):
+CARD_FEATURES = (
+    "meaningParts", "usefulSoundParts", "wholeCharacterLesson", "fictionalMemoryAid",
+    "reviewedHistory", "historyLessons", "familyPreviews", "changedFormLabels",
+)
+PRIORITY_DICTIONARY_GAPS = (
+    "baselineJapaneseReading", "baselineEnglishGloss", "japaneseStructureDescription",
+    "japaneseStructureIndexedComponent", "historicalPrintReference", "approvedReadingExample",
+)
+PRIORITY_CARD_GAPS = (
+    "drawing", "drawnComponents", "componentLabel", "reviewedRadicalVisualName",
+    "meaningParts", "usefulSoundParts", "displayedOriginClaims",
+    "approvedFictionalMnemonicClaims", "cardVocabularyExample", "historicalFormOnCard",
+)
+
+
+def learner_inventory(database, *, all_entries=False, priority=False):
     """Count exact dictionary scalars, keeping explainer-only glyphs outside the denominator."""
+    if priority and all_entries:
+        raise ValueError("choose either the priority cohort or all dictionary characters")
     joyo_grades = {1, 2, 3, 4, 5, 6, 8}
-    if all_entries:
+    expanded = all_entries or priority
+    priority_rows = {}
+    if priority:
+        if database.execute(
+            "SELECT 1 FROM sqlite_schema WHERE name='learner_priority_character' AND type='table'"
+        ).fetchone() is None:
+            raise ValueError("this learner snapshot has no frozen priority cohort")
+        priority_rows = {row[0]: row[1:] for row in database.execute("""
+            SELECT scalar,cohort,cohort_position,kanjidic_grade,kanjidic_frequency_rank,
+                   jiten_rank,jiten_source_line,jiten_reference_id FROM learner_priority_character
+        """)}
+        if not priority_rows:
+            raise ValueError("learner priority cohort is empty")
+    if expanded:
         example_characters = {row[0] for row in database.execute(
             "SELECT DISTINCT character_literal FROM approved_reading_example"
         )}
         objects = {row[0] for row in database.execute("""
             SELECT name FROM sqlite_schema WHERE name IN (
-                'official_joyo_main_table_reading', 'historical_form_reference', 'approved_claim'
+                'official_joyo_main_table_reading', 'historical_form_reference', 'approved_claim',
+                'historical_catalogue_assignment', 'japanese_structure', 'japanese_ids_component', 'story'
             )
         """)}
         origins = collections.defaultdict(list)
@@ -212,16 +243,48 @@ def learner_inventory(database, *, all_entries=False):
                 JOIN kanjidic_glyph d USING (scalar)
                 WHERE r.work_id = 'TE00039'
             """)}
+        catalogue_reference_scalars = set()
+        if "historical_catalogue_assignment" in objects:
+            catalogue_reference_scalars = {row[0] for row in database.execute("""
+                SELECT DISTINCT a.scalar FROM historical_catalogue_assignment a
+                JOIN kanjidic_glyph d USING (scalar)
+            """)}
+        historical_print_scalars = codh_reference_scalars | catalogue_reference_scalars
+        structure_status = {}
+        if "japanese_structure" in objects:
+            structure_status = dict(database.execute("SELECT scalar,status FROM japanese_structure"))
+        indexed_components = set()
+        if "japanese_ids_component" in objects:
+            indexed_components = {scalar for scalar, in database.execute(
+                "SELECT DISTINCT scalar FROM japanese_ids_component"
+            )}
+        approved_stories = collections.defaultdict(list)
+        if {"approved_claim", "story"} <= objects:
+            for literal, claim_id, text in database.execute("""
+                SELECT c.subject_literal,c.id,c.text FROM approved_claim c JOIN story s ON s.claim_id=c.id
+                WHERE c.kind='mnemonic' AND c.subject_type='character'
+                  AND c.target_language='ja' AND c.locale='en' AND s.fictional=1
+                ORDER BY c.subject_literal,c.id
+            """):
+                approved_stories[literal].append((claim_id, text))
     cohort_totals = {}
     drawings_outside_dictionary = 0
     entries = {}
     for scalar, payload in database.execute("SELECT scalar,payload FROM kanjidic_glyph"):
         glyph = json.loads(zlib.decompress(payload, -15))
         misc = glyph["misc"]
-        if all_entries or misc.get("grade") in joyo_grades:
+        if all_entries or (scalar in priority_rows if priority else misc.get("grade") in joyo_grades):
             entries[scalar] = {"character": glyph["literal"], "grade": misc.get("grade"),
                                "frequencyRank": misc.get("frequency"), "explainer": None}
-            if all_entries:
+            if priority:
+                cohort, position, grade, frequency, rank, line, reference = priority_rows[scalar]
+                if (grade, frequency) != (misc.get("grade"), misc.get("frequency")):
+                    raise ValueError(f"learner priority grade or KANJIDIC2 rank differs at U+{scalar:04X}")
+                entries[scalar]["priority"] = {
+                    "cohort": cohort, "position": position, "jitenRank": rank,
+                    "jitenSourceLine": line, "jitenReferenceID": reference,
+                }
+            if expanded:
                 rm = glyph.get("readingMeaning") or {}
                 groups = rm.get("groups", [])
                 features = {
@@ -234,8 +297,21 @@ def learner_inventory(database, *, all_entries=False):
                     "approvedReadingExample": glyph["literal"] in example_characters,
                     "officialJoyoMainTableExample": scalar in official_example_scalars,
                     "codhSealScriptReference": scalar in codh_reference_scalars,
+                    "codhAdditionalSealScriptReference": scalar in catalogue_reference_scalars,
+                    "historicalPrintReference": scalar in historical_print_scalars,
                 }
+                if "japanese_structure" in objects or priority:
+                    status = structure_status.get(scalar, "unavailable")
+                    features.update({
+                        "japaneseStructureDescription": status in {"complete", "partial"},
+                        "japaneseStructureComplete": status == "complete",
+                        "japaneseStructurePartial": status == "partial",
+                        "japaneseStructureIndexedComponent": scalar in indexed_components,
+                    })
+                    entries[scalar]["japaneseStructureStatus"] = status
                 entries[scalar]["dictionaryFeatures"] = features
+    if priority and entries.keys() != priority_rows.keys():
+        raise ValueError("learner priority cohort contains characters outside KANJIDIC2")
     locations = database.execute("""
         SELECT block_id,scalar,byte_offset,byte_length FROM explainer_glyph ORDER BY block_id,byte_offset
     """)
@@ -253,7 +329,7 @@ def learner_inventory(database, *, all_entries=False):
                     raise ValueError(f"learner glyph mismatch at U+{scalar:04X}")
                 evidence = learner_card_evidence(record)
                 entries[scalar]["explainer"] = evidence
-                if all_entries:
+                if expanded:
                     parts = record.get("components", [])
                     example = record.get("example") or {}
                     evidence.update({
@@ -265,41 +341,63 @@ def learner_inventory(database, *, all_entries=False):
                         "historicalFormOnCard": bool(record.get("historicalForms")),
                         "displayedOriginClaims": displayed_origin_claims(record, origins.get(record["character"], ())),
                     })
-    ordered = sorted(entries.values(), key=lambda e: (e["frequencyRank"] is None,
-                                                       e["frequencyRank"] or 0, ord(e["character"])))
-    features = ("meaningParts", "usefulSoundParts", "wholeCharacterLesson", "fictionalMemoryAid",
-                "reviewedHistory", "historyLessons", "familyPreviews", "changedFormLabels")
-    counts = dict.fromkeys(features, 0)
+                    if priority:
+                        evidence["approvedFictionalMnemonicClaims"] = [
+                            claim_id for claim_id, text in approved_stories.get(record["character"], ())
+                            if record.get("memoryAid") == text
+                        ]
+    if priority:
+        ordered = sorted(entries.values(), key=lambda entry: (
+            entry["priority"]["cohort"] != "joyo", entry["priority"]["position"]
+        ))
+    else:
+        ordered = sorted(entries.values(), key=lambda entry: (
+            entry["frequencyRank"] is None, entry["frequencyRank"] or 0, ord(entry["character"])
+        ))
+    if expanded:
+        card_features = (*CARD_FEATURES, "drawing", "drawnComponents", "componentLabel",
+                         "reviewedRadicalVisualName", "cardVocabularyExample", "historicalFormOnCard",
+                         "displayedOriginClaims")
+        if priority:
+            card_features += ("approvedFictionalMnemonicClaims",)
+        for entry in ordered:
+            dictionary = entry["dictionaryFeatures"]
+            evidence = entry["explainer"] or {}
+            if priority:
+                cohorts = ("priority", entry["priority"]["cohort"])
+                gaps = [key for key in PRIORITY_DICTIONARY_GAPS if not dictionary.get(key)]
+                gaps.extend(key for key in PRIORITY_CARD_GAPS if not evidence.get(key))
+                entry["gaps"] = gaps
+            else:
+                grade = entry["grade"]
+                grade_cohort = f"grade-{grade}" if grade is not None else "ungraded"
+                frequency = entry["frequencyRank"]
+                cohorts = ["all", "joyo" if grade in joyo_grades else "outside-joyo", grade_cohort]
+                if frequency is not None:
+                    cohorts.extend(f"frequency-top-{limit}" for limit in (100, 500) if 1 <= frequency <= limit)
+            for key in cohorts:
+                summary = cohort_totals.setdefault(key, collections.Counter())
+                summary["characters"] += 1
+                for field, value in dictionary.items():
+                    summary[field] += int(bool(value))
+                for field in card_features:
+                    summary[field] += int(bool(evidence.get(field)))
+                summary["withoutLegacyCardFeatures"] += int(not any(evidence.get(f) for f in CARD_FEATURES))
+        if priority:
+            return {"scope": "Packaged Jōyō and 1,000 frequent non-Jōyō KANJIDIC2 scalars",
+                    "cohorts": cohort_totals, "characters": ordered}
+        return {"scope": "All exact scalars in the packaged KANJIDIC2 baseline",
+                "cohorts": cohort_totals, "explainerGlyphsOutsideDictionary": drawings_outside_dictionary,
+                "characters": ordered}
+    counts = dict.fromkeys(CARD_FEATURES, 0)
     without_features = 0
     for entry in ordered:
         evidence = entry["explainer"] or {}
-        present = [field for field in features if evidence.get(field)]
+        present = [field for field in CARD_FEATURES if evidence.get(field)]
         if not present:
             without_features += 1
         for field in present:
             counts[field] += 1
-    if all_entries:
-        for entry in ordered:
-            grade = entry["grade"]
-            cohort = f"grade-{grade}" if grade is not None else "ungraded"
-            frequency = entry["frequencyRank"]
-            cohorts = ["all", "joyo" if grade in joyo_grades else "outside-joyo", cohort]
-            if frequency is not None:
-                cohorts.extend(f"frequency-top-{limit}" for limit in (100, 500) if 1 <= frequency <= limit)
-            for key in cohorts:
-                summary = cohort_totals.setdefault(key, collections.Counter())
-                summary["characters"] += 1
-                evidence = entry["explainer"] or {}
-                for field, value in entry["dictionaryFeatures"].items():
-                    summary[field] += int(bool(value))
-                for field in (*features, "drawing", "drawnComponents", "componentLabel",
-                              "reviewedRadicalVisualName", "cardVocabularyExample", "historicalFormOnCard",
-                              "displayedOriginClaims"):
-                    summary[field] += int(bool(evidence.get(field)))
-                summary["withoutLegacyCardFeatures"] += int(not any(evidence.get(f) for f in features))
-        return {"scope": "All exact scalars in the packaged KANJIDIC2 baseline",
-                "cohorts": cohort_totals, "explainerGlyphsOutsideDictionary": drawings_outside_dictionary,
-                "characters": ordered}
     return {"scope": "Packaged Jōyō evidence, ordered by KANJIDIC2 frequency rank when present",
             "characterCount": len(ordered), "charactersWithFeature": counts,
             "charactersWithoutReportedFeatures": without_features, "characters": ordered}
@@ -318,19 +416,25 @@ if __name__ == "__main__":
                         help="audit a packaged learner SQLite and print JSON to stdout")
     parser.add_argument("--review-decisions", type=Path, default=Path("data/coverage/component-label-review.json"))
     parser.add_argument("--output", type=Path, default=Path("data/coverage/component-inventory.json"))
-    parser.add_argument("--all-dictionary", action="store_true",
-                        help="with --learner, include all KANJIDIC2 grades and ungraded characters")
+    scope = parser.add_mutually_exclusive_group()
+    scope.add_argument("--all-dictionary", action="store_true",
+                       help="with --learner, include all KANJIDIC2 grades and ungraded characters")
+    scope.add_argument("--priority-cohort", action="store_true",
+                       help="with --learner, audit the frozen Jōyō and 1,000 frequent non-Jōyō characters")
     parser.add_argument("--summary-only", action="store_true",
                         help="with --learner, omit individual character records")
     args = parser.parse_args()
-    if (args.all_dictionary or args.summary_only) and not args.learner:
-        parser.error("--all-dictionary and --summary-only require --learner")
+    if (args.all_dictionary or args.priority_cohort or args.summary_only) and not args.learner:
+        parser.error("--all-dictionary, --priority-cohort and --summary-only require --learner")
     if args.learner:
         if args.kanjidic2_gz is not None:
             parser.error("--learner uses the baseline inside the packaged SQLite")
         path = args.database.resolve(strict=True)
         with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as connection:
-            report = learner_inventory(connection, all_entries=args.all_dictionary)
+            try:
+                report = learner_inventory(connection, all_entries=args.all_dictionary, priority=args.priority_cohort)
+            except ValueError as exc:
+                parser.error(str(exc))
             if args.summary_only:
                 report.pop("characters")
             print(json.dumps(report, ensure_ascii=False, indent=2))
