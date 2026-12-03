@@ -17,7 +17,7 @@ import yaml
 from .learner_metadata import katakana
 from .learner_visual_names import project_names
 from .learner_geometry import KANJIVG_REVISION, read_geometry, verified_drawings
-from .validation import parse_reading_example_evidence
+from .validation import ID, SHA256, parse_reading_example_evidence
 from .yamlio import load
 
 DONOR_SHA256 = "707c16fb4fbf0ce4301052bdee86bf7effcd349c5006e7fd935e97062296134d"
@@ -362,6 +362,15 @@ def select_family_previews(records, ranked_characters):
                 _, use["previewCharacter"], use["previewClue"] = best
 
 
+def validate_compact_selection(row, location):
+    if not isinstance(row, dict) or set(row) != {"claim", "revision", "textRevision"}:
+        raise ValueError(f"{location}: select only a claim and its semantic and localized revisions")
+    for field, pattern, expected in (("claim", ID, "a claim ID"), ("revision", SHA256, "a lowercase SHA-256 digest"),
+                                     ("textRevision", SHA256, "a lowercase SHA-256 digest")):
+        if not isinstance(row[field], str) or not pattern.fullmatch(row[field]):
+            raise ValueError(f"{location}.{field}: expected {expected}")
+
+
 def apply_compact_selections(records, research, selections, *, project_root=None, component_holds=None):
     """Project exact display values from the selected approved claim and its evidence."""
     path = Path("data/learner/compact-component-selections.json")
@@ -371,10 +380,8 @@ def apply_compact_selections(records, research, selections, *, project_root=None
         _, addendum = load_donor_review_decisions(project_root)
         component_holds = addendum["componentHolds"]
     apply_component_holds(records, component_holds)
-    for selection in selections:
-        if (not isinstance(selection, dict) or set(selection) != {"claim", "revision", "textRevision"}
-                or any(not isinstance(value, str) for value in selection.values())):
-            raise ValueError(f"{path}: select only a claim and its semantic and localized revisions")
+    for index, selection in enumerate(selections):
+        validate_compact_selection(selection, f"compact selections[{index}]")
         claim = selection["claim"]
         row = research.execute("""
             SELECT r.character_literal, o.group_id, r.visible_form, r.role_kind, r.text,
@@ -450,8 +457,9 @@ def apply_compact_selections(records, research, selections, *, project_root=None
             }
         else:
             raise ValueError(f"unsupported compact role: {kind}")
-        part.update(roles=[role], label=label, explanation=text,
-                    roleContent={role: {"label": label, "explanation": text}})
+        content = {"label": label, "explanation": text, "claimID": claim,
+                   "claimRevision": selection["revision"], "textRevision": selection["textRevision"]}
+        part.update(roles=[role], label=label, explanation=text, roleContent={role: content})
 
 
 def load_compact_component_selections(project_root: Path) -> list[dict]:
@@ -471,9 +479,8 @@ def load_compact_component_selections(project_root: Path) -> list[dict]:
         rows = json.loads(path.read_text(encoding="utf-8"))
         if not isinstance(rows, list):
             raise ValueError(f"{path}: selections must be a list")
-        for row in rows:
-            if not isinstance(row, dict) or set(row) != {"claim", "revision", "textRevision"}:
-                raise ValueError(f"{path}: selection must identify a claim and its two revisions")
+        for row_index, row in enumerate(rows):
+            validate_compact_selection(row, f"{path}[{row_index}]")
             if row["claim"] in seen:
                 raise ValueError(f"{path}: duplicate compact selection for {row['claim']}")
             seen.add(row["claim"])

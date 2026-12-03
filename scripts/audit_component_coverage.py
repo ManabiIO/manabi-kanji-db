@@ -166,6 +166,16 @@ def learner_card_evidence(record):
     }
 
 
+def displayed_origin_claims(record, claims):
+    """Find this character's approved origin claims whose English text appears on the card."""
+    lessons = [*(record.get("wholeCharacterLessons") or []), record.get("takeaway") or {}]
+    origin_texts = {lesson["text"] for lesson in lessons
+                    if lesson.get("kind") in {"picture", "formation", "history"} and lesson.get("text")}
+    history = record.get("reviewedHistory") or {}
+    return [claim_id for claim_id, text in claims if text in origin_texts or
+            (history.get("claimID") == claim_id and history.get("text") == text)]
+
+
 def learner_inventory(database, *, all_entries=False):
     """Count exact dictionary scalars, keeping explainer-only glyphs outside the denominator."""
     joyo_grades = {1, 2, 3, 4, 5, 6, 8}
@@ -175,9 +185,17 @@ def learner_inventory(database, *, all_entries=False):
         )}
         objects = {row[0] for row in database.execute("""
             SELECT name FROM sqlite_schema WHERE name IN (
-                'official_joyo_main_table_reading', 'historical_form_reference'
+                'official_joyo_main_table_reading', 'historical_form_reference', 'approved_claim'
             )
         """)}
+        origins = collections.defaultdict(list)
+        if "approved_claim" in objects:
+            for literal, claim_id, text in database.execute("""
+                SELECT subject_literal, id, text FROM approved_claim
+                WHERE kind='historical-origin' AND subject_type='character'
+                  AND target_language='ja' AND locale='en' ORDER BY subject_literal, id
+            """):
+                origins[literal].append((claim_id, text))
         official_example_scalars = set()
         if "official_joyo_main_table_reading" in objects:
             official_example_scalars = {row[0] for row in database.execute("""
@@ -245,6 +263,7 @@ def learner_inventory(database, *, all_entries=False):
                         "reviewedRadicalVisualName": any(part.get("visualNameClaim") for part in parts),
                         "cardVocabularyExample": bool(example.get("word") and example.get("reading")),
                         "historicalFormOnCard": bool(record.get("historicalForms")),
+                        "displayedOriginClaims": displayed_origin_claims(record, origins.get(record["character"], ())),
                     })
     ordered = sorted(entries.values(), key=lambda e: (e["frequencyRank"] is None,
                                                        e["frequencyRank"] or 0, ord(e["character"])))
@@ -274,7 +293,8 @@ def learner_inventory(database, *, all_entries=False):
                 for field, value in entry["dictionaryFeatures"].items():
                     summary[field] += int(bool(value))
                 for field in (*features, "drawing", "drawnComponents", "componentLabel",
-                              "reviewedRadicalVisualName", "cardVocabularyExample", "historicalFormOnCard"):
+                              "reviewedRadicalVisualName", "cardVocabularyExample", "historicalFormOnCard",
+                              "displayedOriginClaims"):
                     summary[field] += int(bool(evidence.get(field)))
                 summary["withoutLegacyCardFeatures"] += int(not any(evidence.get(f) for f in features))
         return {"scope": "All exact scalars in the packaged KANJIDIC2 baseline",
