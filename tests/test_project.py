@@ -74,6 +74,28 @@ class ProjectValidationTests(unittest.TestCase):
         self.assertIn("unicode-ucd-source", sources)
         self.assertEqual(references, {})
 
+    def test_babelstone_waiver_is_scoped_and_retains_upstream_lineage(self) -> None:
+        source = {
+            "id": "babelstone-ids-source", "author": "Andrew West and contributors",
+            "project": "BabelStone Ideographic Description Sequences",
+            "url": "https://www.babelstone.co.uk/CJK/IDS.TXT",
+            "license": "LicenseRef-BabelStone-IDS-Waiver",
+            "licenseVersion": "data-only personal and commercial use and presentation waiver",
+            "licenseEvidenceURL": "https://www.babelstone.co.uk/CJK/IDS.TXT",
+            "scope": "BabelStone data and presentation only under the source's stated waiver",
+            "attribution": "Andrew West and contributors, BabelStone IDS",
+            "modifications": "Selected Japanese-source IDS fields",
+            "sourceLanguage": "und",
+            "upstream": ["Kawabata Taichi", "John Knightley", "IRG member-body submissions"],
+            "revision": "2025-06-27", "sha256": "a" * 64,
+            "acquisitionMethod": "official HTTPS source", "retrievedAt": "2026-12-03T00:00:00Z",
+        }
+        sources, references = validate_registry(
+            {"version": 1, "sources": [source], "references": []}, Path("<test>")
+        )
+        self.assertIn("babelstone-ids-source", sources)
+        self.assertEqual(references, {})
+
     def test_project_validates_with_reviewed_story_content(self) -> None:
         claims, sources, references = validate(ROOT)
         self.assertGreaterEqual(claims, 709)
