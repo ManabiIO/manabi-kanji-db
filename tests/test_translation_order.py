@@ -21,6 +21,12 @@ class TranslationOrderTests(unittest.TestCase):
             shutil.copyfile(project / "sources/registry.yaml", root / "sources/registry.yaml")
             for file in (*sorted((project / "data").glob("*.yaml")), project / "data/joyo-printed-form-pairs.tsv"):
                 shutil.copyfile(file, root / "data" / file.name)
+            examples = project / "data/joyo-main-table-examples.tsv"
+            if examples.is_file():
+                shutil.copyfile(examples, root / "data" / examples.name)
+            codh = project / "data/codh-te00039"
+            if codh.is_dir():
+                shutil.copytree(codh, root / "data/codh-te00039")
 
             content = root / "content"
             story = project / "content/stories/en/story-en-u4f11.yaml"
