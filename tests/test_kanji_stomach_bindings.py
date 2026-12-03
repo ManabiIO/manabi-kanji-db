@@ -56,7 +56,7 @@ class KanjiStomachBindingsTests(unittest.TestCase):
         self.assertEqual((person["roles"], movement["roles"]), (["Part"], ["Part"]))
         unchanged = {c: deepcopy(records[c]) for c in ("情", "株", "買", "三")}
         with closing(sqlite3.connect(self.database)) as db:
-            revised = [dict(item, revision="0" * 64) for item in selections]
+            revised = [dict(item, revision="superseded") for item in selections]
             apply_compact_selections(records, db, revised)
             self.assertEqual((person["roles"], movement["roles"]), (["Part"], ["Part"]))
             apply_compact_selections(records, db, selections)

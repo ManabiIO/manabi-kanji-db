@@ -380,8 +380,10 @@ def apply_compact_selections(records, research, selections, *, project_root=None
         _, addendum = load_donor_review_decisions(project_root)
         component_holds = addendum["componentHolds"]
     apply_component_holds(records, component_holds)
-    for index, selection in enumerate(selections):
-        validate_compact_selection(selection, f"compact selections[{index}]")
+    for selection in selections:
+        if (not isinstance(selection, dict) or set(selection) != {"claim", "revision", "textRevision"}
+                or any(not isinstance(value, str) for value in selection.values())):
+            raise ValueError(f"{path}: select only a claim and its semantic and localized revisions")
         claim = selection["claim"]
         row = research.execute("""
             SELECT r.character_literal, o.group_id, r.visible_form, r.role_kind, r.text,
