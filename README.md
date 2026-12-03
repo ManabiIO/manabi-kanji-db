@@ -120,7 +120,11 @@ glyphs that share a visible shape.
 
 The `--all-dictionary --summary-only` options on the learner audit count all exact
 KANJIDIC2 scalars. The report includes the jōyō and outside-jōyō totals and
-individual grade cohorts. It counts each character once per feature. Features
+individual grade cohorts. The overlapping `frequency-top-100` and
+`frequency-top-500` cohorts use the KANJIDIC2 newspaper frequency rank. They
+show how often explanations cover frequently encountered characters, including
+ranked entries outside jōyō. Entries without a rank still count in their grade
+and dictionary totals. The report counts each character once per feature. Features
 can overlap. Drawings outside the dictionary are counted separately. A card
 vocabulary example, a reading example with an approved aligned citation,
 and a third-column official Jōyō example have separate counts. CODH seal-script

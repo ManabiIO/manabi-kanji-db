@@ -6,8 +6,11 @@ import unittest
 import zlib
 from copy import deepcopy
 from pathlib import Path
+import re
 from unittest.mock import patch
 from zipfile import ZipFile
+
+import yaml
 
 from kanjidb import database, learner, learner_explainer
 from kanjidb.learner_explainer import (
@@ -28,12 +31,76 @@ class LearnerCompactRoleTests(unittest.TestCase):
         cls.addClassCleanup(cls.research.close)
         with ZipFile(learner.source_path(scratch, "kanji-explanations.zip")) as archive:
             original = donor_records(archive)
-        cls.records = {literal: original[literal] for literal in "働動亻男力肉月胴腸阜阪陵邑郡人老孝子社示明肝"}
+        cls.all_records = original
+        cls.records = {literal: original[literal] for literal in "働動亻男力肉月胴腸阜阪陵邑郡人老孝子社示明肝信説読"}
         cls.selections = json.loads((ROOT / "data/learner/compact-component-selections.json").read_text())
 
     def setUp(self):
         self.records = deepcopy(self.__class__.records)
         self.addCleanup(self.research.rollback)
+
+    def test_semantic_label_comes_from_the_means_clause(self):
+        apply_compact_selections(self.records, self.research, self.selections)
+        for character, label in (("信", "words"), ("説", "words"), ("読", "words")):
+            with self.subTest(character=character):
+                part = next(p for p in self.records[character]["components"] if p["roles"] == ["Meaning"])
+                self.assertEqual(part["label"], label)
+
+    def test_all_independently_reviewed_semantic_selections_decode_and_reverse_index(self):
+        claims = []
+        for path in sorted((ROOT / "content/teaching").glob("*.yaml")):
+            claim = yaml.safe_load(path.read_text())
+            if (claim.get("kind") == "semantic-function"
+                    and claim.get("review", {}).get("reviewer") ==
+                    "OpenAI Codex independent editorial review (/root/selection_review)"):
+                claims.append(claim)
+        self.assertEqual(len(claims), 41)
+        selected = {claim["id"]: claim for claim in claims}
+        selections = [selection for selection in self.selections if selection["claim"] in selected]
+        self.assertEqual(len(selections), 41)
+        records = deepcopy(self.__class__.all_records)
+        apply_compact_selections(records, self.research, self.selections)
+        connect_component_roles(records)
+        structures = yaml.safe_load((ROOT / "data/structures.yaml").read_text())["items"]
+        structure_by_id = {structure["id"]: structure for structure in structures}
+        for claim in claims:
+            character = claim["subject"].get("literal")
+            if character is None:
+                structure = structure_by_id[claim["subject"]["structure"]]
+                character = structure["literal"]
+            structure = structure_by_id[claim["subject"]["structure"]]
+            occurrences = {item["id"]: item for item in structure["occurrences"]}
+            occurrence = occurrences[claim["subject"]["occurrence"]]
+            descendants = {occurrence["id"]}
+            pending = [occurrence["id"]]
+            while pending:
+                parent = pending.pop()
+                children = [item["id"] for item in structure["occurrences"]
+                            if item["parent"] == parent and item["id"] not in descendants]
+                descendants.update(children)
+                pending.extend(children)
+            source_strokes = [stroke for item in structure["occurrences"] if item["id"] in descendants
+                              for stroke in item["strokeIDs"]]
+            label_match = re.search(r"\bmeans\s+([^.;]+?)(?:\s+in\b|[.;]|$)",
+                                    claim["claimText"], re.IGNORECASE)
+            self.assertIsNotNone(label_match, claim["id"])
+            expected_label = re.sub(r"^(?:a|an|the)\s+", "", label_match[1].strip(), flags=re.IGNORECASE)
+            parts = [part for part in records[character]["components"] if part["id"] == occurrence["id"]]
+            self.assertEqual(len(parts), 1, claim["id"])
+            part = parts[0]
+            canonical = occurrence["attributes"].get("original") or occurrence["attributes"].get("element")
+            with self.subTest(claim=claim["id"]):
+                self.assertEqual((part["shape"], part.get("canonical"), part["roles"], part["label"]),
+                                 (occurrence["form"], canonical, ["Meaning"], expected_label))
+                self.assertEqual(len(part["strokes"]), len(source_strokes))
+                family = next(item for item in records[canonical]["usedAsComponent"] if item["role"] == "Meaning")
+                self.assertIn(character, family["characters"])
+                siblings = sorted({other_character for other_character, record in records.items()
+                                   if other_character != character
+                                   for other_part in record.get("components", [])
+                                   if other_part["roles"] and "Meaning" in other_part["roles"]
+                                   and (other_part.get("canonical") or other_part["shape"]) == canonical})
+                self.assertEqual(part["relatedByRole"].get("Meaning", []), siblings)
 
     def test_compact_role_and_reverse_lists_use_approved_values(self):
         apply_compact_selections(self.records, self.research, self.selections)
@@ -105,6 +172,7 @@ class LearnerCompactRoleTests(unittest.TestCase):
         expected = {
             "胴": ("月", "肉", "Meaning", "flesh"),
             "腸": ("月", "肉", "Meaning", "flesh"),
+            "明": ("月", "月", "Meaning", "moon"),
             "阪": ("⻖", "阜", "Meaning", "hill"),
             "陵": ("⻖", "阜", "Meaning", "hill"),
             "郡": ("⻏", "邑", "Meaning", "settlement"),
@@ -120,8 +188,8 @@ class LearnerCompactRoleTests(unittest.TestCase):
                 self.assertIn(character, family["characters"])
 
         moon = next(item for item in self.records["明"]["components"] if item["shape"] == "月")
-        self.assertIsNone(moon.get("canonical"))
-        self.assertNotIn("Meaning", moon["roles"])
+        self.assertEqual((moon.get("canonical"), moon["roles"], moon["label"]),
+                         ("月", ["Meaning"], "moon"))
         flesh_family = next(item for item in self.records["肉"]["usedAsComponent"] if item["role"] == "Meaning")
         self.assertNotIn("明", flesh_family["characters"])
 

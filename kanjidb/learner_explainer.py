@@ -418,9 +418,9 @@ def apply_compact_selections(records, research, selections, *, project_root=None
             raise ValueError(f"compact selection drawing differs from its reviewed source: {claim}")
         if kind == "semantic-function":
             role = "Meaning"
-            label_match = re.search(r"\bmeaning\s+([^.;]+?)(?:[.;]|$)", text, re.IGNORECASE)
+            label_match = re.search(r"\bmeans\s+([^.;]+?)(?:\s+in\b|[.;]|$)", text, re.IGNORECASE)
             if label_match is None:
-                label_match = re.search(r"\bmeans\s+([^.;]+?)(?:\s+in\b|[.;]|$)", text, re.IGNORECASE)
+                label_match = re.search(r"\bmeaning\s+([^.;]+?)(?:[.;]|$)", text, re.IGNORECASE)
             if label_match is None:
                 raise ValueError(f"{claim}: reviewed semantic wording must state a compact meaning")
             label = re.sub(r"^(?:a|an|the)\s+", "", label_match[1].strip(), flags=re.IGNORECASE)
