@@ -454,6 +454,33 @@ def apply_compact_selections(records, research, selections, *, project_root=None
                     roleContent={role: {"label": label, "explanation": text}})
 
 
+def load_compact_component_selections(project_root: Path) -> list[dict]:
+    """Load the stable compact selections plus additive reviewed semantic selections."""
+    root = Path(project_root)
+    paths = [root / "data/learner/compact-component-selections.json",
+             root / "data/learner/semantic-component-selections.json"]
+    selections = []
+    seen = set()
+    for index, path in enumerate(paths):
+        if path.is_symlink():
+            raise ValueError(f"{path}: selection data must not be a symlink")
+        if not path.exists() and index == 1:
+            continue
+        if not path.is_file():
+            raise ValueError(f"{path}: selection data must be a regular file")
+        rows = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(rows, list):
+            raise ValueError(f"{path}: selections must be a list")
+        for row in rows:
+            if not isinstance(row, dict) or set(row) != {"claim", "revision", "textRevision"}:
+                raise ValueError(f"{path}: selection must identify a claim and its two revisions")
+            if row["claim"] in seen:
+                raise ValueError(f"{path}: duplicate compact selection for {row['claim']}")
+            seen.add(row["claim"])
+            selections.append(row)
+    return selections
+
+
 def component_identity(part):
     return part.get("canonical") or part["shape"]
 
@@ -614,7 +641,7 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
         raise ValueError("missing pinned geometry for existing explainer: " + "".join(sorted(original-seen)))
 
     connect_new_shapes(records, (records.keys() - original) | set(repairs))
-    selections = json.loads((root / "data/learner/compact-component-selections.json").read_text())
+    selections = load_compact_component_selections(root)
     apply_compact_selections(records, research, selections, project_root=root,
                              component_holds=addendum["componentHolds"])
     entries = []
