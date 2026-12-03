@@ -103,7 +103,7 @@ class OccurrenceIdentityTests(unittest.TestCase):
                 with self.assertRaises(sqlite3.IntegrityError):
                     connection.execute("UPDATE claim SET subject_structure_id = NULL")
 
-            self.assertEqual(release_manifest(root, database)["databaseSchemaVersion"], 7)
+            self.assertEqual(release_manifest(root, database)["databaseSchemaVersion"], SCHEMA_VERSION)
 
             connections: list[sqlite3.Connection] = []
             connect = sqlite3.connect
@@ -115,6 +115,6 @@ class OccurrenceIdentityTests(unittest.TestCase):
 
             with patch("kanjidb.release.sqlite3.connect", side_effect=capture):
                 manifest = release_manifest(root, database)
-            self.assertEqual(manifest["databaseSchemaVersion"], 7)
+            self.assertEqual(manifest["databaseSchemaVersion"], SCHEMA_VERSION)
             with self.assertRaises(sqlite3.ProgrammingError):
                 connections[0].execute("SELECT 1")
