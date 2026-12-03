@@ -1,0 +1,57 @@
+---
+id: story-en-u59dc
+kind: mnemonic
+subject:
+  type: character
+  literal: 姜
+  codepoint: U+59DC
+revision: d951c43a522f28136dae4aee31564b1c016fe8f616ef5d812a3147aaffb5f4c4
+localizedRevision: 8c87b22a92c5352d2b1a9780d78887f4a95dec489cb21a82eb191f0429c4678d
+status: approved
+claimText: A woman grates fresh ginger for tea. Her sheep sniffs the spicy root, sneezes, and dives nose-first into
+  the wool basket.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='姜']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-59dc
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:059dc-g1; strokes=kvg:059dc-s1,kvg:059dc-s2,kvg:059dc-s3,kvg:059dc-s4,kvg:059dc-s5,kvg:059dc-s6
+- reference: kanjivg-59dc
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:059dc-g3; strokes=kvg:059dc-s7,kvg:059dc-s8,kvg:059dc-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: d951c43a522f28136dae4aee31564b1c016fe8f616ef5d812a3147aaffb5f4c4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f642702061e16968a74ee462be1ddd93dee93ac88a397e9d93c1888f80e70d55|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f642702061e16968a74ee462be1ddd93dee93ac88a397e9d93c1888f80e70d55
+  rationale: The woman grates ginger, and the sheep’s sneeze makes the pungent root recognizable through an effect.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='姜']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-59dc
+    occurrence: kvg:059dc-g1
+    labelClaim: visual-u7f8a-sheep
+    authoredForm: 羊
+    crosswalk: null
+  - structure: kv-59dc
+    occurrence: kvg:059dc-g3
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  fiction: true
+  textRevision: 8c87b22a92c5352d2b1a9780d78887f4a95dec489cb21a82eb191f0429c4678d

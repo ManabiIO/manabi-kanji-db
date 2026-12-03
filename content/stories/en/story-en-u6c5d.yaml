@@ -1,0 +1,58 @@
+---
+id: story-en-u6c5d
+kind: mnemonic
+subject:
+  type: character
+  literal: 汝
+  codepoint: U+6C5D
+revision: 0d0a7e407fc4908dc8d6263bfb35489f42c16b2d1c4339fb0ad93db80d296768
+localizedRevision: 688a38ebe82b5f6b8a8fad9c19a6c96794ec069e40b55eaf03b5a075ac883702
+status: approved
+claimText: 'A woman leans over the water and asks, “Who took my hat?” The reflection points straight back at her:
+  “You!”'
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='汝']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6c5d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06c5d-g1; strokes=kvg:06c5d-s1,kvg:06c5d-s2,kvg:06c5d-s3
+- reference: kanjivg-6c5d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06c5d-g2; strokes=kvg:06c5d-s4,kvg:06c5d-s5,kvg:06c5d-s6
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 0d0a7e407fc4908dc8d6263bfb35489f42c16b2d1c4339fb0ad93db80d296768
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b340129166da69b96bbec8f4b29e98e5bc50e3f44550ff1e2579ffbaf1d19f84|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b340129166da69b96bbec8f4b29e98e5bc50e3f44550ff1e2579ffbaf1d19f84
+  rationale: The woman’s reflection in the water points directly back at her and answers with the target second-person
+    pronoun.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='汝']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6c5d
+    occurrence: kvg:06c5d-g1
+    labelClaim: visual-u6c35-water
+    authoredForm: 氵
+    crosswalk: null
+  - structure: kv-6c5d
+    occurrence: kvg:06c5d-g2
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  fiction: true
+  textRevision: 688a38ebe82b5f6b8a8fad9c19a6c96794ec069e40b55eaf03b5a075ac883702

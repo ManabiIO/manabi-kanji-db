@@ -1,0 +1,57 @@
+---
+id: story-en-u660f
+kind: mnemonic
+subject:
+  type: character
+  literal: 昏
+  codepoint: U+660F
+revision: 5783e1ce520c0a7323a29f83e6a6cf4850130c9733384b12f0b5619e46cbf249
+localizedRevision: de331e8728c63d3255b95d7b708c3ed51b6dc26f8f7fd3c80d15e8125fdd71dc
+status: approved
+claimText: The sun sinks behind the hills at dusk, and the keeper lights the lamp that makes her family surname
+  visible on the inn sign.
+targetLanguage: ja
+locale: en
+author:
+  name: Codex mnemonic draft author B
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='昏']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-660f
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0660f-g1; strokes=kvg:0660f-s1,kvg:0660f-s2,kvg:0660f-s3,kvg:0660f-s4
+- reference: kanjivg-660f
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0660f-g2; strokes=kvg:0660f-s5,kvg:0660f-s6,kvg:0660f-s7,kvg:0660f-s8
+review:
+  state: approved
+  reviewer: OpenAI Codex (/root)
+  reviewedAt: '2026-12-03T21:39:27.736Z'
+  claimRevision: 5783e1ce520c0a7323a29f83e6a6cf4850130c9733384b12f0b5619e46cbf249
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:edfedd682e8b8c3a3f34eac368b46fd7cff011d3133ff7c332050df433b5cca4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:edfedd682e8b8c3a3f34eac368b46fd7cff011d3133ff7c332050df433b5cca4
+  rationale: The innkeeper lights the surname sign as the sun sets at dusk.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='昏']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-660f
+    occurrence: kvg:0660f-g1
+    labelClaim: visual-u6c0f-surname
+    authoredForm: 氏
+    crosswalk: null
+  - structure: kv-660f
+    occurrence: kvg:0660f-g2
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  fiction: true
+  textRevision: de331e8728c63d3255b95d7b708c3ed51b6dc26f8f7fd3c80d15e8125fdd71dc

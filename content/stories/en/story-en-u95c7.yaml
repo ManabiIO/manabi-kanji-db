@@ -1,0 +1,57 @@
+---
+id: story-en-u95c7
+kind: mnemonic
+subject:
+  type: character
+  literal: 闇
+  codepoint: U+95C7
+revision: 5a0036f843aec340f6590070e0a22190127c53621131121fffc19af8769d19ef
+localizedRevision: f41527424245f9e6f76a7c0cd650f2bc644f539acb5e0ff35a37fa7879f8699d
+status: approved
+claimText: The moment the iron gate shuts behind you, the tunnel goes dark. There’s only the sound of the guard’s
+  keys ahead.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='闇']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-95c7
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:095c7-g1; strokes=kvg:095c7-s1,kvg:095c7-s2,kvg:095c7-s3,kvg:095c7-s4,kvg:095c7-s5,kvg:095c7-s6,kvg:095c7-s7,kvg:095c7-s8
+- reference: kanjivg-95c7
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:095c7-g4; strokes=kvg:095c7-s10,kvg:095c7-s11,kvg:095c7-s12,kvg:095c7-s13,kvg:095c7-s14,kvg:095c7-s15,kvg:095c7-s16,kvg:095c7-s17,kvg:095c7-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer B
+  reviewedAt: '2026-12-03'
+  claimRevision: 5a0036f843aec340f6590070e0a22190127c53621131121fffc19af8769d19ef
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4496f02a4be75d711a12d0cf7a694ae5a6b1db1276e08762f484f144b7563318|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4496f02a4be75d711a12d0cf7a694ae5a6b1db1276e08762f484f144b7563318
+  rationale: The shut gate cuts off the light, and the remaining sound reinforces the transition to darkness.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='闇']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-95c7
+    occurrence: kvg:095c7-g1
+    labelClaim: visual-u9580-gate
+    authoredForm: 門
+    crosswalk: null
+  - structure: kv-95c7
+    occurrence: kvg:095c7-g4
+    labelClaim: visual-u97f3-sound
+    authoredForm: 音
+    crosswalk: null
+  fiction: true
+  textRevision: f41527424245f9e6f76a7c0cd650f2bc644f539acb5e0ff35a37fa7879f8699d

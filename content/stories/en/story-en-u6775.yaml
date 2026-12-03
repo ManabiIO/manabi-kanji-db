@@ -1,0 +1,56 @@
+---
+id: story-en-u6775
+kind: mnemonic
+subject:
+  type: character
+  literal: 杵
+  codepoint: U+6775
+revision: 4f07b3448918a45cf4a335a7ee606ced58fb4eb93a3ba7919be98839c2781d24
+localizedRevision: e02cf1ba4fe8901b8d068f794bcce3938729a66e0403e559e83c44fb2a7a64c3
+status: approved
+claimText: At noon the cook lifts a pestle carved from a fallen tree limb and pounds steamed rice in a mortar.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='杵']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6775
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06775-g1; strokes=kvg:06775-s1,kvg:06775-s2,kvg:06775-s3,kvg:06775-s4
+- reference: kanjivg-6775
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06775-g2; strokes=kvg:06775-s5,kvg:06775-s6,kvg:06775-s7,kvg:06775-s8
+review:
+  state: approved
+  reviewer: OpenAI Codex (/root)
+  reviewedAt: '2026-12-03T21:44:50.866Z'
+  claimRevision: 4f07b3448918a45cf4a335a7ee606ced58fb4eb93a3ba7919be98839c2781d24
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24e235b79eda1a6902f13a2cdd11bffe18ea62fb5adb9eb56385807e33828ca4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24e235b79eda1a6902f13a2cdd11bffe18ea62fb5adb9eb56385807e33828ca4
+  rationale: The tree limb becomes the wooden pestle used in the noon rice-pounding scene.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='杵']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6775
+    occurrence: kvg:06775-g1
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  - structure: kv-6775
+    occurrence: kvg:06775-g2
+    labelClaim: visual-u5348-noon
+    authoredForm: 午
+    crosswalk: null
+  fiction: true
+  textRevision: e02cf1ba4fe8901b8d068f794bcce3938729a66e0403e559e83c44fb2a7a64c3

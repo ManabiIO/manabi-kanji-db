@@ -1,0 +1,57 @@
+---
+id: story-en-u54ed
+kind: mnemonic
+subject:
+  type: character
+  literal: 哭
+  codepoint: U+54ED
+revision: 6c91a183bb9ca3512929ff1a277da1b68b33438cc2a0bbd4d7d8d6308c7860e4
+localizedRevision: 4a44a9fd0667446f03c0103090ffd7876732243d22ea2e0fcd64876cd4c2e280
+status: approved
+claimText: One mouth begins a wail over the dropped ice cream. A second mouth joins in when the dog eats the cone.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='哭']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-54ed
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:054ed-g2; strokes=kvg:054ed-s1,kvg:054ed-s2,kvg:054ed-s3
+- reference: kanjivg-54ed
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:054ed-g3; strokes=kvg:054ed-s4,kvg:054ed-s5,kvg:054ed-s6
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 6c91a183bb9ca3512929ff1a277da1b68b33438cc2a0bbd4d7d8d6308c7860e4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ef171273dbc8012034ce66b4bdbe370f6c415bbf479f1e6b2c466b6419c0ee2e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ef171273dbc8012034ce66b4bdbe370f6c415bbf479f1e6b2c466b6419c0ee2e
+  rationale: The two mouths wail in sequence over the ice cream and the cone, giving each matched cue a different
+    trigger.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='哭']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-54ed
+    occurrence: kvg:054ed-g2
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-54ed
+    occurrence: kvg:054ed-g3
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 4a44a9fd0667446f03c0103090ffd7876732243d22ea2e0fcd64876cd4c2e280

@@ -1,0 +1,57 @@
+---
+id: story-en-u5225
+kind: mnemonic
+subject:
+  type: character
+  literal: 別
+  codepoint: U+5225
+revision: c4b1163940da87e960e6ad40c7c52ba4d6bceea46b4cec0d31852bde156911dd
+localizedRevision: 3289d9cdd219345421febf416311b23c97d509a45df1b38e89a0037d62c3875b
+status: approved
+claimText: Two pieces of toffee have glued the puppet’s mouth shut. The prop maker slips a butter knife between
+  them to separate the lips.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='別']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5225
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05225-g2; strokes=kvg:05225-s1,kvg:05225-s2,kvg:05225-s3
+- reference: kanjivg-5225
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05225-g5; strokes=kvg:05225-s6,kvg:05225-s7
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: c4b1163940da87e960e6ad40c7c52ba4d6bceea46b4cec0d31852bde156911dd
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ee1d9b8b0071de73d6feb7a58ec09cfcb777c025aa64239e29533bcf61c7a4dd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ee1d9b8b0071de73d6feb7a58ec09cfcb777c025aa64239e29533bcf61c7a4dd
+  rationale: The knife parts the lips of the glued puppet mouth, giving separate a clear result.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='別']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5225
+    occurrence: kvg:05225-g2
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-5225
+    occurrence: kvg:05225-g5
+    labelClaim: visual-u5202-knife
+    authoredForm: 刂
+    crosswalk: null
+  fiction: true
+  textRevision: 3289d9cdd219345421febf416311b23c97d509a45df1b38e89a0037d62c3875b

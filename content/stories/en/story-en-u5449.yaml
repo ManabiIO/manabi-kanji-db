@@ -1,0 +1,58 @@
+---
+id: story-en-u5449
+kind: mnemonic
+subject:
+  type: character
+  literal: 呉
+  codepoint: U+5449
+revision: 42b6535197e2536cf85e280997d2927d391229021d459ba081b5dcfeef903a65
+localizedRevision: 5c08e6fb45747cd56fc0cf0d65dd4cde1909c14b4f4ec9ee52b81d5d23340e3a
+status: approved
+claimText: A hungry child opens his mouth. His sister peels an orange, counts out its eight segments, and gives
+  him every one.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='呉']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5449
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05449-g2; strokes=kvg:05449-s1,kvg:05449-s2,kvg:05449-s3
+- reference: kanjivg-5449
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05449-g4; strokes=kvg:05449-s6,kvg:05449-s7
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer B
+  reviewedAt: '2026-12-03'
+  claimRevision: 42b6535197e2536cf85e280997d2927d391229021d459ba081b5dcfeef903a65
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:33e190420feb6ba61a9c5081c2d9bd681cb7b5191bfa98778d46e31cdb2e27c0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:33e190420feb6ba61a9c5081c2d9bd681cb7b5191bfa98778d46e31cdb2e27c0
+  rationale: The mouth signals hunger, and giving the child all eight orange pieces shows the transfer from one
+    person to another.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='呉']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5449
+    occurrence: kvg:05449-g2
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-5449
+    occurrence: kvg:05449-g4
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
+  fiction: true
+  textRevision: 5c08e6fb45747cd56fc0cf0d65dd4cde1909c14b4f4ec9ee52b81d5d23340e3a

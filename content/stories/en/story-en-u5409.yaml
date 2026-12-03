@@ -1,0 +1,58 @@
+---
+id: story-en-u5409
+kind: mnemonic
+subject:
+  type: character
+  literal: 吉
+  codepoint: U+5409
+revision: e0a24933957446e8588c15fb86dd5bbdbd30e0438d09d567618a07220391fd87
+localizedRevision: f681ae6a4ac081a825f78808b16e9cc8581b4f16591656e4e8d900ccb01786ca
+status: approved
+claimText: A samurai opens his mouth to wish for good luck. The lottery ticket he dropped blows back onto his tongue,
+  winning side up.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='吉']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5409
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05409-g1; strokes=kvg:05409-s1,kvg:05409-s2,kvg:05409-s3
+- reference: kanjivg-5409
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05409-g2; strokes=kvg:05409-s4,kvg:05409-s5,kvg:05409-s6
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: e0a24933957446e8588c15fb86dd5bbdbd30e0438d09d567618a07220391fd87
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8522bbd44ecf8c08fcd5d8d1c6703ab5583c1030f5c82327a9f72059ddda179c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8522bbd44ecf8c08fcd5d8d1c6703ab5583c1030f5c82327a9f72059ddda179c
+  rationale: The samurai mouths a wish and catches the winning ticket on his tongue, so good luck is enacted through
+    both cues.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='吉']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5409
+    occurrence: kvg:05409-g1
+    labelClaim: visual-u58eb-samurai
+    authoredForm: 士
+    crosswalk: null
+  - structure: kv-5409
+    occurrence: kvg:05409-g2
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: f681ae6a4ac081a825f78808b16e9cc8581b4f16591656e4e8d900ccb01786ca

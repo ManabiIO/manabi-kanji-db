@@ -1,0 +1,57 @@
+---
+id: story-en-u8499
+kind: mnemonic
+subject:
+  type: character
+  literal: 蒙
+  codepoint: U+8499
+revision: e6f4e44181c059139458e18581addc4288c8240c8ab9ac9cdd05e5f2aa4be582
+localizedRevision: ac72aa6ca912aadb3fb1ffc98f40d021285df6112259d7e5d461a4c3ae943063
+status: approved
+claimText: A pig burrows into a pile of long grass. It roots farther in until the last blade blocks the daylight,
+  leaving it in darkness.
+targetLanguage: ja
+locale: en
+author:
+  name: Codex mnemonic draft author B
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蒙']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-8499
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08499-g1; strokes=kvg:08499-s1,kvg:08499-s2,kvg:08499-s3
+- reference: kanjivg-8499
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08499-g4; strokes=kvg:08499-s10,kvg:08499-s11,kvg:08499-s12,kvg:08499-s13,kvg:08499-s7,kvg:08499-s8,kvg:08499-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex (/root)
+  reviewedAt: '2026-12-03T21:39:27.736Z'
+  claimRevision: e6f4e44181c059139458e18581addc4288c8240c8ab9ac9cdd05e5f2aa4be582
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a98ddc80b2ce83c6dd1cceb1b39046e7c836c4f3dc865284af9df4f80ea9c515|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a98ddc80b2ce83c6dd1cceb1b39046e7c836c4f3dc865284af9df4f80ea9c515
+  rationale: The long grass deprives the burrowing pig of daylight.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蒙']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-8499
+    occurrence: kvg:08499-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-8499
+    occurrence: kvg:08499-g4
+    labelClaim: visual-u8c55-pig
+    authoredForm: 豕
+    crosswalk: null
+  fiction: true
+  textRevision: ac72aa6ca912aadb3fb1ffc98f40d021285df6112259d7e5d461a4c3ae943063

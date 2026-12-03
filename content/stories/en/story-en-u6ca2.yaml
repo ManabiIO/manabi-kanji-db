@@ -1,0 +1,56 @@
+---
+id: story-en-u6ca2
+kind: mnemonic
+subject:
+  type: character
+  literal: 沢
+  codepoint: U+6CA2
+revision: 4800acd66057c09f88b85f117bab291c77fb91237aa52ec2e5acae00b074fa72
+localizedRevision: 8413b209c4a16a7528a81e9f5275c056587481c0d9d109b94fc52ec1a61b562d
+status: approved
+claimText: My ruler sinks into the water among the reeds. When I pull it out, black swamp mud hides every mark.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='沢']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6ca2
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06ca2-g1; strokes=kvg:06ca2-s1,kvg:06ca2-s2,kvg:06ca2-s3
+- reference: kanjivg-6ca2
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06ca2-g2; strokes=kvg:06ca2-s4,kvg:06ca2-s5,kvg:06ca2-s6,kvg:06ca2-s7
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 4800acd66057c09f88b85f117bab291c77fb91237aa52ec2e5acae00b074fa72
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:13a4bbc380fb4c2d625562e09f5862e40f56415031766701c4bdd6707b57a04f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:13a4bbc380fb4c2d625562e09f5862e40f56415031766701c4bdd6707b57a04f
+  rationale: The ruler disappears into reed water and comes back coated with black mud, making the swamp tangible.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='沢']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6ca2
+    occurrence: kvg:06ca2-g1
+    labelClaim: visual-u6c35-water
+    authoredForm: 氵
+    crosswalk: null
+  - structure: kv-6ca2
+    occurrence: kvg:06ca2-g2
+    labelClaim: visual-u5c3a-ruler
+    authoredForm: 尺
+    crosswalk: null
+  fiction: true
+  textRevision: 8413b209c4a16a7528a81e9f5275c056587481c0d9d109b94fc52ec1a61b562d

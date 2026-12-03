@@ -1,0 +1,57 @@
+---
+id: story-en-u8a33
+kind: mnemonic
+subject:
+  type: character
+  literal: 訳
+  codepoint: U+8A33
+revision: e3f949197696b7c378fe8a463836fed8e8edb228570d222af036877e07246828
+localizedRevision: d82a09ad848ce8233de6de049826ca20064e0982be94d04f734846e27668442a
+status: approved
+claimText: At the border, a carpenter holds up a ruler to show the length he means. The interpreter translates every
+  word of his instructions.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='訳']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8a33
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08a33-g1; strokes=kvg:08a33-s1,kvg:08a33-s2,kvg:08a33-s3,kvg:08a33-s4,kvg:08a33-s5,kvg:08a33-s6,kvg:08a33-s7
+- reference: kanjivg-8a33
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08a33-g3; strokes=kvg:08a33-s10,kvg:08a33-s11,kvg:08a33-s8,kvg:08a33-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer B
+  reviewedAt: '2026-12-03'
+  claimRevision: e3f949197696b7c378fe8a463836fed8e8edb228570d222af036877e07246828
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ef93c33b33baafebc47d3bba5bee767d8d34c5808797fe68c70668e19a845cdd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ef93c33b33baafebc47d3bba5bee767d8d34c5808797fe68c70668e19a845cdd
+  rationale: The ruler clarifies the intended length while the interpreter translates the carpenter's words.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='訳']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8a33
+    occurrence: kvg:08a33-g1
+    labelClaim: visual-u8a00-word
+    authoredForm: 言
+    crosswalk: null
+  - structure: kv-8a33
+    occurrence: kvg:08a33-g3
+    labelClaim: visual-u5c3a-ruler
+    authoredForm: 尺
+    crosswalk: null
+  fiction: true
+  textRevision: d82a09ad848ce8233de6de049826ca20064e0982be94d04f734846e27668442a
