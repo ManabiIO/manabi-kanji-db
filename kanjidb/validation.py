@@ -517,9 +517,12 @@ def validate(root: Path, *, preloaded: tuple | None = None) -> tuple[int, int, i
     else:
         claims, sources, refs, imported = preloaded
     # Import adapters and release builds share the same semantic contract.
+    from . import codh_history, joyo_main_table
     from .database import _assets, _imports, _intake, _imported_candidates
     if imported is None:
         imported = _imports(root, sources)
+        joyo_main_table.load(root, sources, refs)
+    codh_history.validate_input_registry(root, sources, refs)
     _intake(root, refs)
     _imported_candidates(root, sources, refs)
     assets = _assets(root, sources, refs)

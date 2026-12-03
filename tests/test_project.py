@@ -161,7 +161,10 @@ class ProjectValidationTests(unittest.TestCase):
                               ("民", "historical-origin-u6c11", "cuhk-formation-u6c11"),
                           ])
         dec2b = yaml.safe_load((ROOT / "data/learner/history-selections-addendum-2026-12-02b.yaml").read_text())
-        self.assertEqual(len(current), 20)
+        # Keep the shipped twenty pinned while allowing later independently reviewed addenda.
+        archived = base + dec1 + dec2["selections"] + dec2b["selections"]
+        self.assertEqual(len(archived), 20)
+        self.assertEqual(current[:len(archived)], archived)
         self.assertEqual([(item["character"], item["claim"], item["reference"])
                           for item in dec2b["selections"]], [
                               ("五", "historical-origin-u4e94", "cuhk-formation-u4e94"),

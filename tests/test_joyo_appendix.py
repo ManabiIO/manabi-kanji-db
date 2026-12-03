@@ -14,6 +14,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
+from kanjidb import joyo_main_table
 from kanjidb.database import _load_joyo_appendix, _validate_joyo_appendix, build
 from kanjidb.learner import approved_projection
 from kanjidb.validation import ValidationError, validate_registry
@@ -90,8 +91,32 @@ class JoyoAppendixTests(unittest.TestCase):
                 self.assertEqual(db.execute("SELECT count(*) FROM joyo_appendix_jmdict_entry").fetchone()[0], 126)
                 self.assertEqual(db.execute("SELECT count(*) FROM official_joyo_appendix_reading").fetchone()[0], 126)
 
+                totals = joyo_main_table.verify_projection(db)
+                self.assertEqual(totals["joyoMainTableExampleGroups"], 4378)
                 with closing(sqlite3.connect(":memory:")) as learner:
                     approved_projection(learner, db)
+                    self.assertEqual(joyo_main_table.verify_projection(learner), totals)
+                    plan = learner.execute("""
+                        EXPLAIN QUERY PLAN SELECT example_text
+                        FROM official_joyo_main_table_reading
+                        WHERE character_literal=? ORDER BY reading_ordinal
+                    """, ("行",)).fetchall()
+                    self.assertTrue(any(joyo_main_table.READING_INDEX in row[3] for row in plan), plan)
+
+                    with learner:
+                        learner.execute("""
+                            UPDATE official_joyo_main_table_reading SET example_text='誤植'
+                            WHERE character_literal='行' AND reading_ordinal=2
+                        """)
+                        with self.assertRaisesRegex(ValueError, "pinned examples"):
+                            joyo_main_table.verify_projection(learner)
+                        learner.rollback()
+                    with learner:
+                        learner.execute("UPDATE reference SET locator='changed' WHERE id=?",
+                                        (joyo_main_table.PDF_REFERENCE,))
+                        with self.assertRaisesRegex(ValueError, "bindings do not match"):
+                            joyo_main_table.verify_projection(learner)
+                        learner.rollback()
                     for new, old, page in [("駅", "驛", 16), ("国", "國", 57), ("剤", "劑", 61)]:
                         row = learner.execute("""
                             SELECT p.official_status, p.official_page, r.source_id, p.source_id

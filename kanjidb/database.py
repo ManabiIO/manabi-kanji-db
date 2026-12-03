@@ -11,13 +11,14 @@ import unicodedata
 from pathlib import Path
 from typing import Any
 
+from . import codh_history, joyo_main_table
 from .validation import (
     ValidationError, load_project, validate, need, exact_keys, nonempty, is_scalar,
     parse_reading_example_evidence,
 )
 from .yamlio import load
 
-SCHEMA_VERSION = 6
+SCHEMA_VERSION = 7
 
 # Semantic checksum of the independently reviewed appendix and its exact source
 # pins. JSON serialization below deliberately ignores YAML formatting/comments.
@@ -258,7 +259,9 @@ def _json(value: Any) -> str:
 
 
 def input_files(root: Path) -> list[Path]:
-    paths = [root / "sources" / "registry.yaml", root / "data" / "joyo-printed-form-pairs.tsv"]
+    paths = [root / "sources" / "registry.yaml", root / "data" / "joyo-printed-form-pairs.tsv",
+             root / joyo_main_table.CANONICAL_PATH]
+    paths.extend(codh_history.input_paths(root))
     paths.extend(sorted((root / "content").rglob("*.yaml")))
     paths.extend(sorted((root / "data").rglob("*.yaml")))
     paths.extend(sorted((root / "intake").rglob("*.yaml")))
@@ -586,6 +589,7 @@ def build(root: Path, output: Path) -> str:
     claims, sources, refs = load_project(root)
     imported = _imports(root, sources)
     validate(root, preloaded=(claims, sources, refs, imported))
+    official_entries, official_readings = joyo_main_table.load(root, sources, refs)
     chars, components, structures, radicals, written_forms, joyo_readings = imported
     character_literals = {item["literal"] for item in chars}
     intake = _intake(root, refs)
@@ -597,7 +601,7 @@ def build(root: Path, output: Path) -> str:
     try:
         conn = sqlite3.connect(temporary)
         try:
-            conn.executescript(DDL)
+            conn.executescript(DDL + joyo_main_table.DDL + joyo_main_table.READING_INDEX_DDL)
             conn.execute(f"PRAGMA user_version = {SCHEMA_VERSION}")
             conn.execute("INSERT INTO metadata VALUES (?,?)", ("schemaVersion", str(SCHEMA_VERSION)))
             conn.execute("INSERT INTO metadata VALUES (?,?)", ("inputManifest", _json(input_manifest(root))))
@@ -640,6 +644,12 @@ def build(root: Path, output: Path) -> str:
                     item["reference"], item["sourceStatus"], item["officialStatus"], int(item["newStructureAvailable"]),
                     int(item["oldStructureAvailable"]), item.get("officialReference"), item.get("officialPage"),
                 ))
+            conn.executemany(f"INSERT INTO {joyo_main_table.ENTRY_TABLE} VALUES (?,?,?,?,?,?,?,?)",
+                             official_entries)
+            conn.executemany(f"INSERT INTO {joyo_main_table.READING_TABLE} VALUES (?,?,?,?,?,?,?,?)",
+                             official_readings)
+            if official_entries:
+                joyo_main_table.verify_projection(conn)
             for item in joyo_readings:
                 source_id = "joyo-appendix-2010"
                 reference_id = "joyo-appendix-2010-appendix"

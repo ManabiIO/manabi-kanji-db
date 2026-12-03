@@ -14,6 +14,9 @@ def main() -> int:
     parser = argparse.ArgumentParser(prog="python -m kanjidb")
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("validate", help="validate YAML, sources, claims, and relationships")
+    joyo = sub.add_parser("import-joyo-main-table", help="reproduce the pinned official vocabulary TSV")
+    joyo.add_argument("index_html", type=Path, help="saved Agency for Cultural Affairs index snapshot")
+    joyo.add_argument("--check", action="store_true", help="require the existing canonical TSV to match")
     draft = sub.add_parser("draft-history", help="print an independently authored historical claim as candidate YAML")
     for name in ("id", "literal", "text", "reference", "selector", "author"):
         draft.add_argument("--" + name, required=True)
@@ -41,6 +44,12 @@ def main() -> int:
         "--require-current-history-ids", action="store_true",
         help="require every currently selected reviewed-history claim identity",
     )
+    verify_learner_parser.add_argument("--require-visual-names", action="store_true",
+                                       help="require the current classical radical index and visual names")
+    verify_learner_parser.add_argument("--require-official-joyo-examples", action="store_true",
+                                       help="require the pinned official Jōyō main-table examples")
+    verify_learner_parser.add_argument("--require-historical-references", action="store_true",
+                                       help="require the pinned CODH historical references")
     args = parser.parse_args()
     root = Path.cwd()
     try:
@@ -58,6 +67,9 @@ def main() -> int:
             results = verify_learner(
                 args.path, args.sha256,
                 require_current_history_ids=args.require_current_history_ids,
+                require_visual_names=args.require_visual_names,
+                require_official_joyo_examples=args.require_official_joyo_examples,
+                require_historical_references=args.require_historical_references,
             )
             summary = ", ".join(f"{key}={count}" for key, count in results.items())
             print(f"qualified {args.path} sha256={args.sha256.lower()} ({summary})")
@@ -84,6 +96,16 @@ def main() -> int:
                      "license": "CC-BY-SA-4.0", "evidence": [binding], "review": {"state": "pending"}}
             validate_claim(claim, Path("<draft>"), refs)
             print(yaml.safe_dump(claim, allow_unicode=True, sort_keys=False), end="")
+            return 0
+        if args.command == "import-joyo-main-table":
+            from . import joyo_main_table
+            from .validation import validate_registry
+            from .yamlio import load
+
+            registry = root / "sources/registry.yaml"
+            sources, references = validate_registry(load(registry), registry)
+            joyo_main_table.import_index(root, args.index_html, sources, references, check=args.check)
+            print(f"verified {joyo_main_table.CANONICAL_PATH} sha256={joyo_main_table.CANONICAL_SHA256}")
             return 0
         if args.command == "validate":
             claims, sources, refs = validate(root)

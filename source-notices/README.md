@@ -47,6 +47,10 @@ fields or media. Each notice is retained beside a pinned source record in
   contributors, CC BY-SA 4.0. Selected teaching examples cite exact spelling,
   reading, and per-character ruby alignment records. Bulk dictionaries and
   generator code are not included. See `VOCABULARY-EVIDENCE-NOTICE.md`.
+- **Official Jōyō main-table vocabulary** includes public-domain reading labels,
+  example groups and remarks from the 2010 Cabinet Notification, checked
+  against the Agency for Cultural Affairs index. See
+  [JOYO-MAIN-TABLE-VOCABULARY.md](JOYO-MAIN-TABLE-VOCABULARY.md).
 - **Unicode CJKRadicals 17.0.0**: Unicode, Inc., under Unicode License V3.
   The exact 214 classical radical-number mappings are retained in
   `sources/CJKRadicals-17.0.0.txt`; only its explicit radical number, radical
@@ -55,6 +59,9 @@ fields or media. Each notice is retained beside a pinned source record in
 - **CODH 篆書字体データセット v2**: one identified TE00039 seal-script crop
   under CC BY-SA 4.0. Its original image providers are listed in
   `CODH-provider.ja.txt`; no full book scan is included.
+- **CODH 篆書字体データセット v2 seal-script index** includes the selected printable
+  references and metadata for the TE00039 edition under CC BY-SA 4.0.
+  See [CODH-TE00039-history.txt](CODH-TE00039-history.txt).
 - **Academia Sinica 小學堂**: three individual glyph images under CC0 1.0.
   The selected fontcode identifies each record; fonts and full scans are not
   included. These assets remain candidates pending distinct asset review.

@@ -15,6 +15,7 @@ from zipfile import ZipFile
 import yaml
 
 from .learner_metadata import katakana
+from .learner_visual_names import project_names
 from .learner_geometry import KANJIVG_REVISION, read_geometry, verified_drawings
 from .validation import parse_reading_example_evidence
 from .yamlio import load
@@ -463,27 +464,27 @@ def ranked_members(preferred, members):
 
 
 def connect_component_roles(records):
-    """Rebuild embedded indexes with canonical identity and visible-form compatibility."""
+    """Rebuild role families from final card roles and canonical identities."""
     learner_roles = ("Meaning", "Sound", "Picture")
     members = defaultdict(set)
-    visible_members = defaultdict(set)
+    positional_person_members = set()
     for literal, record in records.items():
         for part in record["components"]:
             for role in part["roles"]:
                 if role in learner_roles:
                     identity = component_identity(part)
                     members[identity, role].add(literal)
-                    if identity != part["shape"]:
-                        visible_members[part["shape"], role].add(literal)
+                    if part["shape"] == "亻" and identity == "人" and role == "Meaning":
+                        positional_person_members.add(literal)
 
     for literal, record in records.items():
         previous = {entry["role"]: entry["characters"] for entry in record.get("usedAsComponent", [])}
         usages = []
         for role in learner_roles:
-            # `usedAsComponent` predates canonical identities and is consumed by
-            # visible-shape lookup. Retain that reverse relationship alongside
-            # the new canonical family instead of making old cards disappear.
-            characters = (members[literal, role] | visible_members[literal, role]) - {literal}
+            characters = members[literal, role] - {literal}
+            # Preserve reverse lookup from the positional person radical card.
+            if literal == "亻" and role == "Meaning":
+                characters.update(positional_person_members - {literal})
             if characters:
                 usages.append({"role": role, "characters": ranked_members(previous.get(role, []), characters)})
         if usages or "usedAsComponent" in record:
@@ -620,6 +621,7 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
     block_id = 0
     applied_stories = 0
     apply_editorial_holds(records, holds, DONOR_SHA256, reviewed_claim_ids)
+    visual_names = project_names(records, conn, addendum["componentHolds"])
     connect_component_roles(records)
     history_selections = load_history_selections(root)
     apply_history_selections(records, research, history_selections, include_claim_id=True)
@@ -641,7 +643,8 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
             block_id += 1
     if entries:
         write_block(conn, block_id, entries)
-    return {"glyphs": len(records), "originalExplainerGlyphs": len(original),
+    return {"classicalRadicalIndexVersion": 1, "projectedVisualNames": visual_names,
+            "glyphs": len(records), "originalExplainerGlyphs": len(original),
             "newDrawings": len(records.keys() - original), "dictionaryWithoutDrawing": len(literals - records.keys()), "namespaceRepairs": sorted(repairs), "donorSHA256": DONOR_SHA256,
             "kanjivgRevision": KANJIVG_REVISION, "memoryAids": applied_stories,
             "unmappedMemoryAids": len(stories) - applied_stories}

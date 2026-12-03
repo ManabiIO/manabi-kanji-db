@@ -12,11 +12,12 @@ import zlib
 from contextlib import closing
 from urllib.request import urlopen
 
-from . import database, learner_explainer, learner_geometry, learner_kanjidic
+from . import codh_history, database, joyo_main_table, learner_explainer, learner_geometry, learner_kanjidic
 from .learner_metadata import (
     ASSET_NAME, COMPOUND_EVIDENCE_ASSET, project_compound_readings, release_metadata,
 )
 from .learner_kanjidic import compact_json
+from .learner_visual_names import approved_names, eligible_names
 from .validation import validate_url
 
 APPLICATION_ID = 0x4D4B4442  # MKDB
@@ -221,12 +222,18 @@ def approved_projection(conn, review, metadata_references=()):
             UNION SELECT furigana_reference_id FROM approved_reading_example
             UNION SELECT reference_id FROM official_joyo_appendix_reading
             UNION SELECT jmdict_reference_id FROM official_joyo_appendix_reading
+            UNION SELECT reference_id FROM official_joyo_main_table_entry
+            UNION SELECT index_reference_id FROM official_joyo_main_table_entry
             UNION SELECT reference_id FROM written_form_pair
             UNION SELECT official_reference_id FROM written_form_pair
             UNION SELECT value FROM json_each(?)
         ) ORDER BY r.id""",
         "official_joyo_appendix_reading": "SELECT * FROM official_joyo_appendix_reading ORDER BY spelling,reading,jmdict_entry_id",
         "joyo_appendix_character": "SELECT * FROM joyo_appendix_character ORDER BY reading_id,spelling_offset",
+        joyo_main_table.ENTRY_TABLE: "SELECT * FROM official_joyo_main_table_entry ORDER BY source_row",
+        joyo_main_table.READING_TABLE: ("SELECT r.* FROM official_joyo_main_table_reading r "
+                                       "JOIN official_joyo_main_table_entry e USING(character_literal) "
+                                       "ORDER BY e.source_row,r.reading_ordinal"),
         "written_form_pair": "SELECT * FROM written_form_pair ORDER BY new_form,old_form",
     }
     for table, query in queries.items():
@@ -247,7 +254,8 @@ def approved_projection(conn, review, metadata_references=()):
         CREATE UNIQUE INDEX story_binding ON story_occurrence(claim_id,ordinal);
         CREATE INDEX appendix_glyph ON joyo_appendix_character(character_literal,reading_id);
         CREATE INDEX form_pair ON written_form_pair(new_form,old_form);
-    """)
+        CREATE UNIQUE INDEX joyo_main_entry_character ON official_joyo_main_table_entry(character_literal);
+    """ + joyo_main_table.READING_INDEX_DDL)
 
 
 def build_learner(root: Path, output: Path, cache: Path) -> str:
@@ -268,7 +276,7 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
         staged = folder / "learner.sqlite"
         with closing(sqlite3.connect(staged)) as conn, closing(sqlite3.connect(review_path)) as review:
             conn.executescript(f"PRAGMA page_size=4096; PRAGMA foreign_keys=ON; PRAGMA application_id={APPLICATION_ID}; PRAGMA user_version={SCHEMA_VERSION};")
-            conn.executescript(learner_kanjidic.SCHEMA + learner_explainer.SCHEMA)
+            conn.executescript(learner_kanjidic.SCHEMA + learner_explainer.SCHEMA + codh_history.SCHEMA)
             ranked_characters = set()
             literals = learner_kanjidic.import_baseline(
                 conn, paths["kanjidic2.xml.gz"], policy["records"], ranked_characters=ranked_characters
@@ -281,11 +289,16 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
                 evidence["characters"] = {key: value for key, value in evidence["characters"].items() if key in literals}
                 conn.execute("INSERT INTO asset VALUES (?,?)", (COMPOUND_EVIDENCE_ASSET, compact_json(evidence).encode()))
             references = {ref for field, ref, _ in citations if CITATION_TARGETS[field][0] == "reference"}
+            references.add(codh_history.REFERENCE_ID)
             approved_projection(conn, review, references)
+            official = joyo_main_table.verify_projection(conn)
+            codh_history.verify_source_binding(conn)
+            historical = codh_history.build_historical_references(conn, root)
             verify_metadata_citations(conn, citations)
             info = learner_explainer.import_explainer(conn, review, root, paths["kanji-explanations.zip"],
                                                       paths["kanjivg.tar.gz"], literals, ranked_characters)
             info.update(inputHashes={k: pin[0] for k, pin in INPUTS.items()}, dictionaryCharacters=len(literals))
+            info.update(official | historical)
             conn.execute("INSERT INTO metadata VALUES ('explainer',?)", (compact_json(info),))
             for path in sorted((root / "source-notices").rglob("*")):
                 if path.is_file():
@@ -318,7 +331,57 @@ def verify_integrity(conn):
         )
 
 
-def verify_learner(path: Path, expected_sha256: str, *, require_current_history_ids=False) -> dict[str, int]:
+def verify_optional_projections(
+    conn, root, *, require_visual_names=False, require_official_joyo_examples=False,
+    require_historical_references=False,
+):
+    """Check additive data when present and require each current projection on request."""
+    row = conn.execute("SELECT data FROM asset WHERE name='manifest.json'").fetchone()
+    if row is None:
+        raise ValueError("learner snapshot lacks its manifest")
+    manifest = json.loads(row[0])
+
+    radical_tables = {"kanjidic_classical_radical": "table", "kanjidic_by_classical_radical": "index"}
+    installed = dict(conn.execute(
+        "SELECT name,type FROM sqlite_schema WHERE name IN (?,?)", tuple(radical_tables)
+    ))
+    visual_version = manifest.get("classicalRadicalIndexVersion")
+    visual_count = manifest.get("projectedVisualNames")
+    visual_fields = {"classicalRadicalIndexVersion", "projectedVisualNames"}
+    visual = {}
+    if installed or visual_fields.intersection(manifest) or require_visual_names:
+        if (installed != radical_tables or type(visual_version) is not int or visual_version != 1
+                or type(visual_count) is not int or visual_count < int(require_visual_names)):
+            raise ValueError("learner classical radical and visual-name projection is missing or incomplete")
+        columns = conn.execute("PRAGMA index_info(kanjidic_by_classical_radical)").fetchall()
+        if [name for _, _, name in columns] != ["radical_number", "scalar"]:
+            raise ValueError("learner classical radical lookup index is incorrect")
+        visual["projectedVisualNames"] = visual_count
+
+    official = joyo_main_table.verify_projection(
+        conn, required=require_official_joyo_examples or any(key in manifest for key in joyo_main_table.COUNT_FIELDS)
+    )
+    if official and conn.execute("""
+        SELECT 1 FROM official_joyo_main_table_entry e
+        LEFT JOIN kanjidic_glyph d ON d.scalar=unicode(e.character_literal)
+        WHERE d.scalar IS NULL LIMIT 1
+    """).fetchone():
+        raise ValueError("learner official Jōyō main-table character is missing from the dictionary")
+    historical = codh_history.verify_historical_references(
+        conn, root, required=require_historical_references or any(key in manifest for key in codh_history.COUNT_FIELDS)
+    )
+    if historical:
+        codh_history.verify_source_binding(conn)
+    counts = official | historical
+    if any(type(manifest.get(key)) is not int or manifest[key] != count for key, count in counts.items()):
+        raise ValueError("learner source projection counts differ from the manifest")
+    return visual | counts
+
+
+def verify_learner(
+    path: Path, expected_sha256: str, *, require_current_history_ids=False, require_visual_names=False,
+    require_official_joyo_examples=False, require_historical_references=False,
+) -> dict[str, int]:
     """Qualify the exact standalone file a learner will open, without writing to it."""
     if not re.fullmatch(r"[0-9a-fA-F]{64}", expected_sha256):
         raise ValueError("expected a complete learner SHA-256")
@@ -358,15 +421,20 @@ def verify_learner(path: Path, expected_sha256: str, *, require_current_history_
             citations = list(metadata_citations(metadata))
             verify_compound_evidence(conn, metadata)
             verify_metadata_citations(conn, citations)
+            root = Path(__file__).resolve().parents[1]
+            optional = verify_optional_projections(
+                conn, root, require_visual_names=require_visual_names,
+                require_official_joyo_examples=require_official_joyo_examples,
+                require_historical_references=require_historical_references,
+            )
             history_projections = None
             if require_current_history_ids:
-                root = Path(__file__).resolve().parents[1]
                 history_projections = required_history_projections(conn, required_current_history_selections(root))
             lookup = verify_lookup_payloads(
                 conn, require_strokes=True, require_generation=True,
                 required_history_projections=history_projections,
             )
-            return {**result, "metadataCitations": len(citations), **lookup}
+            return {**result, "metadataCitations": len(citations), **lookup, **optional}
     except (sqlite3.DatabaseError, AttributeError, KeyError, TypeError) as exc:
         raise ValueError(f"{path}: cannot qualify learner SQLite: {exc}") from exc
 
@@ -425,6 +493,10 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
             raise ValueError(f"learner manifest {field} does not match {table}: {expected!r} != {actual}")
         counts[field] = actual
 
+    version = manifest.get("classicalRadicalIndexVersion")
+    if version is not None and (type(version) is not int or version != 1):
+        raise ValueError("unsupported learner classical radical index version")
+    expected_families = {}
     expected_readings = set()
     for scalar, size, payload in lookup_payload_rows(conn, "kanjidic_glyph", "scalar", MAX_KANJIDIC_COMPRESSED_BYTES):
         character = chr(scalar)
@@ -434,6 +506,17 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
         if record.get("literal") != character:
             raise ValueError(f"dictionary glyph does not match its index for {character}")
         expected_readings.update(kanjidic_reading_rows(record, scalar))
+        if version is not None:
+            expected_families[character] = learner_kanjidic.classical_radical(record)
+    names = {}
+    if version is not None:
+        actual = {chr(scalar): number for scalar, number in conn.execute(
+            "SELECT scalar, radical_number FROM kanjidic_classical_radical"
+        )}
+        if actual != expected_families:
+            raise ValueError("classical radical index differs from dictionary payloads")
+        names = approved_names(conn)
+    projected_names = 0
 
     actual_readings = set(conn.execute("SELECT reading,kind,scalar FROM kanjidic_reading"))
     if actual_readings != expected_readings:
@@ -477,6 +560,14 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
                 raise ValueError(f"missing learner strokes for U+{scalar:04X}")
             if strokes is not None and (not isinstance(strokes, list) or len(strokes) > MAX_EXPLAINER_STROKES):
                 raise ValueError(f"invalid learner strokes for U+{scalar:04X}: maximum {MAX_EXPLAINER_STROKES}")
+            tagged = [part for part in record["components"] if "visualNameClaim" in part]
+            if tagged:
+                eligible = {part["id"]: (claim, text) for part, claim, text in
+                            eligible_names(record, expected_families, names, set())}
+                for part in tagged:
+                    if eligible.get(part["id"]) != (part["visualNameClaim"], part.get("label")):
+                        raise ValueError(f"visual name differs from reviewed label or drawing: {record['character']} {part['id']}")
+                projected_names += len(tagged)
             for part in record["components"]:
                 indexes = part.get("strokes")
                 if indexes is None and require_strokes:
@@ -494,6 +585,9 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
                     membership.remove(member)
         if not end or end != len(block):
             raise ValueError(f"unindexed bytes in learner explainer block {block_id}")
+    if version is not None and (type(manifest.get("projectedVisualNames")) is not int
+                                or projected_names != manifest["projectedVisualNames"]):
+        raise ValueError("projected visual-name count differs from the manifest")
     missing_history_claim_ids = set(required_history_claim_ids or {}) - seen_history_claim_ids
     if missing_history_claim_ids:
         missing = " ".join(sorted(missing_history_claim_ids))
