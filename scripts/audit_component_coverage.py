@@ -263,7 +263,11 @@ def learner_inventory(database, *, all_entries=False):
         for entry in ordered:
             grade = entry["grade"]
             cohort = f"grade-{grade}" if grade is not None else "ungraded"
-            for key in ("all", "joyo" if grade in joyo_grades else "outside-joyo", cohort):
+            frequency = entry["frequencyRank"]
+            cohorts = ["all", "joyo" if grade in joyo_grades else "outside-joyo", cohort]
+            if frequency is not None:
+                cohorts.extend(f"frequency-top-{limit}" for limit in (100, 500) if 1 <= frequency <= limit)
+            for key in cohorts:
                 summary = cohort_totals.setdefault(key, collections.Counter())
                 summary["characters"] += 1
                 evidence = entry["explainer"] or {}

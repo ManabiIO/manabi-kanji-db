@@ -9,6 +9,8 @@ from pathlib import Path
 from unittest.mock import patch
 from zipfile import ZipFile
 
+import yaml
+
 from kanjidb import database, learner, learner_explainer
 from kanjidb.learner_explainer import (
     apply_compact_selections, connect_component_roles, donor_records,
@@ -28,12 +30,104 @@ class LearnerCompactRoleTests(unittest.TestCase):
         cls.addClassCleanup(cls.research.close)
         with ZipFile(learner.source_path(scratch, "kanji-explanations.zip")) as archive:
             original = donor_records(archive)
+        cls.all_records = original
+        cls.all_selections = learner_explainer.load_compact_component_selections(ROOT)
         cls.records = {literal: original[literal] for literal in "働動亻男力肉月胴腸阜阪陵邑郡人老孝子社示明肝"}
         cls.selections = json.loads((ROOT / "data/learner/compact-component-selections.json").read_text())
 
     def setUp(self):
         self.records = deepcopy(self.__class__.records)
         self.addCleanup(self.research.rollback)
+
+    def test_all_independently_reviewed_semantic_selections_decode_and_reverse_index(self):
+        expected_labels = {
+            "semantic-function-u672c-u6728": "tree",
+            "semantic-function-u898b-u76ee": "eye",
+            "semantic-function-u9023-u8eca": "vehicle",
+            "semantic-function-u958b-u9580": "gate",
+            "semantic-function-u660e-u6708": "moon",
+            "semantic-function-u95a2-u9580": "gate",
+            "semantic-function-u6226-u6208": "weapon",
+            "semantic-function-u901a-u8fb6": "movement",
+            "semantic-function-u671f-u6708": "month",
+            "semantic-function-u601d-u5fc3": "mind",
+            "semantic-function-u5bb6-u5b80": "roof",
+            "semantic-function-u7d9a-u7cf8": "thread",
+            "semantic-function-u9032-u8fb6": "movement",
+            "semantic-function-u66f8-u807f": "writing brush",
+            "semantic-function-u8ecd-u8eca": "chariot",
+            "semantic-function-u9053-u8fb6": "movement",
+            "semantic-function-u4fe1-u8a00": "words",
+            "semantic-function-u5225-u5200": "blade",
+            "semantic-function-u5f15-u5f13": "bow",
+            "semantic-function-u4fc2-u4eba": "person",
+            "semantic-function-u78ba-u77f3": "stone",
+            "semantic-function-u904b-u8fb6": "movement",
+            "semantic-function-u7d42-u7cf8": "thread",
+            "semantic-function-u6d41-u6c34": "water",
+            "semantic-function-u88c1-u8863": "clothing",
+            "semantic-function-u9001-u8fb6": "movement",
+            "semantic-function-u63f4-u624b": "hand",
+            "semantic-function-u8aac-u8a00": "words",
+            "semantic-function-u8ee2-u8eca": "vehicle",
+            "semantic-function-u9632-u961c": "raised ground",
+            "semantic-function-u7814-u77f3": "stone",
+            "semantic-function-u65ad-u65a4": "axe",
+            "semantic-function-u7b97-u7af9": "bamboo",
+            "semantic-function-u5bae-u5b80": "roof",
+            "semantic-function-u7dda-u7cf8": "thread",
+            "semantic-function-u8ffd-u8fb6": "movement",
+            "semantic-function-u8449-u8278": "plants",
+            "semantic-function-u8aad-u8a00": "words",
+            "semantic-function-u98f2-u6b20": "open mouth",
+            "semantic-function-u92ad-u91d1": "metal",
+            "semantic-function-u92ed-u91d1": "metal",
+        }
+        claim_dir = ROOT / "content/teaching"
+        claims = [yaml.safe_load((claim_dir / f"{claim_id}.yaml").read_text()) for claim_id in expected_labels]
+        selected_ids = {item["claim"] for item in self.all_selections}
+        self.assertTrue(expected_labels.keys() <= selected_ids)
+        records = deepcopy(self.__class__.all_records)
+        apply_compact_selections(records, self.research, self.all_selections)
+        connect_component_roles(records)
+        structures = yaml.safe_load((ROOT / "data/structures.yaml").read_text())["items"]
+        structure_by_id = {structure["id"]: structure for structure in structures}
+        for claim in claims:
+            character = claim["subject"].get("literal")
+            if character is None:
+                structure = structure_by_id[claim["subject"]["structure"]]
+                character = structure["literal"]
+            structure = structure_by_id[claim["subject"]["structure"]]
+            occurrences = {item["id"]: item for item in structure["occurrences"]}
+            occurrence = occurrences[claim["subject"]["occurrence"]]
+            descendants = {occurrence["id"]}
+            pending = [occurrence["id"]]
+            while pending:
+                parent = pending.pop()
+                children = [item["id"] for item in structure["occurrences"]
+                            if item["parent"] == parent and item["id"] not in descendants]
+                descendants.update(children)
+                pending.extend(children)
+            source_strokes = [stroke for item in structure["occurrences"] if item["id"] in descendants
+                              for stroke in item["strokeIDs"]]
+            expected_label = expected_labels[claim["id"]]
+            parts = [part for part in records[character]["components"] if part["id"] == occurrence["id"]]
+            self.assertEqual(len(parts), 1, claim["id"])
+            part = parts[0]
+            canonical = occurrence["attributes"].get("original") or occurrence["attributes"].get("element")
+            with self.subTest(claim=claim["id"]):
+                self.assertEqual((part["shape"], part.get("canonical"), part["roles"], part["label"]),
+                                 (occurrence["form"], canonical, ["Meaning"], expected_label))
+                source_indices = sorted(int(stroke.rsplit("-s", 1)[1]) - 1 for stroke in source_strokes)
+                self.assertEqual(sorted(part["strokes"]), source_indices)
+                family = next(item for item in records[canonical]["usedAsComponent"] if item["role"] == "Meaning")
+                self.assertIn(character, family["characters"])
+                siblings = sorted({other_character for other_character, record in records.items()
+                                   if other_character != character
+                                   for other_part in record.get("components", [])
+                                   if other_part["roles"] and "Meaning" in other_part["roles"]
+                                   and (other_part.get("canonical") or other_part["shape"]) == canonical})
+                self.assertEqual(part["relatedByRole"].get("Meaning", []), siblings)
 
     def test_compact_role_and_reverse_lists_use_approved_values(self):
         apply_compact_selections(self.records, self.research, self.selections)
@@ -100,7 +194,13 @@ class LearnerCompactRoleTests(unittest.TestCase):
                     self.assertEqual(set(neighbors), visible - {character})
 
     def test_semantic_roles_index_the_reviewed_component_separately_from_its_visible_form(self):
-        apply_compact_selections(self.records, self.research, self.selections)
+        # Leave the moon in 明 unselected in this fixture to test its original, purely visual role.
+        selected_claims = {
+            "component-u50cd-person", "semantic-function-u80f4-u8089", "semantic-function-u8178-u8089",
+            "semantic-function-u962a-u961c", "semantic-function-u9675-u961c", "semantic-function-u90e1-u9091",
+        }
+        selections = [item for item in self.selections if item["claim"] in selected_claims]
+        apply_compact_selections(self.records, self.research, selections)
         connect_component_roles(self.records)
         expected = {
             "胴": ("月", "肉", "Meaning", "flesh"),
