@@ -1,0 +1,606 @@
+{
+  "version": 1,
+  "state": "frozen-before-story-review",
+  "baseCommit": "7471b59e86076a0b02ca81413455cf01c8ca235e",
+  "releaseTag": "snapshot-7471b59e86076a0b02ca81413455cf01c8ca235e",
+  "releaseUrl": "https://github.com/ManabiIO/manabi-kanji-db/releases/tag/snapshot-7471b59e86076a0b02ca81413455cf01c8ca235e",
+  "learnerDatabaseSha256": "6dbd0383dbe9fc11631b8d49bade15c4a26e84a9f4571b3c1db25d3c3aed69df",
+  "learnerDatabaseBytes": 35647488,
+  "seed": "541c0228cde6a8adfe68dc033845bfb7096af426fac184bce0d7606e61df9937",
+  "algorithm": "Rank SHA-256 of UTF-8 `${seed}|${cohort}|${lowercase_scalar_hex}|${stratum}` ascending lexicographically; draw first 16 per cohort from all approved mnemonic stories (uniform); then draw first 12 per cohort from one-distinct-group stories excluding uniform picks (whole-only).",
+  "strata": {
+    "uniform": 16,
+    "wholeCharacterOnly": 12,
+    "wholeCharacterOnlyDefinition": "Approved mnemonic story with exactly one distinct bound KanjiVG group_id in story_occurrence."
+  },
+  "populationSizes": {
+    "joyo": {
+      "stories": 2136,
+      "wholeCharacterOnly": 359,
+      "multiGroup": 1777
+    },
+    "frequent-non-joyo": {
+      "stories": 1000,
+      "wholeCharacterOnly": 138,
+      "multiGroup": 862
+    }
+  },
+  "previousSample": {
+    "path": "data/coverage/mnemonic-random-sample-review-2026-12-04.json",
+    "basePR": 45,
+    "sampleSize": 64,
+    "overlap": 3,
+    "characters": [
+      "乳",
+      "僻",
+      "兜",
+      "冑",
+      "冒",
+      "冴",
+      "刮",
+      "割",
+      "勘",
+      "啖",
+      "嚥",
+      "墟",
+      "奈",
+      "婉",
+      "嬉",
+      "岐",
+      "巴",
+      "巻",
+      "希",
+      "庄",
+      "廃",
+      "征",
+      "括",
+      "擢",
+      "旬",
+      "曝",
+      "曰",
+      "栗",
+      "格",
+      "殺",
+      "毎",
+      "泡",
+      "澹",
+      "瀆",
+      "爬",
+      "獰",
+      "移",
+      "約",
+      "繡",
+      "羅",
+      "耕",
+      "腎",
+      "苑",
+      "著",
+      "褐",
+      "規",
+      "訥",
+      "詛",
+      "謗",
+      "豹",
+      "轢",
+      "逃",
+      "逞",
+      "邁",
+      "郷",
+      "醬",
+      "閣",
+      "隆",
+      "霜",
+      "食",
+      "飯",
+      "餞",
+      "高",
+      "鷺"
+    ]
+  },
+  "selected": [
+    {
+      "character": "五",
+      "cohort": "joyo",
+      "draw": "uniform",
+      "drawRank": 1,
+      "drawOrder": "0004b580b46c3b3dd98eec28048f8598856c0544db68b39a8ccb4592ba4cd992",
+      "claimId": "story-en-u4e94",
+      "baseRevision": "12a8a16a9b17526d1f4fa3e77aa7778c22e0eea98621528f50f67eca70c520bd"
+    },
+    {
+      "character": "罰",
+      "cohort": "joyo",
+      "draw": "uniform",
+      "drawRank": 2,
+      "drawOrder": "00637ea8f96966dc9ca335b1c58a3e6080818271b29a6fee98b7eed39ac89518",
+      "claimId": "story-en-u7f70",
+      "baseRevision": "8c6be9399ad6d18b12dbc6de40ef53dba415b4ca67e895f2c18e509322024b87"
+    },
+    {
+      "character": "針",
+      "cohort": "joyo",
+      "draw": "uniform",
+      "drawRank": 3,
+      "drawOrder": "006a9922d88c205476536294665f77b0decdd78ba3f4437292a0eec7d663629a",
+      "claimId": "story-en-u91dd",
+      "baseRevision": "d83605bb56539d1c442df5ea4ae6da354fbc38e8490458380857b54b75df05cd"
+    },
+    {
+      "character": "即",
+      "cohort": "joyo",
+      "draw": "uniform",
+      "drawRank": 4,
+      "drawOrder": "00869816b175cdf5241698bf2b50f8c01a22d5fed87592bf626c23bcd870f2df",
+      "claimId": "story-en-u5373",
+      "baseRevision": "f5352b6a676e827cd29d0362c9a6d60b3f7eb690477a0c1cfed9881fdcd25364"
+    },
+    {
+      "character": "慰",
+      "cohort": "joyo",
+      "draw": "uniform",
+      "drawRank": 5,
+      "drawOrder": "00ace9f899ea938613817a5c6b1fe3d8e9fabaa0408527f608e6f2ec0de40f11",
+      "claimId": "story-en-u6170",
+      "baseRevision": "95e189236703d4128978ad7ed691352766c109626bedcb281820502032bd2f82"
+    },
+    {
+      "character": "必",
+      "cohort": "joyo",
+      "draw": "uniform",
+      "drawRank": 6,
+      "drawOrder": "00caf226ebb50a112e850eb93ce153f4d470a6aa174d6c3b6fbf0a41ea60ac9e",
+      "claimId": "story-en-u5fc5",
+      "baseRevision": "83a0a84fd7e83f00377e636093dd8dcb0937cf9d46146e1231fef46022c854da"
+    },
+    {
+      "character": "謀",
+      "cohort": "joyo",
+      "draw": "uniform",
+      "drawRank": 7,
+      "drawOrder": "00d3c857b4a5b9868d9e2444c218ff6dd238a983b417a59532c480792be1abb5",
+      "claimId": "story-en-u8b00",
+      "baseRevision": "b317069c75a274163566296566dd386c15be6e0925d2854d997c07b2e2e12030"
+    },
+    {
+      "character": "快",
+      "cohort": "joyo",
+      "draw": "uniform",
+      "drawRank": 8,
+      "drawOrder": "0101b67ae7e0c7d1bc730f4246ea4c5b268627e59be61f683af5626cd3b8840f",
+      "claimId": "story-en-u5feb",
+      "baseRevision": "12718294770b69f92e844544c35cde4a196ad58160f7ecd0dae7b512b18af2c5"
+    },
+    {
+      "character": "砲",
+      "cohort": "joyo",
+      "draw": "uniform",
+      "drawRank": 9,
+      "drawOrder": "0111ab1cdecb124a0824ef18f1a2d9f7bfb6d0ee747c33804b122d279c729d8b",
+      "claimId": "story-en-u7832",
+      "baseRevision": "613106368da63f0564e5c798ceb0cef090a30f138213b80264786acdde346473"
+    },
+    {
+      "character": "客",
+      "cohort": "joyo",
+      "draw": "uniform",
+      "drawRank": 10,
+      "drawOrder": "014019738bfe15dee60b1b24f5f5830bd01a690e5db504303457ad4e5286f963",
+      "claimId": "story-en-u5ba2",
+      "baseRevision": "d7c393407ebe5ea694b485b491b0f7fa02e8bd6335dc4d6cb5edc9c25fac6830"
+    },
+    {
+      "character": "磁",
+      "cohort": "joyo",
+      "draw": "uniform",
+      "drawRank": 11,
+      "drawOrder": "014faa70ab298b831543ad302a51bac9e1b49511d2b836ac441114e7cce00423",
+      "claimId": "story-en-u78c1",
+      "baseRevision": "17ca3ed8a1e816dd8321a8f0613c728bcc6d284fe4f8e11f954b4fffebdb763e"
+    },
+    {
+      "character": "誉",
+      "cohort": "joyo",
+      "draw": "uniform",
+      "drawRank": 12,
+      "drawOrder": "017cb2a2f19147ea44909a22882b7a0569e00f18a3c0f87aa3f9e95a0cc1f3fb",
+      "claimId": "story-en-u8a89",
+      "baseRevision": "b24b437cbd547c7475bccf12be036abad81ae4b01d9f5e316dc46b433c2dde3b"
+    },
+    {
+      "character": "噴",
+      "cohort": "joyo",
+      "draw": "uniform",
+      "drawRank": 13,
+      "drawOrder": "017d0fbfe962caf8879bb37656bf4b2b49535b9b3e07824785bff557f30659e9",
+      "claimId": "story-en-u5674",
+      "baseRevision": "135a5c89a1fdd64cb8cd4f41624ef1af103b8ef796779c613e4df16b67a44cf8"
+    },
+    {
+      "character": "説",
+      "cohort": "joyo",
+      "draw": "uniform",
+      "drawRank": 14,
+      "drawOrder": "01a5c9524d825c4f30f7633b2e8f5dac868e760264d2301a27f8f417713093d4",
+      "claimId": "story-en-u8aac",
+      "baseRevision": "4b7445cbf41db4c305e03ceb37d439d6e7c6f05f9a39a593d58d8b1657ed5783"
+    },
+    {
+      "character": "捕",
+      "cohort": "joyo",
+      "draw": "uniform",
+      "drawRank": 15,
+      "drawOrder": "02238c2fc9a09c546d25cf722d19fe84c0d0f09f92a45c70858737d05e6c2f79",
+      "claimId": "story-en-u6355",
+      "baseRevision": "385d0a4bfa3c5a2fc280243e794f3b2ec5e35f78549bbb9356f2e93744164b7d"
+    },
+    {
+      "character": "痴",
+      "cohort": "joyo",
+      "draw": "uniform",
+      "drawRank": 16,
+      "drawOrder": "026378cad2deefec9724505aaf623b1089266b2b9211ec2a09be1ad0e5dbc08f",
+      "claimId": "story-en-u75f4",
+      "baseRevision": "6b7e5439419666b6fde7672b1166caf3127365d0f2d58eb4567a9e2819498e65"
+    },
+    {
+      "character": "幽",
+      "cohort": "joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 1,
+      "drawOrder": "0027f888d896f645eae7929d61de0677284c2ebc9ff46aca0dc755f6c4c990eb",
+      "claimId": "story-en-u5e7d",
+      "baseRevision": "76c6fde589f0eca9f102ebc4d96e937fb070c1ffcedf29c497674da34d855697"
+    },
+    {
+      "character": "乾",
+      "cohort": "joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 2,
+      "drawOrder": "0077b3507c981453e6ba73bf1d5471aa45a11954e12fcc6d733b79d5ecb32cc6",
+      "claimId": "story-en-u4e7e",
+      "baseRevision": "593bd2ecf5b1b855a9347f792f22e52e7fea3bcc9ae1292ec67057436cb7b1c9"
+    },
+    {
+      "character": "乙",
+      "cohort": "joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 3,
+      "drawOrder": "00e77605322d6e8d23005fc443f22ba25e9ee99cfae038c75a03a2dedeb30984",
+      "claimId": "story-en-u4e59",
+      "baseRevision": "74954d238bab68694f3cd43f62086a4e88963f700ef960a4196f5bfe002eacda"
+    },
+    {
+      "character": "団",
+      "cohort": "joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 4,
+      "drawOrder": "0330bc01098ab52ce17fdb37f6cb35d7235695e059e516df265cb3cfb262a65f",
+      "claimId": "story-en-u56e3",
+      "baseRevision": "5699e4b4c364eb04e5ceb47b501981520a3e547a843c2adeb87218d2003df626"
+    },
+    {
+      "character": "斤",
+      "cohort": "joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 5,
+      "drawOrder": "03af863a38e35bd40d34c31829ac4f3439a4b9d26a2f0bcc6e989c0a1891a6ba",
+      "claimId": "story-en-u65a4",
+      "baseRevision": "a1cc6e806d65b08b81d5cc502068f522a5dfc69a0cc4d79e1105a22eeeab02e3"
+    },
+    {
+      "character": "遡",
+      "cohort": "joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 6,
+      "drawOrder": "04056ff15a01d55e1043e97fb5d54b24c296657302e5fa0edd67da3663ee59d9",
+      "claimId": "story-en-u9061",
+      "baseRevision": "bdaf2615061a739bc85c46fde54fb1804844cd3e225c4dfb1d21e23bd96bfe88"
+    },
+    {
+      "character": "褒",
+      "cohort": "joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 7,
+      "drawOrder": "047a15d6050ca3bf28027c8a5e8d4c650a0509f6e1b215f1cbdc9a55db8483a0",
+      "claimId": "story-en-u8912",
+      "baseRevision": "a06e958636c107eb758ce5e13dc30056ba4ac945bab5c4d2059e5934535858a1"
+    },
+    {
+      "character": "単",
+      "cohort": "joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 8,
+      "drawOrder": "06607417e8a967a2ef886154e37e1e7d328203197caeb374cf97156f228ad984",
+      "claimId": "story-en-u5358",
+      "baseRevision": "dbc447c2b8375cf4d5c25ac449468221be837b7bcea9be362b590d7edd523079"
+    },
+    {
+      "character": "表",
+      "cohort": "joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 9,
+      "drawOrder": "076059ce8c3407845d6bdc492bf1212cce0ccc2019003c177e4d005aba0f25c2",
+      "claimId": "story-en-u8868",
+      "baseRevision": "e29c460c2e9ab9ca3d4b2ccc4de2412b5f3cbaba5be2eda35c9e530e604da8e2"
+    },
+    {
+      "character": "食",
+      "cohort": "joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 10,
+      "drawOrder": "0804b4097897949e1b0ef6b87f8665339a4c7c5d620b0cace0981fe773ec5e03",
+      "claimId": "story-en-u98df",
+      "baseRevision": "60ed1961dd514c3b9e4e1510595522ab76c24d49f66fbc0384fac369aa29f8ed"
+    },
+    {
+      "character": "載",
+      "cohort": "joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 11,
+      "drawOrder": "085d2b0865c4dd23f5f21e4cf0dcdfb577234e334022a611adbaf191a5876a96",
+      "claimId": "story-en-u8f09",
+      "baseRevision": "566243c4e824646956408610f38fd8f4e70c780546f7da534e1fd57fe3e359d8"
+    },
+    {
+      "character": "栽",
+      "cohort": "joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 12,
+      "drawOrder": "0882d3c61b71fb3b614b1d68cc423e1de18420556f24be6e38aaa2799f80b10a",
+      "claimId": "story-en-u683d",
+      "baseRevision": "bbe9a2b3c89a91113e557f72e264fab80d684b6cf7d76b7b355c71486a820787"
+    },
+    {
+      "character": "嘔",
+      "cohort": "frequent-non-joyo",
+      "draw": "uniform",
+      "drawRank": 1,
+      "drawOrder": "00211c0090965869cb86e58ed54f55e91cae6b445766ea45a8ac5b25c1cacad0",
+      "claimId": "story-en-u5614",
+      "baseRevision": "3f2888eec5617dbef64a8a507aaa57d78206c9a83c0d3882d192353af65dc0fa"
+    },
+    {
+      "character": "颯",
+      "cohort": "frequent-non-joyo",
+      "draw": "uniform",
+      "drawRank": 2,
+      "drawOrder": "0101d28300fc5d21b36f815baf2f2e24d2626e6426e62829a4685b1e40f6c885",
+      "claimId": "story-en-u98af",
+      "baseRevision": "5881fc4e951b8566e3c84481943e2f243b6e75f5abcc48306967ef8c4e232d8b"
+    },
+    {
+      "character": "蒲",
+      "cohort": "frequent-non-joyo",
+      "draw": "uniform",
+      "drawRank": 3,
+      "drawOrder": "010fa661ff4f5d2e96d3adbc9b7745028332db455b29e8c59b52dc2c635f0cd9",
+      "claimId": "story-en-u84b2",
+      "baseRevision": "314246aeed85ee7ab6633272875e427b978a30674d0c39221be4aeaa943f78f2"
+    },
+    {
+      "character": "霹",
+      "cohort": "frequent-non-joyo",
+      "draw": "uniform",
+      "drawRank": 4,
+      "drawOrder": "01507a71aaf11af674b4eb5a223dfc70d53379616e03b6165621d6c5f4839622",
+      "claimId": "story-en-u9739",
+      "baseRevision": "5042adcb3adbe81e2a269575aed134db52a44bd54e1fd30b5d1aff918dd4a2ed"
+    },
+    {
+      "character": "悉",
+      "cohort": "frequent-non-joyo",
+      "draw": "uniform",
+      "drawRank": 5,
+      "drawOrder": "018e2fc03ba3cdde24678b0421808a4c687744598e85115517a8cf5a52648a2f",
+      "claimId": "story-en-u6089",
+      "baseRevision": "008de8a2b7abc85d6fd46334408e9ed7b54b289d3f2de102d28673cc40268e4b"
+    },
+    {
+      "character": "彗",
+      "cohort": "frequent-non-joyo",
+      "draw": "uniform",
+      "drawRank": 6,
+      "drawOrder": "019642c781e19606509af8b1257c49b4eac0d4baebad62e3a6a084a1b8227091",
+      "claimId": "story-en-u5f57",
+      "baseRevision": "cda9be0eea9a4f13772a090266d9e5214ffc19f77af6ea05e0605389378142bc"
+    },
+    {
+      "character": "燦",
+      "cohort": "frequent-non-joyo",
+      "draw": "uniform",
+      "drawRank": 7,
+      "drawOrder": "01b06a0817707d83459b86ffc530ab1ecf779defe0b23c8ec8e1a4c7253f04fc",
+      "claimId": "story-en-u71e6",
+      "baseRevision": "61c2b69fa17084d930da69e02624652456b1a11a17a02b2d486735c235a6ca4f"
+    },
+    {
+      "character": "茜",
+      "cohort": "frequent-non-joyo",
+      "draw": "uniform",
+      "drawRank": 8,
+      "drawOrder": "01c01c29e965a4c797a8202c3cd1b075fb2f2132c443c22f26da397900e6b78b",
+      "claimId": "story-en-u831c",
+      "baseRevision": "9840c67e1f1fc5db391052f07a1df193fabf3b4cd08c1e30a6d87caa93e3b657"
+    },
+    {
+      "character": "櫂",
+      "cohort": "frequent-non-joyo",
+      "draw": "uniform",
+      "drawRank": 9,
+      "drawOrder": "024ff8162d092b7b5c69d273deb1f985987c4e17a166cec5c64704c7949b508a",
+      "claimId": "story-en-u6ac2",
+      "baseRevision": "4454b6a62e2c169e58ef6d2aec6dcff3e1ee8c28c3e526c43ceb1eccbf30004e"
+    },
+    {
+      "character": "馳",
+      "cohort": "frequent-non-joyo",
+      "draw": "uniform",
+      "drawRank": 10,
+      "drawOrder": "028cb12daeb33afda3ff553f864c533aee2fa3761eed7e42f3aa92cb958e64cd",
+      "claimId": "story-en-u99b3",
+      "baseRevision": "13ac8dc5c0ad73072dce8d2d18bf5adc3036d448d58ba75355c08d8a6eccf9ef"
+    },
+    {
+      "character": "蝿",
+      "cohort": "frequent-non-joyo",
+      "draw": "uniform",
+      "drawRank": 11,
+      "drawOrder": "02c5300a9593cc80f5870b0f07cad65ab39f6f877e732e3f5dd33cad901ec793",
+      "claimId": "story-en-u877f",
+      "baseRevision": "406721d9f3b6cd8d093198b097f1996187ab98c17dc4dfcb54443db09a055a95"
+    },
+    {
+      "character": "搔",
+      "cohort": "frequent-non-joyo",
+      "draw": "uniform",
+      "drawRank": 12,
+      "drawOrder": "02df10116b024f089dc7f3401e37daccc86eb4e6a99d18a305951538f9f832ca",
+      "claimId": "story-en-u6414",
+      "baseRevision": "b4844356cb3383a309c9623889b172ce03fc833f1197ef2dc45d0cfccda70dbc"
+    },
+    {
+      "character": "悧",
+      "cohort": "frequent-non-joyo",
+      "draw": "uniform",
+      "drawRank": 13,
+      "drawOrder": "032ef62f0417208af0fc0e775c7494458d7dc07ed0542580adab514cec7b0221",
+      "claimId": "story-en-u60a7",
+      "baseRevision": "7aac07a9acafeaba151cbdc59eef5c1da6d8405c9d593aaf97cba4fe3f820c14"
+    },
+    {
+      "character": "珈",
+      "cohort": "frequent-non-joyo",
+      "draw": "uniform",
+      "drawRank": 14,
+      "drawOrder": "036a578ff101d97e623157ead31045871f2a87c32506430dbc477b333c5d9e9b",
+      "claimId": "story-en-u73c8",
+      "baseRevision": "c87f534b3f7dd914b865b6202cdfa5f09cf7129a06309fe3a192386d1abef7ee"
+    },
+    {
+      "character": "萬",
+      "cohort": "frequent-non-joyo",
+      "draw": "uniform",
+      "drawRank": 15,
+      "drawOrder": "0429457aa282f4a66ef14fbadfeb319569513391b54e50da3526179a99101eea",
+      "claimId": "story-en-u842c",
+      "baseRevision": "d25f7a94d5419bd1bad536582637ec44e301f320701cfe758de150bdd9748b62"
+    },
+    {
+      "character": "袴",
+      "cohort": "frequent-non-joyo",
+      "draw": "uniform",
+      "drawRank": 16,
+      "drawOrder": "04bd5c56c050845e307a6366657615d4381ff5ed199ff53074929e74e0d27b78",
+      "claimId": "story-en-u88b4",
+      "baseRevision": "4c7a724157524427c5168216a40c1b483fa091d6d5b5967c9d41e8fe5d9cba7e"
+    },
+    {
+      "character": "窘",
+      "cohort": "frequent-non-joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 1,
+      "drawOrder": "0127a0771fc0f707d1219d440062ceb80415143768962526e70995f3c65f6845",
+      "claimId": "story-en-u7a98",
+      "baseRevision": "1892dce7764ad36692d1aa6561ceb80d96a81953bf449765fd19f2d291f7a0e9"
+    },
+    {
+      "character": "頁",
+      "cohort": "frequent-non-joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 2,
+      "drawOrder": "04bf5dec68e525e3122f5921c2eae71c7baecc6451fd7ba236e3cd837bee76b5",
+      "claimId": "story-en-u9801",
+      "baseRevision": "21aafcd04ec3e0c93174319da06ea1a65fa2549f919accd3d08188de59a5565a"
+    },
+    {
+      "character": "躯",
+      "cohort": "frequent-non-joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 3,
+      "drawOrder": "08660e8330b00ec0cd373a382a1ac67fc5f7463128f66563dfc6fcbfaf823319",
+      "claimId": "story-en-u8eaf",
+      "baseRevision": "ddefc83ef88cdc4d3789545b7e95e67f02771323703bfd8bbb6b39593011cc1f"
+    },
+    {
+      "character": "卍",
+      "cohort": "frequent-non-joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 4,
+      "drawOrder": "0873bcca4f23e4f484b1ffa5cb9d7f039a1b49624870105fb233fc861affd1e1",
+      "claimId": "story-en-u534d",
+      "baseRevision": "975797f6e6c8bcbd7c04527f227c7bc926fe846b8009aee295281731c2c5032e"
+    },
+    {
+      "character": "摑",
+      "cohort": "frequent-non-joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 5,
+      "drawOrder": "0942f550640b9b34cfe736f19c63bea39c79ef78c2a98271cf53d0a7996a5ac0",
+      "claimId": "story-en-u6451",
+      "baseRevision": "a897ca0c71e35ca2303fef3085c274b47c9e60997269bfc17054efe4fdf1124d"
+    },
+    {
+      "character": "邁",
+      "cohort": "frequent-non-joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 6,
+      "drawOrder": "0a307d58e64cc0a0bd9615813f1436e5cdc1b72d1a6bb804ae040316a4034823",
+      "claimId": "story-en-u9081",
+      "baseRevision": "31c6a6db314af1a3d3020ded4ad566cf273200d349020f67abdbbe46bd38285a"
+    },
+    {
+      "character": "屹",
+      "cohort": "frequent-non-joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 7,
+      "drawOrder": "0cd86099b8855cd25dcbbafd8a934a287a129721efaa76fa0cdc1ca7e795869d",
+      "claimId": "story-en-u5c79",
+      "baseRevision": "1c1b6ab98fda5e5bc0cb034dd2ba8076c1e012ddb81d7ca02256861396bb9684"
+    },
+    {
+      "character": "逡",
+      "cohort": "frequent-non-joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 8,
+      "drawOrder": "0d0733162d0ccf434af1a65271a7fa5686a04784abfd524df9111ddf35ad0ae7",
+      "claimId": "story-en-u9021",
+      "baseRevision": "8c3d1bda8700d4134e9af10b6736142551015fbeb9bcff070b5632c9bafbfa12"
+    },
+    {
+      "character": "洒",
+      "cohort": "frequent-non-joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 9,
+      "drawOrder": "0f21b43b171a1bc26741ca81fa5e4be65707d2af6642c15471485fd0def82b58",
+      "claimId": "story-en-u6d12",
+      "baseRevision": "cd45e4a78c9640b5748d38fbbfe595ad3b7ddc54821d54ff597874940e7fe8c0"
+    },
+    {
+      "character": "伊",
+      "cohort": "frequent-non-joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 10,
+      "drawOrder": "10744ebe22ed797028332de62cebf62dc0f738291b914187ff5642a3711806ac",
+      "claimId": "story-en-u4f0a",
+      "baseRevision": "1241d819065526217b628e4ed0dcc23466624b6bb1ee183abf09fa223e18154d"
+    },
+    {
+      "character": "曰",
+      "cohort": "frequent-non-joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 11,
+      "drawOrder": "1122ec3e4050fe21b7e400991ad059c55fd46bceda4102f8aa0571c7c2251d25",
+      "claimId": "story-en-u66f0",
+      "baseRevision": "5ea26663397ef68537a3bb4652cfc40ad27700d92f81f2498771dc204f336861"
+    },
+    {
+      "character": "齎",
+      "cohort": "frequent-non-joyo",
+      "draw": "wholeCharacterOnly",
+      "drawRank": 12,
+      "drawOrder": "11c414e2d3325ccdd1672684cae6e2a6c02385dd1b9b6e97ce6df9962779cb2c",
+      "claimId": "story-en-u9f4e",
+      "baseRevision": "bf9d18ffbd66860e7c27bb0da80feaae7b2879442247578b378196d9526f56b1"
+    }
+  ]
+}
