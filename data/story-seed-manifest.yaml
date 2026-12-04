@@ -7,11 +7,11 @@ sourceInputs:
 - batch: kanjidic2-2026-332.xml.gz
   sha256: 65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4
 - batch: mnemonic-approval-receipt.json
-  sha256: 514b6f704195d484b72702953b6ce0986c59896ea3434ed3efe7e63dfdcba8a1
+  sha256: 09cd4a05e354c30adacd022283d450493191de9e5c92dff7982114ebee6bc7d5
 - batch: story-cue-candidates.tsv
   sha256: d4e4a5bf0aad1cec9e1d433f5c3d3b0fac6ea6dd9b72f6cffab41b0957f4fdd2
 - batch: story-seed-110
-  sha256: b3bdab5268ab66cafb543609c403a631439996500b969f9d9416ff4591cab183
+  sha256: c5a26a0a5ef1e259a5c43c4f80efd22426a745cb6059cc78139ebb00b8fa9815
 - batch: story-seed-40
   sha256: c987da1a1a4ff2d1913ebe4924a92374d0473abf14ff84e878c8fedcb6d95cd9
 storyCount: 160
@@ -2291,16 +2291,16 @@ claims:
       exact component occurrence evidence.
 - id: story-en-u501f
   kind: mnemonic
-  revision: 233f753b256797ccf4b1fa03ed3796490c07f6c322c6575e2c4a4608595998d5
-  localizedRevision: de52f8866733a678a76db82a8cc5c32694a388f86ba2580a89d3d974b0af95a7
+  revision: a163c90d17191451e9af540b1536af630efe6a02bf6f049cb2eb5fbbdc7dfaaa
+  localizedRevision: 0f7b67273804659a6b50258b05c4c9adf35efe9333364541b4073c89e95c15c2
   review:
     state: approved
-    reviewer: OpenAI Codex agent /root/sources
-    reviewedAt: '2026-11-27'
-    claimRevision: 233f753b256797ccf4b1fa03ed3796490c07f6c322c6575e2c4a4608595998d5
+    reviewer: OpenAI Codex independent mnemonic review (/root)
+    reviewedAt: '2026-12-03'
+    claimRevision: a163c90d17191451e9af540b1536af630efe6a02bf6f049cb2eb5fbbdc7dfaaa
     sourceRevision: kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cc0e0e7ec6ad894609eaa3e78c62857dac73c00cff07b51d576d1348006a1f44|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cc0e0e7ec6ad894609eaa3e78c62857dac73c00cff07b51d576d1348006a1f44
-    rationale: Approved as an original fictional mnemonic with an independently sourced Japanese target sense and
-      exact component occurrence evidence.
+    rationale: The traveler asks for temporary use and returns the umbrella. The action cues borrowing from his
+      point of view even when the English word is hidden.
 - id: story-en-u4ed5
   kind: mnemonic
   revision: c0eef6541d42ec2706f8a5b68311286841da0b1a67edd96c4f3a65c9e63b45e2
@@ -6401,6 +6401,15 @@ revisionAttributions:
     selector character[literal='何']/reading_meaning/rmgroup[1]/meaning[1] and both bound KanjiVG groups and complete
     stroke sets. The revised fictional wording cues 何’s selected meaning and preserves the reviewed component cues.
   revision: 13cf9a0d98945556f64ace0490a3b9c229fc32f18372549f3219c9562da62d39
+- claim: story-en-u501f
+  previousRevision: 233f753b256797ccf4b1fa03ed3796490c07f6c322c6575e2c4a4608595998d5
+  revision: a163c90d17191451e9af540b1536af630efe6a02bf6f049cb2eb5fbbdc7dfaaa
+  previousAuthor: OpenAI Codex agent /root/stories
+  revisedBy: OpenAI Codex agent (/root/paired_review)
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  rationale: The traveler asks for temporary use and returns the umbrella. The action cues borrowing from his point
+    of view even when the English word is hidden.
 - claim: story-en-u5b88
   previousAuthor: OpenAI Codex agent /root/stories
   revisedBy: OpenAI Codex agent /root/author_batch
@@ -6525,10 +6534,12 @@ reviewDisposition:
   - OpenAI Codex agent /root/independent_review
   - OpenAI Codex agent /root/source_review
   - OpenAI Codex agent /root/sources
+  - OpenAI Codex independent mnemonic review (/root)
   reviewedAt:
   - '2026-11-27'
   - '2026-11-28'
   - '2026-12-02'
+  - '2026-12-03'
   - '2026-12-03T19:32:36.950Z'
   result: approved
   approvedStoryCount: 160

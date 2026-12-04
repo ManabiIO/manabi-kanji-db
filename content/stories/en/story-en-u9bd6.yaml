@@ -5,15 +5,15 @@ subject:
   type: character
   literal: 鯖
   codepoint: U+9BD6
-revision: ee998b428a5f0ce9d18ceec279e8b979946be60dbf08c61bde2ac9e9aa1e48ed
-localizedRevision: aa0a4085d5cceed99b5e6c5ffb7c434ef10e05ad75830056cef66d522e0b0a8e
+revision: be6d160dca4e507dbe124cf7304588ed7e4c73906e8db220ea42803ac504562e
+localizedRevision: 889577eb163aba6d3e3535c0f49374f11b55d8ae74931291047b082c27c330a0
 status: approved
-claimText: At the fish stall I ask for the one with blue, wavy stripes along its back. The fishmonger wraps up my
-  mackerel.
+claimText: At the fish stall I ask for the fish with dark, wavy stripes across its blue-green back. The fishmonger
+  wraps up my mackerel.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: OpenAI Codex agent (/root/paired_review)
   type: agent
   recordedAt: '2026-12-03'
 license: CC-BY-SA-4.0
@@ -22,6 +22,10 @@ evidence:
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
   selector: character[literal='鯖']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjipedia-saba-0003935800
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: 鯖（さば）, headword definition, sentence describing the back and markings
 - reference: kanjivg-9bd6
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -32,12 +36,12 @@ evidence:
   selector: kvg:09bd6-g6; strokes=kvg:09bd6-s12,kvg:09bd6-s13,kvg:09bd6-s14,kvg:09bd6-s15,kvg:09bd6-s16,kvg:09bd6-s17,kvg:09bd6-s18,kvg:09bd6-s19
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewer: OpenAI Codex independent mnemonic review (/root)
   reviewedAt: '2026-12-03'
-  claimRevision: ee998b428a5f0ce9d18ceec279e8b979946be60dbf08c61bde2ac9e9aa1e48ed
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:305ea8ee77c2c11ef865004a7a5062c70403722caf1686e158f83a9fd12c4efc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:305ea8ee77c2c11ef865004a7a5062c70403722caf1686e158f83a9fd12c4efc
-  rationale: The blue wavy stripes give the fish a specific recognition feature before the fishmonger confirms it
-    as mackerel.
+  claimRevision: be6d160dca4e507dbe124cf7304588ed7e4c73906e8db220ea42803ac504562e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:46511d6c6dcb597d03e5e700451eda9dca233cea02b9576f88894287d83c1b0d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:305ea8ee77c2c11ef865004a7a5062c70403722caf1686e158f83a9fd12c4efc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:305ea8ee77c2c11ef865004a7a5062c70403722caf1686e158f83a9fd12c4efc
+  rationale: The fish and the blue-green back give both visible groups a role. The coloring of the back and its
+    darker markings agree with the Japanese reference.
 story:
   locale: en
   originality: original
@@ -55,4 +59,4 @@ story:
     authoredForm: 青
     crosswalk: null
   fiction: true
-  textRevision: aa0a4085d5cceed99b5e6c5ffb7c434ef10e05ad75830056cef66d522e0b0a8e
+  textRevision: 889577eb163aba6d3e3535c0f49374f11b55d8ae74931291047b082c27c330a0

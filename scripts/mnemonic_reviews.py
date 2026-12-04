@@ -125,7 +125,8 @@ def apply_approved_drafts(root: Path, claims: list[dict], manifest: dict) -> int
         if item.get("previousClaimRevision"):
             attributions = [row for row in attributions if row.get("claim") != claim["id"]]
             attributions.append({"claim": claim["id"], "previousRevision": item["previousClaimRevision"],
-                                 "revision": claim["revision"], "previousAuthor": item["originalAuthor"],
+                                 "revision": claim["revision"],
+                                 "previousAuthor": item.get("previousAuthor", item["originalAuthor"]),
                                  "revisedBy": item["originalAuthor"], "reviewer": item["reviewer"],
                                  "reviewedAt": item["reviewedAt"], "rationale": item["rationale"]})
         applied += 1
