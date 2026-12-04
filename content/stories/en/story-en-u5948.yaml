@@ -5,23 +5,23 @@ subject:
   type: character
   literal: 奈
   codepoint: U+5948
-revision: 95ffb4d3231ead9b3d371fdf716be4a76d6c5d8ed6e15c7ff9e5dd5ac51639b3
-localizedRevision: ff4a48319c893eaea3660828e5bcece4f1ec65fb9884a1b218a19727779cb297
+revision: 7929fbadd4bc616691369881e3f8c94b29031879dc7a1416f7d9f2c5449c7fdd
+localizedRevision: 96a892ad2ebe4010bd390478089ddf0539644d8d6b2273aee7e73b344a65027b
 status: approved
-claimText: In Nara, a child stops to bow at the big altar. A deer behind her bows too, hoping the bow will earn
-  a cracker.
+claimText: At the big altar, a deer takes a bite out of my map. It eats the second character in Nara and
+  leaves the first untouched.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex agent (/root/random_sample)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-04'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjipedia-priority-0005372000-u5948
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='奈']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: 奈良漬 (ならづけ), 由来, place spelling 奈良地方
 - reference: kanjivg-5948
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -32,16 +32,17 @@ evidence:
   selector: kvg:05948-g2; strokes=kvg:05948-s4,kvg:05948-s5,kvg:05948-s6,kvg:05948-s7,kvg:05948-s8
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer D
-  reviewedAt: '2026-12-03'
-  claimRevision: 95ffb4d3231ead9b3d371fdf716be4a76d6c5d8ed6e15c7ff9e5dd5ac51639b3
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:277c4bae7a2e3c4ea0eca9bb8803e2f953884da9cf7f47fd7fafa40331195fb3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:277c4bae7a2e3c4ea0eca9bb8803e2f953884da9cf7f47fd7fafa40331195fb3
-  rationale: The big altar and the bowing deer together make a memorable Nara place-name association.
+  reviewer: OpenAI Codex independent editorial reviewer (/root)
+  reviewedAt: '2026-12-04'
+  claimRevision: 7929fbadd4bc616691369881e3f8c94b29031879dc7a1416f7d9f2c5449c7fdd
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:e02ed9dd85b7daeebe2ea0a78601f277c2919acdc66c0fce4d0e461379eda2b5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:277c4bae7a2e3c4ea0eca9bb8803e2f953884da9cf7f47fd7fafa40331195fb3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:277c4bae7a2e3c4ea0eca9bb8803e2f953884da9cf7f47fd7fafa40331195fb3
+  rationale: The deer at the big altar removes the second character from the map. The first-character
+    target makes the two-character place spelling clear, and the story no longer prints the answer.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='奈']/reading_meaning/rmgroup[1]/meaning[1]
+  targetReference: kanjipedia-priority-0005372000-u5948
+  targetSelector: 奈良漬 (ならづけ), 由来, place spelling 奈良地方
   occurrences:
   - structure: kv-5948
     occurrence: kvg:05948-g1
@@ -54,4 +55,4 @@ story:
     authoredForm: 示
     crosswalk: null
   fiction: true
-  textRevision: ff4a48319c893eaea3660828e5bcece4f1ec65fb9884a1b218a19727779cb297
+  textRevision: 96a892ad2ebe4010bd390478089ddf0539644d8d6b2273aee7e73b344a65027b

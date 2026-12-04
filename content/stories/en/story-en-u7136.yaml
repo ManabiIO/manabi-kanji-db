@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 然
   codepoint: U+7136
-revision: 07e695919c180ebae9c57306bafaa3fee20ffa70d118bbecbcd0126d960483a3
-localizedRevision: 8b94aa599ea9cd56e89c8533be09d032ba17852c633abc9aba4bce7e38426a06
+revision: d79fab7608d3bf130d568f938de14e9c310e23ee6890cb916e4769b8817ba818
+localizedRevision: f9cac94b135dd1c30b32b2f8c8ca62307125c4b4c2c42167f734862e6a59b801
 status: approved
-claimText: “Could that shadow in the moonlight be our dog?” I ask. “If so, he'll come when you whistle.” I whistle
-  and the shadow bounds toward us, barking.
+claimText: I hear a snore beside the fire and ask if that’s our dog. “If so, leave the wood until morning.
+  Dropping another log will wake him.”
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root/origins_b)
+  name: OpenAI Codex agent (/root/random_sample)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-04'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,19 @@ evidence:
 - reference: kanjivg-7136
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:07136-g2; strokes=kvg:07136-s1,kvg:07136-s2,kvg:07136-s3,kvg:07136-s4
+  selector: kvg:07136-g3; strokes=kvg:07136-s5,kvg:07136-s6,kvg:07136-s7,kvg:07136-s8
 - reference: kanjivg-7136
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:07136-g3; strokes=kvg:07136-s5,kvg:07136-s6,kvg:07136-s7,kvg:07136-s8
+  selector: kvg:07136-g6; strokes=kvg:07136-s10,kvg:07136-s11,kvg:07136-s12,kvg:07136-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root)
-  reviewedAt: '2026-12-03'
-  claimRevision: 07e695919c180ebae9c57306bafaa3fee20ffa70d118bbecbcd0126d960483a3
+  reviewer: OpenAI Codex independent editorial reviewer (/root)
+  reviewedAt: '2026-12-04'
+  claimRevision: d79fab7608d3bf130d568f938de14e9c310e23ee6890cb916e4769b8817ba818
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cd36272252fe427b2cc5deee4c8a0217022e2a623bf37e4cb777ed885a1f392d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cd36272252fe427b2cc5deee4c8a0217022e2a623bf37e4cb777ed885a1f392d
-  rationale: The question establishes a specific supposition, and the dog's answer to a whistle tests it under the
-    moon.
+  rationale: The conditional reply about the sleeping dog fits the selected sense and uses the dog and
+    lower fire groups.
 story:
   locale: en
   originality: original
@@ -45,14 +45,14 @@ story:
   targetSelector: character[literal='然']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-7136
-    occurrence: kvg:07136-g2
-    labelClaim: visual-u6708-moon
-    authoredForm: 月
-    crosswalk: null
-  - structure: kv-7136
     occurrence: kvg:07136-g3
     labelClaim: visual-u72ac-radical-cue
     authoredForm: 犬
     crosswalk: null
+  - structure: kv-7136
+    occurrence: kvg:07136-g6
+    labelClaim: visual-u706c-fire
+    authoredForm: 灬
+    crosswalk: null
   fiction: true
-  textRevision: 8b94aa599ea9cd56e89c8533be09d032ba17852c633abc9aba4bce7e38426a06
+  textRevision: f9cac94b135dd1c30b32b2f8c8ca62307125c4b4c2c42167f734862e6a59b801

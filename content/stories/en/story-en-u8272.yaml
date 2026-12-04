@@ -5,17 +5,18 @@ subject:
   type: character
   literal: 色
   codepoint: U+8272
-revision: 6f4e7e1dd1aef412198e93d5d903668871bc26cb071c98aaaca861b2234a4a5e
-localizedRevision: 819d4e48d97ea9b4ca25667cd192ab748a4d55635f6e0c7952e2a96a2175378e
+revision: 247d482a1dd76917ffbcd976612e3365e8981ea2ef0f9530957eeca9e8e91619
+localizedRevision: bee26a874ff685e62253b55ab3f65839fc201842783df0b77ca2f0afa234ed14
 status: approved
-claimText: I pull the dye sample toward myself with the wrapping hook. Held against my own sleeve, it turns out
-  to be exactly the right color.
+claimText: Each compartment of the divided box holds a glass pane with a curling pull tab. I hold one
+  pane to the window, then the other. The same snow looks blue through the first and pink through the
+  second.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex agent (/root/history_joyo)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-04'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +26,15 @@ evidence:
 - reference: kanjivg-8272
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08272-g1; strokes=kvg:08272-s1,kvg:08272-s2
-- reference: kanjivg-8272
-  claimField: story.occurrences[1]
-  supportType: exact-component-occurrence
-  selector: kvg:08272-g3; strokes=kvg:08272-s3,kvg:08272-s4,kvg:08272-s5,kvg:08272-s6
+  selector: kvg:08272-g2; strokes=kvg:08272-s3,kvg:08272-s4,kvg:08272-s5,kvg:08272-s6
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 6f4e7e1dd1aef412198e93d5d903668871bc26cb071c98aaaca861b2234a4a5e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ccc1b9aaf45541b65fe016709172b019a35171ccb79b6cff37534487c05688bc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ccc1b9aaf45541b65fe016709172b019a35171ccb79b6cff37534487c05688bc
-  rationale: Comparing the hooked dye sample against one's own clothing gives color a visible purpose.
+  reviewer: OpenAI Codex independent editorial reviewer (/root)
+  reviewedAt: '2026-12-04'
+  claimRevision: 247d482a1dd76917ffbcd976612e3365e8981ea2ef0f9530957eeca9e8e91619
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ccc1b9aaf45541b65fe016709172b019a35171ccb79b6cff37534487c05688bc
+  rationale: The changing colors of the same snow are caused by the panes in the divided box with curling
+    tabs. This removes the unsupported upper hook mapping.
 story:
   locale: en
   originality: original
@@ -44,14 +42,9 @@ story:
   targetSelector: character[literal='色']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-8272
-    occurrence: kvg:08272-g1
-    labelClaim: visual-u52f9-stroke-cue
-    authoredForm: 𠂊
-    crosswalk: null
-  - structure: kv-8272
-    occurrence: kvg:08272-g3
-    labelClaim: visual-u5df1-self
-    authoredForm: 己
+    occurrence: kvg:08272-g2
+    labelClaim: visual-u5df4-priority-drawing
+    authoredForm: 巴
     crosswalk: null
   fiction: true
-  textRevision: 819d4e48d97ea9b4ca25667cd192ab748a4d55635f6e0c7952e2a96a2175378e
+  textRevision: bee26a874ff685e62253b55ab3f65839fc201842783df0b77ca2f0afa234ed14
