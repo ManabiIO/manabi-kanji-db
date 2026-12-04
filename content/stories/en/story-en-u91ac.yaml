@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 醬
   codepoint: U+91AC
-revision: f256c00a5801b87302dbdbe5288d2b425dd4c64c347f7827d73133547ec871f8
-localizedRevision: 4ff8b62d6775f01bc961d93bc9b0a6f01738bcc6551d43f2ef0e74fdb6a02220
+revision: e4a070c9eee22b817de08e5dd373dafd8856f1c837e9223214cca551d5675893
+localizedRevision: c2547c6fd27143dfe80899c245d5500de37971c35d32c24967b2756baa4b6645
 status: approved
-claimText: A jar of dark paste sets under the moonlit shelf. With a swipe across its straight top, the cook spoons
-  the thick condiment into the bowl.
+claimText: Inside a capped box are two bent scoops stuck handle-up in a thick, salty paste. The cook spoons
+  it into a bowl of hot rice.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: OpenAI Codex agent (/root/random_sample)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-04'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,15 @@ evidence:
 - reference: kanjivg-91ac
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:091ac-g4; strokes=kvg:091ac-s5,kvg:091ac-s6,kvg:091ac-s7,kvg:091ac-s8
-- reference: kanjivg-91ac
-  claimField: story.occurrences[1]
-  supportType: exact-component-occurrence
-  selector: kvg:091ac-g8; strokes=kvg:091ac-s17
+  selector: kvg:091ac-g6; strokes=kvg:091ac-s12,kvg:091ac-s13,kvg:091ac-s14,kvg:091ac-s15,kvg:091ac-s16,kvg:091ac-s17,kvg:091ac-s18
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: f256c00a5801b87302dbdbe5288d2b425dd4c64c347f7827d73133547ec871f8
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d99ad30c5505b866a3d4b36a2af0e691dc7e9e623f6fc2de8a5af0d00a79a927|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d99ad30c5505b866a3d4b36a2af0e691dc7e9e623f6fc2de8a5af0d00a79a927
-  rationale: The moon lights a paste thick enough to hold a clean line across the top.
+  reviewer: OpenAI Codex independent editorial reviewer (/root)
+  reviewedAt: '2026-12-04'
+  claimRevision: e4a070c9eee22b817de08e5dd373dafd8856f1c837e9223214cca551d5675893
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d99ad30c5505b866a3d4b36a2af0e691dc7e9e623f6fc2de8a5af0d00a79a927
+  rationale: The actual lower 酉 has a cap with bent inner strokes. The thick, salty condiment agrees with
+    the Japanese entry, and the removed moon cue does not fit the drawing.
 story:
   locale: en
   originality: original
@@ -44,14 +41,9 @@ story:
   targetSelector: character[literal='醬']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-91ac
-    occurrence: kvg:091ac-g4
-    labelClaim: visual-u6708-moon
-    authoredForm: 月
-    crosswalk: null
-  - structure: kv-91ac
-    occurrence: kvg:091ac-g8
-    labelClaim: visual-u4e00-stroke-cue
-    authoredForm: 一
+    occurrence: kvg:091ac-g6
+    labelClaim: visual-u9149-priority-drawing
+    authoredForm: 酉
     crosswalk: null
   fiction: true
-  textRevision: 4ff8b62d6775f01bc961d93bc9b0a6f01738bcc6551d43f2ef0e74fdb6a02220
+  textRevision: c2547c6fd27143dfe80899c245d5500de37971c35d32c24967b2756baa4b6645

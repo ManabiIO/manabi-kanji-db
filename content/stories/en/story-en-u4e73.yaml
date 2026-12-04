@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 乳
   codepoint: U+4E73
-revision: 8197faf8b5930dd9f4d1a3ae9bee4e616fa73da7441a7f7274a0590bd334348f
-localizedRevision: dcb3364e5b13005e0ef22810c2c8cc8eb09fe51505a0b6e173e5ee9fd4a1fa6d
+revision: 645d9156528b68f69b04665f2b1c79dafba32fac2eef6c4d0e0dfa80dcf3ef17
+localizedRevision: 1ac800531c9a2134ecacff0d1d8b023276030da16a18fe79b087b40358611328
 status: approved
-claimText: The child pours milk to the brim of the cup. A tiny white ring stays on her lip after the first sip.
+claimText: A kitten hooks one claw into the child's sleeve while she pours the milk. When she sets down
+  the saucer, the kitten drinks until its whiskers turn white.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex editorial author (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-04'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,14 +25,19 @@ evidence:
 - reference: kanjivg-4e73
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:04e73-g2; strokes=kvg:04e73-s1,kvg:04e73-s2,kvg:04e73-s3,kvg:04e73-s4
+- reference: kanjivg-4e73
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:04e73-g3; strokes=kvg:04e73-s5,kvg:04e73-s6,kvg:04e73-s7
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 8197faf8b5930dd9f4d1a3ae9bee4e616fa73da7441a7f7274a0590bd334348f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:47505bb06901255348242b274b2005f4aa8279ee8974a7ca91b3f12dbd17c52c
-  rationale: The child uses the milk and the sip leaves a characteristic white ring.
+  reviewer: OpenAI Codex independent mnemonic reviewer (/root/history_joyo)
+  reviewedAt: '2026-12-04'
+  claimRevision: 645d9156528b68f69b04665f2b1c79dafba32fac2eef6c4d0e0dfa80dcf3ef17
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:47505bb06901255348242b274b2005f4aa8279ee8974a7ca91b3f12dbd17c52c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:47505bb06901255348242b274b2005f4aa8279ee8974a7ca91b3f12dbd17c52c
+  rationale: The four-stroke claw above the three-stroke child is present in the drawing and both are
+    active in the scene. The saucer and white residue on the kitten’s whiskers reinforce the target.
 story:
   locale: en
   originality: original
@@ -39,9 +45,14 @@ story:
   targetSelector: character[literal='乳']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-4e73
+    occurrence: kvg:04e73-g2
+    labelClaim: visual-u2ea4-ka-radical
+    authoredForm: ⺤
+    crosswalk: null
+  - structure: kv-4e73
     occurrence: kvg:04e73-g3
     labelClaim: visual-u5b50-child
     authoredForm: 子
     crosswalk: null
   fiction: true
-  textRevision: dcb3364e5b13005e0ef22810c2c8cc8eb09fe51505a0b6e173e5ee9fd4a1fa6d
+  textRevision: 1ac800531c9a2134ecacff0d1d8b023276030da16a18fe79b087b40358611328

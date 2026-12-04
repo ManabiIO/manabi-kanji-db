@@ -46,3 +46,9 @@ ORDER BY p.cohort;
 ```
 
 An additional agent comparison sampled 人、大、日、田、湧、渕、手、王 against the publicly accessible course pages. Seven scenes were retained. The reviewer flagged a pencil and several disconnected rails in 手, and the revised scene ties its slanted stroke, two bars, and bottom hook to one object a hand can lift. Seven WaniKani entries and six KanjiDamage entries were accessible. Koohii’s individual story pages required sign-in. This comparison assessed the cues on the page. Learner recall has yet to be measured. [WaniKani 手](https://www.wanikani.com/kanji/手) · [KanjiDamage 手](https://www.kanjidamage.com/kanji/293-hand-%E6%89%8B)
+
+## Replaying the 64-character review
+
+The review drew 32 of the 2,136 jōyō and 32 of the 1,000 frequency-ranked non-jōyō characters from the same published SQLite file. To reproduce the draw, use the database checksum, seed, cohort names and sort rule in the receipt. Each row identifies the reviewed text, Japanese drawing, source stroke groups and comparison-page availability.
+
+Reviewers retained 38 sampled stories and revised 26. Following two misleading labels into related characters led to 17 further corrections. For example, the four-stroke 巴 in 爬 now uses a divided box with a curling tail. The three-stroke 巳 uses a closed box with an upturned tail. When reviewing another story, check the strokes in that character before reusing either label. [Sample and decisions](../data/coverage/mnemonic-random-sample-review-2026-12-04.json)

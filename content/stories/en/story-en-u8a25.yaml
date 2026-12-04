@@ -5,23 +5,23 @@ subject:
   type: character
   literal: 訥
   codepoint: U+8A25
-revision: d9e47b22aed54ece99fdee511ca35d81189f0de0491a81a5b95ae7b56ff0e6a4
-localizedRevision: 6dedd687a8c0ad8e0289307a4096c7a16009108eb20c7bc47b753a4290e5ab7c
+revision: 603fa739fffff7bcd16f0a34d4b29849f4a930937c7874a61cde9febf88aa17d
+localizedRevision: 85b9999c9ffbacd6990f0fa497c82795e363227aee3e45617abcee5a74d31c42
 status: approved
-claimText: A person stutters over the first word of the toast. His friends wait until he has found it before they
-  raise their cups.
+claimText: A person stands to toast the couple. The first word comes out, followed by a long pause. His
+  friends keep their glasses raised while he finds the next word.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: OpenAI Codex editorial author (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-04'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjipedia-priority-0005336100-u8a25
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='訥']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: 訥, 意味, 口ごもる・口が重い・口べた
 - reference: kanjivg-8a25
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -32,16 +32,17 @@ evidence:
   selector: kvg:08a25-g5; strokes=kvg:08a25-s10,kvg:08a25-s11
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: d9e47b22aed54ece99fdee511ca35d81189f0de0491a81a5b95ae7b56ff0e6a4
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ea1c501021a694e4d28ebb117ec7ab95c903ddc4985f393113e88cbe21f98b15|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ea1c501021a694e4d28ebb117ec7ab95c903ddc4985f393113e88cbe21f98b15
-  rationale: A person’s stalled first word and friends’ deliberate wait respectfully convey stuttering.
+  reviewer: OpenAI Codex independent mnemonic reviewer (/root/history_joyo)
+  reviewedAt: '2026-12-04'
+  claimRevision: 603fa739fffff7bcd16f0a34d4b29849f4a930937c7874a61cde9febf88aa17d
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:74ed34f985556ddceb281884f80715e5ed8c7a1d0e3a6536757fd44df10cbcfc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ea1c501021a694e4d28ebb117ec7ab95c903ddc4985f393113e88cbe21f98b15|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ea1c501021a694e4d28ebb117ec7ab95c903ddc4985f393113e88cbe21f98b15
+  rationale: The seven-stroke word group and two-stroke person group have independent roles. A long pause
+    between spoken words realizes the broader target, and the pinned dictionary directly supports it.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='訥']/reading_meaning/rmgroup[1]/meaning[1]
+  targetReference: kanjipedia-priority-0005336100-u8a25
+  targetSelector: 訥, 意味, 口ごもる・口が重い・口べた
   occurrences:
   - structure: kv-8a25
     occurrence: kvg:08a25-g1
@@ -54,4 +55,4 @@ story:
     authoredForm: 人
     crosswalk: null
   fiction: true
-  textRevision: 6dedd687a8c0ad8e0289307a4096c7a16009108eb20c7bc47b753a4290e5ab7c
+  textRevision: 85b9999c9ffbacd6990f0fa497c82795e363227aee3e45617abcee5a74d31c42
