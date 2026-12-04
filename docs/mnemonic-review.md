@@ -52,3 +52,11 @@ An additional agent comparison sampled 人、大、日、田、湧、渕、手�
 The review drew 32 of the 2,136 jōyō and 32 of the 1,000 frequency-ranked non-jōyō characters from the same published SQLite file. To reproduce the draw, use the database checksum, seed, cohort names and sort rule in the receipt. Each row identifies the reviewed text, Japanese drawing, source stroke groups and comparison-page availability.
 
 Reviewers retained 38 sampled stories and revised 26. Following two misleading labels into related characters led to 17 further corrections. For example, the four-stroke 巴 in 爬 now uses a divided box with a curling tail. The three-stroke 巳 uses a closed box with an upturned tail. When reviewing another story, check the strokes in that character before reusing either label. [Sample and decisions](../data/coverage/mnemonic-random-sample-review-2026-12-04.json)
+
+## Round two sample
+
+The second review uses the published SQLite snapshot from main commit `7471b59e86076a0b02ca81413455cf01c8ca235e` (SHA-256 `6dbd0383dbe9fc11631b8d49bade15c4a26e84a9f4571b3c1db25d3c3aed69df`). Its reproducible seed, rankings, population counts, sampled claim revisions, and overlap with the first random sample are in [the frozen selection](../data/coverage/mnemonic-review-selection-2026-12-04-round2.json).
+
+The uniform part ranks every published learner story by SHA-256 and draws 16 jōyō and 16 frequent non-jōyō stories. A separate sample checks stories bound to exactly one whole-drawing KanjiVG root group: 12 of 82 jōyō stories and all four available frequent non-jōyō stories. This root-only condition differs from stories that happen to use one component group. The two draws overlap the earlier 64-story sample on 巴 and 曰. Three related reviews, 乙, 士, and 斤, remain outside the random sample and its rates.
+
+The consolidated receipt records each disposition, approved text hash, Japanese target selector, component label, full stroke selector, and public comparison URL. WaniKani and KanjiDamage pages were used where available. Requests for individual Koohii study pages returned the same sign-in page, so they did not provide accessible comparator stories. The receipt records access status and snapshot hashes without copying competitor story text. This editorial review evaluates cue alignment; it does not measure learner recall.

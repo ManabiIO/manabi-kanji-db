@@ -13,8 +13,10 @@ def _sha(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
-def apply_approved_drafts(root: Path, claims: list[dict], manifest: dict) -> int:
-    receipt_path = root / "data" / "mnemonic-approval-receipt.json"
+def apply_approved_drafts(
+    root: Path, claims: list[dict], manifest: dict, *, receipt_path: Path | None = None,
+) -> int:
+    receipt_path = receipt_path or root / "data" / "mnemonic-approval-receipt.json"
     if not receipt_path.is_file() or receipt_path.is_symlink():
         return 0
     receipt_bytes = receipt_path.read_bytes()
