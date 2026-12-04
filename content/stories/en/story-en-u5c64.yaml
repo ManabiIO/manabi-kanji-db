@@ -1,0 +1,57 @@
+---
+id: story-en-u5c64
+kind: mnemonic
+subject:
+  type: character
+  literal: 層
+  codepoint: U+5C64
+revision: ded3dfee05f2d9c8586ec14136e2201ccff6577d8d0aa018cab4ad35b1bad845
+localizedRevision: d8ca737d0e5462f66e6846cfc0563037c3f92dafc6c0c09c1563dcbb4336aac8
+status: approved
+claimText: The awning over each floor of the converted mill shades the windows. From the top floor you can see the
+  square rice fields behind the building.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='層']/reading_meaning/rmgroup[1]/meaning[5]
+- reference: kanjivg-5c64
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05c64-g1; strokes=kvg:05c64-s1,kvg:05c64-s2,kvg:05c64-s3
+- reference: kanjivg-5c64
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05c64-g4; strokes=kvg:05c64-s10,kvg:05c64-s6,kvg:05c64-s7,kvg:05c64-s8,kvg:05c64-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: ded3dfee05f2d9c8586ec14136e2201ccff6577d8d0aa018cab4ad35b1bad845
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:de4ab9b04b1beac1e359da83d15edb2fb8b8016577fce4daace9a203826f4943|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:de4ab9b04b1beac1e359da83d15edb2fb8b8016577fce4daace9a203826f4943
+  rationale: The repeated awnings distinguish floors and the elevated view grounds the top floor.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='層']/reading_meaning/rmgroup[1]/meaning[5]
+  occurrences:
+  - structure: kv-5c64
+    occurrence: kvg:05c64-g1
+    labelClaim: visual-u5c38-ka-radical
+    authoredForm: 尸
+    crosswalk: null
+  - structure: kv-5c64
+    occurrence: kvg:05c64-g4
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  fiction: true
+  textRevision: d8ca737d0e5462f66e6846cfc0563037c3f92dafc6c0c09c1563dcbb4336aac8

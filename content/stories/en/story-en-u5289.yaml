@@ -1,0 +1,63 @@
+---
+id: story-en-u5289
+kind: mnemonic
+subject:
+  type: character
+  literal: 劉
+  codepoint: U+5289
+revision: 0fbf667851140e3c21ca0697258e2b8b79a7253d11b79a8b1cfcafab8e43e5dc
+localizedRevision: 35159cc36a58a1e4d079beda7fd1e61f81c7aba9f88c76cddbd20234636cfd99
+status: approved
+claimText: At the engraver’s, two customers are waiting for family seals. The clerk presses the metal seal marked
+  劉 into red ink and stamps the receipt. The customer surnamed Liu recognizes his name and steps forward.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: nipponica-liu-family-name
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: Nipponica family tree caption, 漢（劉氏）; compare the romanized name Liu Bang in the same entry
+- reference: kanjipedia-priority-0007140500-u5289
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: Kanjipedia 劉 > 漢字一字 > 意味 > sense 1. Headword and on-reading リュウ; surname attested in the supplemental
+    劉邦 entry
+- reference: kanjivg-5289
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05289-g5; strokes=kvg:05289-s4,kvg:05289-s5
+- reference: kanjivg-5289
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05289-g6; strokes=kvg:05289-s10,kvg:05289-s11,kvg:05289-s12,kvg:05289-s13,kvg:05289-s6,kvg:05289-s7,kvg:05289-s8,kvg:05289-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: 0fbf667851140e3c21ca0697258e2b8b79a7253d11b79a8b1cfcafab8e43e5dc
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:2771cf62715c27f339d3b5c23566dc46a81ee722f10597d6ae5b6aadb53203fe|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6d66b8bd7b5e7bc31773a1005debc17277c445492cb0cb2c22e82596c831cebd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6d66b8bd7b5e7bc31773a1005debc17277c445492cb0cb2c22e82596c831cebd|nipponica-priority-name:retrieved-2026-12-04:e894c97749dcc4002a80551cb93fcc87954f1d793cebb75fa553b3cbf8c7536a
+  rationale: The name stamped with the metal seal identifies a fictional customer. Bind the surname to the separately
+    identified Chinese-name source.
+story:
+  locale: en
+  originality: original
+  targetReference: nipponica-liu-family-name
+  targetSelector: Nipponica family tree caption, 漢（劉氏）; compare the romanized name Liu Bang in the same entry
+  occurrences:
+  - structure: kv-5289
+    occurrence: kvg:05289-g5
+    labelClaim: visual-u5369-ka-radical
+    authoredForm: 卩
+    crosswalk: null
+  - structure: kv-5289
+    occurrence: kvg:05289-g6
+    labelClaim: visual-u91d1-metal
+    authoredForm: 金
+    crosswalk: null
+  fiction: true
+  textRevision: 35159cc36a58a1e4d079beda7fd1e61f81c7aba9f88c76cddbd20234636cfd99

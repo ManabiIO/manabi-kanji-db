@@ -1,0 +1,48 @@
+---
+id: story-en-u9577
+kind: mnemonic
+subject:
+  type: character
+  literal: 長
+  codepoint: U+9577
+revision: e48d1989ee2353161af5c6db1be98e0d206568c24d4db564c8d6847cd1b69ce2
+localizedRevision: ae071108bebfb35bb91248390e967bc890718cdbb8dfd522e5e3ce3d7a0f063e
+status: approved
+claimText: The comb is too long for the doll's drawer. The teeth fit, but the split foot at the far end sticks out
+  and catches on every passing sleeve.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic author (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='長']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-9577
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09577; strokes=kvg:09577-s1,kvg:09577-s2,kvg:09577-s3,kvg:09577-s4,kvg:09577-s5,kvg:09577-s6,kvg:09577-s7,kvg:09577-s8
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: e48d1989ee2353161af5c6db1be98e0d206568c24d4db564c8d6847cd1b69ce2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c9e0ad6d0c686f443d739de74b68b3c799c7361a6087e0157eea162769c3f918
+  rationale: The long comb and its forked end are the reason the drawer cannot close cleanly.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='長']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-9577
+    occurrence: kvg:09577
+    labelClaim: visual-u9577-priority-drawing
+    authoredForm: 長
+    crosswalk: null
+  fiction: true
+  textRevision: ae071108bebfb35bb91248390e967bc890718cdbb8dfd522e5e3ce3d7a0f063e

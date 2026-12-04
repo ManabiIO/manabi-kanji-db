@@ -1,0 +1,57 @@
+---
+id: story-en-u5d50
+kind: mnemonic
+subject:
+  type: character
+  literal: 嵐
+  codepoint: U+5D50
+revision: a07cfe7208440c5198769ac29c5ede1317c11149e7dd6330c017aae00b886720
+localizedRevision: 641a0aa4045112941ce745d786f965db64a5b652f7fd8a112aacb2e4aa596670
+status: approved
+claimText: Wind roars over the mountain and spins the guide's map into the clouds. Hail follows, and the climbers
+  race for shelter from the storm.
+targetLanguage: ja
+locale: en
+author:
+  name: Codex mnemonic draft author D
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='嵐']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5d50
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05d50-g1; strokes=kvg:05d50-s1,kvg:05d50-s2,kvg:05d50-s3
+- reference: kanjivg-5d50
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05d50-g2; strokes=kvg:05d50-s10,kvg:05d50-s11,kvg:05d50-s12,kvg:05d50-s4,kvg:05d50-s5,kvg:05d50-s6,kvg:05d50-s7,kvg:05d50-s8,kvg:05d50-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex (/root)
+  reviewedAt: '2026-12-03T22:05:26.732Z'
+  claimRevision: a07cfe7208440c5198769ac29c5ede1317c11149e7dd6330c017aae00b886720
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6ad8f95fb664558a6b1fd23325769ced982576c179d02019a8171ec0148a1657|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6ad8f95fb664558a6b1fd23325769ced982576c179d02019a8171ec0148a1657
+  rationale: Wind and hail drive the mountaineers off the trail in a storm.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='嵐']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5d50
+    occurrence: kvg:05d50-g1
+    labelClaim: visual-u5c71-radical-cue
+    authoredForm: 山
+    crosswalk: null
+  - structure: kv-5d50
+    occurrence: kvg:05d50-g2
+    labelClaim: visual-u98a8-radical-cue
+    authoredForm: 風
+    crosswalk: null
+  fiction: true
+  textRevision: 641a0aa4045112941ce745d786f965db64a5b652f7fd8a112aacb2e4aa596670

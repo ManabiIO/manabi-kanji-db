@@ -1,0 +1,58 @@
+---
+id: story-en-u81e8
+kind: mnemonic
+subject:
+  type: character
+  literal: 臨
+  codepoint: U+81E8
+revision: 185ba2f32c0c8a248c1fee38890b76e85d3dcf7792687115e928a6acdfd0466b
+localizedRevision: b509588135991954bacf4d46cf5a893a3455771a5eb9b5a057b6a46afff87a74
+status: approved
+claimText: The retainer sets one evidence box above two on the hearing table. She takes a breath and steps forward
+  to face the inquiry into the missing jewels.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='臨']/reading_meaning/rmgroup[1]/meaning[4]
+- reference: kanjivg-81e8
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:081e8-g1; strokes=kvg:081e8-s1,kvg:081e8-s2,kvg:081e8-s3,kvg:081e8-s4,kvg:081e8-s5,kvg:081e8-s6,kvg:081e8-s7
+- reference: kanjivg-81e8
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:081e8-g4; strokes=kvg:081e8-s10,kvg:081e8-s11,kvg:081e8-s12,kvg:081e8-s13,kvg:081e8-s14,kvg:081e8-s15,kvg:081e8-s16,kvg:081e8-s17,kvg:081e8-s18
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: 185ba2f32c0c8a248c1fee38890b76e85d3dcf7792687115e928a6acdfd0466b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:73832b8744cfea4e627dc2f75e5e78d874810d8f155c2d933d2eb6859bf06a01|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:73832b8744cfea4e627dc2f75e5e78d874810d8f155c2d933d2eb6859bf06a01
+  rationale: The retainer makes one stack of three boxes and then faces an inquiry. This is a situation one can
+    臨む, and the stacked evidence fixes the position of 品.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='臨']/reading_meaning/rmgroup[1]/meaning[4]
+  occurrences:
+  - structure: kv-81e8
+    occurrence: kvg:081e8-g1
+    labelClaim: visual-u81e3-radical-cue
+    authoredForm: 臣
+    crosswalk: null
+  - structure: kv-81e8
+    occurrence: kvg:081e8-g4
+    labelClaim: visual-u54c1-stroke-cue
+    authoredForm: 品
+    crosswalk: null
+  fiction: true
+  textRevision: b509588135991954bacf4d46cf5a893a3455771a5eb9b5a057b6a46afff87a74

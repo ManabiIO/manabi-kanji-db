@@ -1,0 +1,57 @@
+---
+id: story-en-u5589
+kind: mnemonic
+subject:
+  type: character
+  literal: 喉
+  codepoint: U+5589
+revision: d3d88cbf6c3b1db0e5c4b2a3be053f7a09dcff528822a73fe33c8254eb9f134d
+localizedRevision: af183fafb0db3796cb52f11ea0e428f9f16499e7ea92130eed66cb1f3ac2d4b3
+status: approved
+claimText: A person with a sore throat opens her mouth for the nurse. The torch catches the red patch that hurts
+  every time she swallows.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='喉']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5589
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05589-g1; strokes=kvg:05589-s1,kvg:05589-s2,kvg:05589-s3
+- reference: kanjivg-5589
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05589-g3; strokes=kvg:05589-s4,kvg:05589-s5
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: d3d88cbf6c3b1db0e5c4b2a3be053f7a09dcff528822a73fe33c8254eb9f134d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f5b3643b759c4b161b9129b1d2b2d8804b4b7c89595f7a47d46596fcbdb238c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f5b3643b759c4b161b9129b1d2b2d8804b4b7c89595f7a47d46596fcbdb238c
+  rationale: The person's open mouth exposes the sore part at the back where swallowing hurts.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='喉']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5589
+    occurrence: kvg:05589-g1
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-5589
+    occurrence: kvg:05589-g3
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
+  fiction: true
+  textRevision: af183fafb0db3796cb52f11ea0e428f9f16499e7ea92130eed66cb1f3ac2d4b3

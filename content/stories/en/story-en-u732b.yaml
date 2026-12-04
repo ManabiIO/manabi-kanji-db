@@ -1,0 +1,56 @@
+---
+id: story-en-u732b
+kind: mnemonic
+subject:
+  type: character
+  literal: 猫
+  codepoint: U+732B
+revision: 80251567aef3a94a20410e24b3e9d9dec45248a953f79a7582d0949b3dedc9c6
+localizedRevision: 7a52b64ed0967209b1bb03facb1bbb4d07602006aa6c6e694c495e10bd19a9ac
+status: approved
+claimText: A cat slips through the long grass, its white tail straight up. The mice see it only when the grass parts.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='猫']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-732b
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0732b-g1; strokes=kvg:0732b-s1,kvg:0732b-s2,kvg:0732b-s3
+- reference: kanjivg-732b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0732b-g3; strokes=kvg:0732b-s4,kvg:0732b-s5,kvg:0732b-s6
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 80251567aef3a94a20410e24b3e9d9dec45248a953f79a7582d0949b3dedc9c6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:237fc454b47486282ff0caf947a87be9a3311ed34543c4fa57456ff64f8e7b4a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:237fc454b47486282ff0caf947a87be9a3311ed34543c4fa57456ff64f8e7b4a
+  rationale: The cat's tail briefly identifies the beast before it moves through the grass.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='猫']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-732b
+    occurrence: kvg:0732b-g1
+    labelClaim: visual-u2ea8-ka-radical
+    authoredForm: ⺨
+    crosswalk: null
+  - structure: kv-732b
+    occurrence: kvg:0732b-g3
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  fiction: true
+  textRevision: 7a52b64ed0967209b1bb03facb1bbb4d07602006aa6c6e694c495e10bd19a9ac

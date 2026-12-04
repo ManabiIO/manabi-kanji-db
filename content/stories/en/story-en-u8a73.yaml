@@ -1,0 +1,57 @@
+---
+id: story-en-u8a73
+kind: mnemonic
+subject:
+  type: character
+  literal: 詳
+  codepoint: U+8A73
+revision: 4ddac197bf7ad4c88185d6ba0b999d04b93314a9caf3de76597a2eb3bd8290b8
+localizedRevision: 658570f613a08d0641f7d738a4721299a2ee92b219c8ea28cf3d9bd5a6e70263
+status: approved
+claimText: The shepherd’s report uses a hundred words for one sheep, right down to which ear has a freckle and which
+  hoof drags.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='詳']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8a73
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08a73-g1; strokes=kvg:08a73-s1,kvg:08a73-s2,kvg:08a73-s3,kvg:08a73-s4,kvg:08a73-s5,kvg:08a73-s6,kvg:08a73-s7
+- reference: kanjivg-8a73
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08a73-g3; strokes=kvg:08a73-s10,kvg:08a73-s11,kvg:08a73-s12,kvg:08a73-s13,kvg:08a73-s8,kvg:08a73-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer B
+  reviewedAt: '2026-12-03'
+  claimRevision: 4ddac197bf7ad4c88185d6ba0b999d04b93314a9caf3de76597a2eb3bd8290b8
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a9a81bf5068a9a4e6b41942f0f63557a94afb92626c8df843e22d8613913a463|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a9a81bf5068a9a4e6b41942f0f63557a94afb92626c8df843e22d8613913a463
+  rationale: The number and specificity of the words about the sheep distinguish a detailed report.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='詳']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8a73
+    occurrence: kvg:08a73-g1
+    labelClaim: visual-u8a00-word
+    authoredForm: 言
+    crosswalk: null
+  - structure: kv-8a73
+    occurrence: kvg:08a73-g3
+    labelClaim: visual-u7f8a-sheep
+    authoredForm: 羊
+    crosswalk: null
+  fiction: true
+  textRevision: 658570f613a08d0641f7d738a4721299a2ee92b219c8ea28cf3d9bd5a6e70263

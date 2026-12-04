@@ -1,0 +1,53 @@
+---
+id: story-en-u65a1
+kind: mnemonic
+subject:
+  type: character
+  literal: 斡
+  codepoint: U+65A1
+revision: d90096438330e19d0e171d785ff53f2db124ff97d4c75a3a1579a4b96f19852a
+localizedRevision: cdf48f66daac270c3385b1df880dd5f57e90c7ac95a27ead76f80a22e663c8cc
+status: approved
+claimText: At the village model, a dipper rides on the rim of a waterwheel. Watch it go around until it spills its
+  load at the top and dips into the stream again.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='斡']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjipedia-priority-0000069100
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: 斡る, headword and definition
+- reference: kanjivg-65a1
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:065a1-g8; strokes=kvg:065a1-s11,kvg:065a1-s12,kvg:065a1-s13,kvg:065a1-s14
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: d90096438330e19d0e171d785ff53f2db124ff97d4c75a3a1579a4b96f19852a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:c823eab1e0057c21dd47ee908d8ffdfd3f78194131c06ccad618458b44361269|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3657000774fda4e3f2f8e81c456e4d1202873c75f574ce044c09756224b8b0ee
+  rationale: The turning wheel carries the dipper through a full circle, illustrating the lexical verb rather than
+    mediation.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='斡']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-65a1
+    occurrence: kvg:065a1-g8
+    labelClaim: visual-u6597-dipper
+    authoredForm: 斗
+    crosswalk: null
+  fiction: true
+  textRevision: cdf48f66daac270c3385b1df880dd5f57e90c7ac95a27ead76f80a22e663c8cc

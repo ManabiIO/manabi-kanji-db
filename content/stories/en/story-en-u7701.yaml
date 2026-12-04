@@ -1,0 +1,57 @@
+---
+id: story-en-u7701
+kind: mnemonic
+subject:
+  type: character
+  literal: 省
+  codepoint: U+7701
+revision: 6fa49982ab4ad5fb02dd5d8fcf6f56ee91c23975e6c4d9487a9bbb57bed5bf69
+localizedRevision: 5b9add3885b1c29266218158fcc6db8d1448035ef0f4057a998825f895243d5b
+status: approved
+claimText: Only a few bulbs are left in a tall box with two crossbars. To conserve them, the caretaker unscrews
+  every second bulb in the hallway.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='省']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-7701
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07701-g1; strokes=kvg:07701-s1,kvg:07701-s2,kvg:07701-s3,kvg:07701-s4
+- reference: kanjivg-7701
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07701-g4; strokes=kvg:07701-s5,kvg:07701-s6,kvg:07701-s7,kvg:07701-s8,kvg:07701-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 6fa49982ab4ad5fb02dd5d8fcf6f56ee91c23975e6c4d9487a9bbb57bed5bf69
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a37b3b464389d38d2181d5cf083586f72e247eba8e86708a7a906f84d3905712|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a37b3b464389d38d2181d5cf083586f72e247eba8e86708a7a906f84d3905712
+  rationale: The visible shortage in the storage box motivates rationing of bulbs.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='省']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-7701
+    occurrence: kvg:07701-g1
+    labelClaim: visual-u5c11-few
+    authoredForm: 少
+    crosswalk: null
+  - structure: kv-7701
+    occurrence: kvg:07701-g4
+    labelClaim: visual-u76ee-stroke-cue
+    authoredForm: 目
+    crosswalk: null
+  fiction: true
+  textRevision: 5b9add3885b1c29266218158fcc6db8d1448035ef0f4057a998825f895243d5b

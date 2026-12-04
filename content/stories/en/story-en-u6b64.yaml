@@ -1,0 +1,57 @@
+---
+id: story-en-u6b64
+kind: mnemonic
+subject:
+  type: character
+  literal: 此
+  codepoint: U+6B64
+revision: 2681839b1ff5e6f8ab2acec60f1a8cd62d0b65dbbf23fe059aeca06222d06c56
+localizedRevision: 5a701e7d825a83b536796e163ea429cc7920e895df8635e21dbb93c7ad60e89c
+status: approved
+claimText: I stop the waiter before he puts away the tray. I tap just one spoon and say, “This one still has my
+  initials.”
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='此']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6b64
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06b64-g3; strokes=kvg:06b64-s5,kvg:06b64-s6
+- reference: kanjivg-6b64
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06b64-g1; strokes=kvg:06b64-s1,kvg:06b64-s2,kvg:06b64-s3,kvg:06b64-s4
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: 2681839b1ff5e6f8ab2acec60f1a8cd62d0b65dbbf23fe059aeca06222d06c56
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:31eeea0d007160831009f340d49cc76d7f73246b3340f16250ecb324e0b11fab|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:31eeea0d007160831009f340d49cc76d7f73246b3340f16250ecb324e0b11fab
+  rationale: The speaker stops the waiter and points to a particular spoon, giving “this” a concrete referent.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='此']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6b64
+    occurrence: kvg:06b64-g3
+    labelClaim: visual-u5315-spoon
+    authoredForm: 匕
+    crosswalk: null
+  - structure: kv-6b64
+    occurrence: kvg:06b64-g1
+    labelClaim: visual-u6b62-radical-cue
+    authoredForm: 止
+    crosswalk: null
+  fiction: true
+  textRevision: 5a701e7d825a83b536796e163ea429cc7920e895df8635e21dbb93c7ad60e89c

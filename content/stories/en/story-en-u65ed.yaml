@@ -1,0 +1,57 @@
+---
+id: story-en-u65ed
+kind: mnemonic
+subject:
+  type: character
+  literal: 旭
+  codepoint: U+65ED
+revision: 1ee26f34aa61c5f4601925c87880a8fa9235d59565fc0c7d498ba0923c456c24
+localizedRevision: 8d54cb67bea516d583d00ec6f3fb9e9444a520ccd0853bc5a0dc15cfbbe43416
+status: approved
+claimText: Nine fishing boats catch the rising sun one by one. Their sails light up gold while the harbor is still
+  dark.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='旭']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-65ed
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:065ed-g1; strokes=kvg:065ed-s1,kvg:065ed-s2
+- reference: kanjivg-65ed
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:065ed-g3; strokes=kvg:065ed-s3,kvg:065ed-s4,kvg:065ed-s5,kvg:065ed-s6
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer B
+  reviewedAt: '2026-12-03'
+  claimRevision: 1ee26f34aa61c5f4601925c87880a8fa9235d59565fc0c7d498ba0923c456c24
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ccdf8b054d39026abb81f6fc311d13862b82523b5d569270c74c611a11059dd5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ccdf8b054d39026abb81f6fc311d13862b82523b5d569270c74c611a11059dd5
+  rationale: Nine fishing boats catch the sun's first light in sequence while the harbor stays dark.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='旭']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-65ed
+    occurrence: kvg:065ed-g1
+    labelClaim: visual-u4e5d-nine
+    authoredForm: 九
+    crosswalk: null
+  - structure: kv-65ed
+    occurrence: kvg:065ed-g3
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  fiction: true
+  textRevision: 8d54cb67bea516d583d00ec6f3fb9e9444a520ccd0853bc5a0dc15cfbbe43416

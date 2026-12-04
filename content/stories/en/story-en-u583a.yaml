@@ -1,0 +1,57 @@
+---
+id: story-en-u583a
+kind: mnemonic
+subject:
+  type: character
+  literal: 堺
+  codepoint: U+583A
+revision: 4cf6c8d9a6b9b98c369d347970c00a9dde318aa27ad35e7097ec2d67271cecef
+localizedRevision: 58f27a4c7d599b61377e240a68cdbe726d04b762a541734cf94b5fc612d8cb61
+status: approved
+claimText: A cross on a base marks the place where the rice field ends and the public path begins. The farmer floods
+  his rows, and the water stays on the field side of the boundary.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjipedia-priority-0000802000-u583a
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: Kanjipedia 堺 > 漢字一字 > 意味 > sense 1. Unnumbered meaning, separation of land parcels
+- reference: kanjivg-583a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0583a-g1; strokes=kvg:0583a-s1,kvg:0583a-s2,kvg:0583a-s3
+- reference: kanjivg-583a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0583a-g3; strokes=kvg:0583a-s4,kvg:0583a-s5,kvg:0583a-s6,kvg:0583a-s7,kvg:0583a-s8
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: 4cf6c8d9a6b9b98c369d347970c00a9dde318aa27ad35e7097ec2d67271cecef
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:cdae1c1ba45c11e240ec87639cf13ebb04e7979cf0c2fbda30d23a8c64a7607e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:10a23a8370fd1d65883f2cb3f221dcb6c0764db67c6922fa70d7f1686ba2a03a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:10a23a8370fd1d65883f2cb3f221dcb6c0764db67c6922fa70d7f1686ba2a03a
+  rationale: The marker on its base and the flooded rice field locate a specific boundary between two parcels.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjipedia-priority-0000802000-u583a
+  targetSelector: Kanjipedia 堺 > 漢字一字 > 意味 > sense 1. Unnumbered meaning, separation of land parcels
+  occurrences:
+  - structure: kv-583a
+    occurrence: kvg:0583a-g1
+    labelClaim: visual-u571f-stroke-cue
+    authoredForm: 土
+    crosswalk: null
+  - structure: kv-583a
+    occurrence: kvg:0583a-g3
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  fiction: true
+  textRevision: 58f27a4c7d599b61377e240a68cdbe726d04b762a541734cf94b5fc612d8cb61

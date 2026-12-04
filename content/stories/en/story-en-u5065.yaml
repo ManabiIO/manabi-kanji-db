@@ -1,0 +1,57 @@
+---
+id: story-en-u5065
+kind: mnemonic
+subject:
+  type: character
+  literal: 健
+  codepoint: U+5065
+revision: fc9a2dc6861e67cddb910f3c422a8a383a5367ad275c9e34f3cf58e1537d3ba9
+localizedRevision: 1a78f21232c134d8b916df6da03f4bf997dc42b8d62d55ef8fd7ef84e133bcca
+status: approved
+claimText: The doctor dips a writing brush into green ink. She marks the person’s chart to show he is healthy enough
+  to go home.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='健']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5065
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05065-g1; strokes=kvg:05065-s1,kvg:05065-s2
+- reference: kanjivg-5065
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05065-g3; strokes=kvg:05065-s3,kvg:05065-s4,kvg:05065-s5,kvg:05065-s6,kvg:05065-s7,kvg:05065-s8
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: fc9a2dc6861e67cddb910f3c422a8a383a5367ad275c9e34f3cf58e1537d3ba9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bf742629e0702bebf64d28e2c36b520da8656672ffe0772a68dc55fe747a5db6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bf742629e0702bebf64d28e2c36b520da8656672ffe0772a68dc55fe747a5db6
+  rationale: The doctor uses the writing brush to mark the person's health assessment.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='健']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5065
+    occurrence: kvg:05065-g1
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
+  - structure: kv-5065
+    occurrence: kvg:05065-g3
+    labelClaim: visual-u807f-radical-cue
+    authoredForm: 聿
+    crosswalk: null
+  fiction: true
+  textRevision: 1a78f21232c134d8b916df6da03f4bf997dc42b8d62d55ef8fd7ef84e133bcca

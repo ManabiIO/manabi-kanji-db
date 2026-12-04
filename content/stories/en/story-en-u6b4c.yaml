@@ -1,0 +1,57 @@
+---
+id: story-en-u6b4c
+kind: mnemonic
+subject:
+  type: character
+  literal: 歌
+  codepoint: U+6B4C
+revision: c4a59ff31ee9bfae19eab3c39aee9e11970f0d64361132f6eb2fcf9b510fc4b6
+localizedRevision: 2c0aea4710b4022b549457b90f0c036d11dcdb684497f3a54980e81d44b4b7ef
+status: approved
+claimText: The choir gets permission to sing again. The last singer catches herself halfway through a yawn and turns
+  it into a long note.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='歌']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-6b4c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06b4c-g15; strokes=kvg:06b4c-s11,kvg:06b4c-s12,kvg:06b4c-s13,kvg:06b4c-s14
+- reference: kanjivg-6b4c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06b4c-g3; strokes=kvg:06b4c-s1,kvg:06b4c-s2,kvg:06b4c-s3,kvg:06b4c-s4,kvg:06b4c-s5
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: c4a59ff31ee9bfae19eab3c39aee9e11970f0d64361132f6eb2fcf9b510fc4b6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b967e47fe09040e4b13c6e4536c5f80edf128dd7023ef89fca7c557b742ddb34|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b967e47fe09040e4b13c6e4536c5f80edf128dd7023ef89fca7c557b742ddb34
+  rationale: Permission resumes the performance and one singer turns a yawn into a note.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='歌']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-6b4c
+    occurrence: kvg:06b4c-g15
+    labelClaim: visual-u6b20-ka-radical
+    authoredForm: 欠
+    crosswalk: null
+  - structure: kv-6b4c
+    occurrence: kvg:06b4c-g3
+    labelClaim: visual-u53ef-permission
+    authoredForm: 可
+    crosswalk: null
+  fiction: true
+  textRevision: 2c0aea4710b4022b549457b90f0c036d11dcdb684497f3a54980e81d44b4b7ef

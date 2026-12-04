@@ -1,0 +1,58 @@
+---
+id: story-en-u59ea
+kind: mnemonic
+subject:
+  type: character
+  literal: 姪
+  codepoint: U+59EA
+revision: b03fb37de3a26fad5b3512dc066afc6a8c116b1080cb62d355780c3f8b4faa00
+localizedRevision: e377ca1690b6aaccaf0a240ea5af79b668170bd7ed89c2510c3d0237ea4eec7c
+status: approved
+claimText: The woman arriving at my door is my sister. She puts her newborn daughter in my arms, and I get to hold
+  my niece for the first time.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='姪']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-59ea
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:059ea-g1; strokes=kvg:059ea-s1,kvg:059ea-s2,kvg:059ea-s3
+- reference: kanjivg-59ea
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:059ea-g2; strokes=kvg:059ea-s4,kvg:059ea-s5,kvg:059ea-s6,kvg:059ea-s7,kvg:059ea-s8,kvg:059ea-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: b03fb37de3a26fad5b3512dc066afc6a8c116b1080cb62d355780c3f8b4faa00
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f5480cd5cf86ed9a174e7299551eb31a08cb406f348c37ab2cf605f0cd304e4a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f5480cd5cf86ed9a174e7299551eb31a08cb406f348c37ab2cf605f0cd304e4a
+  rationale: The arriving woman is the narrator’s sister and the newborn is her daughter, identifying the niece
+    through an explicit family relationship.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='姪']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-59ea
+    occurrence: kvg:059ea-g1
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  - structure: kv-59ea
+    occurrence: kvg:059ea-g2
+    labelClaim: visual-u81f3-arrive
+    authoredForm: 至
+    crosswalk: null
+  fiction: true
+  textRevision: e377ca1690b6aaccaf0a240ea5af79b668170bd7ed89c2510c3d0237ea4eec7c

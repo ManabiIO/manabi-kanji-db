@@ -1,0 +1,58 @@
+---
+id: story-en-u662d
+kind: mnemonic
+subject:
+  type: character
+  literal: 昭
+  codepoint: U+662D
+revision: a1cb52172cdc04ece392c544efda8be574c4b5bb5e12a15e2ce86a98681ef099
+localizedRevision: 391c39bce4ecb98d2349893bfee8ad392675d9125fa0cfd9594fb876065c03af
+status: approved
+claimText: The stage manager summons the sun for its curtain call. It comes out shining so brightly the footlights
+  disappear.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='昭']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-662d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0662d-g1; strokes=kvg:0662d-s1,kvg:0662d-s2,kvg:0662d-s3,kvg:0662d-s4
+- reference: kanjivg-662d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0662d-g2; strokes=kvg:0662d-s5,kvg:0662d-s6,kvg:0662d-s7,kvg:0662d-s8,kvg:0662d-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: a1cb52172cdc04ece392c544efda8be574c4b5bb5e12a15e2ce86a98681ef099
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3c4ba6a0b3dd1a85e0b8058e0f4c12e3e91397a3fdb93512ac6b4aaa5ce9f2b1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3c4ba6a0b3dd1a85e0b8058e0f4c12e3e91397a3fdb93512ac6b4aaa5ce9f2b1
+  rationale: Summoning the sun to the stage makes its shine unmistakable when the footlights disappear into the
+    glare.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='昭']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-662d
+    occurrence: kvg:0662d-g1
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-662d
+    occurrence: kvg:0662d-g2
+    labelClaim: visual-u53ec-summon
+    authoredForm: 召
+    crosswalk: null
+  fiction: true
+  textRevision: 391c39bce4ecb98d2349893bfee8ad392675d9125fa0cfd9594fb876065c03af

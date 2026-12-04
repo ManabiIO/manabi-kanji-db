@@ -1,0 +1,58 @@
+---
+id: story-en-u8fd4
+kind: mnemonic
+subject:
+  type: character
+  literal: 返
+  codepoint: U+8FD4
+revision: 465ac055f73cd59195d369aa203bf5cd44c2b5d97afb062d9a043ccede0d4c85
+localizedRevision: 80731938429c89b8b4389961c14519b260e7c70fcc117099d4a529bb6a341ea6
+status: approved
+claimText: A red mitten lies in the snow. I reverse course, walk back along my own bootprints, and return it to
+  the child with one bare hand.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='返']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8fd4
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08fd4-g1; strokes=kvg:08fd4-s1,kvg:08fd4-s2,kvg:08fd4-s3,kvg:08fd4-s4
+- reference: kanjivg-8fd4
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08fd4-g4; strokes=kvg:08fd4-s5,kvg:08fd4-s6,kvg:08fd4-s7
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 465ac055f73cd59195d369aa203bf5cd44c2b5d97afb062d9a043ccede0d4c85
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7aafab730e56fe56d3401b92930f2fec4cee088a4b5d2df5f73720c9a7f54737|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7aafab730e56fe56d3401b92930f2fec4cee088a4b5d2df5f73720c9a7f54737
+  rationale: Reversing course and walking back along the same bootprints make both cues active, and handing the
+    mitten to its owner gives return a clear object.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='返']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8fd4
+    occurrence: kvg:08fd4-g1
+    labelClaim: visual-u53cd-reverse
+    authoredForm: 反
+    crosswalk: null
+  - structure: kv-8fd4
+    occurrence: kvg:08fd4-g4
+    labelClaim: visual-u2ecc-walk
+    authoredForm: ⻌
+    crosswalk: null
+  fiction: true
+  textRevision: 80731938429c89b8b4389961c14519b260e7c70fcc117099d4a529bb6a341ea6

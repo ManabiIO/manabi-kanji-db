@@ -1,0 +1,57 @@
+---
+id: story-en-u5112
+kind: mnemonic
+subject:
+  type: character
+  literal: 儒
+  codepoint: U+5112
+revision: ba6be6bf20d36602eef2fafd2415e56e40374358ab1d1b5a116ec18877b559fb
+localizedRevision: 8ae3da9233921343a03a6fb126652d8172b568e5a50d1191b428a30fd9d9d404
+status: approved
+claimText: A Confucian teacher walks from the village in the rain. One person waits under the roof to ask him how
+  to honor his parents.
+targetLanguage: ja
+locale: en
+author:
+  name: Codex mnemonic draft author I
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='儒']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5112
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05112-g1; strokes=kvg:05112-s1,kvg:05112-s2
+- reference: kanjivg-5112
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05112-g3; strokes=kvg:05112-s10,kvg:05112-s3,kvg:05112-s4,kvg:05112-s5,kvg:05112-s6,kvg:05112-s7,kvg:05112-s8,kvg:05112-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: ba6be6bf20d36602eef2fafd2415e56e40374358ab1d1b5a116ec18877b559fb
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2c719465d4150807c278165987f9d3cb68b15317e28244d60aa1b48414299636|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2c719465d4150807c278165987f9d3cb68b15317e28244d60aa1b48414299636
+  rationale: The student’s question about honoring parents gives the Confucian teacher’s rainy visit specific content.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='儒']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5112
+    occurrence: kvg:05112-g1
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
+  - structure: kv-5112
+    occurrence: kvg:05112-g3
+    labelClaim: visual-u96e8-radical-cue
+    authoredForm: 雨
+    crosswalk: null
+  fiction: true
+  textRevision: 8ae3da9233921343a03a6fb126652d8172b568e5a50d1191b428a30fd9d9d404

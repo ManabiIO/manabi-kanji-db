@@ -1,0 +1,57 @@
+---
+id: story-en-u8fb1
+kind: mnemonic
+subject:
+  type: character
+  literal: 辱
+  codepoint: U+8FB1
+revision: d7e329a2a19717bd0d27f7b9dd5476f47a44a426d7563a25305ce0ac734d9a7e
+localizedRevision: e66e21d2457056419d3a825085ec8528bd5b3254520100723aa8e5ca18666107
+status: approved
+claimText: The climber claims to have cleared the gap. From the cliff, her friend points to the inch between her
+  boot and the ledge.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='辱']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8fb1
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08fb1-g3; strokes=kvg:08fb1-s10,kvg:08fb1-s8,kvg:08fb1-s9
+- reference: kanjivg-8fb1
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08fb1-g2; strokes=kvg:08fb1-s1,kvg:08fb1-s2
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: d7e329a2a19717bd0d27f7b9dd5476f47a44a426d7563a25305ce0ac734d9a7e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d518522fd4f2fcd39897204a95ff90e1c54c3ffb753c7af0d65b786444f3504e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d518522fd4f2fcd39897204a95ff90e1c54c3ffb753c7af0d65b786444f3504e
+  rationale: The friend points out the decisive inch beside the cliff and exposes an embarrassing overclaim.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='辱']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8fb1
+    occurrence: kvg:08fb1-g3
+    labelClaim: visual-u5bf8-inch
+    authoredForm: 寸
+    crosswalk: null
+  - structure: kv-8fb1
+    occurrence: kvg:08fb1-g2
+    labelClaim: visual-u5382-cliff
+    authoredForm: 厂
+    crosswalk: null
+  fiction: true
+  textRevision: e66e21d2457056419d3a825085ec8528bd5b3254520100723aa8e5ca18666107

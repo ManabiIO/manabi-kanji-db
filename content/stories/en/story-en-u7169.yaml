@@ -1,0 +1,57 @@
+---
+id: story-en-u7169
+kind: mnemonic
+subject:
+  type: character
+  literal: 煩
+  codepoint: U+7169
+revision: 9d747fb6d7db827d87bfa3776a6368fc7dce647d44771335b7a1fe72bfa39a7f
+localizedRevision: 28fd5857baeb5d06a52c433f8aac335ed9cf10a39537474565357fd1dcc50c52
+status: approved
+claimText: A child worries when the shell she brought home slips into the fire. She uses the tongs to retrieve it
+  before it cracks.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='煩']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-7169
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07169-g1; strokes=kvg:07169-s1,kvg:07169-s2,kvg:07169-s3,kvg:07169-s4
+- reference: kanjivg-7169
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07169-g3; strokes=kvg:07169-s10,kvg:07169-s11,kvg:07169-s12,kvg:07169-s13,kvg:07169-s7,kvg:07169-s8,kvg:07169-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 9d747fb6d7db827d87bfa3776a6368fc7dce647d44771335b7a1fe72bfa39a7f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:52102377c0df4f5ecfdb9312d21d214d7891072c42b8641a0b646f4ebfe32f1d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:52102377c0df4f5ecfdb9312d21d214d7891072c42b8641a0b646f4ebfe32f1d
+  rationale: The fire endangers the shell and the child's worry leads to retrieving it.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='煩']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-7169
+    occurrence: kvg:07169-g1
+    labelClaim: visual-u706b-fire
+    authoredForm: 火
+    crosswalk: null
+  - structure: kv-7169
+    occurrence: kvg:07169-g3
+    labelClaim: visual-u8c9d-shell
+    authoredForm: 貝
+    crosswalk: null
+  fiction: true
+  textRevision: 28fd5857baeb5d06a52c433f8aac335ed9cf10a39537474565357fd1dcc50c52

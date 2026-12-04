@@ -1,0 +1,57 @@
+---
+id: story-en-u5b85
+kind: mnemonic
+subject:
+  type: character
+  literal: 宅
+  codepoint: U+5B85
+revision: a8cc4b55dea36058830a6d63af048164a363dd529681418eda479c16bd13b783
+localizedRevision: f4f222c6cc8dec9b9c020244bd062907cb50054e5f9e2bf9962e8e8fb8be1836
+status: approved
+claimText: A single horizontal stroke caps the sketch of a roof. That is the way the child always begins a drawing
+  of home.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='宅']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5b85
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05b85-g1; strokes=kvg:05b85-s1,kvg:05b85-s2,kvg:05b85-s3
+- reference: kanjivg-5b85
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05b85-g6; strokes=kvg:05b85-s5
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: a8cc4b55dea36058830a6d63af048164a363dd529681418eda479c16bd13b783
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:118eb8098f3fdfbbdf3cc664f95488182a9c8d645062d41796caff30ffdd183a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:118eb8098f3fdfbbdf3cc664f95488182a9c8d645062d41796caff30ffdd183a
+  rationale: The repeated roof drawing supplies an identifiable first stroke in the child's picture of home.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='宅']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5b85
+    occurrence: kvg:05b85-g1
+    labelClaim: visual-u5b80-roof
+    authoredForm: 宀
+    crosswalk: null
+  - structure: kv-5b85
+    occurrence: kvg:05b85-g6
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  fiction: true
+  textRevision: f4f222c6cc8dec9b9c020244bd062907cb50054e5f9e2bf9962e8e8fb8be1836

@@ -1,0 +1,57 @@
+---
+id: story-en-u5553
+kind: mnemonic
+subject:
+  type: character
+  literal: 啓
+  codepoint: U+5553
+revision: 12fa7353d9d4ed9b93d8ed8c4f4407f62660cea26839a6ca01636f42af83777d
+localizedRevision: 65ba8120583bdeec0139e136ce36552f64c4a976dd0e6859c308e0e600e83d22
+status: approved
+claimText: The old door has a brass mouth for a keyhole. I must disclose my secret before it will let me through.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='啓']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5553
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05553-g2; strokes=kvg:05553-s1,kvg:05553-s2,kvg:05553-s3,kvg:05553-s4
+- reference: kanjivg-5553
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05553-g7; strokes=kvg:05553-s10,kvg:05553-s11,kvg:05553-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 12fa7353d9d4ed9b93d8ed8c4f4407f62660cea26839a6ca01636f42af83777d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5de2e80e89a1e257c3b1c8a2d6359ab8b37f887723bd564f767e60e24908c776|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5de2e80e89a1e257c3b1c8a2d6359ab8b37f887723bd564f767e60e24908c776
+  rationale: The mouth in the old door demands a secret aloud as the condition for passage, so disclosure has a
+    specific consequence.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='啓']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5553
+    occurrence: kvg:05553-g2
+    labelClaim: visual-u6238-door
+    authoredForm: 戸
+    crosswalk: null
+  - structure: kv-5553
+    occurrence: kvg:05553-g7
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 65ba8120583bdeec0139e136ce36552f64c4a976dd0e6859c308e0e600e83d22

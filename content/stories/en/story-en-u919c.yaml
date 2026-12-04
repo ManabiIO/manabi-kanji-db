@@ -1,0 +1,57 @@
+---
+id: story-en-u919c
+kind: mnemonic
+subject:
+  type: character
+  literal: 醜
+  codepoint: U+919C
+revision: d808f5bccf5b8689ba0d03722ae2f061339ee67cee94c873f18db6f8fe09fe41
+localizedRevision: 56d0061dabd5074cad2c55fb34ad7a6ea8f4d3c5eaf0e291d7c796bec8aab91a
+status: approved
+claimText: Someone paints a thick horizontal stripe across the rice-field mural. The ugly streak cuts straight through
+  the reflection the painter spent a week getting right.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='醜']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-919c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0919c-g3; strokes=kvg:0919c-s6
+- reference: kanjivg-919c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0919c-g8; strokes=kvg:0919c-s10,kvg:0919c-s11,kvg:0919c-s12,kvg:0919c-s13,kvg:0919c-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: d808f5bccf5b8689ba0d03722ae2f061339ee67cee94c873f18db6f8fe09fe41
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c9362b40a6572117a73d25abac9e0808e1e336e803f737ba9ec57ba7854e8f80|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c9362b40a6572117a73d25abac9e0808e1e336e803f737ba9ec57ba7854e8f80
+  rationale: The horizontal stroke ruins the rice-field reflection and supplies the ugliness.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='醜']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-919c
+    occurrence: kvg:0919c-g3
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-919c
+    occurrence: kvg:0919c-g8
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  fiction: true
+  textRevision: 56d0061dabd5074cad2c55fb34ad7a6ea8f4d3c5eaf0e291d7c796bec8aab91a

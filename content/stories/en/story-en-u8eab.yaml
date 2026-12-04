@@ -1,0 +1,48 @@
+---
+id: story-en-u8eab
+kind: mnemonic
+subject:
+  type: character
+  literal: 身
+  codepoint: U+8EAB
+revision: d068260498026741a078fff9829d0050d4f75e49866ee09e4f427dbbe2b79222
+localizedRevision: bafccc4fcf025507feb51bb1a3adc5b172979d9bebf4e8dac10c43477d633978
+status: approved
+claimText: Stripes on the traveler's coat end at the waist. A diagonal sash crosses them to show the ticket inspector
+  which person in the crowd is the guide.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic author (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='身']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-8eab
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08eab; strokes=kvg:08eab-s1,kvg:08eab-s2,kvg:08eab-s3,kvg:08eab-s4,kvg:08eab-s5,kvg:08eab-s6,kvg:08eab-s7
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: d068260498026741a078fff9829d0050d4f75e49866ee09e4f427dbbe2b79222
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c56266542193a01b24484e196067c64c2e8743b988a1b6ab737d92a996fd2d79
+  rationale: The diagonal sash crossing the striped coat tells the inspector which person in the crowd to look for.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='身']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-8eab
+    occurrence: kvg:08eab
+    labelClaim: visual-u8eab-priority-drawing
+    authoredForm: 身
+    crosswalk: null
+  fiction: true
+  textRevision: bafccc4fcf025507feb51bb1a3adc5b172979d9bebf4e8dac10c43477d633978

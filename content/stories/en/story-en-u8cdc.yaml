@@ -1,0 +1,57 @@
+---
+id: story-en-u8cdc
+kind: mnemonic
+subject:
+  type: character
+  literal: 賜
+  codepoint: U+8CDC
+revision: 78760ae58aa5971869b72fc1bc7164a5f9a3777a77f88c5725e6bddd1a3c5c72
+localizedRevision: 1d34538bbb183394acdbe6ce1fd1cf5e3b92ac2dba231f389b25bf7c33f29fc6
+status: approved
+claimText: A traveler leaves a shell as a gift on her friend's doorstep. When the sun touches it, the pink inside
+  shines like glass.
+targetLanguage: ja
+locale: en
+author:
+  name: Codex mnemonic draft author I
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='賜']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-8cdc
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08cdc-g1; strokes=kvg:08cdc-s1,kvg:08cdc-s2,kvg:08cdc-s3,kvg:08cdc-s4,kvg:08cdc-s5,kvg:08cdc-s6,kvg:08cdc-s7
+- reference: kanjivg-8cdc
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08cdc-g5; strokes=kvg:08cdc-s10,kvg:08cdc-s11,kvg:08cdc-s8,kvg:08cdc-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 78760ae58aa5971869b72fc1bc7164a5f9a3777a77f88c5725e6bddd1a3c5c72
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8174543d83e12ccebbf79cebf38960a75812112ea2cba6e7c3fa55c6ad7c8128|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8174543d83e12ccebbf79cebf38960a75812112ea2cba6e7c3fa55c6ad7c8128
+  rationale: The recipient receives a shell, and the sun reveals the gift’s unexpectedly bright interior.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='賜']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-8cdc
+    occurrence: kvg:08cdc-g1
+    labelClaim: visual-u8c9d-shell
+    authoredForm: 貝
+    crosswalk: null
+  - structure: kv-8cdc
+    occurrence: kvg:08cdc-g5
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  fiction: true
+  textRevision: 1d34538bbb183394acdbe6ce1fd1cf5e3b92ac2dba231f389b25bf7c33f29fc6

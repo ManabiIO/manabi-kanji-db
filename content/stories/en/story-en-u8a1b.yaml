@@ -1,0 +1,57 @@
+---
+id: story-en-u8a1b
+kind: mnemonic
+subject:
+  type: character
+  literal: 訛
+  codepoint: U+8A1B
+revision: 8c5d3339a6c9a0b16f091ce058d9bfc444f3fd86ff4afef3d3494e9b3ab020c3
+localizedRevision: f937c1963c563b806904fc2c3e9ecca10bb87c45e81056216c473526a7bcda10
+status: approved
+claimText: A radio actor says the same words again but changes each vowel. The director hears the new accent and
+  calls her back to the microphone.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='訛']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8a1b
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08a1b-g1; strokes=kvg:08a1b-s1,kvg:08a1b-s2,kvg:08a1b-s3,kvg:08a1b-s4,kvg:08a1b-s5,kvg:08a1b-s6,kvg:08a1b-s7
+- reference: kanjivg-8a1b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08a1b-g3; strokes=kvg:08a1b-s10,kvg:08a1b-s11,kvg:08a1b-s8,kvg:08a1b-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer B
+  reviewedAt: '2026-12-03'
+  claimRevision: 8c5d3339a6c9a0b16f091ce058d9bfc444f3fd86ff4afef3d3494e9b3ab020c3
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a41d79f9eb2fd6e78084cadf44a8969399bb24792fadcb3ba2e283e235294c2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a41d79f9eb2fd6e78084cadf44a8969399bb24792fadcb3ba2e283e235294c2
+  rationale: The same words acquire a different accent through changed vowels, which the listener immediately hears.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='訛']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8a1b
+    occurrence: kvg:08a1b-g1
+    labelClaim: visual-u8a00-word
+    authoredForm: 言
+    crosswalk: null
+  - structure: kv-8a1b
+    occurrence: kvg:08a1b-g3
+    labelClaim: visual-u5316-change
+    authoredForm: 化
+    crosswalk: null
+  fiction: true
+  textRevision: f937c1963c563b806904fc2c3e9ecca10bb87c45e81056216c473526a7bcda10

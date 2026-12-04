@@ -1,0 +1,56 @@
+---
+id: story-en-u920d
+kind: mnemonic
+subject:
+  type: character
+  literal: 鈍
+  codepoint: U+920D
+revision: 0d171a226b35b18542dc26b6f2bc0e074a3300fbc0e1ffc70ec90be182521c2b
+localizedRevision: 0f38697c67e5cc7c249fd26ad4fcd7d8b46d919a095ffb504f038cf797e81c9c
+status: approved
+claimText: A strip of metal lies in an open-topped box. You can pick it up from the edge because every side is blunt.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='鈍']/reading_meaning/rmgroup[1]/meaning[4]
+- reference: kanjivg-920d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0920d-g1; strokes=kvg:0920d-s1,kvg:0920d-s2,kvg:0920d-s3,kvg:0920d-s4,kvg:0920d-s5,kvg:0920d-s6,kvg:0920d-s7,kvg:0920d-s8
+- reference: kanjivg-920d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0920d-g5; strokes=kvg:0920d-s10,kvg:0920d-s11
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 0d171a226b35b18542dc26b6f2bc0e074a3300fbc0e1ffc70ec90be182521c2b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:649ff34a2caa2091c4d465807189fb1dbef3bb923ac0c858ab6ea2ea062798dc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:649ff34a2caa2091c4d465807189fb1dbef3bb923ac0c858ab6ea2ea062798dc
+  rationale: Handling every edge of the metal strip safely demonstrates what blunt feels like.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='鈍']/reading_meaning/rmgroup[1]/meaning[4]
+  occurrences:
+  - structure: kv-920d
+    occurrence: kvg:0920d-g1
+    labelClaim: visual-u91d1-metal
+    authoredForm: 金
+    crosswalk: null
+  - structure: kv-920d
+    occurrence: kvg:0920d-g5
+    labelClaim: visual-u51f5-stroke-cue
+    authoredForm: 凵
+    crosswalk: null
+  fiction: true
+  textRevision: 0f38697c67e5cc7c249fd26ad4fcd7d8b46d919a095ffb504f038cf797e81c9c

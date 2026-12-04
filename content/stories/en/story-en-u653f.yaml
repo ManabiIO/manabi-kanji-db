@@ -1,0 +1,57 @@
+---
+id: story-en-u653f
+kind: mnemonic
+subject:
+  type: character
+  literal: 政
+  codepoint: U+653F
+revision: f4eec5071cae2b68425b65eb4a1af35b3cf21836715c0372aaf2feac46860d0b
+localizedRevision: 3e70ee5a3fa42fba7e5c74d55a6a5a7d7d2b4732d8492b9fc084d5540f8d12a4
+status: approved
+claimText: On the chalk map, two crossed strokes show the bridge where all carts must stop. The town government
+  has closed it until the new boards arrive.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='政']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-653f
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0653f-g2; strokes=kvg:0653f-s2,kvg:0653f-s3,kvg:0653f-s4,kvg:0653f-s5
+- reference: kanjivg-653f
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0653f-g6; strokes=kvg:0653f-s8,kvg:0653f-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: f4eec5071cae2b68425b65eb4a1af35b3cf21836715c0372aaf2feac46860d0b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:994540906c1f20b7db78cc91839e94ad4900f59881635f9870f9b4a7b87bc63c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:994540906c1f20b7db78cc91839e94ad4900f59881635f9870f9b4a7b87bc63c
+  rationale: The council's closure has a direct effect on carts and a location identified by crossed marks.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='政']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-653f
+    occurrence: kvg:0653f-g2
+    labelClaim: visual-u6b62-radical-cue
+    authoredForm: 止
+    crosswalk: null
+  - structure: kv-653f
+    occurrence: kvg:0653f-g6
+    labelClaim: visual-u4e42-stroke-cue
+    authoredForm: 乂
+    crosswalk: null
+  fiction: true
+  textRevision: 3e70ee5a3fa42fba7e5c74d55a6a5a7d7d2b4732d8492b9fc084d5540f8d12a4

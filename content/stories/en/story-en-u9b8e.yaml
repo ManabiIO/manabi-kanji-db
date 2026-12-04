@@ -1,0 +1,64 @@
+---
+id: story-en-u9b8e
+kind: mnemonic
+subject:
+  type: character
+  literal: 鮎
+  codepoint: U+9B8E
+revision: 60e5925463f4a9608da0ee1bc480ecb07f33163e1bef7fc67bde4c64c90e0411
+localizedRevision: acaac25b0785023c31f3878f5155564389832447d9329c45117f9972b90d0812
+status: approved
+claimText: The fair’s fortune-teller turns over a painted fish card labeled ayu and points down the row of stalls.
+  At the next counter the fishmonger holds up the same little silver river fish.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjipedia-priority-0005097800-u9b8e
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: Kanjipedia 鮎 > 漢字一字 > 意味 > sense 1. Unnumbered meaning, Japanese freshwater fish ayu; contrast note
+    for Chinese usage
+- reference: kanjipedia-word-0005098300
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: 鮎 — word entry, headword reading and definition
+- reference: kanjivg-9b8e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09b8e-g1; strokes=kvg:09b8e-s1,kvg:09b8e-s10,kvg:09b8e-s11,kvg:09b8e-s2,kvg:09b8e-s3,kvg:09b8e-s4,kvg:09b8e-s5,kvg:09b8e-s6,kvg:09b8e-s7,kvg:09b8e-s8,kvg:09b8e-s9
+- reference: kanjivg-9b8e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09b8e-g6; strokes=kvg:09b8e-s12,kvg:09b8e-s13,kvg:09b8e-s14,kvg:09b8e-s15,kvg:09b8e-s16
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: 60e5925463f4a9608da0ee1bc480ecb07f33163e1bef7fc67bde4c64c90e0411
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:5c77afc7c554647cf0fb53d722e66d75fa144bb5520c5c35b029d5b31d4bb6d1|kanjipedia-citation-only:retrieved-2026-12-04:dbb7ba163c16e4060a70585e0c336b7c0223db991529e2782cd8e8fc7923509b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:69cd7fef52ba708681d0e46b31a96821503016524168a88ce48611cbee5695e2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:69cd7fef52ba708681d0e46b31a96821503016524168a88ce48611cbee5695e2
+  rationale: The fish card links the fortune-teller to the Japanese fish called ayu, with a dedicated Japanese fish
+    entry to support the choice.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjipedia-priority-0005097800-u9b8e
+  targetSelector: Kanjipedia 鮎 > 漢字一字 > 意味 > sense 1. Unnumbered meaning, Japanese freshwater fish ayu; contrast
+    note for Chinese usage
+  occurrences:
+  - structure: kv-9b8e
+    occurrence: kvg:09b8e-g1
+    labelClaim: visual-u9b5a-fish
+    authoredForm: 魚
+    crosswalk: null
+  - structure: kv-9b8e
+    occurrence: kvg:09b8e-g6
+    labelClaim: visual-u5360-divination
+    authoredForm: 占
+    crosswalk: null
+  fiction: true
+  textRevision: acaac25b0785023c31f3878f5155564389832447d9329c45117f9972b90d0812

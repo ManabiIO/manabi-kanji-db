@@ -1,0 +1,56 @@
+---
+id: story-en-u5f71
+kind: mnemonic
+subject:
+  type: character
+  literal: 影
+  codepoint: U+5F71
+revision: 8159bd2a7909f88240d2a8dd48c9f55f6d41494a68f2d4da9a110c8ca133df8b
+localizedRevision: ba1d0925a63a12e999b57101b963a0a8fda15edd09dd5578208454ef4fb9b4c3
+status: approved
+claimText: Late sun casts three slanting strokes across the pavement. Each is the shadow of one rail in the fence.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='影']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5f71
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05f71-g2; strokes=kvg:05f71-s1,kvg:05f71-s2,kvg:05f71-s3,kvg:05f71-s4
+- reference: kanjivg-5f71
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05f71-g8; strokes=kvg:05f71-s13,kvg:05f71-s14,kvg:05f71-s15
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 8159bd2a7909f88240d2a8dd48c9f55f6d41494a68f2d4da9a110c8ca133df8b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cdb60c39481984755f9aa47f1f01e5bf1b295f53b3028fbf551aa7113bd9e0df|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cdb60c39481984755f9aa47f1f01e5bf1b295f53b3028fbf551aa7113bd9e0df
+  rationale: Each line on the pavement is cast by one rail in the late sunlight.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='影']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5f71
+    occurrence: kvg:05f71-g2
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-5f71
+    occurrence: kvg:05f71-g8
+    labelClaim: visual-u5f61-stroke-cue
+    authoredForm: 彡
+    crosswalk: null
+  fiction: true
+  textRevision: ba1d0925a63a12e999b57101b963a0a8fda15edd09dd5578208454ef4fb9b4c3

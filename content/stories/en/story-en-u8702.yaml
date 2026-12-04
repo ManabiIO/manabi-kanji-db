@@ -1,0 +1,57 @@
+---
+id: story-en-u8702
+kind: mnemonic
+subject:
+  type: character
+  literal: 蜂
+  codepoint: U+8702
+revision: 1392293c0cbe393ce4fb6033348a707cd73b3e3db80aa11c07308eb0b0224d68
+localizedRevision: cc6f276911b621c1b83dc70241e1343aaca200354a5de5da29c020f55ebda411
+status: approved
+claimText: An insect with three horizontal bars painted on its yellow coat wriggles into a blossom. A bee comes
+  out dusted with pollen.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蜂']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8702
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08702-g1; strokes=kvg:08702-s1,kvg:08702-s2,kvg:08702-s3,kvg:08702-s4,kvg:08702-s5,kvg:08702-s6
+- reference: kanjivg-8702
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08702-g8; strokes=kvg:08702-s10,kvg:08702-s11,kvg:08702-s12
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 1392293c0cbe393ce4fb6033348a707cd73b3e3db80aa11c07308eb0b0224d68
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b0938c9068d416fd8a00cf7e80791f24ba52527eacc88ca016bab2406414a9c2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b0938c9068d416fd8a00cf7e80791f24ba52527eacc88ca016bab2406414a9c2
+  rationale: The insect’s three colored bars and pollen show a recognizable bee at work.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蜂']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8702
+    occurrence: kvg:08702-g1
+    labelClaim: visual-u866b-radical-cue
+    authoredForm: 虫
+    crosswalk: null
+  - structure: kv-8702
+    occurrence: kvg:08702-g8
+    labelClaim: visual-u4e09-stroke-cue
+    authoredForm: 三
+    crosswalk: null
+  fiction: true
+  textRevision: cc6f276911b621c1b83dc70241e1343aaca200354a5de5da29c020f55ebda411

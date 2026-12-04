@@ -1,0 +1,57 @@
+---
+id: story-en-u5351
+kind: mnemonic
+subject:
+  type: character
+  literal: 卑
+  codepoint: U+5351
+revision: ef4a039c50e4b42043545c385d1fb56e7f98de570dc635620b357629f77e8681
+localizedRevision: 25c5b2b840877fc68d37f9590e6108ca51ec05b8bf566084c54ea1daa100d987
+status: approved
+claimText: Ten workers stop for lunch in the rice field. Nine sit on stools, while the lowliest field hand is left
+  to sit in the mud.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='卑']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5351
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05351-g3; strokes=kvg:05351-s2,kvg:05351-s3,kvg:05351-s4,kvg:05351-s5,kvg:05351-s6
+- reference: kanjivg-5351
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05351-g6; strokes=kvg:05351-s8,kvg:05351-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer B
+  reviewedAt: '2026-12-03'
+  claimRevision: ef4a039c50e4b42043545c385d1fb56e7f98de570dc635620b357629f77e8681
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1da697f10fa2984f963b40eadb073785f437bb9e0a54f56ed89a6e8baa3b2310|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1da697f10fa2984f963b40eadb073785f437bb9e0a54f56ed89a6e8baa3b2310
+  rationale: All ten workers share the rice field, and the one left in the mud is visibly lowest in status.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='卑']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5351
+    occurrence: kvg:05351-g3
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  - structure: kv-5351
+    occurrence: kvg:05351-g6
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  fiction: true
+  textRevision: 25c5b2b840877fc68d37f9590e6108ca51ec05b8bf566084c54ea1daa100d987

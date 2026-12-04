@@ -1,0 +1,48 @@
+---
+id: story-en-u4f0a
+kind: mnemonic
+subject:
+  type: character
+  literal: 伊
+  codepoint: U+4F0A
+revision: 1241d819065526217b628e4ed0dcc23466624b6bb1ee183abf09fa223e18154d
+localizedRevision: 2089e96f3f82dbe7668da6e0f8b0ec03432dd8e3e7e18c98cd6b000352d73fd8
+status: approved
+claimText: On a travel poster a person with a suitcase steps from 日 toward 伊. Her printed ticket runs from Tokyo
+  to Rome, so the second abbreviation can only be Italy.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='伊']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-4f0a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:04f0a-g1; strokes=kvg:04f0a-s1,kvg:04f0a-s2
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: 1241d819065526217b628e4ed0dcc23466624b6bb1ee183abf09fa223e18154d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6dcad4936cdd7be8e11f7d76fbea662d50510e2061b0f6614adaa8113ca6d649
+  rationale: The suitcase-carrying person's destination and the Tokyo-to-Rome ticket establish what 伊 stands for.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='伊']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-4f0a
+    occurrence: kvg:04f0a-g1
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
+  fiction: true
+  textRevision: 2089e96f3f82dbe7668da6e0f8b0ec03432dd8e3e7e18c98cd6b000352d73fd8

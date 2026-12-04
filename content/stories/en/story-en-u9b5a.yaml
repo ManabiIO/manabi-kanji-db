@@ -1,0 +1,56 @@
+---
+id: story-en-u9b5a
+kind: mnemonic
+subject:
+  type: character
+  literal: 魚
+  codepoint: U+9B5A
+revision: de8b86895bf3a78da0436ef4ada01fc2cad3cfb93452100560c297f1056579d7
+localizedRevision: 64222ade4fb08a93416bd43e209ef43ed08af62225be52394d6707c5c74d3905
+status: approved
+claimText: A farmer nets a silver fish from a flooded rice field, then grills it over a fire until its scales crackle.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='魚']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-9b5a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09b5a-g3; strokes=kvg:09b5a-s3,kvg:09b5a-s4,kvg:09b5a-s5,kvg:09b5a-s6,kvg:09b5a-s7
+- reference: kanjivg-9b5a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09b5a-g4; strokes=kvg:09b5a-s10,kvg:09b5a-s11,kvg:09b5a-s8,kvg:09b5a-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer B
+  reviewedAt: '2026-12-03'
+  claimRevision: de8b86895bf3a78da0436ef4ada01fc2cad3cfb93452100560c297f1056579d7
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0a7a54a98df30902bbda2e46da145c9a55aa23faf9b3227781f10fec57bbf77a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0a7a54a98df30902bbda2e46da145c9a55aa23faf9b3227781f10fec57bbf77a
+  rationale: The rice field supplies the fish and the fire cooks it, keeping the target concrete.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='魚']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-9b5a
+    occurrence: kvg:09b5a-g3
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  - structure: kv-9b5a
+    occurrence: kvg:09b5a-g4
+    labelClaim: visual-u706c-fire
+    authoredForm: 灬
+    crosswalk: null
+  fiction: true
+  textRevision: 64222ade4fb08a93416bd43e209ef43ed08af62225be52394d6707c5c74d3905

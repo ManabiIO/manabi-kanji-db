@@ -1,0 +1,48 @@
+---
+id: story-en-u98fd
+kind: mnemonic
+subject:
+  type: character
+  literal: 飽
+  codepoint: U+98FD
+revision: ab041c91b5174613be5ca07e9ce2526c69b9d2dd553cd217aa66dd33a4d026ad
+localizedRevision: 534198422e1abe05835e9e43129543df244f4b5452eb7c976665015c3c33eada
+status: approved
+claimText: The lunch parcel holds another dumpling. After the first four you are already sated, so you tie the string
+  back around it.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='飽']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-98fd
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:098fd-g2; strokes=kvg:098fd-s10,kvg:098fd-s11,kvg:098fd-s12,kvg:098fd-s13,kvg:098fd-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: ab041c91b5174613be5ca07e9ce2526c69b9d2dd553cd217aa66dd33a4d026ad
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d93d36316fbcfcf90fe9e43a5d828123f58503e98248a149dc3cce73b2479fb8
+  rationale: The remaining dumpling can stay wrapped because the eater is already full.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='飽']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-98fd
+    occurrence: kvg:098fd-g2
+    labelClaim: visual-u5305-parcel
+    authoredForm: 包
+    crosswalk: null
+  fiction: true
+  textRevision: 534198422e1abe05835e9e43129543df244f4b5452eb7c976665015c3c33eada

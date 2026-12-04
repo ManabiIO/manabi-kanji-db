@@ -1,0 +1,57 @@
+---
+id: story-en-u64ec
+kind: mnemonic
+subject:
+  type: character
+  literal: 擬
+  codepoint: U+64EC
+revision: b48ee4510f1103ac33d4b860eee292fc5f35dd6c2c87d867275b9591baa87cc4
+localizedRevision: 5ba69c41af9eddf90a44279a9527258ae7f18f358b4268a0510654c5d8d4950b
+status: approved
+claimText: A child imitates the archer by making an arrow shape with one hand. The real archer raises her bow, watching
+  the little shadow copy her.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='擬']/reading_meaning/rmgroup[1]/meaning[4]
+- reference: kanjivg-64ec
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:064ec-g1; strokes=kvg:064ec-s1,kvg:064ec-s2,kvg:064ec-s3
+- reference: kanjivg-64ec
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:064ec-g5; strokes=kvg:064ec-s10,kvg:064ec-s6,kvg:064ec-s7,kvg:064ec-s8,kvg:064ec-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: b48ee4510f1103ac33d4b860eee292fc5f35dd6c2c87d867275b9591baa87cc4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8033e38c615a4033b35c3c33df19e1b65010b5767f9604ef820f60bb14fc1d42|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8033e38c615a4033b35c3c33df19e1b65010b5767f9604ef820f60bb14fc1d42
+  rationale: The child's hand copies the direction of the real arrow and the archer's raised movement.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='擬']/reading_meaning/rmgroup[1]/meaning[4]
+  occurrences:
+  - structure: kv-64ec
+    occurrence: kvg:064ec-g1
+    labelClaim: visual-u624c-hand
+    authoredForm: 扌
+    crosswalk: null
+  - structure: kv-64ec
+    occurrence: kvg:064ec-g5
+    labelClaim: visual-u77e2-radical-cue
+    authoredForm: 矢
+    crosswalk: null
+  fiction: true
+  textRevision: 5ba69c41af9eddf90a44279a9527258ae7f18f358b4268a0510654c5d8d4950b

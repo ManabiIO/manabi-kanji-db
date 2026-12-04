@@ -1,0 +1,57 @@
+---
+id: story-en-u8328
+kind: mnemonic
+subject:
+  type: character
+  literal: 茨
+  codepoint: U+8328
+revision: 4d94d7afe1a8f872a76a6655d75534ba5f8d4e310ffa90f0a3cdaec234d981ed
+localizedRevision: 73c1caa6ec58ef3845a7243630a1a4544ece46431fcc57a693206beafe4fef3b
+status: approved
+claimText: The first tuft of grass hides his shoe. The next hides a thorn sharp enough to jab straight through his
+  sock.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='茨']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-8328
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08328-g1; strokes=kvg:08328-s1,kvg:08328-s2,kvg:08328-s3
+- reference: kanjivg-8328
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08328-g2; strokes=kvg:08328-s4,kvg:08328-s5,kvg:08328-s6,kvg:08328-s7,kvg:08328-s8,kvg:08328-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer B
+  reviewedAt: '2026-12-03'
+  claimRevision: 4d94d7afe1a8f872a76a6655d75534ba5f8d4e310ffa90f0a3cdaec234d981ed
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b234ecaaaacb565d2d219d3ad30cb14188d61d1d4fbade0888bc46ead4846223|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b234ecaaaacb565d2d219d3ad30cb14188d61d1d4fbade0888bc46ead4846223
+  rationale: The next tuft of grass hides the thorn, and the jab through the sock fixes the target.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='茨']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-8328
+    occurrence: kvg:08328-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-8328
+    occurrence: kvg:08328-g2
+    labelClaim: visual-u6b21-next
+    authoredForm: 次
+    crosswalk: null
+  fiction: true
+  textRevision: 73c1caa6ec58ef3845a7243630a1a4544ece46431fcc57a693206beafe4fef3b

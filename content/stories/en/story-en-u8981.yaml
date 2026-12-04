@@ -1,0 +1,48 @@
+---
+id: story-en-u8981
+kind: mnemonic
+subject:
+  type: character
+  literal: 要
+  codepoint: U+8981
+revision: 1be91d14915186fb29d54063b25f349fdd2d007a392b3ea9e5a53f6c2e0ace21
+localizedRevision: 7c4982ac7b8e830854e5a35c14b9e2e6808bfd4dce9726ccc48373019bf74ef3
+status: approved
+claimText: A woman sorts the things she needs for the trip. The key and water go in her pocket; the extra coat stays
+  on the hook.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='要']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8981
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08981-g2; strokes=kvg:08981-s7,kvg:08981-s8,kvg:08981-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 1be91d14915186fb29d54063b25f349fdd2d007a392b3ea9e5a53f6c2e0ace21
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:895e53d81b79e6d4c5c2577b9c9bff88793c54ec2326930df69d0f14c1dbdf82
+  rationale: The woman retains the needed key and water while leaving the spare clothing behind.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='要']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8981
+    occurrence: kvg:08981-g2
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  fiction: true
+  textRevision: 7c4982ac7b8e830854e5a35c14b9e2e6808bfd4dce9726ccc48373019bf74ef3

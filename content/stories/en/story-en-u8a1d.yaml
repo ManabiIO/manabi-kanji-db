@@ -1,0 +1,57 @@
+---
+id: story-en-u8a1d
+kind: mnemonic
+subject:
+  type: character
+  literal: 訝
+  codepoint: U+8A1D
+revision: 5c39a3a34fa67d28cb91d8cbba601491b035d67aec8e1bdad539b1f3b51efdf5
+localizedRevision: 754c4f45c51f1bdb5fdaf998d4566aba5ee984083425ff9801ec4c4f85559f5c
+status: approved
+claimText: One word in the document ends in a tall hook. The clerk never writes like that, and the odd signature
+  puts the whole thing in doubt.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='訝']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8a1d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08a1d-g1; strokes=kvg:08a1d-s1,kvg:08a1d-s2,kvg:08a1d-s3,kvg:08a1d-s4,kvg:08a1d-s5,kvg:08a1d-s6,kvg:08a1d-s7
+- reference: kanjivg-8a1d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08a1d-g4; strokes=kvg:08a1d-s10
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 5c39a3a34fa67d28cb91d8cbba601491b035d67aec8e1bdad539b1f3b51efdf5
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:40d13ac1829eabfa444b5e4c8dc844e82e9f8c73d8470d43536ca617067d0c8b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:40d13ac1829eabfa444b5e4c8dc844e82e9f8c73d8470d43536ca617067d0c8b
+  rationale: The hooked stroke on the word gives a visible reason to doubt the document.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='訝']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8a1d
+    occurrence: kvg:08a1d-g1
+    labelClaim: visual-u8a00-word
+    authoredForm: 言
+    crosswalk: null
+  - structure: kv-8a1d
+    occurrence: kvg:08a1d-g4
+    labelClaim: visual-u4e85-ka-radical
+    authoredForm: 亅
+    crosswalk: null
+  fiction: true
+  textRevision: 754c4f45c51f1bdb5fdaf998d4566aba5ee984083425ff9801ec4c4f85559f5c

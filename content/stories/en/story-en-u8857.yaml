@@ -1,0 +1,48 @@
+---
+id: story-en-u8857
+kind: mnemonic
+subject:
+  type: character
+  literal: 街
+  codepoint: U+8857
+revision: c4f868634618444752e6d82215995d82f57f973da915bb15a2b65610cdb53dee
+localizedRevision: 5bdee693c28e8f2da3c5452d9323dfbd43fa0a9ced0f35b0ca9c8b3a36963e0b
+status: approved
+claimText: At the center of the street, a signpost looks like two crosses on bases stacked one above the other.
+  The street name runs across the upper crossbar.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='街']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-8857
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08857-g4; strokes=kvg:08857-s4,kvg:08857-s5,kvg:08857-s6,kvg:08857-s7,kvg:08857-s8,kvg:08857-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: c4f868634618444752e6d82215995d82f57f973da915bb15a2b65610cdb53dee
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c270678d01665dd352826325c8065ccca8c517cc965ae2d2db7ac88b6b4c133e
+  rationale: A specifically shaped street sign provides the name and a location on the street.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='街']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-8857
+    occurrence: kvg:08857-g4
+    labelClaim: visual-u572d-stroke-cue
+    authoredForm: 圭
+    crosswalk: null
+  fiction: true
+  textRevision: 5bdee693c28e8f2da3c5452d9323dfbd43fa0a9ced0f35b0ca9c8b3a36963e0b

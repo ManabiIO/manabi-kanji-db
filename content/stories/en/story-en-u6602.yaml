@@ -1,0 +1,57 @@
+---
+id: story-en-u6602
+kind: mnemonic
+subject:
+  type: character
+  literal: 昂
+  codepoint: U+6602
+revision: a4195eba9e7231458006a5e084a195c6e6f53437817fb58f776bca1bed5bc136
+localizedRevision: 23ab53a091f571d25f1e483673178bca4016bebf132eaf9654edb2491ed156d3
+status: approved
+claimText: As the sun rises, the guard breaks the wax seal on the winch. The lighthouse flag rises slowly above
+  the harbor.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='昂']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6602
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06602-g1; strokes=kvg:06602-s1,kvg:06602-s2,kvg:06602-s3,kvg:06602-s4
+- reference: kanjivg-6602
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06602-g4; strokes=kvg:06602-s7,kvg:06602-s8
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: a4195eba9e7231458006a5e084a195c6e6f53437817fb58f776bca1bed5bc136
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2a8fa098f6784958f413812a7f3b843e17ac09869403449dedf4cd7681191638|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2a8fa098f6784958f413812a7f3b843e17ac09869403449dedf4cd7681191638
+  rationale: Sunrise triggers breaking the seal, and the second visible rise of the flag reinforces the target.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='昂']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6602
+    occurrence: kvg:06602-g1
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-6602
+    occurrence: kvg:06602-g4
+    labelClaim: visual-u5369-ka-radical
+    authoredForm: 卩
+    crosswalk: null
+  fiction: true
+  textRevision: 23ab53a091f571d25f1e483673178bca4016bebf132eaf9654edb2491ed156d3

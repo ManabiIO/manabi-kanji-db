@@ -1,0 +1,57 @@
+---
+id: story-en-u72ac
+kind: mnemonic
+subject:
+  type: character
+  literal: 犬
+  codepoint: U+72AC
+revision: a974ca3f9cf9487335e2b3b69805c5a85f51c9f0024afed0df225c28325d3d5d
+localizedRevision: 9dafcd278676954e3929ec7a1e875e359d0ac47dd934185b15cebd90c954afa6
+status: approved
+claimText: The dog is big enough to see over the window ledge. A dot of mud on its nose leaves one perfect spot
+  on the glass.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='犬']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-72ac
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:072ac-g1; strokes=kvg:072ac-s1,kvg:072ac-s2,kvg:072ac-s3
+- reference: kanjivg-72ac
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:072ac-g2; strokes=kvg:072ac-s4
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: a974ca3f9cf9487335e2b3b69805c5a85f51c9f0024afed0df225c28325d3d5d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6a4dd08801e607b00e49905db253159c25c064445668d4463f49fe937dd616a7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6a4dd08801e607b00e49905db253159c25c064445668d4463f49fe937dd616a7
+  rationale: The large dog's visible size and one muddy dot make a recognizably canine scene with two separate cues.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='犬']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-72ac
+    occurrence: kvg:072ac-g1
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
+  - structure: kv-72ac
+    occurrence: kvg:072ac-g2
+    labelClaim: visual-u4e36-stroke-cue
+    authoredForm: 丶
+    crosswalk: null
+  fiction: true
+  textRevision: 9dafcd278676954e3929ec7a1e875e359d0ac47dd934185b15cebd90c954afa6

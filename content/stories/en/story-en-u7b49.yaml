@@ -1,0 +1,47 @@
+---
+id: story-en-u7b49
+kind: mnemonic
+subject:
+  type: character
+  literal: 等
+  codepoint: U+7B49
+revision: a0186eeb28dfb65fbf426179ebf7e4c0e8b3e37fe4f94e17570d08817f4b38a0
+localizedRevision: c6b693869b74d4bdc03c1a0a7a06824a79cb81b7562266ba437f3f3df51af178
+status: approved
+claimText: The temple has two stone steps. The mason adds an inch to the lower step until the two are equal.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='等']/reading_meaning/rmgroup[1]/meaning[5]
+- reference: kanjivg-7b49
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07b49-g6; strokes=kvg:07b49-s10,kvg:07b49-s11,kvg:07b49-s12
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: a0186eeb28dfb65fbf426179ebf7e4c0e8b3e37fe4f94e17570d08817f4b38a0
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:449d95335e8452a907d975dd4be8a12a05365d9eb7e6a4024ca5bafb2b496ffc
+  rationale: Adding the measured inch to the lower step makes two surfaces visibly equal.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='等']/reading_meaning/rmgroup[1]/meaning[5]
+  occurrences:
+  - structure: kv-7b49
+    occurrence: kvg:07b49-g6
+    labelClaim: visual-u5bf8-inch
+    authoredForm: 寸
+    crosswalk: null
+  fiction: true
+  textRevision: c6b693869b74d4bdc03c1a0a7a06824a79cb81b7562266ba437f3f3df51af178

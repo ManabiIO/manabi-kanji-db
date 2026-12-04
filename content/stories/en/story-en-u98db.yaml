@@ -1,0 +1,48 @@
+---
+id: story-en-u98db
+kind: mnemonic
+subject:
+  type: character
+  literal: 飛
+  codepoint: U+98DB
+revision: 79761be8f8d638bd6f6caea7ceaae0a87cc6c094e19cec3897a8aaf3a5de95b1
+localizedRevision: e66616de41998c231fb7904851f67838a9898caec30424881bfc0feb176d83b5
+status: approved
+claimText: The paper kite lies on the path until a gust sweeps it left. Its tail lifts clear of the puddle, and
+  the child feels the tug of something starting to fly.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic author (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='飛']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-98db
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:098db-g4; strokes=kvg:098db-s6
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 79761be8f8d638bd6f6caea7ceaae0a87cc6c094e19cec3897a8aaf3a5de95b1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:216faa2d49ac638692346253077ba7832cc3c95eef337fa6eaa4fda07237db9f
+  rationale: The leftward gust lifts the kite from the ground and brings on a visible and felt transition to flight.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='飛']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-98db
+    occurrence: kvg:098db-g4
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  fiction: true
+  textRevision: e66616de41998c231fb7904851f67838a9898caec30424881bfc0feb176d83b5

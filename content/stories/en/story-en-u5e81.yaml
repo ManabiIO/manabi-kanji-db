@@ -1,0 +1,58 @@
+---
+id: story-en-u5e81
+kind: mnemonic
+subject:
+  type: character
+  literal: 庁
+  codepoint: U+5E81
+revision: 29b2fa3c6744f04c76e56ba715854a2afa8cc9267a2887f4e9df5dd08980008e
+localizedRevision: 064db813772578fd41da5dce8b22fbb6f9a5a13596a7764f61b9eae2605a675f
+status: approved
+claimText: Our city block floods, so the clerks move under the bus shelter. A rubber stamp on the bench tells me
+  I’ve found the government office.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='庁']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5e81
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05e81-g1; strokes=kvg:05e81-s1,kvg:05e81-s2,kvg:05e81-s3
+- reference: kanjivg-5e81
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05e81-g3; strokes=kvg:05e81-s4,kvg:05e81-s5
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 29b2fa3c6744f04c76e56ba715854a2afa8cc9267a2887f4e9df5dd08980008e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a7e0497b749139c0ee375d65c7256f0e7983651e905f6e4a48cc24179caac3cf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a7e0497b749139c0ee375d65c7256f0e7983651e905f6e4a48cc24179caac3cf
+  rationale: Moving the city block’s clerks under the shelter gives government office a public-service role despite
+    the improvised setting.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='庁']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5e81
+    occurrence: kvg:05e81-g1
+    labelClaim: visual-u5e7f-shelter
+    authoredForm: 广
+    crosswalk: null
+  - structure: kv-5e81
+    occurrence: kvg:05e81-g3
+    labelClaim: visual-u4e01-city-block
+    authoredForm: 丁
+    crosswalk: null
+  fiction: true
+  textRevision: 064db813772578fd41da5dce8b22fbb6f9a5a13596a7764f61b9eae2605a675f

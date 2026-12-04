@@ -1,0 +1,57 @@
+---
+id: story-en-u5922
+kind: mnemonic
+subject:
+  type: character
+  literal: 夢
+  codepoint: U+5922
+revision: e99abad131b5f5657e147782688cabe10fdabbe5ede94c5e7205bff7bf0c5a23
+localizedRevision: 6b6467f57c897e348bdb810534503ded58d508c305fc12d02aaf775f422defab
+status: approved
+claimText: She falls asleep in the grass one evening and dreams that every blade is a green door opening onto a
+  different kitchen.
+targetLanguage: ja
+locale: en
+author:
+  name: Codex mnemonic draft author B
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='夢']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5922
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05922-g2; strokes=kvg:05922-s1,kvg:05922-s2,kvg:05922-s3
+- reference: kanjivg-5922
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05922-g5; strokes=kvg:05922-s11,kvg:05922-s12,kvg:05922-s13
+review:
+  state: approved
+  reviewer: OpenAI Codex (/root)
+  reviewedAt: '2026-12-03T21:39:27.736Z'
+  claimRevision: e99abad131b5f5657e147782688cabe10fdabbe5ede94c5e7205bff7bf0c5a23
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6fa9fa3d1084277bbe3c78c800d2c6711cab2503a7464b22341b02255c773658|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6fa9fa3d1084277bbe3c78c800d2c6711cab2503a7464b22341b02255c773658
+  rationale: The evening nap in grass explains why the dream is full of green blade-shaped doors.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='夢']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5922
+    occurrence: kvg:05922-g2
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-5922
+    occurrence: kvg:05922-g5
+    labelClaim: visual-u5915-evening
+    authoredForm: 夕
+    crosswalk: null
+  fiction: true
+  textRevision: 6b6467f57c897e348bdb810534503ded58d508c305fc12d02aaf775f422defab

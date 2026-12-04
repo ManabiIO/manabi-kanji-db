@@ -1,0 +1,52 @@
+---
+id: story-en-u695a
+kind: mnemonic
+subject:
+  type: character
+  literal: 楚
+  codepoint: U+695A
+revision: 6fdc5efd13df241fcc14529a9451130a312df97a683a43454ce53ffbdf86e327
+localizedRevision: 7aa4e12046d40d94c4cf62bed164d795bbd881af4ae4fbe25ce96354c112669a
+status: approved
+claimText: Beside a painted grove in the old court exhibit lies a thin cane cut from a thorny branch. Near the handle
+  it still bends where the branch grew around another shoot.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='楚']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjipedia-priority-0004186900
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: 楚, しもと headword and definition
+- reference: kanjivg-695a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0695a-g1; strokes=kvg:0695a-s1,kvg:0695a-s2,kvg:0695a-s3,kvg:0695a-s4,kvg:0695a-s5,kvg:0695a-s6,kvg:0695a-s7,kvg:0695a-s8
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: 6fdc5efd13df241fcc14529a9451130a312df97a683a43454ce53ffbdf86e327
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:17c80ec2643ba3795fa292c894e29ca88c050f7d9b5e8e5739e27ac7ae2c452d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:08959d1c08dff93fdebe6cb583e1990d2fbd8707a5f7171b344d335a3097be10
+  rationale: The thin cane cut from a branch makes the older object sense concrete beside the grove.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='楚']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-695a
+    occurrence: kvg:0695a-g1
+    labelClaim: visual-u6797-grove
+    authoredForm: 林
+    crosswalk: null
+  fiction: true
+  textRevision: 7aa4e12046d40d94c4cf62bed164d795bbd881af4ae4fbe25ce96354c112669a

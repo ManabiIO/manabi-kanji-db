@@ -1,0 +1,49 @@
+---
+id: story-en-u7b48
+kind: mnemonic
+subject:
+  type: character
+  literal: 筈
+  codepoint: U+7B48
+revision: f636966fb758cf41d94404d3e0ef47f5a8f96fea49111a9de99844bb8d9354aa
+localizedRevision: fa0fb344725e2163f5684ef0f1a35899874b179e62290f11bed3e2b0904d8935
+status: approved
+claimText: The ventriloquist opens the puppet's mouth for the finale. There should be a whistle now; when a squeak
+  comes out instead, even the puppet looks surprised.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic author (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='筈']/reading_meaning/rmgroup[1]/meaning[4]
+- reference: kanjivg-7b48
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07b48-g6; strokes=kvg:07b48-s10,kvg:07b48-s11,kvg:07b48-s12
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: f636966fb758cf41d94404d3e0ef47f5a8f96fea49111a9de99844bb8d9354aa
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:218770b61d93655d54e9ea3ad0ff183b671230c800be1cc785b710160fc268ef
+  rationale: A specific sound is due out of the puppet’s mouth at a known time, and the wrong sound dramatizes unmet
+    expectation.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='筈']/reading_meaning/rmgroup[1]/meaning[4]
+  occurrences:
+  - structure: kv-7b48
+    occurrence: kvg:07b48-g6
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: fa0fb344725e2163f5684ef0f1a35899874b179e62290f11bed3e2b0904d8935

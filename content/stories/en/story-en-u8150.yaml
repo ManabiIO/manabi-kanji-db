@@ -1,0 +1,57 @@
+---
+id: story-en-u8150
+kind: mnemonic
+subject:
+  type: character
+  literal: 腐
+  codepoint: U+8150
+revision: 5271c37a8a8df2a260f47a2bf3793ecef6c3418a5f9ea970a2b74cd808d9be9d
+localizedRevision: 0a9e5c7ee2dea625f3f8cf8383a8619e23740adffc9d2e9e46fcd2dccfef21c9
+status: approved
+claimText: Meat forgotten under the market shelter begins to rot. By morning the smell has reached the stalls on
+  both sides.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='腐']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8150
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08150-g7; strokes=kvg:08150-s10,kvg:08150-s11,kvg:08150-s12,kvg:08150-s13,kvg:08150-s14,kvg:08150-s9
+- reference: kanjivg-8150
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08150-g2; strokes=kvg:08150-s1,kvg:08150-s2,kvg:08150-s3
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 5271c37a8a8df2a260f47a2bf3793ecef6c3418a5f9ea970a2b74cd808d9be9d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c49bcf8a9887c168b113f4b116d20f6506b83a5989b885c1eb70e1e72f53fbf9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c49bcf8a9887c168b113f4b116d20f6506b83a5989b885c1eb70e1e72f53fbf9
+  rationale: The neglected meat under the shelter develops a smell that spreads to nearby stalls.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='腐']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8150
+    occurrence: kvg:08150-g7
+    labelClaim: visual-u8089-radical-cue
+    authoredForm: 肉
+    crosswalk: null
+  - structure: kv-8150
+    occurrence: kvg:08150-g2
+    labelClaim: visual-u5e7f-shelter
+    authoredForm: 广
+    crosswalk: null
+  fiction: true
+  textRevision: 0a9e5c7ee2dea625f3f8cf8383a8619e23740adffc9d2e9e46fcd2dccfef21c9

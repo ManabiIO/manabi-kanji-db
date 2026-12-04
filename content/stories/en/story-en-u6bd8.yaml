@@ -1,0 +1,61 @@
+---
+id: story-en-u6bd8
+kind: mnemonic
+subject:
+  type: character
+  literal: 毘
+  codepoint: U+6BD8
+revision: 8f26bc38819ec467a8aaa29f3ce72bcfa5812f51cf73d6ce5f1088f143d08158
+localizedRevision: f8067b1c71a26922b5a09e6e1aade37d539db94cec8a65bbe2da25260cfed431
+status: approved
+claimText: The tired planter compares the finished rows with the empty half of the rice field. Her neighbor sees
+  her doing the sums, steps into the mud, and helps plant the rest.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic author (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='毘']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjipedia-priority-0005815600-u6bd8
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: 毘 — sense 1, helping
+- reference: kanjivg-6bd8
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06bd8-g1; strokes=kvg:06bd8-s1,kvg:06bd8-s2,kvg:06bd8-s3,kvg:06bd8-s4,kvg:06bd8-s5
+- reference: kanjivg-6bd8
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06bd8-g2; strokes=kvg:06bd8-s6,kvg:06bd8-s7,kvg:06bd8-s8,kvg:06bd8-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-04'
+  claimRevision: 8f26bc38819ec467a8aaa29f3ce72bcfa5812f51cf73d6ce5f1088f143d08158
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:c931950c1ec6c4be72343344d6e23916f5f3573e464ae5d2fd4938e9a247aab5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0152415f9dbc5615cdc6d641abb69fac1199f1e545edf37622bc29bd17e2741c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0152415f9dbc5615cdc6d641abb69fac1199f1e545edf37622bc29bd17e2741c
+  rationale: The initial comparison of the rice-field rows leads directly to the neighbor helping complete the work.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='毘']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-6bd8
+    occurrence: kvg:06bd8-g1
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  - structure: kv-6bd8
+    occurrence: kvg:06bd8-g2
+    labelClaim: visual-u6bd4-radical-cue
+    authoredForm: 比
+    crosswalk: null
+  fiction: true
+  textRevision: f8067b1c71a26922b5a09e6e1aade37d539db94cec8a65bbe2da25260cfed431

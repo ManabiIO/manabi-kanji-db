@@ -1,0 +1,58 @@
+---
+id: story-en-u679a
+kind: mnemonic
+subject:
+  type: character
+  literal: 枚
+  codepoint: U+679A
+revision: 274a47006c822857e9c43c39acbbdd4e1943aad81f497dd8d2e7ae09eb336837
+localizedRevision: 0d47e90122f5a08a33c490399f79c41bd6ebc2bed0954a9a0c0dca2f78755c16
+status: approved
+claimText: Each leftward pass of the blade cuts one sheet from the long roll of paper made from tree pulp. The apprentice
+  counts 一枚、二枚、三枚 and stops after the three sheets on the order.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='枚']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-679a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0679a-g1; strokes=kvg:0679a-s1,kvg:0679a-s2,kvg:0679a-s3,kvg:0679a-s4
+- reference: kanjivg-679a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0679a-g5; strokes=kvg:0679a-s7
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 274a47006c822857e9c43c39acbbdd4e1943aad81f497dd8d2e7ae09eb336837
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:819c63b22f880a6ce3221a1c90c6ad68ef20d8e909e2aae1ae521cdea7b30ec3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:819c63b22f880a6ce3221a1c90c6ad68ef20d8e909e2aae1ae521cdea7b30ec3
+  rationale: Paper derived from the tree is cut with a leftward pass and counted with an explicit sequence using
+    枚.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='枚']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-679a
+    occurrence: kvg:0679a-g1
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  - structure: kv-679a
+    occurrence: kvg:0679a-g5
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  fiction: true
+  textRevision: 0d47e90122f5a08a33c490399f79c41bd6ebc2bed0954a9a0c0dca2f78755c16

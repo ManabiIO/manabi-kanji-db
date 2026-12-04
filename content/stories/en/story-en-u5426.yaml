@@ -1,0 +1,57 @@
+---
+id: story-en-u5426
+kind: mnemonic
+subject:
+  type: character
+  literal: 否
+  codepoint: U+5426
+revision: 8e5dcfbd466e76888ad07a061a3a0b2a6b7faaf196443018e05f4df1d5c38422
+localizedRevision: 351176f2d00e9aa31a3b8bf3fa1205b3cc959f09b3ac7003e8d5c1209a0d7bdd
+status: approved
+claimText: The witness opens her mouth and says she never signed the receipt. The clerk records her denial by drawing
+  a single horizontal stroke through the box marked CONFIRMED.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='否']/reading_meaning/rmgroup[1]/meaning[6]
+- reference: kanjivg-5426
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05426-g2; strokes=kvg:05426-s1
+- reference: kanjivg-5426
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05426-g5; strokes=kvg:05426-s5,kvg:05426-s6,kvg:05426-s7
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 8e5dcfbd466e76888ad07a061a3a0b2a6b7faaf196443018e05f4df1d5c38422
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4d7f83861493c15914838effc295a73b0a89c8dc9b4bd0f5148ed3d7442e8a97|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4d7f83861493c15914838effc295a73b0a89c8dc9b4bd0f5148ed3d7442e8a97
+  rationale: The witness voices the denial and the single stroke marks out a concrete confirmation.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='否']/reading_meaning/rmgroup[1]/meaning[6]
+  occurrences:
+  - structure: kv-5426
+    occurrence: kvg:05426-g2
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-5426
+    occurrence: kvg:05426-g5
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 351176f2d00e9aa31a3b8bf3fa1205b3cc959f09b3ac7003e8d5c1209a0d7bdd

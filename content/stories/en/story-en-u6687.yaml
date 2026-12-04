@@ -1,0 +1,57 @@
+---
+id: story-en-u6687
+kind: mnemonic
+subject:
+  type: character
+  literal: 暇
+  codepoint: U+6687
+revision: a7b3a5bc81c72d4a78e1b9d9c76a8bfe2386aa60127ea566a5dcdb69cca99a17
+localizedRevision: 662821a5f113a3ae4084ac684b367b7196645c04db8d8d075f93f4b8b291392d
+status: approved
+claimText: In the afternoon sun, use your spare time to mend the kite. The replacement frame has two crossed strokes
+  with one bent over at the top.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='暇']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6687
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06687-g1; strokes=kvg:06687-s1,kvg:06687-s2,kvg:06687-s3,kvg:06687-s4
+- reference: kanjivg-6687
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06687-g3; strokes=kvg:06687-s12,kvg:06687-s13
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: a7b3a5bc81c72d4a78e1b9d9c76a8bfe2386aa60127ea566a5dcdb69cca99a17
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:782e3f731a3b3c289ac23fc21d44fff04596d41385ba908b78043c83f5f5aa16|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:782e3f731a3b3c289ac23fc21d44fff04596d41385ba908b78043c83f5f5aa16
+  rationale: Spare time in the sun lets the narrator mend a kite whose replacement frame shows the exact bent crossings.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='暇']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6687
+    occurrence: kvg:06687-g1
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-6687
+    occurrence: kvg:06687-g3
+    labelClaim: visual-u53c8-stroke-cue
+    authoredForm: 又
+    crosswalk: null
+  fiction: true
+  textRevision: 662821a5f113a3ae4084ac684b367b7196645c04db8d8d075f93f4b8b291392d

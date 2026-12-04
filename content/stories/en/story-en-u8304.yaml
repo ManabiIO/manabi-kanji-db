@@ -1,0 +1,58 @@
+---
+id: story-en-u8304
+kind: mnemonic
+subject:
+  type: character
+  literal: 茄
+  codepoint: U+8304
+revision: 1608a50a12b48641ae423d52601d7f2cfdb1ff7185e27786bc6258f602bb4901
+localizedRevision: 10692e00ac7dcc85044cac52b52f882c2593daed60ce0f935440cdbc37fe8ffd
+status: approved
+claimText: The gardener adds a cushion of dry grass beneath each eggplant so the heavy purple fruit rests above
+  the wet soil.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='茄']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8304
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08304-g1; strokes=kvg:08304-s1,kvg:08304-s2,kvg:08304-s3
+- reference: kanjivg-8304
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08304-g2; strokes=kvg:08304-s4,kvg:08304-s5,kvg:08304-s6,kvg:08304-s7,kvg:08304-s8
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer B
+  reviewedAt: '2026-12-03'
+  claimRevision: 1608a50a12b48641ae423d52601d7f2cfdb1ff7185e27786bc6258f602bb4901
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3f525626bc4698f852351c525d9661afb7045d80a1e489a8727de625208a448b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3f525626bc4698f852351c525d9661afb7045d80a1e489a8727de625208a448b
+  rationale: The gardener adds grass under the purple fruit, and the resulting protection gives both cues a specific
+    job.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='茄']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8304
+    occurrence: kvg:08304-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-8304
+    occurrence: kvg:08304-g2
+    labelClaim: visual-u52a0-add
+    authoredForm: 加
+    crosswalk: null
+  fiction: true
+  textRevision: 10692e00ac7dcc85044cac52b52f882c2593daed60ce0f935440cdbc37fe8ffd

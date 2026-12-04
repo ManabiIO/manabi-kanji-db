@@ -1,0 +1,62 @@
+---
+id: story-en-u6854
+kind: mnemonic
+subject:
+  type: character
+  literal: 桔
+  codepoint: U+6854
+revision: a3f26cb91297cb0ea24923c8d93f56c523b366092e888c387f0359b2aeddb9c6
+localizedRevision: 86339b188ec4a1bde58f2df4c29d1efb6f37b7c692dd68f484a41bb3b597b9e6
+status: approved
+claimText: The nursery hangs plant names from a little wooden tree. Under its good-luck ribbon is the tag 桔梗, balloon
+  flower. Look for 桔 on the tag to find the pot with the purple bells.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='桔']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjipedia-priority-0001341700
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: 桔梗, headword and flower description
+- reference: kanjivg-6854
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06854-g1; strokes=kvg:06854-s1,kvg:06854-s2,kvg:06854-s3,kvg:06854-s4
+- reference: kanjivg-6854
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06854-g2; strokes=kvg:06854-s10,kvg:06854-s5,kvg:06854-s6,kvg:06854-s7,kvg:06854-s8,kvg:06854-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: a3f26cb91297cb0ea24923c8d93f56c523b366092e888c387f0359b2aeddb9c6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:2bfa0ab09f74732346bf7f209e9abfed0e35bad119fe354c6f9a19166bd55d5f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6d4533cb864e9a58b239e771d57006e5b2087fe2124a1005ed8ffce489c8baad|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6d4533cb864e9a58b239e771d57006e5b2087fe2124a1005ed8ffce489c8baad
+  rationale: The two cues make an original nursery sign for an actual plant name; the word entry confirms its bell-shaped
+    flowers.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='桔']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6854
+    occurrence: kvg:06854-g1
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  - structure: kv-6854
+    occurrence: kvg:06854-g2
+    labelClaim: visual-u5409-good-luck
+    authoredForm: 吉
+    crosswalk: null
+  fiction: true
+  textRevision: 86339b188ec4a1bde58f2df4c29d1efb6f37b7c692dd68f484a41bb3b597b9e6

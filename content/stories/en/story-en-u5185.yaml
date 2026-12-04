@@ -1,0 +1,57 @@
+---
+id: story-en-u5185
+kind: mnemonic
+subject:
+  type: character
+  literal: 内
+  codepoint: U+5185
+revision: cd23ba33dfbd8ac8f1dd1126d558f900604e3206b6d3782a216bb8b0108602b0
+localizedRevision: dffc119e1cb872142e1d45cfb346df628d04cfd00bfbe7bd2ad29fddce0dbb30
+status: approved
+claimText: A person crouches inside a frame open at the bottom. From the front, the flat roof and both sides conceal
+  everything except her feet.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='内']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5185
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05185-g1; strokes=kvg:05185-s1,kvg:05185-s2
+- reference: kanjivg-5185
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05185-g3; strokes=kvg:05185-s3,kvg:05185-s4
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: cd23ba33dfbd8ac8f1dd1126d558f900604e3206b6d3782a216bb8b0108602b0
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:520eb57b8fbb39af643d29f2143473117cfcd525354637769264f340c47822d2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:520eb57b8fbb39af643d29f2143473117cfcd525354637769264f340c47822d2
+  rationale: The person's feet remain visible at the opening while the rest of the frame visibly encloses her.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='内']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5185
+    occurrence: kvg:05185-g1
+    labelClaim: visual-u5182-stroke-cue
+    authoredForm: 冂
+    crosswalk: null
+  - structure: kv-5185
+    occurrence: kvg:05185-g3
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  fiction: true
+  textRevision: dffc119e1cb872142e1d45cfb346df628d04cfd00bfbe7bd2ad29fddce0dbb30

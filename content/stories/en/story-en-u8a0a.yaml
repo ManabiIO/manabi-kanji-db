@@ -1,0 +1,57 @@
+---
+id: story-en-u8a0a
+kind: mnemonic
+subject:
+  type: character
+  literal: 訊
+  codepoint: U+8A0A
+revision: d70dca81957eb0e62386ffd7e84bb4450a2a7c29f18e1aee9c8d9105eabf775a
+localizedRevision: 78988f651d6a56b02b78a5a0b2a7d70d6d48aa166833ae80d9ddb3faf2262b59
+status: approved
+claimText: 'The detective’s question is ten words long: “Which of you took the jewels from the locked chest?” Everyone
+  stares at the butler.'
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='訊']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-8a0a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08a0a-g1; strokes=kvg:08a0a-s1,kvg:08a0a-s2,kvg:08a0a-s3,kvg:08a0a-s4,kvg:08a0a-s5,kvg:08a0a-s6,kvg:08a0a-s7
+- reference: kanjivg-8a0a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08a0a-g5; strokes=kvg:08a0a-s10,kvg:08a0a-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer B
+  reviewedAt: '2026-12-03'
+  claimRevision: d70dca81957eb0e62386ffd7e84bb4450a2a7c29f18e1aee9c8d9105eabf775a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6de18ec73035b44f34b08ac30bd21d22a4db936b138626eef8ece1a9f127cb37|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6de18ec73035b44f34b08ac30bd21d22a4db936b138626eef8ece1a9f127cb37
+  rationale: The quoted question contains exactly ten words, connecting the number with the act of questioning.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='訊']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-8a0a
+    occurrence: kvg:08a0a-g1
+    labelClaim: visual-u8a00-word
+    authoredForm: 言
+    crosswalk: null
+  - structure: kv-8a0a
+    occurrence: kvg:08a0a-g5
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  fiction: true
+  textRevision: 78988f651d6a56b02b78a5a0b2a7d70d6d48aa166833ae80d9ddb3faf2262b59

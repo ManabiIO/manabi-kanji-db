@@ -1,0 +1,48 @@
+---
+id: story-en-u5915
+kind: mnemonic
+subject:
+  type: character
+  literal: 夕
+  codepoint: U+5915
+revision: 1fb7a341fd2f802bce92acdc4da30c373ead9c15b7f4c1cf5881bd62004685a1
+localizedRevision: 3506327da438e701135403c9dcb8925a1294f1909cc3612e96d8b9a418f2d82d
+status: approved
+claimText: A child draws a long crescent in the last patch of daylight, then adds one tiny mark inside for a bird
+  going home. By the time the chalk goes down, it's evening.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic author (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='夕']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5915
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05915; strokes=kvg:05915-s1,kvg:05915-s2,kvg:05915-s3
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 1fb7a341fd2f802bce92acdc4da30c373ead9c15b7f4c1cf5881bd62004685a1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:220b9fdf16598009b3beec395ca85a954a700e09698b2193d953763f81b97b50
+  rationale: The crescent and its one inner mark stay visible as the last evening light disappears.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='夕']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5915
+    occurrence: kvg:05915
+    labelClaim: visual-u5915-evening
+    authoredForm: 夕
+    crosswalk: null
+  fiction: true
+  textRevision: 3506327da438e701135403c9dcb8925a1294f1909cc3612e96d8b9a418f2d82d

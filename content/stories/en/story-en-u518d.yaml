@@ -1,0 +1,57 @@
+---
+id: story-en-u518d
+kind: mnemonic
+subject:
+  type: character
+  literal: 再
+  codepoint: U+518D
+revision: 5737f8f2745e790fe99925cc5058f82c34134936121217e42481678e6d29631b
+localizedRevision: 988e0872e33b318accd444c0b3927cc175b73da2f6b3d7686e6ec5bd52006875
+status: approved
+claimText: The horizontal stroke goes across the top of the open-bottom frame. When the chalk washes off, trace
+  that roof again.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='再']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-518d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0518d-g1; strokes=kvg:0518d-s1
+- reference: kanjivg-518d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0518d-g3; strokes=kvg:0518d-s2,kvg:0518d-s3
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 5737f8f2745e790fe99925cc5058f82c34134936121217e42481678e6d29631b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be061d36de84520ce523246344dcd5e76e6c9fde20406ef261cca9d709022a09|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be061d36de84520ce523246344dcd5e76e6c9fde20406ef261cca9d709022a09
+  rationale: The washed-away top bar creates a concrete need to retrace the frame again.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='再']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-518d
+    occurrence: kvg:0518d-g1
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-518d
+    occurrence: kvg:0518d-g3
+    labelClaim: visual-u5182-stroke-cue
+    authoredForm: 冂
+    crosswalk: null
+  fiction: true
+  textRevision: 988e0872e33b318accd444c0b3927cc175b73da2f6b3d7686e6ec5bd52006875

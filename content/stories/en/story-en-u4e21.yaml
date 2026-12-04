@@ -1,0 +1,57 @@
+---
+id: story-en-u4e21
+kind: mnemonic
+subject:
+  type: character
+  literal: 両
+  codepoint: U+4E21
+revision: 593dd42a634f4a3aabfbd20c811a22d7e273b736362417a1827a34308a60df0e
+localizedRevision: 3d7589d98e46b359271c4fd7d027421315c7672464bfe70814eb77509c4cc2c9
+status: approved
+claimText: The artist draws one horizontal snow line across both peaks of the mountain. Everything above that line
+  gets a white cap.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='両']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-4e21
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:04e21-g1; strokes=kvg:04e21-s1
+- reference: kanjivg-4e21
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04e21-g3; strokes=kvg:04e21-s4,kvg:04e21-s5,kvg:04e21-s6
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 593dd42a634f4a3aabfbd20c811a22d7e273b736362417a1827a34308a60df0e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8ceaff4273515b0d707d0ea46ef0acfd57bc93561afbddd3748897feecedb534|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8ceaff4273515b0d707d0ea46ef0acfd57bc93561afbddd3748897feecedb534
+  rationale: The same horizontal snow line crosses the mountain’s two peaks and leaves a cap on both.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='両']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-4e21
+    occurrence: kvg:04e21-g1
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-4e21
+    occurrence: kvg:04e21-g3
+    labelClaim: visual-u5c71-radical-cue
+    authoredForm: 山
+    crosswalk: null
+  fiction: true
+  textRevision: 3d7589d98e46b359271c4fd7d027421315c7672464bfe70814eb77509c4cc2c9

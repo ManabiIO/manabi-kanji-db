@@ -1,0 +1,57 @@
+---
+id: story-en-u5c3d
+kind: mnemonic
+subject:
+  type: character
+  literal: 尽
+  codepoint: U+5C3D
+revision: f0ed9c52c4d9dd9dbc2039ce75e12f866c3a04c11e68ea825e314559ed164ff9
+localizedRevision: 89472b510c5bd6f8b8f4acbbebbf8142f198010b7c983cc3a8d7a332eda8b230
+status: approved
+claimText: The chalk along the ruler wears down to two short slanting strokes. On the next line you run out of chalk
+  altogether.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='尽']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-5c3d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05c3d-g1; strokes=kvg:05c3d-s1,kvg:05c3d-s2,kvg:05c3d-s3,kvg:05c3d-s4
+- reference: kanjivg-5c3d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05c3d-g5; strokes=kvg:05c3d-s5,kvg:05c3d-s6
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: f0ed9c52c4d9dd9dbc2039ce75e12f866c3a04c11e68ea825e314559ed164ff9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ca97c5b522feb89365cce669f89b0119b5d95173ab57f88b44fdb57d09e15c8e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ca97c5b522feb89365cce669f89b0119b5d95173ab57f88b44fdb57d09e15c8e
+  rationale: The pair of chalk traces shows exactly what remains before the next pass uses it up.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='尽']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-5c3d
+    occurrence: kvg:05c3d-g1
+    labelClaim: visual-u5c3a-ruler
+    authoredForm: 尺
+    crosswalk: null
+  - structure: kv-5c3d
+    occurrence: kvg:05c3d-g5
+    labelClaim: visual-u51ab-stroke-cue
+    authoredForm: 冫
+    crosswalk: null
+  fiction: true
+  textRevision: 89472b510c5bd6f8b8f4acbbebbf8142f198010b7c983cc3a8d7a332eda8b230

@@ -1,0 +1,57 @@
+---
+id: story-en-u840e
+kind: mnemonic
+subject:
+  type: character
+  literal: 萎
+  codepoint: U+840E
+revision: bd2a8107cc70e5103992bd4498fca382a4a082986f025f9b3b32eacfb2a69522
+localizedRevision: f90a0c11e5a51eecdec3b1c96ba5f49232c3f556fbaabcac5104435508804487
+status: approved
+claimText: The grass withers first. When the grain beside it begins to droop as well, the farmer knows the drought
+  has reached the field.
+targetLanguage: ja
+locale: en
+author:
+  name: Codex mnemonic draft author I
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='萎']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-840e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0840e-g1; strokes=kvg:0840e-s1,kvg:0840e-s2,kvg:0840e-s3
+- reference: kanjivg-840e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0840e-g3; strokes=kvg:0840e-s4,kvg:0840e-s5,kvg:0840e-s6,kvg:0840e-s7,kvg:0840e-s8
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: bd2a8107cc70e5103992bd4498fca382a4a082986f025f9b3b32eacfb2a69522
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a4eb578992f1dcd798d37ec96d621ec559dc563eb46708338237aecc13f32437|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a4eb578992f1dcd798d37ec96d621ec559dc563eb46708338237aecc13f32437
+  rationale: Grass and grain each droop as the drought spreads, showing withering.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='萎']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-840e
+    occurrence: kvg:0840e-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-840e
+    occurrence: kvg:0840e-g3
+    labelClaim: visual-u79be-grain
+    authoredForm: 禾
+    crosswalk: null
+  fiction: true
+  textRevision: f90a0c11e5a51eecdec3b1c96ba5f49232c3f556fbaabcac5104435508804487

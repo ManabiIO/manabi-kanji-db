@@ -1,0 +1,57 @@
+---
+id: story-en-u5642
+kind: mnemonic
+subject:
+  type: character
+  literal: 噂
+  codepoint: U+5642
+revision: bc4a94e99bd3e9ca494e2844dba6c0826aeb504949737395fc58ceca2d4ff836
+localizedRevision: 63ccbefe729ea5f79554eb2a9eb350a51bfade8b6946978ba45d28abb986d83a
+status: approved
+claimText: With their mouths an inch apart, two neighbors trade a rumor. By dusk the bakery has heard three different
+  versions.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='噂']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5642
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05642-g1; strokes=kvg:05642-s1,kvg:05642-s2,kvg:05642-s3
+- reference: kanjivg-5642
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05642-g11; strokes=kvg:05642-s13,kvg:05642-s14,kvg:05642-s15
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: bc4a94e99bd3e9ca494e2844dba6c0826aeb504949737395fc58ceca2d4ff836
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c5a70ef9926e03053c28dd1d185bfdfe25c5b6973a8708f0c3d9991fb960ec2e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c5a70ef9926e03053c28dd1d185bfdfe25c5b6973a8708f0c3d9991fb960ec2e
+  rationale: The mouths are close enough to whisper, and the changing versions show a rumor spreading.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='噂']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5642
+    occurrence: kvg:05642-g1
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-5642
+    occurrence: kvg:05642-g11
+    labelClaim: visual-u5bf8-inch
+    authoredForm: 寸
+    crosswalk: null
+  fiction: true
+  textRevision: 63ccbefe729ea5f79554eb2a9eb350a51bfade8b6946978ba45d28abb986d83a

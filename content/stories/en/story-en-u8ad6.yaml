@@ -1,0 +1,57 @@
+---
+id: story-en-u8ad6
+kind: mnemonic
+subject:
+  type: character
+  literal: 論
+  codepoint: U+8AD6
+revision: 323432f51603fc302f2e9cf3b30d5221b4e10a0e11cfa75a43719817d6c98062
+localizedRevision: 3a5e58b578d55a607040e8168931f6b3c6704386faa349d48f2d44204c1885fd
+status: approved
+claimText: Each person gets one turn to speak. By the end of the argument, both have used the same words to say
+  opposite things.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='論']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8ad6
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08ad6-g1; strokes=kvg:08ad6-s1,kvg:08ad6-s2,kvg:08ad6-s3,kvg:08ad6-s4,kvg:08ad6-s5,kvg:08ad6-s6,kvg:08ad6-s7
+- reference: kanjivg-8ad6
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08ad6-g4; strokes=kvg:08ad6-s8,kvg:08ad6-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 323432f51603fc302f2e9cf3b30d5221b4e10a0e11cfa75a43719817d6c98062
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16d66ae09e0d3228b0622e50bb5689161b09654ccbf3368fe9277bea8bf650e3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16d66ae09e0d3228b0622e50bb5689161b09654ccbf3368fe9277bea8bf650e3
+  rationale: Both people use their identical words for opposed claims, making an argument.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='論']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8ad6
+    occurrence: kvg:08ad6-g1
+    labelClaim: visual-u8a00-word
+    authoredForm: 言
+    crosswalk: null
+  - structure: kv-8ad6
+    occurrence: kvg:08ad6-g4
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  fiction: true
+  textRevision: 3a5e58b578d55a607040e8168931f6b3c6704386faa349d48f2d44204c1885fd

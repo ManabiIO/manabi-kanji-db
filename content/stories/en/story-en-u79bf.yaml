@@ -1,0 +1,57 @@
+---
+id: story-en-u79bf
+kind: mnemonic
+subject:
+  type: character
+  literal: 禿
+  codepoint: U+79BF
+revision: d613179c63090c953af022ec0f2d56b0c793e83af95fada00aaecb766c9db74d
+localizedRevision: f9d0857cb470b43c2e8533d5a5ab7c0910afd8ddcd206942ea452037f0a0f61b
+status: approved
+claimText: A scarecrow’s bare legs shake in the wind. Each gust pulls another stalk of grain from his scalp until
+  he becomes completely bald.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='禿']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-79bf
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:079bf-g1; strokes=kvg:079bf-s1,kvg:079bf-s2,kvg:079bf-s3,kvg:079bf-s4,kvg:079bf-s5
+- reference: kanjivg-79bf
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:079bf-g4; strokes=kvg:079bf-s6,kvg:079bf-s7
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: d613179c63090c953af022ec0f2d56b0c793e83af95fada00aaecb766c9db74d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fc349e2a5fa21077189f286afcd2ec9a38f8764229199312255b3ad272f8abc6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fc349e2a5fa21077189f286afcd2ec9a38f8764229199312255b3ad272f8abc6
+  rationale: Grain forms the scarecrow's hair, and the bare legs shake as the wind strips the last stalks away.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='禿']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-79bf
+    occurrence: kvg:079bf-g1
+    labelClaim: visual-u79be-grain
+    authoredForm: 禾
+    crosswalk: null
+  - structure: kv-79bf
+    occurrence: kvg:079bf-g4
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
+    crosswalk: null
+  fiction: true
+  textRevision: f9d0857cb470b43c2e8533d5a5ab7c0910afd8ddcd206942ea452037f0a0f61b

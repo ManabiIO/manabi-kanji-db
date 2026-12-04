@@ -1,0 +1,57 @@
+---
+id: story-en-u6b21
+kind: mnemonic
+subject:
+  type: character
+  literal: 次
+  codepoint: U+6B21
+revision: 054a6bda5897124754f0bcde13199f565d34f554adcab744cce206613a4c5131
+localizedRevision: 34f6d066a712c8d09fd4e06b974e52705932609b8f78b0d4bd4a6ca60204215b
+status: approved
+claimText: The clerk erases two short slanting strokes below the name she just called and draws them under the next
+  name. A child catches the end of his own yawn when he sees the new marks are his.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='次']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6b21
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06b21-g1; strokes=kvg:06b21-s1,kvg:06b21-s2
+- reference: kanjivg-6b21
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06b21-g4; strokes=kvg:06b21-s3,kvg:06b21-s4,kvg:06b21-s5,kvg:06b21-s6
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 054a6bda5897124754f0bcde13199f565d34f554adcab744cce206613a4c5131
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9112bad215007d2088619f95620fa9cbf92bf942d80e69550c3367b24788c85c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9112bad215007d2088619f95620fa9cbf92bf942d80e69550c3367b24788c85c
+  rationale: Moving both strokes to the next name tells the yawning child exactly when he is due.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='次']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6b21
+    occurrence: kvg:06b21-g1
+    labelClaim: visual-u51ab-stroke-cue
+    authoredForm: 冫
+    crosswalk: null
+  - structure: kv-6b21
+    occurrence: kvg:06b21-g4
+    labelClaim: visual-u6b20-ka-radical
+    authoredForm: 欠
+    crosswalk: null
+  fiction: true
+  textRevision: 34f6d066a712c8d09fd4e06b974e52705932609b8f78b0d4bd4a6ca60204215b

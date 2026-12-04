@@ -1,0 +1,57 @@
+---
+id: story-en-u95a2
+kind: mnemonic
+subject:
+  type: character
+  literal: 関
+  codepoint: U+95A2
+revision: d90517d70879284b488b43a109a8b317c8e798d1f103af2922b09e309e498a77
+localizedRevision: 50ac9dea5bb29331d4f19523c4fee2e4d1842e7c81519473d937a1e58ec3bc4c
+status: approved
+claimText: A big wooden gate blocks the parade float. The marching band slips through, but the float has to stop
+  at the barrier.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='関']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-95a2
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:095a2-g1; strokes=kvg:095a2-s1,kvg:095a2-s2,kvg:095a2-s3,kvg:095a2-s4,kvg:095a2-s5,kvg:095a2-s6,kvg:095a2-s7,kvg:095a2-s8
+- reference: kanjivg-95a2
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:095a2-g6; strokes=kvg:095a2-s12,kvg:095a2-s13,kvg:095a2-s14
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: d90517d70879284b488b43a109a8b317c8e798d1f103af2922b09e309e498a77
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8a0d2bf08f2f74ab09224917db75f1a706e31fc8aa8785de981ba1f1be3d2f43|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8a0d2bf08f2f74ab09224917db75f1a706e31fc8aa8785de981ba1f1be3d2f43
+  rationale: The big gate is a physical barrier that separates what can pass from the blocked float.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='関']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-95a2
+    occurrence: kvg:095a2-g1
+    labelClaim: visual-u9580-gate
+    authoredForm: 門
+    crosswalk: null
+  - structure: kv-95a2
+    occurrence: kvg:095a2-g6
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
+  fiction: true
+  textRevision: 50ac9dea5bb29331d4f19523c4fee2e4d1842e7c81519473d937a1e58ec3bc4c

@@ -1,0 +1,57 @@
+---
+id: story-en-u6563
+kind: mnemonic
+subject:
+  type: character
+  literal: 散
+  codepoint: U+6563
+revision: c4b5b3a85eed7018a1036da26d69e9c35c27285436ca97af369c3d684740c59e
+localizedRevision: 7dc2781d8dca2ee008129003f95e95ed6b8cd114c99264b8116785109536eedc
+status: approved
+claimText: A broom makes a leftward sweep across the yard in the moonlight, scattering the shiny leaves into the
+  street.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='散']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6563
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06563-g2; strokes=kvg:06563-s5,kvg:06563-s6,kvg:06563-s7,kvg:06563-s8
+- reference: kanjivg-6563
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06563-g6; strokes=kvg:06563-s11
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: c4b5b3a85eed7018a1036da26d69e9c35c27285436ca97af369c3d684740c59e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ecf26e8441e7f0814ff018e0804753bee940e34a41e04e76ab123fd793355678|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ecf26e8441e7f0814ff018e0804753bee940e34a41e04e76ab123fd793355678
+  rationale: The broom's slanted movement sends leaves into separate places where the moon makes them visible.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='散']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6563
+    occurrence: kvg:06563-g2
+    labelClaim: visual-u6708-moon
+    authoredForm: 月
+    crosswalk: null
+  - structure: kv-6563
+    occurrence: kvg:06563-g6
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  fiction: true
+  textRevision: 7dc2781d8dca2ee008129003f95e95ed6b8cd114c99264b8116785109536eedc

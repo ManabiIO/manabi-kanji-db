@@ -1,0 +1,53 @@
+---
+id: story-en-u8f9f
+kind: mnemonic
+subject:
+  type: character
+  literal: 辟
+  codepoint: U+8F9F
+revision: 6d3274d420871755570f865d1b74b30e536698dbd41b6dfe88944f6af4aec270
+localizedRevision: 83e17f7cea2590db4644ce7b0964fdb6bdd3ff2d619677427a6bccaaafa7e3b7
+status: approved
+claimText: 'In the old village play, the court keeps a collection box under a bent roof. The grain thief must return
+  the stolen sack and put an extra coin in that box: that is how the court punishes him.'
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='辟']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjipedia-priority-0006230400
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: 辟, character sense 2
+- reference: kanjivg-8f9f
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08f9f-g1; strokes=kvg:08f9f-s1,kvg:08f9f-s2,kvg:08f9f-s3,kvg:08f9f-s4,kvg:08f9f-s5,kvg:08f9f-s6
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: 6d3274d420871755570f865d1b74b30e536698dbd41b6dfe88944f6af4aec270
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:7320e87c06ea61bcfe5e11029b474a4db880b337a41d50495f81101f7b0ad88f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58e3d594c7655a36797b3e6d66285b10ebe321043a5ab160b5531c42d4382074
+  rationale: The particular invented fine uses the penal sense without suggesting the collection box was a historical
+    institution.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='辟']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-8f9f
+    occurrence: kvg:08f9f-g1
+    labelClaim: visual-u21c2a-box-under-bent-roof
+    authoredForm: 𡰪
+    crosswalk: null
+  fiction: true
+  textRevision: 83e17f7cea2590db4644ce7b0964fdb6bdd3ff2d619677427a6bccaaafa7e3b7

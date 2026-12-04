@@ -1,0 +1,56 @@
+---
+id: story-en-u523b
+kind: mnemonic
+subject:
+  type: character
+  literal: 刻
+  codepoint: U+523B
+revision: f9aac5c9c74fd387fb758c3d8a0029852fc20ce3fa17fd67a2f827581c5cf1d0
+localizedRevision: 7b2d61dbd386730f33af5df2192d1bf4d0bfabb15111bc37601d645a35004dec
+status: approved
+claimText: A person steadies the little wooden cup while I use my knife to engrave her initials beneath the handle.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='刻']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-523b
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0523b-g4; strokes=kvg:0523b-s7,kvg:0523b-s8
+- reference: kanjivg-523b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0523b-g3; strokes=kvg:0523b-s5,kvg:0523b-s6
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: f9aac5c9c74fd387fb758c3d8a0029852fc20ce3fa17fd67a2f827581c5cf1d0
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8afb60f73c5bca1e345cdd2613dee177c3cd1d4916cb044cf9a74f54d6f93e8e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8afb60f73c5bca1e345cdd2613dee177c3cd1d4916cb044cf9a74f54d6f93e8e
+  rationale: The person braces the cup while a knife cuts permanent initials into the wood, making engraving visible.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='刻']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-523b
+    occurrence: kvg:0523b-g4
+    labelClaim: visual-u5202-knife
+    authoredForm: 刂
+    crosswalk: null
+  - structure: kv-523b
+    occurrence: kvg:0523b-g3
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  fiction: true
+  textRevision: 7b2d61dbd386730f33af5df2192d1bf4d0bfabb15111bc37601d645a35004dec

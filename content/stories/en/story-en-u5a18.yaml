@@ -1,0 +1,48 @@
+---
+id: story-en-u5a18
+kind: mnemonic
+subject:
+  type: character
+  literal: 娘
+  codepoint: U+5A18
+revision: 1c22dbe3aa94518d75bc65fa3f2d02ec3f92d3d10e44cb09f663c24c1e9b6cb6
+localizedRevision: 4af7ebc96036f990f52a4bc6e169a97de12f3dcee15d8da956f8f17e88f634e2
+status: approved
+claimText: A woman measures her daughter against the kitchen wall. The new pencil mark is already as high as her
+  own shoulder.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='娘']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5a18
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05a18-g1; strokes=kvg:05a18-s1,kvg:05a18-s2,kvg:05a18-s3
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 1c22dbe3aa94518d75bc65fa3f2d02ec3f92d3d10e44cb09f663c24c1e9b6cb6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2985f215c3cc38fd314f2be665337806a5d28e61e3d559c076d8a75f171621e8
+  rationale: The mother's comparison of her daughter's height supplies a recognizable family relationship.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='娘']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5a18
+    occurrence: kvg:05a18-g1
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  fiction: true
+  textRevision: 4af7ebc96036f990f52a4bc6e169a97de12f3dcee15d8da956f8f17e88f634e2

@@ -1,0 +1,57 @@
+---
+id: story-en-u96f2
+kind: mnemonic
+subject:
+  type: character
+  literal: 雲
+  codepoint: U+96F2
+revision: ff886054c12268feb219926b679913f89b997d9f9b79ca9aca899506a53a2988
+localizedRevision: e9fa779ad6d1fb844cb25e5dc0f0022e21d08fbf613af3b14ffeee2e39fd1dfa
+status: approved
+claimText: A rain cloud follows a child, repeating everything she says in rumbles. When she whispers, just one drop
+  falls on her nose.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='雲']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-96f2
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:096f2-g2; strokes=kvg:096f2-s10,kvg:096f2-s11,kvg:096f2-s12,kvg:096f2-s9
+- reference: kanjivg-96f2
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:096f2-g1; strokes=kvg:096f2-s1,kvg:096f2-s2,kvg:096f2-s3,kvg:096f2-s4,kvg:096f2-s5,kvg:096f2-s6,kvg:096f2-s7,kvg:096f2-s8
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: ff886054c12268feb219926b679913f89b997d9f9b79ca9aca899506a53a2988
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:61088e1441f533707e1255515b0b94a1247b1eaf7cccf327f6020d3b467043d5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:61088e1441f533707e1255515b0b94a1247b1eaf7cccf327f6020d3b467043d5
+  rationale: The cloud answers the child's speech and adjusts the rain to the volume of her voice.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='雲']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-96f2
+    occurrence: kvg:096f2-g2
+    labelClaim: visual-u4e91-say
+    authoredForm: 云
+    crosswalk: null
+  - structure: kv-96f2
+    occurrence: kvg:096f2-g1
+    labelClaim: visual-u96e8-radical-cue
+    authoredForm: 雨
+    crosswalk: null
+  fiction: true
+  textRevision: e9fa779ad6d1fb844cb25e5dc0f0022e21d08fbf613af3b14ffeee2e39fd1dfa

@@ -1,0 +1,57 @@
+---
+id: story-en-u8098
+kind: mnemonic
+subject:
+  type: character
+  literal: 肘
+  codepoint: U+8098
+revision: 2923a1381d021e2268306edd2dcb53ba508dbe1c3878836d77fbb390d147ffa8
+localizedRevision: 0719670b8cad1ec21e42626f105a306c6f2f70b503861ea20883dd82849b81b5
+status: approved
+claimText: The tailor rolls the sleeve up one inch. A patch of bare flesh appears at the bend of my elbow, exactly
+  where she wants to put the patch.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agents (/root/origins_b; revisions by /root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='肘']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8098
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08098-g1; strokes=kvg:08098-s1,kvg:08098-s2,kvg:08098-s3,kvg:08098-s4
+- reference: kanjivg-8098
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08098-g2; strokes=kvg:08098-s5,kvg:08098-s6,kvg:08098-s7
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 2923a1381d021e2268306edd2dcb53ba508dbe1c3878836d77fbb390d147ffa8
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2cece4f1bbb55877848c1f17fb72ae2b14846f3ef049e266e218f67a19aee989|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2cece4f1bbb55877848c1f17fb72ae2b14846f3ef049e266e218f67a19aee989
+  rationale: Rolling the sleeve exactly an inch reveals flesh at the elbow's bend and marks the patch location.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='肘']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8098
+    occurrence: kvg:08098-g1
+    labelClaim: visual-u6708-flesh
+    authoredForm: 月
+    crosswalk: null
+  - structure: kv-8098
+    occurrence: kvg:08098-g2
+    labelClaim: visual-u5bf8-inch
+    authoredForm: 寸
+    crosswalk: null
+  fiction: true
+  textRevision: 0719670b8cad1ec21e42626f105a306c6f2f70b503861ea20883dd82849b81b5

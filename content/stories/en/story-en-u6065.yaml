@@ -1,0 +1,57 @@
+---
+id: story-en-u6065
+kind: mnemonic
+subject:
+  type: character
+  literal: 恥
+  codepoint: U+6065
+revision: cffd43b2201e85152cccf9092ca90bf82a9ca46b333dcc19e7b762d8af272f50
+localizedRevision: c140fb5a91d57b9e922cd5df99569b1741cf03501d5fd1c93c106988dbd8b0cc
+status: approved
+claimText: I hear my own cruel joke repeated. My ears burn, my heart sinks, and I wish I could take it back.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='恥']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6065
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06065-g1; strokes=kvg:06065-s1,kvg:06065-s2,kvg:06065-s3,kvg:06065-s4,kvg:06065-s5,kvg:06065-s6
+- reference: kanjivg-6065
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06065-g2; strokes=kvg:06065-s10,kvg:06065-s7,kvg:06065-s8,kvg:06065-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: cffd43b2201e85152cccf9092ca90bf82a9ca46b333dcc19e7b762d8af272f50
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dbacdc7befb5a083744db094992d20f234899c3c5e329115dc47332c39bc22d7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dbacdc7befb5a083744db094992d20f234899c3c5e329115dc47332c39bc22d7
+  rationale: Burning ears and a sinking heart follow hearing one’s own cruelty repeated, which distinguishes shame
+    from general sadness.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='恥']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6065
+    occurrence: kvg:06065-g1
+    labelClaim: visual-u8033-ear
+    authoredForm: 耳
+    crosswalk: null
+  - structure: kv-6065
+    occurrence: kvg:06065-g2
+    labelClaim: visual-u5fc3-heart
+    authoredForm: 心
+    crosswalk: null
+  fiction: true
+  textRevision: c140fb5a91d57b9e922cd5df99569b1741cf03501d5fd1c93c106988dbd8b0cc

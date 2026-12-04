@@ -1,0 +1,56 @@
+---
+id: story-en-u711a
+kind: mnemonic
+subject:
+  type: character
+  literal: 焚
+  codepoint: U+711A
+revision: d6848aa62d723247bdee2c9cab58dc8743fb1c006f53fb01d0b0a2490e1cf02a
+localizedRevision: 753a3be00769bae1993f2750b1f0683a21fcce47fd9614fff11aad87e799f221
+status: approved
+claimText: A fire burns through a grove, leaving a line of black stumps where the trees used to shade the path.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='焚']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-711a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0711a-g1; strokes=kvg:0711a-s1,kvg:0711a-s2,kvg:0711a-s3,kvg:0711a-s4,kvg:0711a-s5,kvg:0711a-s6,kvg:0711a-s7,kvg:0711a-s8
+- reference: kanjivg-711a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0711a-g4; strokes=kvg:0711a-s10,kvg:0711a-s11,kvg:0711a-s12,kvg:0711a-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer B
+  reviewedAt: '2026-12-03'
+  claimRevision: d6848aa62d723247bdee2c9cab58dc8743fb1c006f53fb01d0b0a2490e1cf02a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bf51e65bb5efc076d71d7a7b9d420578d29c374841a75286afd2ea189acd6ff2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bf51e65bb5efc076d71d7a7b9d420578d29c374841a75286afd2ea189acd6ff2
+  rationale: The fire consumes the grove, leaving enough visible aftermath to recall the act of burning.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='焚']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-711a
+    occurrence: kvg:0711a-g1
+    labelClaim: visual-u6797-grove
+    authoredForm: 林
+    crosswalk: null
+  - structure: kv-711a
+    occurrence: kvg:0711a-g4
+    labelClaim: visual-u706b-fire
+    authoredForm: 火
+    crosswalk: null
+  fiction: true
+  textRevision: 753a3be00769bae1993f2750b1f0683a21fcce47fd9614fff11aad87e799f221

@@ -1,0 +1,47 @@
+---
+id: story-en-u5263
+kind: mnemonic
+subject:
+  type: character
+  literal: 剣
+  codepoint: U+5263
+revision: 124ca3e391ea974a0a557da05a10269daf754dbbf83c35b79c8e7c30c1feeec2
+localizedRevision: 86b0c1c3b9d4481f034b5b5c4437a66011dac01a30ede939b8a40e6073062415
+status: approved
+claimText: A knife hangs beside a sword in the shop. The sword’s long blade casts a shadow down to the floor.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='剣']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-5263
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05263-g7; strokes=kvg:05263-s10,kvg:05263-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 124ca3e391ea974a0a557da05a10269daf754dbbf83c35b79c8e7c30c1feeec2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f0e818f5565ea7d1db0cc5edf89538206f433c6bbd64f7c0d639215a1832e510
+  rationale: The knife beside the floor-length blade makes the sword distinguishable by scale.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='剣']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-5263
+    occurrence: kvg:05263-g7
+    labelClaim: visual-u5202-knife
+    authoredForm: 刂
+    crosswalk: null
+  fiction: true
+  textRevision: 86b0c1c3b9d4481f034b5b5c4437a66011dac01a30ede939b8a40e6073062415

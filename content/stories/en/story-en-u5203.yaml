@@ -1,0 +1,57 @@
+---
+id: story-en-u5203
+kind: mnemonic
+subject:
+  type: character
+  literal: 刃
+  codepoint: U+5203
+revision: 66e465c482ccda9a9a8942bba9d6dce0426f9f872b5227069fd2341b61594c2d
+localizedRevision: d90a3052b5ef42a09278c6b7fc9e2c663877e772248dc4f99ad6db53846254b7
+status: approved
+claimText: The knife maker paints a single red dot beside the sharp edge. That's the side that parts the sheet of
+  paper.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='刃']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-5203
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05203-g1; strokes=kvg:05203-s1,kvg:05203-s2
+- reference: kanjivg-5203
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05203-g3; strokes=kvg:05203-s3
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 66e465c482ccda9a9a8942bba9d6dce0426f9f872b5227069fd2341b61594c2d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4359684509fa0966d10730ef9bd62b8f1fa924744313535c9916fe32b1162b51|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4359684509fa0966d10730ef9bd62b8f1fa924744313535c9916fe32b1162b51
+  rationale: The red dot marks the knife’s cutting side. Splitting the paper proves which edge it is.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='刃']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-5203
+    occurrence: kvg:05203-g1
+    labelClaim: visual-u5200-radical-cue
+    authoredForm: 刀
+    crosswalk: null
+  - structure: kv-5203
+    occurrence: kvg:05203-g3
+    labelClaim: visual-u4e36-stroke-cue
+    authoredForm: 丶
+    crosswalk: null
+  fiction: true
+  textRevision: d90a3052b5ef42a09278c6b7fc9e2c663877e772248dc4f99ad6db53846254b7

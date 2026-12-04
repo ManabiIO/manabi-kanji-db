@@ -1,0 +1,47 @@
+---
+id: story-en-u8c46
+kind: mnemonic
+subject:
+  type: character
+  literal: 豆
+  codepoint: U+8C46
+revision: 8bf100cc4224dc8c80b2231e0c75864587276940597c85e0f99090a9335ff0af
+localizedRevision: 0a455bc86acda55338004b565f51ec911a565ee368266c6f664ee3842910d3f4
+status: approved
+claimText: One toddler stuffs his mouth with beans. A green one falls out the moment he tries to say “more.”
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='豆']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8c46
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08c46-g3; strokes=kvg:08c46-s2,kvg:08c46-s3,kvg:08c46-s4
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 8bf100cc4224dc8c80b2231e0c75864587276940597c85e0f99090a9335ff0af
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d9b90e4308d47a562b519673ecb72f91a29be518ea7529bd1c64c255d5ddf311
+  rationale: The child tries to speak with a mouth full of beans and spills one distinctive green bean.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='豆']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8c46
+    occurrence: kvg:08c46-g3
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 0a455bc86acda55338004b565f51ec911a565ee368266c6f664ee3842910d3f4

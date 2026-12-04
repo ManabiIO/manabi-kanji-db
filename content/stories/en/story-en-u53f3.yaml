@@ -1,0 +1,57 @@
+---
+id: story-en-u53f3
+kind: mnemonic
+subject:
+  type: character
+  literal: 右
+  codepoint: U+53F3
+revision: 9875648b6ba021d8dfc334fe485f16887c77edda92d6ac48f3bc08fd7c278645
+localizedRevision: 4ebbf4c32908e1dccd91741921ccb18c495ea22b8915eb9a7b8d958f4761af1b
+status: approved
+claimText: A slash then crossbar holds a sign with a painted mouth. Take a right when you reach the sign at the
+  fork.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='右']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-53f3
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:053f3-g1; strokes=kvg:053f3-s1,kvg:053f3-s2
+- reference: kanjivg-53f3
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:053f3-g2; strokes=kvg:053f3-s3,kvg:053f3-s4,kvg:053f3-s5
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 9875648b6ba021d8dfc334fe485f16887c77edda92d6ac48f3bc08fd7c278645
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f188c7909e6e7dfc21d92879e758c59cbfad3423442cf199006dd42f106f46f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f188c7909e6e7dfc21d92879e758c59cbfad3423442cf199006dd42f106f46f
+  rationale: The painted mouth and slash-and-bar assembly make the right-turn landmark identifiable.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='右']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-53f3
+    occurrence: kvg:053f3-g1
+    labelClaim: visual-u4e06-slash-then-crossbar
+    authoredForm: 丆
+    crosswalk: null
+  - structure: kv-53f3
+    occurrence: kvg:053f3-g2
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 4ebbf4c32908e1dccd91741921ccb18c495ea22b8915eb9a7b8d958f4761af1b

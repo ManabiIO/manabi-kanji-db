@@ -1,0 +1,57 @@
+---
+id: story-en-u83dc
+kind: mnemonic
+subject:
+  type: character
+  literal: 菜
+  codepoint: U+83DC
+revision: d1df4a885dd1e8e348dfa5eeef373279e6a8836f45f6585704045b97e71a0890
+localizedRevision: 82a9f4fe54b3d2a84e1877e32b2459dda4942c83d73d61b4cab3df4ba9a1f767
+status: approved
+claimText: At the picnic, children roll dice on the grass to decide which vegetable goes in the soup. Six means
+  another whole cabbage.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='菜']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-83dc
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:083dc-g1; strokes=kvg:083dc-s1,kvg:083dc-s2,kvg:083dc-s3
+- reference: kanjivg-83dc
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:083dc-g2; strokes=kvg:083dc-s10,kvg:083dc-s11,kvg:083dc-s4,kvg:083dc-s5,kvg:083dc-s6,kvg:083dc-s7,kvg:083dc-s8,kvg:083dc-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer B
+  reviewedAt: '2026-12-03'
+  claimRevision: d1df4a885dd1e8e348dfa5eeef373279e6a8836f45f6585704045b97e71a0890
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3e2b0d0ac31455034a6b7cac79a4eb50910963295d44e71443f5b0bf200cad5f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3e2b0d0ac31455034a6b7cac79a4eb50910963295d44e71443f5b0bf200cad5f
+  rationale: The dice choose the vegetable and the grass places the children at their picnic.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='菜']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-83dc
+    occurrence: kvg:083dc-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-83dc
+    occurrence: kvg:083dc-g2
+    labelClaim: visual-u91c7-dice
+    authoredForm: 采
+    crosswalk: null
+  fiction: true
+  textRevision: 82a9f4fe54b3d2a84e1877e32b2459dda4942c83d73d61b4cab3df4ba9a1f767

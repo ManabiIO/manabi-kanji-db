@@ -1,0 +1,57 @@
+---
+id: story-en-u65bc
+kind: mnemonic
+subject:
+  type: character
+  literal: 於
+  codepoint: U+65BC
+revision: 4db82a99235f2327b80d4fe1be049412b227ea2eadca9e2f6faea991a359094c
+localizedRevision: 03f0a54e9656455187a03fa0c6a7cf0e4afc7deb52fa68ae557b0e06217f81bc
+status: approved
+claimText: On the map two short slanting marks show which direction to turn. Meet at the point where their lines
+  would cross behind the gate.
+targetLanguage: ja
+locale: en
+author:
+  name: Codex mnemonic draft author L2
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='於']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-65bc
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:065bc-g1; strokes=kvg:065bc-s1,kvg:065bc-s2,kvg:065bc-s3,kvg:065bc-s4
+- reference: kanjivg-65bc
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:065bc-g5; strokes=kvg:065bc-s7,kvg:065bc-s8
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 4db82a99235f2327b80d4fe1be049412b227ea2eadca9e2f6faea991a359094c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a9a58fc1ef85c0ba7cc221459b5d5d5e6fa7828e0af1b236b2dd943ee1626aa3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a9a58fc1ef85c0ba7cc221459b5d5d5e6fa7828e0af1b236b2dd943ee1626aa3
+  rationale: The two strokes indicate both travel direction and the point at which to meet.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='於']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-65bc
+    occurrence: kvg:065bc-g1
+    labelClaim: visual-u65b9-direction
+    authoredForm: 方
+    crosswalk: null
+  - structure: kv-65bc
+    occurrence: kvg:065bc-g5
+    labelClaim: visual-u51ab-stroke-cue
+    authoredForm: 冫
+    crosswalk: null
+  fiction: true
+  textRevision: 03f0a54e9656455187a03fa0c6a7cf0e4afc7deb52fa68ae557b0e06217f81bc

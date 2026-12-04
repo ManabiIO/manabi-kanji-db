@@ -1,0 +1,57 @@
+---
+id: story-en-u62bd
+kind: mnemonic
+subject:
+  type: character
+  literal: 抽
+  codepoint: U+62BD
+revision: 457fa359c7169bfcce0bb49baf386b51e55e2da134e88bd4cbcd5532064b28d6
+localizedRevision: a51c6d9bee418f9ca66cf89b266ff5f651fceecb479a8fc972546163be6c0602
+status: approved
+claimText: A hand pulls a red cord from the magician’s sleeve. The reason it keeps coming becomes clear when a whole
+  spool drops out.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='抽']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-62bd
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:062bd-g1; strokes=kvg:062bd-s1,kvg:062bd-s2,kvg:062bd-s3
+- reference: kanjivg-62bd
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:062bd-g2; strokes=kvg:062bd-s4,kvg:062bd-s5,kvg:062bd-s6,kvg:062bd-s7,kvg:062bd-s8
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer B
+  reviewedAt: '2026-12-03'
+  claimRevision: 457fa359c7169bfcce0bb49baf386b51e55e2da134e88bd4cbcd5532064b28d6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7c5b56eaf934c4bdc448a812b90ff236b5a932a099f62a94db460fa0ce69d3e8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7c5b56eaf934c4bdc448a812b90ff236b5a932a099f62a94db460fa0ce69d3e8
+  rationale: The hand pulls the cord, and the falling spool reveals the reason the pulling could continue.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='抽']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-62bd
+    occurrence: kvg:062bd-g1
+    labelClaim: visual-u624c-hand
+    authoredForm: 扌
+    crosswalk: null
+  - structure: kv-62bd
+    occurrence: kvg:062bd-g2
+    labelClaim: visual-u7531-reason
+    authoredForm: 由
+    crosswalk: null
+  fiction: true
+  textRevision: a51c6d9bee418f9ca66cf89b266ff5f651fceecb479a8fc972546163be6c0602

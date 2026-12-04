@@ -1,0 +1,64 @@
+---
+id: story-en-u8888
+kind: mnemonic
+subject:
+  type: character
+  literal: 袈
+  codepoint: U+8888
+revision: 4b43f29b124842705924dede032646f2e4c93f940595a939ceb4f4f7588f9e4b
+localizedRevision: b3bf57b8bfbbade81edbdfa667c55d49fd6614f9107db3d4a1aa2831802264c8
+status: approved
+claimText: The dresser has already finished the puppet’s everyday clothes. She adds a patchworked robe over one
+  shoulder, and the little monk steps onto the stage in his kesa.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjipedia-priority-0001748400-u8888
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: Kanjipedia 袈 > 漢字一字 > 意味 > sense 1. Unnumbered meaning, Sanskrit transcription in 袈裟; supplemental 袈裟
+    entry
+- reference: kanjipedia-word-0001748700
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: 袈裟 — word entry, headword reading and definition
+- reference: kanjivg-8888
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08888-g1; strokes=kvg:08888-s1,kvg:08888-s2,kvg:08888-s3,kvg:08888-s4,kvg:08888-s5
+- reference: kanjivg-8888
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08888-g4; strokes=kvg:08888-s10,kvg:08888-s11,kvg:08888-s6,kvg:08888-s7,kvg:08888-s8,kvg:08888-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: 4b43f29b124842705924dede032646f2e4c93f940595a939ceb4f4f7588f9e4b
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:0ed68fed8144ac3cb9c51338bdccf34151f06120495a5e7e338e41566523b2af|kanjipedia-citation-only:retrieved-2026-12-04:437562ce2943ca95e5f168200f79f38967c240ac9ad8bb9572bca2b062cdccfe|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c41b8d3a89d098fa9ded0d21e7aa1feca86c6381f09546c164b4353fb5e8781f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c41b8d3a89d098fa9ded0d21e7aa1feca86c6381f09546c164b4353fb5e8781f
+  rationale: Adding the patchworked garment to everyday clothes gives a kesa its own function; its form is also
+    documented in the word entry.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjipedia-priority-0001748400-u8888
+  targetSelector: Kanjipedia 袈 > 漢字一字 > 意味 > sense 1. Unnumbered meaning, Sanskrit transcription in 袈裟; supplemental
+    袈裟 entry
+  occurrences:
+  - structure: kv-8888
+    occurrence: kvg:08888-g1
+    labelClaim: visual-u52a0-add
+    authoredForm: 加
+    crosswalk: null
+  - structure: kv-8888
+    occurrence: kvg:08888-g4
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衣
+    crosswalk: null
+  fiction: true
+  textRevision: b3bf57b8bfbbade81edbdfa667c55d49fd6614f9107db3d4a1aa2831802264c8

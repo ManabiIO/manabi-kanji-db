@@ -1,0 +1,57 @@
+---
+id: story-en-u914e
+kind: mnemonic
+subject:
+  type: character
+  literal: 酎
+  codepoint: U+914E
+revision: ab4ad5a37e64deb7b614d1d33fa05f2804c1e895206a56af06d3dbab168c3ef6
+localizedRevision: 817c44af8826b8c849e920ad17262c2327b4974094039788458eb9eb145a002d
+status: approved
+claimText: At the tasting table, the host pours a little sweet-potato shochu into a glass. She stops at a single
+  horizontal stripe one inch from the bottom. The clear drink leaves the mark easy to see.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjipedia-priority-0004748700-u914e
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: Kanjipedia 酎 > 漢字一字 > 意味 > sense 2. Sense ②, distilled shochu; example 焼酎
+- reference: kanjivg-914e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0914e-g3; strokes=kvg:0914e-s6
+- reference: kanjivg-914e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0914e-g5; strokes=kvg:0914e-s10,kvg:0914e-s8,kvg:0914e-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: ab4ad5a37e64deb7b614d1d33fa05f2804c1e895206a56af06d3dbab168c3ef6
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:817e3886ad4692c598e0d52e21a2f97b7aef348cb90cbbb408331af45db92b23|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7ad1515d1ccc0ea67ba864945e412647c6c657dce375a600bc03d4b76861df1c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7ad1515d1ccc0ea67ba864945e412647c6c657dce375a600bc03d4b76861df1c
+  rationale: The stripe and measured inch on the glass give the two cues a real place in a shochu tasting.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjipedia-priority-0004748700-u914e
+  targetSelector: Kanjipedia 酎 > 漢字一字 > 意味 > sense 2. Sense ②, distilled shochu; example 焼酎
+  occurrences:
+  - structure: kv-914e
+    occurrence: kvg:0914e-g3
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-914e
+    occurrence: kvg:0914e-g5
+    labelClaim: visual-u5bf8-inch
+    authoredForm: 寸
+    crosswalk: null
+  fiction: true
+  textRevision: 817c44af8826b8c849e920ad17262c2327b4974094039788458eb9eb145a002d

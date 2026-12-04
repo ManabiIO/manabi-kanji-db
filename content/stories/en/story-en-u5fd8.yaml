@@ -1,0 +1,57 @@
+---
+id: story-en-u5fd8
+kind: mnemonic
+subject:
+  type: character
+  literal: 忘
+  codepoint: U+5FD8
+revision: 3ef573f59b729e4c1012475a8d9a33bb01f0e43b7d2e7cf2a7314363231542e9
+localizedRevision: 7851c45f1e64bffc481d4dc86bead04cbb144822ab9d2d00a616ed7e161b0b03
+status: approved
+claimText: A bright red heart hangs below the sign’s crossbar, with a short upright above it. I go back to check
+  what the sign said. I’ve forgotten the words, but I can still picture the heart below them.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='忘']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5fd8
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05fd8-g2; strokes=kvg:05fd8-s1,kvg:05fd8-s2
+- reference: kanjivg-5fd8
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05fd8-g5; strokes=kvg:05fd8-s4,kvg:05fd8-s5,kvg:05fd8-s6,kvg:05fd8-s7
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 3ef573f59b729e4c1012475a8d9a33bb01f0e43b7d2e7cf2a7314363231542e9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:545e50bbe1aaf3d999c83c24610b46429f99c00c9afa4145a2ca90b754c74741|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:545e50bbe1aaf3d999c83c24610b46429f99c00c9afa4145a2ca90b754c74741
+  rationale: The heart is placed beneath the sign and remains memorable after the words have been forgotten.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='忘']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5fd8
+    occurrence: kvg:05fd8-g2
+    labelClaim: visual-u4ea0-stroke-cue
+    authoredForm: 亠
+    crosswalk: null
+  - structure: kv-5fd8
+    occurrence: kvg:05fd8-g5
+    labelClaim: visual-u5fc3-heart
+    authoredForm: 心
+    crosswalk: null
+  fiction: true
+  textRevision: 7851c45f1e64bffc481d4dc86bead04cbb144822ab9d2d00a616ed7e161b0b03

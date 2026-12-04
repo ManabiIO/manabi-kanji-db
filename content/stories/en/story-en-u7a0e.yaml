@@ -1,0 +1,57 @@
+---
+id: story-en-u7a0e
+kind: mnemonic
+subject:
+  type: character
+  literal: 税
+  codepoint: U+7A0E
+revision: ddd3fb7125f3d75b8bad4d423217438cb12d65c10ab7c5889d8eb084228e9693
+localizedRevision: 9cf35a53c85ec137c87f2d190696984114727f4abf2bf62fece7853bbd82d1bd
+status: approved
+claimText: The tax collector takes one of every eight sacks of grain. The farmer lines up all eight to check the
+  count.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='税']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-7a0e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07a0e-g1; strokes=kvg:07a0e-s1,kvg:07a0e-s2,kvg:07a0e-s3,kvg:07a0e-s4,kvg:07a0e-s5
+- reference: kanjivg-7a0e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07a0e-g5; strokes=kvg:07a0e-s6,kvg:07a0e-s7
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: ddd3fb7125f3d75b8bad4d423217438cb12d65c10ab7c5889d8eb084228e9693
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:309e6fd467ee5f3e9ad52b6c3b21b8505cf226e7d75bde91f72d5ca008dce7b8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:309e6fd467ee5f3e9ad52b6c3b21b8505cf226e7d75bde91f72d5ca008dce7b8
+  rationale: Taking one of a counted set of eight grain sacks makes the tax an exact share.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='税']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-7a0e
+    occurrence: kvg:07a0e-g1
+    labelClaim: visual-u79be-grain
+    authoredForm: 禾
+    crosswalk: null
+  - structure: kv-7a0e
+    occurrence: kvg:07a0e-g5
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
+  fiction: true
+  textRevision: 9cf35a53c85ec137c87f2d190696984114727f4abf2bf62fece7853bbd82d1bd

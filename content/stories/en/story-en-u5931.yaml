@@ -1,0 +1,56 @@
+---
+id: story-en-u5931
+kind: mnemonic
+subject:
+  type: character
+  literal: 失
+  codepoint: U+5931
+revision: 310c44147cb941fcd1f61de38c5924f9beec67fa8e4b7003e2e234409408ea52
+localizedRevision: eac6eec4566806233dc1abd232f616253ea78e42130623781f667022cb08b1bb
+status: approved
+claimText: A big envelope sweeps left in the gust. I lose sight of it when it slips under the neighbor’s fence.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='失']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5931
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05931-g1; strokes=kvg:05931-s1
+- reference: kanjivg-5931
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05931-g3; strokes=kvg:05931-s3,kvg:05931-s4,kvg:05931-s5
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 310c44147cb941fcd1f61de38c5924f9beec67fa8e4b7003e2e234409408ea52
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:529deacec6ea5cb68f6bef1006fa8c941d88ead260dd54fab8f4785d3e0cf921|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:529deacec6ea5cb68f6bef1006fa8c941d88ead260dd54fab8f4785d3e0cf921
+  rationale: The envelope's leftward sweep ends behind the fence and the narrator loses it.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='失']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5931
+    occurrence: kvg:05931-g1
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  - structure: kv-5931
+    occurrence: kvg:05931-g3
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
+  fiction: true
+  textRevision: eac6eec4566806233dc1abd232f616253ea78e42130623781f667022cb08b1bb

@@ -1,0 +1,57 @@
+---
+id: story-en-u632f
+kind: mnemonic
+subject:
+  type: character
+  literal: 振
+  codepoint: U+632F
+revision: 825c3d1659f9d3e60438a46b8a9c6e683b84fac13b04566e2eb22a96dfa620bd
+localizedRevision: 3931ee19f50a3effe234ee8ec719f541c4e7aa8dc8f08c99cc8289f501c7b806
+status: approved
+claimText: From the cliff edge I wave a red glove in my hand. The boat below answers by rocking its lantern.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='振']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-632f
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0632f-g1; strokes=kvg:0632f-s1,kvg:0632f-s2,kvg:0632f-s3
+- reference: kanjivg-632f
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0632f-g3; strokes=kvg:0632f-s4,kvg:0632f-s5
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 825c3d1659f9d3e60438a46b8a9c6e683b84fac13b04566e2eb22a96dfa620bd
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae8c72f2d30c934e30565b5bc71d593ab1dcc7d5d95f19fb4d910810ce5e5d08|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae8c72f2d30c934e30565b5bc71d593ab1dcc7d5d95f19fb4d910810ce5e5d08
+  rationale: The raised hand waves from the cliff and receives a distant signal back, distinguishing a gesture from
+    a still pose.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='振']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-632f
+    occurrence: kvg:0632f-g1
+    labelClaim: visual-u624c-hand
+    authoredForm: 扌
+    crosswalk: null
+  - structure: kv-632f
+    occurrence: kvg:0632f-g3
+    labelClaim: visual-u5382-cliff
+    authoredForm: 厂
+    crosswalk: null
+  fiction: true
+  textRevision: 3931ee19f50a3effe234ee8ec719f541c4e7aa8dc8f08c99cc8289f501c7b806

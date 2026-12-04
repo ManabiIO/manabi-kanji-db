@@ -1,0 +1,57 @@
+---
+id: story-en-u8305
+kind: mnemonic
+subject:
+  type: character
+  literal: 茅
+  codepoint: U+8305
+revision: 6e99090f64d1c7c5632b4a66907ec03679f8160063e072ffb6351594bde81053
+localizedRevision: bbe8ff98598c28b9a1481ef1ac64215f77519733ca29c79136e14a702945257b
+status: approved
+claimText: The gardener lays a halberd beside the tall clump of miscanthus. Even the spear point falls short of
+  its silvery grass plumes.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='茅']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8305
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08305-g1; strokes=kvg:08305-s1,kvg:08305-s2,kvg:08305-s3
+- reference: kanjivg-8305
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08305-g2; strokes=kvg:08305-s4,kvg:08305-s5,kvg:08305-s6,kvg:08305-s7,kvg:08305-s8
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: 6e99090f64d1c7c5632b4a66907ec03679f8160063e072ffb6351594bde81053
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e52e5a4dcc242fe1b8bffe1cd015f69285560b8f48b0a972b7d81a41aeb81327|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e52e5a4dcc242fe1b8bffe1cd015f69285560b8f48b0a972b7d81a41aeb81327
+  rationale: The halberd supplies a clear scale for the tall grass and the silvery plumes help identify miscanthus.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='茅']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8305
+    occurrence: kvg:08305-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-8305
+    occurrence: kvg:08305-g2
+    labelClaim: visual-u77db-radical-cue
+    authoredForm: 矛
+    crosswalk: null
+  fiction: true
+  textRevision: bbe8ff98598c28b9a1481ef1ac64215f77519733ca29c79136e14a702945257b

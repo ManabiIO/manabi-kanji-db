@@ -1,0 +1,57 @@
+---
+id: story-en-u97fb
+kind: mnemonic
+subject:
+  type: character
+  literal: 韻
+  codepoint: U+97FB
+revision: 88b8948a8600780180ccac94672c90dcf803c887e64c1e4399d704ed0f3d04c4
+localizedRevision: 214687da21dd2f42ce6d9b33255ee943e1f7e29fd4f3a9ed4edbac3d8f4c279f
+status: approved
+claimText: The child says two words aloud and listens to their final sounds. Her mouth ends both in the same shape,
+  and she hears the rhyme.
+targetLanguage: ja
+locale: en
+author:
+  name: Codex mnemonic draft author I
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='韻']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-97fb
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:097fb-g1; strokes=kvg:097fb-s1,kvg:097fb-s2,kvg:097fb-s3,kvg:097fb-s4,kvg:097fb-s5,kvg:097fb-s6,kvg:097fb-s7,kvg:097fb-s8,kvg:097fb-s9
+- reference: kanjivg-97fb
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:097fb-g7; strokes=kvg:097fb-s10,kvg:097fb-s11,kvg:097fb-s12
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 88b8948a8600780180ccac94672c90dcf803c887e64c1e4399d704ed0f3d04c4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bc7c2e8c7d04a5c76173629c5c47e7b37356dd3fc1a62ed50b0c6a734f85ffb1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bc7c2e8c7d04a5c76173629c5c47e7b37356dd3fc1a62ed50b0c6a734f85ffb1
+  rationale: Two words end with matching sounds and mouth movements, which directly demonstrates rhyme.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='韻']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-97fb
+    occurrence: kvg:097fb-g1
+    labelClaim: visual-u97f3-sound
+    authoredForm: 音
+    crosswalk: null
+  - structure: kv-97fb
+    occurrence: kvg:097fb-g7
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 214687da21dd2f42ce6d9b33255ee943e1f7e29fd4f3a9ed4edbac3d8f4c279f

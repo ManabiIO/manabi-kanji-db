@@ -1,0 +1,57 @@
+---
+id: story-en-u60aa
+kind: mnemonic
+subject:
+  type: character
+  literal: 悪
+  codepoint: U+60AA
+revision: 676922db5ce00802c8f2021685e191a5b60c90667fef0ddbb5730b65b6f3b843
+localizedRevision: fa11da0da5f109c353809df6a78b3c8cd3e087047c30f354079342661d483ebc
+status: approved
+claimText: The toy villain has a heart-shaped switch. Press it and his mouth spits out bad advice that gets every
+  puppet into trouble.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='悪']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-60aa
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:060aa-g6; strokes=kvg:060aa-s10,kvg:060aa-s11,kvg:060aa-s8,kvg:060aa-s9
+- reference: kanjivg-60aa
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:060aa-g4; strokes=kvg:060aa-s2,kvg:060aa-s3,kvg:060aa-s4
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 676922db5ce00802c8f2021685e191a5b60c90667fef0ddbb5730b65b6f3b843
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:474d5df9d244de814a21c13cfb49d0541527834f31c15f069e01f95729cca0e6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:474d5df9d244de814a21c13cfb49d0541527834f31c15f069e01f95729cca0e6
+  rationale: The heart switch activates the villain’s mouth, and the bad advice produces trouble for the other puppets.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='悪']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-60aa
+    occurrence: kvg:060aa-g6
+    labelClaim: visual-u5fc3-heart
+    authoredForm: 心
+    crosswalk: null
+  - structure: kv-60aa
+    occurrence: kvg:060aa-g4
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: fa11da0da5f109c353809df6a78b3c8cd3e087047c30f354079342661d483ebc

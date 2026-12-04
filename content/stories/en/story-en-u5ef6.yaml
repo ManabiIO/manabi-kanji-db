@@ -1,0 +1,48 @@
+---
+id: story-en-u5ef6
+kind: mnemonic
+subject:
+  type: character
+  literal: 延
+  codepoint: U+5EF6
+revision: ebd1e6abffc31ea0de1eda95704b9d374a4676badaf4c1541932bd167cc4d764
+localizedRevision: 75d69dfba32e5160ee134c86c59f7482f44548182e7f996e66a40a3636071d15
+status: approved
+claimText: A child keeps adding stops to the route because each one prolongs the ride. At the last stop, the conductor
+  lets her ring the bell herself.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='延']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5ef6
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05ef6-g3; strokes=kvg:05ef6-s2,kvg:05ef6-s3,kvg:05ef6-s4,kvg:05ef6-s5
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: ebd1e6abffc31ea0de1eda95704b9d374a4676badaf4c1541932bd167cc4d764
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7be1f701f3e4b2b2f41bb8d069f503c3bbb9066c5d765a66239165f91577f86a
+  rationale: Adding stops lengthens a route the child explicitly wants to prolong.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='延']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5ef6
+    occurrence: kvg:05ef6-g3
+    labelClaim: visual-u6b62-radical-cue
+    authoredForm: 止
+    crosswalk: null
+  fiction: true
+  textRevision: 75d69dfba32e5160ee134c86c59f7482f44548182e7f996e66a40a3636071d15

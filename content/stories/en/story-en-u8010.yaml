@@ -1,0 +1,48 @@
+---
+id: story-en-u8010
+kind: mnemonic
+subject:
+  type: character
+  literal: 耐
+  codepoint: U+8010
+revision: 9af2604a8c94fc9243818f0ccd0beeaa608754b834026ad95beb899b4a309c9a
+localizedRevision: 53c726a275b14e35250d0d71882f9ee54269847d7a65a0272c2acfc36b5cb794
+status: approved
+claimText: The old weathervane has endured so many storms that the roof under it has sunk an inch. It still turns
+  every time the wind shifts.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='耐']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-8010
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08010-g4; strokes=kvg:08010-s7,kvg:08010-s8,kvg:08010-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 9af2604a8c94fc9243818f0ccd0beeaa608754b834026ad95beb899b4a309c9a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0bb64f8dbdd17d827136596e11356b5cda60344fb7d6946ef5fd915d8a148e60
+  rationale: The sunk roof shows time and weather, while the weathervane's continued movement demonstrates endurance.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='耐']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-8010
+    occurrence: kvg:08010-g4
+    labelClaim: visual-u5bf8-inch
+    authoredForm: 寸
+    crosswalk: null
+  fiction: true
+  textRevision: 53c726a275b14e35250d0d71882f9ee54269847d7a65a0272c2acfc36b5cb794

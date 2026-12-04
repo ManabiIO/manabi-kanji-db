@@ -1,0 +1,56 @@
+---
+id: story-en-u55ab
+kind: mnemonic
+subject:
+  type: character
+  literal: 喫
+  codepoint: U+55AB
+revision: 5a10b53cbd268a973ae8d4c301e9404f6ba29837e581c0212cef7cdcc162c897
+localizedRevision: 3d0a613920a6fd6530861dab2d083d5ca184486b46183c0777500a51263a9a65
+status: approved
+claimText: The diner opens his mouth to eat the big sandwich. The top half slips out and lands on his napkin.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='喫']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-55ab
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:055ab-g1; strokes=kvg:055ab-s1,kvg:055ab-s2,kvg:055ab-s3
+- reference: kanjivg-55ab
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:055ab-g6; strokes=kvg:055ab-s10,kvg:055ab-s11,kvg:055ab-s12
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 5a10b53cbd268a973ae8d4c301e9404f6ba29837e581c0212cef7cdcc162c897
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50273772dfe7379b4fcb7a42e2da93114ee228585af4241736dc4eb66202c2a7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50273772dfe7379b4fcb7a42e2da93114ee228585af4241736dc4eb66202c2a7
+  rationale: The big sandwich partly escapes the diner's mouth as he tries to eat it.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='喫']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-55ab
+    occurrence: kvg:055ab-g1
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-55ab
+    occurrence: kvg:055ab-g6
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
+  fiction: true
+  textRevision: 3d0a613920a6fd6530861dab2d083d5ca184486b46183c0777500a51263a9a65

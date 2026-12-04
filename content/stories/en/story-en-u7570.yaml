@@ -1,0 +1,58 @@
+---
+id: story-en-u7570
+kind: mnemonic
+subject:
+  type: character
+  literal: 異
+  codepoint: U+7570
+revision: a2256f3d4ae92a37dda568475a46f102de86bb4b1443e8d4a95229a5da78bc91
+localizedRevision: d6ee723d3e19a1ea02b13fd508696b799275dae3fc2acda18e82c7d830eeb9b1
+status: approved
+claimText: Eight scarecrows stand in the rice field. Seven wear straw hats. The one in a diving helmet is unmistakably
+  different.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='異']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-7570
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07570-g1; strokes=kvg:07570-s1,kvg:07570-s2,kvg:07570-s3,kvg:07570-s4,kvg:07570-s5
+- reference: kanjivg-7570
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07570-g4; strokes=kvg:07570-s10,kvg:07570-s11
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: a2256f3d4ae92a37dda568475a46f102de86bb4b1443e8d4a95229a5da78bc91
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:138a8259273417b8e24aac534fb735f1dbf5269678a455c4ecb1eaad4c7f7299|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:138a8259273417b8e24aac534fb735f1dbf5269678a455c4ecb1eaad4c7f7299
+  rationale: One of the eight scarecrows in the rice field has a diving helmet instead of a straw hat, making the
+    difference stand out.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='異']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-7570
+    occurrence: kvg:07570-g1
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  - structure: kv-7570
+    occurrence: kvg:07570-g4
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
+  fiction: true
+  textRevision: d6ee723d3e19a1ea02b13fd508696b799275dae3fc2acda18e82c7d830eeb9b1

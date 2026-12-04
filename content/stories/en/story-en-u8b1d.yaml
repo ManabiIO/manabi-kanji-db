@@ -1,0 +1,57 @@
+---
+id: story-en-u8b1d
+kind: mnemonic
+subject:
+  type: character
+  literal: 謝
+  codepoint: U+8B1D
+revision: 429fa062721eb7bf36efb04aa741e2109d0f048e80ec650a95d7232f0354f355
+localizedRevision: e10e71a818caa7f8162c3458297f3831e78233e51db8bf30490aff3fe73f3890
+status: approved
+claimText: My model bridge is an inch too short. Instead of hiding the gap, I find the words to apologize to the
+  team.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='謝']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8b1d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08b1d-g1; strokes=kvg:08b1d-s1,kvg:08b1d-s2,kvg:08b1d-s3,kvg:08b1d-s4,kvg:08b1d-s5,kvg:08b1d-s6,kvg:08b1d-s7
+- reference: kanjivg-8b1d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08b1d-g5; strokes=kvg:08b1d-s15,kvg:08b1d-s16,kvg:08b1d-s17
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 429fa062721eb7bf36efb04aa741e2109d0f048e80ec650a95d7232f0354f355
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cfb749af19435f74d1b94887ea395132a3ef3ac59e765fbbd287dd1fc02b70a9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cfb749af19435f74d1b94887ea395132a3ef3ac59e765fbbd287dd1fc02b70a9
+  rationale: The inch-wide error calls for an apology, and the speaker explicitly chooses words to give it.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='謝']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8b1d
+    occurrence: kvg:08b1d-g1
+    labelClaim: visual-u8a00-word
+    authoredForm: 言
+    crosswalk: null
+  - structure: kv-8b1d
+    occurrence: kvg:08b1d-g5
+    labelClaim: visual-u5bf8-inch
+    authoredForm: 寸
+    crosswalk: null
+  fiction: true
+  textRevision: e10e71a818caa7f8162c3458297f3831e78233e51db8bf30490aff3fe73f3890

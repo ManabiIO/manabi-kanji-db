@@ -1,0 +1,56 @@
+---
+id: story-en-u9418
+kind: mnemonic
+subject:
+  type: character
+  literal: 鐘
+  codepoint: U+9418
+revision: fd6ccaa6a46aa00a535db6dbba1d967ea4d32724e2dfb1f90d86036aee863570
+localizedRevision: d4def82f27098177c8d81e6390be1c580555f59198a20319e4122578968657bc
+status: approved
+claimText: The metal bell rings across the village. At the second chime, every window along the square opens.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='鐘']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-9418
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09418-g1; strokes=kvg:09418-s1,kvg:09418-s2,kvg:09418-s3,kvg:09418-s4,kvg:09418-s5,kvg:09418-s6,kvg:09418-s7,kvg:09418-s8
+- reference: kanjivg-9418
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09418-g6; strokes=kvg:09418-s14,kvg:09418-s15,kvg:09418-s16,kvg:09418-s17,kvg:09418-s18,kvg:09418-s19,kvg:09418-s20
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: fd6ccaa6a46aa00a535db6dbba1d967ea4d32724e2dfb1f90d86036aee863570
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9f6a53949e1cae8c5c87ba2d717c8e915471d590e892522942f51da2717ddc36|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9f6a53949e1cae8c5c87ba2d717c8e915471d590e892522942f51da2717ddc36
+  rationale: The metal object identifies itself with a bell's characteristic repeated sound in the village.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='鐘']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-9418
+    occurrence: kvg:09418-g1
+    labelClaim: visual-u91d1-metal
+    authoredForm: 金
+    crosswalk: null
+  - structure: kv-9418
+    occurrence: kvg:09418-g6
+    labelClaim: visual-u91cc-radical-cue
+    authoredForm: 里
+    crosswalk: null
+  fiction: true
+  textRevision: d4def82f27098177c8d81e6390be1c580555f59198a20319e4122578968657bc

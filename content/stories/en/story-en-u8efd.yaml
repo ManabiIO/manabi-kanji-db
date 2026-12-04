@@ -1,0 +1,56 @@
+---
+id: story-en-u8efd
+kind: mnemonic
+subject:
+  type: character
+  literal: 軽
+  codepoint: U+8EFD
+revision: f0a9eae4284a2158c61aca2bd188465e6a5fa21e73fb4ef446b9221fa84cb75b
+localizedRevision: adcf47a3c3895aced548106a9ca859984f4e1404d6c3a1bac759b2d74e508fa8
+status: approved
+claimText: The car touches the cross on a base so lightly that the paper sign at the top barely moves.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='軽']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8efd
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08efd-g1; strokes=kvg:08efd-s1,kvg:08efd-s2,kvg:08efd-s3,kvg:08efd-s4,kvg:08efd-s5,kvg:08efd-s6,kvg:08efd-s7
+- reference: kanjivg-8efd
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08efd-g4; strokes=kvg:08efd-s10,kvg:08efd-s11,kvg:08efd-s12
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: f0a9eae4284a2158c61aca2bd188465e6a5fa21e73fb4ef446b9221fa84cb75b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:45c29258560ebc392c3171e590c426e5273565aa2bcadf9d763ac4c85d60894d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:45c29258560ebc392c3171e590c426e5273565aa2bcadf9d763ac4c85d60894d
+  rationale: The barely moving paper shows how lightly the car touched the marker.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='軽']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8efd
+    occurrence: kvg:08efd-g1
+    labelClaim: visual-u8eca-car
+    authoredForm: 車
+    crosswalk: null
+  - structure: kv-8efd
+    occurrence: kvg:08efd-g4
+    labelClaim: visual-u571f-stroke-cue
+    authoredForm: 土
+    crosswalk: null
+  fiction: true
+  textRevision: adcf47a3c3895aced548106a9ca859984f4e1404d6c3a1bac759b2d74e508fa8

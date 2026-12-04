@@ -1,0 +1,52 @@
+---
+id: story-en-u6328
+kind: mnemonic
+subject:
+  type: character
+  literal: 挨
+  codepoint: U+6328
+revision: 2b975b78f58cdf3ef3ab1951d04dfc44bdc38df3a3a5212a97ee6d666b96f8b6
+localizedRevision: 07fa1c722d27792bd3afa6cce750aec70bae133254a9467bb93921463ae9819f
+status: approved
+claimText: The usher raises her hand to beckon the last visitor. As he approaches the doorway, she bows and gives
+  him the same greeting as the first.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='挨']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjipedia-priority-0000019000
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: 挨, character sense 2
+- reference: kanjivg-6328
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06328-g1; strokes=kvg:06328-s1,kvg:06328-s2,kvg:06328-s3
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: 2b975b78f58cdf3ef3ab1951d04dfc44bdc38df3a3a5212a97ee6d666b96f8b6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:995fa54827e6722686b7d1e082ef12d22a5b08e992c35551b02e008a574e1a81|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d9199410eb6cb802fdefe789292597d8b4f977a16578f9b354bf715a0ec52f17
+  rationale: The beckoning hand makes the visitor physically approach before the greeting begins.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='挨']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6328
+    occurrence: kvg:06328-g1
+    labelClaim: visual-u624c-hand
+    authoredForm: 扌
+    crosswalk: null
+  fiction: true
+  textRevision: 07fa1c722d27792bd3afa6cce750aec70bae133254a9467bb93921463ae9819f

@@ -1,0 +1,57 @@
+---
+id: story-en-u9f3b
+kind: mnemonic
+subject:
+  type: character
+  literal: 鼻
+  codepoint: U+9F3B
+revision: 18b7026a255a8f41ba8ae67beef06edab4f1e80805cbbf3ab159fd863936aa62
+localizedRevision: 9df00e0ca75e2def326409498933517a3d50c432b2692f0d172305c125989da8
+status: approved
+claimText: I recognize myself in the class mask when I see the painted nose. It still has the pale mark from falling
+  in the rice field.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='鼻']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-9f3b
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09f3b-g1; strokes=kvg:09f3b-s1,kvg:09f3b-s2,kvg:09f3b-s3,kvg:09f3b-s4,kvg:09f3b-s5,kvg:09f3b-s6
+- reference: kanjivg-9f3b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09f3b-g4; strokes=kvg:09f3b-s10,kvg:09f3b-s11,kvg:09f3b-s7,kvg:09f3b-s8,kvg:09f3b-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 18b7026a255a8f41ba8ae67beef06edab4f1e80805cbbf3ab159fd863936aa62
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae492e798b5b6e03708b609b13cd05cb62ca020f27db6a544673109601e4b25e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae492e798b5b6e03708b609b13cd05cb62ca020f27db6a544673109601e4b25e
+  rationale: The detail from the rice-field fall lets the narrator recognize their own nose.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='鼻']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-9f3b
+    occurrence: kvg:09f3b-g1
+    labelClaim: visual-u81ea-radical-cue
+    authoredForm: 自
+    crosswalk: null
+  - structure: kv-9f3b
+    occurrence: kvg:09f3b-g4
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  fiction: true
+  textRevision: 9df00e0ca75e2def326409498933517a3d50c432b2692f0d172305c125989da8

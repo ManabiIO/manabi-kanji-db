@@ -1,0 +1,47 @@
+---
+id: story-en-u8cab
+kind: mnemonic
+subject:
+  type: character
+  literal: 貫
+  codepoint: U+8CAB
+revision: 6f0563648ffb24b25189b15cc8cfb46d37a60a721e15671d978502c5a25b1d01
+localizedRevision: aef0fe81ed9a30cc182332033c84c4bb537ed46a042d6e401872d6d4bac9e74a
+status: approved
+claimText: A thin awl pierces the shell. Hold it up to the light and a dot of sky shows through the new hole.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='貫']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8cab
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08cab-g2; strokes=kvg:08cab-s10,kvg:08cab-s11,kvg:08cab-s5,kvg:08cab-s6,kvg:08cab-s7,kvg:08cab-s8,kvg:08cab-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 6f0563648ffb24b25189b15cc8cfb46d37a60a721e15671d978502c5a25b1d01
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e929fbbbbc272bf0271c826d6bf0d1dffdec99db4715049c3bb7f205ee6d8991
+  rationale: Light through the shell proves the piercing went all the way through.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='貫']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8cab
+    occurrence: kvg:08cab-g2
+    labelClaim: visual-u8c9d-shell
+    authoredForm: 貝
+    crosswalk: null
+  fiction: true
+  textRevision: aef0fe81ed9a30cc182332033c84c4bb537ed46a042d6e401872d6d4bac9e74a

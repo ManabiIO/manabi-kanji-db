@@ -1,0 +1,58 @@
+---
+id: story-en-u6666
+kind: mnemonic
+subject:
+  type: character
+  literal: 晦
+  codepoint: U+6666
+revision: a86b9711b79eccd435acb2bb01e8d300ddca8cf3be908562fcc004d57d2f07f4
+localizedRevision: bea5a2d423ca7717763c9212a90be77a8d6ecec9635d14559cfb045983bcaa7a
+status: approved
+claimText: The sun reaches the mouth of the old tunnel every afternoon. As soon as it drops behind the ridge, the
+  tunnel goes dark enough that even the white stones disappear.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='晦']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6666
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06666-g1; strokes=kvg:06666-s1,kvg:06666-s2,kvg:06666-s3,kvg:06666-s4
+- reference: kanjivg-6666
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06666-g2; strokes=kvg:06666-s10,kvg:06666-s11,kvg:06666-s5,kvg:06666-s6,kvg:06666-s7,kvg:06666-s8,kvg:06666-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: a86b9711b79eccd435acb2bb01e8d300ddca8cf3be908562fcc004d57d2f07f4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:19052b29605e7a551ff1c93635164aa3ec5963ddf8fddbbe60fa836e2ff34a8f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:19052b29605e7a551ff1c93635164aa3ec5963ddf8fddbbe60fa836e2ff34a8f
+  rationale: The same sun lights the tunnel each day, and the sudden darkness becomes visible when the white stones
+    disappear.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='晦']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6666
+    occurrence: kvg:06666-g1
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-6666
+    occurrence: kvg:06666-g2
+    labelClaim: visual-u6bce-every
+    authoredForm: 毎
+    crosswalk: null
+  fiction: true
+  textRevision: bea5a2d423ca7717763c9212a90be77a8d6ecec9635d14559cfb045983bcaa7a

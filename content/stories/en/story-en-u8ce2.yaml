@@ -1,0 +1,58 @@
+---
+id: story-en-u8ce2
+kind: mnemonic
+subject:
+  type: character
+  literal: 賢
+  codepoint: U+8CE2
+revision: f90f375ad58b28e616ca785d3eed99149a76705922bcbd624228f0b51d337325
+localizedRevision: 768b8c43a08a009afb53bd63e2963e8a1945f6dc4204c60c448a9ec42a5e1d62
+status: approved
+claimText: Two crossed paths lie ahead, one with a bend that hides the far bank. The wise guide drops a shell there
+  first; the splash tells her the path is under water.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic author (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='賢']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-8ce2
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08ce2-g3; strokes=kvg:08ce2-s8,kvg:08ce2-s9
+- reference: kanjivg-8ce2
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08ce2-g4; strokes=kvg:08ce2-s10,kvg:08ce2-s11,kvg:08ce2-s12,kvg:08ce2-s13,kvg:08ce2-s14,kvg:08ce2-s15,kvg:08ce2-s16
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: f90f375ad58b28e616ca785d3eed99149a76705922bcbd624228f0b51d337325
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a9225ce3d0ef83fce4fd8ddc1f77c5c980b2baddf1b3b1a6f19e1ebb1cbf325f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a9225ce3d0ef83fce4fd8ddc1f77c5c980b2baddf1b3b1a6f19e1ebb1cbf325f
+  rationale: The shell probes the dangerous crossing without exposing anyone to it, making the guide’s choice an
+    act of judgment.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='賢']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-8ce2
+    occurrence: kvg:08ce2-g3
+    labelClaim: visual-u53c8-stroke-cue
+    authoredForm: 又
+    crosswalk: null
+  - structure: kv-8ce2
+    occurrence: kvg:08ce2-g4
+    labelClaim: visual-u8c9d-shell
+    authoredForm: 貝
+    crosswalk: null
+  fiction: true
+  textRevision: 768b8c43a08a009afb53bd63e2963e8a1945f6dc4204c60c448a9ec42a5e1d62

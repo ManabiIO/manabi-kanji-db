@@ -1,0 +1,57 @@
+---
+id: story-en-u7815
+kind: mnemonic
+subject:
+  type: character
+  literal: 砕
+  codepoint: U+7815
+revision: f7a0ce9d07e81ced7ad979191066e9b19644c96f1ac17e02f02a5ac12263b1ef
+localizedRevision: e699cfbe7b2bf3bea41d2448a8da0df084eaa9906a493db8716f10ac4b9d77c2
+status: approved
+claimText: Nine walnuts sit on the paving stone. A falling hammer smashes them into flakes, leaving the marks of
+  nine shells behind.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='砕']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-7815
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07815-g1; strokes=kvg:07815-s1,kvg:07815-s2,kvg:07815-s3,kvg:07815-s4,kvg:07815-s5
+- reference: kanjivg-7815
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07815-g4; strokes=kvg:07815-s6,kvg:07815-s7
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: f7a0ce9d07e81ced7ad979191066e9b19644c96f1ac17e02f02a5ac12263b1ef
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:228a8cdc0f9de4b508f8e1f93fdc2453b02f5ce12e98442b94dcc04b82c4a32c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:228a8cdc0f9de4b508f8e1f93fdc2453b02f5ce12e98442b94dcc04b82c4a32c
+  rationale: The stone supports the nine walnuts, and the impact reduces them to fragments.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='砕']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-7815
+    occurrence: kvg:07815-g1
+    labelClaim: visual-u77f3-radical-cue
+    authoredForm: 石
+    crosswalk: null
+  - structure: kv-7815
+    occurrence: kvg:07815-g4
+    labelClaim: visual-u4e5d-nine
+    authoredForm: 九
+    crosswalk: null
+  fiction: true
+  textRevision: e699cfbe7b2bf3bea41d2448a8da0df084eaa9906a493db8716f10ac4b9d77c2

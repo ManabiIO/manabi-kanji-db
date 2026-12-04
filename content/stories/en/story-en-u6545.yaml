@@ -1,0 +1,57 @@
+---
+id: story-en-u6545
+kind: mnemonic
+subject:
+  type: character
+  literal: 故
+  codepoint: U+6545
+revision: 96ec6f2c0d4d67152b7f950cd325a1b01e671f5382d9447a600f1bb1f5c1e126
+localizedRevision: eee8c346dcaf8df614db80daee8e16c155bb341c7d3453b4b316231d58a009d5
+status: approved
+claimText: The witness opens her mouth to explain the cause of the burst pipe. Two crossed strokes on her diagram
+  mark the place where it split.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='故']/reading_meaning/rmgroup[1]/meaning[5]
+- reference: kanjivg-6545
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06545-g3; strokes=kvg:06545-s3,kvg:06545-s4,kvg:06545-s5
+- reference: kanjivg-6545
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06545-g6; strokes=kvg:06545-s8,kvg:06545-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 96ec6f2c0d4d67152b7f950cd325a1b01e671f5382d9447a600f1bb1f5c1e126
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:52199b37746c9500b75116ac3bd536da8b2c37b5fcdd34cd6b759582636137c1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:52199b37746c9500b75116ac3bd536da8b2c37b5fcdd34cd6b759582636137c1
+  rationale: The witness's explanation and crossed marks let the learner locate the cause of the leak.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='故']/reading_meaning/rmgroup[1]/meaning[5]
+  occurrences:
+  - structure: kv-6545
+    occurrence: kvg:06545-g3
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-6545
+    occurrence: kvg:06545-g6
+    labelClaim: visual-u4e42-stroke-cue
+    authoredForm: 乂
+    crosswalk: null
+  fiction: true
+  textRevision: eee8c346dcaf8df614db80daee8e16c155bb341c7d3453b4b316231d58a009d5

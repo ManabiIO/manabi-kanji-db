@@ -1,0 +1,57 @@
+---
+id: story-en-u6700
+kind: mnemonic
+subject:
+  type: character
+  literal: 最
+  codepoint: U+6700
+revision: f60884d44cc48e762710e519d5b564f8663d3018ebdf43628a771beaf3a504bc
+localizedRevision: b6bf40564a4be418f848c4bb39fdb0ad5df4f2e999c4236325451b82a94fabae
+status: approved
+claimText: On the long bus ride one ear faces the sunny window and one faces the aisle. Guess which ear gets the
+  most sun.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='最']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-6700
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06700-g1; strokes=kvg:06700-s1,kvg:06700-s2,kvg:06700-s3,kvg:06700-s4
+- reference: kanjivg-6700
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06700-g3; strokes=kvg:06700-s10,kvg:06700-s5,kvg:06700-s6,kvg:06700-s7,kvg:06700-s8,kvg:06700-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer I
+  reviewedAt: '2026-12-03'
+  claimRevision: f60884d44cc48e762710e519d5b564f8663d3018ebdf43628a771beaf3a504bc
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:519ac8223c4f095350aecf54d28e3afb41a3ef1971795fd309ed01d841d14e30|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:519ac8223c4f095350aecf54d28e3afb41a3ef1971795fd309ed01d841d14e30
+  rationale: The sunny window and the comparison between the two ears give a clear maximum amount of sun.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='最']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-6700
+    occurrence: kvg:06700-g1
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-6700
+    occurrence: kvg:06700-g3
+    labelClaim: visual-u8033-ear
+    authoredForm: 耳
+    crosswalk: null
+  fiction: true
+  textRevision: b6bf40564a4be418f848c4bb39fdb0ad5df4f2e999c4236325451b82a94fabae

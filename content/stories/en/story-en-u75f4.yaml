@@ -1,0 +1,61 @@
+---
+id: story-en-u75f4
+kind: mnemonic
+subject:
+  type: character
+  literal: 痴
+  codepoint: U+75F4
+revision: 6b7e5439419666b6fde7672b1166caf3127365d0f2d58eb4567a9e2819498e65
+localizedRevision: b8cf958ca3c41d063af7412277b60d4e377e52051123fd6dab006cd92f33c21b
+status: approved
+claimText: The archer tells the wind to stop blowing, his mouth wide open. His arrow lands in the next lane while
+  he is still shouting; even he can see how foolish that was.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic author (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='痴']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjipedia-priority-0004684100-u75f4
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: 痴 — sense 1, foolishness
+- reference: kanjivg-75f4
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:075f4-g6; strokes=kvg:075f4-s11,kvg:075f4-s12,kvg:075f4-s13
+- reference: kanjivg-75f4
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:075f4-g3; strokes=kvg:075f4-s10,kvg:075f4-s6,kvg:075f4-s7,kvg:075f4-s8,kvg:075f4-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-04'
+  claimRevision: 6b7e5439419666b6fde7672b1166caf3127365d0f2d58eb4567a9e2819498e65
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:1ca1dbfed2cef3528cb9f345b5e86c2cff43f3134297723e43d1a4de98672ff4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9f029b139a5773f0c6d7b619a27486ea4764913fb1bdf0a7e4787fcaf95c1345|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9f029b139a5773f0c6d7b619a27486ea4764913fb1bdf0a7e4787fcaf95c1345
+  rationale: The open mouth’s futile demand and the misplaced arrow give the foolish behavior a visible result.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='痴']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-75f4
+    occurrence: kvg:075f4-g6
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-75f4
+    occurrence: kvg:075f4-g3
+    labelClaim: visual-u77e2-radical-cue
+    authoredForm: 矢
+    crosswalk: null
+  fiction: true
+  textRevision: b8cf958ca3c41d063af7412277b60d4e377e52051123fd6dab006cd92f33c21b

@@ -1,0 +1,57 @@
+---
+id: story-en-u5f7c
+kind: mnemonic
+subject:
+  type: character
+  literal: 彼
+  codepoint: U+5F7C
+revision: ef8d480eb106567dccb9e00f92a6607f5381e60774f0c3989a0c1a51c4d3afe7
+localizedRevision: 11c15ec3b0d2e2bcb2cfb346ea8fa59ac272fb21631d0bea470ad1275fe4abeb
+status: approved
+claimText: The presenter asks which twin painted green scales on their skin. The boy takes a step forward. His sister
+  points at him and says, “He did.”
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='彼']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5f7c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05f7c-g3; strokes=kvg:05f7c-s4,kvg:05f7c-s5,kvg:05f7c-s6,kvg:05f7c-s7,kvg:05f7c-s8
+- reference: kanjivg-5f7c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05f7c-g1; strokes=kvg:05f7c-s1,kvg:05f7c-s2,kvg:05f7c-s3
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: ef8d480eb106567dccb9e00f92a6607f5381e60774f0c3989a0c1a51c4d3afe7
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:20fc0370b9c433707788ad4e4af96e7550144ab2dc8e58f9e3eccab416845735|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:20fc0370b9c433707788ad4e4af96e7550144ab2dc8e58f9e3eccab416845735
+  rationale: The painted skin identifies the twin and the boy steps forward so “he” has a concrete referent.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='彼']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5f7c
+    occurrence: kvg:05f7c-g3
+    labelClaim: visual-u76ae-skin
+    authoredForm: 皮
+    crosswalk: null
+  - structure: kv-5f7c
+    occurrence: kvg:05f7c-g1
+    labelClaim: visual-u5f73-ka-radical
+    authoredForm: 彳
+    crosswalk: null
+  fiction: true
+  textRevision: 11c15ec3b0d2e2bcb2cfb346ea8fa59ac272fb21631d0bea470ad1275fe4abeb

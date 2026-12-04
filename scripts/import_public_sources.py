@@ -81,8 +81,9 @@ def reference(ref_id: str, source_id: str, url: str, external: str, locator: str
             "retrievedAt": RETRIEVED_AT, "supports": supports}
 
 
-def read_kanjidic(path: Path) -> tuple[list[dict], str, str]:
-    require_hash(path, KANJIDIC_SHA256)
+def read_kanjidic(path: Path, *, sha256: str = KANJIDIC_SHA256,
+                  expected_database_revision: str = "2026-331") -> tuple[list[dict], str, str]:
+    require_hash(path, sha256)
     with gzip.open(path, "rb") as stream:
         root = ET.fromstring(stream.read())
     header = root.find("header")
@@ -90,7 +91,7 @@ def read_kanjidic(path: Path) -> tuple[list[dict], str, str]:
         raise SystemExit("KANJIDIC2 input has no header")
     version = header.findtext("file_version") or ""
     database_revision = header.findtext("database_version") or ""
-    if version != "4" or database_revision != "2026-331":
+    if version != "4" or database_revision != expected_database_revision:
         raise SystemExit(f"unexpected KANJIDIC2 pin: file={version}, database={database_revision}")
     characters: list[dict] = []
     for entry in root.findall("character"):
@@ -223,6 +224,59 @@ def read_written_forms(path: Path) -> list[dict]:
     return sorted(rows.values(), key=lambda row: (row["newCodepoint"], row["oldCodepoint"]))
 
 
+def read_priority_variants() -> tuple[dict, list[tuple[dict, list[dict], dict]]]:
+    """Load the individually pinned SVGs alongside the existing release import."""
+    source_root = Path(__file__).resolve().parents[1] / "sources"
+    variant_dir = source_root / "kanjivg-priority-variants"
+    manifest_path = variant_dir / "manifest.json"
+    if manifest_path.is_symlink():
+        raise SystemExit(f"refusing symlink priority variant manifest: {manifest_path}")
+    evidence = json.loads(manifest_path.read_bytes())
+    if evidence["version"] != 1:
+        raise SystemExit(f"unsupported priority variant manifest version: {evidence['version']}")
+    refs = {record["id"]: record for record in evidence["references"]}
+    identity = refs["kanjidic2-priority-variant-literals"]
+    xml_path = source_root / "kanjidic2-2026-332.xml.gz"
+    if xml_path.is_symlink():
+        raise SystemExit(f"refusing symlink priority variant identity XML: {xml_path}")
+    xml_rows, file_version, db_version = read_kanjidic(
+        xml_path, sha256=identity["snapshotHash"], expected_database_revision="2026-332"
+    )
+    identity_revision = f"file-{file_version}/database-{db_version}"
+    if identity["revision"] != identity_revision:
+        raise SystemExit("priority variant XML revision does not match its reference")
+    identities = {row["literal"]: row for row in xml_rows}
+
+    variants = []
+    for item in evidence["variants"]:
+        literal = item["literal"]
+        reference_id = item["reference"]
+        pin = refs[reference_id]
+        scalar = ord(literal)
+        filename = f"{scalar:05x}.svg"
+        svg_path = variant_dir / filename
+        expected_url = f"https://raw.githubusercontent.com/KanjiVG/kanjivg/{pin['revision']}/kanji/{filename}"
+        if pin["externalId"] != filename or pin["url"] != expected_url or svg_path.is_symlink():
+            raise SystemExit(f"priority variant SVG pin does not match {svg_path}")
+        if literal not in identities or item["codepoint"] != identities[literal]["codepoint"]:
+            raise SystemExit(f"priority variant identity is absent from the pinned XML: {literal}")
+        require_hash(svg_path, pin["snapshotHash"])
+        structure_id, components, occurrences = parse_svg(svg_path, literal)
+        root_group = f"kvg:{scalar:05x}"
+        if structure_id != f"kv-{scalar:x}" or occurrences[0]["id"] != root_group:
+            raise SystemExit(f"priority variant root ID does not match {svg_path}")
+        for component in components:
+            component.update(source=pin["source"], revision=pin["revision"], reference=reference_id)
+        character = {**identities[literal], "source": identity["source"],
+                     "revision": identity_revision, "reference": identity["id"],
+                     "baseline": identities[literal]}
+        structure = {"id": structure_id, "literal": literal, "source": pin["source"],
+                     "revision": pin["revision"], "selector": f"kanji/{filename}#{root_group}",
+                     "variant": "ja", "reference": reference_id, "occurrences": occurrences}
+        variants.append((character, components, structure))
+    return evidence, variants
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--kanjivg-dir", type=Path, required=True, help="extracted KanjiVG release directory")
@@ -345,12 +399,27 @@ def main() -> int:
         structures.append({"id": structure_id, "literal": literal, "source": "kanjivg-r20260714",
                            "revision": KANJIVG_COMMIT, "selector": f"kanji/{svg_path.name}#kvg:{ord(literal):05x}",
                            "variant": "ja", "reference": ref_id, "occurrences": occurrences})
+    evidence, priority_variants = read_priority_variants()
+    source_rows.extend(evidence["sources"])
+    references.extend(evidence["references"])
+    represented = {row["literal"] for row in char_rows}
+    for character, components, structure in priority_variants:
+        literal = character["literal"]
+        if literal in represented:
+            raise SystemExit(f"priority variant would replace a generated character or structure: {literal}")
+        represented.add(literal)
+        char_rows.append(character)
+        structures.append(structure)
+        for component in components:
+            prior = component_map.setdefault(component["id"], component)
+            if (prior["kind"], prior["form"]) != (component["kind"], component["form"]):
+                raise SystemExit(f"priority variant component identity conflict: {component['id']}")
+
     # The official file's grade selection is checked separately and all 2,136 jōyō SVGs must be represented.
     with gzip.open(args.kanjidic, "rb") as stream:
         xml_root = ET.fromstring(stream.read())
     expected_joyo = {entry.findtext("literal") for entry in xml_root.findall("character")
                      if entry.findtext("misc/grade") in {"1", "2", "3", "4", "5", "6", "8"}}
-    represented = {row["literal"] for row in char_rows}
     if not expected_joyo <= represented:
         missing = sorted(expected_joyo - represented)
         raise SystemExit(f"jōyō structures missing after identity checks ({len(missing)}): {''.join(missing[:30])}")

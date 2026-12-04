@@ -1,0 +1,56 @@
+---
+id: story-en-u5ea6
+kind: mnemonic
+subject:
+  type: character
+  literal: 度
+  codepoint: U+5EA6
+revision: 8b067fe3f688ca69cc2df7f2d1e96b4c0882a7020e1a8d1915e1a90f880e8e7f
+localizedRevision: 9fbcd3c2ae0aafa55a034c2e0cbf5b429f60500b02eed99f16c32a266e8ae68a
+status: approved
+claimText: Under the picnic shelter the thermometer reads ten degrees. Outside, even the butter has gone stiff.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='度']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5ea6
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05ea6-g1; strokes=kvg:05ea6-s1,kvg:05ea6-s2,kvg:05ea6-s3
+- reference: kanjivg-5ea6
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05ea6-g5; strokes=kvg:05ea6-s4,kvg:05ea6-s5
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 8b067fe3f688ca69cc2df7f2d1e96b4c0882a7020e1a8d1915e1a90f880e8e7f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f761e1aaa2c48d25d0ad399bf6775cd7348a1a79953ef21391655b9cf3939375|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f761e1aaa2c48d25d0ad399bf6775cd7348a1a79953ef21391655b9cf3939375
+  rationale: Ten on the shelter thermometer makes degrees a displayed temperature, reinforced by the stiff butter.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='度']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5ea6
+    occurrence: kvg:05ea6-g1
+    labelClaim: visual-u5e7f-shelter
+    authoredForm: 广
+    crosswalk: null
+  - structure: kv-5ea6
+    occurrence: kvg:05ea6-g5
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  fiction: true
+  textRevision: 9fbcd3c2ae0aafa55a034c2e0cbf5b429f60500b02eed99f16c32a266e8ae68a

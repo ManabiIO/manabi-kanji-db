@@ -1,0 +1,57 @@
+---
+id: story-en-u8449
+kind: mnemonic
+subject:
+  type: character
+  literal: 葉
+  codepoint: U+8449
+revision: 92265d9a2ecb8eb22a3aaad9a3dfa3c127182840183363eca9f712a6d59ca3ce
+localizedRevision: 7412ab084030e8fcd0625369ed4a49acd599c53c831e307c4fea64abb99036fd
+status: approved
+claimText: All the grass points up. One red leaf lies flat on top of it. I look up and spot the matching gap in
+  the tree.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='葉']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8449
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08449-g1; strokes=kvg:08449-s1,kvg:08449-s2,kvg:08449-s3
+- reference: kanjivg-8449
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08449-g7; strokes=kvg:08449-s10,kvg:08449-s11,kvg:08449-s12,kvg:08449-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 92265d9a2ecb8eb22a3aaad9a3dfa3c127182840183363eca9f712a6d59ca3ce
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2c10fb7fe97e205291a31b67431be923be186fd56e02191923f0ceca8f680301|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2c10fb7fe97e205291a31b67431be923be186fd56e02191923f0ceca8f680301
+  rationale: The flat red leaf stands out against the upright grass, and the matching gap ties it to the tree.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='葉']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8449
+    occurrence: kvg:08449-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-8449
+    occurrence: kvg:08449-g7
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  fiction: true
+  textRevision: 7412ab084030e8fcd0625369ed4a49acd599c53c831e307c4fea64abb99036fd

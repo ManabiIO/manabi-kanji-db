@@ -1,0 +1,58 @@
+---
+id: story-en-u601c
+kind: mnemonic
+subject:
+  type: character
+  literal: 怜
+  codepoint: U+601C
+revision: ebc264efc1733cf18b95f00af8d97f7102c96ec6a205a289a98e4c2b27609a9c
+localizedRevision: b635467ad922c247c8231fe34b669a8c31f77edba477812d3cfa147b14061272
+status: approved
+claimText: The captain’s heart tells her the crew needs rest. Instead of commanding another night march, she sends
+  everyone to sleep before the storm arrives.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='怜']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-601c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0601c-g2; strokes=kvg:0601c-s4,kvg:0601c-s5,kvg:0601c-s6,kvg:0601c-s7,kvg:0601c-s8
+- reference: kanjivg-601c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0601c-g1; strokes=kvg:0601c-s1,kvg:0601c-s2,kvg:0601c-s3
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: ebc264efc1733cf18b95f00af8d97f7102c96ec6a205a289a98e4c2b27609a9c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b2837ac8d8f9cee722cb2da6695ac28c6ee01f9675b943c6a51995237d617f81|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b2837ac8d8f9cee722cb2da6695ac28c6ee01f9675b943c6a51995237d617f81
+  rationale: The captain replaces an order with a decision prompted by concern for the crew, and the coming storm
+    shows her judgment.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='怜']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-601c
+    occurrence: kvg:0601c-g2
+    labelClaim: visual-u4ee4-command
+    authoredForm: 令
+    crosswalk: null
+  - structure: kv-601c
+    occurrence: kvg:0601c-g1
+    labelClaim: visual-u5fc3-heart
+    authoredForm: 忄
+    crosswalk: null
+  fiction: true
+  textRevision: b635467ad922c247c8231fe34b669a8c31f77edba477812d3cfa147b14061272

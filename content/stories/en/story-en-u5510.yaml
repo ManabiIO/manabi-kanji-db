@@ -1,0 +1,57 @@
+---
+id: story-en-u5510
+kind: mnemonic
+subject:
+  type: character
+  literal: 唐
+  codepoint: U+5510
+revision: 2fd3579b0038ab43e298c704af73a5a5d3aada7add33c81dcf6800c0a537fcf4
+localizedRevision: 3b62930fd82f38df9c5fc2e1a8060f66cd0cbd001c6c0d21bbd59c5f4bfd7a67
+status: approved
+claimText: Under an inn’s shelter on the Silk Road, a thirsty traveler mouths “China” to the guide and points to
+  Chang’an on the map.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='唐']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-5510
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05510-g1; strokes=kvg:05510-s1,kvg:05510-s2,kvg:05510-s3
+- reference: kanjivg-5510
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05510-g5; strokes=kvg:05510-s10,kvg:05510-s8,kvg:05510-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer B
+  reviewedAt: '2026-12-03'
+  claimRevision: 2fd3579b0038ab43e298c704af73a5a5d3aada7add33c81dcf6800c0a537fcf4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a857cc690aa45d220bdf1ecf4076026a6f294b10c290d09591ee2fa77907353f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a857cc690aa45d220bdf1ecf4076026a6f294b10c290d09591ee2fa77907353f
+  rationale: The inn shelter fixes the setting, and the traveler's mouth names China while the map locates it.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='唐']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-5510
+    occurrence: kvg:05510-g1
+    labelClaim: visual-u5e7f-shelter
+    authoredForm: 广
+    crosswalk: null
+  - structure: kv-5510
+    occurrence: kvg:05510-g5
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 3b62930fd82f38df9c5fc2e1a8060f66cd0cbd001c6c0d21bbd59c5f4bfd7a67

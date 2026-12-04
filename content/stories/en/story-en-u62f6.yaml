@@ -1,0 +1,62 @@
+---
+id: story-en-u62f6
+kind: mnemonic
+subject:
+  type: character
+  literal: 拶
+  codepoint: U+62F6
+revision: 42083e268852cccf2d1c593400568f4073c36ec89a803ef1bef8e43d1e0cabd9
+localizedRevision: 71d2aef98fc18a1b08b2920553cf07e38f6aa230325f3cb1f024e0d92cd59b9c
+status: approved
+claimText: In the evening, the last ferry draws close enough for the dockhand to reach up and catch its mooring
+  line. A waiting passenger calls a greeting before the gangplank comes down.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='拶']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjipedia-priority-0002596500
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: 拶る, headword and definition
+- reference: kanjivg-62f6
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:062f6-g1; strokes=kvg:062f6-s1,kvg:062f6-s2,kvg:062f6-s3
+- reference: kanjivg-62f6
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:062f6-g4; strokes=kvg:062f6-s7,kvg:062f6-s8,kvg:062f6-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: 42083e268852cccf2d1c593400568f4073c36ec89a803ef1bef8e43d1e0cabd9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:f6fac750b7fd61bc2cacf41edb0ad5a3c0554baad94f7f7a732fdd88c6535f39|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:69d251b517498b9fd4200acf088e0a5873f4e98ab469d861a2293b138f283654|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:69d251b517498b9fd4200acf088e0a5873f4e98ab469d861a2293b138f283654
+  rationale: The dockhand can catch the rope only once the ferry draws close, matching the literal verb at this
+    entry.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='拶']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-62f6
+    occurrence: kvg:062f6-g1
+    labelClaim: visual-u624c-hand
+    authoredForm: 扌
+    crosswalk: null
+  - structure: kv-62f6
+    occurrence: kvg:062f6-g4
+    labelClaim: visual-u5915-evening
+    authoredForm: 夕
+    crosswalk: null
+  fiction: true
+  textRevision: 71d2aef98fc18a1b08b2920553cf07e38f6aa230325f3cb1f024e0d92cd59b9c

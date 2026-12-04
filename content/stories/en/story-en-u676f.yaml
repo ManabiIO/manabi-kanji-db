@@ -1,0 +1,57 @@
+---
+id: story-en-u676f
+kind: mnemonic
+subject:
+  type: character
+  literal: 杯
+  codepoint: U+676F
+revision: 12ac61cb934e9fd591bc534cb044b6d06f442c8a6df23b74561463d58d64ab2c
+localizedRevision: f910368cce006c2145a5d48d1f3c8f3c1baa7c9ce82b9f5762e1dc5785d2274e
+status: approved
+claimText: A horizontal stroke runs through the bark of the old tree. It marks where the silver cup was buried before
+  the family’s wedding toast.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='杯']/reading_meaning/rmgroup[1]/meaning[4]
+- reference: kanjivg-676f
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0676f-g1; strokes=kvg:0676f-s1,kvg:0676f-s2,kvg:0676f-s3,kvg:0676f-s4
+- reference: kanjivg-676f
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0676f-g3; strokes=kvg:0676f-s5
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 12ac61cb934e9fd591bc534cb044b6d06f442c8a6df23b74561463d58d64ab2c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:45f7e261cc4ea68af463aebedcebea5c6471c2f6b2303486ddd22a09b480e95e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:45f7e261cc4ea68af463aebedcebea5c6471c2f6b2303486ddd22a09b480e95e
+  rationale: The mark on the tree relocates the cup used for a spoken or ceremonial toast.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='杯']/reading_meaning/rmgroup[1]/meaning[4]
+  occurrences:
+  - structure: kv-676f
+    occurrence: kvg:0676f-g1
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  - structure: kv-676f
+    occurrence: kvg:0676f-g3
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  fiction: true
+  textRevision: f910368cce006c2145a5d48d1f3c8f3c1baa7c9ce82b9f5762e1dc5785d2274e

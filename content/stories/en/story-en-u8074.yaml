@@ -1,0 +1,57 @@
+---
+id: story-en-u8074
+kind: mnemonic
+subject:
+  type: character
+  literal: 聴
+  codepoint: U+8074
+revision: 9357f3cc04ade69cd6886c70fc1d907f8d7a275a24218611e115d7c62a5858c8
+localizedRevision: b60889a7498c12963661248a2103e5684811c2a68c8d7aa8edc09fce772d9040
+status: approved
+claimText: The doctor puts her ear to the stethoscope and listens to a child's heart. She holds up a finger so everyone
+  else stays quiet.
+targetLanguage: ja
+locale: en
+author:
+  name: Codex mnemonic draft author B
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='聴']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8074
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08074-g1; strokes=kvg:08074-s1,kvg:08074-s2,kvg:08074-s3,kvg:08074-s4,kvg:08074-s5,kvg:08074-s6
+- reference: kanjivg-8074
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08074-g5; strokes=kvg:08074-s14,kvg:08074-s15,kvg:08074-s16,kvg:08074-s17
+review:
+  state: approved
+  reviewer: OpenAI Codex (/root)
+  reviewedAt: '2026-12-03T21:39:27.736Z'
+  claimRevision: 9357f3cc04ade69cd6886c70fc1d907f8d7a275a24218611e115d7c62a5858c8
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6d50a956850f855e705562bdc0619e7fcf44d511f56b55922f17e6b4a4af76f0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6d50a956850f855e705562bdc0619e7fcf44d511f56b55922f17e6b4a4af76f0
+  rationale: The stethoscope connects the doctor's ear to the sound of the child's heart.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='聴']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8074
+    occurrence: kvg:08074-g1
+    labelClaim: visual-u8033-ear
+    authoredForm: 耳
+    crosswalk: null
+  - structure: kv-8074
+    occurrence: kvg:08074-g5
+    labelClaim: visual-u5fc3-heart
+    authoredForm: 心
+    crosswalk: null
+  fiction: true
+  textRevision: b60889a7498c12963661248a2103e5684811c2a68c8d7aa8edc09fce772d9040

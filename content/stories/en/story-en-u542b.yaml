@@ -1,0 +1,57 @@
+---
+id: story-en-u542b
+kind: mnemonic
+subject:
+  type: character
+  literal: 含
+  codepoint: U+542B
+revision: 1f0538e5c101f2e25715ba286e2739c23519a7012599654e96f3a7378b473720
+localizedRevision: d09a5fa9b75c7b2725eecd695e0b12ac9b0d67ef54852d016b0f110fb0bbe8d7
+status: approved
+claimText: The next person holds a pebble in her mouth. She can hum the tune but can’t finish a word until she spits
+  it out.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='含']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-542b
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0542b-g5; strokes=kvg:0542b-s5,kvg:0542b-s6,kvg:0542b-s7
+- reference: kanjivg-542b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0542b-g2; strokes=kvg:0542b-s1,kvg:0542b-s2
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 1f0538e5c101f2e25715ba286e2739c23519a7012599654e96f3a7378b473720
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2024cf67c0b3d4b3cac0ba189a6a2d32263ba74d03e65e21bc423768c55ef8a1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2024cf67c0b3d4b3cac0ba189a6a2d32263ba74d03e65e21bc423768c55ef8a1
+  rationale: Holding the pebble in her mouth changes the person's ability to finish the word.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='含']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-542b
+    occurrence: kvg:0542b-g5
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-542b
+    occurrence: kvg:0542b-g2
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  fiction: true
+  textRevision: d09a5fa9b75c7b2725eecd695e0b12ac9b0d67ef54852d016b0f110fb0bbe8d7

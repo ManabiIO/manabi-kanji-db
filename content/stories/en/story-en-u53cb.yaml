@@ -1,0 +1,57 @@
+---
+id: story-en-u53cb
+kind: mnemonic
+subject:
+  type: character
+  literal: 友
+  codepoint: U+53CB
+revision: 6006f2d27e00a9a909d99616e4d5a95abfbb24791aac823f041a31d7ce3b6e1e
+localizedRevision: 93ec8fe670c133c28ab10ee65e68e0a0db26b1953587d7dac65bf1789f5085f6
+status: approved
+claimText: My friend leaves two trail signs to lead me to her picnic. A bar and a falling slash send me downhill.
+  Two crossed strokes, bent over at the top to match a crooked tree, tell me where to leave the path.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='友']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-53cb
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:053cb-g1; strokes=kvg:053cb-s1,kvg:053cb-s2
+- reference: kanjivg-53cb
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:053cb-g2; strokes=kvg:053cb-s3,kvg:053cb-s4
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 6006f2d27e00a9a909d99616e4d5a95abfbb24791aac823f041a31d7ce3b6e1e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:09bead7c8b7d5c9f448f22acfadeb4e0b759d00f8b9bafdcc2c0b5ea6559265c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:09bead7c8b7d5c9f448f22acfadeb4e0b759d00f8b9bafdcc2c0b5ea6559265c
+  rationale: Both distinct shapes direct route choices that help one friend find the other.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='友']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-53cb
+    occurrence: kvg:053cb-g1
+    labelClaim: visual-u20087-crossbar-then-slash
+    authoredForm: 𠂇
+    crosswalk: null
+  - structure: kv-53cb
+    occurrence: kvg:053cb-g2
+    labelClaim: visual-u53c8-stroke-cue
+    authoredForm: 又
+    crosswalk: null
+  fiction: true
+  textRevision: 93ec8fe670c133c28ab10ee65e68e0a0db26b1953587d7dac65bf1789f5085f6

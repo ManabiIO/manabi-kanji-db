@@ -1,0 +1,57 @@
+---
+id: story-en-u51b7
+kind: mnemonic
+subject:
+  type: character
+  literal: 冷
+  codepoint: U+51B7
+revision: 52dc33def8ea79b78542883688e1701cea389937eff991252695e53c147029ad
+localizedRevision: bcd1624c97feab521a5e780fa4ec61e5319eb6ef2992533f7304640dd6de438c
+status: approved
+claimText: At the command to open the freezer, two short slanting strokes of frost appear beside the latch. The
+  chill creeps all the way through your sleeve.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='冷']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-51b7
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:051b7-g1; strokes=kvg:051b7-s1,kvg:051b7-s2
+- reference: kanjivg-51b7
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:051b7-g4; strokes=kvg:051b7-s3,kvg:051b7-s4,kvg:051b7-s5,kvg:051b7-s6,kvg:051b7-s7
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 52dc33def8ea79b78542883688e1701cea389937eff991252695e53c147029ad
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b4403fed09322aa87862711b1bdc8101b56cbb7254015cf31ba2af793dc83274|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b4403fed09322aa87862711b1bdc8101b56cbb7254015cf31ba2af793dc83274
+  rationale: The freezer's chill reaches beyond the two visible frost strokes when the command opens it.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='冷']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-51b7
+    occurrence: kvg:051b7-g1
+    labelClaim: visual-u51ab-stroke-cue
+    authoredForm: 冫
+    crosswalk: null
+  - structure: kv-51b7
+    occurrence: kvg:051b7-g4
+    labelClaim: visual-u4ee4-command
+    authoredForm: 令
+    crosswalk: null
+  fiction: true
+  textRevision: bcd1624c97feab521a5e780fa4ec61e5319eb6ef2992533f7304640dd6de438c

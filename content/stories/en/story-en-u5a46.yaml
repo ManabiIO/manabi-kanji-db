@@ -1,0 +1,57 @@
+---
+id: story-en-u5a46
+kind: mnemonic
+subject:
+  type: character
+  literal: 婆
+  codepoint: U+5A46
+revision: 2cdbb0f503addf5a5ba11a2a092d4eef4cc2dbc2db277201bd26075885acd6b2
+localizedRevision: d76404c3d6a02fc37a694952a66c4a3ef5945b4214640029856eae87dfb9339c
+status: approved
+claimText: The old woman scoops water from the stream for the tea. I hold the cup steady while Grandma tells me
+  where she once crossed.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='婆']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-5a46
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05a46-g4; strokes=kvg:05a46-s10,kvg:05a46-s11,kvg:05a46-s9
+- reference: kanjivg-5a46
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05a46-g2; strokes=kvg:05a46-s1,kvg:05a46-s2,kvg:05a46-s3
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer
+  reviewedAt: '2026-12-03'
+  claimRevision: 2cdbb0f503addf5a5ba11a2a092d4eef4cc2dbc2db277201bd26075885acd6b2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6adabf8fcc48d7d9a61ccb26099efd042e43caca3b6f5cd27bf832832b51336b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6adabf8fcc48d7d9a61ccb26099efd042e43caca3b6f5cd27bf832832b51336b
+  rationale: The woman collects water for tea, and the narrator's familiar way of addressing her identifies Grandma.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='婆']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-5a46
+    occurrence: kvg:05a46-g4
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  - structure: kv-5a46
+    occurrence: kvg:05a46-g2
+    labelClaim: visual-u6c35-water
+    authoredForm: 氵
+    crosswalk: null
+  fiction: true
+  textRevision: d76404c3d6a02fc37a694952a66c4a3ef5945b4214640029856eae87dfb9339c

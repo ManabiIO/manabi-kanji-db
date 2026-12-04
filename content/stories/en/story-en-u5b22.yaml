@@ -1,0 +1,57 @@
+---
+id: story-en-u5b22
+kind: mnemonic
+subject:
+  type: character
+  literal: 嬢
+  codepoint: U+5B22
+revision: 0a1a86db564e7bb3b60229ca0578396b4b4b268c33eda95f2271f519e95b7d62
+localizedRevision: d7b0ae149c8457f30f93663fa8e2a40082931aac6f8238d0a4cb984568f0da44
+status: approved
+claimText: A woman in a dress with a splayed hem steps up to the desk. The clerk hands her a letter addressed to
+  Miss Tanaka.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='嬢']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-5b22
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05b22-g1; strokes=kvg:05b22-s1,kvg:05b22-s2,kvg:05b22-s3
+- reference: kanjivg-5b22
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05b22-g11; strokes=kvg:05b22-s13,kvg:05b22-s14,kvg:05b22-s15,kvg:05b22-s16
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 0a1a86db564e7bb3b60229ca0578396b4b4b268c33eda95f2271f519e95b7d62
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:de4ef90045710da26629f37e525c1a2bdf0708008f198136a28517ece6c5b35e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:de4ef90045710da26629f37e525c1a2bdf0708008f198136a28517ece6c5b35e
+  rationale: The letter and its named addressee make Miss a title applied to a particular woman.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='嬢']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-5b22
+    occurrence: kvg:05b22-g1
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  - structure: kv-5b22
+    occurrence: kvg:05b22-g11
+    labelClaim: visual-u27607-splayed-hem
+    authoredForm: 𧘇
+    crosswalk: null
+  fiction: true
+  textRevision: d7b0ae149c8457f30f93663fa8e2a40082931aac6f8238d0a4cb984568f0da44

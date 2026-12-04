@@ -1,0 +1,57 @@
+---
+id: story-en-u638c
+kind: mnemonic
+subject:
+  type: character
+  literal: 掌
+  codepoint: U+638C
+revision: 87ced35fe1c63e7fd99ba0b30d86da236d327bb9bfeeb05f87722e078406632d
+localizedRevision: a94b3457abb1a2218cd8880d7949e8f9bcd9fce1adacf37dc800e5bb7dd1fff2
+status: approved
+claimText: The concert pianist rests her prize in the palm of her hand. She turns it over to find the note from
+  the teacher she admires.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='掌']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-638c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0638c-g1; strokes=kvg:0638c-s1,kvg:0638c-s2,kvg:0638c-s3,kvg:0638c-s4,kvg:0638c-s5,kvg:0638c-s6,kvg:0638c-s7,kvg:0638c-s8
+- reference: kanjivg-638c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0638c-g6; strokes=kvg:0638c-s10,kvg:0638c-s11,kvg:0638c-s12,kvg:0638c-s9
+review:
+  state: approved
+  reviewer: Codex independent mnemonic reviewer D
+  reviewedAt: '2026-12-03'
+  claimRevision: 87ced35fe1c63e7fd99ba0b30d86da236d327bb9bfeeb05f87722e078406632d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7df5d118f766227ba41eb687c296eb71c42b5ee95593536538e1df2df3de2b14|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7df5d118f766227ba41eb687c296eb71c42b5ee95593536538e1df2df3de2b14
+  rationale: The pianist holds a token of the teacher's esteem in the specific part of her hand being taught.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='掌']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-638c
+    occurrence: kvg:0638c-g1
+    labelClaim: visual-u5c1a-esteem
+    authoredForm: 尚
+    crosswalk: null
+  - structure: kv-638c
+    occurrence: kvg:0638c-g6
+    labelClaim: visual-u624b-radical-cue
+    authoredForm: 手
+    crosswalk: null
+  fiction: true
+  textRevision: a94b3457abb1a2218cd8880d7949e8f9bcd9fce1adacf37dc800e5bb7dd1fff2
