@@ -27,6 +27,9 @@ class TranslationOrderTests(unittest.TestCase):
             codh = project / "data/codh-te00039"
             if codh.is_dir():
                 shutil.copytree(codh, root / "data/codh-te00039")
+            catalogue = project / "data/codh-tensho-catalogue"
+            if catalogue.is_dir():
+                shutil.copytree(catalogue, root / "data/codh-tensho-catalogue")
 
             content = root / "content"
             story = project / "content/stories/en/story-en-u4f11.yaml"
