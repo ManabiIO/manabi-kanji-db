@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 前
   codepoint: U+524D
-revision: d64b8eb9dfd8158d4dd1ddb315f863db85ac80bea19f21b1bd8499d3b67a2dcc
-localizedRevision: 851a7d65d091b169eb77fe17d005e874704741582af561284fa3483f683bfdb8
+revision: 6e1434ee98226fb5c1a8c5eb22851015b1f643ba7e48c0f7561fe0aa06efb43a
+localizedRevision: 38ccc18af03bf2608c39ca72f64c5a84347fe02caf851c7a6ee36078c45165e2
 status: approved
-claimText: Eight cooks line up behind a knife stuck point-down in the chopping block. The knife marks where the
-  front of the line begins.
+claimText: I reach past the knife to get the cutting board. The handle is nearest me, so it catches my
+  sleeve before I can touch the board.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex mnemonic author (/root/history_joyo)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-04'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,15 @@ evidence:
 - reference: kanjivg-524d
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0524d-g2; strokes=kvg:0524d-s1,kvg:0524d-s2
-- reference: kanjivg-524d
-  claimField: story.occurrences[1]
-  supportType: exact-component-occurrence
   selector: kvg:0524d-g5; strokes=kvg:0524d-s8,kvg:0524d-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer B
-  reviewedAt: '2026-12-03'
-  claimRevision: d64b8eb9dfd8158d4dd1ddb315f863db85ac80bea19f21b1bd8499d3b67a2dcc
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a01c5bb3a33046d85bb73147ecaa0eb06e9281636643e775846412593d1175a9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a01c5bb3a33046d85bb73147ecaa0eb06e9281636643e775846412593d1175a9
-  rationale: The knife sets the front boundary for the line of eight cooks.
+  reviewer: OpenAI Codex independent mnemonic reviewer (/root/random_sample)
+  reviewedAt: '2026-12-04'
+  claimRevision: 6e1434ee98226fb5c1a8c5eb22851015b1f643ba7e48c0f7561fe0aa06efb43a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a01c5bb3a33046d85bb73147ecaa0eb06e9281636643e775846412593d1175a9
+  rationale: The right knife form is exact. Having to reach past its handle to the board clearly demonstrates
+    the spatial sense of being in front.
 story:
   locale: en
   originality: original
@@ -44,14 +41,9 @@ story:
   targetSelector: character[literal='前']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-524d
-    occurrence: kvg:0524d-g2
-    labelClaim: visual-u516b-eight
-    authoredForm: 八
-    crosswalk: null
-  - structure: kv-524d
     occurrence: kvg:0524d-g5
     labelClaim: visual-u5202-knife
     authoredForm: 刂
     crosswalk: null
   fiction: true
-  textRevision: 851a7d65d091b169eb77fe17d005e874704741582af561284fa3483f683bfdb8
+  textRevision: 38ccc18af03bf2608c39ca72f64c5a84347fe02caf851c7a6ee36078c45165e2

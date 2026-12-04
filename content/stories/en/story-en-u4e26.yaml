@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 並
   codepoint: U+4E26
-revision: f6b6ce3938e38dde67892563a07b67630a4bf0ce4f69de3f44e665bdd83231ed
-localizedRevision: 30a1eac8bffcdb2e8602b9ae8ce6cbc8042ad050330c38f176b9195c9653f80b
+revision: 5874e15462cc091fa3ee35bb157410f7581c347f725f5d70eac663d33a0687a1
+localizedRevision: 2e5d1000a859bb81af35af376395e5010b6ea0f12c7e88bd50b57e2b23d9816d
 status: approved
-claimText: Eight rental bikes line up at a rack with four prongs. Each prong holds two front wheels.
+claimText: At the dish station, the cook slots the plates one by one into a rack with four prongs. Each
+  plate stands on edge beside the last, their rims in one straight row.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex mnemonic author (/root/history_joyo)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-04'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,18 +25,15 @@ evidence:
 - reference: kanjivg-4e26
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:04e26-g2; strokes=kvg:04e26-s1,kvg:04e26-s2
-- reference: kanjivg-4e26
-  claimField: story.occurrences[1]
-  supportType: exact-component-occurrence
   selector: kvg:04e26-g4; strokes=kvg:04e26-s4,kvg:04e26-s5,kvg:04e26-s6,kvg:04e26-s7,kvg:04e26-s8
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: f6b6ce3938e38dde67892563a07b67630a4bf0ce4f69de3f44e665bdd83231ed
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:68d7ddc15a7e626e01ff21d7e26aa31f765a2d2b0ec13f6a40c28b5864412f7e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:68d7ddc15a7e626e01ff21d7e26aa31f765a2d2b0ec13f6a40c28b5864412f7e
-  rationale: The rack visibly arranges all eight bicycles in an orderly line.
+  reviewer: OpenAI Codex independent mnemonic reviewer (/root/random_sample)
+  reviewedAt: '2026-12-04'
+  claimRevision: 5874e15462cc091fa3ee35bb157410f7581c347f725f5d70eac663d33a0687a1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:68d7ddc15a7e626e01ff21d7e26aa31f765a2d2b0ec13f6a40c28b5864412f7e
+  rationale: The five selected strokes make the rack’s four prongs and base. Placing individual dishes
+    on edge makes lining up the consequence of the action.
 story:
   locale: en
   originality: original
@@ -43,14 +41,9 @@ story:
   targetSelector: character[literal='並']/reading_meaning/rmgroup[1]/meaning[5]
   occurrences:
   - structure: kv-4e26
-    occurrence: kvg:04e26-g2
-    labelClaim: visual-u516b-eight
-    authoredForm: 八
-    crosswalk: null
-  - structure: kv-4e26
     occurrence: kvg:04e26-g4
     labelClaim: visual-u4e1a-four-prong-rack
     authoredForm: 业
     crosswalk: null
   fiction: true
-  textRevision: 30a1eac8bffcdb2e8602b9ae8ce6cbc8042ad050330c38f176b9195c9653f80b
+  textRevision: 2e5d1000a859bb81af35af376395e5010b6ea0f12c7e88bd50b57e2b23d9816d

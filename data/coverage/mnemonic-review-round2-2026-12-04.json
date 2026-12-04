@@ -1,0 +1,3440 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-12-04",
+  "baseCommit": "7471b59e86076a0b02ca81413455cf01c8ca235e",
+  "learnerDatabaseSha256": "6dbd0383dbe9fc11631b8d49bade15c4a26e84a9f4571b3c1db25d3c3aed69df",
+  "selectionReceipt": "mnemonic-review-selection-2026-12-04-round2.json",
+  "assessmentMethod": "Agent reviewers covered the meaning and checked the cue against the Japanese drawing and the selected dictionary sense. A different agent reviewed the final text and occurrence bindings. Learner retention was not measured.",
+  "counts": {
+    "uniform": {
+      "assessed": 32,
+      "retained": 18,
+      "revised": 14
+    },
+    "wholeRootOnly": {
+      "assessed": 16,
+      "retained": 9,
+      "revised": 7
+    },
+    "targeted": {
+      "assessed": 18,
+      "retained": 0,
+      "revised": 18
+    }
+  },
+  "comparisonScope": {
+    "method": "Reviewers used public lessons and recorded original cue-level observations. Some signed-out study pages required a login.",
+    "koohii": {
+      "checked": [
+        {
+          "url": "https://kanji.koohii.com/study/kanji/%E8%82%89",
+          "signInOnly": true
+        },
+        {
+          "url": "https://kanji.koohii.com/study/kanji/%E5%85%AB",
+          "signInOnly": true
+        },
+        {
+          "url": "https://kanji.koohii.com/study/kanji/%E7%9B%AE",
+          "signInOnly": true
+        }
+      ],
+      "demo": "https://kanji.koohii.com/koohii/landing/f_stories3.png",
+      "observation": "The three exact study pages are sign-in only. The first-party public demo is for 車 and supplies a method example without evidence of a story for these 12 characters."
+    }
+  },
+  "targetedMethod": "Three stories with a whole-drawing cue printed their answer character. Two misleading component names in the uniform draw prompted inspection of 195 distinct pinned drawings. The same two structural families yielded four further changes. Eleven more stories used the numeral eight for inward strokes.",
+  "reviews": [
+    {
+      "character": "五",
+      "claim": "story-en-u4e94",
+      "selection": "uniform",
+      "cohort": "joyo",
+      "baseRevision": "12a8a16a9b17526d1f4fa3e77aa7778c22e0eea98621528f50f67eca70c520bd",
+      "baseTextSha256": "ea0d7115faa25726c6cba3615e434cb677a45e65608fd3718b761917d5dee103",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='五']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/04e94.svg",
+        "sha256": "54867e1083d44b300f1e9d15731da6872100b1d6740ad0c6598be9d5e166bb4f"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:04e94-g2",
+          "label": "visual-u4e00-stroke-cue",
+          "selector": "kvg:04e94-g2; strokes=kvg:04e94-s1"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "The handprint recovers a count of five even when the explicit number and the ordinal fifth are covered. The finish rail supplies the first horizontal stroke. The published breakdowns recognize the full numeral, while the scene supplies a reason to remember the particular bar.",
+      "assessmentBy": "OpenAI Codex agent (/root/random_sample)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E4%BA%94",
+          "observation": "Treats the radical and numeral as the same form."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/1573-five-%E4%BA%94",
+          "observation": "Lists the numeral and its counter usage."
+        }
+      }
+    },
+    {
+      "character": "罰",
+      "claim": "story-en-u7f70",
+      "selection": "uniform",
+      "cohort": "joyo",
+      "baseRevision": "8c6be9399ad6d18b12dbc6de40ef53dba415b4ca67e895f2c18e509322024b87",
+      "baseTextSha256": "5838d7f5cbe30b3a5cf1e6c25b2a7dc5c5182390c1312098d33306f906aea935",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='罰']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/07f70.svg",
+        "sha256": "c8b79ee61d8c92c224afbd9311a2b3ea10fce45d50582213fb01c4d22f35b336"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:07f70-g1",
+          "label": "visual-u7f52-net",
+          "selector": "kvg:07f70-g1; strokes=kvg:07f70-s1,kvg:07f70-s2,kvg:07f70-s3,kvg:07f70-s4,kvg:07f70-s5"
+        },
+        {
+          "group": "kvg:07f70-g3",
+          "label": "visual-u8a00-word",
+          "selector": "kvg:07f70-g3; strokes=kvg:07f70-s10,kvg:07f70-s11,kvg:07f70-s12,kvg:07f70-s6,kvg:07f70-s7,kvg:07f70-s8,kvg:07f70-s9"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "A written rule makes losing one goal a penalty. The damaged goal net and the words of the rule are both active. Public stories use a net as a means of apprehension. Here the net is sporting equipment and the written rule exacts a point deduction.",
+      "assessmentBy": "OpenAI Codex agent (/root/random_sample)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E7%BD%B0",
+          "observation": "Uses wrongdoing and entrapment for the penalty."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/171-punishment-%E7%BD%B0",
+          "observation": "Uses a net as part of corporal punishment."
+        }
+      }
+    },
+    {
+      "character": "針",
+      "claim": "story-en-u91dd",
+      "selection": "uniform",
+      "cohort": "joyo",
+      "baseRevision": "d83605bb56539d1c442df5ea4ae6da354fbc38e8490458380857b54b75df05cd",
+      "baseTextSha256": "a6884fd22d8da5bca82dd5f5f98b9282b8320f437e34a097b06401a4d61da03f",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='針']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/091dd.svg",
+        "sha256": "9c81ca1cf1be71dbf2ebf23cc9422bafcd7d3c400c5a2f6ee1b1016c36d11a38"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:091dd-g1",
+          "label": "visual-u91d1-metal",
+          "selector": "kvg:091dd-g1; strokes=kvg:091dd-s1,kvg:091dd-s2,kvg:091dd-s3,kvg:091dd-s4,kvg:091dd-s5,kvg:091dd-s6,kvg:091dd-s7,kvg:091dd-s8"
+        },
+        {
+          "group": "kvg:091dd-g2",
+          "label": "visual-u5341-ten",
+          "selector": "kvg:091dd-g2; strokes=kvg:091dd-s10,kvg:091dd-s9"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The needle and both components are accurate. Counting ten metal needles gives the scene the same three-part inventory as the KanjiDamage memory cue. Move the count to steadying the hand and let threading the tiny eye bring the needle to mind even with the gloss masked.",
+      "assessmentBy": "OpenAI Codex agent (/root/random_sample)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E9%87%9D",
+          "observation": "Uses a cross in its visual breakdown."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/916-needle-%E9%87%9D",
+          "observation": "Asks for a quantity of gold needles. The revised timing count serves a different purpose."
+        }
+      },
+      "approvedReplacement": {
+        "newTextSha256": "7d0543689411f7ffb7c2d35b611c84d77dc3ee21a8d8b90647e5bbfe6c96d2ff",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='針']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:091dd-g1",
+            "visual-u91d1-metal"
+          ],
+          [
+            "kvg:091dd-g2",
+            "visual-u5341-ten"
+          ]
+        ],
+        "author": "OpenAI Codex agent (/root/random_sample)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+        "rationale": "Metal describes the needle, and counting to ten steadies the tailor. Thread passing through a tiny eye and mending a cuff recover needle when masked. The time count and sewing action give the shared components a different job from the comparison scenes."
+      }
+    },
+    {
+      "character": "即",
+      "claim": "story-en-u5373",
+      "selection": "uniform",
+      "cohort": "joyo",
+      "baseRevision": "f5352b6a676e827cd29d0362c9a6d60b3f7eb690477a0c1cfed9881fdcd25364",
+      "baseTextSha256": "210e47c9da0903959210ecd10932cb251ecbd37278b5b97ddf99c5b516a65fe2",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='即']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/05373.svg",
+        "sha256": "2818c73b0fcc6ecd36b182ca14aa355a5342ff567e9fd182b45af42b96fbaceb"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:05373-g2",
+          "label": "visual-u5369-ka-radical",
+          "selector": "kvg:05373-g2; strokes=kvg:05373-s6,kvg:05373-s7"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The clerk's one action leads to an instantaneous result, but the decisive idea of a stamp transferring a visible image in an instant closely overlaps the WaniKani cue. A real wax seal that breaks as the clock strikes noon gives the same two-stroke component a new job and places the emphasis on a specific instant.",
+      "assessmentBy": "OpenAI Codex agent (/root/random_sample)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E5%8D%B3",
+          "observation": "Uses the instantaneous transfer of an image by a stamp."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/1472-immediately-%E5%8D%B3",
+          "observation": "Uses an immediate request and an unrelated fingerprint cue."
+        }
+      },
+      "approvedReplacement": {
+        "newTextSha256": "7f2e04b910709ff132f7ba4c689de971731d3fe098fa30b74fb9da58d54fe78f",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='即']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:05373-g2",
+            "visual-u5369-ka-radical"
+          ]
+        ],
+        "author": "OpenAI Codex agent (/root/random_sample)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+        "rationale": "The two-stroke seal cue becomes the wax seal that opens precisely as the clock strikes. That cue is tied to a single moment, and the story avoids the other lesson’s stamp-impression effect."
+      }
+    },
+    {
+      "character": "慰",
+      "claim": "story-en-u6170",
+      "selection": "uniform",
+      "cohort": "joyo",
+      "baseRevision": "95e189236703d4128978ad7ed691352766c109626bedcb281820502032bd2f82",
+      "baseTextSha256": "0cf11828a6e11e40c1dbc69708be2698a095b8179cb7782a0e596a1f18ad986e",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='慰']/reading_meaning/rmgroup[1]/meaning[6]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/06170.svg",
+        "sha256": "656d6bf013537452d597b53b99890c352c58efc59c6b0b2d2c27ae3eae9dbf6b"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:06170-g8",
+          "label": "visual-u5fc3-heart",
+          "selector": "kvg:06170-g8; strokes=kvg:06170-s12,kvg:06170-s13,kvg:06170-s14,kvg:06170-s15"
+        },
+        {
+          "group": "kvg:06170-g4",
+          "label": "visual-u793a-ka-radical",
+          "selector": "kvg:06170-g4; strokes=kvg:06170-s4,kvg:06170-s5,kvg:06170-s6,kvg:06170-s7,kvg:06170-s8"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "An altar and heart can lead to a similar consolation scene in another course. The final revision uses a friend steadying a nervous bride before the ceremony. A separate reviewer checked that scene and its two cues.",
+      "assessmentBy": "OpenAI Codex agent (/root/random_sample)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E6%85%B0",
+          "observation": "Uses a gesture of remembrance as consolation in a different episode."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/996-console-%E6%85%B0",
+          "observation": "Places a physical heart on an altar as a consolation gesture."
+        }
+      },
+      "approvedReplacement": {
+        "newTextSha256": "062cf2a11b7444116224fd760cf14defdaacf84ffa1fe4ba36ca787ede8ca114",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='慰']/reading_meaning/rmgroup[1]/meaning[6]",
+        "occurrences": [
+          [
+            "kvg:06170-g8",
+            "visual-u5fc3-heart"
+          ],
+          [
+            "kvg:06170-g4",
+            "visual-u793a-ka-radical"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+        "rationale": "The wedding altar and racing heart carry the exact bindings. A friend’s touch calms the bride enough to begin, demonstrating comfort without the physical heart or bereavement scene in the comparison."
+      }
+    },
+    {
+      "character": "必",
+      "claim": "story-en-u5fc5",
+      "selection": "uniform",
+      "cohort": "joyo",
+      "baseRevision": "83a0a84fd7e83f00377e636093dd8dcb0937cf9d46146e1231fef46022c854da",
+      "baseTextSha256": "f08fcc792e984ed02ab4e699de5a18150f39faa82ee7c85d30fb4df47fb63f93",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='必']/reading_meaning/rmgroup[1]/meaning[3]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/05fc5.svg",
+        "sha256": "b77d01d8fb87cd6e8e462ad3053820f29a0022c2e05a330a36cf35dcee9921d8"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:05fc5-g2",
+          "label": "visual-u4e36-stroke-cue",
+          "selector": "kvg:05fc5-g2; strokes=kvg:05fc5-s1"
+        },
+        {
+          "group": "kvg:05fc5-g3",
+          "label": "visual-u4e3f-stroke-cue",
+          "selector": "kvg:05fc5-g3; strokes=kvg:05fc5-s2"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The dot and leftward sweep are exact, but the original slide foregrounds the marble's motion. The masked test yielded speed or smoothness. A single groove that has to ring a bell makes the unavoidable consequence inferable. The replacement also removes the emphasis on smooth movement shared with WaniKani.",
+      "assessmentBy": "OpenAI Codex agent (/root/random_sample)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E5%BF%85",
+          "observation": "Uses the smooth travel of blood to illustrate certainty."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/99-surely-%E5%BF%85",
+          "observation": "Uses a crossed-heart gesture for a vow."
+        }
+      },
+      "approvedReplacement": {
+        "newTextSha256": "ab439bdc2c4d6445d9cc977d9c294af65b6a5f03a92ddea75c52fa720f8d6cb3",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='必']/reading_meaning/rmgroup[1]/meaning[3]",
+        "occurrences": [
+          [
+            "kvg:05fc5-g2",
+            "visual-u4e36-stroke-cue"
+          ],
+          [
+            "kvg:05fc5-g3",
+            "visual-u4e3f-stroke-cue"
+          ]
+        ],
+        "author": "OpenAI Codex agent (/root/random_sample)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+        "rationale": "The leftward groove begins at the chalk dot and ends at the bell. The single route makes the consequence unavoidable, so it recalls inevitability rather than the marble’s speed."
+      }
+    },
+    {
+      "character": "謀",
+      "claim": "story-en-u8b00",
+      "selection": "uniform",
+      "cohort": "joyo",
+      "baseRevision": "b317069c75a274163566296566dd386c15be6e0925d2854d997c07b2e2e12030",
+      "baseTextSha256": "b102e3ddb13d0b355145b1d54925bfed48e28a7dd8959e10eceaf39336b5f623",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='謀']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/08b00.svg",
+        "sha256": "87d719a638ca5ae090e71525694f6d28e77598bbd85fdd5d3580f8e09aedef3f"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:08b00-g1",
+          "label": "visual-u8a00-word",
+          "selector": "kvg:08b00-g1; strokes=kvg:08b00-s1,kvg:08b00-s2,kvg:08b00-s3,kvg:08b00-s4,kvg:08b00-s5,kvg:08b00-s6,kvg:08b00-s7"
+        },
+        {
+          "group": "kvg:08b00-g8",
+          "label": "visual-u6728-tree",
+          "selector": "kvg:08b00-g8; strokes=kvg:08b00-s13,kvg:08b00-s14,kvg:08b00-s15,kvg:08b00-s16"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "Words and tree match the drawing. Secret words hidden behind a tree cue a private promise, and replacing a hat carries little intent. The proposed coordinated deception gives each participant a role and makes their conspiracy recoverable.",
+      "assessmentBy": "OpenAI Codex agent (/root/random_sample)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E8%AC%80",
+          "observation": "Personifies a tree as the conspirator."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/518-plot-%E8%AC%80",
+          "observation": "Uses an entry password and a spy."
+        }
+      },
+      "approvedReplacement": {
+        "newTextSha256": "15fcee7a30e780d4bafb71188e300f1aecf2b746001f44b06daadeb5b13224d9",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='謀']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:08b00-g1",
+            "visual-u8a00-word"
+          ],
+          [
+            "kvg:08b00-g8",
+            "visual-u6728-tree"
+          ]
+        ],
+        "author": "OpenAI Codex agent (/root/random_sample)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+        "rationale": "The tree hides the whispered words, and two participants divide the work of deceiving the judge. Their coordinated intent sharpens the sense of conspiring without borrowing either comparison’s premise."
+      }
+    },
+    {
+      "character": "快",
+      "claim": "story-en-u5feb",
+      "selection": "uniform",
+      "cohort": "joyo",
+      "baseRevision": "12718294770b69f92e844544c35cde4a196ad58160f7ecd0dae7b512b18af2c5",
+      "baseTextSha256": "b267ecf8c11dc8d6aa90fcaf8f714f38285d43fbfb57a77cd5520c4c7572377b",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='快']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/05feb.svg",
+        "sha256": "e2d4f59e67b714b49342ba54efb78d49022bb383aef2a9c0b740fbd8668e9367"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:05feb-g1",
+          "label": "visual-u5fc3-heart",
+          "selector": "kvg:05feb-g1; strokes=kvg:05feb-s1,kvg:05feb-s2,kvg:05feb-s3"
+        },
+        {
+          "group": "kvg:05feb-g3",
+          "label": "visual-u5927-big",
+          "selector": "kvg:05feb-g3; strokes=kvg:05feb-s5,kvg:05feb-s6,kvg:05feb-s7"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "The big paper heart is the moving object and the visitor's playful act makes a patient audibly more cheerful. The change in mood survives masking. Kanjipedia's pleasant or lively sense supports the cue. The visible 大 group is inside 夬. The animated paper decoration is distinct from the checked public plots.",
+      "assessmentBy": "OpenAI Codex agent (/root/random_sample)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E5%BF%AB",
+          "observation": "Uses a bodily sensation for pleasantness."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/985-pleasant-%E5%BF%AB",
+          "observation": "Uses different imagery for the feeling and the heart."
+        }
+      }
+    },
+    {
+      "character": "砲",
+      "claim": "story-en-u7832",
+      "selection": "uniform",
+      "cohort": "joyo",
+      "baseRevision": "613106368da63f0564e5c798ceb0cef090a30f138213b80264786acdde346473",
+      "baseTextSha256": "5f311b38fa00ab97e9b2afd7618e284247f4816f9979c8a0a527c4c4af8057ab",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='砲']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/07832.svg",
+        "sha256": "311fbd933d6934188e4acc0043094ee54ac9472764a01989c5f706f95451150f"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:07832-g3",
+          "label": "visual-u5305-parcel",
+          "selector": "kvg:07832-g3; strokes=kvg:07832-s10,kvg:07832-s6,kvg:07832-s7,kvg:07832-s8,kvg:07832-s9"
+        },
+        {
+          "group": "kvg:07832-g1",
+          "label": "visual-u77f3-radical-cue",
+          "selector": "kvg:07832-g1; strokes=kvg:07832-s1,kvg:07832-s2,kvg:07832-s3,kvg:07832-s4,kvg:07832-s5"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "The parcel opens into a model and the painted stone identifies what the model represents even when cannon is masked. Both full groups are easy to find. The miniature museum exhibit gives a distinct scene from either public account's full-sized setting.",
+      "assessmentBy": "OpenAI Codex agent (/root/random_sample)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E7%A0%B2",
+          "observation": "Uses stone and wrapping in a different scene."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/1415-cannon-%E7%A0%B2",
+          "observation": "Focuses on an unrelated full-sized scene and reading association."
+        }
+      }
+    },
+    {
+      "character": "客",
+      "claim": "story-en-u5ba2",
+      "selection": "uniform",
+      "cohort": "joyo",
+      "baseRevision": "d7c393407ebe5ea694b485b491b0f7fa02e8bd6335dc4d6cb5edc9c25fac6830",
+      "baseTextSha256": "c7320224bdf302ea98220b88b95c00b1933cef64b1ad4850a1b4373ba989685a",
+      "baseTarget": {
+        "reference": "kanjidic2-identity-snapshot",
+        "selector": "character[literal='客']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/05ba2.svg",
+        "sha256": "2df05691c4e9c23a184cf985d5d761ea12903363da77ba954d1787f518c52e98"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:05ba2-g1",
+          "label": "visual-u5b80-roof",
+          "selector": "kvg:05ba2-g1; strokes=kvg:05ba2-s1,kvg:05ba2-s2,kvg:05ba2-s3"
+        },
+        {
+          "group": "kvg:05ba2-g3",
+          "label": "visual-u5404-each",
+          "selector": "kvg:05ba2-g3; strokes=kvg:05ba2-s4,kvg:05ba2-s5,kvg:05ba2-s6,kvg:05ba2-s7,kvg:05ba2-s8,kvg:05ba2-s9"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "The roof beam holds one ribbon per visitor. An inn and supper suggest guest, while each ensures the right component has an observable effect. The public versions emphasize food service or customer status. This one individualizes the overnight visitors with ribbons.",
+      "assessmentBy": "OpenAI Codex agent (/root/random_sample)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E5%AE%A2",
+          "observation": "Uses hospitality under a roof in a different context."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/611-customer-%E5%AE%A2",
+          "observation": "Uses a selling scenario for customer."
+        }
+      }
+    },
+    {
+      "character": "磁",
+      "claim": "story-en-u78c1",
+      "selection": "uniform",
+      "cohort": "joyo",
+      "baseRevision": "17ca3ed8a1e816dd8321a8f0613c728bcc6d284fe4f8e11f954b4fffebdb763e",
+      "baseTextSha256": "aca830c1e22df25af77ba43f42ba5ccf80d43e9a9b162b88eeabbd39d2cc05bc",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='磁']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/078c1.svg",
+        "sha256": "0bc3b5f3faf61321d052b219c59552b76f17d8c14dd2c77dfa4c80bc72adb40f"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:078c1-g1",
+          "label": "visual-u77f3-radical-cue",
+          "selector": "kvg:078c1-g1; strokes=kvg:078c1-s1,kvg:078c1-s2,kvg:078c1-s3,kvg:078c1-s4,kvg:078c1-s5"
+        },
+        {
+          "group": "kvg:078c1-g4",
+          "label": "visual-u8279-grass",
+          "selector": "kvg:078c1-g4; strokes=kvg:078c1-s6,kvg:078c1-s7,kvg:078c1-s8"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The old story retrieves magnet easily. Its grass label is misleading at this exact occurrence. The top of modern 兹 has a dot, diagonal and bar, whereas the usual 艹 has a crossing bar and two descending marks. The components are historically related. Keep the shared visual-u8279-grass claim for its ordinary form and replace only this binding. Two exact 幺 groups support an existing geometric label. The grass label occurs in 124 released story bindings. Related 慈 and 滋 independently show the same three stroke types and warrant occurrence-level review.",
+      "assessmentBy": "OpenAI Codex agent (/root/random_sample)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E7%A3%81",
+          "observation": "Uses a magnet to test assorted objects."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/866-magnet-%E7%A3%81",
+          "observation": "Uses a magnetic rock in a different attraction scene."
+        }
+      },
+      "approvedReplacement": {
+        "newTextSha256": "b20d913c3f985cf89fbe0c493f485b6622c06ba9d5605dfd04a67de3a2a5d71c",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='磁']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:078c1-g1",
+            "visual-u77f3-radical-cue"
+          ],
+          [
+            "kvg:078c1-g9",
+            "visual-u5e7a-priority-drawing"
+          ],
+          [
+            "kvg:078c1-g11",
+            "visual-u5e7a-priority-drawing"
+          ]
+        ],
+        "author": "OpenAI Codex agent (/root/random_sample)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+        "rationale": "The two clip shapes map exactly to the separate three-stroke 幺 groups, with the stone in its existing five-stroke group. Turning the stone upside down while both steel clips cling distinguishes a magnet. The old cap is a dot, sweep and bar, so it can be dropped without changing the shared grass label."
+      }
+    },
+    {
+      "character": "誉",
+      "claim": "story-en-u8a89",
+      "selection": "uniform",
+      "cohort": "joyo",
+      "baseRevision": "b24b437cbd547c7475bccf12be036abad81ae4b01d9f5e316dc46b433c2dde3b",
+      "baseTextSha256": "b684650ae1537c37112d1473de7e6e4a1e9306c567bebee5ca226860debe3bf1",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='誉']/reading_meaning/rmgroup[1]/meaning[2]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/08a89.svg",
+        "sha256": "95fa5d87630c0eb89aebd101583cadec66927181adf63752a2da6f1d46fa664f"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:08a89-g3",
+          "label": "visual-u516b-eight",
+          "selector": "kvg:08a89-g3; strokes=kvg:08a89-s5,kvg:08a89-s6"
+        },
+        {
+          "group": "kvg:08a89-g6",
+          "label": "visual-u8a00-word",
+          "selector": "kvg:08a89-g6; strokes=kvg:08a89-s10,kvg:08a89-s11,kvg:08a89-s12,kvg:08a89-s13,kvg:08a89-s7,kvg:08a89-s8,kvg:08a89-s9"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "Eight children corresponds to the drawn 八, whose two strokes flare apart. The last line is unmistakable praise for the performance and makes the meaning recoverable while masking the explicit verb. Both public entries focus on honor. The children's praise of a puppet performance is distinct.",
+      "assessmentBy": "OpenAI Codex agent (/root/random_sample)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E8%AA%89",
+          "observation": "Uses different wordplay for honor."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/1446-honor-%E8%AA%89",
+          "observation": "Uses an animal conversation to signal honor."
+        }
+      }
+    },
+    {
+      "character": "噴",
+      "claim": "story-en-u5674",
+      "selection": "uniform",
+      "cohort": "joyo",
+      "baseRevision": "135a5c89a1fdd64cb8cd4f41624ef1af103b8ef796779c613e4df16b67a44cf8",
+      "baseTextSha256": "feed7863be804c17f130dd578806f0370badc8bc7a8981de74c2f58094de9f86",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='噴']/reading_meaning/rmgroup[1]/meaning[2]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/05674.svg",
+        "sha256": "65e13f39fbe04e3b224b8660e0360bf11af8b1de4b60097f409351367ae0c164"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:05674-g1",
+          "label": "visual-u53e3-mouth",
+          "selector": "kvg:05674-g1; strokes=kvg:05674-s1,kvg:05674-s2,kvg:05674-s3"
+        },
+        {
+          "group": "kvg:05674-g9",
+          "label": "visual-u8c9d-shell",
+          "selector": "kvg:05674-g9; strokes=kvg:05674-s10,kvg:05674-s11,kvg:05674-s12,kvg:05674-s13,kvg:05674-s14,kvg:05674-s15,kvg:05674-s9"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "Both source groups are correct, but the original grammatical subject spout names a fountain fitting after masking. The intended Japanese sense is a forceful discharge. Making water the subject of spouts, with the shell obstructing it, makes the action retrievable and keeps the shell distinct from the flying objects in WaniKani.",
+      "assessmentBy": "OpenAI Codex agent (/root/random_sample)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E5%99%B4",
+          "observation": "Has objects erupt from a mouth."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/535-spew-%E5%99%B4",
+          "observation": "Uses a different figurative scene for forceful emission."
+        }
+      },
+      "approvedReplacement": {
+        "newTextSha256": "261b8b3d8aaf2f26c51d3ddca477eae48c710f9b97ed07755fb9c0228360d6d2",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='噴']/reading_meaning/rmgroup[1]/meaning[2]",
+        "occurrences": [
+          [
+            "kvg:05674-g1",
+            "visual-u53e3-mouth"
+          ],
+          [
+            "kvg:05674-g9",
+            "visual-u8c9d-shell"
+          ]
+        ],
+        "author": "OpenAI Codex agent (/root/random_sample)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+        "rationale": "The exact mouth is the fountain opening and the shell is its attempted plug. Pressurized water escapes through a crack, giving the target the forceful verb sense verified in the dictionary."
+      }
+    },
+    {
+      "character": "説",
+      "claim": "story-en-u8aac",
+      "selection": "uniform",
+      "cohort": "joyo",
+      "baseRevision": "4b7445cbf41db4c305e03ceb37d439d6e7c6f05f9a39a593d58d8b1657ed5783",
+      "baseTextSha256": "0c9359378d2115230a38a2ece6609282d776d899cce275e80c1116d6ac46181d",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='説']/reading_meaning/rmgroup[1]/meaning[3]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/08aac.svg",
+        "sha256": "9cd44e77c52b9254cfe9d3c86c59b7e123b6e12b284c554229a9f655187a496d"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:08aac-g1",
+          "label": "visual-u8a00-word",
+          "selector": "kvg:08aac-g1; strokes=kvg:08aac-s1,kvg:08aac-s2,kvg:08aac-s3,kvg:08aac-s4,kvg:08aac-s5,kvg:08aac-s6,kvg:08aac-s7"
+        },
+        {
+          "group": "kvg:08aac-g4",
+          "label": "visual-u516b-eight",
+          "selector": "kvg:08aac-g4; strokes=kvg:08aac-s8,kvg:08aac-s9"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The upper strokes of the right side slope inward. The spoken explanation now helps a dancer untangle her legs, binding the words on the left and the legs below the right side. The comparison review prompted a second draft.",
+      "assessmentBy": "OpenAI Codex agent (/root/random_sample)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E8%AA%AC",
+          "observation": "Uses an argument about an unrelated situation."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/863-explain-%E8%AA%AC",
+          "observation": "Uses an older brother in an adult plot. The revised gardener’s rescue has a different explanatory cause and uses the visible legs."
+        }
+      },
+      "approvedReplacement": {
+        "newTextSha256": "a8034beeba6a2fcb9de46ba9940515940a32cbd8dbb5668f7c46539829c513be",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='説']/reading_meaning/rmgroup[1]/meaning[3]",
+        "occurrences": [
+          [
+            "kvg:08aac-g1",
+            "visual-u8a00-word"
+          ],
+          [
+            "kvg:08aac-g9",
+            "visual-u513f-ka-radical"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+        "rationale": "言 supplies the teacher’s words and the exact lower 儿 supplies the dancer’s legs. Turning too early explains the tangle, and changing timing confirms the explanation. The dance-class scene is distinct from the matched public examples."
+      }
+    },
+    {
+      "character": "捕",
+      "claim": "story-en-u6355",
+      "selection": "uniform",
+      "cohort": "joyo",
+      "baseRevision": "385d0a4bfa3c5a2fc280243e794f3b2ec5e35f78549bbb9356f2e93744164b7d",
+      "baseTextSha256": "bdef3f31025114fcce31eefb0ee868a8717f2e926d41d4025dd3e9c07b4e6eda",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='捕']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/06355.svg",
+        "sha256": "f700f1cbc8d525fc1690f2110d63d4b87a8afe6a6a0f39c75442d3f92aa5a0b8"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:06355-g1",
+          "label": "visual-u624c-hand",
+          "selector": "kvg:06355-g1; strokes=kvg:06355-s1,kvg:06355-s2,kvg:06355-s3"
+        },
+        {
+          "group": "kvg:06355-g3",
+          "label": "visual-u7528-radical-cue",
+          "selector": "kvg:06355-g3; strokes=kvg:06355-s5,kvg:06355-s6,kvg:06355-s7,kvg:06355-s8,kvg:06355-s9"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "The falling egg remains intact because the speaker catches it in a cupped hand. The verb use is enacted in that technique and the left hand is exact. Both public mnemonics also involve a hand, with entirely different objects and actions.",
+      "assessmentBy": "OpenAI Codex agent (/root/random_sample)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E6%8D%95",
+          "observation": "Uses a wedding and a different object."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/1564-capture-%E6%8D%95",
+          "observation": "Uses an arrest for capture."
+        }
+      }
+    },
+    {
+      "character": "痴",
+      "claim": "story-en-u75f4",
+      "selection": "uniform",
+      "cohort": "joyo",
+      "baseRevision": "6b7e5439419666b6fde7672b1166caf3127365d0f2d58eb4567a9e2819498e65",
+      "baseTextSha256": "b8cf958ca3c41d063af7412277b60d4e377e52051123fd6dab006cd92f33c21b",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='痴']/reading_meaning/rmgroup[1]/meaning[2]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/075f4.svg",
+        "sha256": "9f029b139a5773f0c6d7b619a27486ea4764913fb1bdf0a7e4787fcaf95c1345"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:075f4-g6",
+          "label": "visual-u53e3-mouth",
+          "selector": "kvg:075f4-g6; strokes=kvg:075f4-s11,kvg:075f4-s12,kvg:075f4-s13"
+        },
+        {
+          "group": "kvg:075f4-g3",
+          "label": "visual-u77e2-radical-cue",
+          "selector": "kvg:075f4-g3; strokes=kvg:075f4-s10,kvg:075f4-s6,kvg:075f4-s7,kvg:075f4-s8,kvg:075f4-s9"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "Telling the wind to stop and then missing the target produces recognizable foolishness. The mouth and arrow are both faithful to the selected parts within 知. Both public stories use different behaviors, and KanjiDamage teaches a different sense.",
+      "assessmentBy": "OpenAI Codex agent (/root/random_sample)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E7%97%B4",
+          "observation": "Uses a different failure involving a mouth and arrow."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/1351-molester-%E7%97%B4",
+          "observation": "Teaches a different sense with an unrelated story."
+        }
+      }
+    },
+    {
+      "character": "嘔",
+      "claim": "story-en-u5614",
+      "selection": "uniform",
+      "cohort": "frequent-non-joyo",
+      "baseRevision": "3f2888eec5617dbef64a8a507aaa57d78206c9a83c0d3882d192353af65dc0fa",
+      "baseTextSha256": "f8a87a19aab9ce04c2bb9503e2db332c00085ef73de88e6f890a16b4b19a9b25",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='嘔']/reading_meaning/rmgroup[1]/meaning[2]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/05614.svg",
+        "sha256": "b6cf2bf2a7fdaae56531a091e2beede6fe412016a312a950c89f03823d69fee9"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:05614-g1",
+          "label": "visual-u53e3-mouth",
+          "selector": "kvg:05614-g1; strokes=kvg:05614-s1,kvg:05614-s2,kvg:05614-s3"
+        },
+        {
+          "group": "kvg:05614-g5",
+          "label": "visual-u53e3-mouth",
+          "selector": "kvg:05614-g5; strokes=kvg:05614-s5,kvg:05614-s6,kvg:05614-s7"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The rotten smell and gag suggest nausea, though the puppet mouths and the crew’s reaction split the cues across different characters.",
+      "assessmentBy": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": null,
+        "kanjidamage": null,
+        "koohiiStudy": {
+          "url": "https://kanji.koohii.com/study/kanji/%E5%98%94",
+          "status": 200,
+          "snapshotHash": "56f858d15f28e01d09bb952d491627ec83e7ba1936a181df19fc71f516d46a7c",
+          "retrievedAt": "2026-12-04T15:20:52.965Z",
+          "access": "Sign In - Kanji Koohii"
+        },
+        "comparison": "No exact headword in either checked public comparison inventory. Drawing and dictionary sense govern the disposition."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "4b470569f9010a1c4dfeb53ae9f27b5480a0a7f54f28a5ebce937b2b7967ec90",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='嘔']/reading_meaning/rmgroup[1]/meaning[2]",
+        "occurrences": [
+          [
+            "kvg:05614-g1",
+            "visual-u53e3-mouth"
+          ],
+          [
+            "kvg:05614-g5",
+            "visual-u53e3-mouth"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/random_sample)",
+        "rationale": "Both three-stroke 口 groups appear in the drawing. The pallor and gripping of the stomachs point to nausea after the sour smell, without requiring an act of vomiting."
+      }
+    },
+    {
+      "character": "颯",
+      "claim": "story-en-u98af",
+      "selection": "uniform",
+      "cohort": "frequent-non-joyo",
+      "baseRevision": "5881fc4e951b8566e3c84481943e2f243b6e75f5abcc48306967ef8c4e232d8b",
+      "baseTextSha256": "f456c3b6fa225e30c458ea2a0b7544665e2d1e6a2c0ac9e396a333a67d477304",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='颯']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/098af.svg",
+        "sha256": "5b87b6569a01896e001d2cad3faddbc5b3e8d2e4d98fcf194a7638b6a3407b9b"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:098af-g1",
+          "label": "visual-u7acb-ka-radical",
+          "selector": "kvg:098af-g1; strokes=kvg:098af-s1,kvg:098af-s2,kvg:098af-s3,kvg:098af-s4,kvg:098af-s5"
+        },
+        {
+          "group": "kvg:098af-g4",
+          "label": "visual-u98a8-radical-cue",
+          "selector": "kvg:098af-g4; strokes=kvg:098af-s10,kvg:098af-s11,kvg:098af-s12,kvg:098af-s13,kvg:098af-s14,kvg:098af-s6,kvg:098af-s7,kvg:098af-s8,kvg:098af-s9"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "The scarf is ripped away before the standing watcher can catch it, making the abrupt gust recoverable in a calm setting.",
+      "assessmentBy": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E9%A2%AF",
+          "status": 200,
+          "snapshotHash": "0f970c75ec963f3296ae09f8abcf9f9bbeee97d60b1abfe3f295ccf6143ada3e",
+          "retrievedAt": "2026-12-04T15:20:52.969Z"
+        },
+        "kanjidamage": null,
+        "koohiiStudy": {
+          "url": "https://kanji.koohii.com/study/kanji/%E9%A2%AF",
+          "status": 200,
+          "snapshotHash": "56f858d15f28e01d09bb952d491627ec83e7ba1936a181df19fc71f516d46a7c",
+          "retrievedAt": "2026-12-04T15:20:52.965Z",
+          "access": "Sign In - Kanji Koohii"
+        },
+        "comparison": "WaniKani uses standing in wind and rapid knockdowns. The existing story cues abruptness with a scarf leaving the watcher’s reach after a lull."
+      }
+    },
+    {
+      "character": "蒲",
+      "claim": "story-en-u84b2",
+      "selection": "uniform",
+      "cohort": "frequent-non-joyo",
+      "baseRevision": "314246aeed85ee7ab6633272875e427b978a30674d0c39221be4aeaa943f78f2",
+      "baseTextSha256": "949403b07dc2519384f01c958ca4904fe19eba66c4c30deabf7a935c84381225",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='蒲']/reading_meaning/rmgroup[1]/meaning[3]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/084b2.svg",
+        "sha256": "2834219fb771137a06424a5d076529fd31116104e8735f0df7c60571f8c397e0"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:084b2-g1",
+          "label": "visual-u8279-grass",
+          "selector": "kvg:084b2-g1; strokes=kvg:084b2-s1,kvg:084b2-s2,kvg:084b2-s3"
+        },
+        {
+          "group": "kvg:084b2-g3",
+          "label": "visual-u6c35-water",
+          "selector": "kvg:084b2-g3; strokes=kvg:084b2-s4,kvg:084b2-s5,kvg:084b2-s6"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The reed bed fits many plants and a short brush handle gives the seed head a weak silhouette.",
+      "assessmentBy": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": null,
+        "kanjidamage": null,
+        "koohiiStudy": {
+          "url": "https://kanji.koohii.com/study/kanji/%E8%92%B2",
+          "status": 200,
+          "snapshotHash": "56f858d15f28e01d09bb952d491627ec83e7ba1936a181df19fc71f516d46a7c",
+          "retrievedAt": "2026-12-04T15:20:52.965Z",
+          "access": "Sign In - Kanji Koohii"
+        },
+        "comparison": "No exact headword in either checked public comparison inventory. Drawing and dictionary sense govern the disposition."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "99a4cec09d532d8da68613f8bce174764a021d1230d16250a18c342b270efc80",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='蒲']/reading_meaning/rmgroup[1]/meaning[3]",
+        "occurrences": [
+          [
+            "kvg:084b2-g1",
+            "visual-u8279-grass"
+          ],
+          [
+            "kvg:084b2-g3",
+            "visual-u6c35-water"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/random_sample)",
+        "rationale": "The 艹 grass and 氵 water strokes are both reflected in the wetland setting. A brown cylindrical seed head releasing white fluff is distinctive enough to retrieve cattail from the scene."
+      }
+    },
+    {
+      "character": "霹",
+      "claim": "story-en-u9739",
+      "selection": "uniform",
+      "cohort": "frequent-non-joyo",
+      "baseRevision": "5042adcb3adbe81e2a269575aed134db52a44bd54e1fd30b5d1aff918dd4a2ed",
+      "baseTextSha256": "fd93ece16dabbd7b1d4b7b30a712657026671ed9c44d33a5a28e9c954ae2bb83",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='霹']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/09739.svg",
+        "sha256": "11c55d6d7cbd0c8902a76d8ee98d1730c0fc529236b96107421461163b140c85"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:09739-g1",
+          "label": "visual-u96e8-radical-cue",
+          "selector": "kvg:09739-g1; strokes=kvg:09739-s1,kvg:09739-s2,kvg:09739-s3,kvg:09739-s4,kvg:09739-s5,kvg:09739-s6,kvg:09739-s7,kvg:09739-s8"
+        },
+        {
+          "group": "kvg:09739-g8",
+          "label": "visual-u7acb-ka-radical",
+          "selector": "kvg:09739-g8; strokes=kvg:09739-s15,kvg:09739-s16,kvg:09739-s17,kvg:09739-s18,kvg:09739-s19"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "Rain followed by a single loud crack that rattles cups suggests thunder with the answer hidden.",
+      "assessmentBy": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": null,
+        "kanjidamage": null,
+        "koohiiStudy": {
+          "url": "https://kanji.koohii.com/study/kanji/%E9%9C%B9",
+          "status": 200,
+          "snapshotHash": "56f858d15f28e01d09bb952d491627ec83e7ba1936a181df19fc71f516d46a7c",
+          "retrievedAt": "2026-12-04T15:20:52.965Z",
+          "access": "Sign In - Kanji Koohii"
+        },
+        "comparison": "No exact headword in either checked public comparison inventory. Drawing and dictionary sense govern the disposition."
+      }
+    },
+    {
+      "character": "悉",
+      "claim": "story-en-u6089",
+      "selection": "uniform",
+      "cohort": "frequent-non-joyo",
+      "baseRevision": "008de8a2b7abc85d6fd46334408e9ed7b54b289d3f2de102d28673cc40268e4b",
+      "baseTextSha256": "9eb5cec1517df1ca3280abbe92f160e5fe09b611654c64171446daa025ce6d37",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='悉']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/06089.svg",
+        "sha256": "d499031c519b68c06181ac4cc2470a00ab9c6e2fc2995abc606723bcc3478940"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:06089-g4",
+          "label": "visual-u5fc3-heart",
+          "selector": "kvg:06089-g4; strokes=kvg:06089-s10,kvg:06089-s11,kvg:06089-s8,kvg:06089-s9"
+        },
+        {
+          "group": "kvg:06089-g1",
+          "label": "visual-u91c6-radical-cue",
+          "selector": "kvg:06089-g1; strokes=kvg:06089-s1,kvg:06089-s2,kvg:06089-s3,kvg:06089-s4,kvg:06089-s5,kvg:06089-s6,kvg:06089-s7"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "Sorting the heart candies and counting every pile makes completeness recoverable.",
+      "assessmentBy": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": null,
+        "kanjidamage": null,
+        "koohiiStudy": {
+          "url": "https://kanji.koohii.com/study/kanji/%E6%82%89",
+          "status": 200,
+          "snapshotHash": "56f858d15f28e01d09bb952d491627ec83e7ba1936a181df19fc71f516d46a7c",
+          "retrievedAt": "2026-12-04T15:20:52.965Z",
+          "access": "Sign In - Kanji Koohii"
+        },
+        "comparison": "No exact headword in either checked public comparison inventory. Drawing and dictionary sense govern the disposition."
+      }
+    },
+    {
+      "character": "彗",
+      "claim": "story-en-u5f57",
+      "selection": "uniform",
+      "cohort": "frequent-non-joyo",
+      "baseRevision": "cda9be0eea9a4f13772a090266d9e5214ffc19f77af6ea05e0605389378142bc",
+      "baseTextSha256": "668af4d2e204ad7ca78a40dc6279f67012acf0e5acb3bedd845ec5bf64f45b4e",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='彗']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/05f57.svg",
+        "sha256": "a961f0f4af9c3cd73c6e5b5dcf3148ff697fd869a88775532dd143c2a32bb35d"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:05f57-g3",
+          "label": "visual-u4e09-stroke-cue",
+          "selector": "kvg:05f57-g3; strokes=kvg:05f57-s1,kvg:05f57-s2,kvg:05f57-s3"
+        },
+        {
+          "group": "kvg:05f57-g16",
+          "label": "visual-u2e95-ka-radical",
+          "selector": "kvg:05f57-g16; strokes=kvg:05f57-s10,kvg:05f57-s11,kvg:05f57-s9"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "One distant tail that fades during a sighting also suggests a meteor.",
+      "assessmentBy": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": null,
+        "kanjidamage": null,
+        "koohiiStudy": {
+          "url": "https://kanji.koohii.com/study/kanji/%E5%BD%97",
+          "status": 200,
+          "snapshotHash": "56f858d15f28e01d09bb952d491627ec83e7ba1936a181df19fc71f516d46a7c",
+          "retrievedAt": "2026-12-04T15:20:52.965Z",
+          "access": "Sign In - Kanji Koohii"
+        },
+        "comparison": "No exact headword in either checked public comparison inventory. Drawing and dictionary sense govern the disposition."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "15eabf6b7efceb79e5016caeed9565de6dfd756c8f2305d66663c64344f27ec6",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='彗']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:05f57-g3",
+            "visual-u4e09-stroke-cue"
+          ],
+          [
+            "kvg:05f57-g16",
+            "visual-u2e95-ka-radical"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/random_sample)",
+        "rationale": "The offset trajectory across several nights and visible tail identify a comet. The chart’s three lines and brass pig-head weight supply the exact selected drawing cues. The pig’s head is a visual mnemonic for ⺕."
+      }
+    },
+    {
+      "character": "燦",
+      "claim": "story-en-u71e6",
+      "selection": "uniform",
+      "cohort": "frequent-non-joyo",
+      "baseRevision": "61c2b69fa17084d930da69e02624652456b1a11a17a02b2d486735c235a6ca4f",
+      "baseTextSha256": "050e45ccaae30318f32b57e62698678aa477d0c3c2fe893b2b967e7ff3a157fc",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='燦']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/071e6.svg",
+        "sha256": "36f107d951921947e1d90b9e71213524111416a95eb068c665695cafc50517e8"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:071e6-g1",
+          "label": "visual-u706b-fire",
+          "selector": "kvg:071e6-g1; strokes=kvg:071e6-s1,kvg:071e6-s2,kvg:071e6-s3,kvg:071e6-s4"
+        },
+        {
+          "group": "kvg:071e6-g6",
+          "label": "visual-u5915-evening",
+          "selector": "kvg:071e6-g6; strokes=kvg:071e6-s7,kvg:071e6-s8,kvg:071e6-s9"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "The fire’s color spreads over dark stones when evening takes away daylight, suggesting brilliance.",
+      "assessmentBy": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": null,
+        "kanjidamage": null,
+        "koohiiStudy": {
+          "url": "https://kanji.koohii.com/study/kanji/%E7%87%A6",
+          "status": 200,
+          "snapshotHash": "56f858d15f28e01d09bb952d491627ec83e7ba1936a181df19fc71f516d46a7c",
+          "retrievedAt": "2026-12-04T15:20:53.054Z",
+          "access": "Sign In - Kanji Koohii"
+        },
+        "comparison": "No exact headword in either checked public comparison inventory. Drawing and dictionary sense govern the disposition."
+      }
+    },
+    {
+      "character": "茜",
+      "claim": "story-en-u831c",
+      "selection": "uniform",
+      "cohort": "frequent-non-joyo",
+      "baseRevision": "9840c67e1f1fc5db391052f07a1df193fabf3b4cd08c1e30a6d87caa93e3b657",
+      "baseTextSha256": "23fc0ff07bf34851c7089a4fb058809d964ceb82fe2daeb5d3bdc8acb8fce114",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='茜']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/0831c.svg",
+        "sha256": "38f0f260d9f32a0602ba1e836f7d7ec297eb98c1799b503d57d61242ae8af714"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:0831c-g1",
+          "label": "visual-u8279-grass",
+          "selector": "kvg:0831c-g1; strokes=kvg:0831c-s1,kvg:0831c-s2,kvg:0831c-s3"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "Roots boiled to make a deep red textile dye give a distinctive clue to madder.",
+      "assessmentBy": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E8%8C%9C",
+          "status": 200,
+          "snapshotHash": "4d54086d560f994dda4c794b4296cf69d4c996cc10fc27a0a72e75b7147a653b",
+          "retrievedAt": "2026-12-04T15:20:53.107Z"
+        },
+        "kanjidamage": null,
+        "koohiiStudy": {
+          "url": "https://kanji.koohii.com/study/kanji/%E8%8C%9C",
+          "status": 200,
+          "snapshotHash": "56f858d15f28e01d09bb952d491627ec83e7ba1936a181df19fc71f516d46a7c",
+          "retrievedAt": "2026-12-04T15:20:53.066Z",
+          "access": "Sign In - Kanji Koohii"
+        },
+        "comparison": "WaniKani connects the plant to the west and red dye. This story uses grass, digging roots and a dyed swatch. The shared use of the plant as a red dye is the identifying fact."
+      }
+    },
+    {
+      "character": "櫂",
+      "claim": "story-en-u6ac2",
+      "selection": "uniform",
+      "cohort": "frequent-non-joyo",
+      "baseRevision": "4454b6a62e2c169e58ef6d2aec6dcff3e1ee8c28c3e526c43ceb1eccbf30004e",
+      "baseTextSha256": "56a995374b1516e467ee22175506a2ca7bfd5edea498002252e3bb34fb1b9c94",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='櫂']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/06ac2.svg",
+        "sha256": "b418aeb5c99a9bd916ea65299866885e9aeea40f0a9d2e9f63672e56b64fa231"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:06ac2-g1",
+          "label": "visual-u6728-tree",
+          "selector": "kvg:06ac2-g1; strokes=kvg:06ac2-s1,kvg:06ac2-s2,kvg:06ac2-s3,kvg:06ac2-s4"
+        },
+        {
+          "group": "kvg:06ac2-g2",
+          "label": "visual-u7fdf-pheasant",
+          "selector": "kvg:06ac2-g2; strokes=kvg:06ac2-s10,kvg:06ac2-s11,kvg:06ac2-s12,kvg:06ac2-s13,kvg:06ac2-s14,kvg:06ac2-s15,kvg:06ac2-s16,kvg:06ac2-s17,kvg:06ac2-s18,kvg:06ac2-s5,kvg:06ac2-s6,kvg:06ac2-s7,kvg:06ac2-s8,kvg:06ac2-s9"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "The boatman has to catch the object and row ashore with it, identifying an oar.",
+      "assessmentBy": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": null,
+        "kanjidamage": null,
+        "koohiiStudy": {
+          "url": "https://kanji.koohii.com/study/kanji/%E6%AB%82",
+          "status": 200,
+          "snapshotHash": "56f858d15f28e01d09bb952d491627ec83e7ba1936a181df19fc71f516d46a7c",
+          "retrievedAt": "2026-12-04T15:20:53.071Z",
+          "access": "Sign In - Kanji Koohii"
+        },
+        "comparison": "No exact headword in either checked public comparison inventory. Drawing and dictionary sense govern the disposition."
+      }
+    },
+    {
+      "character": "馳",
+      "claim": "story-en-u99b3",
+      "selection": "uniform",
+      "cohort": "frequent-non-joyo",
+      "baseRevision": "13ac8dc5c0ad73072dce8d2d18bf5adc3036d448d58ba75355c08d8a6eccf9ef",
+      "baseTextSha256": "c31f550b8dd4d89b28656185da5820eb99499e4221569d89301627a3d33a1ad8",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='馳']/reading_meaning/rmgroup[1]/meaning[2]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/099b3.svg",
+        "sha256": "318eff9156f1b6978646806656910f0c22f472ac499e2f3c346c26bf32587bf2"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:099b3-g1",
+          "label": "visual-u99ac-horse",
+          "selector": "kvg:099b3-g1; strokes=kvg:099b3-s1,kvg:099b3-s10,kvg:099b3-s2,kvg:099b3-s3,kvg:099b3-s4,kvg:099b3-s5,kvg:099b3-s6,kvg:099b3-s7,kvg:099b3-s8,kvg:099b3-s9"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "The horse is moving fast enough for all four hooves to clear the puddle and its reflection to leave the ground.",
+      "assessmentBy": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": null,
+        "kanjidamage": null,
+        "koohiiStudy": {
+          "url": "https://kanji.koohii.com/study/kanji/%E9%A6%B3",
+          "status": 200,
+          "snapshotHash": "56f858d15f28e01d09bb952d491627ec83e7ba1936a181df19fc71f516d46a7c",
+          "retrievedAt": "2026-12-04T15:20:53.066Z",
+          "access": "Sign In - Kanji Koohii"
+        },
+        "comparison": "No exact headword in either checked public comparison inventory. Drawing and dictionary sense govern the disposition."
+      }
+    },
+    {
+      "character": "蝿",
+      "claim": "story-en-u877f",
+      "selection": "uniform",
+      "cohort": "frequent-non-joyo",
+      "baseRevision": "406721d9f3b6cd8d093198b097f1996187ab98c17dc4dfcb54443db09a055a95",
+      "baseTextSha256": "b1319eb49e6be22a579c616ad30775937af419df72c36004ada78426c7a8dbd3",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='蝿']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/0877f.svg",
+        "sha256": "86dd1641f6ed47361692257e2355a20ac77329d6faea4f29071de4b924a1aa12"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:0877f-g1",
+          "label": "visual-u866b-radical-cue",
+          "selector": "kvg:0877f-g1; strokes=kvg:0877f-s1,kvg:0877f-s2,kvg:0877f-s3,kvg:0877f-s4,kvg:0877f-s5,kvg:0877f-s6"
+        },
+        {
+          "group": "kvg:0877f-g6",
+          "label": "visual-u65e5-sun",
+          "selector": "kvg:0877f-g6; strokes=kvg:0877f-s10,kvg:0877f-s7,kvg:0877f-s8,kvg:0877f-s9"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The insect rubs its legs by a bowl, a good identification clue, while ‘first sun’ is awkward and the departure is generic.",
+      "assessmentBy": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": null,
+        "kanjidamage": null,
+        "koohiiStudy": {
+          "url": "https://kanji.koohii.com/study/kanji/%E8%9D%BF",
+          "status": 200,
+          "snapshotHash": "56f858d15f28e01d09bb952d491627ec83e7ba1936a181df19fc71f516d46a7c",
+          "retrievedAt": "2026-12-04T15:20:53.054Z",
+          "access": "Sign In - Kanji Koohii"
+        },
+        "comparison": "No exact headword in either checked public comparison inventory. Drawing and dictionary sense govern the disposition."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "56083f2f6c25f918c1d1c0b6b0e17bc245301a8f42837f344e3d2e695996f670",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='蝿']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:0877f-g1",
+            "visual-u866b-radical-cue"
+          ],
+          [
+            "kvg:0877f-g6",
+            "visual-u65e5-sun"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/random_sample)",
+        "rationale": "The brightening window makes the boxed sun cue useful, and both the rubbing forelegs and familiar window buzz support a household fly. The selected 虫 and nested 日 group match their selectors."
+      }
+    },
+    {
+      "character": "搔",
+      "claim": "story-en-u6414",
+      "selection": "uniform",
+      "cohort": "frequent-non-joyo",
+      "baseRevision": "b4844356cb3383a309c9623889b172ce03fc833f1197ef2dc45d0cfccda70dbc",
+      "baseTextSha256": "14677d680ed304e839715eb9f22cfaddd411c162c3c923594bb5299d68da1c3b",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='搔']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/70a0b7ae0c18ceb5cb358274b029cce0234a43bc/kanji/06414.svg",
+        "sha256": "6007cd61f2930c1c0f5787258a9ec828666f0e1710b4bcf88aa092fe1406fb30"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:06414-g1",
+          "label": "visual-u624c-hand",
+          "selector": "kvg:06414-g1; strokes=kvg:06414-s1,kvg:06414-s2,kvg:06414-s3"
+        },
+        {
+          "group": "kvg:06414-g7",
+          "label": "visual-u866b-radical-cue",
+          "selector": "kvg:06414-g7; strokes=kvg:06414-s10,kvg:06414-s11,kvg:06414-s12,kvg:06414-s13,kvg:06414-s8,kvg:06414-s9"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "The moving tickle from the insect in a cuff signals the action of scratching when its name is covered.",
+      "assessmentBy": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": null,
+        "kanjidamage": null,
+        "koohiiStudy": {
+          "url": "https://kanji.koohii.com/study/kanji/%E6%90%94",
+          "status": 200,
+          "snapshotHash": "56f858d15f28e01d09bb952d491627ec83e7ba1936a181df19fc71f516d46a7c",
+          "retrievedAt": "2026-12-04T15:20:53.054Z",
+          "access": "Sign In - Kanji Koohii"
+        },
+        "comparison": "No exact headword in either checked public comparison inventory. Drawing and dictionary sense govern the disposition."
+      }
+    },
+    {
+      "character": "悧",
+      "claim": "story-en-u60a7",
+      "selection": "uniform",
+      "cohort": "frequent-non-joyo",
+      "baseRevision": "7aac07a9acafeaba151cbdc59eef5c1da6d8405c9d593aaf97cba4fe3f820c14",
+      "baseTextSha256": "d665e7ae06107de30619683e444c36f8d5c1cbb4b942bb21337c45ac46a041f1",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='悧']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/060a7.svg",
+        "sha256": "28e5f54a2e869ae18930f76a54cd05c4f097db23e9e0c9dbd15a3888f807ba86"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:060a7-g1",
+          "label": "visual-u5fc3-heart",
+          "selector": "kvg:060a7-g1; strokes=kvg:060a7-s1,kvg:060a7-s2,kvg:060a7-s3"
+        },
+        {
+          "group": "kvg:060a7-g6",
+          "label": "visual-u5202-knife",
+          "selector": "kvg:060a7-g6; strokes=kvg:060a7-s10,kvg:060a7-s9"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The story names a clever trick without showing how the tool solves the jam.",
+      "assessmentBy": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": null,
+        "kanjidamage": null,
+        "koohiiStudy": {
+          "url": "https://kanji.koohii.com/study/kanji/%E6%82%A7",
+          "status": 200,
+          "snapshotHash": "56f858d15f28e01d09bb952d491627ec83e7ba1936a181df19fc71f516d46a7c",
+          "retrievedAt": "2026-12-04T15:20:53.225Z",
+          "access": "Sign In - Kanji Koohii"
+        },
+        "comparison": "No exact headword in either checked public comparison inventory. Drawing and dictionary sense govern the disposition."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "cf11571f3a2c43eeacc4a2665de9247f854c8176502c3c771edb4c891aa2a4b7",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='悧']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:060a7-g1",
+            "visual-u5fc3-heart"
+          ],
+          [
+            "kvg:060a7-g6",
+            "visual-u5202-knife"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/random_sample)",
+        "rationale": "The story makes cleverness observable through a specific improvised solution under time pressure. The racing heart and knife cue the positional 忄 and 刂 groups accurately."
+      }
+    },
+    {
+      "character": "珈",
+      "claim": "story-en-u73c8",
+      "selection": "uniform",
+      "cohort": "frequent-non-joyo",
+      "baseRevision": "c87f534b3f7dd914b865b6202cdfa5f09cf7129a06309fe3a192386d1abef7ee",
+      "baseTextSha256": "d6626617c29a12082fdae1c5f4f8c77ecf9fe3e767914c890adca53e6b052e07",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='珈']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/073c8.svg",
+        "sha256": "42abeeed0161b63ea6a8af9a20bfa22c17ffca9672f22adce750c00ab7da696d"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:073c8-g2",
+          "label": "visual-u52a0-add",
+          "selector": "kvg:073c8-g2; strokes=kvg:073c8-s5,kvg:073c8-s6,kvg:073c8-s7,kvg:073c8-s8,kvg:073c8-s9"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "The jeweled object sticks out of a bun and catches the light as its wearer turns.",
+      "assessmentBy": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": null,
+        "kanjidamage": null,
+        "koohiiStudy": {
+          "url": "https://kanji.koohii.com/study/kanji/%E7%8F%88",
+          "status": 200,
+          "snapshotHash": "56f858d15f28e01d09bb952d491627ec83e7ba1936a181df19fc71f516d46a7c",
+          "retrievedAt": "2026-12-04T15:20:53.226Z",
+          "access": "Sign In - Kanji Koohii"
+        },
+        "comparison": "No exact headword in either checked public comparison inventory. Drawing and dictionary sense govern the disposition."
+      }
+    },
+    {
+      "character": "萬",
+      "claim": "story-en-u842c",
+      "selection": "uniform",
+      "cohort": "frequent-non-joyo",
+      "baseRevision": "d25f7a94d5419bd1bad536582637ec44e301f320701cfe758de150bdd9748b62",
+      "baseTextSha256": "1995fcc6772ac9735749bdbee02c760797ec1888dd4c5f7bfbb16b7828dcfa96",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='萬']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/0842c.svg",
+        "sha256": "fa8aebe01c75efe911e6c908b0bf667c7d54d5f783b455d124a840ea17a9d03c"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:0842c-g1",
+          "label": "visual-u8279-grass",
+          "selector": "kvg:0842c-g1; strokes=kvg:0842c-s1,kvg:0842c-s2,kvg:0842c-s3"
+        },
+        {
+          "group": "kvg:0842c-g3",
+          "label": "visual-u65e5-sun",
+          "selector": "kvg:0842c-g3; strokes=kvg:0842c-s4,kvg:0842c-s5,kvg:0842c-s6,kvg:0842c-s7"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "A full stadium gives a large crowd and no way to recover an exact number.",
+      "assessmentBy": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": null,
+        "kanjidamage": null,
+        "koohiiStudy": {
+          "url": "https://kanji.koohii.com/study/kanji/%E8%90%AC",
+          "status": 200,
+          "snapshotHash": "56f858d15f28e01d09bb952d491627ec83e7ba1936a181df19fc71f516d46a7c",
+          "retrievedAt": "2026-12-04T15:20:53.226Z",
+          "access": "Sign In - Kanji Koohii"
+        },
+        "comparison": "No exact headword in either checked public comparison inventory. Drawing and dictionary sense govern the disposition."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "524f15fcfbb5e156c43afc2557db96fc2e7fb49eded00f5e1c0f908d81cf4410",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='萬']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:0842c-g1",
+            "visual-u8279-grass"
+          ],
+          [
+            "kvg:0842c-g3",
+            "visual-u65e5-sun"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/random_sample)",
+        "rationale": "Ten sections times a thousand seats yields the number unambiguously once every seat is filled. The grass and sunrise supply conventional cues for the top 艹 and exact nested 日 shape."
+      }
+    },
+    {
+      "character": "袴",
+      "claim": "story-en-u88b4",
+      "selection": "uniform",
+      "cohort": "frequent-non-joyo",
+      "baseRevision": "4c7a724157524427c5168216a40c1b483fa091d6d5b5967c9d41e8fe5d9cba7e",
+      "baseTextSha256": "f1186194bb2ae2b520d0985e90f70a2918ebf670e58f2bec58484a388b019569",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='袴']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/088b4.svg",
+        "sha256": "19cb9aab89162f26815478aa8e136883cdf65602014c8fa35514f2ba3f5e748c"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:088b4-g1",
+          "label": "visual-u8863-radical-cue",
+          "selector": "kvg:088b4-g1; strokes=kvg:088b4-s1,kvg:088b4-s2,kvg:088b4-s3,kvg:088b4-s4,kvg:088b4-s5"
+        },
+        {
+          "group": "kvg:088b4-g3",
+          "label": "visual-u5927-big",
+          "selector": "kvg:088b4-g3; strokes=kvg:088b4-s6,kvg:088b4-s7,kvg:088b4-s8"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "The formal Japanese garment looks like a skirt at first, then its two broad legs appear as the actor walks.",
+      "assessmentBy": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": null,
+        "kanjidamage": null,
+        "koohiiStudy": {
+          "url": "https://kanji.koohii.com/study/kanji/%E8%A2%B4",
+          "status": 200,
+          "snapshotHash": "56f858d15f28e01d09bb952d491627ec83e7ba1936a181df19fc71f516d46a7c",
+          "retrievedAt": "2026-12-04T15:20:53.226Z",
+          "access": "Sign In - Kanji Koohii"
+        },
+        "comparison": "No exact headword in either checked public comparison inventory. Drawing and dictionary sense govern the disposition."
+      }
+    },
+    {
+      "character": "几",
+      "claim": "story-en-u51e0",
+      "selection": "wholeRootOnly",
+      "cohort": "frequent-non-joyo",
+      "baseRevision": "72813786328d5b6273c5ed4c78c6105def4bc34164acbfa95e924e5a6eabb066",
+      "baseTextSha256": "3aa8c4bda479f878060562eedafb1ecccaa804973ed4c4a1d800e3e593eab6e1",
+      "baseTarget": {
+        "reference": "kanjipedia-priority-0001177200-u51e0",
+        "selector": "Kanjipedia 几 > 漢字一字 > 意味 > sense 2. Sense ②, arm support"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/051e0.svg",
+        "sha256": "c227b9909b56dbbb0ce03b1c4f01729e7f964e7766e30e472bc953521016bb55"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:051e0",
+          "label": "visual-u51e0-ka-radical",
+          "selector": "kvg:051e0; strokes=kvg:051e0-s1,kvg:051e0-s2"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "A low table-shaped object takes the weight of the sitter’s elbow while she reads, identifying the personal armrest sense.",
+      "assessmentBy": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": null,
+        "kanjidamage": null,
+        "koohiiStudy": {
+          "url": "https://kanji.koohii.com/study/kanji/%E5%87%A0",
+          "status": 200,
+          "snapshotHash": "56f858d15f28e01d09bb952d491627ec83e7ba1936a181df19fc71f516d46a7c",
+          "retrievedAt": "2026-12-04T15:23:06.319Z",
+          "access": "Sign In - Kanji Koohii"
+        },
+        "comparison": "No exact headword in either checked public comparison inventory. Drawing and dictionary sense govern the disposition."
+      }
+    },
+    {
+      "character": "巴",
+      "claim": "story-en-u5df4",
+      "selection": "wholeRootOnly",
+      "cohort": "frequent-non-joyo",
+      "baseRevision": "7892c49253b93108b1d352acf7fd34162c4a4a41742f4e1d36042693cad1bcf8",
+      "baseTextSha256": "ceee50d7fd6a172cf2f7c1d1eac4c6ec956e1b56aaf6863cafd6914206e8cfeb",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='巴']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/05df4.svg",
+        "sha256": "05eac3d68653f943026b28de9680b8737b0a01227bd51af04cf90850c2557b37"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:05df4",
+          "label": "visual-u5df4-priority-drawing",
+          "selector": "kvg:05df4; strokes=kvg:05df4-s1,kvg:05df4-s2,kvg:05df4-s3,kvg:05df4-s4"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "A brush curves a tail around the drumhead and leaves a comma-like swirl.",
+      "assessmentBy": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": null,
+        "kanjidamage": null,
+        "koohiiStudy": {
+          "url": "https://kanji.koohii.com/study/kanji/%E5%B7%B4",
+          "status": 200,
+          "snapshotHash": "56f858d15f28e01d09bb952d491627ec83e7ba1936a181df19fc71f516d46a7c",
+          "retrievedAt": "2026-12-04T15:23:06.328Z",
+          "access": "Sign In - Kanji Koohii"
+        },
+        "comparison": "No exact headword in either checked public comparison inventory. Drawing and dictionary sense govern the disposition."
+      }
+    },
+    {
+      "character": "巳",
+      "claim": "story-en-u5df3",
+      "selection": "wholeRootOnly",
+      "cohort": "frequent-non-joyo",
+      "baseRevision": "45fac610be1c69f6324e34aa8596c07845d671c39bab6296095ad41e90c27cfb",
+      "baseTextSha256": "38214cdd2e1236ae6f0ecaa08cc47f094080378900d5ad88f79e9eaf80c8df5a",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='巳']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/05df3.svg",
+        "sha256": "8e499bbcd3be6f0ac9f8fac1b004865d757e235a4904ecfe75b140048725c46c"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:05df3",
+          "label": "visual-u5df3-closed-box-with-upturned-tail",
+          "selector": "kvg:05df3; strokes=kvg:05df3-s1,kvg:05df3-s2,kvg:05df3-s3"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "The finished three-stroke form has a closed upper box and an upturned tail. The calendar, snake, and reference to one's birth year retrieve the specific zodiac sign and keep 巳 distinct from 己 and 已.",
+      "assessmentBy": "OpenAI Codex independent mnemonic reviewer (/root/random_sample)",
+      "comparisons": {
+        "wanikani": null,
+        "kanjidamage": null,
+        "koohiiStudy": {
+          "url": "https://kanji.koohii.com/study/kanji/%E5%B7%B3",
+          "status": 200,
+          "snapshotHash": "56f858d15f28e01d09bb952d491627ec83e7ba1936a181df19fc71f516d46a7c",
+          "retrievedAt": "2026-12-04T15:23:06.335Z",
+          "access": "Sign In - Kanji Koohii"
+        },
+        "comparison": "No exact headword in either checked public comparison inventory. Drawing and dictionary sense govern the disposition."
+      }
+    },
+    {
+      "character": "曰",
+      "claim": "story-en-u66f0",
+      "selection": "wholeRootOnly",
+      "cohort": "frequent-non-joyo",
+      "baseRevision": "5ea26663397ef68537a3bb4652cfc40ad27700d92f81f2498771dc204f336861",
+      "baseTextSha256": "d0c994e9f8d4b121730a01c2e03012151dd55300f60f76ab5fa0777d4e3bad50",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='曰']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/066f0.svg",
+        "sha256": "48857e39d1fa8c69f080ae482085da42936c06663ca545f3e03942442d2ba8d5"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:066f0",
+          "label": "visual-u66f0-priority-drawing",
+          "selector": "kvg:066f0; strokes=kvg:066f0-s1,kvg:066f0-s2,kvg:066f0-s3,kvg:066f0-s4"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "A short mark in a speech box represents a spoken word, so the act of saying it is recoverable.",
+      "assessmentBy": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": null,
+        "kanjidamage": null,
+        "koohiiStudy": {
+          "url": "https://kanji.koohii.com/study/kanji/%E6%9B%B0",
+          "status": 200,
+          "snapshotHash": "56f858d15f28e01d09bb952d491627ec83e7ba1936a181df19fc71f516d46a7c",
+          "retrievedAt": "2026-12-04T15:23:06.329Z",
+          "access": "Sign In - Kanji Koohii"
+        },
+        "comparison": "No exact headword in either checked public comparison inventory. Drawing and dictionary sense govern the disposition."
+      }
+    },
+    {
+      "character": "肉",
+      "claim": "story-en-u8089",
+      "selection": "wholeRootOnly",
+      "cohort": "joyo",
+      "baseRevision": "c00baf55aeb03e689196299c9c71154f4ecb7236aff5b0d30990afc1f728885c",
+      "baseTextSha256": "e1c065289afecb33d8bc980c5708c47e8d84de9fb3f569556236351b51cd29c6",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='肉']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/08089.svg",
+        "sha256": "97e10574206a6ddee37fe46a80382569de611adf91d43e035d453598e66c5e9b"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:08089",
+          "label": "visual-u8089-radical-cue",
+          "selector": "kvg:08089; strokes=kvg:08089-s1,kvg:08089-s2,kvg:08089-s3,kvg:08089-s4,kvg:08089-s5,kvg:08089-s6"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The two peaked skewers are stacked under one cover, matching the pairs of strokes that spread down from their high centers. Tasting the two meats gives the shapes a task.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E8%82%89",
+          "linkedRadicals": [
+            "https://www.wanikani.com/radicals/meat"
+          ],
+          "observation": "The kanji lesson defers to the radical. The radical teaches a square slab of meat with 人-like marbling marks inside."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/71-meat-%E8%82%89",
+          "observation": "Treats the two interior person-like figures as meat pieces in an unrelated pop-culture mnemonic."
+        },
+        "cueComparison": "The paired slanting interior marks are useful visual cues. Meat marbling is already the signature WaniKani image."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "d85e8ee381dcf72d06c8789242d5952d698d9ef40b9f7c1dd9f5130a5bf77454",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='肉']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:08089",
+            "visual-u8089-radical-cue"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/random_sample)",
+        "rationale": "The warming hood cues the enclosing shape. The two stacked skewers peak upward and spread down on both sides, matching the paired interior strokes. Tasting lamb and beef retrieves meat. The stacked skewers and tasting episode are distinct from the public marbling and comic imagery."
+      }
+    },
+    {
+      "character": "才",
+      "claim": "story-en-u624d",
+      "selection": "wholeRootOnly",
+      "cohort": "joyo",
+      "baseRevision": "7872a7a033a97d3cf285ab515c74104a9ae3213f391c74c891d2576ffe72a66a",
+      "baseTextSha256": "15e401b2c154174f938af1e17e41b8cbc6961e8a79b602f655bfd1d5895a9c5d",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='才']/reading_meaning/rmgroup[1]/meaning[2]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/0624d.svg",
+        "sha256": "a70d90cab738362173b774ff9aff1d176e4731771bb5d79475df56d241b0f8a4"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:0624d",
+          "label": "visual-u624d-talent",
+          "selector": "kvg:0624d; strokes=kvg:0624d-s1,kvg:0624d-s2,kvg:0624d-s3"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The dancer giving her age identifies years old, but nothing in the five raised fingers distinguishes this drawing. The revision gives the talent-show microphone a crossbar, a post and a diagonal arm.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E6%89%8D",
+          "linkedRadicals": [
+            "https://www.wanikani.com/radicals/ground",
+            "https://www.wanikani.com/radicals/barb",
+            "https://www.wanikani.com/radicals/slide"
+          ],
+          "observation": "Builds the talent meaning out of a ground stroke, a barb and a slide."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/1744-skill-age-%E6%89%8D",
+          "observation": "Uses a reading pun about skill and distinguishes the leftward side stroke from a lookalike. The usage section explicitly covers the years-old suffix."
+        },
+        "cueComparison": "The diverging side stroke can help learners distinguish the drawing. The sampled Japanese target is the age suffix, and WaniKani’s scene teaches talent."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "4fd9764f8fcb5193a42264ec6a9b1b511971f2b807d2e7780f3a51ba206a7a44",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='才']/reading_meaning/rmgroup[1]/meaning[2]",
+        "occurrences": [
+          [
+            "kvg:0624d",
+            "visual-u624d-talent"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+        "rationale": "The complete three-stroke outline matches the stand’s crossbar, upright and slanting arm. The talent-show cue fits the approved label, and the candles recover age. Kanjipedia confirms use as the abbreviated form of 歳 for years of age."
+      }
+    },
+    {
+      "character": "山",
+      "claim": "story-en-u5c71",
+      "selection": "wholeRootOnly",
+      "cohort": "joyo",
+      "baseRevision": "52dd47c89d5f558d64287e3c72f04c04206d61170ade835acda369e1e1e6010e",
+      "baseTextSha256": "69dccd481da33bc773803d47f5e63674deaa17c80ef2d04d36081d277026a806",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='山']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/05c71.svg",
+        "sha256": "c6ad6253f1fcea28fd991af0e23c2ffe95858d073a03ea46354dc39516ad7aa7"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:05c71",
+          "label": "visual-u5c71-radical-cue",
+          "selector": "kvg:05c71; strokes=kvg:05c71-s1,kvg:05c71-s2,kvg:05c71-s3"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "Tracing three peaks, with the middle one highest, recovers both a mountain and this silhouette.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E5%B1%B1",
+          "linkedRadicals": [
+            "https://www.wanikani.com/radicals/mountain"
+          ],
+          "observation": "The kanji defers to the radical. The radical uses a central high peak flanked by lower peaks."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/823-mountain-%E5%B1%B1",
+          "observation": "Uses a reading scene about a well-known character living on a mountain. Does not use the strokes in that story."
+        },
+        "cueComparison": "The high center is a conventional silhouette cue. A distinct action can do extra work beyond naming three peaks."
+      }
+    },
+    {
+      "character": "人",
+      "claim": "story-en-u4eba",
+      "selection": "wholeRootOnly",
+      "cohort": "joyo",
+      "baseRevision": "baa725845d9ad5149e78a30c1efc114157c230068f358c4ff6ff0004cc2e3ca4",
+      "baseTextSha256": "93d2e87c484ba437e82a903e0a6bf4197e67f5cbc7fbad42c4fd3c5bb79f6320",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='人']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/04eba.svg",
+        "sha256": "0022556d593c1edf00e707f9c0bca1f1b6a531cf0a3a95ccade8931c31b4148d"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:04eba",
+          "label": "visual-u4eba-person",
+          "selector": "kvg:04eba; strokes=kvg:04eba-s1,kvg:04eba-s2"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "One walker straddling a puddle accounts for the two joined legs and the single person. The left-falling stroke begins higher, distinguishing 人 from 入.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E4%BA%BA",
+          "linkedRadicals": [
+            "https://www.wanikani.com/radicals/person"
+          ],
+          "observation": "Both pages use the two strokes as the legs of a person standing apart, emphasizing the human silhouette."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/61-person-%E4%BA%BA",
+          "observation": "Compares the direction of the tiny top tip with 入 and gives a separate reading cue. It lacks a separate meaning story."
+        },
+        "cueComparison": "The stance is conventional visual overlap. The junction and which stroke reaches the top make a useful discrimination from 入."
+      }
+    },
+    {
+      "character": "口",
+      "claim": "story-en-u53e3",
+      "selection": "wholeRootOnly",
+      "cohort": "joyo",
+      "baseRevision": "cc1815c8a8148b82f0cdcb76ea54735d2cbe707fde30462aacbde41c555f384b",
+      "baseTextSha256": "7026619315cf881085cd031850fd3c76907f6e4ae0ca246a279b10d1a0fe3e83",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='口']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/053e3.svg",
+        "sha256": "4b0e8e8dde56d671ea38c2ea68a1aa57c301b127ee9c65151914858881b5c929"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:053e3",
+          "label": "visual-u53e3-mouth",
+          "selector": "kvg:053e3; strokes=kvg:053e3-s1,kvg:053e3-s2,kvg:053e3-s3"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "The opening of the puppet mouth takes in a slip and snaps shut. Four edges describe the visible enclosure; the stroke order uses three pen strokes.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E5%8F%A3",
+          "linkedRadicals": [
+            "https://www.wanikani.com/radicals/mouth"
+          ],
+          "observation": "The kanji defers to the radical, which calls the square opening an exaggerated mouth and uses speech."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/9-mouth-small-box-radical-%E5%8F%A3",
+          "observation": "Uses a square mouth opening associated with yelling, and explicitly distinguishes the mouth use from the general box use."
+        },
+        "cueComparison": "The open-square likeness is conventional. A scene centered on yelling or a large square speaking hole alone would add little differentiation."
+      }
+    },
+    {
+      "character": "八",
+      "claim": "story-en-u516b",
+      "selection": "wholeRootOnly",
+      "cohort": "joyo",
+      "baseRevision": "00ae7fff6afbf95cfe9a8bf860c222c68f490eae3465f4ffaacd1df5bad2ef4f",
+      "baseTextSha256": "0ead2d0664308610a1c275230c9e875a690d6c216b83fccef7642bc756aa5d6d",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='八']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/0516b.svg",
+        "sha256": "e40349b20ec3cec35690079ea3cf065d69eceed283eb53c064a7714d1acc4109"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:0516b",
+          "label": "visual-u516b-eight",
+          "selector": "kvg:0516b; strokes=kvg:0516b-s1,kvg:0516b-s2"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "Two dancers move apart and each takes four steps. The empty space between them distinguishes the separated strokes from the joined legs in 人.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E5%85%AB",
+          "linkedRadicals": [
+            "https://www.wanikani.com/radicals/fins"
+          ],
+          "observation": "Uses fins paired on four fish to count to eight and notes that the radical and kanji differ slightly."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/132-eight-%E5%85%AB",
+          "observation": "Gives the numeral and a reading association, with no distinct meaning mnemonic."
+        },
+        "cueComparison": "Two paths moving apart describe the actual drawn shape. The paired arithmetic image is already used by WaniKani, so give the count its own narrative purpose."
+      }
+    },
+    {
+      "character": "入",
+      "claim": "story-en-u5165",
+      "selection": "wholeRootOnly",
+      "cohort": "joyo",
+      "baseRevision": "b446e709ecbdc9f713aa13de390e4d8192ea13594115742a722234fec95be521",
+      "baseTextSha256": "57acf950c78f546e773ebcf45be50afa855aff6181e46eef5bc7da7518420121",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='入']/reading_meaning/rmgroup[1]/meaning[2]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/05165.svg",
+        "sha256": "8643a6c320d581a984a9b1a4eaa7e70f6b83eb24186dbec72ad2aef581166c2b"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:05165",
+          "label": "visual-u5165-radical-cue",
+          "selector": "kvg:05165; strokes=kvg:05165-s1,kvg:05165-s2"
+        }
+      ],
+      "outcome": "retain",
+      "assessment": "The ticket slides into the slot where the two slants meet. The long right-falling stroke starts above the left arm, a useful distinction from 人.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E5%85%A5",
+          "linkedRadicals": [
+            "https://www.wanikani.com/radicals/enter"
+          ],
+          "observation": "The radical contrasts 人 and 入 through stroke length and the high portion of the right stroke. It illustrates entering with a person ducking into a tent."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/60-putgo-in-%E5%85%A5",
+          "observation": "Highlights the upper tip pointing left and uses a separate violent wordplay scene to encode the action of putting in."
+        },
+        "cueComparison": "An insertion or entry scene can show the long right sweep and the high junction without using either course’s setting."
+      }
+    },
+    {
+      "character": "尺",
+      "claim": "story-en-u5c3a",
+      "selection": "wholeRootOnly",
+      "cohort": "joyo",
+      "baseRevision": "228bdea6a8685d1e5813c348a9a60cbbf0e21d9b8c7a2db5b3958a5ed179e24d",
+      "baseTextSha256": "7d19c91294684062757d54089e16ede60feb4b3214d9d40337b689a898ac2098",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='尺']/reading_meaning/rmgroup[1]/meaning[3]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/05c3a.svg",
+        "sha256": "6f747b80c6719d5743716f3078613c1cc01b95ee5a4ced5985ff2423ef933638"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:05c3a",
+          "label": "visual-u5c3a-ruler",
+          "selector": "kvg:05c3a; strokes=kvg:05c3a-s1,kvg:05c3a-s2,kvg:05c3a-s3,kvg:05c3a-s4"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The child and the snowman make height measurement easy to infer, but suit any ruler. Opening legs below a rectangular head give the instrument the actual outline.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E5%B0%BA",
+          "linkedRadicals": [
+            "https://www.wanikani.com/radicals/shrimp"
+          ],
+          "observation": "The radical uses a shrimp outline and the kanji uses the shrimp’s length for the Japanese shaku."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/288-r-for-rock-%E5%B0%BA",
+          "observation": "Treats the character mostly as a component and uses its resemblance to a Latin letter to prompt a different mnemonic word."
+        },
+        "cueComparison": "The sampled target is the measuring tool, and the public WaniKani story teaches a unit through animal length. Stroke cues for the tool can be distinct."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "3e412125cea851e2c7089d92f6d80950220a1dc079a0c67a6949e971702f8e35",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='尺']/reading_meaning/rmgroup[1]/meaning[3]",
+        "occurrences": [
+          [
+            "kvg:05c3a",
+            "visual-u5c3a-ruler"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+        "rationale": "The rectangular head and two diverging lower strokes match the hinge and legs of the measuring tool in the scene. Transferring the span so the shell’s width can be read makes the intended measurement sense recoverable."
+      }
+    },
+    {
+      "character": "田",
+      "claim": "story-en-u7530",
+      "selection": "wholeRootOnly",
+      "cohort": "joyo",
+      "baseRevision": "247860e6b6fd5eef4dbc3626cad91a6f411d23d21fd6787d3f98ff799733433f",
+      "baseTextSha256": "8760a3550898af6e0bf731f8ef80e5b553d232f87721edbe82f9503001bd46f6",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='田']/reading_meaning/rmgroup[1]/meaning[2]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/07530.svg",
+        "sha256": "a8c1dcb2c170383928bb9748ecd837dbcd0636d12d2e5d5f2f035755e1762d14"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:07530",
+          "label": "visual-u7530-rice-field",
+          "selector": "kvg:07530; strokes=kvg:07530-s1,kvg:07530-s2,kvg:07530-s3,kvg:07530-s4,kvg:07530-s5"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The square rice field and crossing ridges are natural cues. The lost boot gives the crossing a task and replaces a similar irrigation exercise found in a comparator.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E7%94%B0",
+          "linkedRadicals": [
+            "https://www.wanikani.com/radicals/rice-paddy"
+          ],
+          "observation": "The kanji defers to the radical, which treats all four cells as flooded plots separated by irrigation lines."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/56-rice-field-%E7%94%B0",
+          "observation": "Gives the rice-field sense and typical usage without a distinct shape mnemonic."
+        },
+        "cueComparison": "The enclosure and crossing lines are strong visual cues. WaniKani already uses the literal field-and-irrigation picture."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "07d96a9eb3760fad030c0d0a22a844294b050109527bd5ea75766671e852e173",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='田']/reading_meaning/rmgroup[1]/meaning[2]",
+        "occurrences": [
+          [
+            "kvg:07530",
+            "visual-u7530-rice-field"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/random_sample)",
+        "rationale": "The four flooded plots and the central crossing match the five-stroke enclosed grid. The seedlings pin the Japanese sense to a rice paddy even with that phrase covered. Freeing a stuck boot makes the crossing matter and gives the scene its own action. The compared lessons describe plot layout or give the general field sense."
+      }
+    },
+    {
+      "character": "米",
+      "claim": "story-en-u7c73",
+      "selection": "wholeRootOnly",
+      "cohort": "joyo",
+      "baseRevision": "fd6fd3ef091e6e21e2511ea5b7cb454f535438bf0121eb1e88ce34f2e33fb9de",
+      "baseTextSha256": "034dafb22b0c5bc62b878b9401f923b66d3ce6c4fe895379cf79d6272be77ec8",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='米']/reading_meaning/rmgroup[1]/meaning[2]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/07c73.svg",
+        "sha256": "2683e8e9b69d80eb8acf31fe63203e0a672eb43ec711b0158ee44e0b5c470c17"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:07c73",
+          "label": "visual-u7c73-radical-cue",
+          "selector": "kvg:07c73; strokes=kvg:07c73-s1,kvg:07c73-s2,kvg:07c73-s3,kvg:07c73-s4,kvg:07c73-s5,kvg:07c73-s6"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "A pennant and the Ohio student identify a real secondary sense, but neither cues the drawing. Select rice for the standalone card and use the visible arrangement of the grains. The dictionary preserves the country abbreviation.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E7%B1%B3",
+          "linkedRadicals": [
+            "https://www.wanikani.com/radicals/rice"
+          ],
+          "observation": "The radical explains the geometry as raw rice stalks and their upper tufts. The kanji also notes the America sense."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/384-rice-america-%E7%B1%B3",
+          "observation": "Uses the rice plant with upper dots for grains and a different reading association for America."
+        },
+        "cueComparison": "The sampled target is the America abbreviation. A visible connection to that target is worth including alongside the six-stroke geometry."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "4008ed42d4bc23320f2cf4f2b93004bf8e9c4797c978a0521d7111736a04ed61",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='米']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:07c73",
+            "visual-u7c73-radical-cue"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+        "rationale": "The verified source changes from English meaning element 2, USA, to element 1, rice. The Japanese headword confirms rice as sense ① and the country abbreviation as sense ③. The two slanting grains above a cross and the trails below match the complete glyph, and the sorting-tray scene is distinct from the compared plant image."
+      }
+    },
+    {
+      "character": "甲",
+      "claim": "story-en-u7532",
+      "selection": "wholeRootOnly",
+      "cohort": "joyo",
+      "baseRevision": "6e741967dbe11c90340758cb673191e4656a5e1e9ee82aec7be845cf8333e0cd",
+      "baseTextSha256": "c83e9ae61a335a168a22e924571171958eb9c725d48a66cc274856092a0f6fc9",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='甲']/reading_meaning/rmgroup[1]/meaning[7]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/07532.svg",
+        "sha256": "d6fc93f45dfa7b149ca554ac2e797bc3630a5d460cf1f946dba9a00f843ce90d"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:07532",
+          "label": "visual-u7532-armor",
+          "selector": "kvg:07532; strokes=kvg:07532-s1,kvg:07532-s2,kvg:07532-s3,kvg:07532-s4,kvg:07532-s5"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The crab shell illustrates carapace, but molting gives no cue to the box or the line below it. The square toy shell has four plates and a tail below the central seam.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E7%94%B2",
+          "linkedRadicals": [
+            "https://www.wanikani.com/radicals/turtle-shell"
+          ],
+          "observation": "The radical depicts a turtle leaving a shell with a tail extending below it. The kanji repeats the turtle-shell sense and mentions the first item in a series."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/1372-turtle-shell-%E7%94%B2",
+          "observation": "Makes the downward-only projection a comparison with 申, using part of a turtle’s body as the cue."
+        },
+        "cueComparison": "The bottom projection can distinguish 甲, 申, and 由. A detachable shell left behind already appears as a public premise, so keep the carapace scene distinct."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "9808603f294f8c2560bdf341c3afd0956337f6cae741c8eebd7f6f601efac245",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='甲']/reading_meaning/rmgroup[1]/meaning[7]",
+        "occurrences": [
+          [
+            "kvg:07532",
+            "visual-u7532-armor"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+        "rationale": "The toy’s four armor plates match the divided outer enclosure. The tail pulls down from the middle seam, matching the extending central stroke. The hard turtle shell recovers carapace and the toy mechanism gives the cue a distinct action."
+      }
+    },
+    {
+      "character": "目",
+      "claim": "story-en-u76ee",
+      "selection": "wholeRootOnly",
+      "cohort": "joyo",
+      "baseRevision": "932d522bcec1eb195ac89ae28f23397f6508349dae7bab8a6e77a9348536e75b",
+      "baseTextSha256": "b50be29152b85871dafa9c4e2d9612b5857ae21846fca293911afc17f5f28184",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='目']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/076ee.svg",
+        "sha256": "bc6761841e02e02698b3dd7dfa203fe2754f2859f67dfe50160ae9fdeb9bd39c"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:076ee",
+          "label": "visual-u76ee-stroke-cue",
+          "selector": "kvg:076ee; strokes=kvg:076ee-s1,kvg:076ee-s2,kvg:076ee-s3,kvg:076ee-s4,kvg:076ee-s5"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "A painted eye is already supplied in the old scene. A person peeking out of the middle of three openings gives both the tall, divided frame and the eye a job.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E7%9B%AE",
+          "linkedRadicals": [
+            "https://www.wanikani.com/radicals/eye"
+          ],
+          "observation": "The radical turns the outer box and central parts into a squared-off eye. The kanji defers to that visual lesson."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/76-eye-%E7%9B%AE",
+          "observation": "Uses the wink as a brief reminder and adds reading and vocabulary without a close stroke mnemonic."
+        },
+        "cueComparison": "Shape comparisons can use a tall frame and two internal bars. A square painted eye by itself overlaps the public radical image."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "8f8c61279c944018ee0808fc05c73c3a31ae94adceeae77c84e78ff45e453167",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='目']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:076ee",
+            "visual-u76ee-stroke-cue"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+        "rationale": "The tall closed outline has two internal crossbars, giving three openings. The eye that appears in the middle opening and winks makes the target recoverable using the same visible geometry."
+      }
+    },
+    {
+      "character": "乙",
+      "claim": "story-en-u4e59",
+      "selection": "targeted",
+      "cohort": "joyo",
+      "baseRevision": "74954d238bab68694f3cd43f62086a4e88963f700ef960a4196f5bfe002eacda",
+      "baseTextSha256": "dbd1f858a2ea080cb6d2c94c2b1b1d9a18357e34244ee8c36bba8ce1d352fde7",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='乙']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/04e59.svg",
+        "sha256": "8c26d1e67425f67e2e4e3f58b23d0048760bcaa54372b2ff51e4e76dda1a1eba"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:04e59",
+          "label": "visual-u4e59-priority-drawing",
+          "selector": "kvg:04e59; strokes=kvg:04e59-s1"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The contract slips gave away the answer twice. The mayor chooses the second of two bids by tracing the silhouette of the single stroke.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E4%B9%99",
+          "assessment": "WaniKani orders facial features using its nose radical. The Manabi bid scene lets the learner trace the one-stroke choice of the latter of two."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/480-second-rank-girl-%E4%B9%99",
+          "assessment": "KanjiDamage uses the resemblance to a numeral and describes legal usage. Our pen path cues the same ordering through the actual bend and tip."
+        }
+      },
+      "approvedReplacement": {
+        "newTextSha256": "bc3ede1941fac428de91ad16234aabb3509ffaafd74dbe686f0c44d74e581867",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='乙']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:04e59",
+            "visual-u4e59-priority-drawing"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+        "rationale": "The one continuous stroke goes across, bends down and back, then sweeps across its lower section into an upturned tip. The mayor awards the second of two competing bids, so the latter remains recoverable when the answer is hidden."
+      }
+    },
+    {
+      "character": "士",
+      "claim": "story-en-u58eb",
+      "selection": "targeted",
+      "cohort": "joyo",
+      "baseRevision": "5bfa0824bf43ffc2d10a27b66e27160130f94f742bfb261a017ee25ae638c73a",
+      "baseTextSha256": "0341055bb63cccd1bd5703ac76aaceb4189b3251d20f8617253e25df4557f847",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='士']/reading_meaning/rmgroup[1]/meaning[2]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/058eb.svg",
+        "sha256": "cff000da2534f4fd4df6cacdd692612c7bacf9d4737c713d8250542c9986384a"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:058eb",
+          "label": "visual-u58eb-samurai",
+          "selector": "kvg:058eb; strokes=kvg:058eb-s1,kvg:058eb-s2,kvg:058eb-s3"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "A damaged map could cue a cartographer and supplied no shape distinction from 土. The stand keeps the top shelf longer than its foot and the depicted expertise cues scholar.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E5%A3%AB",
+          "assessment": "WaniKani reuses its radical keyword for the whole kanji. Our selected dictionary meaning is scholar, which needs a second cue."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/245-samurai-radical-%E5%A3%AB",
+          "assessment": "KanjiDamage points out the unequal bars that distinguish 士 from 土. The broad shelf and short foot make the same visible distinction in a different scene."
+        }
+      },
+      "approvedReplacement": {
+        "newTextSha256": "1dd56398d0190c4797a3aff1e676f30a98323b9437a057675a35d4f57e455211",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='士']/reading_meaning/rmgroup[1]/meaning[2]",
+        "occurrences": [
+          [
+            "kvg:058eb",
+            "visual-u58eb-samurai"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+        "rationale": "The first horizontal is visibly longer than the last, and the upright joins them. The samurai carries the visual cue through to the story, while the reading stand adds the shape distinction and the reader’s textual expertise calls up scholar."
+      }
+    },
+    {
+      "character": "斤",
+      "claim": "story-en-u65a4",
+      "selection": "targeted",
+      "cohort": "joyo",
+      "baseRevision": "a1cc6e806d65b08b81d5cc502068f522a5dfc69a0cc4d79e1105a22eeeab02e3",
+      "baseTextSha256": "6a5935b6ebcb87d8cd8ce3a918266a41542282e474219dbc46fbddc7a1ad5416",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='斤']/reading_meaning/rmgroup[1]/meaning[4]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/065a4.svg",
+        "sha256": "4fc06ef28c7724aa4b41b07a8ae0910e7defd5cd391605e0b4d2d27841da3e21"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:065a4",
+          "label": "visual-u65a4-ax",
+          "selector": "kvg:065a4; strokes=kvg:065a4-s1,kvg:065a4-s2,kvg:065a4-s3,kvg:065a4-s4"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The printed Japanese answer and shop sign did most of the work. The repeated ax stamp now counts whole loaves. Retain the Japanese lexical-context citation for bread.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E6%96%A4",
+          "assessment": "WaniKani lists both axe and the loaf counter. The shop stamp gives one mark per whole loaf, with no implication about the origin of the counter."
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/315-axe-%E6%96%A4",
+          "assessment": "KanjiDamage identifies the axe radical and lists compounds. The accessible page provides no meaning story for counting bread."
+        }
+      },
+      "approvedReplacement": {
+        "newTextSha256": "69017b7fb5e4d95205ef3a8b83a3b0151486f4acd17c1975699dded215fc88a5",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='斤']/reading_meaning/rmgroup[1]/meaning[4]",
+        "occurrences": [
+          [
+            "kvg:065a4",
+            "visual-u65a4-ax"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/history_joyo)",
+        "rationale": "The whole four-stroke glyph is the repeated ax stamp. One stamp per whole loaf demonstrates a counting unit, and the cited Japanese entry specifically supports whole loaves of sandwich bread."
+      }
+    },
+    {
+      "character": "慈",
+      "claim": "story-en-u6148",
+      "selection": "targeted",
+      "cohort": "joyo",
+      "baseRevision": "12183285efe8af0022fe3f788e584f828647f55adfa1a3f4a93b4497d68690e3",
+      "baseTextSha256": "9038be5cdcac118029fb14184ba30f177fb1440273b7035054f00f6dc774ca95",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='慈']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/06148.svg",
+        "sha256": "33f7fe632993bac45312c0074266602d1a9cb1b6c6762ec588180bc8a80afb06"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:06148-g12",
+          "label": "visual-u5fc3-heart",
+          "selector": "kvg:06148-g12; strokes=kvg:06148-s10,kvg:06148-s11,kvg:06148-s12,kvg:06148-s13"
+        },
+        {
+          "group": "kvg:06148-g2",
+          "label": "visual-u8279-grass",
+          "selector": "kvg:06148-g2; strokes=kvg:06148-s1,kvg:06148-s2,kvg:06148-s3"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "Replace the top dot, sweep and bar with two separate 幺 groups. The two bent fasteners match them, and the judge’s change of heart leads to a concrete act of mercy.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E6%85%88",
+          "status": 200,
+          "snapshotHash": "8a11585c529771bbc64bc698e5d3765c1b0fa3a5c6e9ccbf2c42be719c36fca6",
+          "retrievedAt": "2026-12-04T15:45:09.840Z"
+        },
+        "kanjidamage": null
+      },
+      "approvedReplacement": {
+        "newTextSha256": "253ae39c0b47a599b72d5870e3aa479643ea438c4e272aff1937f659f0b9353e",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='慈']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:06148-g12",
+            "visual-u5fc3-heart"
+          ],
+          [
+            "kvg:06148-g9",
+            "visual-u5e7a-priority-drawing"
+          ],
+          [
+            "kvg:06148-g11",
+            "visual-u5e7a-priority-drawing"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root)",
+        "rationale": "Both bent fasteners are visible as separate groups. The boy’s torn coat gives the judge a reason to show mercy when she could punish him."
+      }
+    },
+    {
+      "character": "滋",
+      "claim": "story-en-u6ecb",
+      "selection": "targeted",
+      "cohort": "joyo",
+      "baseRevision": "a17f1ba01c4104143b16f35e751940343cb180f8d7c6c25cc07dbb0c1a46b0ca",
+      "baseTextSha256": "deb16ffe8327433ed9514b743d8e12b206547d99e9582f93726a1c5adccc1fa5",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='滋']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/06ecb.svg",
+        "sha256": "bdc51cddec5d4a0a61475673d3a2591222604ae13dcb85f9fa19255208eb33e9"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:06ecb-g1",
+          "label": "visual-u6c35-water",
+          "selector": "kvg:06ecb-g1; strokes=kvg:06ecb-s1,kvg:06ecb-s2,kvg:06ecb-s3"
+        },
+        {
+          "group": "kvg:06ecb-g3",
+          "label": "visual-u8279-grass",
+          "selector": "kvg:06ecb-g3; strokes=kvg:06ecb-s4,kvg:06ecb-s5,kvg:06ecb-s6"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "Keep the water group and use one exact 幺 group for the lid handle. The meal gives tired people the strength to carry on, an independent illustration of something nourishing.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E6%BB%8B",
+          "status": 200,
+          "snapshotHash": "9066090a404f74cd09de36ae738b48aca74ecd5b2b944d8860e4e37104c6f07f",
+          "retrievedAt": "2026-12-04T15:45:09.856Z"
+        },
+        "kanjidamage": null
+      },
+      "approvedReplacement": {
+        "newTextSha256": "3ad14fa2e86b4eee22c36f7fb12f1da48521cb79ab7f19b243179f1057689376",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='滋']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:06ecb-g1",
+            "visual-u6c35-water"
+          ],
+          [
+            "kvg:06ecb-g8",
+            "visual-u5e7a-priority-drawing"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root)",
+        "rationale": "The bent handle belongs to the pot and water goes into the soup. Nourishment becomes visible when the hikers have the strength to carry on."
+      }
+    },
+    {
+      "character": "税",
+      "claim": "story-en-u7a0e",
+      "selection": "targeted",
+      "cohort": "joyo",
+      "baseRevision": "ddd3fb7125f3d75b8bad4d423217438cb12d65c10ab7c5889d8eb084228e9693",
+      "baseTextSha256": "9cf35a53c85ec137c87f2d190696984114727f4abf2bf62fece7853bbd82d1bd",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='税']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/07a0e.svg",
+        "sha256": "309e6fd467ee5f3e9ad52b6c3b21b8505cf226e7d75bde91f72d5ca008dce7b8"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:07a0e-g1",
+          "label": "visual-u79be-grain",
+          "selector": "kvg:07a0e-g1; strokes=kvg:07a0e-s1,kvg:07a0e-s2,kvg:07a0e-s3,kvg:07a0e-s4,kvg:07a0e-s5"
+        },
+        {
+          "group": "kvg:07a0e-g5",
+          "label": "visual-u516b-eight",
+          "selector": "kvg:07a0e-g5; strokes=kvg:07a0e-s6,kvg:07a0e-s7"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The grain pays a council levy, and the farmer’s braced legs help lift it. The exact lower legs group replaces the inward strokes, and the annual bill distinguishes tax from a sale or gift.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E7%A8%8E",
+          "status": 200,
+          "snapshotHash": "15ac28d203e573a97f94ff8898cb802c6824f96a01e8807120a187ed575b0056",
+          "retrievedAt": "2026-12-04T15:45:09.804Z"
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/862-tax-%E7%A8%8E",
+          "status": 200,
+          "snapshotHash": "9b14d262c598a6df8fe24a0b6819028adb68a8308201108d80ff18d265bb3ece",
+          "retrievedAt": "2026-12-04T15:45:10.363Z"
+        }
+      },
+      "approvedReplacement": {
+        "newTextSha256": "a8499a47d7ccb50649cdce922a82dd8a518cbd913fde4fcf5b0d0c6803dae97e",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='税']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:07a0e-g1",
+            "visual-u79be-grain"
+          ],
+          [
+            "kvg:07a0e-g10",
+            "visual-u513f-ka-radical"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root)",
+        "rationale": "The farmer uses her legs to lift the grain she owes on the harvest. Paying the yearly bill at town hall distinguishes a tax from a market purchase."
+      }
+    },
+    {
+      "character": "鋭",
+      "claim": "story-en-u92ed",
+      "selection": "targeted",
+      "cohort": "joyo",
+      "baseRevision": "36feec3999509e5bea72f04eadd457cfd3744bc007dff36778d77b77304cfa4c",
+      "baseTextSha256": "2f55345376fcffe583852609373aa9c14d5539a85bf84f05804b5415d67e2241",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='鋭']/reading_meaning/rmgroup[1]/meaning[5]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/092ed.svg",
+        "sha256": "49b303c6fd4be3b5a2926f2dbe561447c6d620fd20a0fd49d2aeaa7207814402"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:092ed-g1",
+          "label": "visual-u91d1-metal",
+          "selector": "kvg:092ed-g1; strokes=kvg:092ed-s1,kvg:092ed-s2,kvg:092ed-s3,kvg:092ed-s4,kvg:092ed-s5,kvg:092ed-s6,kvg:092ed-s7,kvg:092ed-s8"
+        },
+        {
+          "group": "kvg:092ed-g3",
+          "label": "visual-u516b-eight",
+          "selector": "kvg:092ed-g3; strokes=kvg:092ed-s10,kvg:092ed-s9"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The metal blade and the baker’s planted legs account for the two exact cues. A clean cut through a firm crust with little pressure recovers sharp as the intended physical sense.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E9%8B%AD",
+          "status": 200,
+          "snapshotHash": "2d0765cd48b120c2c458f6c725b35485453398bcdf4aabccf4c7fabc5527cc22",
+          "retrievedAt": "2026-12-04T15:45:09.818Z"
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/910-sharp-%E9%8B%AD",
+          "status": 200,
+          "snapshotHash": "5a29871379220e008141a70786c5b4abe7d424491eb0ea4f2929176e2bc31f36",
+          "retrievedAt": "2026-12-04T15:45:10.359Z"
+        }
+      },
+      "approvedReplacement": {
+        "newTextSha256": "a18889596a25dde30db4e8ea7aff5b5b72dd65f272bbd99b1007dc8a9af49a4b",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='鋭']/reading_meaning/rmgroup[1]/meaning[5]",
+        "occurrences": [
+          [
+            "kvg:092ed-g1",
+            "visual-u91d1-metal"
+          ],
+          [
+            "kvg:092ed-g8",
+            "visual-u513f-ka-radical"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root)",
+        "rationale": "The baker steadies herself on her feet. A knife that cuts through the crust without flattening the loaf demonstrates sharpness."
+      }
+    },
+    {
+      "character": "並",
+      "claim": "story-en-u4e26",
+      "selection": "targeted",
+      "cohort": "joyo",
+      "baseRevision": "f6b6ce3938e38dde67892563a07b67630a4bf0ce4f69de3f44e665bdd83231ed",
+      "baseTextSha256": "30a1eac8bffcdb2e8602b9ae8ce6cbc8042ad050330c38f176b9195c9653f80b",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='並']/reading_meaning/rmgroup[1]/meaning[5]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/04e26.svg",
+        "sha256": "68d7ddc15a7e626e01ff21d7e26aa31f765a2d2b0ec13f6a40c28b5864412f7e"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:04e26-g2",
+          "label": "visual-u516b-eight",
+          "selector": "kvg:04e26-g2; strokes=kvg:04e26-s1,kvg:04e26-s2"
+        },
+        {
+          "group": "kvg:04e26-g4",
+          "label": "visual-u4e1a-four-prong-rack",
+          "selector": "kvg:04e26-g4; strokes=kvg:04e26-s4,kvg:04e26-s5,kvg:04e26-s6,kvg:04e26-s7,kvg:04e26-s8"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The exact five-stroke rack supplies the object that brings the plates into alignment. Consecutive placement retrieves the action without a number cue.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E4%B8%A6",
+          "status": 200,
+          "snapshotHash": "871f56429cda8a9a647b33cb9276b643e4994279d887fde41a685315e9c605d0",
+          "retrievedAt": "2026-12-04T15:52:07.487Z",
+          "meaningMnemonic": true
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/1549-line-up-ordinary-%E4%B8%A6/",
+          "status": 200,
+          "snapshotHash": "52ca4cf4c321c0bc61feb9f533019846fcac2305ec34d710592be0b51eb8df36",
+          "retrievedAt": "2026-12-04T15:52:09.735Z",
+          "meaningMnemonic": true
+        },
+        "note": "The public comparison either treats the form as an already learned radical or lines up imaginary animals. The dish rack gives the alignment a practical cause."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "2e5d1000a859bb81af35af376395e5010b6ea0f12c7e88bd50b57e2b23d9816d",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='並']/reading_meaning/rmgroup[1]/meaning[5]",
+        "occurrences": [
+          [
+            "kvg:04e26-g4",
+            "visual-u4e1a-four-prong-rack"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/random_sample)",
+        "rationale": "The five selected strokes make the rack’s four prongs and base. Placing individual dishes on edge makes lining up the consequence of the action."
+      }
+    },
+    {
+      "character": "前",
+      "claim": "story-en-u524d",
+      "selection": "targeted",
+      "cohort": "joyo",
+      "baseRevision": "d64b8eb9dfd8158d4dd1ddb315f863db85ac80bea19f21b1bd8499d3b67a2dcc",
+      "baseTextSha256": "851a7d65d091b169eb77fe17d005e874704741582af561284fa3483f683bfdb8",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='前']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/0524d.svg",
+        "sha256": "a01c5bb3a33046d85bb73147ecaa0eb06e9281636643e775846412593d1175a9"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:0524d-g2",
+          "label": "visual-u516b-eight",
+          "selector": "kvg:0524d-g2; strokes=kvg:0524d-s1,kvg:0524d-s2"
+        },
+        {
+          "group": "kvg:0524d-g5",
+          "label": "visual-u5202-knife",
+          "selector": "kvg:0524d-g5; strokes=kvg:0524d-s8,kvg:0524d-s9"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The exact two-stroke knife is the nearer object. The reach gives the learner a clear reference point for the spatial reading.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E5%89%8D",
+          "status": 200,
+          "snapshotHash": "2e4959e0280ac80ddc82c500fb97959151b73f3033d7010c2a282d472466da6a",
+          "retrievedAt": "2026-12-04T15:52:07.489Z",
+          "meaningMnemonic": true
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/865-before-%E5%89%8D/",
+          "status": 200,
+          "snapshotHash": "9067b19c3efd7fa01c8a0b9e1169a1d7ef58dd9e0443d4c147033c97dc72626d",
+          "retrievedAt": "2026-12-04T15:52:09.949Z",
+          "meaningMnemonic": true
+        },
+        "note": "The kitchen reach uses a stationary obstacle and the spatial sense. It drops the previous counting cue and the other lessons’ fantastical objects or temporal task."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "38ccc18af03bf2608c39ca72f64c5a84347fe02caf851c7a6ee36078c45165e2",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='前']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:0524d-g5",
+            "visual-u5202-knife"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/random_sample)",
+        "rationale": "The right knife form is exact. Having to reach past its handle to the board clearly demonstrates the spatial sense of being in front."
+      }
+    },
+    {
+      "character": "嫌",
+      "claim": "story-en-u5acc",
+      "selection": "targeted",
+      "cohort": "joyo",
+      "baseRevision": "a649cfaa9dbba016ecb6c3beacfbf79abd2b64eeefef8a99ac079b9f903be3b3",
+      "baseTextSha256": "495fdbd0b39519614cda6c7715df240ed51f100a4ab0b96b8b10e83a3c7de3d5",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='嫌']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/05acc.svg",
+        "sha256": "1a2f42ae10f3af84ec01964bf4b62e05ec283c73c3b6af78ec15b01ca44b2b0f"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:05acc-g1",
+          "label": "visual-u5973-woman",
+          "selector": "kvg:05acc-g1; strokes=kvg:05acc-s1,kvg:05acc-s2,kvg:05acc-s3"
+        },
+        {
+          "group": "kvg:05acc-g3",
+          "label": "visual-u516b-eight",
+          "selector": "kvg:05acc-g3; strokes=kvg:05acc-s4,kvg:05acc-s5"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The woman and the pig’s head are both represented by exact groups. Her repeated rejection makes dislike stronger than surprise at seeing the mask.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E5%AB%8C",
+          "status": 200,
+          "snapshotHash": "4e43ade95db946c4288859e16aee628c97fb2c80103b213cd6ac0aae18e4bf13",
+          "retrievedAt": "2026-12-04T15:52:07.488Z",
+          "meaningMnemonic": true
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/1672-eww-%E5%AB%8C/",
+          "status": 200,
+          "snapshotHash": "9488537e3f78b81235d424c98438238d03574f94eed95b8678dc7d3e2214e810",
+          "retrievedAt": "2026-12-04T15:52:09.773Z",
+          "meaningMnemonic": true
+        },
+        "note": "The costume decision is different from the artwork and relationship scenes in the public lessons."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "66538ac142c0e4a6cbda119b791a6fa012a81b6804f85803bdfc9e41cb926aa4",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='嫌']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:05acc-g1",
+            "visual-u5973-woman"
+          ],
+          [
+            "kvg:05acc-g7",
+            "visual-u2e95-ka-radical"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/random_sample)",
+        "rationale": "The exact woman and pig-head groups both act in the scene. Frowning and hiding the unwanted mask show dislike without relying on a gloss."
+      }
+    },
+    {
+      "character": "尊",
+      "claim": "story-en-u5c0a",
+      "selection": "targeted",
+      "cohort": "joyo",
+      "baseRevision": "4eaae71a7240b7d6185a8ea9dfd4e9e8d656eda24d2728a98ec7aea3f0fada1f",
+      "baseTextSha256": "a7fe41f880381976feb64fae58060464c9f9acbdd1dea903e3148e13fe8baabf",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='尊']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/05c0a.svg",
+        "sha256": "1f59455a46b75878229b6600a5505f740783176ca8dad300bdeccb3ee83b05b1"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:05c0a-g9",
+          "label": "visual-u5bf8-inch",
+          "selector": "kvg:05c0a-g9; strokes=kvg:05c0a-s10,kvg:05c0a-s11,kvg:05c0a-s12"
+        },
+        {
+          "group": "kvg:05c0a-g2",
+          "label": "visual-u516b-eight",
+          "selector": "kvg:05c0a-g2; strokes=kvg:05c0a-s1,kvg:05c0a-s2"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "An inch of lift and a capped box with two inner bends retain two exact cues. The pupils bow to the teacher’s memory, making the sense of being highly respected recoverable.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E5%B0%8A",
+          "status": 200,
+          "snapshotHash": "e77cc92ac5d87d9395e5c2b4f5b6d90ba18929fccc41221769b643d478c3f68c",
+          "retrievedAt": "2026-12-04T15:52:07.487Z",
+          "meaningMnemonic": true
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/1006-esteem-%E5%B0%8A/",
+          "status": 200,
+          "snapshotHash": "32d54416787ad8ac11d4c57133aab00565e7e5fad9f039f4fb4e62334ba790d8",
+          "retrievedAt": "2026-12-04T15:52:10.292Z",
+          "meaningMnemonic": true
+        },
+        "note": "The raised case and bowing pupils create a specific occasion for respect without the other lessons’ props or wordplay."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "9740daa1ce8d83c188627f27d282ee481fda8688601045016d0da6a13e855c09",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='尊']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:05c0a-g9",
+            "visual-u5bf8-inch"
+          ],
+          [
+            "kvg:05c0a-g5",
+            "visual-u9149-priority-drawing"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/random_sample)",
+        "rationale": "The Inch cue and the capped box with internal curves both match their selected groups. The former students bowing to their teacher’s tools conveys that the teacher was revered."
+      }
+    },
+    {
+      "character": "廉",
+      "claim": "story-en-u5ec9",
+      "selection": "targeted",
+      "cohort": "joyo",
+      "baseRevision": "b11b7266ceb891710b42e487fcfd0bab492dfe1607b72813d2e1a9c8699a2638",
+      "baseTextSha256": "e4c85e3057391e949af846f9c0f269d27a1a31006426e0d1be5f779fcd268fe0",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='廉']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/05ec9.svg",
+        "sha256": "b5db54be2aee42df7f5f44d1017d6494db5b73204ba4c0943248725cce2b68cf"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:05ec9-g1",
+          "label": "visual-u5e7f-shelter",
+          "selector": "kvg:05ec9-g1; strokes=kvg:05ec9-s1,kvg:05ec9-s2,kvg:05ec9-s3"
+        },
+        {
+          "group": "kvg:05ec9-g4",
+          "label": "visual-u516b-eight",
+          "selector": "kvg:05ec9-g4; strokes=kvg:05ec9-s4,kvg:05ec9-s5"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The shelter holds the discounted goods. A comparison with the price of the same item and the decision to buy make the bargain recoverable.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E5%BB%89",
+          "status": 200,
+          "snapshotHash": "4c27439cfc08d170782cc7cac0f7d7fcbc21e4ca3478ef56ddf8c345dcdddf87",
+          "retrievedAt": "2026-12-04T15:52:07.490Z",
+          "meaningMnemonic": true
+        },
+        "kanjidamage": null,
+        "note": "The shared market shelter is the exact existing cue. Comparison shopping for a discounted ordinary item supplies a different episode from the famous-painting mnemonic."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "d1e2366c71a845fcbb64faa90c1ef8dfdacc80b57b8e3f826a5d7fb901a77e3d",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='廉']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:05ec9-g1",
+            "visual-u5e7f-shelter"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/random_sample)",
+        "rationale": "The shelter label matches 广. The half-price comparison and quick purchase make the bargain clear."
+      }
+    },
+    {
+      "character": "弟",
+      "claim": "story-en-u5f1f",
+      "selection": "targeted",
+      "cohort": "joyo",
+      "baseRevision": "8d17a567bfe47ae1f5319444a78227eaf24e94518cf918513f42dce44967d5a6",
+      "baseTextSha256": "75077e7c63bc3a88d95df543e0ad67571942914b415444a42e78c6b3842fbb6f",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='弟']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/05f1f.svg",
+        "sha256": "f65d13c1a640ef27155f2cab3108d0cffb672d171f8fbe004d0f44e7a4154639"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:05f1f-g1",
+          "label": "visual-u516b-eight",
+          "selector": "kvg:05f1f-g1; strokes=kvg:05f1f-s1,kvg:05f1f-s2"
+        },
+        {
+          "group": "kvg:05f1f-g4",
+          "label": "visual-u5f13-radical-cue",
+          "selector": "kvg:05f1f-g4; strokes=kvg:05f1f-s3,kvg:05f1f-s4,kvg:05f1f-s5"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The vertical mark and the bow are both active. A hand-me-down explicitly tied to the narrator’s earlier age distinguishes the younger brother.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E5%BC%9F",
+          "status": 200,
+          "snapshotHash": "0cfa944d191ef4048a68cd6cd5e055c5c036004ac181ecb67d51d6e0e83fd17d",
+          "retrievedAt": "2026-12-04T15:52:07.487Z",
+          "meaningMnemonic": true
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/893-younger-brother-%E5%BC%9F/",
+          "status": 200,
+          "snapshotHash": "d603d78ec42b09ab11d095bda77a19e21ca4af5f11ee72b7d41168918f2d58a3",
+          "retrievedAt": "2026-12-04T15:52:10.311Z",
+          "meaningMnemonic": true
+        },
+        "note": "The approved bow and selected kinship are common to the compared stories. The height record and hand-me-down provide a distinct age comparison."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "18bc571a77ef03b1529859e38cb34f7af49370e6b6c2f8ad3bfe5ba0ba7209d9",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='弟']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:05f1f-g4",
+            "visual-u5f13-radical-cue"
+          ],
+          [
+            "kvg:05f1f-g5",
+            "visual-u4e28-stroke-cue"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/random_sample)",
+        "rationale": "The three-stroke bow and the separate upright are present. A hand-me-down and the earlier height mark communicate that the recipient is the younger brother."
+      }
+    },
+    {
+      "character": "普",
+      "claim": "story-en-u666e",
+      "selection": "targeted",
+      "cohort": "joyo",
+      "baseRevision": "4e13d6b85d35d4a1779757b06f97dca300ffdbff266fc1806c3ebbf8f9a8d64d",
+      "baseTextSha256": "045b8ef77b608d3b5f1cd123a5e4d2452b42dd93a1a0e7d38b55ec758fc26584",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='普']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/0666e.svg",
+        "sha256": "5bd1e6eed6c1765a8d192fd9c3fc0c22d2d80d54a2d18df734e70b611eaa1f56"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:0666e-g6",
+          "label": "visual-u65e5-sun",
+          "selector": "kvg:0666e-g6; strokes=kvg:0666e-s10,kvg:0666e-s11,kvg:0666e-s12,kvg:0666e-s9"
+        },
+        {
+          "group": "kvg:0666e-g3",
+          "label": "visual-u516b-eight",
+          "selector": "kvg:0666e-g3; strokes=kvg:0666e-s1,kvg:0666e-s2"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The rack displays examples from different places and the sun produces a shared gesture. This supports the selected sense of something universal.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E6%99%AE",
+          "status": 200,
+          "snapshotHash": "ba27220149e5634c40cc5c081df84515e2e0a73193cb171e990b1e6d4b7362a9",
+          "retrievedAt": "2026-12-04T15:52:07.479Z",
+          "meaningMnemonic": true
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/1550-normal-%E6%99%AE/",
+          "status": 200,
+          "snapshotHash": "b5216a40695b5f9e7518fc4db637e263557adb8fe0f5d0e026f95969f11db886",
+          "retrievedAt": "2026-12-04T15:52:10.111Z",
+          "meaningMnemonic": true
+        },
+        "note": "The comparisons use positions in front of the sun to teach normality. The repeated response across places teaches the different sense of universality."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "5cd1e00fca76ae9fb69ea39310673488b12115ee9e4a2c983679180d02e6c13e",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='普']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:0666e-g6",
+            "visual-u65e5-sun"
+          ],
+          [
+            "kvg:0666e-g5",
+            "visual-u4e1a-four-prong-rack"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/random_sample)",
+        "rationale": "The lower sun and upper four-prong rack match the selected groups. Seeing the same gesture in photographs from many places cues universality."
+      }
+    },
+    {
+      "character": "曽",
+      "claim": "story-en-u66fd",
+      "selection": "targeted",
+      "cohort": "joyo",
+      "baseRevision": "b6ec9d7d327e909386273ba4156c5e3045e6696f3402f1d7350aeea862a41fd8",
+      "baseTextSha256": "b497a091c1d58e42a5297ef2ef27b614bbf47c08da28c5977b6ba0ea2bb573b5",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='曽']/reading_meaning/rmgroup[1]/meaning[2]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/066fd.svg",
+        "sha256": "1ad9e1191fc165e2a93818d64701ba028dbcc6c01f9a261a29c94d37d001bf51"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:066fd-g2",
+          "label": "visual-u516b-eight",
+          "selector": "kvg:066fd-g2; strokes=kvg:066fd-s1,kvg:066fd-s2"
+        },
+        {
+          "group": "kvg:066fd-g4",
+          "label": "visual-u65e5-sun",
+          "selector": "kvg:066fd-g4; strokes=kvg:066fd-s10,kvg:066fd-s11,kvg:066fd-s8,kvg:066fd-s9"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "Sun reflected in water connects the present ground to its former use as a rice field. This places once in time and grounds the two exact groups.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": null,
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/1604-gain-%E6%9B%BD/",
+          "status": 200,
+          "snapshotHash": "778b576bf8b8ab5575815878015c19427db85985963955a55c95f02ae3b9e0ab",
+          "retrievedAt": "2026-12-04T15:52:09.761Z",
+          "meaningMnemonic": false
+        },
+        "note": "The matched KanjiDamage inventory names a different English sense. The present and former uses of the school grounds directly support the selected temporal sense."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "efbbbe2a5a1f5719278fbab5bd99c11655144c2d83850cd845bf1eb7f408e2c7",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='曽']/reading_meaning/rmgroup[1]/meaning[2]",
+        "occurrences": [
+          [
+            "kvg:066fd-g4",
+            "visual-u65e5-sun"
+          ],
+          [
+            "kvg:066fd-g3",
+            "visual-u7530-rice-field"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/random_sample)",
+        "rationale": "The full 田 above 日 provides a rice-field and sun image. The same ground’s former and current uses convey the historical sense of once."
+      }
+    },
+    {
+      "character": "猶",
+      "claim": "story-en-u7336",
+      "selection": "targeted",
+      "cohort": "joyo",
+      "baseRevision": "ac0f92ece10ca99478dc51812960608e7e7d0dfd51a4242333e8af2accd7024b",
+      "baseTextSha256": "07d035297d825be7bdde35389260de8768330926803299dddb6878b27dea594f",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='猶']/reading_meaning/rmgroup[1]/meaning[2]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/07336.svg",
+        "sha256": "2ba9fbea948fc58dfb95d7d84cf0cebc52d2c2ff880c28afc31fb26b251316a0"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:07336-g1",
+          "label": "visual-u2ea8-ka-radical",
+          "selector": "kvg:07336-g1; strokes=kvg:07336-s1,kvg:07336-s2,kvg:07336-s3"
+        },
+        {
+          "group": "kvg:07336-g3",
+          "label": "visual-u516b-eight",
+          "selector": "kvg:07336-g3; strokes=kvg:07336-s4,kvg:07336-s5"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The exact beast cue identifies the fox. It continues visiting after the earlier reward has vanished, distinguishing persistence from a moment of waiting.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E7%8C%B6",
+          "status": 200,
+          "snapshotHash": "3ce9e002b0ba84f06fe52b8703833e0d2f02df286abcffc8374872aee5e0d70c",
+          "retrievedAt": "2026-12-04T15:52:07.517Z",
+          "meaningMnemonic": true
+        },
+        "kanjidamage": null,
+        "note": "The public story treats the animal’s behavior as a surprise in the moment. The recurring tracks provide direct evidence that the habit persists."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "a325784dbb46f78155302571d0c6dbfb5eb63b0279b7c31444bb16ba871b4057",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='猶']/reading_meaning/rmgroup[1]/meaning[2]",
+        "occurrences": [
+          [
+            "kvg:07336-g1",
+            "visual-u2ea8-ka-radical"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/random_sample)",
+        "rationale": "The fox is a natural cue for the left beast form. Tracks continuing after the bowl and access disappeared make the meaning still recoverable."
+      }
+    },
+    {
+      "character": "謙",
+      "claim": "story-en-u8b19",
+      "selection": "targeted",
+      "cohort": "joyo",
+      "baseRevision": "935cfa7343555c73e5a0268d4911e2678f7a3c18b9112106f69ab7ee39ca5569",
+      "baseTextSha256": "efda2aa6f3896174c9eae4cb3491658a40d0fd82bf89089ca8bac3845eb5c1a7",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='謙']/reading_meaning/rmgroup[1]/meaning[4]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/08b19.svg",
+        "sha256": "d282fad71cce66f4cf9ad0bcdb6505333abc099dc1a98b5252b6f0b136acac0e"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:08b19-g1",
+          "label": "visual-u8a00-word",
+          "selector": "kvg:08b19-g1; strokes=kvg:08b19-s1,kvg:08b19-s2,kvg:08b19-s3,kvg:08b19-s4,kvg:08b19-s5,kvg:08b19-s6,kvg:08b19-s7"
+        },
+        {
+          "group": "kvg:08b19-g4",
+          "label": "visual-u516b-eight",
+          "selector": "kvg:08b19-g4; strokes=kvg:08b19-s8,kvg:08b19-s9"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The carpenter’s spoken reply carries the exact word cue. Giving both credit and the seat of honor to others makes the target behavior visible.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E8%AC%99",
+          "status": 200,
+          "snapshotHash": "a6d37f21274bfb7a8597e61af6d646312f1d70831001009ba6498b92f7476a54",
+          "retrievedAt": "2026-12-04T15:52:07.492Z",
+          "meaningMnemonic": true
+        },
+        "kanjidamage": {
+          "url": "https://www.kanjidamage.com/kanji/1674-modesty-%E8%AC%99/",
+          "status": 200,
+          "snapshotHash": "3e76f4b5da1f4beaf2aef72c4844865448792c42f73c873062eda2e4ff96bd52",
+          "retrievedAt": "2026-12-04T15:52:10.416Z",
+          "meaningMnemonic": true
+        },
+        "note": "The speech and handover of credit are independent of the comparisons’ famous figure or self-interested effect of modest wording."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "67604d6a371137f46c10a1fe6be4f1edb13a8b24cea767d8015581944a8ce23e",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='謙']/reading_meaning/rmgroup[1]/meaning[4]",
+        "occurrences": [
+          [
+            "kvg:08b19-g1",
+            "visual-u8a00-word"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/random_sample)",
+        "rationale": "The selected words group gives the speech a visual cue. Sharing credit and giving up the center of the photograph demonstrate modest conduct."
+      }
+    },
+    {
+      "character": "鎌",
+      "claim": "story-en-u938c",
+      "selection": "targeted",
+      "cohort": "joyo",
+      "baseRevision": "e7803e4211e0024e25072766c5675fdbb34624da50a764b5b063289a89fd9b4c",
+      "baseTextSha256": "dfc0404a69bf4a3a163139fcb5e511ec798193998512b915d90c8078057e023f",
+      "baseTarget": {
+        "reference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "selector": "character[literal='鎌']/reading_meaning/rmgroup[1]/meaning[1]"
+      },
+      "sourceDrawing": {
+        "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/0938c.svg",
+        "sha256": "0b457010f1ea1206c7540e2f4693655b410ea93b7c6559ceb55cc47ea3a8a10d"
+      },
+      "baseCues": [
+        {
+          "group": "kvg:0938c-g1",
+          "label": "visual-u91d1-metal",
+          "selector": "kvg:0938c-g1; strokes=kvg:0938c-s1,kvg:0938c-s2,kvg:0938c-s3,kvg:0938c-s4,kvg:0938c-s5,kvg:0938c-s6,kvg:0938c-s7,kvg:0938c-s8"
+        },
+        {
+          "group": "kvg:0938c-g3",
+          "label": "visual-u516b-eight",
+          "selector": "kvg:0938c-g3; strokes=kvg:0938c-s10,kvg:0938c-s9"
+        }
+      ],
+      "outcome": "revise",
+      "assessment": "The stake accounts for the exact vertical stroke, while the handheld curved metal blade gathering stems cues sickle.",
+      "assessmentBy": "OpenAI Codex mnemonic reviewer (/root/history_joyo)",
+      "comparisons": {
+        "wanikani": {
+          "url": "https://www.wanikani.com/kanji/%E9%8E%8C",
+          "status": 200,
+          "snapshotHash": "d71a7faed4f0805f1a052d0e8bc3d6a051f09d1729ea508d0be869b3b4215d8a",
+          "retrievedAt": "2026-12-04T15:52:07.473Z",
+          "meaningMnemonic": true
+        },
+        "kanjidamage": null,
+        "note": "The compared lesson builds an oversized tool out of an artwork. This scene shows a hand-sized tool in its ordinary work."
+      },
+      "approvedReplacement": {
+        "newTextSha256": "77a932abffe061fa27ce57fcd2e8f85b53c504df47bfb7d410f199472f8f97a5",
+        "targetReference": "kanjidic2-priority-mnemonic-meanings-2026-332",
+        "targetSelector": "character[literal='鎌']/reading_meaning/rmgroup[1]/meaning[1]",
+        "occurrences": [
+          [
+            "kvg:0938c-g1",
+            "visual-u91d1-metal"
+          ],
+          [
+            "kvg:0938c-g8",
+            "visual-u4e28-stroke-cue"
+          ]
+        ],
+        "author": "OpenAI Codex mnemonic author (/root/history_joyo)",
+        "reviewer": "OpenAI Codex independent mnemonic reviewer (/root/random_sample)",
+        "rationale": "The left metal form and the bound upright both appear. A short handle, crescent blade and cutting stems together identify a sickle."
+      }
+    }
+  ]
+}

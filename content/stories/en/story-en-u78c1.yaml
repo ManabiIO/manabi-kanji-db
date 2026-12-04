@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 磁
   codepoint: U+78C1
-revision: 17ca3ed8a1e816dd8321a8f0613c728bcc6d284fe4f8e11f954b4fffebdb763e
-localizedRevision: aca830c1e22df25af77ba43f42ba5ccf80d43e9a9b162b88eeabbd39d2cc05bc
+revision: c3869e53b817a38630be6172318e3def976622601768641a1e19b43fe78c2fff
+localizedRevision: b20d913c3f985cf89fbe0c493f485b6622c06ba9d5605dfd04a67de3a2a5d71c
 status: approved
-claimText: A strange stone hidden under the grass pulls a dropped iron key toward itself. The finder digs up her
-  first magnet.
+claimText: Two steel clips snap onto the black stone. Each clip has two angled bends and a little tick
+  on one side. I turn the stone upside down and the clips cling to it. It’s a magnet.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: OpenAI Codex agent (/root/random_sample)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-04'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,21 @@ evidence:
 - reference: kanjivg-78c1
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:078c1-g4; strokes=kvg:078c1-s6,kvg:078c1-s7,kvg:078c1-s8
+  selector: kvg:078c1-g9; strokes=kvg:078c1-s10,kvg:078c1-s11,kvg:078c1-s9
+- reference: kanjivg-78c1
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:078c1-g11; strokes=kvg:078c1-s12,kvg:078c1-s13,kvg:078c1-s14
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 17ca3ed8a1e816dd8321a8f0613c728bcc6d284fe4f8e11f954b4fffebdb763e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0bc3b5f3faf61321d052b219c59552b76f17d8c14dd2c77dfa4c80bc72adb40f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0bc3b5f3faf61321d052b219c59552b76f17d8c14dd2c77dfa4c80bc72adb40f
-  rationale: The stone under the grass pulls an iron key, demonstrating magnetic attraction.
+  reviewer: OpenAI Codex independent mnemonic reviewer (/root/history_joyo)
+  reviewedAt: '2026-12-04'
+  claimRevision: c3869e53b817a38630be6172318e3def976622601768641a1e19b43fe78c2fff
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0bc3b5f3faf61321d052b219c59552b76f17d8c14dd2c77dfa4c80bc72adb40f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0bc3b5f3faf61321d052b219c59552b76f17d8c14dd2c77dfa4c80bc72adb40f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0bc3b5f3faf61321d052b219c59552b76f17d8c14dd2c77dfa4c80bc72adb40f
+  rationale: The two clip shapes map exactly to the separate three-stroke 幺 groups, with the stone in
+    its existing five-stroke group. Turning the stone upside down while both steel clips cling distinguishes
+    a magnet. The old cap is a dot, sweep and bar, so it can be dropped without changing the shared grass
+    label.
 story:
   locale: en
   originality: original
@@ -49,9 +56,14 @@ story:
     authoredForm: 石
     crosswalk: null
   - structure: kv-78c1
-    occurrence: kvg:078c1-g4
-    labelClaim: visual-u8279-grass
-    authoredForm: 艹
+    occurrence: kvg:078c1-g9
+    authoredForm: 幺
     crosswalk: null
+    labelClaim: visual-u5e7a-priority-drawing
+  - structure: kv-78c1
+    occurrence: kvg:078c1-g11
+    authoredForm: 幺
+    crosswalk: null
+    labelClaim: visual-u5e7a-priority-drawing
   fiction: true
-  textRevision: aca830c1e22df25af77ba43f42ba5ccf80d43e9a9b162b88eeabbd39d2cc05bc
+  textRevision: b20d913c3f985cf89fbe0c493f485b6622c06ba9d5605dfd04a67de3a2a5d71c
