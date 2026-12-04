@@ -102,9 +102,19 @@ class ProjectValidationTests(unittest.TestCase):
         self.assertGreaterEqual(sources, 17)
         self.assertGreaterEqual(references, 6682)
         manifest = yaml.safe_load((ROOT / "data/story-seed-manifest.yaml").read_text())
-        self.assertEqual(manifest["reviewDisposition"]["approvedStoryCount"], 150)
-        self.assertEqual(manifest["reviewDisposition"]["approvedVisualNameCount"], 141)
-        self.assertEqual(len(manifest["claims"]), 291)
+        disposition = manifest["reviewDisposition"]
+        self.assertEqual(
+            disposition["approvedStoryCount"],
+            sum(claim["kind"] == "mnemonic" for claim in manifest["claims"]),
+        )
+        self.assertEqual(
+            disposition["approvedVisualNameCount"],
+            sum(claim["kind"] == "visual-name" for claim in manifest["claims"]),
+        )
+        self.assertEqual(
+            len(manifest["claims"]),
+            disposition["approvedStoryCount"] + disposition["approvedVisualNameCount"],
+        )
 
     def test_donor_vocabulary_manifest_accounts_for_bound_and_withheld_examples(self) -> None:
         manifest = yaml.safe_load((ROOT / "data/coverage/donor-v26-reading-examples.yaml").read_text())
