@@ -18,6 +18,31 @@ Eight matched Koohii study pages required sign-in. Koohii’s own public teachin
 
 ## Release 40 editorial updates
 
-An independent reviewer approved nine exact story revisions and ten new stories. Each approval is bound to its exact text, selected meaning, source revision, visual labels, and occurrence selectors in `data/mnemonic-approval-receipt.json`; the generated claim fingerprints are recorded in `data/reviewed-claim-revisions.yaml`. The updated corpus has 160 approved English stories. The receipt confirms the three separate 車 occurrences in 轟 and the source-backed variant cue 氵 in 汲. These are editorial checks, not learner-recall measurements. No competitor story text is included in the comparison notes.
+An independent reviewer approved nine exact story revisions and ten new stories. Each approval is bound to its exact text, selected meaning, source revision, visual labels, and occurrence selectors in `data/mnemonic-approval-receipt.json`; the generated claim fingerprints are recorded in `data/reviewed-claim-revisions.yaml`. In the Release 40 snapshot dated 2026-12-03, the updated corpus had 160 approved English stories. The receipt confirms the three separate 車 occurrences in 轟 and the source-backed variant cue 氵 in 汲. These are editorial checks, not learner-recall measurements. No competitor story text is included in the comparison notes.
 
 The earlier 150-story screen and 35-story close sample remain a record of the prior snapshot. The 19 changes extend that review; they do not turn the earlier selected sample into a representative quality estimate.
+
+## English mnemonic coverage
+
+This edition covers the 2,136 jōyō kanji and 1,000 additional kanji selected by the pinned Jiten frequency ranking. Each character has an original English story with a recorded independent agent review. The two cohorts are disjoint. The separate history, reading-example, and component-role collections have their own coverage.
+
+The four `priority-mnemonic-review-2026-12-03*.json` receipts in `data/coverage/` record successive editorial decisions. A character withheld in an early pass may have a different, approved story in a later receipt. For example, the approved story for 湧 uses water welling up in a rice field. For 渕, the Japanese source explicitly lists this written variant of 淵 and supports the sense of a deep pool. Each story links its own drawing and meaning evidence.
+
+To count an individual learner SQLite release, open the downloaded file and run this query. The results give approved stories by cohort. The release verifier also decodes the learner cards to check the displayed text.
+
+```sql
+SELECT p.cohort,
+       count(*) AS characters,
+       count(s.claim_id) AS english_stories
+FROM learner_priority_character AS p
+LEFT JOIN approved_claim AS c
+  ON c.subject_literal = char(p.scalar)
+ AND c.subject_type = 'character'
+ AND c.kind = 'mnemonic'
+ AND c.locale = 'en'
+LEFT JOIN story AS s ON s.claim_id = c.id
+GROUP BY p.cohort
+ORDER BY p.cohort;
+```
+
+An additional agent comparison sampled 人、大、日、田、湧、渕、手、王 against the publicly accessible course pages. Seven scenes were retained. The reviewer flagged a pencil and several disconnected rails in 手, and the revised scene ties its slanted stroke, two bars, and bottom hook to one object a hand can lift. Seven WaniKani entries and six KanjiDamage entries were accessible. Koohii’s individual story pages required sign-in. This comparison assessed the cues on the page. Learner recall has yet to be measured. [WaniKani 手](https://www.wanikani.com/kanji/手) · [KanjiDamage 手](https://www.kanjidamage.com/kanji/293-hand-%E6%89%8B)
