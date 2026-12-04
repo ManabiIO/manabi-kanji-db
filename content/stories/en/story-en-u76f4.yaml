@@ -1,0 +1,57 @@
+---
+id: story-en-u76f4
+kind: mnemonic
+subject:
+  type: character
+  literal: 直
+  codepoint: U+76F4
+revision: 923247501e891c4d322495e4f554800ac1e189350bf4916002ddaa39a7a56014
+localizedRevision: a281143b0b5ca152e0f469112f2e85c3a67214cde048d12bff07a5fd929bb2c3
+status: approved
+claimText: A cabinetmaker repairs the tall box with two crossbars. She tests the loose joint ten times before letting
+  the customer pick it up.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='直']/reading_meaning/rmgroup[1]/meaning[5]
+- reference: kanjivg-76f4
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:076f4-g1; strokes=kvg:076f4-s1,kvg:076f4-s2
+- reference: kanjivg-76f4
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:076f4-g2; strokes=kvg:076f4-s3,kvg:076f4-s4,kvg:076f4-s5,kvg:076f4-s6,kvg:076f4-s7
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 923247501e891c4d322495e4f554800ac1e189350bf4916002ddaa39a7a56014
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:09e971e60354f9157a4563f705e593c428ce5c152c180af9009b025c7103f4fe|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:09e971e60354f9157a4563f705e593c428ce5c152c180af9009b025c7103f4fe
+  rationale: Testing the joint on the same barred box confirms that its particular repair is complete.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='直']/reading_meaning/rmgroup[1]/meaning[5]
+  occurrences:
+  - structure: kv-76f4
+    occurrence: kvg:076f4-g1
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  - structure: kv-76f4
+    occurrence: kvg:076f4-g2
+    labelClaim: visual-u76ee-stroke-cue
+    authoredForm: 目
+    crosswalk: null
+  fiction: true
+  textRevision: a281143b0b5ca152e0f469112f2e85c3a67214cde048d12bff07a5fd929bb2c3

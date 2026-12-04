@@ -1,0 +1,57 @@
+---
+id: story-en-u5750
+kind: mnemonic
+subject:
+  type: character
+  literal: 坐
+  codepoint: U+5750
+revision: 63e8016eeaad129a48dfe6867c1083fc522328a3e1878de6e1969c52de0a22e6
+localizedRevision: 24a2d35d7cbf35fb695d675037d8e7d362c589061550b3b06ed1532528f865ae
+status: approved
+claimText: A person sits on a wooden stool with a cross painted on its base. Her feet no longer reach the ground
+  when she settles back.
+targetLanguage: ja
+locale: en
+author:
+  name: Codex mnemonic draft author L2
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='坐']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5750
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05750-g2; strokes=kvg:05750-s1,kvg:05750-s2
+- reference: kanjivg-5750
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05750-g4; strokes=kvg:05750-s5,kvg:05750-s6,kvg:05750-s7
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 63e8016eeaad129a48dfe6867c1083fc522328a3e1878de6e1969c52de0a22e6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4de5d07524184d4f74a54860e60a3b00e9c1a8c8eaa1ce68014d821db60e40e0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4de5d07524184d4f74a54860e60a3b00e9c1a8c8eaa1ce68014d821db60e40e0
+  rationale: The person lowers herself onto the stool and her feet lift from the floor.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='坐']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5750
+    occurrence: kvg:05750-g2
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  - structure: kv-5750
+    occurrence: kvg:05750-g4
+    labelClaim: visual-u571f-stroke-cue
+    authoredForm: 土
+    crosswalk: null
+  fiction: true
+  textRevision: 24a2d35d7cbf35fb695d675037d8e7d362c589061550b3b06ed1532528f865ae

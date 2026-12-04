@@ -1,0 +1,48 @@
+---
+id: story-en-u624d
+kind: mnemonic
+subject:
+  type: character
+  literal: 才
+  codepoint: U+624D
+revision: 7872a7a033a97d3cf285ab515c74104a9ae3213f391c74c891d2576ffe72a66a
+localizedRevision: 15e401b2c154174f938af1e17e41b8cbc6961e8a79b602f655bfd1d5895a9c5d
+status: approved
+claimText: At the talent show the youngest dancer says how many years old she is. When she holds up all five fingers,
+  the audience begins to clap.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='才']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-624d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0624d; strokes=kvg:0624d-s1,kvg:0624d-s2,kvg:0624d-s3
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 7872a7a033a97d3cf285ab515c74104a9ae3213f391c74c891d2576ffe72a66a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a70d90cab738362173b774ff9aff1d176e4731771bb5d79475df56d241b0f8a4
+  rationale: Five raised fingers give a specific age within a talent show.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='才']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-624d
+    occurrence: kvg:0624d
+    labelClaim: visual-u624d-talent
+    authoredForm: 才
+    crosswalk: null
+  fiction: true
+  textRevision: 15e401b2c154174f938af1e17e41b8cbc6961e8a79b602f655bfd1d5895a9c5d

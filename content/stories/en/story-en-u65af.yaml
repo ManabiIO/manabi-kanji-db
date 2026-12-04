@@ -1,0 +1,52 @@
+---
+id: story-en-u65af
+kind: mnemonic
+subject:
+  type: character
+  literal: 斯
+  codepoint: U+65AF
+revision: 825d3d7291a99560210c1bf809ccbb6218d1ed270c2603437f91ef7e6583c386
+localizedRevision: c0cde8867beeb17c6153587da21bbdab289c255123741a8f70a8d945f203a2f8
+status: approved
+claimText: At the riverbank a teacher cuts a chip from a fallen branch with her ax and drops it in. The river carries
+  it around the bend as she reads the old line about how time passes thus, day and night.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='斯']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjipedia-priority-0003885900
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: 逝く者は斯くの如きかな, entry and origin
+- reference: kanjivg-65af
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:065af-g8; strokes=kvg:065af-s10,kvg:065af-s11,kvg:065af-s12,kvg:065af-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: 825d3d7291a99560210c1bf809ccbb6218d1ed270c2603437f91ef7e6583c386
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:018da8edde64483cf211de18c16ee28a5cdc52a791d66246b4533eb090fe8c94|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3403561b49d1cda6c1f5d956c263fe9e89f07f9a63fab62ef4612b6faadbe803
+  rationale: The floating wood chip gives the classical river passage a visible demonstration of thus.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='斯']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-65af
+    occurrence: kvg:065af-g8
+    labelClaim: visual-u65a4-ax
+    authoredForm: 斤
+    crosswalk: null
+  fiction: true
+  textRevision: c0cde8867beeb17c6153587da21bbdab289c255123741a8f70a8d945f203a2f8

@@ -1,0 +1,49 @@
+---
+id: story-en-u6249
+kind: mnemonic
+subject:
+  type: character
+  literal: 扉
+  codepoint: U+6249
+revision: 9c16845b083b286ec7eef81b940538d94f8d9fc7ac62c126e0c5deffdfe12c13
+localizedRevision: d97187be2ac15c8cc692f31378d7e7b31649ec197fb19c9f44feeef1a1ad22c5
+status: approved
+claimText: The first page shows a closed door. Its panels carry the title of the book, and you turn the page to
+  go inside.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='扉']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-6249
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06249-g1; strokes=kvg:06249-s1,kvg:06249-s2,kvg:06249-s3,kvg:06249-s4
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 9c16845b083b286ec7eef81b940538d94f8d9fc7ac62c126e0c5deffdfe12c13
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:310b94c7defb9984041bcae757421f7e909bf0597fac5748a18895f11b1f14a3
+  rationale: The titled panels of an illustrated door identify the title page and give the reader a reason to turn
+    it.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='扉']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-6249
+    occurrence: kvg:06249-g1
+    labelClaim: visual-u6238-door
+    authoredForm: 戸
+    crosswalk: null
+  fiction: true
+  textRevision: d97187be2ac15c8cc692f31378d7e7b31649ec197fb19c9f44feeef1a1ad22c5

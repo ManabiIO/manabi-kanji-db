@@ -1,0 +1,49 @@
+---
+id: story-en-u8005
+kind: mnemonic
+subject:
+  type: character
+  literal: 者
+  codepoint: U+8005
+revision: 752ec3aa17114b3f0ede4d406efa69e37037a5d325e8e26953176050d7c42c33
+localizedRevision: 5f3e9541487ad7ae1dd0b197093f2e333fd928aecf8744cc5f782694241a2361
+status: approved
+claimText: The sun makes a second shadow fall across my notebook. Someone has stepped up beside me without making
+  a sound.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='者']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8005
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08005-g3; strokes=kvg:08005-s5,kvg:08005-s6,kvg:08005-s7,kvg:08005-s8
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 752ec3aa17114b3f0ede4d406efa69e37037a5d325e8e26953176050d7c42c33
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bccf1fa1ac637367e3977128c31f576f566c575328fe9749ee24e5e0af4ceb04
+  rationale: The sun supplies a second shadow that reveals someone has arrived even before the narrator can see
+    them.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='者']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8005
+    occurrence: kvg:08005-g3
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  fiction: true
+  textRevision: 5f3e9541487ad7ae1dd0b197093f2e333fd928aecf8744cc5f782694241a2361

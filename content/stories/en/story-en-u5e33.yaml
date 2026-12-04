@@ -1,0 +1,48 @@
+---
+id: story-en-u5e33
+kind: mnemonic
+subject:
+  type: character
+  literal: 帳
+  codepoint: U+5E33
+revision: adda8b9e710a6ecf7eecd244083c4c79c63086930c2ed11d61a99c10b3b7ba76
+localizedRevision: 15c95c117666788e0f84f0f39d6da3848c996879a018e9ac21a76d3e72339d19
+status: approved
+claimText: An old notebook is bound in cloth. When you open it, the fabric smells faintly of the desk where it was
+  kept.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='帳']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5e33
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05e33-g1; strokes=kvg:05e33-s1,kvg:05e33-s2,kvg:05e33-s3
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: adda8b9e710a6ecf7eecd244083c4c79c63086930c2ed11d61a99c10b3b7ba76
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dd1e2ff7fdfb6020d2aefe25a57c9757d1b79a0a61734013ebb703eb9c3cf7d8
+  rationale: The notebook's cloth binding gives it a texture and a recognizable smell from where it was stored.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='帳']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5e33
+    occurrence: kvg:05e33-g1
+    labelClaim: visual-u5dfe-radical-cue
+    authoredForm: 巾
+    crosswalk: null
+  fiction: true
+  textRevision: 15c95c117666788e0f84f0f39d6da3848c996879a018e9ac21a76d3e72339d19

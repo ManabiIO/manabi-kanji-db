@@ -1,0 +1,56 @@
+---
+id: story-en-u770c
+kind: mnemonic
+subject:
+  type: character
+  literal: 県
+  codepoint: U+770C
+revision: 2d4de685a300306962e55d842be52d4149c3bb2d0cbd3389e810c206726590c9
+localizedRevision: 04ae46b1e2f54b60ee89719a66f947ae00fc6e9a0bf86122263e30d276cc0593
+status: approved
+claimText: A clerk files small maps in a tall box with two crossbars. Each shows the border of a different prefecture.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='県']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-770c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0770c-g2; strokes=kvg:0770c-s1,kvg:0770c-s2,kvg:0770c-s3,kvg:0770c-s4,kvg:0770c-s5
+- reference: kanjivg-770c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0770c-g3; strokes=kvg:0770c-s7,kvg:0770c-s8,kvg:0770c-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 2d4de685a300306962e55d842be52d4149c3bb2d0cbd3389e810c206726590c9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1e07e04268e8df83cdf086e3c47e7109ebcb89993eb9947e808a4303a35658ed|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1e07e04268e8df83cdf086e3c47e7109ebcb89993eb9947e808a4303a35658ed
+  rationale: Indexed border maps in the barred box show separate recognizable administrative regions.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='県']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-770c
+    occurrence: kvg:0770c-g2
+    labelClaim: visual-u76ee-stroke-cue
+    authoredForm: 目
+    crosswalk: null
+  - structure: kv-770c
+    occurrence: kvg:0770c-g3
+    labelClaim: visual-u5c0f-radical-cue
+    authoredForm: 小
+    crosswalk: null
+  fiction: true
+  textRevision: 04ae46b1e2f54b60ee89719a66f947ae00fc6e9a0bf86122263e30d276cc0593

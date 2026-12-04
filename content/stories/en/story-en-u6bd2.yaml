@@ -1,0 +1,48 @@
+---
+id: story-en-u6bd2
+kind: mnemonic
+subject:
+  type: character
+  literal: 毒
+  codepoint: U+6BD2
+revision: aa476e391029670079b36a09016681148c5adcbc4d390bb8d2c7c967e102885e
+localizedRevision: fc5123fea1b73aedad32465ffa903de4ed0cad591df2f71bd36c8e1a7582a289
+status: approved
+claimText: A bottle marked POISON is tied by a cord to the three-rail fence. A farmer catches it before the curious
+  calf can lick the spilled drops.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='毒']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6bd2
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06bd2-g1; strokes=kvg:06bd2-s1,kvg:06bd2-s2,kvg:06bd2-s3,kvg:06bd2-s4
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: aa476e391029670079b36a09016681148c5adcbc4d390bb8d2c7c967e102885e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:85fada5ecd7a26cf946626d9783d72448594ca0d2a477970fce5a8d5f74d6a5e
+  rationale: The labelled bottle gives the fence a purpose as a barrier between the poison and the calf.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='毒']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6bd2
+    occurrence: kvg:06bd2-g1
+    labelClaim: visual-u9fb6-three-rail-fence
+    authoredForm: 龶
+    crosswalk: null
+  fiction: true
+  textRevision: fc5123fea1b73aedad32465ffa903de4ed0cad591df2f71bd36c8e1a7582a289

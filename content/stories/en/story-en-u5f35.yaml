@@ -1,0 +1,47 @@
+---
+id: story-en-u5f35
+kind: mnemonic
+subject:
+  type: character
+  literal: 張
+  codepoint: U+5F35
+revision: 6b1fc855d56b3c9ee58b01c9459fc5e9d89a0b6e64776d778e7c2e04908d2123
+localizedRevision: 0d6b626ef1121814ae4c4142e1f903d6d8eb109ad38afffec4d8b67f00ba4a44
+status: approved
+claimText: The archer stretches the bowstring until it hums. The fibers straighten one by one before she lets go.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='張']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-5f35
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05f35-g1; strokes=kvg:05f35-s1,kvg:05f35-s2,kvg:05f35-s3
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 6b1fc855d56b3c9ee58b01c9459fc5e9d89a0b6e64776d778e7c2e04908d2123
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:95f5bc9d36723d5ccb143c869fc7387c6b9584732da8ad3cb28535c0d479c5b0
+  rationale: Pulling the bowstring produces visible straightening and a sound as it tightens.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='張']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-5f35
+    occurrence: kvg:05f35-g1
+    labelClaim: visual-u5f13-radical-cue
+    authoredForm: 弓
+    crosswalk: null
+  fiction: true
+  textRevision: 0d6b626ef1121814ae4c4142e1f903d6d8eb109ad38afffec4d8b67f00ba4a44

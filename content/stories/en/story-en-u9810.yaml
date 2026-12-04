@@ -1,0 +1,57 @@
+---
+id: story-en-u9810
+kind: mnemonic
+subject:
+  type: character
+  literal: 預
+  codepoint: U+9810
+revision: fb2a2b816f047b1fa8ab93b9e474e6bbd28e30664093598340f25f5d8952e044
+localizedRevision: 24a024cbdaf4210a6d487e0ae226e6b0306f06c0ea31c449e3a451ede30155be
+status: approved
+claimText: A shell with katakana マ painted inside is the claim token. When you entrust your coat to the attendant,
+  she hands you that shell.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='預']/reading_meaning/rmgroup[1]/meaning[4]
+- reference: kanjivg-9810
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09810-g2; strokes=kvg:09810-s1,kvg:09810-s2
+- reference: kanjivg-9810
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09810-g6; strokes=kvg:09810-s10,kvg:09810-s11,kvg:09810-s12,kvg:09810-s13,kvg:09810-s7,kvg:09810-s8,kvg:09810-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: fb2a2b816f047b1fa8ab93b9e474e6bbd28e30664093598340f25f5d8952e044
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b6e5e9f76377bc7a919571aa64b6ffca63a3485852647e8df28cf2674d6ea364|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b6e5e9f76377bc7a919571aa64b6ffca63a3485852647e8df28cf2674d6ea364
+  rationale: The painted shell is the receipt you get for temporarily handing a possession to an attendant.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='預']/reading_meaning/rmgroup[1]/meaning[4]
+  occurrences:
+  - structure: kv-9810
+    occurrence: kvg:09810-g2
+    labelClaim: visual-u30de-katakana-ma
+    authoredForm: マ
+    crosswalk: null
+  - structure: kv-9810
+    occurrence: kvg:09810-g6
+    labelClaim: visual-u8c9d-shell
+    authoredForm: 貝
+    crosswalk: null
+  fiction: true
+  textRevision: 24a024cbdaf4210a6d487e0ae226e6b0306f06c0ea31c449e3a451ede30155be

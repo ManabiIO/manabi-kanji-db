@@ -1,0 +1,48 @@
+---
+id: story-en-u5360
+kind: mnemonic
+subject:
+  type: character
+  literal: 占
+  codepoint: U+5360
+revision: 4680018deecd831dc605fab5b6b84729ed0d408eade83f9fe54fee564b97e311
+localizedRevision: 88ca5aa95db05688655f3890bb5b57e458e106e6e1bf8f506fd1fa1aceaaac78
+status: approved
+claimText: At the fortune-telling booth, the painted mouth of a puppet moves up and down. It tells each customer
+  what the rain will bring.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='占']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5360
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05360-g2; strokes=kvg:05360-s3,kvg:05360-s4,kvg:05360-s5
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 4680018deecd831dc605fab5b6b84729ed0d408eade83f9fe54fee564b97e311
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2537c61bb4bf4fea3ab3c6f3b47dfbfac2b0efc708f6bf416b86c0c3f051c562
+  rationale: The moving puppet mouth delivers a prediction to customers at an identifiable fortune-telling booth.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='占']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5360
+    occurrence: kvg:05360-g2
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 88ca5aa95db05688655f3890bb5b57e458e106e6e1bf8f506fd1fa1aceaaac78

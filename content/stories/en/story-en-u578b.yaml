@@ -1,0 +1,57 @@
+---
+id: story-en-u578b
+kind: mnemonic
+subject:
+  type: character
+  literal: 型
+  codepoint: U+578B
+revision: 3a642440e54fb62919f08a696605d4a865f8ba0b798a2e8e7f1726164b4d5d14
+localizedRevision: 9c8412bdd96ece547b3c8c141eb4bb7f21dde655b6fb36bbda8580498b816f2b
+status: approved
+claimText: The clay mould holds the impression of a cross on a base. Use a knife to trim the clay that squeezes
+  out around the foot.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='型']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-578b
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0578b-g7; strokes=kvg:0578b-s5,kvg:0578b-s6
+- reference: kanjivg-578b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0578b-g8; strokes=kvg:0578b-s7,kvg:0578b-s8,kvg:0578b-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 3a642440e54fb62919f08a696605d4a865f8ba0b798a2e8e7f1726164b4d5d14
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be1a2cfe132f2b1a2448e9af83f5ed72a9b3f5f0f910d0cbfdd7888757476a97|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be1a2cfe132f2b1a2448e9af83f5ed72a9b3f5f0f910d0cbfdd7888757476a97
+  rationale: The base leaves a shaped impression and the knife trims the displaced clay.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='型']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-578b
+    occurrence: kvg:0578b-g7
+    labelClaim: visual-u5202-knife
+    authoredForm: 刂
+    crosswalk: null
+  - structure: kv-578b
+    occurrence: kvg:0578b-g8
+    labelClaim: visual-u571f-stroke-cue
+    authoredForm: 土
+    crosswalk: null
+  fiction: true
+  textRevision: 9c8412bdd96ece547b3c8c141eb4bb7f21dde655b6fb36bbda8580498b816f2b

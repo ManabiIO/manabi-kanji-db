@@ -1,0 +1,57 @@
+---
+id: story-en-u767a
+kind: mnemonic
+subject:
+  type: character
+  literal: 発
+  codepoint: U+767A
+revision: a5ea37d087d0bf336e4c4cd0ade2a01ae09733054fc75d081fd97308102f68ac
+localizedRevision: c905ec0885d8599a20f59ba761d73d7cfe1e80d8019e83a067445aa266e341de
+status: approved
+claimText: Two horizontal lines mark the bus bay. As the bus departs, a runner’s legs cross both lines before she
+  realizes she’s too late.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='発']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-767a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0767a-g5; strokes=kvg:0767a-s6,kvg:0767a-s7
+- reference: kanjivg-767a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0767a-g8; strokes=kvg:0767a-s8,kvg:0767a-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: a5ea37d087d0bf336e4c4cd0ade2a01ae09733054fc75d081fd97308102f68ac
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:941a3681b68349d60ce6caf5190448de343b0e0bf2309b044b8d03d1d0b76064|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:941a3681b68349d60ce6caf5190448de343b0e0bf2309b044b8d03d1d0b76064
+  rationale: Both painted lines mark the bay that the runner crosses too late to catch the departing bus.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='発']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-767a
+    occurrence: kvg:0767a-g5
+    labelClaim: visual-u4e8c-stroke-cue
+    authoredForm: 二
+    crosswalk: null
+  - structure: kv-767a
+    occurrence: kvg:0767a-g8
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
+    crosswalk: null
+  fiction: true
+  textRevision: c905ec0885d8599a20f59ba761d73d7cfe1e80d8019e83a067445aa266e341de

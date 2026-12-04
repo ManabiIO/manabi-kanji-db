@@ -1,0 +1,57 @@
+---
+id: story-en-u5de1
+kind: mnemonic
+subject:
+  type: character
+  literal: 巡
+  codepoint: U+5DE1
+revision: dcde9b03dcd9cdd0e2d1be747d8b1ae24e9d19ad7e2b94e23bcbb3ce918ba56b
+localizedRevision: 40b079b3628e41937ead428a6bfbb7c68c4b8f922b87d3cb351cad12a42780a3
+status: approved
+claimText: The guard walks his nightly patrol along three bent chalk strokes on the paving stones. At every bend
+  he turns to check a different door.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='巡']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5de1
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05de1-g1; strokes=kvg:05de1-s1,kvg:05de1-s2,kvg:05de1-s3
+- reference: kanjivg-5de1
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05de1-g2; strokes=kvg:05de1-s4,kvg:05de1-s5,kvg:05de1-s6
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: dcde9b03dcd9cdd0e2d1be747d8b1ae24e9d19ad7e2b94e23bcbb3ce918ba56b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06650c9b4adf24c7ef86f0a9922b963902dfb9da7f8103870df3e410ec206a73|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06650c9b4adf24c7ef86f0a9922b963902dfb9da7f8103870df3e410ec206a73
+  rationale: The three bends define successive stops for a guard walking a repeated patrol.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='巡']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5de1
+    occurrence: kvg:05de1-g1
+    labelClaim: visual-u5ddb-stroke-cue
+    authoredForm: 巛
+    crosswalk: null
+  - structure: kv-5de1
+    occurrence: kvg:05de1-g2
+    labelClaim: visual-u2ecc-walk
+    authoredForm: ⻌
+    crosswalk: null
+  fiction: true
+  textRevision: 40b079b3628e41937ead428a6bfbb7c68c4b8f922b87d3cb351cad12a42780a3

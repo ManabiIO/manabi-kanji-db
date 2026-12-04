@@ -1,0 +1,48 @@
+---
+id: story-en-u53c9
+kind: mnemonic
+subject:
+  type: character
+  literal: 叉
+  codepoint: U+53C9
+revision: ec7b718a1527542418961e12b89abe696cff3b0f1e8a20ce03175b540c2ca90c
+localizedRevision: 540de688682d26913cc4674ad7078640e86ec1eaa8ee5a65e486f6e2826ab71a
+status: approved
+claimText: The cartographer leaves one dot of red ink where the road forks. Follow either branch back and your finger
+  lands on the same dot.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic author (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='叉']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-53c9
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:053c9-g2; strokes=kvg:053c9-s2
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: ec7b718a1527542418961e12b89abe696cff3b0f1e8a20ce03175b540c2ca90c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a7e7aa2551014cc8088d18d7d9ce5c566d9d7871f75c4a2306daa01edb17845c
+  rationale: Every route returns to the same dot where the roads fork.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='叉']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-53c9
+    occurrence: kvg:053c9-g2
+    labelClaim: visual-u4e36-stroke-cue
+    authoredForm: 丶
+    crosswalk: null
+  fiction: true
+  textRevision: 540de688682d26913cc4674ad7078640e86ec1eaa8ee5a65e486f6e2826ab71a

@@ -1,0 +1,48 @@
+---
+id: story-en-u6765
+kind: mnemonic
+subject:
+  type: character
+  literal: 来
+  codepoint: U+6765
+revision: c075999d3e3ce0ed214cd67ef0d1f890d7c3a86f6fcb6ef078cfaa3cc4c70965
+localizedRevision: 49531b4257de9e3e43e1ff492e00773797f5c310f2690533f5d9733166aaea91
+status: approved
+claimText: A cook scatters rice outside and calls the birds to come. The first sparrow follows the grains all the
+  way to the door.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='来']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6765
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06765-g1; strokes=kvg:06765-s2,kvg:06765-s3,kvg:06765-s4,kvg:06765-s5,kvg:06765-s6,kvg:06765-s7
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: c075999d3e3ce0ed214cd67ef0d1f890d7c3a86f6fcb6ef078cfaa3cc4c70965
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f08da7f5b75d490dd33a0970563cfe9028e467f7335e773ea826762a9822e702
+  rationale: The rice guides the sparrow toward the person calling it to come.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='来']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6765
+    occurrence: kvg:06765-g1
+    labelClaim: visual-u7c73-radical-cue
+    authoredForm: 米
+    crosswalk: null
+  fiction: true
+  textRevision: 49531b4257de9e3e43e1ff492e00773797f5c310f2690533f5d9733166aaea91

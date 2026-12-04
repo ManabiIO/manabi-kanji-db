@@ -1,0 +1,57 @@
+---
+id: story-en-u6216
+kind: mnemonic
+subject:
+  type: character
+  literal: 或
+  codepoint: U+6216
+revision: 57dddbf2c9d1184e546ab5e405f6f5e6ae9c7283c51701b9b0ea524e9796b61f
+localizedRevision: 4f28d4ef8ba8bddcb4770579036c797ab3571eeeaad58f6e8838dd1ec3647664
+status: approved
+claimText: He draws one horizontal line across the map. Then he opens his mouth and offers the bridge or the ferry
+  as two ways to cross it.
+targetLanguage: ja
+locale: en
+author:
+  name: Codex mnemonic draft author L2
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='或']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-6216
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06216-g3; strokes=kvg:06216-s2,kvg:06216-s3,kvg:06216-s4
+- reference: kanjivg-6216
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06216-g4; strokes=kvg:06216-s5
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 57dddbf2c9d1184e546ab5e405f6f5e6ae9c7283c51701b9b0ea524e9796b61f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eeb028faac350b0904662f66788ecd9094a18b48b410f7c004693c996ce7d377|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eeb028faac350b0904662f66788ecd9094a18b48b410f7c004693c996ce7d377
+  rationale: The speaker uses two different ways to cross the one line on the map.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='或']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-6216
+    occurrence: kvg:06216-g3
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-6216
+    occurrence: kvg:06216-g4
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  fiction: true
+  textRevision: 4f28d4ef8ba8bddcb4770579036c797ab3571eeeaad58f6e8838dd1ec3647664

@@ -1,0 +1,57 @@
+---
+id: story-en-u4eca
+kind: mnemonic
+subject:
+  type: character
+  literal: 今
+  codepoint: U+4ECA
+revision: 0b31f3954688ef9873be841fffcc5aa3e83043750573ecf8a28729a6b5cd83dc
+localizedRevision: 183f477bb07022a905f353f57d6cd0ab4f96c13db694103f446c24d52da93357
+status: approved
+claimText: A person draws one horizontal stroke under the present time. When the clock moves again, she points to
+  the line and says, “Now.”
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='今']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-4eca
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:04eca-g1; strokes=kvg:04eca-s1,kvg:04eca-s2
+- reference: kanjivg-4eca
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04eca-g3; strokes=kvg:04eca-s3
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 0b31f3954688ef9873be841fffcc5aa3e83043750573ecf8a28729a6b5cd83dc
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c2fbf55f7fe19213cc77b37ef74eef697871286851b155e9e0df5fac0d06aa1f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c2fbf55f7fe19213cc77b37ef74eef697871286851b155e9e0df5fac0d06aa1f
+  rationale: One person points to a horizontal line at the present time as the clock moves away from it.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='今']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-4eca
+    occurrence: kvg:04eca-g1
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  - structure: kv-4eca
+    occurrence: kvg:04eca-g3
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  fiction: true
+  textRevision: 183f477bb07022a905f353f57d6cd0ab4f96c13db694103f446c24d52da93357

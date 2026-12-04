@@ -1,0 +1,58 @@
+---
+id: story-en-u62dd
+kind: mnemonic
+subject:
+  type: character
+  literal: 拝
+  codepoint: U+62DD
+revision: 92ff70120e29025ea0f7933e2ef9b92951cc81ace49efea747f69eb28238e0d6
+localizedRevision: cc2b36b426b18eb3be135ac66135aa3478f41c7781307def0c04de5709ee223a
+status: approved
+claimText: Divide the prayer card with three horizontal bars. At the third bar, lay your hand flat and pray to the
+  shrine's guardian.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='拝']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-62dd
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:062dd-g1; strokes=kvg:062dd-s1,kvg:062dd-s2,kvg:062dd-s3
+- reference: kanjivg-62dd
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:062dd-g5; strokes=kvg:062dd-s5,kvg:062dd-s6,kvg:062dd-s7
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 92ff70120e29025ea0f7933e2ef9b92951cc81ace49efea747f69eb28238e0d6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a6d3010eec8e41b4fcd2becfa0fc6b6ae99592edd5351151892d67af358a8295|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a6d3010eec8e41b4fcd2becfa0fc6b6ae99592edd5351151892d67af358a8295
+  rationale: The prayer card and the placement of the hand set out an intentional act of praying to an identified
+    guardian.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='拝']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-62dd
+    occurrence: kvg:062dd-g1
+    labelClaim: visual-u624c-hand
+    authoredForm: 扌
+    crosswalk: null
+  - structure: kv-62dd
+    occurrence: kvg:062dd-g5
+    labelClaim: visual-u4e09-stroke-cue
+    authoredForm: 三
+    crosswalk: null
+  fiction: true
+  textRevision: cc2b36b426b18eb3be135ac66135aa3478f41c7781307def0c04de5709ee223a

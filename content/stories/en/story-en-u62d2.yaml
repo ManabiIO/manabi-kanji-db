@@ -1,0 +1,48 @@
+---
+id: story-en-u62d2
+kind: mnemonic
+subject:
+  type: character
+  literal: 拒
+  codepoint: U+62D2
+revision: 5fd7e5a17a83bb23f534cce66f202e84a9ec5966947d30b0089b088c20825139
+localizedRevision: f51941ce4e4d38f654a1ea327463a38cd19f38f0b63b6612e08a45dd34da968c
+status: approved
+claimText: A hand slides a cup of coffee away untouched. Before the host can offer another, the guest refuses with
+  a little shake of the head.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='拒']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-62d2
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:062d2-g1; strokes=kvg:062d2-s1,kvg:062d2-s2,kvg:062d2-s3
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 5fd7e5a17a83bb23f534cce66f202e84a9ec5966947d30b0089b088c20825139
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4d54cac5532ba59570564ad05987cafa7e08ce5a5b96c401faab8285ef0c016f
+  rationale: The hand's immediate gesture and the later shake of the head communicate the same refusal.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='拒']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-62d2
+    occurrence: kvg:062d2-g1
+    labelClaim: visual-u624c-hand
+    authoredForm: 扌
+    crosswalk: null
+  fiction: true
+  textRevision: f51941ce4e4d38f654a1ea327463a38cd19f38f0b63b6612e08a45dd34da968c

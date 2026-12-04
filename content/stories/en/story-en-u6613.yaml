@@ -1,0 +1,57 @@
+---
+id: story-en-u6613
+kind: mnemonic
+subject:
+  type: character
+  literal: 易
+  codepoint: U+6613
+revision: be9d69ce32287628a37150f2d555b8fda3522cfd3445dd9912e604ea6057545d
+localizedRevision: 0987c260a9aa14898bcf72c75c849594d0126bc1cbba514292ee9346d8f35d06
+status: approved
+claimText: In the sun, the wrapping hook over the door casts a clear shadow. After dark you know the exact spot
+  to reach, so hanging the sign is still easy.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='易']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6613
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06613-g1; strokes=kvg:06613-s1,kvg:06613-s2,kvg:06613-s3,kvg:06613-s4
+- reference: kanjivg-6613
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06613-g3; strokes=kvg:06613-s5,kvg:06613-s6
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: be9d69ce32287628a37150f2d555b8fda3522cfd3445dd9912e604ea6057545d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5caab62718b9fed2e7ee96fa7c8b8f54e652128ac73e62316f90f386f69fd487|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5caab62718b9fed2e7ee96fa7c8b8f54e652128ac73e62316f90f386f69fd487
+  rationale: The prior sunlight locates the hook so the hanging remains easy when it can no longer be seen clearly.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='易']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6613
+    occurrence: kvg:06613-g1
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-6613
+    occurrence: kvg:06613-g3
+    labelClaim: visual-u52f9-stroke-cue
+    authoredForm: 勹
+    crosswalk: null
+  fiction: true
+  textRevision: 0987c260a9aa14898bcf72c75c849594d0126bc1cbba514292ee9346d8f35d06

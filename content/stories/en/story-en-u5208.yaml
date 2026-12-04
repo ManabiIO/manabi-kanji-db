@@ -1,0 +1,57 @@
+---
+id: story-en-u5208
+kind: mnemonic
+subject:
+  type: character
+  literal: 刈
+  codepoint: U+5208
+revision: 7a3cec4a40abf1f302aa68b206f21ff866cb228a768f26c14dfcd941eaf57f5e
+localizedRevision: 8d8f959bfd5345b221be9636c9b38f2f4d69c7d5839ceed848605d5367918ea7
+status: approved
+claimText: The gardener lays two crossed stems across his palm. One stroke of his pruning knife trims the longer
+  stem level with the other.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='刈']/reading_meaning/rmgroup[1]/meaning[4]
+- reference: kanjivg-5208
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05208-g1; strokes=kvg:05208-s1,kvg:05208-s2
+- reference: kanjivg-5208
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05208-g3; strokes=kvg:05208-s3,kvg:05208-s4
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: 7a3cec4a40abf1f302aa68b206f21ff866cb228a768f26c14dfcd941eaf57f5e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8f2ebb72f72e4001b76877a912ce88c1a53ddadbf6d6474a27dac785392d1ca4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8f2ebb72f72e4001b76877a912ce88c1a53ddadbf6d6474a27dac785392d1ca4
+  rationale: The pruning knife trims one of the crossed stems level with the other.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='刈']/reading_meaning/rmgroup[1]/meaning[4]
+  occurrences:
+  - structure: kv-5208
+    occurrence: kvg:05208-g1
+    labelClaim: visual-u4e42-stroke-cue
+    authoredForm: 乂
+    crosswalk: null
+  - structure: kv-5208
+    occurrence: kvg:05208-g3
+    labelClaim: visual-u5202-knife
+    authoredForm: 刂
+    crosswalk: null
+  fiction: true
+  textRevision: 8d8f959bfd5345b221be9636c9b38f2f4d69c7d5839ceed848605d5367918ea7

@@ -1,0 +1,57 @@
+---
+id: story-en-u6551
+kind: mnemonic
+subject:
+  type: character
+  literal: 救
+  codepoint: U+6551
+revision: 398e306c0f8021ce3ea0d63c0648c6ac342b431e5d54725456fc00e9c7746802
+localizedRevision: b09e226ec5e9ae541ca5d780316e97b46ce68a5b9693223f5159dc42792a6f0d
+status: approved
+claimText: Mark the break in the ice with crossed strokes. That is where the rescue team pulls the child out of
+  the water.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='救']/reading_meaning/rmgroup[1]/meaning[4]
+- reference: kanjivg-6551
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06551-g2; strokes=kvg:06551-s2,kvg:06551-s3,kvg:06551-s4,kvg:06551-s5,kvg:06551-s6
+- reference: kanjivg-6551
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06551-g6; strokes=kvg:06551-s10,kvg:06551-s11
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 398e306c0f8021ce3ea0d63c0648c6ac342b431e5d54725456fc00e9c7746802
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f8cb6ccb1e81aa8019d5d4cd57a2956d1b080d561a75d14558a87234a9c56a39|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f8cb6ccb1e81aa8019d5d4cd57a2956d1b080d561a75d14558a87234a9c56a39
+  rationale: The crossed strokes indicate the exact opening where the rescue crew retrieves the child.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='救']/reading_meaning/rmgroup[1]/meaning[4]
+  occurrences:
+  - structure: kv-6551
+    occurrence: kvg:06551-g2
+    labelClaim: visual-u6c3a-ka-radical
+    authoredForm: 氺
+    crosswalk: null
+  - structure: kv-6551
+    occurrence: kvg:06551-g6
+    labelClaim: visual-u4e42-stroke-cue
+    authoredForm: 乂
+    crosswalk: null
+  fiction: true
+  textRevision: b09e226ec5e9ae541ca5d780316e97b46ce68a5b9693223f5159dc42792a6f0d

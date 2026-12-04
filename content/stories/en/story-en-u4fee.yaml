@@ -1,0 +1,48 @@
+---
+id: story-en-u4fee
+kind: mnemonic
+subject:
+  type: character
+  literal: 修
+  codepoint: U+4FEE
+revision: ec5b36fd62ab598befbc2b4c6bfba204ead130ddd4d0919e4d337a88f95be88c
+localizedRevision: a4f7fb9b88b45712f46326e66161889276729d7cdf92263431fa8a59ff99d9c6
+status: approved
+claimText: An apprentice paints three slanting strokes on a practice tile. When she masters the brush, all three
+  end in the same sharp point.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='修']/reading_meaning/rmgroup[1]/meaning[4]
+- reference: kanjivg-4fee
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:04fee-g10; strokes=kvg:04fee-s10,kvg:04fee-s8,kvg:04fee-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: ec5b36fd62ab598befbc2b4c6bfba204ead130ddd4d0919e4d337a88f95be88c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:11bd80b645304c6fe7b77c3bd16fa696eb6e8b64e1a506d69be40b7502aba5e4
+  rationale: Matching the finish of all three strokes gives mastery a repeatable benchmark.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='修']/reading_meaning/rmgroup[1]/meaning[4]
+  occurrences:
+  - structure: kv-4fee
+    occurrence: kvg:04fee-g10
+    labelClaim: visual-u5f61-stroke-cue
+    authoredForm: 彡
+    crosswalk: null
+  fiction: true
+  textRevision: a4f7fb9b88b45712f46326e66161889276729d7cdf92263431fa8a59ff99d9c6

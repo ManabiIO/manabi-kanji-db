@@ -1,0 +1,52 @@
+---
+id: story-en-u6deb
+kind: mnemonic
+subject:
+  type: character
+  literal: 淫
+  codepoint: U+6DEB
+revision: 8b64c412d7060dae2bb598f37c8ec7f9c6873a1378e96182f59a9bf3eac2ad89
+localizedRevision: 7c07b3ad932133cebabe0cf0d7fc3bf8ce8e0af895945ae754fbcf2555519a39
+status: approved
+claimText: At the comedy rehearsal, the actor starts telling a lewd joke about a honeymoon. His partner cuts him
+  off by tipping a glass of water into his lap before he reaches the punch line.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='淫']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjipedia-priority-0000290000
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: 淫辞, first sense
+- reference: kanjivg-6deb
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06deb-g1; strokes=kvg:06deb-s1,kvg:06deb-s2,kvg:06deb-s3
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: 8b64c412d7060dae2bb598f37c8ec7f9c6873a1378e96182f59a9bf3eac2ad89
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:939e3ef7a37179a1c1eb43fef4e784e8a3187a241a0299c6b5939cc41e07001c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3608c7fb7c9494b83d112fea91207f4b331301faaaf952d2a11a1da6f1ac14f1
+  rationale: Water interrupts the fictional joke at rehearsal, and the target describes the joke.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='淫']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6deb
+    occurrence: kvg:06deb-g1
+    labelClaim: visual-u6c35-water
+    authoredForm: 氵
+    crosswalk: null
+  fiction: true
+  textRevision: 7c07b3ad932133cebabe0cf0d7fc3bf8ce8e0af895945ae754fbcf2555519a39

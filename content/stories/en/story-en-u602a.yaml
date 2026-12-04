@@ -1,0 +1,57 @@
+---
+id: story-en-u602a
+kind: mnemonic
+subject:
+  type: character
+  literal: 怪
+  codepoint: U+602A
+revision: f811837027646522c7c4c716a1dca6ca2ff355245193d6b66f16e49cf168109c
+localizedRevision: c8d6eebb17854d5376b8c1ee69ea856dcd3e4b911322c925d33a9dc79592f2ab
+status: approved
+claimText: Someone has moved the cross on a base so it faces away from the gate. You find that suspicious, and your
+  heart speeds up when the latch clicks.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='怪']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-602a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0602a-g1; strokes=kvg:0602a-s1,kvg:0602a-s2,kvg:0602a-s3
+- reference: kanjivg-602a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0602a-g4; strokes=kvg:0602a-s6,kvg:0602a-s7,kvg:0602a-s8
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: f811837027646522c7c4c716a1dca6ca2ff355245193d6b66f16e49cf168109c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:034e8f06d72f7110652560579f4ea7232d48d076471288bded58066ace2c6cbd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:034e8f06d72f7110652560579f4ea7232d48d076471288bded58066ace2c6cbd
+  rationale: The altered marker and the latch click supply a reason for both suspicion and the racing heart.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='怪']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-602a
+    occurrence: kvg:0602a-g1
+    labelClaim: visual-u5fc3-heart
+    authoredForm: 忄
+    crosswalk: null
+  - structure: kv-602a
+    occurrence: kvg:0602a-g4
+    labelClaim: visual-u571f-stroke-cue
+    authoredForm: 土
+    crosswalk: null
+  fiction: true
+  textRevision: c8d6eebb17854d5376b8c1ee69ea856dcd3e4b911322c925d33a9dc79592f2ab

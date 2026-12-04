@@ -1,0 +1,57 @@
+---
+id: story-en-u639b
+kind: mnemonic
+subject:
+  type: character
+  literal: 掛
+  codepoint: U+639B
+revision: f99361959e13cbe6351313bfbc63f859db996af6ffc5fc71990ffdd1b8632bcf
+localizedRevision: 2a616d888b4915854d8e641dae94456a94359704e6dbd65a71ab23748cc84552
+status: approved
+claimText: Two 土 shapes are stacked to make a wooden stand. One hand hangs the wet gloves over the upper crossbar
+  and a towel over the lower, leaving both bases visible.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='掛']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-639b
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0639b-g1; strokes=kvg:0639b-s1,kvg:0639b-s2,kvg:0639b-s3
+- reference: kanjivg-639b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0639b-g3; strokes=kvg:0639b-s4,kvg:0639b-s5,kvg:0639b-s6,kvg:0639b-s7,kvg:0639b-s8,kvg:0639b-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: f99361959e13cbe6351313bfbc63f859db996af6ffc5fc71990ffdd1b8632bcf
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:11d18b20ca6bbfe58471820ec2b1b4eff66a49e61ccf17175a487abbc32c3aa7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:11d18b20ca6bbfe58471820ec2b1b4eff66a49e61ccf17175a487abbc32c3aa7
+  rationale: The hand hangs different items on the exposed bars of both stacked forms without inventing hooks.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='掛']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-639b
+    occurrence: kvg:0639b-g1
+    labelClaim: visual-u624c-hand
+    authoredForm: 扌
+    crosswalk: null
+  - structure: kv-639b
+    occurrence: kvg:0639b-g3
+    labelClaim: visual-u572d-stroke-cue
+    authoredForm: 圭
+    crosswalk: null
+  fiction: true
+  textRevision: 2a616d888b4915854d8e641dae94456a94359704e6dbd65a71ab23748cc84552

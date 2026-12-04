@@ -1,0 +1,57 @@
+---
+id: story-en-u5897
+kind: mnemonic
+subject:
+  type: character
+  literal: 増
+  codepoint: U+5897
+revision: 919f15a6f7edace8af32a9ddd521706c1b3cd1f9fc999d8dbacbed1af4cfdd73
+localizedRevision: 6138d90adfa7ea1f919030cd0a528e05494df524a8b71a52591e9133e6955229
+status: approved
+claimText: Place a cross on a base beside the rice field to mark the first row. As you add seedlings, the planted
+  rows increase beyond the marker.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='増']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5897
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05897-g1; strokes=kvg:05897-s1,kvg:05897-s2,kvg:05897-s3
+- reference: kanjivg-5897
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05897-g4; strokes=kvg:05897-s10,kvg:05897-s6,kvg:05897-s7,kvg:05897-s8,kvg:05897-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 919f15a6f7edace8af32a9ddd521706c1b3cd1f9fc999d8dbacbed1af4cfdd73
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e9deaa42d6b29e5d2d9b23030140697211655a02e59919c76a12577aeb5d7690|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e9deaa42d6b29e5d2d9b23030140697211655a02e59919c76a12577aeb5d7690
+  rationale: The cross fixes a starting point from which the growing number of planted rows can be counted.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='増']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5897
+    occurrence: kvg:05897-g1
+    labelClaim: visual-u571f-stroke-cue
+    authoredForm: 土
+    crosswalk: null
+  - structure: kv-5897
+    occurrence: kvg:05897-g4
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  fiction: true
+  textRevision: 6138d90adfa7ea1f919030cd0a528e05494df524a8b71a52591e9133e6955229

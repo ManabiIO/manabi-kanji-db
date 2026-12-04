@@ -1,0 +1,56 @@
+---
+id: story-en-u5410
+kind: mnemonic
+subject:
+  type: character
+  literal: 吐
+  codepoint: U+5410
+revision: 650082e475f6ebfebb90a638d797a89adb070ca521e92f684f56d8ebf0b3b4aa
+localizedRevision: d51e232e5c241c0faa477371d5cec443a122b450a8075fecfbceab832a38f8d7
+status: approved
+claimText: The runner takes a sip and spits a mouthful of water beside the cross on a base that marks the finish.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='吐']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5410
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05410-g1; strokes=kvg:05410-s1,kvg:05410-s2,kvg:05410-s3
+- reference: kanjivg-5410
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05410-g2; strokes=kvg:05410-s4,kvg:05410-s5,kvg:05410-s6
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 650082e475f6ebfebb90a638d797a89adb070ca521e92f684f56d8ebf0b3b4aa
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:96b82602228c93c9c5ce2b41bc52015f5842f65cbd6d767cd75f6eaa11f30689|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:96b82602228c93c9c5ce2b41bc52015f5842f65cbd6d767cd75f6eaa11f30689
+  rationale: A mouthful of water is deliberately expelled beside the runner's finish marker.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='吐']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5410
+    occurrence: kvg:05410-g1
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-5410
+    occurrence: kvg:05410-g2
+    labelClaim: visual-u571f-stroke-cue
+    authoredForm: 土
+    crosswalk: null
+  fiction: true
+  textRevision: d51e232e5c241c0faa477371d5cec443a122b450a8075fecfbceab832a38f8d7

@@ -1,0 +1,62 @@
+---
+id: story-en-u675e
+kind: mnemonic
+subject:
+  type: character
+  literal: 杞
+  codepoint: U+675E
+revision: 4ecf5ddc4e46a1520d387a90bacac0e822d9ed15eb1f74ca842b2ac1381d7840
+localizedRevision: debc669f1f9367b970503b46d55de9a31863b73ddcaf2a9e4ba3ccb21ec4858b
+status: approved
+claimText: I kneel by the river to see my reflection, but the narrow leaves of a low tree fringe my face in the
+  water. In the old tree guide, that river willow is called kawayanagi.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='杞']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjipedia-priority-0001198800
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: 杞, character sense 3 and reading
+- reference: kanjivg-675e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0675e-g1; strokes=kvg:0675e-s1,kvg:0675e-s2,kvg:0675e-s3,kvg:0675e-s4
+- reference: kanjivg-675e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0675e-g2; strokes=kvg:0675e-s5,kvg:0675e-s6,kvg:0675e-s7
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: 4ecf5ddc4e46a1520d387a90bacac0e822d9ed15eb1f74ca842b2ac1381d7840
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:dca5c536cd9c91bdd270bbbcb5f8dc7d5d1bc78faa2f340e2438df93d9af2415|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ffc5e6b3cfa6681549f5550492b19cd2d4922fa94b9cc9bc4a849ea744b4911e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ffc5e6b3cfa6681549f5550492b19cd2d4922fa94b9cc9bc4a849ea744b4911e
+  rationale: The tree over the narrator's reflection cues the historical river-willow sense identified by the Japanese
+    entry.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='杞']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-675e
+    occurrence: kvg:0675e-g1
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  - structure: kv-675e
+    occurrence: kvg:0675e-g2
+    labelClaim: visual-u5df1-self
+    authoredForm: 己
+    crosswalk: null
+  fiction: true
+  textRevision: debc669f1f9367b970503b46d55de9a31863b73ddcaf2a9e4ba3ccb21ec4858b

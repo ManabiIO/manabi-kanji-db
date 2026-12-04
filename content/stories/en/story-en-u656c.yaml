@@ -1,0 +1,57 @@
+---
+id: story-en-u656c
+kind: mnemonic
+subject:
+  type: character
+  literal: 敬
+  codepoint: U+656C
+revision: 2e7d0b227dc185ddf4ba963b70663ffa0afd0edf838f12729e212cc4e11fce2f
+localizedRevision: a4a8844c8a480e47ec85165e865e943bd3f47f3ef7db0337222b28e964b81ca2
+status: approved
+claimText: On the practice sheet, two crossed strokes mark the phrase you use to show respect. Repeat it before
+  you step onto the mat to greet your teacher.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='敬']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-656c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0656c-g3; strokes=kvg:0656c-s4,kvg:0656c-s5,kvg:0656c-s6,kvg:0656c-s7,kvg:0656c-s8
+- reference: kanjivg-656c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0656c-g9; strokes=kvg:0656c-s11,kvg:0656c-s12
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 2e7d0b227dc185ddf4ba963b70663ffa0afd0edf838f12729e212cc4e11fce2f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e13538a92d5a5183cf2cd1acac509324c0b953f97f500cba5e2c905eb90e4d7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e13538a92d5a5183cf2cd1acac509324c0b953f97f500cba5e2c905eb90e4d7
+  rationale: The marked phrase has a defined use in a respectful greeting to the teacher.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='敬']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-656c
+    occurrence: kvg:0656c-g3
+    labelClaim: visual-u53e5-phrase
+    authoredForm: 句
+    crosswalk: null
+  - structure: kv-656c
+    occurrence: kvg:0656c-g9
+    labelClaim: visual-u4e42-stroke-cue
+    authoredForm: 乂
+    crosswalk: null
+  fiction: true
+  textRevision: a4a8844c8a480e47ec85165e865e943bd3f47f3ef7db0337222b28e964b81ca2

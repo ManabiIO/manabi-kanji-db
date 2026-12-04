@@ -1,0 +1,48 @@
+---
+id: story-en-u6708
+kind: mnemonic
+subject:
+  type: character
+  literal: 月
+  codepoint: U+6708
+revision: e3a231e6a85279cc19930d1926f2d21c515e3fd63059e50f28695ed1359ca23f
+localizedRevision: 1e368280db5034ee3f8580a28c13546813142b500a186e6e473443506d58f11a
+status: approved
+claimText: We watch the moon fill, fade, and fill again. I cross out one month on the calendar when it returns to
+  the same shape.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='月']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6708
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06708; strokes=kvg:06708-s1,kvg:06708-s2,kvg:06708-s3,kvg:06708-s4
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: e3a231e6a85279cc19930d1926f2d21c515e3fd63059e50f28695ed1359ca23f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c577d9e0fb74f01e63ebfa111c1f29834808d375391e32c2a7e0ee8592ae5524
+  rationale: Returning to the same lunar phase supplies one complete calendar interval.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='月']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6708
+    occurrence: kvg:06708
+    labelClaim: visual-u6708-moon
+    authoredForm: 月
+    crosswalk: null
+  fiction: true
+  textRevision: 1e368280db5034ee3f8580a28c13546813142b500a186e6e473443506d58f11a

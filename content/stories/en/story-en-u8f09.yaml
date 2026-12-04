@@ -1,0 +1,48 @@
+---
+id: story-en-u8f09
+kind: mnemonic
+subject:
+  type: character
+  literal: 載
+  codepoint: U+8F09
+revision: 566243c4e824646956408610f38fd8f4e70c780546f7da534e1fd57fe3e359d8
+localizedRevision: ac78c3fb9cc5526efe2be1ed8272de2d25ae584bf98b66c1bc290888e929998b
+status: approved
+claimText: The newspaper waits to publish the story until its photographer returns with a picture of the first car
+  across the reopened bridge.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='載']/reading_meaning/rmgroup[1]/meaning[8]
+- reference: kanjivg-8f09
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08f09-g6; strokes=kvg:08f09-s10,kvg:08f09-s4,kvg:08f09-s5,kvg:08f09-s6,kvg:08f09-s7,kvg:08f09-s8,kvg:08f09-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 566243c4e824646956408610f38fd8f4e70c780546f7da534e1fd57fe3e359d8
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:27fd98f2f5f67c37cd1036e15b0ed24b4fd0501305c1d213a9cd1fcfdc42d5a2
+  rationale: The first crossing supplies the photo the newspaper needs before it can publish the story.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='載']/reading_meaning/rmgroup[1]/meaning[8]
+  occurrences:
+  - structure: kv-8f09
+    occurrence: kvg:08f09-g6
+    labelClaim: visual-u8eca-car
+    authoredForm: 車
+    crosswalk: null
+  fiction: true
+  textRevision: ac78c3fb9cc5526efe2be1ed8272de2d25ae584bf98b66c1bc290888e929998b

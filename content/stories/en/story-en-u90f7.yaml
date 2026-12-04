@@ -1,0 +1,57 @@
+---
+id: story-en-u90f7
+kind: mnemonic
+subject:
+  type: character
+  literal: 郷
+  codepoint: U+90F7
+revision: 1375d86b40978d5050784a99fa0dbb6615125e95868c6e3a5352e8f3f448714b
+localizedRevision: b6fa51edb158058a693b596668a569dba9ae7119171ce4106f48edbc5d7a315e
+status: approved
+claimText: The final zigzag in the lane is marked by a slash on the old walking map. Beyond it lies the village
+  where you grew up, your home town.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='郷']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-90f7
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:090f7-g2; strokes=kvg:090f7-s1,kvg:090f7-s2,kvg:090f7-s3
+- reference: kanjivg-90f7
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:090f7-g4; strokes=kvg:090f7-s10,kvg:090f7-s11,kvg:090f7-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 1375d86b40978d5050784a99fa0dbb6615125e95868c6e3a5352e8f3f448714b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0db5bb1bc1aa7d279a5e3df543d5cbe9273691cf613d90b186e7f8dbde7e2fbc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0db5bb1bc1aa7d279a5e3df543d5cbe9273691cf613d90b186e7f8dbde7e2fbc
+  rationale: The slash and zigzag on the map locate the last turn before the village the narrator grew up in.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='郷']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-90f7
+    occurrence: kvg:090f7-g2
+    labelClaim: visual-u4e61-zigzag-with-slash
+    authoredForm: 乡
+    crosswalk: null
+  - structure: kv-90f7
+    occurrence: kvg:090f7-g4
+    labelClaim: visual-u2ecf-ka-radical
+    authoredForm: ⻏
+    crosswalk: null
+  fiction: true
+  textRevision: b6fa51edb158058a693b596668a569dba9ae7119171ce4106f48edbc5d7a315e

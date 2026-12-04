@@ -1,0 +1,48 @@
+---
+id: story-en-u8eaf
+kind: mnemonic
+subject:
+  type: character
+  literal: 躯
+  codepoint: U+8EAF
+revision: ddefc83ef88cdc4d3789545b7e95e67f02771323703bfd8bbb6b39593011cc1f
+localizedRevision: 9257e3d01c7741c86f0f7df8aae55364a6140f0268004d73d941b5ba2af1aefe
+status: approved
+claimText: The tailor lays two tapes across the mannequin's body, one from each shoulder to the opposite hip. The
+  crossed tapes stay in place when he takes the jacket off.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic author (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='躯']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8eaf
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08eaf-g4; strokes=kvg:08eaf-s10,kvg:08eaf-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-03'
+  claimRevision: ddefc83ef88cdc4d3789545b7e95e67f02771323703bfd8bbb6b39593011cc1f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:637f3ceaa0efc04a82e07f45607409b13a3c80d8980de9c2e8c7c6f22a6b428f
+  rationale: The crossed tapes map diagonals across the mannequin’s whole body.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='躯']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8eaf
+    occurrence: kvg:08eaf-g4
+    labelClaim: visual-u4e42-stroke-cue
+    authoredForm: 乂
+    crosswalk: null
+  fiction: true
+  textRevision: 9257e3d01c7741c86f0f7df8aae55364a6140f0268004d73d941b5ba2af1aefe

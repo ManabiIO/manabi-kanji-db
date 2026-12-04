@@ -1,0 +1,48 @@
+---
+id: story-en-u58eb
+kind: mnemonic
+subject:
+  type: character
+  literal: 士
+  codepoint: U+58EB
+revision: 5bfa0824bf43ffc2d10a27b66e27160130f94f742bfb261a017ee25ae638c73a
+localizedRevision: 0341055bb63cccd1bd5703ac76aaceb4189b3251d20f8617253e25df4557f847
+status: approved
+claimText: The samurai carries a damaged map to the scholar the villagers call 博士. She fits the scraps together
+  along the river and shows him where the old road crossed it.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='士']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-58eb
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:058eb; strokes=kvg:058eb-s1,kvg:058eb-s2,kvg:058eb-s3
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 5bfa0824bf43ffc2d10a27b66e27160130f94f742bfb261a017ee25ae638c73a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cff000da2534f4fd4df6cacdd692612c7bacf9d4737c713d8250542c9986384a
+  rationale: The samurai seeks out an identified 博士 whose successful repair of the map demonstrates scholarly expertise.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='士']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-58eb
+    occurrence: kvg:058eb
+    labelClaim: visual-u58eb-samurai
+    authoredForm: 士
+    crosswalk: null
+  fiction: true
+  textRevision: 0341055bb63cccd1bd5703ac76aaceb4189b3251d20f8617253e25df4557f847

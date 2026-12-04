@@ -1,0 +1,61 @@
+---
+id: story-en-u788c
+kind: mnemonic
+subject:
+  type: character
+  literal: 碌
+  codepoint: U+788C
+revision: 0255aa753ca76d944ee4936781c2eaf446bbd9dbd208a98df1e3b0ac3d1b83c1
+localizedRevision: 9c9358df00d37ce4391ce40fe5db6ff3678ad606d04a734d37b13f5206e2d1e6
+status: approved
+claimText: A stone blocks the washhouse pipe. When I turn the tap, a trickle of water barely wets the cloth. There
+  isn't enough for a satisfactory wash.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='碌']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjipedia-priority-0007389500
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: 碌に, definition and usage note
+- reference: kanjivg-788c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0788c-g1; strokes=kvg:0788c-s1,kvg:0788c-s2,kvg:0788c-s3,kvg:0788c-s4,kvg:0788c-s5
+- reference: kanjivg-788c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0788c-g5; strokes=kvg:0788c-s10,kvg:0788c-s11,kvg:0788c-s12,kvg:0788c-s13,kvg:0788c-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: 0255aa753ca76d944ee4936781c2eaf446bbd9dbd208a98df1e3b0ac3d1b83c1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:acd0e0a1c859e6f0c1db153de2646ef6f09040a30f8d34184c8e2e2fc854b88a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2a3f4f5810ef12db1d378ceb6b74dda5b59295fcdf08b2e68c06d07af805fb11|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2a3f4f5810ef12db1d378ceb6b74dda5b59295fcdf08b2e68c06d07af805fb11
+  rationale: A stone blocks enough water to prevent a satisfactory wash, retaining the negative context.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='碌']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-788c
+    occurrence: kvg:0788c-g1
+    labelClaim: visual-u77f3-radical-cue
+    authoredForm: 石
+    crosswalk: null
+  - structure: kv-788c
+    occurrence: kvg:0788c-g5
+    labelClaim: visual-u6c3a-ka-radical
+    authoredForm: 氺
+    crosswalk: null
+  fiction: true
+  textRevision: 9c9358df00d37ce4391ce40fe5db6ff3678ad606d04a734d37b13f5206e2d1e6

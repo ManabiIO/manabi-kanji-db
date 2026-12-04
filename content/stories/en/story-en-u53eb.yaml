@@ -1,0 +1,57 @@
+---
+id: story-en-u53eb
+kind: mnemonic
+subject:
+  type: character
+  literal: 叫
+  codepoint: U+53EB
+revision: c42c0ad7248331c263a817443906ada6462e202609cb9024f75d39bfe8f7063f
+localizedRevision: 190cccc249274d73022c6783eea9ed1a4c7c41dbaaa82d9faeca36adc2ab3154
+status: approved
+claimText: The actor opens his mouth to shout. On your sound meter, a vertical stroke jumps so high that it disappears
+  off the scale.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='叫']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-53eb
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:053eb-g1; strokes=kvg:053eb-s1,kvg:053eb-s2,kvg:053eb-s3
+- reference: kanjivg-53eb
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:053eb-g3; strokes=kvg:053eb-s6
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: c42c0ad7248331c263a817443906ada6462e202609cb9024f75d39bfe8f7063f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:63cfeefe8fa1fdffa71ae4b4e4f32b1f5b7646947f3bdebbec3a8df3acfce4e1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:63cfeefe8fa1fdffa71ae4b4e4f32b1f5b7646947f3bdebbec3a8df3acfce4e1
+  rationale: The shouting mouth moves a meter line above its normal range, giving the upright stroke a purpose.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='叫']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-53eb
+    occurrence: kvg:053eb-g1
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-53eb
+    occurrence: kvg:053eb-g3
+    labelClaim: visual-u4e28-stroke-cue
+    authoredForm: 丨
+    crosswalk: null
+  fiction: true
+  textRevision: 190cccc249274d73022c6783eea9ed1a4c7c41dbaaa82d9faeca36adc2ab3154

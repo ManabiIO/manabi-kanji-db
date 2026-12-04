@@ -1,0 +1,57 @@
+---
+id: story-en-u8272
+kind: mnemonic
+subject:
+  type: character
+  literal: 色
+  codepoint: U+8272
+revision: 6f4e7e1dd1aef412198e93d5d903668871bc26cb071c98aaaca861b2234a4a5e
+localizedRevision: 819d4e48d97ea9b4ca25667cd192ab748a4d55635f6e0c7952e2a96a2175378e
+status: approved
+claimText: I pull the dye sample toward myself with the wrapping hook. Held against my own sleeve, it turns out
+  to be exactly the right color.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='色']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8272
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08272-g1; strokes=kvg:08272-s1,kvg:08272-s2
+- reference: kanjivg-8272
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08272-g3; strokes=kvg:08272-s3,kvg:08272-s4,kvg:08272-s5,kvg:08272-s6
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 6f4e7e1dd1aef412198e93d5d903668871bc26cb071c98aaaca861b2234a4a5e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ccc1b9aaf45541b65fe016709172b019a35171ccb79b6cff37534487c05688bc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ccc1b9aaf45541b65fe016709172b019a35171ccb79b6cff37534487c05688bc
+  rationale: Comparing the hooked dye sample against one's own clothing gives color a visible purpose.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='色']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8272
+    occurrence: kvg:08272-g1
+    labelClaim: visual-u52f9-stroke-cue
+    authoredForm: 𠂊
+    crosswalk: null
+  - structure: kv-8272
+    occurrence: kvg:08272-g3
+    labelClaim: visual-u5df1-self
+    authoredForm: 己
+    crosswalk: null
+  fiction: true
+  textRevision: 819d4e48d97ea9b4ca25667cd192ab748a4d55635f6e0c7952e2a96a2175378e

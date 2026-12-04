@@ -1,0 +1,48 @@
+---
+id: story-en-u66f0
+kind: mnemonic
+subject:
+  type: character
+  literal: 曰
+  codepoint: U+66F0
+revision: f45c3864fc0006a05ff69ada775a9a7373200d29741a52274435120073086006
+localizedRevision: c64f2d671f92adefb2c641a9996827d5eb274db73d95e055522abf35d0dab456
+status: approved
+claimText: A wide speech box opens in the cartoon. The little bar inside starts out short and grows with every word
+  until the character has said all she came to say.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic author (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='曰']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-66f0
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:066f0; strokes=kvg:066f0-s1,kvg:066f0-s2,kvg:066f0-s3,kvg:066f0-s4
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: f45c3864fc0006a05ff69ada775a9a7373200d29741a52274435120073086006
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:48857e39d1fa8c69f080ae482085da42936c06663ca545f3e03942442d2ba8d5
+  rationale: The wide speech box and inner bar make the length of the character’s spoken turn visible.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='曰']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-66f0
+    occurrence: kvg:066f0
+    labelClaim: visual-u66f0-priority-drawing
+    authoredForm: 曰
+    crosswalk: null
+  fiction: true
+  textRevision: c64f2d671f92adefb2c641a9996827d5eb274db73d95e055522abf35d0dab456

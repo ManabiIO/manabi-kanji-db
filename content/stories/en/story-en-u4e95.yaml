@@ -1,0 +1,48 @@
+---
+id: story-en-u4e95
+kind: mnemonic
+subject:
+  type: character
+  literal: 井
+  codepoint: U+4E95
+revision: d58dcfe67fe1be039aaa3bcf2a1407a1ab711bfcc8b4e1ac202d8f216d4e5e2d
+localizedRevision: 51214f90b516538306a1624e0d54526745a7f96d65ab3fd3007156ccf09555d2
+status: approved
+claimText: Two uprights pierce two horizontal bars across the well’s opening. The child lowers the bucket through
+  the square in the middle and hears it splash far below.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='井']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-4e95
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:04e95; strokes=kvg:04e95-s1,kvg:04e95-s2,kvg:04e95-s3,kvg:04e95-s4
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: d58dcfe67fe1be039aaa3bcf2a1407a1ab711bfcc8b4e1ac202d8f216d4e5e2d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eb9b9598ca59cf738635f04783030f3b20dfcac8f0a133f609e43a910be5f148
+  rationale: The whole-glyph binding now contains both uprights and both crossbars around the bucket opening.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='井']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-4e95
+    occurrence: kvg:04e95
+    labelClaim: visual-u4e95-stroke-cue
+    authoredForm: 井
+    crosswalk: null
+  fiction: true
+  textRevision: 51214f90b516538306a1624e0d54526745a7f96d65ab3fd3007156ccf09555d2

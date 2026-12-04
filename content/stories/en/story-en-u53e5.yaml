@@ -1,0 +1,57 @@
+---
+id: story-en-u53e5
+kind: mnemonic
+subject:
+  type: character
+  literal: 句
+  codepoint: U+53E5
+revision: 53b8562f91714c33227d6f7cf0f3f731a09848efab6006a69ce9e31465d1a8e4
+localizedRevision: 572959c62f7404359cd472ad1db09ebbf93c267c04ef2ce022e303c43f3ad7b1
+status: approved
+claimText: A mouth is painted under a wrapping hook on the gate. The actor hangs a card on the hook with the one
+  phrase he always forgets.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='句']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-53e5
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:053e5-g1; strokes=kvg:053e5-s1,kvg:053e5-s2
+- reference: kanjivg-53e5
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:053e5-g3; strokes=kvg:053e5-s3,kvg:053e5-s4,kvg:053e5-s5
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 53b8562f91714c33227d6f7cf0f3f731a09848efab6006a69ce9e31465d1a8e4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ca7ced7edf427784cc1d2365f6aeefe7a28be81e069f1acfcc91ac8ec42ad669|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ca7ced7edf427784cc1d2365f6aeefe7a28be81e069f1acfcc91ac8ec42ad669
+  rationale: The mouth marks a place associated with speaking, and the hook holds one particular recitable phrase.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='句']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-53e5
+    occurrence: kvg:053e5-g1
+    labelClaim: visual-u52f9-stroke-cue
+    authoredForm: 勹
+    crosswalk: null
+  - structure: kv-53e5
+    occurrence: kvg:053e5-g3
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 572959c62f7404359cd472ad1db09ebbf93c267c04ef2ce022e303c43f3ad7b1

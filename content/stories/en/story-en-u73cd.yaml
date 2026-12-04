@@ -1,0 +1,57 @@
+---
+id: story-en-u73cd
+kind: mnemonic
+subject:
+  type: character
+  literal: 珍
+  codepoint: U+73CD
+revision: 66b75ee2bafa1ae8cb2a0a71a5ac2424d7e736a82524924d5126ba8afef84cca
+localizedRevision: 7f756401620707c6d939a6727e08311c5006cecba13a025007608433a35100fc
+status: approved
+claimText: A person notices three slanting strokes on the back of a stamp. The dealer says that marking makes it
+  one of the rarest in the album.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='珍']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-73cd
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:073cd-g3; strokes=kvg:073cd-s5,kvg:073cd-s6
+- reference: kanjivg-73cd
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:073cd-g4; strokes=kvg:073cd-s7,kvg:073cd-s8,kvg:073cd-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 66b75ee2bafa1ae8cb2a0a71a5ac2424d7e736a82524924d5126ba8afef84cca
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a51d398ba118008615013b3146494246fd95c5991e9bab1f89be404c5a003d13|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a51d398ba118008615013b3146494246fd95c5991e9bab1f89be404c5a003d13
+  rationale: A small identifiable mark makes one stamp stand apart in an album of otherwise ordinary examples.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='珍']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-73cd
+    occurrence: kvg:073cd-g3
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  - structure: kv-73cd
+    occurrence: kvg:073cd-g4
+    labelClaim: visual-u5f61-stroke-cue
+    authoredForm: 彡
+    crosswalk: null
+  fiction: true
+  textRevision: 7f756401620707c6d939a6727e08311c5006cecba13a025007608433a35100fc

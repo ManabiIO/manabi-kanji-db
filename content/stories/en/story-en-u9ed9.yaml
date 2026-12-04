@@ -1,0 +1,48 @@
+---
+id: story-en-u9ed9
+kind: mnemonic
+subject:
+  type: character
+  literal: 黙
+  codepoint: U+9ED9
+revision: 68e05cda64bf71900797cc87fdcecf0a10c4ec34c7df474c14a78ecf9bff39fe
+localizedRevision: a8068a7f817853dfd5f90193f8d53d17bccd5fdd17602f8f30b8a6c8dcdefb77
+status: approved
+claimText: The dog is halfway through a bark when it hears the baby breathing. It becomes silent and lies down beside
+  the crib.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='黙']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-9ed9
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09ed9-g5; strokes=kvg:09ed9-s10,kvg:09ed9-s11,kvg:09ed9-s8,kvg:09ed9-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 68e05cda64bf71900797cc87fdcecf0a10c4ec34c7df474c14a78ecf9bff39fe
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6db0567d6636bd225e317505b1c34b4381aa56abe2e4a86f7eacf8618ef1551f
+  rationale: The dog cuts off a bark and lies still when it hears the baby.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='黙']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-9ed9
+    occurrence: kvg:09ed9-g5
+    labelClaim: visual-u72ac-radical-cue
+    authoredForm: 犬
+    crosswalk: null
+  fiction: true
+  textRevision: a8068a7f817853dfd5f90193f8d53d17bccd5fdd17602f8f30b8a6c8dcdefb77

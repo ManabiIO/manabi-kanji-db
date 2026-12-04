@@ -1,0 +1,57 @@
+---
+id: story-en-u590f
+kind: mnemonic
+subject:
+  type: character
+  literal: 夏
+  codepoint: U+590F
+revision: 0d5a7cefaf3eab5f31d2aae1a8a6a77efbd8dbb49b665726924c38b72c62d896
+localizedRevision: 169b05325e2860b9cedea538dfbd5ead923ad1396102530176d46e3c7c0853d1
+status: approved
+claimText: On the last day of school I put my own towel across the clothesline in one long horizontal stripe. When
+  I pull it down for the first swim of summer, the whole street smells of cut grass.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic author (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='夏']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-590f
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0590f-g2; strokes=kvg:0590f-s1
+- reference: kanjivg-590f
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0590f-g3; strokes=kvg:0590f-s2,kvg:0590f-s3,kvg:0590f-s4,kvg:0590f-s5,kvg:0590f-s6,kvg:0590f-s7
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 0d5a7cefaf3eab5f31d2aae1a8a6a77efbd8dbb49b665726924c38b72c62d896
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:53f07682d2f3f38ce50e29760cbd89d19e5c9d1972e7ffee1b1fda344504372e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:53f07682d2f3f38ce50e29760cbd89d19e5c9d1972e7ffee1b1fda344504372e
+  rationale: The narrator’s own towel makes a horizontal line and then serves at a seasonal first swim.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='夏']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-590f
+    occurrence: kvg:0590f-g2
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-590f
+    occurrence: kvg:0590f-g3
+    labelClaim: visual-u81ea-radical-cue
+    authoredForm: 自
+    crosswalk: null
+  fiction: true
+  textRevision: 169b05325e2860b9cedea538dfbd5ead923ad1396102530176d46e3c7c0853d1

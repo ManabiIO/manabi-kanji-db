@@ -1,0 +1,57 @@
+---
+id: story-en-u5742
+kind: mnemonic
+subject:
+  type: character
+  literal: 坂
+  codepoint: U+5742
+revision: b0362e080699d945be4ee679cb53f4a8d5d7396eb0995e370bc1baa9178ffef0
+localizedRevision: 5acf9362f04af519c6e5507f8b4ee62534aa022a4b46636281ac932f3512449d
+status: approved
+claimText: A cross on a base marks the slope where children reverse their sleds. Point the nose downhill there and
+  the sled pulls itself away.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='坂']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5742
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05742-g1; strokes=kvg:05742-s1,kvg:05742-s2,kvg:05742-s3
+- reference: kanjivg-5742
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05742-g2; strokes=kvg:05742-s4,kvg:05742-s5,kvg:05742-s6,kvg:05742-s7
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: b0362e080699d945be4ee679cb53f4a8d5d7396eb0995e370bc1baa9178ffef0
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b8843e64184e5fc35a05af9a0740eb5b6a87dd861ac6ef87b797e4c0f932bf31|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b8843e64184e5fc35a05af9a0740eb5b6a87dd861ac6ef87b797e4c0f932bf31
+  rationale: Reversing the sled at a fixed marker makes the slope reveal itself by pulling the sled downhill.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='坂']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5742
+    occurrence: kvg:05742-g1
+    labelClaim: visual-u571f-stroke-cue
+    authoredForm: 土
+    crosswalk: null
+  - structure: kv-5742
+    occurrence: kvg:05742-g2
+    labelClaim: visual-u53cd-reverse
+    authoredForm: 反
+    crosswalk: null
+  fiction: true
+  textRevision: 5acf9362f04af519c6e5507f8b4ee62534aa022a4b46636281ac932f3512449d

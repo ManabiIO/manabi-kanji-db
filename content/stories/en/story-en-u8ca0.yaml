@@ -1,0 +1,57 @@
+---
+id: story-en-u8ca0
+kind: mnemonic
+subject:
+  type: character
+  literal: 負
+  codepoint: U+8CA0
+revision: 0b68874c6a5aad8544d31d2e3450ab78148d2bfe681150aca0d85ac2098a7b0c
+localizedRevision: c8f769f0556c5ed5af7467deba338d11d03501a7df4649f45867e27e32e14633
+status: approved
+claimText: The shopkeeper hangs the unpaid shell on a curved hook. Until I bring my own shell back, I still owe
+  him one.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='負']/reading_meaning/rmgroup[1]/meaning[6]
+- reference: kanjivg-8ca0
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08ca0-g1; strokes=kvg:08ca0-s1,kvg:08ca0-s2
+- reference: kanjivg-8ca0
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08ca0-g2; strokes=kvg:08ca0-s3,kvg:08ca0-s4,kvg:08ca0-s5,kvg:08ca0-s6,kvg:08ca0-s7,kvg:08ca0-s8,kvg:08ca0-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 0b68874c6a5aad8544d31d2e3450ab78148d2bfe681150aca0d85ac2098a7b0c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:843ca8962196b6e2386ce2cc1a293dad26b2204484dbc23b82acfc6e78df189d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:843ca8962196b6e2386ce2cc1a293dad26b2204484dbc23b82acfc6e78df189d
+  rationale: The hanging shell serves as an exact record of what the speaker owes.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='負']/reading_meaning/rmgroup[1]/meaning[6]
+  occurrences:
+  - structure: kv-8ca0
+    occurrence: kvg:08ca0-g1
+    labelClaim: visual-u52f9-stroke-cue
+    authoredForm: 𠂊
+    crosswalk: null
+  - structure: kv-8ca0
+    occurrence: kvg:08ca0-g2
+    labelClaim: visual-u8c9d-shell
+    authoredForm: 貝
+    crosswalk: null
+  fiction: true
+  textRevision: c8f769f0556c5ed5af7467deba338d11d03501a7df4649f45867e27e32e14633

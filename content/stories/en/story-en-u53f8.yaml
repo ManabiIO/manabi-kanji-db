@@ -1,0 +1,57 @@
+---
+id: story-en-u53f8
+kind: mnemonic
+subject:
+  type: character
+  literal: 司
+  codepoint: U+53F8
+revision: 35f83754e228bb0b1ba09a5811fd8df8816d2df1c3753a50518cc349cf9d1808
+localizedRevision: 073cb7e9631f9760cbb607ee09bf6e7259c52e785e9022ac253dd9a3df496d75
+status: approved
+claimText: The director’s mouth calls “Cut!” The assistant draws a single horizontal stroke under the last line
+  anyone spoke.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='司']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-53f8
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:053f8-g1; strokes=kvg:053f8-s2
+- reference: kanjivg-53f8
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:053f8-g2; strokes=kvg:053f8-s3,kvg:053f8-s4,kvg:053f8-s5
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 35f83754e228bb0b1ba09a5811fd8df8816d2df1c3753a50518cc349cf9d1808
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1187a33195d92b01974a05b9860c39055f127384b43db4a7d88ca391c1f6f174|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1187a33195d92b01974a05b9860c39055f127384b43db4a7d88ca391c1f6f174
+  rationale: The director ends the spoken take and the assistant marks the exact line where it stopped.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='司']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-53f8
+    occurrence: kvg:053f8-g1
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-53f8
+    occurrence: kvg:053f8-g2
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 073cb7e9631f9760cbb607ee09bf6e7259c52e785e9022ac253dd9a3df496d75

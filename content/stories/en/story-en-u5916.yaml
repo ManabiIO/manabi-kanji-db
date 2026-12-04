@@ -1,0 +1,48 @@
+---
+id: story-en-u5916
+kind: mnemonic
+subject:
+  type: character
+  literal: 外
+  codepoint: U+5916
+revision: 709fef10a28742dbea7417e53e5dac36d5260e69dc2afa614d93e541fe5ab9ff
+localizedRevision: 3ec2a5cad17eb973e7cd2ca0d770f327c08038cd07b0dcab435eb233ea98df60
+status: approved
+claimText: In the evening every shop is shut. A lantern stays outside the bakery, where it lights the step after
+  the door closes.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='外']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5916
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05916-g1; strokes=kvg:05916-s1,kvg:05916-s2,kvg:05916-s3
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 709fef10a28742dbea7417e53e5dac36d5260e69dc2afa614d93e541fe5ab9ff
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e0c7247af84ffa5198c97258a63fdec6c097530ea7698525452eee8c9bad5bc2
+  rationale: When the bakery closes for the evening, the light stays visibly outside the door.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='外']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5916
+    occurrence: kvg:05916-g1
+    labelClaim: visual-u5915-evening
+    authoredForm: 夕
+    crosswalk: null
+  fiction: true
+  textRevision: 3ec2a5cad17eb973e7cd2ca0d770f327c08038cd07b0dcab435eb233ea98df60

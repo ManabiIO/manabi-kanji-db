@@ -1,0 +1,57 @@
+---
+id: story-en-u7684
+kind: mnemonic
+subject:
+  type: character
+  literal: 的
+  codepoint: U+7684
+revision: b185565797040cba9b4a3c390f25374cf14e5eca4dc33777f3d12ed1aea66387
+localizedRevision: b0d1d3d9ec8ced36d51d913b97f793a431da722bab365f8375a891f86709332e
+status: approved
+claimText: A target has one white ring and one black dot. The first arrow lands between them and the archer aims
+  a little lower.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='的']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-7684
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07684-g1; strokes=kvg:07684-s1,kvg:07684-s2,kvg:07684-s3,kvg:07684-s4,kvg:07684-s5
+- reference: kanjivg-7684
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07684-g7; strokes=kvg:07684-s8
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: b185565797040cba9b4a3c390f25374cf14e5eca4dc33777f3d12ed1aea66387
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5736ace78800b945844cb83e74ba18cb478888f4f6d83ffab77a794e4fe35494|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5736ace78800b945844cb83e74ba18cb478888f4f6d83ffab77a794e4fe35494
+  rationale: The white ring and dark center dot define exactly where the target guides the shot.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='的']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-7684
+    occurrence: kvg:07684-g1
+    labelClaim: visual-u767d-white
+    authoredForm: 白
+    crosswalk: null
+  - structure: kv-7684
+    occurrence: kvg:07684-g7
+    labelClaim: visual-u4e36-stroke-cue
+    authoredForm: 丶
+    crosswalk: null
+  fiction: true
+  textRevision: b0d1d3d9ec8ced36d51d913b97f793a431da722bab365f8375a891f86709332e

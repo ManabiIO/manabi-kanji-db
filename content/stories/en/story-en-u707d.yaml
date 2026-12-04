@@ -1,0 +1,57 @@
+---
+id: story-en-u707d
+kind: mnemonic
+subject:
+  type: character
+  literal: 災
+  codepoint: U+707D
+revision: 500ee25693f81f3aa0afef8885916d8b0b4e3bbce9fd11d4be249b6f49a693ea
+localizedRevision: cef10df53d95de3450ee1e3c8181d039d6a511e4de4f36abe3d6efcb72b6655f
+status: approved
+claimText: In the old woodshop, three bent strokes mark the only way out. After a spark starts a fire, those arrows
+  guide every worker out of the disaster.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='災']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-707d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0707d-g1; strokes=kvg:0707d-s1,kvg:0707d-s2,kvg:0707d-s3
+- reference: kanjivg-707d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0707d-g2; strokes=kvg:0707d-s4,kvg:0707d-s5,kvg:0707d-s6,kvg:0707d-s7
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 500ee25693f81f3aa0afef8885916d8b0b4e3bbce9fd11d4be249b6f49a693ea
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:311a9bdef45c8994019ae6d9b2c6f22567b7e24a2a3303d8d163be8143e75826|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:311a9bdef45c8994019ae6d9b2c6f22567b7e24a2a3303d8d163be8143e75826
+  rationale: The fire supplies the emergency and the bent marks are the signs that let people escape it.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='災']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-707d
+    occurrence: kvg:0707d-g1
+    labelClaim: visual-u5ddb-stroke-cue
+    authoredForm: 巛
+    crosswalk: null
+  - structure: kv-707d
+    occurrence: kvg:0707d-g2
+    labelClaim: visual-u706b-fire
+    authoredForm: 火
+    crosswalk: null
+  fiction: true
+  textRevision: cef10df53d95de3450ee1e3c8181d039d6a511e4de4f36abe3d6efcb72b6655f

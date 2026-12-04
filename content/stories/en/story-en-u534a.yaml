@@ -1,0 +1,57 @@
+---
+id: story-en-u534a
+kind: mnemonic
+subject:
+  type: character
+  literal: 半
+  codepoint: U+534A
+revision: f20de1ac8449fccf8782185dece40b798328d0a10062b385a1450db457efb59f
+localizedRevision: 31dde089d064b00ed04ebab3a84ef558619cdf176183b8fe74b6075c2e743076
+status: approved
+claimText: One dot lands on the fifth stair. Of the ten stairs on this flight, the first five are already wet and
+  the rest are dry.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='半']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-534a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0534a-g1; strokes=kvg:0534a-s1
+- reference: kanjivg-534a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0534a-g3; strokes=kvg:0534a-s4,kvg:0534a-s5
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: f20de1ac8449fccf8782185dece40b798328d0a10062b385a1450db457efb59f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:097f245bdc2aec70b684b196b6cb16b9f0f4f0bbcec8aa5a6ea09a9a74fb5173|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:097f245bdc2aec70b684b196b6cb16b9f0f4f0bbcec8aa5a6ea09a9a74fb5173
+  rationale: The dot at step five separates ten steps into two visible groups of five.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='半']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-534a
+    occurrence: kvg:0534a-g1
+    labelClaim: visual-u4e36-stroke-cue
+    authoredForm: 丶
+    crosswalk: null
+  - structure: kv-534a
+    occurrence: kvg:0534a-g3
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  fiction: true
+  textRevision: 31dde089d064b00ed04ebab3a84ef558619cdf176183b8fe74b6075c2e743076

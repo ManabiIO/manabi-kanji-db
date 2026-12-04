@@ -1,0 +1,58 @@
+---
+id: story-en-u5974
+kind: mnemonic
+subject:
+  type: character
+  literal: 奴
+  codepoint: U+5974
+revision: 361bf33d2598760cf9c47884a4a0de22782c1df5dd38bffa95eb8fd148f9bf3f
+localizedRevision: 80fccb06fe999a4f646a4c3ea7a1a1a0217561e99e2e765caec97e392ca41049
+status: approved
+claimText: A woman wedges two crossed sticks under the stuck gate, and the bent tip lifts the latch. The guy outside
+  kicks it shut again just to watch her struggle. “嫌な奴,” she mutters.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='奴']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5974
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05974-g1; strokes=kvg:05974-s1,kvg:05974-s2,kvg:05974-s3
+- reference: kanjivg-5974
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05974-g2; strokes=kvg:05974-s4,kvg:05974-s5
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 361bf33d2598760cf9c47884a4a0de22782c1df5dd38bffa95eb8fd148f9bf3f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3df5e8b1a40685c846fdc6d039b40091471bd9485ccaff45b1c337092b357575|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3df5e8b1a40685c846fdc6d039b40091471bd9485ccaff45b1c337092b357575
+  rationale: The man’s spiteful act motivates the attested contemptuous phrase 嫌な奴, giving the target its needed
+    register.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='奴']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5974
+    occurrence: kvg:05974-g1
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  - structure: kv-5974
+    occurrence: kvg:05974-g2
+    labelClaim: visual-u53c8-stroke-cue
+    authoredForm: 又
+    crosswalk: null
+  fiction: true
+  textRevision: 80fccb06fe999a4f646a4c3ea7a1a1a0217561e99e2e765caec97e392ca41049

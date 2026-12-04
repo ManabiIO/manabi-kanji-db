@@ -1,0 +1,57 @@
+---
+id: story-en-u773a
+kind: mnemonic
+subject:
+  type: character
+  literal: 眺
+  codepoint: U+773A
+revision: 19962586a43d49a15b9f185111be9dc740644cb17a5c795089feec511e1713b2
+localizedRevision: aeb6020f3d3f077ec6f18507be89fef2e0c02ef7ec8bb9866977ac520f921ef2
+status: approved
+claimText: A bird perches in a tall box with two crossbars. The fortune teller looks at it through the slats and
+  tries to read the omen in its wings.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='眺']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-773a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0773a-g1; strokes=kvg:0773a-s1,kvg:0773a-s2,kvg:0773a-s3,kvg:0773a-s4,kvg:0773a-s5
+- reference: kanjivg-773a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0773a-g2; strokes=kvg:0773a-s10,kvg:0773a-s11,kvg:0773a-s6,kvg:0773a-s7,kvg:0773a-s8,kvg:0773a-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 19962586a43d49a15b9f185111be9dc740644cb17a5c795089feec511e1713b2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:685db3444ed44a40b2e859095d419d060ae3f71c2beeca9d80bacc119900ba5c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:685db3444ed44a40b2e859095d419d060ae3f71c2beeca9d80bacc119900ba5c
+  rationale: The fortune teller looks through an identifiable barred box to interpret the bird as an omen.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='眺']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-773a
+    occurrence: kvg:0773a-g1
+    labelClaim: visual-u76ee-stroke-cue
+    authoredForm: 目
+    crosswalk: null
+  - structure: kv-773a
+    occurrence: kvg:0773a-g2
+    labelClaim: visual-u5146-omen
+    authoredForm: 兆
+    crosswalk: null
+  fiction: true
+  textRevision: aeb6020f3d3f077ec6f18507be89fef2e0c02ef7ec8bb9866977ac520f921ef2

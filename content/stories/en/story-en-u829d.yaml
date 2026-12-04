@@ -1,0 +1,57 @@
+---
+id: story-en-u829d
+kind: mnemonic
+subject:
+  type: character
+  literal: 芝
+  codepoint: U+829D
+revision: f8331a9d6c7ffa3ca6123c059c4ad42ae0e2cd57927ed8c0dc5b2c0e10131267
+localizedRevision: 3ca9d7b679174f351fefbcd06a9d3da317addff4d5f733363f22ec8f592f8238
+status: approved
+claimText: A dot of white chalk marks the first patch of bare dirt. The groundskeeper plugs it with grass and the
+  lawn looks whole again by summer.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='芝']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-829d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0829d-g1; strokes=kvg:0829d-s1,kvg:0829d-s2,kvg:0829d-s3
+- reference: kanjivg-829d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0829d-g3; strokes=kvg:0829d-s4
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: f8331a9d6c7ffa3ca6123c059c4ad42ae0e2cd57927ed8c0dc5b2c0e10131267
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:40d6f7b72375dd7df67cb21d86d0d12fcf4b755f272516e9c5ab815095124030|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:40d6f7b72375dd7df67cb21d86d0d12fcf4b755f272516e9c5ab815095124030
+  rationale: Repairing a marked bare patch with grass restores a continuous lawn.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='芝']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-829d
+    occurrence: kvg:0829d-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-829d
+    occurrence: kvg:0829d-g3
+    labelClaim: visual-u4e36-stroke-cue
+    authoredForm: 丶
+    crosswalk: null
+  fiction: true
+  textRevision: 3ca9d7b679174f351fefbcd06a9d3da317addff4d5f733363f22ec8f592f8238

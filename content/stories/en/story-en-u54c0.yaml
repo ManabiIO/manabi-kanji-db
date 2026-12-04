@@ -1,0 +1,48 @@
+---
+id: story-en-u54c0
+kind: mnemonic
+subject:
+  type: character
+  literal: 哀
+  codepoint: U+54C0
+revision: c2b42d8005d1069fd2dd076453d6faf89c258d7a6c6b22fbb1e4203fbea3b3e3
+localizedRevision: 2b4a9b8600c4b177fc5c37cd2b1bd05b5c36c6111636d995ea25eccbcaed093d
+status: approved
+claimText: The singer tries to open her mouth at the memorial. The grief that catches in her throat makes the first
+  note come out as a whisper.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='哀']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-54c0
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:054c0-g4; strokes=kvg:054c0-s3,kvg:054c0-s4,kvg:054c0-s5
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: c2b42d8005d1069fd2dd076453d6faf89c258d7a6c6b22fbb1e4203fbea3b3e3
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:424340695d094c617336bfa8f1f4188684ce37401aa13da042c276406ee89a6f
+  rationale: The memorial and failed attempt to sing make grief audible in the strained voice.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='哀']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-54c0
+    occurrence: kvg:054c0-g4
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 2b4a9b8600c4b177fc5c37cd2b1bd05b5c36c6111636d995ea25eccbcaed093d

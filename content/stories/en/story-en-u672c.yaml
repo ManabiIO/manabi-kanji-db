@@ -1,0 +1,48 @@
+---
+id: story-en-u672c
+kind: mnemonic
+subject:
+  type: character
+  literal: 本
+  codepoint: U+672C
+revision: 63a6bffe5f0d8253600691d0d86e81e61c82456960bcf73ff041e8350fc50e36
+localizedRevision: 23340e2cedb6050cc93d67e70c693ef512814928b8fe6bb97f90868629d53a53
+status: approved
+claimText: A bookbinder cuts two thin boards from a fallen tree. She makes them into covers for a book about the
+  forest, with the pale grain still visible around the edges.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='本']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-672c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0672c-g1; strokes=kvg:0672c-s1,kvg:0672c-s2,kvg:0672c-s3,kvg:0672c-s4
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 63a6bffe5f0d8253600691d0d86e81e61c82456960bcf73ff041e8350fc50e36
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5b8f91858d37c8b97c9c81e8e1f60d039af2110492d65bc58af156e0a8215528
+  rationale: The tree becomes real book covers whose visible grain still identifies the material.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='本']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-672c
+    occurrence: kvg:0672c-g1
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  fiction: true
+  textRevision: 23340e2cedb6050cc93d67e70c693ef512814928b8fe6bb97f90868629d53a53

@@ -1,0 +1,49 @@
+---
+id: story-en-u4e00
+kind: mnemonic
+subject:
+  type: character
+  literal: 一
+  codepoint: U+4E00
+revision: 5380c12c46fe5bd679c1f7c19a97c402ee3409d2c4310c425bf4ccf1b4c0f2f0
+localizedRevision: 92e1954b00ed8b74232f512884a7a965957767474fbaf28349d43b38eb6ed023
+status: approved
+claimText: The pupil fills the slate with horizontal strokes. The teacher wipes away every line except the one across
+  the middle. “How many are left?” she asks.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='一']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-4e00
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:04e00; strokes=kvg:04e00-s1
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: 5380c12c46fe5bd679c1f7c19a97c402ee3409d2c4310c425bf4ccf1b4c0f2f0
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3dd10544e685a2e06184ca52ac2df5d881d4b92b566b94ada976f48d9e3625e4
+  rationale: A wiped slate has exactly one surviving horizontal stroke and the question makes the learner count
+    what remains.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='一']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-4e00
+    occurrence: kvg:04e00
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  fiction: true
+  textRevision: 92e1954b00ed8b74232f512884a7a965957767474fbaf28349d43b38eb6ed023

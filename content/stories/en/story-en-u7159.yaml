@@ -1,0 +1,57 @@
+---
+id: story-en-u7159
+kind: mnemonic
+subject:
+  type: character
+  literal: 煙
+  codepoint: U+7159
+revision: f6669bdaa033bd5ca0b8cd36e8dd681f5336ca39857e3444bdf2f00a271d459a
+localizedRevision: c46b59fd858a78f0a04f1bd31d3f6f84df362706952a3774deaf4a6775e48ed9
+status: approved
+claimText: A campfire sends smoke past the cross on a base. One side of its clean white upright slowly darkens with
+  soot.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='煙']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-7159
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07159-g1; strokes=kvg:07159-s1,kvg:07159-s2,kvg:07159-s3,kvg:07159-s4
+- reference: kanjivg-7159
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07159-g4; strokes=kvg:07159-s11,kvg:07159-s12,kvg:07159-s13
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/full_structure)
+  reviewedAt: '2026-12-03'
+  claimRevision: f6669bdaa033bd5ca0b8cd36e8dd681f5336ca39857e3444bdf2f00a271d459a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8d81529ec9fb8f9b752270271bb9abb7ef91d74aef1403bcdbec4de47ac50205|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8d81529ec9fb8f9b752270271bb9abb7ef91d74aef1403bcdbec4de47ac50205
+  rationale: Smoke from the fire leaves a visible soot deposit on one side of the upright.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='煙']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-7159
+    occurrence: kvg:07159-g1
+    labelClaim: visual-u706b-fire
+    authoredForm: 火
+    crosswalk: null
+  - structure: kv-7159
+    occurrence: kvg:07159-g4
+    labelClaim: visual-u571f-stroke-cue
+    authoredForm: 土
+    crosswalk: null
+  fiction: true
+  textRevision: c46b59fd858a78f0a04f1bd31d3f6f84df362706952a3774deaf4a6775e48ed9
