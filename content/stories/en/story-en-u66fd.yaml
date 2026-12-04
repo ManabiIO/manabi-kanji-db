@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 曽
   codepoint: U+66FD
-revision: b6ec9d7d327e909386273ba4156c5e3045e6696f3402f1d7350aeea862a41fd8
-localizedRevision: b497a091c1d58e42a5297ef2ef27b614bbf47c08da28c5977b6ba0ea2bb573b5
+revision: c67c24f5a27a4d1c70df1d491b0ed524c1acefe4fdbc6c8378dd63a40288b4b5
+localizedRevision: efbbbe2a5a1f5719278fbab5bd99c11655144c2d83850cd845bf1eb7f408e2c7
 status: approved
-claimText: At sunrise he puts eight long shutters back on the wall. Each one remembers a window that was once there
-  before the house became a hall.
+claimText: At sunrise, the caretaker crosses the schoolyard. Its puddles catch the low sun the way a flooded
+  rice field once did on this same ground.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex reopened mnemonic author
+  name: OpenAI Codex mnemonic author (/root/history_joyo)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-04'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,19 @@ evidence:
 - reference: kanjivg-66fd
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:066fd-g2; strokes=kvg:066fd-s1,kvg:066fd-s2
+  selector: kvg:066fd-g4; strokes=kvg:066fd-s10,kvg:066fd-s11,kvg:066fd-s8,kvg:066fd-s9
 - reference: kanjivg-66fd
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:066fd-g4; strokes=kvg:066fd-s10,kvg:066fd-s11,kvg:066fd-s8,kvg:066fd-s9
+  selector: kvg:066fd-g3; strokes=kvg:066fd-s3,kvg:066fd-s4,kvg:066fd-s5,kvg:066fd-s6,kvg:066fd-s7
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root)
-  reviewedAt: '2026-12-03'
-  claimRevision: b6ec9d7d327e909386273ba4156c5e3045e6696f3402f1d7350aeea862a41fd8
+  reviewer: OpenAI Codex independent mnemonic reviewer (/root/random_sample)
+  reviewedAt: '2026-12-04'
+  claimRevision: c67c24f5a27a4d1c70df1d491b0ed524c1acefe4fdbc6c8378dd63a40288b4b5
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ad9e1191fc165e2a93818d64701ba028dbcc6c01f9a261a29c94d37d001bf51|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ad9e1191fc165e2a93818d64701ba028dbcc6c01f9a261a29c94d37d001bf51
-  rationale: The eight shutters mark places that once had windows, in a scene distinct from the old rice terrace
-    for 曾.
+  rationale: The full 田 above 日 provides a rice-field and sun image. The same ground’s former and current
+    uses convey the historical sense of once.
 story:
   locale: en
   originality: original
@@ -45,14 +45,14 @@ story:
   targetSelector: character[literal='曽']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-66fd
-    occurrence: kvg:066fd-g2
-    labelClaim: visual-u516b-eight
-    authoredForm: 八
-    crosswalk: null
-  - structure: kv-66fd
     occurrence: kvg:066fd-g4
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
+  - structure: kv-66fd
+    occurrence: kvg:066fd-g3
+    authoredForm: 田
+    crosswalk: null
+    labelClaim: visual-u7530-rice-field
   fiction: true
-  textRevision: b497a091c1d58e42a5297ef2ef27b614bbf47c08da28c5977b6ba0ea2bb573b5
+  textRevision: efbbbe2a5a1f5719278fbab5bd99c11655144c2d83850cd845bf1eb7f408e2c7

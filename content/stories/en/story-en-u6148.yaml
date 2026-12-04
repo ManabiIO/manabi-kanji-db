@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 慈
   codepoint: U+6148
-revision: 12183285efe8af0022fe3f788e584f828647f55adfa1a3f4a93b4497d68690e3
-localizedRevision: 9038be5cdcac118029fb14184ba30f177fb1440273b7035054f00f6dc774ca95
+revision: 729c4002720b375dd2ca1508a830a64fdef139aa406c29bf082ab0273ce3a732
+localizedRevision: 253ae39c0b47a599b72d5870e3aa479643ea438c4e272aff1937f659f0b9353e
 status: approved
-claimText: A rabbit hides in the grass. The gardener’s heart softens and she leaves it there, even though it has
-  eaten three lettuces.
+claimText: Two wire fasteners hold a torn coat shut, each with two bends and a short side prong. The judge’s
+  heart softens when the boy tells her why he took the bread. She lets him go with a warning.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex mnemonic author (/root/history_joyo)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-04'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-6148
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:06148-g2; strokes=kvg:06148-s1,kvg:06148-s2,kvg:06148-s3
+  selector: kvg:06148-g9; strokes=kvg:06148-s4,kvg:06148-s5,kvg:06148-s6
+- reference: kanjivg-6148
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06148-g11; strokes=kvg:06148-s7,kvg:06148-s8,kvg:06148-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 12183285efe8af0022fe3f788e584f828647f55adfa1a3f4a93b4497d68690e3
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:33f7fe632993bac45312c0074266602d1a9cb1b6c6762ec588180bc8a80afb06|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:33f7fe632993bac45312c0074266602d1a9cb1b6c6762ec588180bc8a80afb06
-  rationale: The gardener's heart softens at the rabbit in the grass despite its damage to the lettuce.
+  reviewer: OpenAI Codex independent mnemonic reviewer (/root)
+  reviewedAt: '2026-12-04'
+  claimRevision: 729c4002720b375dd2ca1508a830a64fdef139aa406c29bf082ab0273ce3a732
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:33f7fe632993bac45312c0074266602d1a9cb1b6c6762ec588180bc8a80afb06|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:33f7fe632993bac45312c0074266602d1a9cb1b6c6762ec588180bc8a80afb06|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:33f7fe632993bac45312c0074266602d1a9cb1b6c6762ec588180bc8a80afb06
+  rationale: Both bent fasteners are visible as separate groups. The boy’s torn coat gives the judge a
+    reason to show mercy when she could punish him.
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 心
     crosswalk: null
   - structure: kv-6148
-    occurrence: kvg:06148-g2
-    labelClaim: visual-u8279-grass
-    authoredForm: 艹
+    occurrence: kvg:06148-g9
+    authoredForm: 幺
     crosswalk: null
+    labelClaim: visual-u5e7a-priority-drawing
+  - structure: kv-6148
+    occurrence: kvg:06148-g11
+    authoredForm: 幺
+    crosswalk: null
+    labelClaim: visual-u5e7a-priority-drawing
   fiction: true
-  textRevision: 9038be5cdcac118029fb14184ba30f177fb1440273b7035054f00f6dc774ca95
+  textRevision: 253ae39c0b47a599b72d5870e3aa479643ea438c4e272aff1937f659f0b9353e
