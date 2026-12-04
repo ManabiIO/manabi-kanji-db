@@ -14,7 +14,7 @@ from pathlib import Path
 
 import yaml
 
-KANJIDIC_SHA256 = "af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773"
+KANJIDIC_SHA256 = "65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4"
 SCOPED_TARGETS = {
     "記": ("kanji-alive-meaning-u8a18", "ka_data.csv[kanji='記']/kmeaning"),
     "曜": ("kanji-alive-meaning-u8a18", "ka_data.csv[kanji='曜']/kmeaning"),
@@ -130,9 +130,12 @@ def main() -> int:
         raise SystemExit("refusing symlink prior story review manifest")
     prior_manifest = yaml.safe_load(prior_manifest_path.read_text(encoding="utf-8")) if prior_manifest_path.is_file() else {}
     prior_reviews = {item["id"]: item for item in prior_manifest.get("claims", [])}
+    prior_targets = {item["literal"]: item["selector"]
+                     for item in prior_manifest.get("targetSenseSelectors", [])}
 
     rows = []
-    inputs = [{"batch": cue_path.name, "sha256": cue_hash}]
+    inputs = [{"batch": cue_path.name, "sha256": cue_hash},
+              {"batch": "kanjidic2-2026-332.xml.gz", "sha256": KANJIDIC_SHA256}]
     for input_path in args.stories:
         if not input_path.is_file() or input_path.is_symlink():
             raise SystemExit(f"missing or symlink story batch: {input_path}")
@@ -218,8 +221,10 @@ def main() -> int:
             if not target_groups:
                 issues.append(f"U+{ord(literal):04X}: no KANJIDIC2 English target meaning")
                 continue
-            target_group, target_index = exact_sense(target_groups, row["target"])
-            target_sel = source_selector(literal, target_group, target_index)
+            target_sel = prior_targets.get(literal)
+            if target_sel is None:
+                target_group, target_index = exact_sense(target_groups, row["target"])
+                target_sel = source_selector(literal, target_group, target_index)
             story_evidence[0]["selector"] = target_sel
         target_revision = sha(row["text"].encode("utf-8"))
         story_id = f"story-en-u{ord(literal):x}"
@@ -303,6 +308,19 @@ def main() -> int:
     ]
     if revision_attributions:
         manifest["revisionAttributions"] = sorted(revision_attributions, key=lambda item: item["claim"])
+    from mnemonic_reviews import apply_approved_drafts
+    apply_approved_drafts(root, all_claims, manifest)
+    manifest["claims"] = [{"id": claim["id"], "kind": claim["kind"], "revision": claim["revision"],
+                           "localizedRevision": claim["localizedRevision"],
+                           **({"review": claim["review"]} if claim["review"]["state"] == "approved" else {})}
+                          for claim in all_claims]
+    if manifest.get("reviewDisposition"):
+        reviewed_claims = sum(claim.get("review", {}).get("state") == "approved" for claim in all_claims)
+        manifest["reviewDisposition"]["result"] = "approved" if reviewed_claims == len(all_claims) else "partial"
+        manifest["reviewDisposition"]["approvedStoryCount"] = sum(
+            claim["kind"] == "mnemonic" and claim.get("review", {}).get("state") == "approved" for claim in all_claims)
+        manifest["reviewDisposition"]["approvedVisualNameCount"] = sum(
+            claim["kind"] == "visual-name" and claim.get("review", {}).get("state") == "approved" for claim in all_claims)
     if reviewed_claims:
         reviewed_labels = sum(c["kind"] == "visual-name" and c["review"]["state"] == "approved" for c in all_claims)
         reviewed_stories = sum(c["kind"] == "mnemonic" and c["review"]["state"] == "approved" for c in all_claims)

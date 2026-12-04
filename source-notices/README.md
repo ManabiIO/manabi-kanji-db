@@ -71,3 +71,15 @@ source registry. Changes to upstream bytes require a new source revision and
 review, not an in-place overwrite of community claims.
 
 - **Additional Commons radical-head artwork**: twelve verified Shang oracle-bone vectors are included under per-file public-domain releases, linked to matching Sinica CC0 query records; four visually unresolved source candidates remain withheld. Exact identities and attributions are in `HISTORICAL-FORMS-NOTICE.md`, `assets/assets.yaml` and `commons-assets-provenance.json`.
+
+The [CODH seal-script work catalogue notice](CODH-TENSHO-catalogue.txt)
+records attribution and the commercial reuse scope of the 36 additional
+work indexes. The separate [TE00039 notice](CODH-TE00039-history.txt)
+covers the scan-coordinate catalogue.
+
+The [Jiten kanji frequency notice](JITEN-KANJI-FREQUENCY-NOTICE.md) covers the
+ranked character snapshot used to select the editorial cohort. The
+[Japanese structure notice](JAPANESE-STRUCTURE-NOTICE.md) records BabelStone's
+data-presentation waiver and upstream sources. A separate
+[mnemonic quality review](MNEMONIC-QUALITY-REVIEW.md) describes the sampled
+comparisons and ongoing text-review rubric.

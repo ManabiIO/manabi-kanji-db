@@ -1,6 +1,60 @@
 ---
 version: 1
 sources:
+- id: babelstone-ids-2025-06-27
+  author: Andrew West and contributors
+  project: BabelStone Ideographic Description Sequences
+  url: https://www.babelstone.co.uk/CJK/IDS.TXT
+  license: LicenseRef-BabelStone-IDS-Waiver
+  licenseVersion: data-only personal and commercial use and presentation waiver
+  licenseEvidenceURL: https://www.babelstone.co.uk/CJK/IDS.TXT
+  scope: Ideographic description sequences with explicit Japanese source flags, projected onto the exact KANJIDIC2 inventory.
+  attribution: Andrew West and contributors, BabelStone Ideographic Description Sequences, 2025-06-27.
+  modifications: Validated and indexed exact Japanese-source descriptions, retained text line and tab-field locators, and selected untransformed encoded components with their positions.
+  sourceLanguage: und
+  upstream:
+  - Data provided by Kawabata Taichi
+  - Data provided by John Knightley
+  - IRG member-body encoding submissions
+  revision: '2025-06-27'
+  acquisitionMethod: Downloaded the official IDS.TXT endpoint, retained original bytes in gzip form, and verified the decompressed source digest.
+  retrievedAt: '2026-12-03T18:56:39Z'
+  sha256: cc2a0a97e6a51ed6ebe59870ef2af66e83f3c3c27387d79b4441bb2d791d78b1
+- id: jiten-kanji-frequency-2026-12-03
+  author: Jiten (Jitensoft) and contributors
+  project: Jiten kanji frequency ranking
+  url: https://api.jiten.moe/api/frequency-list/download-kanji?downloadType=csv
+  license: CC-BY-SA
+  licenseVersion: '4.0'
+  licenseEvidenceURL: https://jiten.moe/frequency-dictionaries
+  scope: Exact character scalars and kanji ranks in the pinned Jiten CSV. The learner projects ranks and CSV locators for the editorial priority cohort.
+  attribution: Jiten (Jitensoft) and contributors, kanji frequency CSV, 2026-12-03, CC BY-SA 4.0.
+  modifications: Intersected ranks with the exact KANJIDIC2 scalar inventory. Ordered non-Jōyō by rank and exact scalar, selected the first 1,000, and retained the source rank and locator for each priority member.
+  sourceLanguage: ja
+  upstream: []
+  revision: '2026-12-03'
+  sha256: 59a67cc30fbc863acf2632dd4fe717e66fa038f533f0506d0c9e8481b463d89d
+  acquisitionMethod: Downloaded the official kanji ranking CSV over HTTPS and retained the exact response bytes.
+  retrievedAt: '2026-12-03T18:58:14Z'
+- id: codh-tensho-v2-commercial-catalogue
+  author: NIJL, CODH and DHII
+  project: CODH 篆書字体データセット
+  url: https://codh.rois.ac.jp/tensho/book/
+  license: CC-BY-SA
+  licenseVersion: '4.0'
+  licenseEvidenceURL: https://codh.rois.ac.jp/tensho/#license
+  scope: Publisher-assigned seal-script character listings, crop counts and work-level bibliographic metadata for TE00001–TE00021 and TE00024–TE00038.
+  attribution: NIJL, CODH and DHII, 篆書字体データセット v2, DOI 10.20676/00000390. The per-work catalogue records original holders and scan publishers.
+  modifications: Transcribed published work indexes and linked exact head-character entries. Manabi intersects assignments with KANJIDIC2 by Unicode scalar and excludes placeholders.
+  sourceLanguage: ja
+  upstream:
+  - Harvard-Yenching Library and HOLLIS
+  - National Diet Library Digital Collections
+  - National Institute of Japanese Literature and contributing university libraries
+  revision: v2/TE00001–TE00021,TE00024–TE00038
+  acquisitionMethod: Publisher work list and 36 publicly accessible work frequency tables retrieved via HTTPS. Hashes cover the UTF-8 transcription of the decoded HTML response.
+  retrievedAt: '2026-12-03T18:52:11Z'
+  sha256: 67189f1369494ea64c04327f962336e0bb64ad547bb9238c29c754add1ae7d59
 - id: codh-tensho-v2-te00039-reference-index
   author: NIJL, CODH and DHII
   project: CODH 篆書字体データセット
@@ -50,6 +104,22 @@ sources:
   acquisitionMethod: Official EDRDG compressed XML; SHA-256 verified
   retrievedAt: '2026-11-27T07:57:00Z'
   sha256: af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773
+- id: kanjidic2-selected-meanings-2026-332
+  author: Electronic Dictionary Research and Development Group and contributors
+  project: KANJIDIC2
+  url: https://www.edrdg.org/kanjidic/kanjidic2.html
+  license: CC-BY-SA
+  licenseVersion: '4.0'
+  licenseEvidenceURL: https://www.edrdg.org/edrdg/licence.html
+  scope: Exact English meaning selectors used by the independently reviewed mnemonic targets; no general meaning lists, grades, counts, or indexes copied
+  attribution: EDRDG, KANJIDIC2; https://www.edrdg.org/edrdg/licence.html
+  modifications: Selected exact English meaning elements for individually reviewed mnemonic claims
+  sourceLanguage: en
+  upstream: []
+  revision: file-4/database-2026-332
+  acquisitionMethod: Official EDRDG compressed XML; SHA-256 verified
+  retrievedAt: '2026-12-03T19:32:36Z'
+  sha256: 65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4
 - id: kanji-alive-radicals-v2.4
   author: Kanji Alive contributors
   project: Kanji Alive Japanese Radicals
@@ -331,7 +401,7 @@ sources:
   license: LicenseRef-Citation-Only
   licenseVersion: site terms as accessed 2026-11-29
   licenseEvidenceURL: https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E8%83%83
-  scope: "Factual citations to the 胃, 采, 孝, 朋, 宿, 會, 年, 政, 社, 男, 後, 閒, 事, 前, 民, 五, 對, 黨, 合, 市, 國, 十, 業, 四, 九, 力, 圓, 表, 最, 言, 八, 當, 灋, 來, 七, 北, 金, 方, 入, 今, 氏, 同, 時, 見, 議, 連, 部, 者, 地, 内, 定, 場, 選, 開, 問, 代, 明, 實, 関, 決, 動, 全, 戰, 經, 通, 外, 現, 理, 調, 體, 化, 六, 約, 主, 題, 意, 決 formation pages only; no passage wording, images, or other database content redistributed"
+  scope: "Factual citations to the 胃, 采, 孝, 朋, 宿, 會, 年, 政, 社, 男, 後, 閒, 事, 前, 民, 五, 對, 黨, 合, 市, 國, 十, 業, 四, 九, 力, 圓, 表, 最, 言, 八, 當, 灋, 來, 七, 北, 金, 方, 入, 今, 氏, 同, 時, 見, 議, 連, 部, 者, 地, 内, 定, 場, 選, 開, 問, 代, 明, 實, 関, 決, 動, 全, 戰, 經, 通, 外, 現, 理, 調, 體, 化, 六, 約, 主, 題, 意, 決, 嬉, 噓, 叩, 綺, 怯, 協, 伊, 繫, 呆 formation pages only; no passage wording, images, or other database content redistributed"
   attribution: Chinese University of Hong Kong, Research Institute for the Humanities, 漢語多功能字庫
   modifications: Independently authored English summary; no source text or images reproduced
   sourceLanguage: zh
@@ -363,7 +433,7 @@ sources:
   license: LicenseRef-Citation-Only
   licenseVersion: Kotobank terms as accessed 2026-12-02
   licenseEvidenceURL: https://kotobank.jp/rule/
-  scope: Factual citations to the Digital Daijisen entries 事務, 前回, 住民, and 応対 only; no dictionary wording or other content redistributed
+  scope: Factual citations to the Digital Daijisen entries 事務, 前回, 住民, 応対, 嘘, and 繋ぐ only; no dictionary wording or other content redistributed
   attribution: Shogakukan, Digital Daijisen, via Kotobank
   modifications: Independently authored English summary; no source text reproduced
   sourceLanguage: ja
@@ -970,7 +1040,438 @@ sources:
   retrievedAt: '2026-12-02T16:04:00Z'
   sha256: null
 
+- id: zdic-classical-citation-only
+  author: ZDIC 漢典
+  project: 漢典 classical dictionary and text transcriptions
+  url: https://zdic.net/
+  license: LicenseRef-Citation-Only
+  licenseVersion: Factual citation only
+  licenseEvidenceURL: https://zdic.net/hans/%E5%99%82
+  scope: >-
+    Factual citations to the named traditional lexicographic and historical passages on 噂, 揃, and 濡
+    only. Excludes redistribution of wording, images, and database content.
+  attribution: 漢典 ZDIC, with the source work named in each locator
+  modifications: Independently authored English summaries. No transcribed text or assets reproduced.
+  sourceLanguage: zh
+  upstream:
+  - 《說文解字》
+  - 《康熙字典》
+  - 《詩經》
+  - 《史記》
+  - 《重編國語辭典修訂本》
+  revision: Pages retrieved 2026-12-03
+  sha256: null
+  acquisitionMethod: Exact public HTTPS article responses with a SHA-256 per reference
+  retrievedAt: '2026-12-03T19:56:39.117Z'
+- id: sinica-chardb-citation-only
+  author: Academia Sinica, Institute of Information Science
+  project: 漢字構形資料庫 (Chinese Character Database)
+  url: https://chardb.iis.sinica.edu.tw/
+  license: LicenseRef-Citation-Only
+  licenseVersion: Factual citation only
+  licenseEvidenceURL: https://chardb.iis.sinica.edu.tw/char/8175
+  scope: >-
+    Factual citation to the 叶 U+53F6 character identity and simplified-form note on record 8175
+    only. Excludes redistribution of images, fonts, wording, or database content.
+  attribution: Academia Sinica, Institute of Information Science, 漢字構形資料庫
+  modifications: Independently authored English summary. No source text or assets reproduced.
+  sourceLanguage: zh
+  upstream: []
+  revision: Page retrieved 2026-12-03
+  sha256: 5c6f6b551d4369ffe6b2c3925132c49370459e346f06d381985d2b5f92a6a21b
+  acquisitionMethod: Exact public HTTPS character response with recorded SHA-256
+  retrievedAt: '2026-12-03T19:56:42.107Z'
 references:
+- id: babelstone-ids-2025-06-27-japanese
+  source: babelstone-ids-2025-06-27
+  url: https://www.babelstone.co.uk/CJK/IDS.TXT
+  externalId: IDS.TXT
+  locator: Text header sections 2 and 4 through 10, and the exact source line and tab field recorded for each Japanese description.
+  revision: '2025-06-27'
+  snapshotHash: cc2a0a97e6a51ed6ebe59870ef2af66e83f3c3c27387d79b4441bb2d791d78b1
+  retrievedAt: '2026-12-03T18:56:39Z'
+  supports:
+  - Exact Japanese-source IDS notation, component operand positions, regional flags, and the editor's data-presentation waiver.
+- id: jiten-kanji-frequency-2026-12-03-csv
+  source: jiten-kanji-frequency-2026-12-03
+  url: https://api.jiten.moe/api/frequency-list/download-kanji?downloadType=csv
+  externalId: 'Kanji,Rank'
+  locator: The exact character and Japanese corpus rank on the original one-based CSV source line.
+  revision: '2026-12-03'
+  snapshotHash: 59a67cc30fbc863acf2632dd4fe717e66fa038f533f0506d0c9e8481b463d89d
+  retrievedAt: '2026-12-03T18:58:14Z'
+  supports:
+  - Japanese media corpus kanji ranks and the selected non-Jōyō editorial priorities.
+- id: kanjidic2-mnemonic-meanings-2026-332
+  source: kanjidic2-selected-meanings-2026-332
+  url: https://www.edrdg.org/kanjidic/kanjidic2.xml.gz
+  externalId: KANJIDIC2 compressed XML
+  locator: Exact selected English meaning element under character/literal; only individually reviewed mnemonic target senses are selected.
+  revision: file-4/database-2026-332
+  snapshotHash: 65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4
+  retrievedAt: '2026-12-03T19:32:36Z'
+  supports:
+  - The individually selected English target meaning for each reviewed non-Jōyō fictional mnemonic.
+- id: codh-tensho-te00001-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00001/
+  externalId: TE00001
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00001
+  snapshotHash: bf1aa3d296a95473a5f71dea021c7618fed4d7fe41379030a0af6573100ec884
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00002-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00002/
+  externalId: TE00002
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00002
+  snapshotHash: 7b8cc4d7bdce1fecd51579ee8207842d49ec7ca00302353c49dd4c2473a6228e
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00003-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00003/
+  externalId: TE00003
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00003
+  snapshotHash: 28b3fb99e0333b2168f8891cb5d784326118d55cd23591c0d3ea2fb0a4d8e779
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00004-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00004/
+  externalId: TE00004
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00004
+  snapshotHash: 587bcb950a00f3efa5422cc727f02dbbb09cccb651a0a51a75a4aa6db4372217
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00005-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00005/
+  externalId: TE00005
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00005
+  snapshotHash: 2d315a82817bbaf8f573642ef4b0620e3c3c39001ad5994860ba58de97ae0089
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00006-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00006/
+  externalId: TE00006
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00006
+  snapshotHash: c0dc7b60cd1d3985e7054dc0db58049185aa05cf582ff64ec56b8acd5a5e9bf7
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00007-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00007/
+  externalId: TE00007
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00007
+  snapshotHash: dcc35add8aab2da85f7f1357b8acf0ea1b8133fd2243682471d6caecc7eceb03
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00008-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00008/
+  externalId: TE00008
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00008
+  snapshotHash: 4f7948377545c1044f0e80d989dd84a2a9311d8de494a1442b22bd609bc84ccc
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00009-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00009/
+  externalId: TE00009
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00009
+  snapshotHash: 15e07c47c0c54a3fc4fbbc37eb1438dbca190d2e27ad89482d1402381bbfca4a
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00010-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00010/
+  externalId: TE00010
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00010
+  snapshotHash: f481722da06ad221cf9938f631f63ceb805b545ce1a29fdf3736b71ed6e67810
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00011-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00011/
+  externalId: TE00011
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00011
+  snapshotHash: 5a5626926bf24123452590022eca3e34d92d14d1a8650bb6daaacc3a471bc919
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00012-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00012/
+  externalId: TE00012
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00012
+  snapshotHash: cfa3108effe2dcd0a4094349892cd6efeb418bc74ed8df8e56188cbc6bbc58fd
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00013-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00013/
+  externalId: TE00013
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00013
+  snapshotHash: 5c4fbab995683576b3b10692940c27575674c9e5e015801666bb24ecc6e771df
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00014-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00014/
+  externalId: TE00014
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00014
+  snapshotHash: 68b917c25c69da1d28fa4ed2aa63eeef79052ebec6693e7e79b05fc92be8745f
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00015-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00015/
+  externalId: TE00015
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00015
+  snapshotHash: 09588ed7ff84b567cfbe112fc3b688cfb1cb2cee385bbf5b33072e8ce11df423
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00016-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00016/
+  externalId: TE00016
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00016
+  snapshotHash: 52463e06d0a3369c194c42da7e70df8b1f5f5533231740ecd1ef4e80f40e38c6
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00017-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00017/
+  externalId: TE00017
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00017
+  snapshotHash: 0fa86d9e0300152b94410dc02379bcb5b945c4e9a5d24d39b7eab99acc8e1feb
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00018-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00018/
+  externalId: TE00018
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00018
+  snapshotHash: fc1adfe1d35771513ed5508ca0ec790d597395fc076ae34ee21ddbfd7b01fc55
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00019-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00019/
+  externalId: TE00019
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00019
+  snapshotHash: 8190882d462f32697dc70b93ab22322733ee43353aff4211b748cf2eea1816b6
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00020-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00020/
+  externalId: TE00020
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00020
+  snapshotHash: f29134116355b318188d6c32f6e75d6c845998b022c5279c3022a31bdc57d917
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00021-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00021/
+  externalId: TE00021
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00021
+  snapshotHash: da2e2344057ac471dab804d818d322042405d0defc223901628490bb8bd96ca5
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00024-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00024/
+  externalId: TE00024
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00024
+  snapshotHash: c38dcfbbb966e0504f3fa78959d380147c71f72991d4db8612d6497d11524e4e
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00025-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00025/
+  externalId: TE00025
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00025
+  snapshotHash: 30630d81f9474dc52d12bd43e2442d9646022114e07cb0dd9861f6e520a1e024
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00026-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00026/
+  externalId: TE00026
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00026
+  snapshotHash: 80c50e5a159042a84cc026669a58b08ec65d96382984df5e614e91c4ae0c7fa3
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00027-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00027/
+  externalId: TE00027
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00027
+  snapshotHash: b3904bb56720b9b722e88b9a2881c5ab5a0ed6b18ceda26a5863be3b9fc7e47b
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00028-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00028/
+  externalId: TE00028
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00028
+  snapshotHash: f3b797f9cf9c5e3121b7fad4f808a4fe4e39ff456a499610a1df1eb7fe37a38b
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00029-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00029/
+  externalId: TE00029
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00029
+  snapshotHash: 56cef1b67563ccfcc03fdb798a499671d4c0f30fe953ee3f198d8033f23c6076
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00030-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00030/
+  externalId: TE00030
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00030
+  snapshotHash: be78818d40cf734f1981ec0a46b51f35fdd5896e63907c12658446711b74f739
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00031-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00031/
+  externalId: TE00031
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00031
+  snapshotHash: 8ad924ae4b15af9c8007b9cb2d06d21f92f5c50ac504a3400f4e59fc8920b653
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00032-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00032/
+  externalId: TE00032
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00032
+  snapshotHash: 4af27e6abd68d33154d90229ce721bd7aad97cf925417a46b24d92481198bbac
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00033-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00033/
+  externalId: TE00033
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00033
+  snapshotHash: 854f7e5526c527ac1393880a01a6159aeb713b0b20d47a8c88a9b1b4788ee106
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00034-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00034/
+  externalId: TE00034
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00034
+  snapshotHash: 0b022e7d430f43e5383f4d3518daa8ad4694307ed85937740890d6964fac6445
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00035-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00035/
+  externalId: TE00035
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00035
+  snapshotHash: 0a8f55213da6143e50c7493ef32ed61f25f13d2f3bdcec4e4df3bfe5f9cb0fbd
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00036-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00036/
+  externalId: TE00036
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00036
+  snapshotHash: 90c6171a50df5564856465411868795fd1cc3f520f54935f73d207445f184dbb
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00037-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00037/
+  externalId: TE00037
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00037
+  snapshotHash: 63e204b09ea57be8bcd43618dc86754801751f402c24a9938d280641b4fcd145
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
+- id: codh-tensho-te00038-book-index
+  source: codh-tensho-v2-commercial-catalogue
+  url: https://codh.rois.ac.jp/tensho/book/TE00038/
+  externalId: TE00038
+  locator: CODH work frequency table and its exact Unicode anchors
+  revision: v2/TE00038
+  snapshotHash: 907df902d0102ca55e4a74edc781e072c5704e5800e30d325228cbb1a1da604e
+  retrievedAt: '2026-12-03T18:52:11Z'
+  supports:
+  - Source-assigned head-character scalars and counts of linked seal-script crops in this catalogue part.
 - id: codh-te00039-history-index
   source: codh-tensho-v2-te00039-reference-index
   url: https://codh.rois.ac.jp/tensho/book/TE00039/
@@ -71285,3 +71786,475 @@ references:
   retrievedAt: '2026-12-03T17:05:08.478Z'
   supports:
   - Defines 意図 as intention.
+- id: kanjipedia-origin-u5b09
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0001273500
+  externalId: 嬉
+  locator: なりたち（角川新字源 改訂新版） and 意味 ①, 嬉
+  revision: >-
+    page retrieved 2026-12-03;
+    sha256=e62284d19b6c8d8149db8752ad0f11f5a164fb208d9e2adb2bcee866b53ca64a
+  snapshotHash: e62284d19b6c8d8149db8752ad0f11f5a164fb208d9e2adb2bcee866b53ca64a
+  retrievedAt: '2026-12-03T19:56:37.454Z'
+  supports:
+  - >-
+    Analyzes 嬉 as 女 plus 喜, with 喜 contributing sound and the sense of rejoicing. Meaning ① gives
+    ‘glad’.
+- id: cuhk-origin-u5b09
+  source: cuhk-lexis-kanji-history
+  url: https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%AC%89
+  externalId: 嬉
+  locator: 形義通解, 嬉, 詳解 and 《合集》2726
+  revision: >-
+    形義通解 HTML table retrieved 2026-12-03;
+    raw-sha256=90f22114b49744091218541f2ef1ed636d43b32b7855557c32f1a6e905d5c125;
+    section-sha256=e23369192d5afc9ac3792e93f9c314467a9ce304fd0e84bed945abef7d9edd2c
+  snapshotHash: e23369192d5afc9ac3792e93f9c314467a9ce304fd0e84bed945abef7d9edd2c
+  retrievedAt: '2026-12-03T19:56:40.006Z'
+  supports:
+  - >-
+    Reads 女 with phonetic 喜 in the oracle-bone form, glosses it as beauty of appearance, and cites
+    its use as a personal name. Reports Jao Tsung-i’s distinction from a later character used for
+    play.
+- id: origin-word-5b09-3057-3044
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kotoba/0001273900
+  externalId: 嬉しい
+  locator: 嬉しい, 語釈
+  revision: page retrieved 2026-12-03
+  snapshotHash: 7ae043bcd4fe486c3bf316feeb81347cb9f4046217ecb49be456d4c28b111f68
+  retrievedAt: '2026-12-03T19:56:37.461Z'
+  supports:
+  - The adjective means glad or happy.
+- id: kanjipedia-origin-u5618
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0001445000
+  externalId: 噓
+  locator: 異体字 and 意味 ①, ③, 噓
+  revision: >-
+    page retrieved 2026-12-03;
+    sha256=2c38d8a66f6f06afcfca08445e7aaf19aaa3f5d396bcb8d582693474934b59f7
+  snapshotHash: 2c38d8a66f6f06afcfca08445e7aaf19aaa3f5d396bcb8d582693474934b59f7
+  retrievedAt: '2026-12-03T19:56:37.979Z'
+  supports:
+  - >-
+    Lists exact glyph 嘘 as a variant of 噓 and identifies exhalation and the Japanese senses of
+    falsehood.
+- id: cuhk-origin-u5618
+  source: cuhk-lexis-kanji-history
+  url: https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%99%93
+  externalId: 噓
+  locator: 形義通解, 噓; 詳解; 《說文》口部, 《玉篇》口部 and 《莊子．齊物論》
+  revision: >-
+    形義通解 HTML table retrieved 2026-12-03;
+    raw-sha256=463c7db6f2157ffffe7fb0d5e2117d03664c3edee9ecbe031f9b86181c288dd1;
+    section-sha256=beeaf41815540591ecabfb65b5f8822fb2b8d9519d215935b9db4f3943df1b77
+  snapshotHash: beeaf41815540591ecabfb65b5f8822fb2b8d9519d215935b9db4f3943df1b77
+  retrievedAt: '2026-12-03T19:56:39.917Z'
+  supports:
+  - Analyzes 噓 as 口 with phonetic 虛, gives slow exhalation, and cites early textual exhalation.
+- id: origin-word-5618-0001445500
+  source: kotobank-digital-daijisen
+  url: https://kotobank.jp/word/%E5%98%98-440021
+  externalId: 嘘
+  locator: デジタル大辞泉, 嘘, 語釈
+  revision: page retrieved 2026-12-03
+  snapshotHash: 359e721e6dbecf9e21f274fd640538ca1b64c556e46dc6d76462645a508c9ed3
+  retrievedAt: '2026-12-03T19:56:37.681Z'
+  supports:
+  - >-
+    Digital Daijisen lists the exact spelling 嘘 and reads it うそ, with falsehood or lie under sense
+    ①.
+- id: kanjipedia-origin-u5642
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0004390200
+  externalId: 噂
+  locator: なりたち（角川新字源 改訂新版） and 意味, 噂
+  revision: >-
+    page retrieved 2026-12-03;
+    sha256=684e1476900d22720ce51ed9dc20208f028fe39d5aa4c1139e0ebdcf49a3b6a1
+  snapshotHash: 684e1476900d22720ce51ed9dc20208f028fe39d5aa4c1139e0ebdcf49a3b6a1
+  retrievedAt: '2026-12-03T19:56:37.657Z'
+  supports:
+  - >-
+    Analyzes 噂 as 口 plus a phonetic component printed as an image and glosses its Japanese sense as
+    talk or rumor.
+- id: zdic-origin-u5642
+  source: zdic-classical-citation-only
+  url: https://zdic.net/hans/%E5%99%82
+  externalId: 噂
+  locator: 说文解字 and 说文解字注, 卷二, 口部; 康熙字典, 口字部, 《詩經・小雅・十月之交》
+  revision: >-
+    page retrieved 2026-12-03;
+    sha256=e3ab0a74fe16220e4cbf5ee004203c7e0c0bd20789ea04893dedadfba47c4e0c
+  snapshotHash: e3ab0a74fe16220e4cbf5ee004203c7e0c0bd20789ea04893dedadfba47c4e0c
+  retrievedAt: '2026-12-03T19:56:39.117Z'
+  supports:
+  - >-
+    The transmitted entry gives 口, phonetic 尊 and people talking together. The Kangxi transcription
+    cites the poem and its commentary. Duan questions the transmitted entry’s original status.
+- id: origin-word-5642-0004390600
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kotoba/0004390600
+  externalId: 噂
+  locator: 噂, 語釈
+  revision: page retrieved 2026-12-03
+  snapshotHash: 3582b34be222c30b9ba3e75b6e781d9af3846e3241fe5afa2dbc9a46c9e9a661
+  retrievedAt: '2026-12-03T19:56:37.676Z'
+  supports:
+  - >-
+    Defines うわさ as gossip about absent people or unverified matters, and as circulating unconfirmed
+    talk.
+- id: kanjipedia-origin-u53e9
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0002140300
+  externalId: 叩
+  locator: 意味 ① and ②, 叩
+  revision: >-
+    page retrieved 2026-12-03;
+    sha256=ce599d897470f87423213bb68d09b86c652cc4eb6767305fb1b8d37be10f6230
+  snapshotHash: ce599d897470f87423213bb68d09b86c652cc4eb6767305fb1b8d37be10f6230
+  retrievedAt: '2026-12-03T19:56:40.029Z'
+  supports:
+  - Gives ‘strike’ and ‘bow low’ as separate senses.
+- id: cuhk-origin-u53e9
+  source: cuhk-lexis-kanji-history
+  url: https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%8F%A9
+  externalId: 叩
+  locator: 形義通解, 叩, 詳解, 《玉篇》 and 《論語・憲問》
+  revision: >-
+    形義通解 HTML table retrieved 2026-12-03;
+    raw-sha256=2c733ed58f1c44b4770ab149491487ebbc164d8770e5f6c03ccf0bd6fc5fba20;
+    section-sha256=cbed952da6fa28c9ecd1b9ef2c17286c5df2757c75587e650d354faca878c803
+  snapshotHash: cbed952da6fa28c9ecd1b9ef2c17286c5df2757c75587e650d354faca878c803
+  retrievedAt: '2026-12-03T19:56:41.140Z'
+  supports:
+  - >-
+    Identifies kneeling 卩 and phonetic 口, marks the original sense uncertain, reports a striking
+    proposal and illustrates striking with the Analects.
+- id: origin-word-53e9-304f
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kotoba/0002140800
+  externalId: 叩く
+  locator: 叩く, 語釈
+  revision: page retrieved 2026-12-03
+  snapshotHash: 2fbd32df2a9a3d0f9bdbe73e7b68209bc17cbbdb72395ed911b6a127ce284780
+  retrievedAt: '2026-12-03T19:56:40.029Z'
+  supports:
+  - Defines 叩く as to hit or strike, including striking repeatedly.
+- id: kanjipedia-origin-u63c3
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0004078600
+  externalId: 揃
+  locator: なりたち（角川新字源 改訂新版） and 意味 ① and ②, 揃
+  revision: >-
+    page retrieved 2026-12-03;
+    sha256=c159ca5a4a7c11d961f2846fea93a61bc1336c7c9a339da50c4ffb293ccd2f7c
+  snapshotHash: c159ca5a4a7c11d961f2846fea93a61bc1336c7c9a339da50c4ffb293ccd2f7c
+  retrievedAt: '2026-12-03T19:56:40.030Z'
+  supports:
+  - >-
+    Identifies 手 and a phonetic element displayed as an image. Separately lists cutting and the
+    Japanese senses associated with そろう and そろえる.
+- id: zdic-origin-u63c3
+  source: zdic-classical-citation-only
+  url: https://zdic.net/hans/%E6%8F%83
+  externalId: 揃
+  locator: 说文解字, 卷十二, 手部; 康熙字典, 手字部, 《史記・魯周公世家》
+  revision: >-
+    page retrieved 2026-12-03;
+    sha256=790a35c814204ca48f190c082589cc307356ce5f0c23a05dabf998edcc67ac99
+  snapshotHash: 790a35c814204ca48f190c082589cc307356ce5f0c23a05dabf998edcc67ac99
+  retrievedAt: '2026-12-03T19:56:40.261Z'
+  supports:
+  - >-
+    The transmitted Shuowen gives 手 with phonetic 前. The Kangxi entry cites a story about the Duke
+    of Zhou trimming his nails.
+- id: origin-word-63c3-3046
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kotoba/0004079100
+  externalId: 揃う
+  locator: 揃う, 語釈
+  revision: page retrieved 2026-12-03
+  snapshotHash: 702802180a488b9a19f0926afde42ca8b71c06a5b61cd242ef44c7b5b8b4e95f
+  retrievedAt: '2026-12-03T19:56:40.029Z'
+  supports:
+  - >-
+    Defines the verb as coming to match in form or degree, or having every needed item or person
+    assembled.
+- id: kanjipedia-origin-u7dba
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0001270200
+  externalId: 綺
+  locator: 意味 ① and ②, 綺; なりたち（角川新字源 改訂新版）, phonetic 奇 only
+  revision: >-
+    page retrieved 2026-12-03;
+    sha256=49927265d9424277ee633bed641116cd39b5cc71571800038bc6d9674b4a659e
+  snapshotHash: 49927265d9424277ee633bed641116cd39b5cc71571800038bc6d9674b4a659e
+  retrievedAt: '2026-12-03T19:56:40.019Z'
+  supports:
+  - >-
+    Gives patterned silk, beauty, splendor and the compound 綺麗. Explicitly identifies 奇 as the sound
+    component. The page prints 人 as the first component in its formation prose.
+- id: cuhk-origin-u7dba
+  source: cuhk-lexis-kanji-history
+  url: https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%B6%BA
+  externalId: 綺
+  locator: 形義通解, 綺, 詳解 and 《說文》糸部
+  revision: >-
+    形義通解 HTML table retrieved 2026-12-03;
+    raw-sha256=4cccf85263f3739e85b33ed9ab64597c6c0a5e3b5aa03780a4c1cf339d678b3b;
+    section-sha256=a52e49f1fc21ab27a199974783a814a780ee47b55f85a1e35028dbf897ce3874
+  snapshotHash: a52e49f1fc21ab27a199974783a814a780ee47b55f85a1e35028dbf897ce3874
+  retrievedAt: '2026-12-03T19:56:41.285Z'
+  supports:
+  - >-
+    Analyzes 綺 with 糸 and phonetic 奇, gives figured silk as its early sense, and documents uses for
+    splendor or beauty.
+- id: origin-word-7dba-9e97
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kotoba/0001271300
+  externalId: 綺麗
+  locator: 綺麗, 語釈
+  revision: page retrieved 2026-12-03
+  snapshotHash: 7197fca55530391b238ed86a43bb9d31c7fc0286b478a19067ec72d84769b513
+  retrievedAt: '2026-12-03T19:56:40.044Z'
+  supports:
+  - Sense ① defines 綺麗 as beauty. The gloss here is limited to that sense.
+- id: kanjipedia-origin-u602f
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0001495100
+  externalId: 怯
+  locator: 意味, 怯
+  revision: >-
+    page retrieved 2026-12-03;
+    sha256=3b4fe50c0ae08234745d572b3ab74fd7eb23d42efe7327bc77520430a6e2c5e2
+  snapshotHash: 3b4fe50c0ae08234745d572b3ab74fd7eb23d42efe7327bc77520430a6e2c5e2
+  retrievedAt: '2026-12-03T19:56:41.304Z'
+  supports:
+  - Records fearful Japanese senses and the reading おびえる.
+- id: cuhk-origin-u602f
+  source: cuhk-lexis-kanji-history
+  url: https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%80%AF
+  externalId: 怯
+  locator: 形義通解, 怯; 《說文》犬部, 㹤 entry and Du Lin’s variant 怯
+  revision: >-
+    形義通解 HTML table retrieved 2026-12-03;
+    raw-sha256=f6c6325f562f13e56b97ba3efe4640a74e996cb91bdb589ee508f80d8988c069;
+    section-sha256=069ba46e40629a92c75a5a40b1cd76abb2be807d04258eeeeda16803f0b08b4a
+  snapshotHash: 069ba46e40629a92c75a5a40b1cd76abb2be807d04258eeeeda16803f0b08b4a
+  retrievedAt: '2026-12-03T19:56:42.537Z'
+  supports:
+  - >-
+    Quotes the analysis of 㹤 as 犬 with phonetic 去 and of 怯 as a form with 心 in place of 犬. Gives
+    fearfulness.
+- id: origin-word-602f-3048-308b
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kotoba/0001495500
+  externalId: 怯える
+  locator: 怯える, 語釈
+  revision: page retrieved 2026-12-03
+  snapshotHash: 263b938cd34a48036f4d271964e3e27f04fc1d627b8f0fbc2e2270338064a0a7
+  retrievedAt: '2026-12-03T19:56:41.294Z'
+  supports:
+  - Defines 怯える as being afraid, frightened, or intimidated.
+- id: kanjipedia-origin-u53f6
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0001476400
+  externalId: 叶
+  locator: 意味 and 参考, 叶
+  revision: >-
+    page retrieved 2026-12-03;
+    sha256=096292b29a5fd6a6a66366a5aa8cad37cc7ad5196e8200129f878e2e94562615
+  snapshotHash: 096292b29a5fd6a6a66366a5aa8cad37cc7ad5196e8200129f878e2e94562615
+  retrievedAt: '2026-12-03T19:56:41.309Z'
+  supports:
+  - Gives the Japanese sense of something working out as wished and labels 叶 as an old form of 協.
+- id: cuhk-origin-u53f6
+  source: cuhk-lexis-kanji-history
+  url: https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%8D%94
+  externalId: 協
+  locator: 形義通解, 協; 詳解; 《說文》劦部 and the alternate form 叶 ending with 从口
+  revision: >-
+    形義通解 HTML table retrieved 2026-12-03;
+    raw-sha256=d5fbb95809483ba93e51c68d9904415a55d27a224cdbad6dd3dd893395067940;
+    section-sha256=6dac4196aee338b61fe353264a0cc11e00f6449d5ab3bb02ac7459dac8dad2bd
+  snapshotHash: 6dac4196aee338b61fe353264a0cc11e00f6449d5ab3bb02ac7459dac8dad2bd
+  retrievedAt: '2026-12-03T19:56:43.185Z'
+  supports:
+  - The cited Shuowen glosses 協 as people in agreement and lists 叶 as its alternate form with 口.
+- id: sinica-form-u53f6
+  source: sinica-chardb-citation-only
+  url: https://chardb.iis.sinica.edu.tw/char/8175
+  externalId: '8175'
+  locator: 漢字「叶」：基本資料, U+53F6, 字義 ①–②
+  revision: >-
+    page retrieved 2026-12-03;
+    sha256=5c6f6b551d4369ffe6b2c3925132c49370459e346f06d381985d2b5f92a6a21b
+  snapshotHash: 5c6f6b551d4369ffe6b2c3925132c49370459e346f06d381985d2b5f92a6a21b
+  retrievedAt: '2026-12-03T19:56:42.107Z'
+  supports:
+  - Separately identifies 叶 as equivalent to 協 and as the simplified Chinese form of 葉.
+- id: origin-word-53f6-3046
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kotoba/0001476700
+  externalId: 叶う
+  locator: 叶う, 語釈
+  revision: page retrieved 2026-12-03
+  snapshotHash: 2b480ce65d6d80ff14f9d7ee5291efa035e8dc2d1118e88833ba31bbf1b503ce
+  retrievedAt: '2026-12-03T19:56:41.309Z'
+  supports:
+  - Defines 叶う as a wish or hope being realized.
+- id: kanjipedia-origin-u4f0a
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0000119800
+  externalId: 伊
+  locator: なりたち（角川新字源 改訂新版）, 伊
+  revision: >-
+    page retrieved 2026-12-03;
+    sha256=485c343ec8b6493eebffbf45053c25294dc663947a3b599346a573b2c2bb989b
+  snapshotHash: 485c343ec8b6493eebffbf45053c25294dc663947a3b599346a573b2c2bb989b
+  retrievedAt: '2026-12-03T19:56:41.309Z'
+  supports:
+  - >-
+    Identifies 人 and phonetic 尹 and treats the river name as the starting point of the character’s
+    history.
+- id: cuhk-origin-u4f0a
+  source: cuhk-lexis-kanji-history
+  url: https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E4%BC%8A
+  externalId: 伊
+  locator: 形義通解, 伊, 詳解; oracle-bone 伊尹 and 敔簋 bronze vessel
+  revision: >-
+    形義通解 HTML table retrieved 2026-12-03;
+    raw-sha256=5a1b7ff42fb31439b04b8ca1394910dcfda8246a721d568e01cbcb79b3e07476;
+    section-sha256=e989cf8dae85c60d931653589b9329eda9f498d53222b892b32fb83c557d5225
+  snapshotHash: e989cf8dae85c60d931653589b9329eda9f498d53222b892b32fb83c557d5225
+  retrievedAt: '2026-12-03T19:56:43.428Z'
+  supports:
+  - >-
+    Identifies 人 and phonetic 尹 in the early forms and discusses the oracle-bone use for Yi Yin and
+    the bronze use for the Yi River.
+- id: origin-word-4f0a-8c46
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kotoba/0000120400
+  externalId: 伊豆
+  locator: 伊豆, 語釈
+  revision: page retrieved 2026-12-03
+  snapshotHash: 32ca7b9faa2a2fff7c5d001c365aab3f7550c751df8ded088da5717cd9b7704f
+  retrievedAt: '2026-12-03T19:56:43.447Z'
+  supports:
+  - Verifies the place name 伊豆 and its reading いず.
+- id: kanjipedia-origin-u7e4b
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0001821100
+  externalId: 繫
+  locator: 異体字, なりたち（角川新字源 改訂新版）, and 意味 ①, 繫
+  revision: >-
+    page retrieved 2026-12-03;
+    sha256=26acfc6348fb39f846cb9e1c932a73540527ba45cbea439b06e2fbda58a47950
+  snapshotHash: 26acfc6348fb39f846cb9e1c932a73540527ba45cbea439b06e2fbda58a47950
+  retrievedAt: '2026-12-03T19:56:43.447Z'
+  supports:
+  - >-
+    Lists exact glyph 繋 as a variant of 繫. Analyzes 繫 as 糸 with a phonetic upper part transcribed 𣪠
+    and defines the Japanese connection sense.
+- id: cuhk-origin-u7e4b
+  source: cuhk-lexis-kanji-history
+  url: https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%B9%AB
+  externalId: 繫
+  locator: 形義通解, 繫, 詳解 and 《說文》糸部
+  revision: >-
+    形義通解 HTML table retrieved 2026-12-03;
+    raw-sha256=6fd45475d1c96811d4bce9d4dc82bcd23cb534246c8481286b0db29438e942a0;
+    section-sha256=2ac9bb246401b81d81021a1b17ccb0e6c84c60c50f9f938d500daee7b7cd63c2
+  snapshotHash: 2ac9bb246401b81d81021a1b17ccb0e6c84c60c50f9f938d500daee7b7cd63c2
+  retrievedAt: '2026-12-03T19:56:44.633Z'
+  supports:
+  - >-
+    Identifies 糸 and the phonetic upper part transcribed 毄 and gives binding or fastening as the
+    early meaning.
+- id: origin-word-7e4b-3050
+  source: kotobank-digital-daijisen
+  url: https://kotobank.jp/word/%E7%B9%8B%E3%81%90-572081
+  externalId: 繋ぐ
+  locator: デジタル大辞泉, つな・ぐ, senses 1㋐, 3 and 4
+  revision: page retrieved 2026-12-03
+  snapshotHash: e836db19a535eeee4a981b5f734a14b5df793f833b93f82d192f03a955843f41
+  retrievedAt: '2026-12-03T19:56:43.470Z'
+  supports:
+  - Digital Daijisen lists exact spelling 繋ぐ and reads it つなぐ, with senses of fastening and joining.
+- id: kanjipedia-origin-u5446
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0006338700
+  externalId: 呆
+  locator: 意味 ① and ②, 呆
+  revision: >-
+    page retrieved 2026-12-03;
+    sha256=c7337c7428e17592a247372d20b373da9d2c22275a38c3a6430d7e931c9b59d7
+  snapshotHash: c7337c7428e17592a247372d20b373da9d2c22275a38c3a6430d7e931c9b59d7
+  retrievedAt: '2026-12-03T19:56:43.450Z'
+  supports:
+  - Distinguishes foolishness or being dazed from the Japanese sense of being taken aback.
+- id: cuhk-origin-u5446
+  source: cuhk-lexis-kanji-history
+  url: https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%91%86
+  externalId: 呆
+  locator: 形義通解, 呆, 詳解; Gong Tianting’s 范張雞黍 and 古今小說・陳御史巧勘金釵鈿
+  revision: >-
+    形義通解 HTML table retrieved 2026-12-03;
+    raw-sha256=0ee0e54b70295905a48e0dd98e3efc297fcf21a5dbd88bbb53043652fb6ecc63;
+    section-sha256=a6953d6d1793e5ac0f15b75f5f847d49d70887580689049b99bdef33ae9fda94
+  snapshotHash: a6953d6d1793e5ac0f15b75f5f847d49d70887580689049b99bdef33ae9fda94
+  retrievedAt: '2026-12-03T19:56:44.769Z'
+  supports:
+  - >-
+    Describes 口 with 木 and gives a Yuan play for foolishness and a later story for being momentarily
+    dazed.
+- id: origin-word-5446-308c-308b
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kotoba/0006339100
+  externalId: 呆れる
+  locator: 呆れる, 語釈
+  revision: page retrieved 2026-12-03
+  snapshotHash: d8774e5ce677b5fd51dbd89d279c172c542d8fdbed793c087727681e5b2122c8
+  retrievedAt: '2026-12-03T19:56:43.450Z'
+  supports:
+  - Sense ① defines 呆れる as being taken aback by something unexpected.
+- id: kanjipedia-origin-u6fe1
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0003091900
+  externalId: 濡
+  locator: なりたち（角川新字源 改訂新版） and 意味 ①, 濡
+  revision: >-
+    page retrieved 2026-12-03;
+    sha256=eef356cc9f2433dcfabcb3003961e86585ba80a3eaa53fda91a66a3aca4c156b
+  snapshotHash: eef356cc9f2433dcfabcb3003961e86585ba80a3eaa53fda91a66a3aca4c156b
+  retrievedAt: '2026-12-03T19:56:43.436Z'
+  supports:
+  - >-
+    Identifies water and phonetic 需, reports a river name and a borrowing for wetness, and lists the
+    Japanese wetness sense.
+- id: zdic-origin-u6fe1
+  source: zdic-classical-citation-only
+  url: https://zdic.net/hans/%E6%BF%A1
+  externalId: 濡
+  locator: 说文解字, 卷十一, 水部; 國語辭典, 動 ①, 《詩經・邶風・匏有苦葉》
+  revision: >-
+    page retrieved 2026-12-03;
+    sha256=44cf620bc750275c16b6aeca7fe599b364381da3dba245505463f672bc785bac
+  snapshotHash: 44cf620bc750275c16b6aeca7fe599b364381da3dba245505463f672bc785bac
+  retrievedAt: '2026-12-03T19:56:43.691Z'
+  supports:
+  - >-
+    The transmitted Shuowen identifies water and phonetic 需 and records a river; the historical
+    example from the Book of Songs attests the wetting sense.
+- id: origin-word-6fe1-308c-308b
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kotoba/0003093000
+  externalId: 濡れる
+  locator: 濡れる, 語釈
+  revision: page retrieved 2026-12-03
+  snapshotHash: 0c8492881f6223997af272d7f3266d338596b66a47e71ec718203946fec6899b
+  retrievedAt: '2026-12-03T19:56:44.776Z'
+  supports:
+  - Sense ① defines 濡れる as becoming wet or soaked.

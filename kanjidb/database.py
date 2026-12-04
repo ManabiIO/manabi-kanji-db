@@ -11,7 +11,7 @@ import unicodedata
 from pathlib import Path
 from typing import Any
 
-from . import codh_history, joyo_main_table
+from . import codh_catalogue, codh_history, joyo_main_table
 from .validation import (
     ValidationError, load_project, validate, need, exact_keys, nonempty, is_scalar,
     parse_reading_example_evidence,
@@ -262,6 +262,7 @@ def input_files(root: Path) -> list[Path]:
     paths = [root / "sources" / "registry.yaml", root / "data" / "joyo-printed-form-pairs.tsv",
              root / joyo_main_table.CANONICAL_PATH]
     paths.extend(codh_history.input_paths(root))
+    paths.extend(codh_catalogue.input_paths(root))
     paths.extend(sorted((root / "content").rglob("*.yaml")))
     paths.extend(sorted((root / "data").rglob("*.yaml")))
     paths.extend(sorted((root / "intake").rglob("*.yaml")))

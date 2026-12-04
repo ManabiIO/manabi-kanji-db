@@ -1,0 +1,58 @@
+---
+id: story-en-u60b6
+kind: mnemonic
+subject:
+  type: character
+  literal: 悶
+  codepoint: U+60B6
+revision: f6c16b7d1487ae3ccadff75bced8271126e02229612de1ac089751b3b981d774
+localizedRevision: c34a971e06053a01cd760458cb0c05e3430a8f7ac6998c70b732be1627e90e88
+status: approved
+claimText: The gate shuts behind my dog with my keys on his collar. Waiting outside, I feel my heart hammer with
+  worry.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='悶']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-60b6
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:060b6-g1; strokes=kvg:060b6-s1,kvg:060b6-s2,kvg:060b6-s3,kvg:060b6-s4,kvg:060b6-s5,kvg:060b6-s6,kvg:060b6-s7,kvg:060b6-s8
+- reference: kanjivg-60b6
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:060b6-g4; strokes=kvg:060b6-s10,kvg:060b6-s11,kvg:060b6-s12,kvg:060b6-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex (/root/mnemonic_qa)
+  reviewedAt: '2026-12-03T19:32:36.950Z'
+  claimRevision: f6c16b7d1487ae3ccadff75bced8271126e02229612de1ac089751b3b981d774
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fef03005463cbb586e9b2cad42f7862f3f9c1719f0fb7c8ffa5a875014919674|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fef03005463cbb586e9b2cad42f7862f3f9c1719f0fb7c8ffa5a875014919674
+  rationale: The closed gate and beating heart jointly motivate the stated worry. The scene retrieves the selected
+    sense without turning the written components into historical explanation.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='悶']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-60b6
+    occurrence: kvg:060b6-g1
+    labelClaim: visual-u9580-gate
+    authoredForm: 門
+    crosswalk: null
+  - structure: kv-60b6
+    occurrence: kvg:060b6-g4
+    labelClaim: visual-u5fc3-heart
+    authoredForm: 心
+    crosswalk: null
+  fiction: true
+  textRevision: c34a971e06053a01cd760458cb0c05e3430a8f7ac6998c70b732be1627e90e88

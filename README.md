@@ -73,7 +73,8 @@ that revision's `learner-checksum.txt`.
 ```sh
 python -m kanjidb verify-learner /path/to/installed/manabi-kanji.sqlite --sha256 "$expected_sha256" \
   --require-current-history-ids --require-visual-names \
-  --require-official-joyo-examples --require-historical-references
+  --require-official-joyo-examples --require-historical-references --require-historical-catalogue \
+  --require-priority-cohort --require-japanese-structure
 ```
 
 The verifier opens that file read-only, checks SQLite integrity, and confirms
@@ -89,6 +90,62 @@ checksum from its own release and omit the current-projection flags.
 The radical display head is the first form in both metadata views.
 When the Japanese display glyph differs from the Unicode radical identity,
 `canonicalGlyph` carries that identity, as in 川/巛 and 青/靑.
+
+### Japanese character structure
+
+The `japanese_structure` table records BabelStone IDS data with an explicit
+Japanese source flag, matched to the exact KANJIDIC2 scalar. It describes
+written layout, not component meaning, sound, stroke order, or history. Exact
+encoded operands and their paths can be queried separately:
+
+```sql
+SELECT char(scalar) AS character, status, ids, source_flags, source_line,
+       source_field, reference_id
+FROM japanese_structure
+WHERE scalar = unicode('巽');
+
+SELECT char(scalar) AS character, position_path
+FROM japanese_ids_component
+WHERE component_scalar = unicode('己')
+ORDER BY scalar, position_path;
+```
+
+The source-specific waiver and upstream lineage are recorded in
+[`JAPANESE-STRUCTURE-NOTICE.md`](source-notices/JAPANESE-STRUCTURE-NOTICE.md).
+
+### Editorial priority cohort
+
+The learner indexes all 2,136 Jōyō characters and the 1,000 most frequent
+non-Jōyō characters in the pinned Jiten kanji ranking. It intersects Jiten's
+Japanese media corpus with exact KANJIDIC2 scalars, excludes grades 1–6 and 8
+from the non-Jōyō selection, and breaks rank ties by Unicode scalar.
+KANJIDIC2's newspaper frequency ranking covers 464 entries outside Jōyō.
+The Jiten snapshot provides the broader coverage needed for this selection.
+The two frequency ranks remain in separate columns.
+
+```sql
+SELECT char(p.scalar) AS character, p.cohort, p.cohort_position,
+       p.kanjidic_grade, p.kanjidic_frequency_rank, p.jiten_rank,
+       p.jiten_source_line, r.url, r.snapshot_hash
+FROM learner_priority_character p
+JOIN reference r ON r.id = p.jiten_reference_id
+WHERE p.cohort = 'frequent-non-joyo'
+ORDER BY p.cohort_position;
+```
+
+```sh
+python scripts/audit_component_coverage.py --learner --priority-cohort dist/manabi-kanji.sqlite
+```
+
+Add `--summary-only` for totals. The `priority` total is the sum of `joyo` and
+`frequent-non-joyo`. Each row gives membership, corpus rank and source
+location, available evidence, and missing audit features. Membership marks
+the editorial target. Approval-backed history requires an exact English
+origin claim on the card. Approval-backed mnemonics require displayed text
+that matches an approved fictional story. An IDS structure or historical
+form reference can be available while either kind of text is still missing.
+
+[Frequency data and attribution](source-notices/JITEN-KANJI-FREQUENCY-NOTICE.md)
 
 ### Inspecting learner coverage
 
@@ -129,10 +186,11 @@ ranked entries outside jōyō. Entries without a rank still count in their grade
 and dictionary totals. The report counts each character once per feature. Features
 can overlap. Drawings outside the dictionary are counted separately. A card
 vocabulary example, a reading example with an approved aligned citation,
-and a third-column official Jōyō example have separate counts. CODH seal-script
-references are counted once per exact character scalar, including entries with
-no drawing or explainer card. Historical art in radical metadata is outside
-the per-character historical-form count.
+and a third-column official Jōyō example have separate counts. The audit
+counts the TE00039 references, the additional seal-script catalogue references,
+and their union, each by exact dictionary scalar. All three include entries
+without drawings or explainer cards. Historical art in radical metadata stays
+separate from these per-character counts.
 
 To find all dictionary members of a classical radical family, including entries
 without drawings, query `kanjidic_classical_radical` by `radical_number`.
@@ -179,6 +237,32 @@ FROM historical_form_reference
 WHERE scalar = 0x4E0B
 ORDER BY work_id, scan_id, x, y;
 ```
+
+The `historical_print_reference` view also searches 36 additional CODH
+CC BY-SA 4.0 work indexes, alongside TE00039. It gives one record per
+published catalogue part and source-assigned scalar, with the exact
+book entry, gallery section, and source reference. Records marked
+`seal-script-scan-coordinates` also have individual scan and crop
+records in `historical_form_reference`. For the other works, the gallery
+provides the publisher's scans or crops. Join their `work_id` to
+`historical_catalogue_work.id` for the original holder, scan publisher,
+catalogue URLs and pinned work-index digest.
+
+```sql
+SELECT work_id, title, reference_kind, assignment_method, assigned_crop_count,
+       catalogue_entry_url, gallery_url, reference_id
+FROM historical_print_reference
+WHERE scalar = 0xFA19
+ORDER BY work_id;
+```
+
+The scalar must match the CODH assignment exactly. For example, 神 maps to
+TE00002 and TE00033 and 神 has different work entries. CODH can assign a
+head character by approximation or by interpretation. Two series for
+偏類六書通 reflect different grouping policies and may share images.
+These references document the provider's seal-script examples. Claims about
+a character's historical origin are recorded separately in
+`approved_claim`. See [the source notice](source-notices/CODH-TENSHO-catalogue.txt).
 
 ### Updating the reading policy
 

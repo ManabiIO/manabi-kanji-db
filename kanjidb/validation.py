@@ -502,8 +502,14 @@ def _validate_story(
         need(label is not None, root, f"{field}.labelClaim", "unknown label claim")
         need(label["kind"] == "visual-name" and label["subject"]["type"] == "component", root,
              f"{field}.labelClaim", "must bind to a component visual-name claim")
-        need(label["subject"]["id"] == occurrence["component"], root, f"{field}.labelClaim",
-             "label claim does not name the bound occurrence's component")
+        canonical_original = occurrence.get("attributes", {}).get("original")
+        label_uses_source_original = (
+            isinstance(canonical_original, str) and len(canonical_original) == 1
+            and label["subject"]["id"] == f"cmp-u{ord(canonical_original):x}"
+            and struct["source"].startswith("kanjivg-")
+        )
+        need(label["subject"]["id"] == occurrence["component"] or label_uses_source_original, root,
+             f"{field}.labelClaim", "label claim must name the rendered component or its exact KanjiVG original form")
         if claim["status"] == "approved":
             need(label["status"] == "approved", root, f"{field}.labelClaim", "approved story requires a currently approved label")
             need(label["locale"] == claim["locale"] and label["targetLanguage"] == claim["targetLanguage"], root,
@@ -517,12 +523,13 @@ def validate(root: Path, *, preloaded: tuple | None = None) -> tuple[int, int, i
     else:
         claims, sources, refs, imported = preloaded
     # Import adapters and release builds share the same semantic contract.
-    from . import codh_history, joyo_main_table
+    from . import codh_catalogue, codh_history, joyo_main_table
     from .database import _assets, _imports, _intake, _imported_candidates
     if imported is None:
         imported = _imports(root, sources)
         joyo_main_table.load(root, sources, refs)
     codh_history.validate_input_registry(root, sources, refs)
+    codh_catalogue.validate_input_registry(root, sources, refs)
     _intake(root, refs)
     _imported_candidates(root, sources, refs)
     assets = _assets(root, sources, refs)

@@ -1,0 +1,58 @@
+---
+id: story-en-u6c72
+kind: mnemonic
+subject:
+  type: character
+  literal: 汲
+  codepoint: U+6C72
+revision: fcc2f4584ffa54f14d59d2c3e2ae970e54a1c7ece7e1d7cb699994ba2b160ec8
+localizedRevision: 60844d9ed5bc196e932c58eebfb277e394e65ac5bce95c1f8f07b6d77b89d712
+status: approved
+claimText: The water at the bottom of the well is just out of reach. I tie my belt to the bucket and draw it up
+  brimming.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='汲']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6c72
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06c72-g1; strokes=kvg:06c72-s1,kvg:06c72-s2,kvg:06c72-s3
+- reference: kanjivg-6c72
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06c72-g2; strokes=kvg:06c72-s4,kvg:06c72-s5,kvg:06c72-s6,kvg:06c72-s7
+review:
+  state: approved
+  reviewer: OpenAI Codex (/root/mnemonic_qa)
+  reviewedAt: '2026-12-03T19:32:36.950Z'
+  claimRevision: fcc2f4584ffa54f14d59d2c3e2ae970e54a1c7ece7e1d7cb699994ba2b160ec8
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:97c4790ead6862ed654d8e49f9e2b86f9748674d4d7b5810836857ef250a176c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:97c4790ead6862ed654d8e49f9e2b86f9748674d4d7b5810836857ef250a176c
+  rationale: Water that is out of reach leads directly to drawing up a full bucket. The visible water form 氵 uses
+    the reviewed canonical 水 cue.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='汲']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6c72
+    occurrence: kvg:06c72-g1
+    labelClaim: visual-u6c35-water
+    authoredForm: 氵
+    crosswalk: null
+  - structure: kv-6c72
+    occurrence: kvg:06c72-g2
+    labelClaim: visual-u53ca-reach
+    authoredForm: 及
+    crosswalk: null
+  fiction: true
+  textRevision: 60844d9ed5bc196e932c58eebfb277e394e65ac5bce95c1f8f07b6d77b89d712

@@ -12,7 +12,10 @@ import zlib
 from contextlib import closing
 from urllib.request import urlopen
 
-from . import codh_history, database, joyo_main_table, learner_explainer, learner_geometry, learner_kanjidic
+from . import (
+    codh_catalogue, codh_history, database, joyo_main_table, learner_explainer, learner_geometry, learner_kanjidic,
+    learner_priority, learner_structure,
+)
 from .learner_metadata import (
     ASSET_NAME, COMPOUND_EVIDENCE_ASSET, project_compound_readings, release_metadata,
 )
@@ -276,7 +279,9 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
         staged = folder / "learner.sqlite"
         with closing(sqlite3.connect(staged)) as conn, closing(sqlite3.connect(review_path)) as review:
             conn.executescript(f"PRAGMA page_size=4096; PRAGMA foreign_keys=ON; PRAGMA application_id={APPLICATION_ID}; PRAGMA user_version={SCHEMA_VERSION};")
-            conn.executescript(learner_kanjidic.SCHEMA + learner_explainer.SCHEMA + codh_history.SCHEMA)
+            conn.executescript(learner_kanjidic.SCHEMA + learner_explainer.SCHEMA
+                               + codh_history.SCHEMA + codh_catalogue.SCHEMA
+                               + learner_priority.SCHEMA + learner_structure.SCHEMA)
             ranked_characters = set()
             literals = learner_kanjidic.import_baseline(
                 conn, paths["kanjidic2.xml.gz"], policy["records"], ranked_characters=ranked_characters
@@ -290,15 +295,22 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
                 conn.execute("INSERT INTO asset VALUES (?,?)", (COMPOUND_EVIDENCE_ASSET, compact_json(evidence).encode()))
             references = {ref for field, ref, _ in citations if CITATION_TARGETS[field][0] == "reference"}
             references.add(codh_history.REFERENCE_ID)
+            references.update(codh_catalogue.reference_ids())
+            references.update((learner_priority.REFERENCE_ID, learner_structure.REFERENCE_ID))
             approved_projection(conn, review, references)
             official = joyo_main_table.verify_projection(conn)
             codh_history.verify_source_binding(conn)
             historical = codh_history.build_historical_references(conn, root)
+            catalogue = codh_catalogue.build_catalogue(conn, root)
+            learner_priority.verify_source_binding(conn)
+            priority = learner_priority.build_priority(conn, root)
+            learner_structure.verify_source_binding(conn)
+            structure = learner_structure.build_structure(conn, root)
             verify_metadata_citations(conn, citations)
             info = learner_explainer.import_explainer(conn, review, root, paths["kanji-explanations.zip"],
                                                       paths["kanjivg.tar.gz"], literals, ranked_characters)
             info.update(inputHashes={k: pin[0] for k, pin in INPUTS.items()}, dictionaryCharacters=len(literals))
-            info.update(official | historical)
+            info.update(official | historical | catalogue | priority | structure)
             conn.execute("INSERT INTO metadata VALUES ('explainer',?)", (compact_json(info),))
             for path in sorted((root / "source-notices").rglob("*")):
                 if path.is_file():
@@ -333,7 +345,8 @@ def verify_integrity(conn):
 
 def verify_optional_projections(
     conn, root, *, require_visual_names=False, require_official_joyo_examples=False,
-    require_historical_references=False,
+    require_historical_references=False, require_historical_catalogue=False,
+    require_priority_cohort=False, require_japanese_structure=False,
 ):
     """Check additive data when present and require each current projection on request."""
     row = conn.execute("SELECT data FROM asset WHERE name='manifest.json'").fetchone()
@@ -372,7 +385,19 @@ def verify_optional_projections(
     )
     if historical:
         codh_history.verify_source_binding(conn)
-    counts = official | historical
+    catalogue = codh_catalogue.verify_catalogue(
+        conn, root, required=require_historical_catalogue or any(key in manifest for key in codh_catalogue.COUNT_FIELDS)
+    )
+    priority = learner_priority.verify_priority(
+        conn, root, required=require_priority_cohort or any(key in manifest for key in learner_priority.COUNT_FIELDS)
+    )
+    structure = learner_structure.verify_structure(
+        conn, root,
+        required=require_japanese_structure or any(key in manifest for key in learner_structure.COUNT_FIELDS),
+    )
+    if structure:
+        learner_structure.verify_source_binding(conn)
+    counts = official | historical | catalogue | priority | structure
     if any(type(manifest.get(key)) is not int or manifest[key] != count for key, count in counts.items()):
         raise ValueError("learner source projection counts differ from the manifest")
     return visual | counts
@@ -380,7 +405,8 @@ def verify_optional_projections(
 
 def verify_learner(
     path: Path, expected_sha256: str, *, require_current_history_ids=False, require_visual_names=False,
-    require_official_joyo_examples=False, require_historical_references=False,
+    require_official_joyo_examples=False, require_historical_references=False, require_historical_catalogue=False,
+    require_priority_cohort=False, require_japanese_structure=False,
 ) -> dict[str, int]:
     """Qualify the exact standalone file a learner will open, without writing to it."""
     if not re.fullmatch(r"[0-9a-fA-F]{64}", expected_sha256):
@@ -426,6 +452,9 @@ def verify_learner(
                 conn, root, require_visual_names=require_visual_names,
                 require_official_joyo_examples=require_official_joyo_examples,
                 require_historical_references=require_historical_references,
+                require_historical_catalogue=require_historical_catalogue,
+                require_priority_cohort=require_priority_cohort,
+                require_japanese_structure=require_japanese_structure,
             )
             history_projections = None
             if require_current_history_ids:

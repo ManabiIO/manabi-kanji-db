@@ -5,19 +5,20 @@ subject:
   type: character
   literal: 間
   codepoint: U+9593
-revision: 2ba5d41fcebe6bd66cc45a273a02925016ebc41ca0669e1591517332a9c22884
-localizedRevision: ac06fcd7bf053bd97d482d3fcee139cc2a5c86950e268756a8cb0c6f4db32019
+revision: 9010930107a8ae8a766c928ec3d7b992c9570873fe84728a2b998d546f7851a6
+localizedRevision: 4f8e998a53ffa7bd56e4e6445885f758c244498ea20c9da5c926cfc6a646285e
 status: approved
-claimText: When the sun shone through the gate, the monk knew his brief interval of silence had begun.
+claimText: The sun takes one minute to cross the opening between the gateposts. The guard gets exactly that interval
+  for his nap.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent /root/stories
+  name: OpenAI Codex (/root)
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-03'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-identity-snapshot
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
   selector: character[literal='間']/reading_meaning/rmgroup[1]/meaning[1]
@@ -31,16 +32,17 @@ evidence:
   selector: kvg:09593-g4; strokes=kvg:09593-s10,kvg:09593-s11,kvg:09593-s12,kvg:09593-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: 2ba5d41fcebe6bd66cc45a273a02925016ebc41ca0669e1591517332a9c22884
-  sourceRevision: kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:150c46920c85cea9b2537bdb6ac4241c778bd11be2a04e59e80729ccdb58bdfd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:150c46920c85cea9b2537bdb6ac4241c778bd11be2a04e59e80729ccdb58bdfd
-  rationale: Approved as an original fictional mnemonic with an independently sourced Japanese target sense and
-    exact component occurrence evidence.
+  reviewer: OpenAI Codex (/root/mnemonic_qa)
+  reviewedAt: '2026-12-03T19:32:36.950Z'
+  claimRevision: 9010930107a8ae8a766c928ec3d7b992c9570873fe84728a2b998d546f7851a6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:150c46920c85cea9b2537bdb6ac4241c778bd11be2a04e59e80729ccdb58bdfd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:150c46920c85cea9b2537bdb6ac4241c778bd11be2a04e59e80729ccdb58bdfd
+  rationale: A timed crossing makes the sun and inside of the gate jointly define a bounded interval. The guard’s
+    allotted nap reinforces duration. The distinct one-minute action and payoff reflect the blind draft rather than
+    the comparator’s recurring timekeeping mechanism.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-identity-snapshot
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
   targetSelector: character[literal='間']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9593
@@ -54,4 +56,4 @@ story:
     authoredForm: 日
     crosswalk: null
   fiction: true
-  textRevision: ac06fcd7bf053bd97d482d3fcee139cc2a5c86950e268756a8cb0c6f4db32019
+  textRevision: 4f8e998a53ffa7bd56e4e6445885f758c244498ea20c9da5c926cfc6a646285e

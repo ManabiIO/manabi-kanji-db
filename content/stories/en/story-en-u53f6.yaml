@@ -1,0 +1,57 @@
+---
+id: story-en-u53f6
+kind: mnemonic
+subject:
+  type: character
+  literal: 叶
+  codepoint: U+53F6
+revision: 2343a9ecc1eac2cb8b8e97f8681c1beefa0a524cde555f523673e963c1ec8071
+localizedRevision: 5469502185ec0fd4b003cfefb29ee9a01c234e33b7318374e626bd386a49fffb
+status: approved
+claimText: A mouth opens in the wishing well. Drop ten coins on its tongue and it will grant one wish.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='叶']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-53f6
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:053f6-g1; strokes=kvg:053f6-s1,kvg:053f6-s2,kvg:053f6-s3
+- reference: kanjivg-53f6
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:053f6-g2; strokes=kvg:053f6-s4,kvg:053f6-s5
+review:
+  state: approved
+  reviewer: OpenAI Codex (/root/mnemonic_qa)
+  reviewedAt: '2026-12-03T19:32:36.950Z'
+  claimRevision: 2343a9ecc1eac2cb8b8e97f8681c1beefa0a524cde555f523673e963c1ec8071
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3d173f69b9e3e33aacdc3d56f33addc2a0a642de073677153efcbe0d0e405411|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3d173f69b9e3e33aacdc3d56f33addc2a0a642de073677153efcbe0d0e405411
+  rationale: The mouth and ten coins jointly bring about one granted wish. The wording directly cues the Japanese
+    sense and carries no claim about another orthography.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='叶']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-53f6
+    occurrence: kvg:053f6-g1
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-53f6
+    occurrence: kvg:053f6-g2
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  fiction: true
+  textRevision: 5469502185ec0fd4b003cfefb29ee9a01c234e33b7318374e626bd386a49fffb
