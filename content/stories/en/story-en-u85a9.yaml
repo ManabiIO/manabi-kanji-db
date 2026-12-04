@@ -1,0 +1,62 @@
+---
+id: story-en-u85a9
+kind: mnemonic
+subject:
+  type: character
+  literal: 薩
+  codepoint: U+85A9
+revision: cb79e5fd013c402d81defad629d3b36e4f04b4e944528cd051d8789c86a86496
+localizedRevision: f5942679a18556b6e28eb66128e8d02cbbc9f0e727e1b4a8c811e3d591b8bca3
+status: approved
+claimText: In the museum’s imagined mountain scene, a bodhisattva stands on a grassy hill and reaches a hand toward
+  a traveler below. The caption 菩薩 names the figure the traveler is reaching for.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjipedia-priority-0002605000-u85a9
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: Kanjipedia 薩 > 漢字一字 > 意味 > sense 1. Sense ①, Sanskrit transliteration; example 菩薩
+- reference: kanjipedia-word-0006325400
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: 菩薩 — word entry, headword reading and definition
+- reference: kanjivg-85a9
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:085a9-g1; strokes=kvg:085a9-s1,kvg:085a9-s2,kvg:085a9-s3
+- reference: kanjivg-85a9
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:085a9-g3; strokes=kvg:085a9-s4,kvg:085a9-s5,kvg:085a9-s6
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: cb79e5fd013c402d81defad629d3b36e4f04b4e944528cd051d8789c86a86496
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:a18c95e4271f2a456974a3d99c58039e9b21ed3b948e1ad577d8ce23bb5e7cd0|kanjipedia-citation-only:retrieved-2026-12-04:d6ebf8f4a5c7f39ecb4443377490e77fb19f9a11f36c340a3ac817885542ccaa|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d63b7b79377dbbc3d9befaf5623b00b4b0406778c7fc7939002d723e5a6a3b3f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d63b7b79377dbbc3d9befaf5623b00b4b0406778c7fc7939002d723e5a6a3b3f
+  rationale: The caption identifies the particular Buddhist figure on the grassy hill. The word entry distinguishes
+    the bodhisattva in 菩薩.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjipedia-priority-0002605000-u85a9
+  targetSelector: Kanjipedia 薩 > 漢字一字 > 意味 > sense 1. Sense ①, Sanskrit transliteration; example 菩薩
+  occurrences:
+  - structure: kv-85a9
+    occurrence: kvg:085a9-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-85a9
+    occurrence: kvg:085a9-g3
+    labelClaim: visual-u2ed6-ka-radical
+    authoredForm: ⻖
+    crosswalk: null
+  fiction: true
+  textRevision: f5942679a18556b6e28eb66128e8d02cbbc9f0e727e1b4a8c811e3d591b8bca3

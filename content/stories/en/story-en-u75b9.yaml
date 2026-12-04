@@ -1,0 +1,59 @@
+---
+id: story-en-u75b9
+kind: mnemonic
+subject:
+  type: character
+  literal: 疹
+  codepoint: U+75B9
+revision: 340572d2f6e5d9bc90c9d6a65e9a80af184c7f9f94e1a2469f98018c8ff99356
+localizedRevision: c6ae574714d282fe46090fb1f5da33ebd739d5fb7e31de760d79cbabe41279c0
+status: approved
+claimText: A nurse in the puppet clinic lifts a sick puppet’s sleeve. Small spots run in three slanting rows across
+  the felt arm. She sketches the patch on her chart and writes ‘rash’ beside it.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjipedia-priority-0003620400-u75b9
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: Kanjipedia 疹 > 漢字一字 > 意味 > sense 1. Unnumbered meaning, eruptions on the skin; examples 発疹 and 湿疹
+- reference: kanjivg-75b9
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:075b9-g1; strokes=kvg:075b9-s1,kvg:075b9-s2,kvg:075b9-s3,kvg:075b9-s4,kvg:075b9-s5
+- reference: kanjivg-75b9
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:075b9-g3; strokes=kvg:075b9-s10,kvg:075b9-s8,kvg:075b9-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: 340572d2f6e5d9bc90c9d6a65e9a80af184c7f9f94e1a2469f98018c8ff99356
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:8970e09a1d42aa5ca4cfbcc7bb5675c5600f7eddd725051dc367be756f14a239|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7b27dea287a2e1e65aee3ed3e072871f6ececc18de07b40b75371bc397c4619b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7b27dea287a2e1e65aee3ed3e072871f6ececc18de07b40b75371bc397c4619b
+  rationale: The spots in three rows are painted on a puppet, recalling a rash without trying to diagnose a real
+    illness.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjipedia-priority-0003620400-u75b9
+  targetSelector: Kanjipedia 疹 > 漢字一字 > 意味 > sense 1. Unnumbered meaning, eruptions on the skin; examples 発疹 and
+    湿疹
+  occurrences:
+  - structure: kv-75b9
+    occurrence: kvg:075b9-g1
+    labelClaim: visual-u7592-ka-radical
+    authoredForm: 疒
+    crosswalk: null
+  - structure: kv-75b9
+    occurrence: kvg:075b9-g3
+    labelClaim: visual-u5f61-stroke-cue
+    authoredForm: 彡
+    crosswalk: null
+  fiction: true
+  textRevision: c6ae574714d282fe46090fb1f5da33ebd739d5fb7e31de760d79cbabe41279c0

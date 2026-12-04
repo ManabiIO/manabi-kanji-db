@@ -1,0 +1,61 @@
+---
+id: story-en-u5b75
+kind: mnemonic
+subject:
+  type: character
+  literal: 孵
+  codepoint: U+5B75
+revision: 4ea5fa9088970810e495e330dedce82cbe89251612292f46c20587f593ac742e
+localizedRevision: 826068fc2fa66b01989cc5e7be33093c67bd02502a8bf28ac19374e2bc19673a
+status: approved
+claimText: A chick pushes from inside the egg until a pinprick appears in the shell. It kicks once more, tips the
+  little cap of shell off and hatches into the nest.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='孵']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjipedia-priority-0006061100-u5b75
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: Kanjipedia 孵 > 漢字一字 > 意味 > sense 1. Unnumbered meaning, hatching from an egg; example 孵化
+- reference: kanjivg-5b75
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05b75-g8; strokes=kvg:05b75-s7
+- reference: kanjivg-5b75
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05b75-g11; strokes=kvg:05b75-s12,kvg:05b75-s13,kvg:05b75-s14
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: 4ea5fa9088970810e495e330dedce82cbe89251612292f46c20587f593ac742e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:d406f79d0de48950b3cb66383de4db89747846c0eccfbe49a7298b22be45b93f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:838b8b5d3603f3c9ef218703cc165bb8d65dd0e00f772cf879ef6fdc70afd769|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:838b8b5d3603f3c9ef218703cc165bb8d65dd0e00f772cf879ef6fdc70afd769
+  rationale: The pinprick is the first opening as the chick hatches, giving the tiny dot an observable role.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='孵']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5b75
+    occurrence: kvg:05b75-g8
+    labelClaim: visual-u4e36-stroke-cue
+    authoredForm: 丶
+    crosswalk: null
+  - structure: kv-5b75
+    occurrence: kvg:05b75-g11
+    labelClaim: visual-u5b50-child
+    authoredForm: 子
+    crosswalk: null
+  fiction: true
+  textRevision: 826068fc2fa66b01989cc5e7be33093c67bd02502a8bf28ac19374e2bc19673a

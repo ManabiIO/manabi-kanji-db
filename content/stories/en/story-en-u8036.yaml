@@ -1,0 +1,58 @@
+---
+id: story-en-u8036
+kind: mnemonic
+subject:
+  type: character
+  literal: 耶
+  codepoint: U+8036
+revision: 41d2425e672aae40f04900deb45f75c4a7d3d854e0e36546a7472157a53df054
+localizedRevision: dee56e49d8b57019e06f93d2605e0c8a6074d9913163e9fcfc5edf825e0012c0
+status: approved
+claimText: I cup my ear as the actor reads an old village play aloud. In the book his line ends with 耶. He waits
+  for an answer before he goes on, and someone in the front row calls one out.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjipedia-priority-0006782300-u8036
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: Kanjipedia 耶 > 漢字一字 > 意味 > sense 1. Sense ①, sentence-final question function
+- reference: kanjivg-8036
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08036-g1; strokes=kvg:08036-s1,kvg:08036-s2,kvg:08036-s3,kvg:08036-s4,kvg:08036-s5,kvg:08036-s6
+- reference: kanjivg-8036
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08036-g2; strokes=kvg:08036-s7,kvg:08036-s8,kvg:08036-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: 41d2425e672aae40f04900deb45f75c4a7d3d854e0e36546a7472157a53df054
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:372ed5829f8a04786b5cb23e216365a572f9ba0f2e7f4099294191273dd8bf38|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6cec20ee7356433f51be33361cace0406eac3a0ea8c3e3a4fe8cec5e68f96522|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6cec20ee7356433f51be33361cace0406eac3a0ea8c3e3a4fe8cec5e68f96522
+  rationale: The actor waits to hear an answer from the audience, making the classical sentence-ending question
+    marker audible.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjipedia-priority-0006782300-u8036
+  targetSelector: Kanjipedia 耶 > 漢字一字 > 意味 > sense 1. Sense ①, sentence-final question function
+  occurrences:
+  - structure: kv-8036
+    occurrence: kvg:08036-g1
+    labelClaim: visual-u8033-ear
+    authoredForm: 耳
+    crosswalk: null
+  - structure: kv-8036
+    occurrence: kvg:08036-g2
+    labelClaim: visual-u2ecf-ka-radical
+    authoredForm: ⻏
+    crosswalk: null
+  fiction: true
+  textRevision: dee56e49d8b57019e06f93d2605e0c8a6074d9913163e9fcfc5edf825e0012c0

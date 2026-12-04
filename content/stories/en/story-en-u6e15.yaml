@@ -1,0 +1,58 @@
+---
+id: story-en-u6e15
+kind: mnemonic
+subject:
+  type: character
+  literal: 渕
+  codepoint: U+6E15
+revision: 16bedf369fa1e45161887bd8998587537de29099018530fc2d53b9eff53cf93a
+localizedRevision: 6345aab2737723247c33d77fb5698bdd6a6a30c50d0b0c76e4f704618f1aa000
+status: approved
+claimText: A picnic knife slips from a folded napkin into the water. In the deep pool below the falls its glint
+  disappears long before it reaches the bottom.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjipedia-priority-0000460700-u6e15
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: Kanjipedia 淵 > 漢字一字 > 意味 > sense 1. Sense ①, pool of deep water; listed variant 渕
+- reference: kanjivg-6e15
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06e15-g1; strokes=kvg:06e15-s1,kvg:06e15-s2,kvg:06e15-s3
+- reference: kanjivg-6e15
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06e15-g6; strokes=kvg:06e15-s10,kvg:06e15-s11
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: 16bedf369fa1e45161887bd8998587537de29099018530fc2d53b9eff53cf93a
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:38d176d7000e7182b12f0af68ddc4a98907542e8f61301db13f4930e54cbe863|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:01b23002baafceb3f4bb8c7952faa6e24b5886e17f9fa6f5065b5dca5eda8e17|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:01b23002baafceb3f4bb8c7952faa6e24b5886e17f9fa6f5065b5dca5eda8e17
+  rationale: The falling knife disappears far below the water's surface. The cited headword explicitly lists 渕 and
+    defines the deep pool.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjipedia-priority-0000460700-u6e15
+  targetSelector: Kanjipedia 淵 > 漢字一字 > 意味 > sense 1. Sense ①, pool of deep water; listed variant 渕
+  occurrences:
+  - structure: kv-6e15
+    occurrence: kvg:06e15-g1
+    labelClaim: visual-u6c35-water
+    authoredForm: 氵
+    crosswalk: null
+  - structure: kv-6e15
+    occurrence: kvg:06e15-g6
+    labelClaim: visual-u5202-knife
+    authoredForm: 刂
+    crosswalk: null
+  fiction: true
+  textRevision: 6345aab2737723247c33d77fb5698bdd6a6a30c50d0b0c76e4f704618f1aa000

@@ -1081,6 +1081,99 @@ sources:
   sha256: 5c6f6b551d4369ffe6b2c3925132c49370459e346f06d381985d2b5f92a6a21b
   acquisitionMethod: Exact public HTTPS character response with recorded SHA-256
   retrievedAt: '2026-12-03T19:56:42.107Z'
+- id: kanjivg-priority-70a0b7ae
+  author: Ulrich Apel and KanjiVG contributors
+  project: KanjiVG
+  url: https://github.com/KanjiVG/kanjivg/tree/70a0b7ae0c18ceb5cb358274b029cce0234a43bc
+  license: CC-BY-SA
+  licenseVersion: '3.0'
+  licenseEvidenceURL: https://creativecommons.org/licenses/by-sa/3.0/
+  scope: The seven individually pinned Japanese SVG files for 嚙, 搔, 啞, 瘦, 軀, 蠟, and 麵.
+  attribution: KanjiVG, Ulrich Apel and contributors, https://kanjivg.tagaini.net/
+  modifications: Selected the exact Unicode root and transcribed original group, parent, attribute, and stroke identifiers
+    for each entry.
+  sourceLanguage: ja
+  upstream: []
+  revision: 70a0b7ae0c18ceb5cb358274b029cce0234a43bc
+  acquisitionMethod: Fetched each raw SVG at its exact commit and compared SHA-256 with the Japanese learner drawing.
+  retrievedAt: '2026-12-04T00:14:15.242Z'
+- id: kanjidic2-priority-variant-identities
+  author: Electronic Dictionary Research and Development Group and contributors
+  project: KANJIDIC2
+  url: https://www.edrdg.org/kanjidic/kanjidic2.html
+  license: CC-BY-SA
+  licenseVersion: '4.0'
+  licenseEvidenceURL: https://www.edrdg.org/edrdg/licence.html
+  scope: The literal and Unicode codepoint of each of the seven named Japanese character variants.
+  attribution: EDRDG, KANJIDIC2, https://www.edrdg.org/edrdg/licence.html
+  modifications: Selected exact literal/codepoint pairs without normalization.
+  sourceLanguage: ja
+  upstream: []
+  revision: file-4/database-2026-332
+  acquisitionMethod: Selected from the frozen KANJIDIC2 XML distributed with this overlay.
+  retrievedAt: '2026-12-03T19:32:36Z'
+  sha256: 65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4
+- id: nipponica-priority-name
+  author: Shogakukan
+  project: Nipponica, 劉邦 via Kotobank
+  url: https://kotobank.jp/word/%E5%8A%89%E9%82%A6-149785
+  license: LicenseRef-Citation-Only
+  licenseVersion: reference-only
+  licenseEvidenceURL: https://kotobank.jp/word/%E5%8A%89%E9%82%A6-149785
+  scope: Citation to the credited 劉氏 family-tree caption for Liu Bang; no text or illustration imported.
+  attribution: Shogakukan; Nipponica, 劉邦 via Kotobank.
+  modifications: Cited exact passages to support independently authored English mnemonic text.
+  sourceLanguage: ja
+  upstream: []
+  revision: retrieved-2026-12-04
+  acquisitionMethod: Verified the public entry and recorded its response SHA-256.
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+- id: wikisource-xunzi-priority
+  author: Xunzi; Chinese Wikisource contributors
+  project: Xunzi, Exhortation to Learning
+  url: https://zh.wikisource.org/zh-hans/%E8%8D%80%E5%AD%90/%E5%8B%B8%E5%AD%B8%E7%AF%87
+  license: LicenseRef-Citation-Only
+  licenseVersion: reference-only
+  licenseEvidenceURL: https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use
+  scope: Citation to the indigo comparison in the first paragraph only; no source transcription or commentary imported.
+  attribution: Xunzi; Chinese Wikisource contributors; Xunzi, Exhortation to Learning.
+  modifications: Cited exact passages to support independently authored English mnemonic text.
+  sourceLanguage: lzh
+  upstream: []
+  revision: retrieved-2026-12-04
+  acquisitionMethod: Verified the public entry and recorded its response SHA-256.
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+- id: jisho-jmdict-priority
+  author: Electronic Dictionary Research and Development Group; Jisho
+  project: JMdict via Jisho
+  url: https://jisho.org/api/v1/search/words?keyword=%E5%BE%A1%E7%A4%BC
+  license: LicenseRef-Citation-Only
+  licenseVersion: reference-only
+  licenseEvidenceURL: https://www.edrdg.org/edrdg/licence.html
+  scope: Citation only to the Japanese written form 御礼, its readings, and first sense of お礼.
+  attribution: Electronic Dictionary Research and Development Group; Jisho; JMdict via Jisho.
+  modifications: Cited exact passages to support independently authored English mnemonic text.
+  sourceLanguage: ja
+  upstream:
+  - JMdict
+  revision: retrieved-2026-12-04
+  acquisitionMethod: Verified the public entry and recorded its response SHA-256.
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+- id: nist-length-priority
+  author: National Institute of Standards and Technology
+  project: SI Units – Length
+  url: https://www.nist.gov/pml/owm/si-units-length
+  license: LicenseRef-Citation-Only
+  licenseVersion: reference-only
+  licenseEvidenceURL: https://www.nist.gov/disclaimer
+  scope: Citation to the exact inch-to-millimeter definition; no NIST page material imported.
+  attribution: National Institute of Standards and Technology; SI Units – Length.
+  modifications: Cited exact passages to support independently authored English mnemonic text.
+  sourceLanguage: en
+  upstream: []
+  revision: retrieved-2026-12-04
+  acquisitionMethod: Verified the public entry and recorded its response SHA-256.
+  retrievedAt: '2026-12-04T00:37:44.070Z'
 references:
 - id: babelstone-ids-2025-06-27-japanese
   source: babelstone-ids-2025-06-27
@@ -72419,3 +72512,1066 @@ references:
   retrievedAt: '2026-12-04T00:07:10.207Z'
   supports:
   - Japanese lexical context for the selected mnemonic sense.
+- id: kanjivg-variant-5699
+  source: kanjivg-priority-70a0b7ae
+  url: https://raw.githubusercontent.com/KanjiVG/kanjivg/70a0b7ae0c18ceb5cb358274b029cce0234a43bc/kanji/05699.svg
+  externalId: 05699.svg
+  locator: Japanese SVG root 嚙 and its complete descendant groups and paths
+  revision: 70a0b7ae0c18ceb5cb358274b029cce0234a43bc
+  snapshotHash: 779bcff3baf8ac5da26882f6979cccc7c189b4a1104f95425533517b0e475c38
+  retrievedAt: '2026-12-04T00:14:15.242Z'
+  supports:
+  - Exact Japanese form and stroke selectors for 嚙
+- id: kanjivg-variant-6414
+  source: kanjivg-priority-70a0b7ae
+  url: https://raw.githubusercontent.com/KanjiVG/kanjivg/70a0b7ae0c18ceb5cb358274b029cce0234a43bc/kanji/06414.svg
+  externalId: 06414.svg
+  locator: Japanese SVG root 搔 and its complete descendant groups and paths
+  revision: 70a0b7ae0c18ceb5cb358274b029cce0234a43bc
+  snapshotHash: 6007cd61f2930c1c0f5787258a9ec828666f0e1710b4bcf88aa092fe1406fb30
+  retrievedAt: '2026-12-04T00:14:15.242Z'
+  supports:
+  - Exact Japanese form and stroke selectors for 搔
+- id: kanjivg-variant-555e
+  source: kanjivg-priority-70a0b7ae
+  url: https://raw.githubusercontent.com/KanjiVG/kanjivg/70a0b7ae0c18ceb5cb358274b029cce0234a43bc/kanji/0555e.svg
+  externalId: 0555e.svg
+  locator: Japanese SVG root 啞 and its complete descendant groups and paths
+  revision: 70a0b7ae0c18ceb5cb358274b029cce0234a43bc
+  snapshotHash: 0d2cc40219c9181a2915d6953b7e756a7474263e867ad05d5173be51b9855940
+  retrievedAt: '2026-12-04T00:14:15.242Z'
+  supports:
+  - Exact Japanese form and stroke selectors for 啞
+- id: kanjivg-variant-7626
+  source: kanjivg-priority-70a0b7ae
+  url: https://raw.githubusercontent.com/KanjiVG/kanjivg/70a0b7ae0c18ceb5cb358274b029cce0234a43bc/kanji/07626.svg
+  externalId: 07626.svg
+  locator: Japanese SVG root 瘦 and its complete descendant groups and paths
+  revision: 70a0b7ae0c18ceb5cb358274b029cce0234a43bc
+  snapshotHash: e178db0bfd05e27ad01275b507d14a7f0acb125afe762d780854d05aea8f07db
+  retrievedAt: '2026-12-04T00:14:15.242Z'
+  supports:
+  - Exact Japanese form and stroke selectors for 瘦
+- id: kanjivg-variant-8ec0
+  source: kanjivg-priority-70a0b7ae
+  url: https://raw.githubusercontent.com/KanjiVG/kanjivg/70a0b7ae0c18ceb5cb358274b029cce0234a43bc/kanji/08ec0.svg
+  externalId: 08ec0.svg
+  locator: Japanese SVG root 軀 and its complete descendant groups and paths
+  revision: 70a0b7ae0c18ceb5cb358274b029cce0234a43bc
+  snapshotHash: 42b146c4e6b0d2f77ff0405374d47d47d4ef25a2542073942a78772ff4a05755
+  retrievedAt: '2026-12-04T00:14:15.242Z'
+  supports:
+  - Exact Japanese form and stroke selectors for 軀
+- id: kanjivg-variant-881f
+  source: kanjivg-priority-70a0b7ae
+  url: https://raw.githubusercontent.com/KanjiVG/kanjivg/70a0b7ae0c18ceb5cb358274b029cce0234a43bc/kanji/0881f.svg
+  externalId: 0881f.svg
+  locator: Japanese SVG root 蠟 and its complete descendant groups and paths
+  revision: 70a0b7ae0c18ceb5cb358274b029cce0234a43bc
+  snapshotHash: 83d70f6c081e6874a0b8ba683504419ec10a53c33ffcfcf3cdac7c78f1f0663a
+  retrievedAt: '2026-12-04T00:14:15.242Z'
+  supports:
+  - Exact Japanese form and stroke selectors for 蠟
+- id: kanjivg-variant-9eb5
+  source: kanjivg-priority-70a0b7ae
+  url: https://raw.githubusercontent.com/KanjiVG/kanjivg/70a0b7ae0c18ceb5cb358274b029cce0234a43bc/kanji/09eb5.svg
+  externalId: 09eb5.svg
+  locator: Japanese SVG root 麵 and its complete descendant groups and paths
+  revision: 70a0b7ae0c18ceb5cb358274b029cce0234a43bc
+  snapshotHash: 1d9f528f573c4acc82577af5b5e9e7578e204ddf6c809dbf6fe6db0319bceccb
+  retrievedAt: '2026-12-04T00:14:15.242Z'
+  supports:
+  - Exact Japanese form and stroke selectors for 麵
+- id: kanjidic2-priority-variant-literals
+  source: kanjidic2-priority-variant-identities
+  url: https://www.edrdg.org/kanjidic/kanjidic2.xml.gz
+  externalId: kanjidic2.xml.gz
+  locator: Exact character/literal and codepoint/cp_value[@cp_type=ucs] for 嚙搔啞瘦軀蠟麵
+  revision: file-4/database-2026-332
+  snapshotHash: 65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4
+  retrievedAt: '2026-12-03T19:32:36Z'
+  supports:
+  - Unicode identity of each selected Japanese character.
+- id: nipponica-liu-family-name
+  source: nipponica-priority-name
+  url: https://kotobank.jp/word/%E5%8A%89%E9%82%A6-149785
+  externalId: 日本大百科全書, 劉邦
+  locator: Nipponica family tree caption, 漢（劉氏）; compare the romanized name Liu Bang in the same entry
+  revision: retrieved-2026-12-04
+  snapshotHash: e894c97749dcc4002a80551cb93fcc87954f1d793cebb75fa553b3cbf8c7536a
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - Chinese surname 劉 in a named historical family.
+- id: xunzi-indigo-second-yu
+  source: wikisource-xunzi-priority
+  url: https://zh.wikisource.org/zh-hans/%E8%8D%80%E5%AD%90/%E5%8B%B8%E5%AD%B8%E7%AF%87
+  externalId: 荀子, 勸學篇
+  locator: Opening paragraph, second 于 in the indigo comparison
+  revision: retrieved-2026-12-04
+  snapshotHash: 75fdf3e9ac4c9538276c815e0050b638256f03b8e71c1b1c3ec19a73aad5672c
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - Classical comparison using 于.
+- id: kanjipedia-word-0002595700
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kotoba/0002595700
+  externalId: kotoba/0002595700
+  locator: 刹那 — word entry, headword reading and definition
+  revision: retrieved-2026-12-04
+  snapshotHash: 23ca1808753bc47e81cb34bf9cfcb5d804302f62379c5defc68a699ce1af075c
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - Japanese reading and meaning in this compound or word.
+- id: kanjipedia-word-0006325400
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kotoba/0006325400
+  externalId: kotoba/0006325400
+  locator: 菩薩 — word entry, headword reading and definition
+  revision: retrieved-2026-12-04
+  snapshotHash: a18c95e4271f2a456974a3d99c58039e9b21ed3b948e1ad577d8ce23bb5e7cd0
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - Japanese reading and meaning in this compound or word.
+- id: kanjipedia-word-0001748700
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kotoba/0001748700
+  externalId: kotoba/0001748700
+  locator: 袈裟 — word entry, headword reading and definition
+  revision: retrieved-2026-12-04
+  snapshotHash: 0ed68fed8144ac3cb9c51338bdccf34151f06120495a5e7e338e41566523b2af
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - Japanese reading and meaning in this compound or word.
+- id: kanjipedia-word-0002065500
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kotoba/0002065500
+  externalId: kotoba/0002065500
+  locator: 琥珀 — word entry, headword reading and definition
+  revision: retrieved-2026-12-04
+  snapshotHash: d697a3d73d11e2b500c8527c9cf492b23cd89332d066560ff2e901808937740d
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - Japanese reading and meaning in this compound or word.
+- id: kanjipedia-word-0006601200
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kotoba/0006601200
+  externalId: kotoba/0006601200
+  locator: 味噌 — word entry, headword reading and definition
+  revision: retrieved-2026-12-04
+  snapshotHash: b70e484e5358007b7846a67b7db30568f718917e33c4ba0a075480cc85acce8e
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - Japanese reading and meaning in this compound or word.
+- id: kanjipedia-word-0003458700
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kotoba/0003458700
+  externalId: kotoba/0003458700
+  locator: 薔薇 — word entry, headword reading and definition
+  revision: retrieved-2026-12-04
+  snapshotHash: 75f1d410ec87262f57a9c1bef518107a46fe000dcd2afb98ee976146b360b638
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - Japanese reading and meaning in this compound or word.
+- id: kanjipedia-word-0000003300
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kotoba/0000003300
+  externalId: kotoba/0000003300
+  locator: 阿吽 — word entry, headword reading and definition
+  revision: retrieved-2026-12-04
+  snapshotHash: c34ba723c066cc0d12d6022a62b789fb11f930783ee79630a1788bd63a4e1000
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - Japanese reading and meaning in this compound or word.
+- id: kanjipedia-word-0005098300
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kotoba/0005098300
+  externalId: kotoba/0005098300
+  locator: 鮎 — word entry, headword reading and definition
+  revision: retrieved-2026-12-04
+  snapshotHash: dbb7ba163c16e4060a70585e0c336b7c0223db991529e2782cd8e8fc7923509b
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - Japanese reading and meaning in this compound or word.
+- id: kanjipedia-word-0005857200
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kotoba/0005857200
+  externalId: kotoba/0005857200
+  locator: 贔屓 — word entry, headword reading and definition
+  revision: retrieved-2026-12-04
+  snapshotHash: 39c29439e04570b869363623b3bf250b997cc04c356d2ecea9a768125ad878da
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - Japanese reading and meaning in this compound or word.
+- id: kanjipedia-priority-0002696200-u5b50
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0002696200
+  externalId: kanji/0002696200
+  locator: 子 — Meaning ①, reading こ and the offspring sense
+  revision: retrieved-2026-12-04
+  snapshotHash: 2e04da9a303578e8abc82cf6369ca12f0080eb7ca37e086e0564318d881baec5
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 子.
+- id: kanjipedia-priority-0006927500-u7528
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0006927500
+  externalId: kanji/0006927500
+  locator: Meaning ③, work that must be done, example 所用
+  revision: retrieved-2026-12-04
+  snapshotHash: ddd8148c6a872d9b19973dfcb41dc15746263bfcaa2921bea98a1c3c758fb835
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 用.
+- id: kanjipedia-priority-0006825700-u7531
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0006825700
+  externalId: kanji/0006825700
+  locator: Meaning ②, routing or reliance, example 経由
+  revision: retrieved-2026-12-04
+  snapshotHash: d63b07b399cf7bce2add92d42ebd65a19eb0a8120eabff51af22b2d238e5aa1b
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 由.
+- id: kanjipedia-priority-0006906300-u4e88
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0006906300
+  externalId: kanji/0006906300
+  locator: 予 — Section A 豫, meaning ①, reading あらかじめ
+  revision: retrieved-2026-12-04
+  snapshotHash: 2d1585b3384365d307f93e502c1ecb17755f6446c967d4f7e90330a75b40296e
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 予.
+- id: kanjipedia-priority-0005083100-u7530
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0005083100
+  externalId: kanji/0005083100
+  locator: Meaning ①, reading た, example 水田
+  revision: retrieved-2026-12-04
+  snapshotHash: e8a197ba76a45a3e8c81f1349df38d3f2714ef7c2ec4f7de1163131f99d289b1
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 田.
+- id: kanjipedia-priority-0007353100-u90ce
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0007353100
+  externalId: kanji/0007353100
+  locator: Meaning ①, reading おとこ, example 新郎
+  revision: retrieved-2026-12-04
+  snapshotHash: e8d255b94c9e1561fb388ed4339503623d2cc11c79e321028ecf56fd2d068c3b
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 郎.
+- id: kanjipedia-priority-0004033800-u5ddd
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0004033800
+  externalId: kanji/0004033800
+  locator: 川 — Meaning, sole sense (1), reading かわ
+  revision: retrieved-2026-12-04
+  snapshotHash: 46051b6c607dff6ffd2b45ae7b3c7d43abad19b734e66fe9d5b76393b266cc2f
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 川.
+- id: kanjipedia-priority-0000310600-u7fbd
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0000310600
+  externalId: kanji/0000310600
+  locator: Meaning ①, reading はね, example 羽毛
+  revision: retrieved-2026-12-04
+  snapshotHash: 7d3bb6d76f3dbcf0f3846e7b63791733fdbb32380dd2a3d0be5f46fad0360351
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 羽.
+- id: kanjipedia-priority-0003361100-u627f
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0003361100
+  externalId: kanji/0003361100
+  locator: Meaning ①, reading うける, example 継承
+  revision: retrieved-2026-12-04
+  snapshotHash: af9e0704b5318b4260417fcd9d476cf0a053c661da0089c06c4f6541eadc0f6c
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 承.
+- id: kanjipedia-priority-0001442900-u8ddd
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0001442900
+  externalId: kanji/0001442900
+  locator: Meaning ①, reading へだてる and example 距離
+  revision: retrieved-2026-12-04
+  snapshotHash: aac0d1ca934ab975c82eb86e055b08386968797eec6e97ff67104749e07be6d5
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 距.
+- id: kanjipedia-priority-0007260100-u970a
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0007260100
+  externalId: kanji/0007260100
+  locator: Meaning ①, reading たましい, example 亡霊
+  revision: retrieved-2026-12-04
+  snapshotHash: ef5ac0df62143199e6f3626ad4186ad462195bb0e07cdffa28245bc39fa32280
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 霊.
+- id: kanjipedia-priority-0002706500-u6c0f
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0002706500
+  externalId: kanji/0002706500
+  locator: Meaning ①, reading うじ, example 氏名
+  revision: retrieved-2026-12-04
+  snapshotHash: d9c1a13c02edc5e9f2d6e01713e022fd8e992d873ff28730065ed7bb1a53c734
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 氏.
+- id: kanjipedia-priority-0002617000-u76bf
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0002617000
+  externalId: kanji/0002617000
+  locator: 皿 — Meaning, sole sense (1), reading さら
+  revision: retrieved-2026-12-04
+  snapshotHash: 5ff1726bb581d9ae7e2531ab39b9e3649fd3c0eba074cda8b77dd19f56cd54ea
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 皿.
+- id: kanjipedia-priority-0002694300-u4e4b
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0002694300
+  externalId: kanji/0002694300
+  locator: 之 — Meaning ③, reading の, particle marking modification
+  revision: retrieved-2026-12-04
+  snapshotHash: 86d47e978277be89ea99e6a06d2d7403bcec686338c5d85c1ec58b93071a7f86
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 之.
+- id: kanjipedia-priority-0000000500-u4e9c
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0000000500
+  externalId: kanji/0000000500
+  locator: Meaning ③, abbreviation of 亜細亜, example 東亜
+  revision: retrieved-2026-12-04
+  snapshotHash: 99309e4e148418c5c34a0804467b625e84279b218ad417665660b648de44a43f
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 亜.
+- id: kanjipedia-priority-0006634200-u77db
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0006634200
+  externalId: kanji/0006634200
+  locator: 矛 — Meaning, sole sense (1), reading ほこ
+  revision: retrieved-2026-12-04
+  snapshotHash: 86dfa386f54f8ed953636c63149ed54172150890638136524e3313288c0b20b3
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 矛.
+- id: kanjipedia-priority-0007355900-u6717
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0007355900
+  externalId: kanji/0007355900
+  locator: Meaning ②, reading たからか, example 朗読
+  revision: retrieved-2026-12-04
+  snapshotHash: 9ce23f77e7e39cc701dae39b9a87736597a50e2690a2e0c3f4ab11d47c9d8057
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 朗.
+- id: kanjipedia-priority-0005001900-u7b1b
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0005001900
+  externalId: kanji/0005001900
+  locator: 笛 — Meaning, sole sense (1), reading ふえ
+  revision: retrieved-2026-12-04
+  snapshotHash: 1e26258214d0792a9dee5d9a0b8e038ec98eb0586223663f344defbeda0dfb97
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 笛.
+- id: kanjipedia-priority-0000731700-u74e6
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0000731700
+  externalId: kanji/0000731700
+  locator: 瓦 — Meaning ①, reading かわら, baked clay tile
+  revision: retrieved-2026-12-04
+  snapshotHash: 8740854314257dc4492246b80771b0c2c8b38f29782897c2936ba489ede54dd2
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 瓦.
+- id: kanjipedia-priority-0005782200-u86ee
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0005782200
+  externalId: kanji/0005782200
+  locator: Meaning ②, rough or violent behavior, example 蛮行
+  revision: retrieved-2026-12-04
+  snapshotHash: 65dad398e895a95330e96be943d56c3fafca359da17ca8cbfb102b2734b91c4f
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 蛮.
+- id: kanjipedia-priority-0002347800-u62f7
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0002347800
+  externalId: kanji/0002347800
+  locator: Meaning ①, the use represented by 拷問
+  revision: retrieved-2026-12-04
+  snapshotHash: 3644a95ef7563e872e83d1d3c96c87571f911c32789e74a5e18adbfd1c2a3c48
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 拷.
+- id: kanjipedia-priority-0006726300-u76f2
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0006726300
+  externalId: kanji/0006726300
+  locator: Meaning ①, blindness or a blind person, example 盲目
+  revision: retrieved-2026-12-04
+  snapshotHash: 94576f2c5ed1e6208df5559cd58828bb556cc8786c6fcbdaf8a9bd09f9f8587e
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 盲.
+- id: kanjipedia-priority-0003004100-u707c
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0003004100
+  externalId: kanji/0003004100
+  locator: Meaning ①, reading やく, example 焼灼
+  revision: retrieved-2026-12-04
+  snapshotHash: 5c9f0f135a59d43ed37294d11dcc59c47360ad7eb30cda5ec4042be51cc521a4
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 灼.
+- id: kanjipedia-priority-0003772800-u745e
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0003772800
+  externalId: kanji/0003772800
+  locator: Meaning ①, auspicious sign, example 瑞雲
+  revision: retrieved-2026-12-04
+  snapshotHash: c49e808fb7c93c806848bd52cd7fae5eaa8c3c72c3976085bdd32ecb59e8cbaf
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 瑞.
+- id: kanjipedia-priority-0003238100-u9021
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0003238100
+  externalId: kanji/0003238100
+  locator: Meaning, sole sense (1), reading ためらう, example 逡巡
+  revision: retrieved-2026-12-04
+  snapshotHash: 1ded045909544b2eb984f2d18778db566c601f1b29dba3d3b21a317c66866140
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 逡.
+- id: kanjipedia-priority-0003471100-u91a4
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0003471100
+  externalId: kanji/0003471100
+  locator: Headword 醬, listed variant 醤, meaning ①, reading ひしお
+  revision: retrieved-2026-12-04
+  snapshotHash: e596afd6abe71e58f8779e0016365dff0caecf1bb68c1db7c88bc9ffdf5bf50a
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 醤.
+- id: kanjipedia-priority-0005011100-u64f2
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0005011100
+  externalId: kanji/0005011100
+  locator: Meaning ①, readings なげうつ and なげる, example 投擲
+  revision: retrieved-2026-12-04
+  snapshotHash: 1b1401bf4bf928fe39ce57a12e65a0b855cd1e20973258517180aae182026ccb
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 擲.
+- id: kanjipedia-priority-0004823000-u66a2
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0004823000
+  externalId: kanji/0004823000
+  locator: Meaning ③, flowing without obstruction, example 流暢
+  revision: retrieved-2026-12-04
+  snapshotHash: 654505fe3c69d53658991c681a57d77b8a213553d1fb96e7bc5fea6c90b54139
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 暢.
+- id: kanjipedia-priority-0001296700-u5c53
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0001296700
+  externalId: kanji/0001296700
+  locator: Kanjipedia 屭 > 漢字一字 > 意味 > sense 1. Unnumbered meaning, second clause; variant 屓 and compound 贔屭
+  revision: retrieved-2026-12-04
+  snapshotHash: c4493ad27f1a849bcacfde30951dabd790372f9edaad876b27316b23b48d63fe
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 屓.
+- id: kanjipedia-priority-0004513000-u918d
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0004513000
+  externalId: kanji/0004513000
+  locator: Kanjipedia 醍 > 漢字一字 > 意味 > sense 1. Unnumbered compound-use meaning; 醍醐
+  revision: retrieved-2026-12-04
+  snapshotHash: 11d89d7fdf025f2ce21362e199236a7eede5d005b9f6401b644f37e143887d97
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 醍.
+- id: kanjipedia-priority-0002113900-u9190
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0002113900
+  externalId: kanji/0002113900
+  locator: Kanjipedia 醐 > 漢字一字 > 意味 > sense 1. Unnumbered compound-use meaning; 醍醐
+  revision: retrieved-2026-12-04
+  snapshotHash: 143a23b8bf4b6c1f752ad182c3c5662e76ab41252acab1752cb7fbf408afa4bb
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 醐.
+- id: kanjipedia-priority-0002065200-u7425
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0002065200
+  externalId: kanji/0002065200
+  locator: Kanjipedia 琥 > 漢字一字 > 意味 > sense 2. Sense ②, yellow or yellow-brown gem; compound 琥珀
+  revision: retrieved-2026-12-04
+  snapshotHash: de806c5280444bc8782f7171b657e4911d5658e0340600a2f16f5e428476e947
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 琥.
+- id: kanjipedia-priority-0001177200-u51e0
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0001177200
+  externalId: kanji/0001177200
+  locator: Kanjipedia 几 > 漢字一字 > 意味 > sense 2. Sense ②, arm support
+  revision: retrieved-2026-12-04
+  snapshotHash: 4e981e4f2287bf1f3dde49113a9e9576ada1f2b30147249af37d0537d74cfe3c
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 几.
+- id: kanjipedia-priority-0000671400-u8fe6
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0000671400
+  externalId: kanji/0000671400
+  locator: Kanjipedia 迦 > 漢字一字 > 意味 > sense 2. Sense ②, Sanskrit phonetic transcription; example 釈迦
+  revision: retrieved-2026-12-04
+  snapshotHash: 7e3f94efc6ab617ac70ede3065761ba68a39a2f6c8d4efe50dd7adae621295d8
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 迦.
+- id: kanjipedia-priority-0000121700-u5937
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0000121700
+  externalId: kanji/0000121700
+  locator: Kanjipedia 夷 > 漢字一字 > 意味 > sense 2. Sense ②, level or calm
+  revision: retrieved-2026-12-04
+  snapshotHash: 5d6b8bf921dd9d69f47cbb9b960526cdbc99c5fe244679e3187dcac3889060db
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 夷.
+- id: kanjipedia-priority-0004748700-u914e
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0004748700
+  externalId: kanji/0004748700
+  locator: Kanjipedia 酎 > 漢字一字 > 意味 > sense 2. Sense ②, distilled shochu; example 焼酎
+  revision: retrieved-2026-12-04
+  snapshotHash: 817e3886ad4692c598e0d52e21a2f97b7aef348cb90cbbb408331af45db92b23
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 酎.
+- id: kanjipedia-priority-0006537600-u9081
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0006537600
+  externalId: kanji/0006537600
+  locator: Kanjipedia 邁 > 漢字一字 > 意味 > sense 1. Sense ①, advance; example 邁進
+  revision: retrieved-2026-12-04
+  snapshotHash: 7abe4c1e497cc66415ccaead9501c20d8ab238d9cdb854f2767abd5f7bf2e40f
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 邁.
+- id: kanjipedia-priority-0000320100-u7d06
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0000320100
+  externalId: kanji/0000320100
+  locator: Kanjipedia 紆 > 漢字一字 > 意味 > sense 1. Sense ①, bend or go around; examples 紆回 and 紆曲
+  revision: retrieved-2026-12-04
+  snapshotHash: 5e99e11843316ecc293e1650b5a07e15b825a2b538095fcbdb6b7885064f581e
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 紆.
+- id: kanjipedia-priority-0006061100-u5b75
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0006061100
+  externalId: kanji/0006061100
+  locator: Kanjipedia 孵 > 漢字一字 > 意味 > sense 1. Unnumbered meaning, hatching from an egg; example 孵化
+  revision: retrieved-2026-12-04
+  snapshotHash: d406f79d0de48950b3cb66383de4db89747846c0eccfbe49a7298b22be45b93f
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 孵.
+- id: kanjipedia-priority-0006690600-u9169
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0006690600
+  externalId: kanji/0006690600
+  locator: Kanjipedia 酩 > 漢字一字 > 意味 > sense 1. Unnumbered meaning, intoxication from alcohol; example 酩酊
+  revision: retrieved-2026-12-04
+  snapshotHash: 42afbf0a964dab28e5f6ff36a28b0f78f9b7dfe527fd76e43be9535c891f64b2
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 酩.
+- id: kanjipedia-priority-0000802000-u583a
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0000802000
+  externalId: kanji/0000802000
+  locator: Kanjipedia 堺 > 漢字一字 > 意味 > sense 1. Unnumbered meaning, separation of land parcels
+  revision: retrieved-2026-12-04
+  snapshotHash: cdae1c1ba45c11e240ec87639cf13ebb04e7979cf0c2fbda30d23a8c64a7607e
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 堺.
+- id: kanjipedia-priority-0001595900-u65a4
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0001595900
+  externalId: kanji/0001595900
+  locator: Kanjipedia 斤 > 漢字一字 > 意味 > sense 3. Sense ③, counting whole sandwich-bread loaves
+  revision: retrieved-2026-12-04
+  snapshotHash: 9baa197eb19b618828af6540d591cc5a7bdce811baee02143eae10ba72158ce3
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 斤.
+- id: kanjipedia-priority-0007321200-u5442
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0007321200
+  externalId: kanji/0007321200
+  locator: Kanjipedia 呂 > 漢字一字 > 意味 > sense 1. Unnumbered music meaning; 陰 scale and contrast with 律
+  revision: retrieved-2026-12-04
+  snapshotHash: 8a28c7f81e6dd747d1ba3fdbe378a486ce9c713cc33be0905d6e04a1485d38ec
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 呂.
+- id: kanjipedia-priority-0001340900-u62ee
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0001340900
+  externalId: kanji/0001340900
+  locator: Kanjipedia 拮 > 漢字一字 > 意味 > sense 2. Sense ②, competing or contending; example 拮抗
+  revision: retrieved-2026-12-04
+  snapshotHash: 4c88c7bf14c439dc90991cf4ddc433b6550eab6d68cd96716656d18361563766
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 拮.
+- id: kanjipedia-priority-0005856900-u8d14
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0005856900
+  externalId: kanji/0005856900
+  locator: Kanjipedia 贔 > 漢字一字 > 意味 > sense 1. Unnumbered meaning, favoring or taking someone’s side; 贔屭
+  revision: retrieved-2026-12-04
+  snapshotHash: 7e3397837b68f3ba407bc8de7fc640e3ec39f52c0e81706165ab657da49bc140
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 贔.
+- id: kanjipedia-priority-0007030500-u5121
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0007030500
+  externalId: kanji/0007030500
+  locator: Kanjipedia 儡 > 漢字一字 > 意味 > sense 2. Sense ②, compound 傀儡 and readings くぐつ and でく
+  revision: retrieved-2026-12-04
+  snapshotHash: 305071a6eafbc0350af20ec4409bb2c7c3bf65c7006fa7cf29e0bb0d373f1590
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 儡.
+- id: kanjipedia-priority-0005214400-u8463
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0005214400
+  externalId: kanji/0005214400
+  locator: Kanjipedia 董 > 漢字一字 > 意味 > sense 2. Sense ②, compound 骨董 and older implements
+  revision: retrieved-2026-12-04
+  snapshotHash: 9fbacb7d53d91b1a6eec201065d7befe45ffc43adb1d8e792f44ea852bf932d3
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 董.
+- id: kanjipedia-priority-0004876800-u95d6
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0004876800
+  externalId: kanji/0004876800
+  locator: Kanjipedia 闖 > 漢字一字 > 意味 > sense 1. Sense ①, sudden entry; example 闖入
+  revision: retrieved-2026-12-04
+  snapshotHash: 87d14c3bf900465375d2c6a24ebd146a8beab0497ee49d105985859bd0ed1ea9
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 闖.
+- id: kanjipedia-priority-0007140500-u5289
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0007140500
+  externalId: kanji/0007140500
+  locator: Kanjipedia 劉 > 漢字一字 > 意味 > sense 1. Headword and on-reading リュウ; surname attested in the supplemental
+    劉邦 entry
+  revision: retrieved-2026-12-04
+  snapshotHash: 2771cf62715c27f339d3b5c23566dc46a81ee722f10597d6ae5b6aadb53203fe
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 劉.
+- id: kanjipedia-priority-0001100400-u6f22
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0001100400
+  externalId: kanji/0001100400
+  locator: Kanjipedia 漢 > 漢字一字 > 意味 > sense 4. Sense ④, matters Chinese; example 漢語
+  revision: retrieved-2026-12-04
+  snapshotHash: 5ef52fd00d3fb9ae7018e7bcf9aeaa3aa52591d1ccdd65287ed24c79924afa98
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 漢.
+- id: kanjipedia-priority-0005097800-u9b8e
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0005097800
+  externalId: kanji/0005097800
+  locator: Kanjipedia 鮎 > 漢字一字 > 意味 > sense 1. Unnumbered meaning, Japanese freshwater fish ayu; contrast note for
+    Chinese usage
+  revision: retrieved-2026-12-04
+  snapshotHash: 5c77afc7c554647cf0fb53d722e66d75fa144bb5520c5c35b029d5b31d4bb6d1
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 鮎.
+- id: kanjipedia-priority-0000460700-u6e15
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0000460700
+  externalId: kanji/0000460700
+  locator: Kanjipedia 淵 > 漢字一字 > 意味 > sense 1. Sense ①, pool of deep water; listed variant 渕
+  revision: retrieved-2026-12-04
+  snapshotHash: 38d176d7000e7182b12f0af68ddc4a98907542e8f61301db13f4930e54cbe863
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 渕.
+- id: kanjipedia-priority-0000307400-u4e8e
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0000307400
+  externalId: kanji/0000307400
+  locator: Kanjipedia 于 > 漢字一字 > 意味 > sense 2. Sense ②, comparison function; supplemental 荀子, 勸學 opening paragraph
+  revision: retrieved-2026-12-04
+  snapshotHash: 5180ddb5d03e5763678f6a568496bf5a488673510333a2890922b30b720c379f
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 于.
+- id: kanjipedia-priority-0003620400-u75b9
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0003620400
+  externalId: kanji/0003620400
+  locator: Kanjipedia 疹 > 漢字一字 > 意味 > sense 1. Unnumbered meaning, eruptions on the skin; examples 発疹 and 湿疹
+  revision: retrieved-2026-12-04
+  snapshotHash: 8970e09a1d42aa5ca4cfbcc7bb5675c5600f7eddd725051dc367be756f14a239
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 疹.
+- id: kanjipedia-priority-0001748400-u8888
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0001748400
+  externalId: kanji/0001748400
+  locator: Kanjipedia 袈 > 漢字一字 > 意味 > sense 1. Unnumbered meaning, Sanskrit transcription in 袈裟; supplemental 袈裟
+    entry
+  revision: retrieved-2026-12-04
+  snapshotHash: 437562ce2943ca95e5f168200f79f38967c240ac9ad8bb9572bca2b062cdccfe
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 袈.
+- id: kanjipedia-priority-0006782300-u8036
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0006782300
+  externalId: kanji/0006782300
+  locator: Kanjipedia 耶 > 漢字一字 > 意味 > sense 1. Sense ①, sentence-final question function
+  revision: retrieved-2026-12-04
+  snapshotHash: 372ed5829f8a04786b5cb23e216365a572f9ba0f2e7f4099294191273dd8bf38
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 耶.
+- id: kanjipedia-priority-0002605000-u85a9
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0002605000
+  externalId: kanji/0002605000
+  locator: Kanjipedia 薩 > 漢字一字 > 意味 > sense 1. Sense ①, Sanskrit transliteration; example 菩薩
+  revision: retrieved-2026-12-04
+  snapshotHash: d6ebf8f4a5c7f39ecb4443377490e77fb19f9a11f36c340a3ac817885542ccaa
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 薩.
+- id: nist-inch-length
+  source: nist-length-priority
+  url: https://www.nist.gov/pml/owm/si-units-length
+  externalId: SI Units – Length
+  locator: Paragraph citing Federal Register Notice 59-5442, inch to millimeter definition
+  revision: retrieved-2026-12-04
+  snapshotHash: 565519f53b73c4a3a79df39ae792071d4c5db6ec23d42699149429f239fd1bdc
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - Definition of the international inch for the comparison with the Japanese sun.
+- id: mnemonic-jmdict-orei
+  source: jisho-jmdict-priority
+  url: https://jisho.org/api/v1/search/words?keyword=%E5%BE%A1%E7%A4%BC
+  externalId: お礼
+  locator: 'JSON data[slug=お礼]: japanese[word=御礼] and senses[0].english_definitions'
+  revision: retrieved-2026-12-04
+  snapshotHash: 26c8c00fcdb27cc15a21b864c0e7711d4534ef033981e1a42f0e4103737544b0
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - Spelling and first sense of the polite Japanese expression for thanks.
+- id: kanjipedia-priority-0003811900-u5bf8
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0003811900
+  externalId: kanji/0003811900
+  locator: 寸 — Meaning ①, historical Japanese length units, reading スン
+  revision: retrieved-2026-12-04
+  snapshotHash: 37824b961677ef40511b8a8123c2c002849cabe348df2c381386c689d547e1c4
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 寸.
+- id: kanjipedia-priority-0005370300-u90a3
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0005370300
+  externalId: kanji/0005370300
+  locator: Meaning ④, Sanskrit transliteration, example 刹那
+  revision: retrieved-2026-12-04
+  snapshotHash: 5be53da46108caf70cc5771502b54813308ba373448593638b73043e251acd7c
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 那.
+- id: kanjipedia-priority-0005167300-u606b
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0005167300
+  externalId: kanji/0005167300
+  locator: 恫 — sense 2, threatening someone
+  revision: retrieved-2026-12-04
+  snapshotHash: 90cdfd199912f44c9033ba5b5ea97bf60dde6bd3f4babf8cc45b79e854bbd123
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 恫.
+- id: kanjipedia-priority-0000489100-u95bb
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0000489100
+  externalId: kanji/0000489100
+  locator: 閻 — sense 1, the village entrance
+  revision: retrieved-2026-12-04
+  snapshotHash: d341d9fcbd2f468e4e51eb8e5045368512322a9ce2b568a730f081a7f7c140fa
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 閻.
+- id: kanjipedia-priority-0003378600-u6084
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0003378600
+  externalId: kanji/0003378600
+  locator: 悄 — sense 1, drooping or dispirited
+  revision: retrieved-2026-12-04
+  snapshotHash: 4eb9456c4cfce73e05a6dc6b0826ac2b16fbd07f061a53860d3e829179f6db97
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 悄.
+- id: kanjipedia-priority-0005815600-u6bd8
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0005815600
+  externalId: kanji/0005815600
+  locator: 毘 — sense 1, helping
+  revision: retrieved-2026-12-04
+  snapshotHash: c931950c1ec6c4be72343344d6e23916f5f3573e464ae5d2fd4938e9a247aab5
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 毘.
+- id: kanjipedia-priority-0002347000-u543d
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0002347000
+  externalId: kanji/0002347000
+  locator: 吽 — sense 2, Buddhist closed-mouth utterance
+  revision: retrieved-2026-12-04
+  snapshotHash: 52236a8fa11ab705e8f3ed93bd2f68f5a19c73c2fb292b59b46be70bf3309ea8
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 吽.
+- id: kanjipedia-priority-0004598000-u7ad9
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0004598000
+  externalId: kanji/0004598000
+  locator: 站 — sense 2, a relay or post station
+  revision: retrieved-2026-12-04
+  snapshotHash: abb15e14a033d9f2dff3996a67799d28020f35469937c04cbcc2b36865a13130
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 站.
+- id: kanjipedia-priority-0006235900-u74a7
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0006235900
+  externalId: kanji/0006235900
+  locator: 璧 — sense 1, a flat ring of jade
+  revision: retrieved-2026-12-04
+  snapshotHash: edcc7a527bbdcdf382a19d220819c14c4b76cc46527a48e9bddba5071b3921e3
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 璧.
+- id: kanjipedia-priority-0006870800-u6e67
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0006870800
+  externalId: kanji/0006870800
+  locator: 湧 — headword definition, water emerging
+  revision: retrieved-2026-12-04
+  snapshotHash: c8bae3c7c1a838832e91eee77e16d7adcb5b37e39810f18ccdb5b688a72752c1
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 湧.
+- id: kanjipedia-priority-0004089400-u8a6e
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0004089400
+  externalId: kanji/0004089400
+  locator: 詮 — sense 1, looking into something
+  revision: retrieved-2026-12-04
+  snapshotHash: 759cebef40cca238da5ef8b4aafffa6722b9a0a4162a32c0512f386d5b04006e
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 詮.
+- id: kanjipedia-priority-0004684100-u75f4
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0004684100
+  externalId: kanji/0004684100
+  locator: 痴 — sense 1, foolishness
+  revision: retrieved-2026-12-04
+  snapshotHash: 1ca1dbfed2cef3528cb9f345b5e86c2cff43f3134297723e43d1a4de98672ff4
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 痴.
+- id: kanjipedia-priority-0004287200-u564c
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0004287200
+  externalId: kanji/0004287200
+  locator: 噌 — sense 2, occurrence in the Japanese word 味噌
+  revision: retrieved-2026-12-04
+  snapshotHash: e6691db477eb89d98fba2ee20099df079a84f947421e863fbcaa45dae577f670
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 噌.
+- id: kanjipedia-priority-0000908200-u6451
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0000908200
+  externalId: kanji/0000908200
+  locator: 摑 — sense 1, taking hold
+  revision: retrieved-2026-12-04
+  snapshotHash: fd8485acf20fd5350c631ade0e2f815c3bea6306c3a95008bab9ff1d92b40d52
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 摑.
+- id: kanjipedia-priority-0003458400-u8594
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0003458400
+  externalId: kanji/0003458400
+  locator: 薔 — sense 1, rose in the word 薔薇
+  revision: retrieved-2026-12-04
+  snapshotHash: 51b1c9874f0e66685738668a98f4404d333a8f14af0694d9d016d1db745adc34
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 薔.
+- id: kanjipedia-priority-0002212900-u604d
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0002212900
+  externalId: kanji/0002212900
+  locator: 恍 — sense 1, absorbed in wonder
+  revision: retrieved-2026-12-04
+  snapshotHash: 069f6a5a48943d1112fd519ecaf9be1b3a1f7668cffec140e6fb283413c7b1bd
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 恍.
+- id: kanjipedia-priority-0000007700-u5516
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0000007700
+  externalId: kanji/0000007700
+  locator: 啞 — 唖 — listed Japanese form 唖, sense 1; fictional loss of speech
+  revision: retrieved-2026-12-04
+  snapshotHash: c65c07ffb4b69f873d6bfe6c0bb60a87f6563e7ab1ef4102578ac6fd1e71c0dd
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 唖.
+- id: kanjipedia-priority-0005286900-u7370
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0005286900
+  externalId: kanji/0005286900
+  locator: 獰 — headword meaning, illustrated by 獰猛
+  revision: retrieved-2026-12-04
+  snapshotHash: e8254d4f30482dbadb113d06a0e6c2ad86e69b7e6b7e36ecd0b9ce563d9a4410
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 獰.
+- id: kanjipedia-priority-0000457200-u7109
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0000457200
+  externalId: kanji/0000457200
+  locator: 焉 — sense 1, a question about how
+  revision: retrieved-2026-12-04
+  snapshotHash: e1e200c47846f4df98213506dc7b68509a1509184b8f0f2198fc9b2fb71e2139
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 焉.
+- id: kanjipedia-priority-0000800800-u5080
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0000800800
+  externalId: kanji/0000800800
+  locator: 傀 — sense 3, a manipulated figure
+  revision: retrieved-2026-12-04
+  snapshotHash: e4d2cb23dd53459df8af754390f9f3fdd84c61ff06fa321cc589a53c900e76b6
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 傀.
+- id: kanjipedia-priority-0004923500-u8904
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0004923500
+  externalId: kanji/0004923500
+  locator: 褄 — headword definition, kimono front hem edges
+  revision: retrieved-2026-12-04
+  snapshotHash: 5deae5ffb26963b5f175cf5e8a9abf6654c5acc81ea8008fb6d8e0fdab9d8d9e
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 褄.
+- id: kanjipedia-priority-0002679300-u947d
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0002679300
+  externalId: kanji/0002679300
+  locator: 鑽 — sense 2, boring into something
+  revision: retrieved-2026-12-04
+  snapshotHash: 3b08fac5a094cc4ae52c23e5ca1e7a6facc29cc10270ff6ee3a75ac5350f6204
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 鑽.
+- id: kanjipedia-priority-0004412600-u9640
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0004412600
+  externalId: kanji/0004412600
+  locator: 陀 — sense 1, steep or uneven terrain
+  revision: retrieved-2026-12-04
+  snapshotHash: 97977718be91657d7f8d4b07ddb4456bc15d6eebeeb50cd088fac83d8cb9d159
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 陀.
+- id: kanjipedia-priority-0007043900-u524c
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0007043900
+  externalId: kanji/0007043900
+  locator: 剌 — sense 1, energetic movement, as in 潑剌
+  revision: retrieved-2026-12-04
+  snapshotHash: f28d1993e4288518716035a913ccb9212781a54b8d4e795869d45faf9d6b9a2f
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 剌.
+- id: kanjipedia-priority-0001981800-u9e78
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0001981800
+  externalId: kanji/0001981800
+  locator: 鹼 — 鹸 — variant 鹸, sense 2, salt content of soil
+  revision: retrieved-2026-12-04
+  snapshotHash: ca76c6a9d7a33833be963db4a09c6ea3587fe49ff9b3f3c51d2231ac3718a79a
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 鹸.
+- id: kanjipedia-priority-0001454300-u5fa1
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0001454300
+  externalId: kanji/0001454300
+  locator: 御 — sense 1, respect and politeness
+  revision: retrieved-2026-12-04
+  snapshotHash: a3b16c92ea71a0d84734c249c95747caaf2a61599e43469da690954802a3382d
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 御.
+- id: kanjipedia-priority-0002209500-u5df7
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0002209500
+  externalId: kanji/0002209500
+  locator: 巷 — headword definition, a street or lane in town
+  revision: retrieved-2026-12-04
+  snapshotHash: 73b63e4b4b45380a9db76917192176042ed241379cf6e8481898423f9567e8ea
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 巷.
+- id: kanjipedia-priority-0005237000-u76ea
+  source: kanjipedia-citation-only
+  url: https://www.kanjipedia.jp/kanji/0005237000
+  externalId: kanji/0005237000
+  locator: 盪 — sense 2, rocking or swaying
+  revision: retrieved-2026-12-04
+  snapshotHash: 3ae7b820b3941912a74a43782cc257a1595a05e602401416c9ee06960652af55
+  retrievedAt: '2026-12-04T00:37:44.070Z'
+  supports:
+  - The cited Japanese lexical sense selected for the mnemonic about 盪.

@@ -1,0 +1,61 @@
+---
+id: story-en-u9e78
+kind: mnemonic
+subject:
+  type: character
+  literal: 鹸
+  codepoint: U+9E78
+revision: 8c8a035450be1e7a0b647c909e211b2dd4167fd96ef10d2cbfc838c669f9220f
+localizedRevision: 0a5a77f5733832033e301e51ba56338782c541cdd821455b3105f276da588093
+status: approved
+claimText: Two people examine the white crust on the orchard soil. One tests a sample and the other marks its saltiness
+  on their map; the saltiest patch is just where the last tree stopped growing.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic author (/root)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='鹸']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjipedia-priority-0001981800-u9e78
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: 鹼 — 鹸 — variant 鹸, sense 2, salt content of soil
+- reference: kanjivg-9e78
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09e78-g7; strokes=kvg:09e78-s12,kvg:09e78-s13
+- reference: kanjivg-9e78
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09e78-g11; strokes=kvg:09e78-s18,kvg:09e78-s19
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
+  reviewedAt: '2026-12-04'
+  claimRevision: 8c8a035450be1e7a0b647c909e211b2dd4167fd96ef10d2cbfc838c669f9220f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:ca76c6a9d7a33833be963db4a09c6ea3587fe49ff9b3f3c51d2231ac3718a79a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ce1c9fc2e501610ec03604ddac0f02689fbd2a36f1ff0357515c8a69561881d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ce1c9fc2e501610ec03604ddac0f02689fbd2a36f1ff0357515c8a69561881d
+  rationale: The two people measure and map the saltiness of an identifiable patch of soil.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='鹸']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-9e78
+    occurrence: kvg:09e78-g7
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  - structure: kv-9e78
+    occurrence: kvg:09e78-g11
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  fiction: true
+  textRevision: 0a5a77f5733832033e301e51ba56338782c541cdd821455b3105f276da588093

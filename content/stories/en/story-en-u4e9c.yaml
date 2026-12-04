@@ -1,0 +1,52 @@
+---
+id: story-en-u4e9c
+kind: mnemonic
+subject:
+  type: character
+  literal: 亜
+  codepoint: U+4E9C
+revision: 166d1eb95554e4b9decd589494ff39e7ad8780079dce9846b383e15697e9cd7e
+localizedRevision: ebbad2e5f93696892b674ff22603238b3802d3a1c20e09ad4eec440bd213e56c
+status: approved
+claimText: A visitor slides her postcard of Busan through the square mouth labeled 東亜. In the sorting room it lands
+  with postcards from across East Asia, ready for the exhibit map.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic author (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='亜']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjipedia-priority-0000000500-u4e9c
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: Meaning ③, abbreviation of 亜細亜, example 東亜
+- reference: kanjivg-4e9c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:04e9c-g3; strokes=kvg:04e9c-s2,kvg:04e9c-s3,kvg:04e9c-s4
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: 166d1eb95554e4b9decd589494ff39e7ad8780079dce9846b383e15697e9cd7e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:99309e4e148418c5c34a0804467b625e84279b218ad417665660b648de44a43f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a0605a7482487fc07bd49f867f449a1652bf714d37fbb43fa52da5ddd31953a
+  rationale: The square slot on the East Asia exhibit explicitly connects the sorting act with the attested abbreviation.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='亜']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-4e9c
+    occurrence: kvg:04e9c-g3
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: ebbad2e5f93696892b674ff22603238b3802d3a1c20e09ad4eec440bd213e56c

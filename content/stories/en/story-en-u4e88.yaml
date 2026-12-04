@@ -1,0 +1,61 @@
+---
+id: story-en-u4e88
+kind: mnemonic
+subject:
+  type: character
+  literal: 予
+  codepoint: U+4E88
+revision: 46faf265f850130b42de14b568bf6ba15005a8dfd9714a319e81ab71f6881242
+localizedRevision: 3f51968e833acc2cf6efc58d5e229d08ba4a5accb7fa73cc6771cb809ca6eadf
+status: approved
+claimText: I write マ on the guest’s key tag and hang it from the upright hook the night before she arrives. I’ve
+  set it out beforehand so she can let herself in.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic author (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='予']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjipedia-priority-0006906300-u4e88
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: 予 — Section A 豫, meaning ①, reading あらかじめ
+- reference: kanjivg-4e88
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:04e88-g1; strokes=kvg:04e88-s1,kvg:04e88-s2
+- reference: kanjivg-4e88
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04e88-g3; strokes=kvg:04e88-s4
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: 46faf265f850130b42de14b568bf6ba15005a8dfd9714a319e81ab71f6881242
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:2d1585b3384365d307f93e502c1ecb17755f6446c967d4f7e90330a75b40296e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:49d0c65cbc179b884b68b58afb87952d024a9e77e41763e8ec5573eadfcbcef4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:49d0c65cbc179b884b68b58afb87952d024a9e77e41763e8ec5573eadfcbcef4
+  rationale: The advance key arrangement connects both the マ tag and its hook to beforehand.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='予']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-4e88
+    occurrence: kvg:04e88-g1
+    labelClaim: visual-u30de-katakana-ma
+    authoredForm: マ
+    crosswalk: null
+  - structure: kv-4e88
+    occurrence: kvg:04e88-g3
+    labelClaim: visual-u4e85-ka-radical
+    authoredForm: 亅
+    crosswalk: null
+  fiction: true
+  textRevision: 3f51968e833acc2cf6efc58d5e229d08ba4a5accb7fa73cc6771cb809ca6eadf

@@ -1,0 +1,62 @@
+---
+id: story-en-u7fbd
+kind: mnemonic
+subject:
+  type: character
+  literal: 羽
+  codepoint: U+7FBD
+revision: bfdc99fea45cbdcd9c59e7b88ba020ca17598fcc0cda111cbd19f28270029990
+localizedRevision: 382f2b7d7a720c4034b947a8a4c54422dbd56d5b24f49945efb7e581cd5cd401
+status: approved
+claimText: A bird shakes two loose feathers onto the sill. Each one has a hook-like curve and two little ticks sticking
+  out of it. When the wind turns, both hooks catch the same thread.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic author (/root/origins_b)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='羽']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjipedia-priority-0000310600-u7fbd
+  claimField: claimText
+  supportType: japanese-lexical-context
+  selector: Meaning ①, reading はね, example 羽毛
+- reference: kanjivg-7fbd
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07fbd-g1; strokes=kvg:07fbd-s1,kvg:07fbd-s2,kvg:07fbd-s3
+- reference: kanjivg-7fbd
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07fbd-g2; strokes=kvg:07fbd-s4,kvg:07fbd-s5,kvg:07fbd-s6
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: bfdc99fea45cbdcd9c59e7b88ba020ca17598fcc0cda111cbd19f28270029990
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:7d3bb6d76f3dbcf0f3846e7b63791733fdbb32380dd2a3d0be5f46fad0360351|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:96c127fc3e4786091558ab290ec59037197a00adc6941cd98f5ad3c2f4fcd939|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:96c127fc3e4786091558ab290ec59037197a00adc6941cd98f5ad3c2f4fcd939
+  rationale: The hooks and ticks describe each feather separately. Both groups and their path data agree across
+    the two pins.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='羽']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-7fbd
+    occurrence: kvg:07fbd-g1
+    labelClaim: visual-u4e60-hook-with-two-ticks
+    authoredForm: 习
+    crosswalk: null
+  - structure: kv-7fbd
+    occurrence: kvg:07fbd-g2
+    labelClaim: visual-u4e60-hook-with-two-ticks
+    authoredForm: 习
+    crosswalk: null
+  fiction: true
+  textRevision: 382f2b7d7a720c4034b947a8a4c54422dbd56d5b24f49945efb7e581cd5cd401

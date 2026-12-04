@@ -1,0 +1,64 @@
+---
+id: story-en-u4e8e
+kind: mnemonic
+subject:
+  type: character
+  literal: 于
+  codepoint: U+4E8E
+revision: cfa4228970ce5cdcc4474e87f9159cc4db33255668b879f415924c0bf56ca6dd
+localizedRevision: 82ff98ad3a3258c7f2e779dcc9ec2956e309c0429f9b9af7cdb0de8cf3194f80
+status: approved
+claimText: A kanbun tutor slips a long hook down across two horizontal display bars. From it she hangs an indigo
+  sprig and the swatch dyed with it. The swatch looks bluer than the plant. On the handout she circles 于 where the
+  old line introduces indigo as the basis for the comparison.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root/full_structure)
+  type: agent
+  recordedAt: '2026-12-03'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjipedia-priority-0000307400-u4e8e
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: Kanjipedia 于 > 漢字一字 > 意味 > sense 2. Sense ②, comparison function; supplemental 荀子, 勸學 opening paragraph
+- reference: xunzi-indigo-second-yu
+  claimField: claimText
+  supportType: classical-passage
+  selector: Opening paragraph, second 于 in the indigo comparison
+- reference: kanjivg-4e8e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:04e8e-g1; strokes=kvg:04e8e-s1,kvg:04e8e-s2
+- reference: kanjivg-4e8e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04e8e-g4; strokes=kvg:04e8e-s3
+review:
+  state: approved
+  reviewer: OpenAI Codex independent mnemonic review (/root)
+  reviewedAt: '2026-12-03'
+  claimRevision: cfa4228970ce5cdcc4474e87f9159cc4db33255668b879f415924c0bf56ca6dd
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:5180ddb5d03e5763678f6a568496bf5a488673510333a2890922b30b720c379f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9464e75c3f143204950e45a67d97dcae8019968d6b6b0039a99666fef22e37d9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9464e75c3f143204950e45a67d97dcae8019968d6b6b0039a99666fef22e37d9|wikisource-xunzi-priority:retrieved-2026-12-04:75fdf3e9ac4c9538276c815e0050b638256f03b8e71c1b1c3ec19a73aad5672c
+  rationale: The two display bars and hook stage a classical comparison. Bind the actual second 于 in the indigo
+    passage, since this is a specific text.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjipedia-priority-0000307400-u4e8e
+  targetSelector: Kanjipedia 于 > 漢字一字 > 意味 > sense 2. Sense ②, comparison function; supplemental 荀子, 勸學 opening
+    paragraph
+  occurrences:
+  - structure: kv-4e8e
+    occurrence: kvg:04e8e-g1
+    labelClaim: visual-u4e8c-stroke-cue
+    authoredForm: 二
+    crosswalk: null
+  - structure: kv-4e8e
+    occurrence: kvg:04e8e-g4
+    labelClaim: visual-u4e85-ka-radical
+    authoredForm: 亅
+    crosswalk: null
+  fiction: true
+  textRevision: 82ff98ad3a3258c7f2e779dcc9ec2956e309c0429f9b9af7cdb0de8cf3194f80
