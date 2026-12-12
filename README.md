@@ -240,7 +240,7 @@ words with okurigana, 237 single-kanji words without okurigana and 605
 examples with separate readings for both kanji.
 These counts describe the initial selections. The final
 [mnemonic check](docs/mnemonic-review.md#checking-the-word-against-the-scene)
-replaces 100 examples and fills 105 previously empty slots. All 205 choices
+replaces 135 examples and fills 105 previously empty slots. All 240 choices
 refer to the exact approved story text and its selected meaning.
 Reader can prefer an exact spelling and reading among its dictionary results.
 Individual displays depend on the matches available in the installed dictionary.

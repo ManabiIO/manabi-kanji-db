@@ -6,7 +6,7 @@ import unittest
 from unittest.mock import patch
 
 from kanjidb import learner_vocabulary as vocabulary
-from scripts.build_mnemonic_examples import ADDITIONS, MATCHES
+from scripts.build_mnemonic_examples import ADDITIONS, MATCHES, serialize
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -174,6 +174,22 @@ class MnemonicExamplesTests(unittest.TestCase):
                 self.assertEqual((item["word"], item["reading"]), (word, reading))
                 start = item["readingOffset"]
                 self.assertTrue(reading.startswith(item["targetReading"], start))
+
+    def test_context_selects_a_specific_sense_and_reading(self):
+        evidence = json.loads(self.raw)
+        self.assertEqual(self.raw, (serialize(evidence) + "\n").encode())
+        # A soldier, a sports champion and a stage mask each need a later sense.
+        for c, word, reading, entry, sense in (
+            ("兵", "兵隊", "へいたい", 1506590, 2),
+            ("覇", "覇者", "はしゃ", 1470960, 2),
+            ("面", "面", "おもて", 1584680, 3),
+            ("鳴", "鳴く", "なく", 1532870, 1),
+            ("範", "模範", "もはん", 1533690, 1),
+        ):
+            with self.subTest(character=c):
+                item = evidence["characters"][c]["example"]
+                self.assertEqual((item["word"], item["reading"], item["entryID"], item["sense"]),
+                                 (word, reading, entry, sense))
 
     def test_shared_compounds_keep_each_characters_reading(self):
         rows = json.loads(self.raw)["characters"]
