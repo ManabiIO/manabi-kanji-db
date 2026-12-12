@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 
+from . import learner_kanjidic
 from .yamlio import load
 
 ID = re.compile(r"^[a-z0-9]+(?:[-.][a-z0-9]+)*$")
@@ -400,6 +401,7 @@ def _validate_claim_graph(
             cid = translations[cid]
         walked.update(trail)
 
+    meaning_positions = None
     for claim in claims:
         cid = claim["id"]
         approved = claim["status"] == "approved"
@@ -410,6 +412,15 @@ def _validate_claim_graph(
                  "approved translation is stale against its source text revision")
         if claim["kind"] == "mnemonic":
             _validate_story(root, claim, by_id, structures, occurrences, refs)
+            if claim["status"] in {"candidate", "approved"}:
+                target = refs[claim["story"]["targetReference"]]
+                if target["source"] == f"kanjidic2-selected-meanings-{learner_kanjidic.VERSION}":
+                    need(target["snapshotHash"] == learner_kanjidic.SHA256, root, f"story.{cid}.targetReference",
+                         "selected meanings must use the pinned KANJIDIC2 edition")
+                    if meaning_positions is None:
+                        archive = root / "sources" / f"kanjidic2-{learner_kanjidic.VERSION}.xml.gz"
+                        meaning_positions = learner_kanjidic.english_meaning_positions(learner_kanjidic.pinned_xml(archive))
+                _validate_story_target(root, claim, target, meaning_positions)
 
     reviewed = load_reviewed_fingerprints(root)
     for claim in claims:
@@ -418,6 +429,25 @@ def _validate_claim_graph(
         fingerprint = claim_review_fingerprint(claim, by_id, refs, structures)
         need(reviewed.get(claim["id"]) == fingerprint, root, f"review.{claim['id']}",
              "approved claim material or dependencies changed without a matching reviewed fingerprint")
+
+
+def _validate_story_target(root, claim, target, meaning_positions):
+    """Keep earlier citations tied to their own edition, never to a similar-looking scalar."""
+    literal = claim["subject"]["literal"]
+    selector = claim["story"]["targetSelector"]
+    field = f"story.{claim['id']}.targetSelector"
+    if target["source"].startswith("kanjidic2-"):
+        match = re.fullmatch(
+            r"character\[literal='(.)'\]/reading_meaning/rmgroup\[([1-9][0-9]*)\]/meaning\[([1-9][0-9]*)\]",
+            selector,
+        )
+        need(match and match[1] == literal, root, field, "must select a KANJIDIC2 meaning for this exact character")
+        if target["source"] == f"kanjidic2-selected-meanings-{learner_kanjidic.VERSION}":
+            need((literal, int(match[2]), int(match[3])) in meaning_positions, root, field,
+                 "must resolve to a nonempty English meaning in the cited KANJIDIC2 edition")
+    elif target["source"] == "kanji-alive-scoped-kmeaning":
+        need(literal in {"記", "曜"} and selector == f"ka_data.csv[kanji='{literal}']/kmeaning", root, field,
+             "must select the scoped Kanji Alive meaning for this exact character")
 
 
 def _story_occurrence_selector(structure: dict, occurrence: dict) -> str:

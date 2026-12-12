@@ -8,6 +8,65 @@ Start with the exact Japanese target and the visible occurrences in the learner�
 4. For a reading mnemonic, identify the exact reading and verify it against the cited Japanese source. The stories screened in this review all targeted meanings. Historical sound roles and modern Japanese readings have their own evidence.
 5. Draft from the project’s sourced cues. A reviewer can compare another course’s treatment of the same character and give a cue-level brief to a separate author. Use original wording and scenes. Record the target, occurrence IDs, exact text revision, outcome, and reviewer.
 
+## Contrast review on December 11
+
+We checked the English corpus for scenes that reveal the answer character,
+then read 215 high-frequency stories with their cues. We also compared
+selected pairs where one stroke, a direction or the viewpoint determines
+the answer. These were targeted editorial checks. They cannot tell us how
+often learners forget a character.
+
+| Check | Why the earlier scene could mislead | What to look for now |
+| --- | --- | --- |
+| 売 and 買 | The last action in 売 was a customer buying. | The seller uncovers the peaches, sells out and leaves with the proceeds. |
+| 本 and 木 | Making paper or covers from a tree works for either drawing. | A short mark near the roots opens the hidden bookshelf. |
+| 王, 主 and 玉 | A gate with three bars alone cues 王. | The master leaves a mark above the gate. A jade ball comes to rest at the lower right. |
+| 太 and 犬 | A dot without a position fits both. | A toothpick tests thickness between the legs. A dog shakes a drop above its right shoulder. |
+| 目 and 自 | Two crossbars fit both the shutter and the mirror. | A slanted clip holds the mirror. The reflection winks in sync. |
+| 不 | Rubbing out the upright taught the reader to remove a stroke. | Both the barrier and the post remain when the guard says no. |
+| 乃 and 伊 | A printed answer let the reader skip the cue. | Ownership on a bookplate and a journey to Rome supply the meaning. |
+
+A separate agent checked the 28 final scenes against the cited meanings,
+approved labels and Japanese stroke groups. Four drafts needed another pass.
+The [review record](../data/coverage/mnemonic-contrast-review-2026-12-11.json)
+preserves the previous revisions and ties each decision to its replacement.
+The comparisons below concern teaching methods. The stories are original.
+
+### What the public lessons show
+
+| Resource | Observation | Implication for Manabi |
+| --- | --- | --- |
+| [WaniKani 休](https://www.wanikani.com/kanji/休) and [売](https://www.wanikani.com/kanji/売) | Both lessons separate meaning and reading cues and link lookalikes and vocabulary. 休 points to 体. 売 points to 完. | Test visual neighbors and competing meanings separately. 売 and 買 are a useful second test even though their shapes differ. Keep a sound example distinct from a fictional scene. |
+| [Kanshudo 休](https://www.kanshudo.com/kanji/休) | The public page relates 亻 to 人, gives the left–right arrangement and groups useful words by reading. Its story requires sign-in. | Preserve the displayed form when indexing a canonical family. Attach a pronunciation to the attested example and its exact character position. |
+| [Kanji Study](https://www.kanjistudyapp.com/) | The app describes SVG drawings, component breakdowns, drawing practice and example sentences with furigana. | Check a story against the drawing a learner actually sees. For a repeated part such as 木 in 林, verify both occurrences separately. |
+| [Kanji Garden](https://kanji.garden/) | Its course builds on previously learned characters and schedules reviews. | Reader can open a kanji out of order. Each scene should work without assuming the reader knows an earlier nickname or lesson. |
+
+For a future learner test, show one member of a pair without its English
+answer, ask for a meaning, then ask the learner to pick the same character
+from both forms a day later. Record wrong meanings and wrong forms separately.
+That separates a viewpoint error like 売 from a misplaced dot like 太.
+
+### Checking a meaning
+
+For a new seed, use a unique full English gloss or a unique sense separated
+by a comma or semicolon. The importer can retain a prior selection for the
+same character and unchanged target if that exact XML position still exists.
+It stops on an unsupported or ambiguous new choice. An English paraphrase
+such as “road” for “road-way” needs an explicit editorial selection.
+
+On this revision, validation resolves 2,926 targets against the pinned
+2026-332 KANJIDIC2 XML. Positions count all languages in source order. The
+140 earlier KANJIDIC2 citations keep their original 2026-331 references.
+Only the literal and selector format are checked for that earlier edition.
+Two Kanji Alive targets use the scoped rows for 記 and 曜. The remaining
+68 use individually cited sources and depend on editorial review.
+
+Replaying the original 160 stories also exposed one binding discrepancy.
+The review for 汲 selects the canonical 水 label for the drawn 氵. Its
+story now agrees with that receipt and keeps the visible form and all
+three strokes. The importer checks the existing review fingerprint before
+carrying an approval forward. It never rewrites the approval ledger.
+
 ## December 2026 editorial sample
 
 An agent screened the 150 stories in the December 3 snapshot and reviewed 35 closely, including both non-jōyō stories, 閃 and 柏, repeated components in 林 and 森, and the similar-looking gates. The reviewer retained 26, requested five substantive revisions, and identified four smaller improvements. The sample was selected to find editorial problems. Its results give no estimate of learner recall or a corpus-wide defect rate. [Reviewed snapshot](https://github.com/ManabiIO/manabi-kanji-db/releases/tag/snapshot-f47de159a4456dc38cac7614124fd4aa228149b8)

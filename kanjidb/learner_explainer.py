@@ -237,17 +237,71 @@ def apply_editorial_holds(records: dict[str, dict], holds: dict[str, list[tuple[
 def story_matches_drawing(record, bindings):
     """A story reviewed on an earlier KanjiVG edition must still point to the same shapes."""
     groups = {group["id"]: group for group in record["groups"]}
-    if not bindings:
+    if not bindings or len(groups) != len(record["groups"]):
         return False
     for group_id, form, selector in bindings:
         group = groups.get(group_id)
         if not group or group["attributes"].get("element") != form:
             return False
         # The review selector orders IDs lexically. Drawing order stays in the glyph record.
-        stroke_ids = sorted(record["strokes"][i]["id"] for i in group["strokes"])
+        indexes = group["strokes"]
+        if not indexes or any(type(i) is not int or not 0 <= i < len(record["strokes"]) for i in indexes):
+            return False
+        stroke_ids = sorted(record["strokes"][i]["id"] for i in indexes)
+        if len(stroke_ids) != len(set(stroke_ids)):
+            return False
         if selector != f"{group_id}; strokes={','.join(stroke_ids)}":
             return False
     return True
+
+
+def approved_memory_aids(conn):
+    """Reconstruct English scenes and their ordered cues from the standalone projection."""
+    stories = {}
+    expected_cues = {}
+    for literal, text, target, cue_count in conn.execute("""
+        SELECT c.subject_literal,c.text,e.selector,
+               (SELECT count(*) FROM claim_evidence b WHERE b.claim_id=c.id
+                AND b.support_type='exact-component-occurrence')
+        FROM approved_claim c
+        LEFT JOIN story s ON s.claim_id=c.id AND s.fictional=1 AND s.text_revision=c.text_revision
+            AND c.status='approved' AND c.review_state='approved' AND c.review_claim_revision=c.revision
+            AND c.target_language='ja'
+        LEFT JOIN claim_evidence e ON e.claim_id=c.id AND e.claim_field='story.targetReference'
+            AND e.support_type='exact-source-meaning-selector'
+            AND e.reference_id=s.target_reference_id AND e.selector=s.target_selector
+        WHERE c.locale='en' AND c.kind='mnemonic' AND c.subject_type='character'
+        ORDER BY c.subject_literal,c.id
+    """):
+        if literal in stories:
+            raise ValueError(f"multiple English memory aids require selection for {literal}")
+        if not text or not target:
+            raise ValueError(f"incomplete approved mnemonic or target evidence for {literal}")
+        stories[literal] = (text, [])
+        expected_cues[literal] = cue_count
+
+    for literal, ordinal, group, form, selector, cue in conn.execute("""
+        SELECT c.subject_literal,b.ordinal,b.group_id,b.visible_form,e.selector,label.id
+        FROM story_occurrence b JOIN approved_claim c ON c.id=b.claim_id
+        LEFT JOIN approved_claim label ON label.id=b.label_claim_id
+            AND label.kind='visual-name' AND label.locale=c.locale
+            AND label.status='approved' AND label.review_state='approved'
+            AND label.review_claim_revision=label.revision AND label.target_language=c.target_language
+        LEFT JOIN claim_evidence e ON e.claim_id=b.claim_id
+            AND e.claim_field='story.occurrences[' || b.ordinal || ']'
+            AND e.support_type='exact-component-occurrence'
+        WHERE c.locale='en' AND c.kind='mnemonic' AND c.subject_type='character'
+        ORDER BY c.id,b.ordinal
+    """):
+        bindings = stories[literal][1]
+        if ordinal != len(bindings) or not selector or not cue:
+            raise ValueError(f"incomplete mnemonic cue evidence for {literal} at position {ordinal}")
+        bindings.append((group, form, selector))
+    for literal, (_, bindings) in stories.items():
+        if (not bindings or len(bindings) != expected_cues[literal]
+                or len({group for group, _, _ in bindings}) != len(bindings)):
+            raise ValueError(f"missing or duplicate mnemonic occurrence for {literal}")
+    return stories
 
 
 def reviewed_compact_evidence(research, claim):
@@ -325,8 +379,8 @@ def family_preview_clue(peer, part, role):
     return None
 
 
-def select_family_previews(records, ranked_characters):
-    """Choose one useful family link, preferring a ranked exact sound example."""
+def select_family_previews(records, ranked_characters, *, priority_characters=()):
+    """Prefer a ranked word. Admit additional priority peers only with exact sound evidence."""
     for literal, record in records.items():
         for use in record.get("usedAsComponent") or []:
             use.pop("previewCharacter", None)
@@ -336,25 +390,20 @@ def select_family_previews(records, ranked_characters):
                 continue
             best = None
             for peer in use["characters"]:
-                if peer == literal or peer not in ranked_characters:
+                ranked = peer in ranked_characters
+                if peer == literal or not (ranked or role == "Sound" and peer in priority_characters):
                     continue
                 for part in records.get(peer, {}).get("components", []):
                     if ((part.get("canonical") or part["shape"]) != literal
                             or role not in part["roles"] or not part["strokes"]):
                         continue
-                    if role == "Meaning":
-                        label = (part.get("roleContent") or {}).get(role, {}).get("label")
-                        if not label and part["roles"] == ["Meaning"]:
-                            label = part.get("label")
-                        rank = 0
-                    else:
-                        rel = part.get("readingRelationship") or {}
-                        label = rel.get("defaultReading")
-                        if not label or not any(peer in ex["word"] and katakana(ex["kanjiReading"]) == label
-                                                for ex in rel.get("usefulExamples") or []):
-                            continue
-                        rank = sound_example_rank(peer, part, label)
-                    if label and (best is None or rank < best[0]):
+                    label = family_preview_clue(peer, part, role)
+                    if not label:
+                        continue
+                    rank = sound_example_rank(peer, part, label) if role == "Sound" else 0
+                    if not ranked and rank == float("inf"):
+                        continue
+                    if best is None or rank < best[0]:
                         best = rank, peer, label
                 if role == "Meaning" and best:
                     break
@@ -582,7 +631,7 @@ def write_block(conn, block_id, entries):
 
 def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, root: Path,
                      donor_path: Path, kanjivg_path: Path, literals: set[str],
-                     ranked_characters: set[str] | None = None) -> dict:
+                     ranked_characters: set[str] | None = None, *, priority_characters=()) -> dict:
     """Both inputs are content addressed; the completed file has no runtime archive dependency."""
     with donor_path.open("rb") as donor:
         if hashlib.file_digest(donor, "sha256").hexdigest() != DONOR_SHA256:
@@ -661,8 +710,9 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
     connect_component_roles(records)
     history_selections = load_history_selections(root)
     apply_history_selections(records, research, history_selections, include_claim_id=True)
-    select_family_previews(records, ranked_characters or set())
+    select_family_previews(records, ranked_characters or set(), priority_characters=priority_characters)
     for literal, record in sorted(records.items(), key=lambda item: ord(item[0])):
+        record.pop("memoryAid", None)
         if literal in stories:
             text, bindings = stories[literal]
             if story_matches_drawing(record, bindings):

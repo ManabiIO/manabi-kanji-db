@@ -82,7 +82,11 @@ that all 214 radical families have consistent display records and examples,
 the 川 historical drawing is present, and metadata citations resolve within the
 database. It also decodes every dictionary and explainer record, checks their
 indexes against the manifest and compressed payloads, and compares the component
-membership index with the actual cards. Qualify the standalone SQLite without
+membership index with the actual cards. For each English memory aid the verifier
+checks the approved fictional text, its target citation, and the drawing's
+exact groups, forms and stroke IDs. It reports both displayed and unmapped
+stories. A missing or outdated scene on a matching drawing fails verification.
+Qualify the standalone SQLite without
 adjacent SQLite journal, WAL, or shared-memory files. The current-projection
 flags require these new layers. When qualifying an older snapshot, use the
 checksum from its own release and omit the current-projection flags.
@@ -139,7 +143,11 @@ python scripts/audit_component_coverage.py --learner --priority-cohort dist/mana
 
 Add `--summary-only` for totals. The `priority` total is the sum of `joyo` and
 `frequent-non-joyo`. Each row gives membership, corpus rank and source
-location, available evidence, and missing audit features. Membership marks
+location, available evidence, and missing audit features. Sound-family previews
+also consider priority characters without a newspaper rank when an example
+matches the word, pronunciation, character position and aligned reading and
+has a positive word rank. This brings examples such as 曖昧 and 覚醒 into
+the families for 愛 and 星. Membership marks
 the editorial target. Approval-backed history requires an exact English
 origin claim on the card. Approval-backed mnemonics require displayed text
 that matches an approved fictional story. An IDS structure or historical
@@ -432,7 +440,8 @@ its own `data/imports` area and never replaces content under `content/`.
 Translations point to one exact localized revision. Independently authored
 text in another locale does not depend on English wording. Fictional mnemonic
 scenes are labeled as fiction and bind to exact component occurrences and
-source backed labels.
+source backed labels. See the [review guide](docs/mnemonic-review.md) for
+examples of distinguishing similar shapes and checking which meaning a scene cues.
 
 ## Scope and attribution
 
