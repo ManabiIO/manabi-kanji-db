@@ -117,10 +117,10 @@ def kun_candidates(conn, inherited, *, standalone=False):
             yield c, c + suffix, stem + suffix, stem
 
 
-def compound_candidates(conn, inherited):
+def compound_candidates(conn, inherited, *, expanded=False):
     available = {c for c, record in card_records(conn, inherited)
                  if learner_vocabulary.available_for_general_example(record)}
-    for choice in learner_vocabulary.compound_readings(conn):
+    for choice in learner_vocabulary.compound_readings(conn, expanded=expanded):
         if choice[0] in available:
             yield choice
 
@@ -151,7 +151,8 @@ def select_example(result, c, item, *, kun, compound=False):
     result[c] = item
 
 
-def generate(conn, directory, *, kun=False, standalone=False, compound=False):
+def generate(conn, directory, *, kun=False, standalone=False, compound=False, expanded=False):
+    compound = compound or expanded
     kun = kun or standalone
     joyo_main_table.verify_projection(conn)
     hashes = check_sources(conn, directory)
@@ -168,12 +169,15 @@ def generate(conn, directory, *, kun=False, standalone=False, compound=False):
     if compound:
         inherited.update(learner_vocabulary.selections(
             conn, (base / learner_vocabulary.STANDALONE_ASSET).read_bytes(), standalone=True))
-        choices = set(compound_candidates(conn, inherited))
+        if expanded:
+            inherited.update(learner_vocabulary.selections(
+                conn, (base / learner_vocabulary.COMPOUND_ASSET).read_bytes(), compound=True))
+        choices = set(compound_candidates(conn, inherited, expanded=expanded))
     elif kun:
         choices = set(kun_candidates(conn, inherited, standalone=standalone))
     else:
         choices = set(candidates(conn, inherited))
-    rank_limit = 5000 if kun or compound else RANK_LIMIT
+    rank_limit = 15000 if expanded else (5000 if kun or compound else RANK_LIMIT)
     pairs = {(w, k) for _, w, k, _ in choices}
     ranks = defaultdict(list)
     with (directory / INPUTS["compound-jiten-global-ranks"]).open(encoding="utf-8-sig", newline="") as stream:
@@ -182,7 +186,7 @@ def generate(conn, directory, *, kun=False, standalone=False, compound=False):
             if pair in pairs and 0 < int(item["Rank"]) <= rank_limit:
                 ranks[pair].append(int(item["Rank"]))
     if compound:
-        preferred = COMPOUND_SENSES
+        preferred = {} if expanded else COMPOUND_SENSES
     elif kun:
         preferred = STANDALONE_SENSES if standalone else KUN_SENSES
     else:
@@ -214,7 +218,16 @@ def generate(conn, directory, *, kun=False, standalone=False, compound=False):
             if len(spans) != 2 or any(not span.get("rt") for span in spans):
                 continue
             item["compoundReadings"] = [span["rt"] for span in spans]
+            if expanded and word in learner_vocabulary.COMPOUND_FORMS:
+                bases, surface = learner_vocabulary.COMPOUND_FORMS[word]
+                if tuple(item["compoundReadings"]) == surface:
+                    item["dictionaryReadings"] = list(bases)
         select_example(result, c, item, kun=kun, compound=compound)
+    if expanded:
+        selected_forms = {item["word"] for item in result.values() if "dictionaryReadings" in item}
+        missing = learner_vocabulary.COMPOUND_FORMS.keys() - selected_forms
+        if missing:
+            raise ValueError(f"reviewed compound forms no longer eligible: {sorted(missing)}")
     if compound:
         for word, kana in preferred:
             for c in word:
@@ -235,12 +248,14 @@ def main():
     parser.add_argument("database", type=Path)
     parser.add_argument("directory", type=Path, help="directory of pinned October lexical archives")
     mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--expanded", action="store_true", help="select additional common compounds with reviewed sound changes")
     mode.add_argument("--compound", action="store_true", help="select two-kanji words with both readings attested")
     mode.add_argument("--standalone", action="store_true", help="select single-kanji kun words without okurigana")
     mode.add_argument("--kun", action="store_true", help="select common kun words with written okurigana")
     args = parser.parse_args()
     with closing(sqlite3.connect(args.database.resolve(strict=True).as_uri() + "?mode=ro", uri=True)) as conn:
-        result = generate(conn, args.directory, kun=args.kun, standalone=args.standalone, compound=args.compound)
+        result = generate(conn, args.directory, kun=args.kun, standalone=args.standalone, compound=args.compound,
+                          expanded=args.expanded)
         print(json.dumps(result, ensure_ascii=False, indent=2))
 
 
