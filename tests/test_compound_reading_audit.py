@@ -59,6 +59,16 @@ class CompoundReadingAuditTests(unittest.TestCase):
             ("解決", "かいけつ"), ("決定", "けってい"),
         }, with_locators=True), {("解決", "かいけつ"): ("12345", 2)})
 
+    def test_preferred_sense_must_match_entry_and_survive_all_restrictions(self):
+        pair = ("解決", "かいけつ")
+        xml = XML.replace(b"</entry>", b"<sense/><sense><stagr>other</stagr></sense></entry>")
+        for entry, sense, valid in (("12345", 4, True), ("12345", 1, False),
+                                    ("12345", 5, False), ("99999", 4, False)):
+            with self.subTest(entry=entry, sense=sense):
+                selected = current_pairs(BytesIO(xml), {pair}, with_locators=True,
+                                         preferred_senses={pair: (entry, sense)})
+                self.assertEqual(selected, {pair: (entry, sense)} if valid else {})
+
     def test_all_qualifiers_have_a_shipped_recountable_cohort(self):
         root = Path(__file__).resolve().parents[1]
         evidence = json.loads((root / "data/compound-reading-usage.json").read_text())

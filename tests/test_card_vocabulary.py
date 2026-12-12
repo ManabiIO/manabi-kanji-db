@@ -8,7 +8,7 @@ import zlib
 from zipfile import ZipFile
 
 from kanjidb import learner, learner_explainer, learner_kanjidic, learner_vocabulary as vocabulary
-from scripts.build_card_vocabulary import reading_offset
+from scripts.build_card_vocabulary import kun_candidates, reading_offset, select_example
 
 
 class CardVocabularyTests(unittest.TestCase):
@@ -48,6 +48,116 @@ class CardVocabularyTests(unittest.TestCase):
         repeated = {"text": "経緯", "reading": "けいい",
                     "furigana": [{"ruby": "経", "rt": "けい"}, {"ruby": "緯", "rt": "い"}]}
         self.assertEqual(reading_offset(repeated, "緯", "い"), 2)
+
+
+class KunVocabularyTests(unittest.TestCase):
+    def setUp(self):
+        self.conn = sqlite3.connect(":memory:")
+        self.addCleanup(self.conn.close)
+        self.conn.executescript("""
+            CREATE TABLE official_joyo_main_table_reading(character_literal, character_reading,
+                reading_kind, is_indented, example_text);
+            INSERT INTO official_joyo_main_table_reading VALUES ('帰','かえる','kun',0,'帰る，日帰り');
+            CREATE TABLE kanjidic_reading(scalar, kind, reading);
+            INSERT INTO kanjidic_reading VALUES (unicode('帰'),'ja_kun','かえ.る');
+        """)
+        self.item = {"word": "帰る", "reading": "かえる", "targetReading": "かえ",
+                     "kunReading": "かえ.る", "readingOffset": 0, "globalRank": 100}
+        self.record = {"character": "帰", "components": []}
+
+    def checked(self, **overrides):
+        raw = json.dumps({"sources": {}, "characters": {"帰": self.item | overrides}}).encode()
+        with patch.object(vocabulary, "KUN_SHA256", hashlib.sha256(raw).hexdigest()):
+            return vocabulary.selections(self.conn, raw, kun=True)
+
+    def test_full_reading_and_ruby_remain_separate(self):
+        self.assertEqual(vocabulary.example(self.record, self.checked()["帰"]),
+                         {"word": "帰る", "reading": "かえる"})
+        for wrong in ({"word": "返る"}, {"targetReading": "かえる"}, {"readingOffset": 1},
+                      {"reading": "かえ"}, {"kunReading": "か.える"}, {"word": "帰"}):
+            with self.subTest(wrong=wrong), self.assertRaisesRegex(ValueError, "okurigana"):
+                self.checked(**wrong)
+
+    def test_official_word_and_exact_dictionary_boundary_are_required(self):
+        for mutation in ("UPDATE official_joyo_main_table_reading SET example_text='帰る時，帰宅'",
+                         "UPDATE official_joyo_main_table_reading SET is_indented=1",
+                         "UPDATE official_joyo_main_table_reading SET reading_kind='on'",
+                         "UPDATE kanjidic_reading SET reading='かえる'",
+                         "UPDATE kanjidic_reading SET kind='ja_on'"):
+            with self.subTest(mutation=mutation):
+                self.conn.execute("SAVEPOINT change")
+                self.conn.execute(mutation)
+                with self.assertRaisesRegex(ValueError, "dictionary kun-reading"):
+                    self.checked()
+                self.conn.execute("ROLLBACK TO change")
+                self.conn.execute("RELEASE change")
+
+    def test_leave_sound_lessons_and_existing_slots_alone(self):
+        for changes in ({"takeaway": {"kind": "reading"}},
+                        {"components": [{"roles": ["Sound"], "readingRelationship": {"defaultReading": "キ"}}]}):
+            with self.assertRaisesRegex(ValueError, "sound evidence"):
+                vocabulary.example(self.record | changes, self.item)
+        with patch.object(vocabulary, "counts", return_value={}):
+            with self.assertRaisesRegex(ValueError, "vacant"):
+                vocabulary.project({"帰": self.record | {"example": {"word": "帰宅", "reading": "きたく"}}},
+                                   {"帰": self.item})
+
+    def test_rank_resolves_multiple_kun_choices_only(self):
+        for ranks in ((40, 100), (100, 40)):
+            result = {}
+            for rank in ranks:
+                select_example(result, "帰", self.item | {"globalRank": rank}, kun=True)
+            self.assertEqual(result["帰"]["globalRank"], 40)
+        for kun, rank in ((True, 100), (False, 20)):
+            with self.assertRaisesRegex(ValueError, "multiple eligible"):
+                select_example({"帰": self.item}, "帰", self.item | {"globalRank": rank}, kun=kun)
+
+    def test_kun_generation_requires_a_whole_word_and_preserves_prior_choices(self):
+        self.conn.executescript(learner_explainer.SCHEMA)
+        learner_explainer.write_block(self.conn, 0, [(ord("帰"), self.record)])
+        self.assertEqual(list(kun_candidates(self.conn, set())), [("帰", "帰る", "かえる", "かえ")])
+        self.assertEqual(list(kun_candidates(self.conn, {"帰"})), [])
+        self.conn.execute("UPDATE official_joyo_main_table_reading SET example_text='帰る時，日帰り'")
+        self.assertEqual(list(kun_candidates(self.conn, set())), [])
+
+    def test_reviewed_word_still_requires_an_eligible_form(self):
+        result = {}
+        select_example(result, "好", {"word": "好く", "reading": "すく", "globalRank": 1959}, kun=True)
+        self.assertEqual(result, {})
+        approved = {"word": "好む", "reading": "このむ", "globalRank": 4273}
+        select_example(result, "好", approved, kun=True)
+        self.assertEqual(result, {"好": approved})
+
+    def test_orphaned_or_unpinned_kun_evidence_cannot_be_ignored(self):
+        self.conn.execute("CREATE TABLE asset(name TEXT PRIMARY KEY, data BLOB)")
+        self.conn.execute("INSERT INTO asset VALUES (?,?)", (vocabulary.KUN_ASSET, b"{}"))
+        with self.assertRaisesRegex(ValueError, "missing card vocabulary evidence"):
+            vocabulary.verification_inputs(self.conn, {})
+        empty = json.dumps({"sources": {}, "characters": {}}).encode()
+        self.conn.execute("INSERT INTO asset VALUES (?,?)", (vocabulary.ASSET, empty))
+        with patch.object(vocabulary, "SHA256", hashlib.sha256(empty).hexdigest()):
+            with self.assertRaisesRegex(ValueError, "digest mismatch"):
+                vocabulary.verification_inputs(self.conn, {})
+            self.conn.execute("UPDATE asset SET data=zeroblob(131073) WHERE name=?", (vocabulary.KUN_ASSET,))
+            with self.assertRaisesRegex(ValueError, "invalid kun vocabulary evidence size"):
+                vocabulary.verification_inputs(self.conn, {})
+
+    def test_reviewed_kun_words_and_senses(self):
+        base = Path(__file__).resolve().parents[1] / "data/learner"
+        raw = (base / vocabulary.KUN_ASSET).read_bytes()
+        self.assertEqual(hashlib.sha256(raw).hexdigest(), vocabulary.KUN_SHA256)
+        on = json.loads((base / vocabulary.ASSET).read_bytes())["characters"]
+        kun = json.loads(raw)["characters"]
+        self.assertFalse(on.keys() & kun.keys())
+        self.assertEqual(len(kun), 387)
+        for c, item in kun.items():
+            stem, suffix = item["kunReading"].split(".")
+            self.assertEqual((item["word"], item["reading"], item["targetReading"], item["readingOffset"]),
+                             (c + suffix, stem + suffix, stem, 0))
+            self.assertTrue(0 < item["globalRank"] <= 5000)
+        self.assertEqual((kun["好"]["word"], kun["好"]["targetReading"]), ("好む", "この"))
+        self.assertEqual((kun["早"]["entryID"], kun["早"]["sense"]), (1404975, 2))
+        self.assertEqual((kun["速"]["entryID"], kun["速"]["sense"]), (1404975, 1))
 
 
 class VocabularyProjectionTests(unittest.TestCase):

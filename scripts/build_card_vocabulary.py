@@ -6,11 +6,12 @@ import csv
 import gzip
 import hashlib
 import json
+import re
 from pathlib import Path
 import sqlite3
 from zipfile import ZipFile
 
-from kanjidb import joyo_main_table, learner, learner_explainer
+from kanjidb import joyo_main_table, learner, learner_explainer, learner_vocabulary
 from kanjidb.learner_metadata import katakana
 from scripts.build_compound_reading_usage import current_pairs, RANK_LIMIT
 
@@ -18,6 +19,22 @@ INPUTS = {
     "compound-jmdict-permitted-pairs": "JMdict_e.gz",
     "compound-furigana-alignments": "JmdictFurigana-2.3.1+2026-10-25.json.zip",
     "compound-jiten-global-ranks": "jiten-global.csv",
+}
+
+
+# Favor the standalone verb 好む over 好く. The common 好き is not a
+# complete dictionary form of す.く under this okurigana rule.
+KUN_WORDS = {"好": ("好む", "このむ")}
+# JMdict can admit several spellings even when its usage notes distinguish
+# which form typically carries a sense. Keep the exact pair and entry together.
+KUN_SENSES = {
+    ("代わる", "かわる"): ("1590820", 2),  # take someone's place
+    ("利く", "きく"): ("1591100", 2),       # a sense or function works
+    ("早い", "はやい"): ("1404975", 2),    # early, as distinct from fast (速い)
+    ("聴く", "きく"): ("1591110", 2),       # listen deliberately
+    ("超える", "こえる"): ("1593070", 2),  # exceed a limit
+    ("遭う", "あう"): ("1198180", 2),       # meet with misfortune
+    ("降りる", "おりる"): ("1589500", 2),  # get off a vehicle
 }
 
 
@@ -31,14 +48,8 @@ def check_sources(conn, directory):
     return hashes
 
 
-def candidates(conn, inherited):
-    """Skip all original vocabulary slots, including when replaying against the expanded DB."""
-    joyo_main_table.verify_projection(conn)
-    official = {(c, on, word) for c, on, words in conn.execute("""
-        SELECT character_literal,character_reading,example_text
-        FROM official_joyo_main_table_reading WHERE reading_kind='on' AND example_text IS NOT NULL
-    """) for word in words.split("，")}
-    readings = set(conn.execute("SELECT char(scalar),reading FROM kanjidic_reading WHERE kind='ja_on'"))
+def card_records(conn, inherited):
+    """Skip the original vocabulary slots even when replaying the expanded DB."""
     limit = learner.MAX_EXPLAINER_BLOCK_BYTES
     for bid, size, payload in learner.lookup_payload_rows(conn, "explainer_block", "id", limit):
         block = learner.decode_lookup_payload(payload, size, f"explainer block {bid}", max_decoded=limit)
@@ -51,15 +62,40 @@ def candidates(conn, inherited):
             record = json.loads(block[start:start + length])
             if record["character"] != c:
                 raise ValueError(f"wrong glyph for {c}")
-            for part in record["components"]:
-                rel = part.get("readingRelationship") or {}
-                on = rel.get("defaultReading")
-                if "Sound" not in part["roles"] or (c, on) not in readings:
-                    continue
-                for ex in rel.get("usefulExamples") or []:
-                    word, kana, rt = ex["word"], ex["reading"], ex["kanjiReading"]
-                    if word.count(c) == 1 and katakana(rt) == on and (c, on, word) in official:
-                        yield c, word, kana, rt
+            yield c, record
+
+
+def candidates(conn, inherited):
+    official = {(c, on, word) for c, on, words in conn.execute("""
+        SELECT character_literal,character_reading,example_text
+        FROM official_joyo_main_table_reading WHERE reading_kind='on' AND example_text IS NOT NULL
+    """) for word in words.split("，")}
+    readings = set(conn.execute("SELECT char(scalar),reading FROM kanjidic_reading WHERE kind='ja_on'"))
+    for c, record in card_records(conn, inherited):
+        for part in record["components"]:
+            rel = part.get("readingRelationship") or {}
+            on = rel.get("defaultReading")
+            if "Sound" not in part["roles"] or (c, on) not in readings:
+                continue
+            for ex in rel.get("usefulExamples") or []:
+                word, kana, rt = ex["word"], ex["reading"], ex["kanjiReading"]
+                if word.count(c) == 1 and katakana(rt) == on and (c, on, word) in official:
+                    yield c, word, kana, rt
+
+
+def kun_candidates(conn, inherited):
+    """Require a complete dictionary form with the same explicit okurigana in both sources."""
+    available = {c for c, record in card_records(conn, inherited) if learner_vocabulary.available_for_kun(record)}
+    official = {(c, kana, word) for c, kana, words in conn.execute("""
+        SELECT character_literal,character_reading,example_text FROM official_joyo_main_table_reading
+        WHERE reading_kind='kun' AND is_indented=0 AND example_text IS NOT NULL
+    """) for word in words.split("，")}
+    for c, reading in conn.execute("SELECT char(scalar),reading FROM kanjidic_reading WHERE kind='ja_kun'"):
+        if c not in available or not re.fullmatch(r"[ぁ-ゖ]+\.[ぁ-ゖ]+", reading):
+            continue
+        stem, suffix = reading.split(".")
+        if (c, stem + suffix, c + suffix) in official:
+            yield c, c + suffix, stem + suffix, stem
 
 
 def reading_offset(row, c, rt):
@@ -76,23 +112,40 @@ def reading_offset(row, c, rt):
     return None
 
 
-def generate(conn, directory):
+def select_example(result, c, item, *, kun):
+    if kun and c in KUN_WORDS and (item["word"], item["reading"]) != KUN_WORDS[c]:
+        return
+    prior = result.get(c)
+    if prior is not None:
+        if not kun or item["globalRank"] == prior["globalRank"]:
+            raise ValueError(f"multiple eligible examples require selection for {c}")
+        if prior["globalRank"] < item["globalRank"]:
+            return
+    result[c] = item
+
+
+def generate(conn, directory, *, kun=False):
+    joyo_main_table.verify_projection(conn)
     hashes = check_sources(conn, directory)
     donor_path = learner.source_path(directory, "kanji-explanations.zip")
     if learner.digest(donor_path) != learner_explainer.DONOR_SHA256:
         raise ValueError("unexpected donor digest")
     with ZipFile(donor_path) as archive:
         inherited = {c for c, r in learner_explainer.donor_records(archive).items() if r.get("example")}
-    choices = set(candidates(conn, inherited))
+    if kun:
+        on_data = (Path(__file__).resolve().parents[1] / "data/learner" / learner_vocabulary.ASSET).read_bytes()
+        inherited.update(learner_vocabulary.selections(conn, on_data))
+    choices = set(kun_candidates(conn, inherited) if kun else candidates(conn, inherited))
+    rank_limit = 5000 if kun else RANK_LIMIT
     pairs = {(w, k) for _, w, k, _ in choices}
     ranks = defaultdict(list)
     with (directory / INPUTS["compound-jiten-global-ranks"]).open(encoding="utf-8-sig", newline="") as stream:
         for item in csv.DictReader(stream):
             pair = item["Word"], item["Form"]
-            if pair in pairs and 0 < int(item["Rank"]) <= RANK_LIMIT:
+            if pair in pairs and 0 < int(item["Rank"]) <= rank_limit:
                 ranks[pair].append(int(item["Rank"]))
     with gzip.open(directory / INPUTS["compound-jmdict-permitted-pairs"]) as xml:
-        eligible = current_pairs(xml, pairs, with_locators=True)
+        eligible = current_pairs(xml, pairs, with_locators=True, preferred_senses=KUN_SENSES if kun else None)
     rows = defaultdict(list)
     with ZipFile(directory / INPUTS["compound-furigana-alignments"]) as archive:
         for i, row in enumerate(json.loads(archive.read("JmdictFurigana.json").decode("utf-8-sig")), 1):
@@ -108,11 +161,17 @@ def generate(conn, directory):
         offset = reading_offset(row, c, rt)
         if offset is None:
             continue
-        if c in result:
-            raise ValueError(f"multiple eligible examples require selection for {c}")
         entry, sense = eligible[pair]
-        result[c] = dict(word=word, reading=reading, targetReading=rt, readingOffset=offset, furiganaRow=i,
-                         entryID=int(entry), sense=sense, globalRank=min(ranks[pair]))
+        item = dict(word=word, reading=reading, targetReading=rt, readingOffset=offset, furiganaRow=i,
+                    entryID=int(entry), sense=sense, globalRank=min(ranks[pair]))
+        if kun:
+            item["kunReading"] = rt + "." + word[1:]
+        select_example(result, c, item, kun=kun)
+    if kun:
+        for word, kana in (*KUN_SENSES, *KUN_WORDS.values()):
+            selected = result.get(word[0])
+            if not selected or (selected["word"], selected["reading"]) != (word, kana):
+                raise ValueError(f"reviewed kun selection no longer eligible: {word} ({kana})")
     return {"sources": hashes, "characters": result}
 
 
@@ -120,9 +179,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("database", type=Path)
     parser.add_argument("directory", type=Path, help="directory of pinned October lexical archives")
+    parser.add_argument("--kun", action="store_true", help="select common kun words with written okurigana")
     args = parser.parse_args()
     with closing(sqlite3.connect(args.database.resolve(strict=True).as_uri() + "?mode=ro", uri=True)) as conn:
-        print(json.dumps(generate(conn, args.directory), ensure_ascii=False, indent=2))
+        print(json.dumps(generate(conn, args.directory, kun=args.kun), ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":
