@@ -8,6 +8,27 @@ Start with the exact Japanese target and the visible occurrences in the learner�
 4. For a reading mnemonic, identify the exact reading and verify it against the cited Japanese source. The stories screened in this review all targeted meanings. Historical sound roles and modern Japanese readings have their own evidence.
 5. Draft from the project’s sourced cues. A reviewer can compare another course’s treatment of the same character and give a cue-level brief to a separate author. Use original wording and scenes. Record the target, occurrence IDs, exact text revision, outcome, and reviewer.
 
+## Comparing a story with Reader’s kun example
+
+Read the [example word](../data/learner/card-vocabulary-kun.json) with its
+okurigana and check the selected JMdict sense. Ask who does what in the
+story. With 負ける, the narrator loses the contest. With 関わる, the
+neighbor gets involved. A scene where the narrator defeats a rival or
+recruits a neighbor would reverse the learner’s point of view.
+
+A character can support several useful stories. [WaniKani’s 断 lesson](https://www.wanikani.com/kanji/断)
+emphasizes cutting off, which fits 断つ. Reader’s example is 断る. We kept
+the rice and ax, then made the diner refuse the offer to cut the rice ball.
+[WaniKani’s 分 lesson](https://www.wanikani.com/kanji/分) leads with “part”.
+For 分かる, the knife still marks eight equal parts, but the learner can now
+explain why four of them make half the pie.
+
+The [December 12 review](../data/coverage/mnemonic-kun-meaning-review-2026-12-12.json)
+records the 13 revised stories, exact KANJIDIC2 meanings and word sense
+locators. The match can be partial. For 申す, “have the honor to” supplies
+the formal register while the speaker bows and says the introduction.
+The phrase alone would leave the act of speaking unclear.
+
 ## Comparing stories that use the same cues
 
 Run the audit against a qualified standalone learner database. To compare stories
