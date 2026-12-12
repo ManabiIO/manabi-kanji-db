@@ -5,23 +5,23 @@ subject:
   type: character
   literal: 訳
   codepoint: U+8A33
-revision: e3f949197696b7c378fe8a463836fed8e8edb228570d222af036877e07246828
-localizedRevision: d82a09ad848ce8233de6de049826ca20064e0982be94d04f734846e27668442a
+revision: c8208188295bccbfbd9d3fc5b10f5fd6a1fbdad87a96213a28b87498887c13bd
+localizedRevision: 13799f0ffa07990a20c59b3de41f45b1f5a787eaa86006bd7e38cf595d6f78a6
 status: approved
-claimText: At the border, a carpenter holds up a ruler to show the length he means. The interpreter translates every
-  word of his instructions.
+claimText: One word on my poster won’t fit. I lay a ruler under the letters and see the reason. The first W is six
+  inches wide.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='訳']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='訳']/reading_meaning/rmgroup[1]/meaning[2]
 - reference: kanjivg-8a33
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -32,16 +32,17 @@ evidence:
   selector: kvg:08a33-g3; strokes=kvg:08a33-s10,kvg:08a33-s11,kvg:08a33-s8,kvg:08a33-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer B
-  reviewedAt: '2026-12-03'
-  claimRevision: e3f949197696b7c378fe8a463836fed8e8edb228570d222af036877e07246828
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: c8208188295bccbfbd9d3fc5b10f5fd6a1fbdad87a96213a28b87498887c13bd
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ef93c33b33baafebc47d3bba5bee767d8d34c5808797fe68c70668e19a845cdd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ef93c33b33baafebc47d3bba5bee767d8d34c5808797fe68c70668e19a845cdd
-  rationale: The ruler clarifies the intended length while the interpreter translates the carpenter's words.
+  rationale: Measuring the oversized letter explains why the word will not fit, giving the ruler a role in recovering
+    訳（わけ）.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='訳']/reading_meaning/rmgroup[1]/meaning[1]
+  targetSelector: character[literal='訳']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-8a33
     occurrence: kvg:08a33-g1
@@ -54,4 +55,4 @@ story:
     authoredForm: 尺
     crosswalk: null
   fiction: true
-  textRevision: d82a09ad848ce8233de6de049826ca20064e0982be94d04f734846e27668442a
+  textRevision: 13799f0ffa07990a20c59b3de41f45b1f5a787eaa86006bd7e38cf595d6f78a6

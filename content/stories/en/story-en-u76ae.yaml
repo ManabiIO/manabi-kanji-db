@@ -5,39 +5,40 @@ subject:
   type: character
   literal: 皮
   codepoint: U+76AE
-revision: 1dc8dd06505ad90bb020d13ed238689470270415805d812a8826808680dd8ab1
-localizedRevision: 9f27fbc0bca0728c02a48118f43e115cdd9a046ec8c48c49b0fbc5d252541c88
+revision: 2081c6d2d980208c41da2d57b786273a083cff4af4dc0fc65a7471196aa43a08
+localizedRevision: 5ea22b0447434bfa08db5ba0db5d5cc25e9a0d5c05373591fb206751293ac791
 status: approved
-claimText: A tannery hangs an old cow skin on a rail. Days later, it bends into soft leather when the cobbler wraps
-  it around a shoe form.
+claimText: A plum sits in purple dye all night. When I cut it open, the flesh is still gold. Its thin skin kept
+  every drop out.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='皮']/reading_meaning/rmgroup[1]/meaning[4]
+  selector: character[literal='皮']/reading_meaning/rmgroup[1]/meaning[2]
 - reference: kanjivg-76ae
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:076ae; strokes=kvg:076ae-s1,kvg:076ae-s2,kvg:076ae-s3,kvg:076ae-s4,kvg:076ae-s5
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 1dc8dd06505ad90bb020d13ed238689470270415805d812a8826808680dd8ab1
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: 2081c6d2d980208c41da2d57b786273a083cff4af4dc0fc65a7471196aa43a08
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:80a39ca5947fd2df6a1599a077672cacd23b96eb91b32370dc71b29a9f177b88
-  rationale: The skin becomes leather through tanning and its finished flexibility is put to use.
+  rationale: The intact plum skin keeps the dye out, making the outer layer’s function clear and distinguishing
+    the scene from 剥.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='皮']/reading_meaning/rmgroup[1]/meaning[4]
+  targetSelector: character[literal='皮']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-76ae
     occurrence: kvg:076ae
@@ -45,4 +46,4 @@ story:
     authoredForm: 皮
     crosswalk: null
   fiction: true
-  textRevision: 9f27fbc0bca0728c02a48118f43e115cdd9a046ec8c48c49b0fbc5d252541c88
+  textRevision: 5ea22b0447434bfa08db5ba0db5d5cc25e9a0d5c05373591fb206751293ac791

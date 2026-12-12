@@ -38,6 +38,13 @@ KUN_SENSES = {
 }
 
 
+STANDALONE_SENSES = {
+    ("脚", "あし"): ("1404630", 2),  # leg, as distinct from foot (足)
+    ("街", "まち"): ("1603990", 2),  # downtown or main street (restricted to 街)
+    ("様", "さま"): ("1545790", 3),  # appearance or manner, not the honorific suffix
+}
+
+
 def check_sources(conn, directory):
     hashes = {}
     for ref, name in INPUTS.items():
@@ -83,15 +90,22 @@ def candidates(conn, inherited):
                     yield c, word, kana, rt
 
 
-def kun_candidates(conn, inherited):
-    """Require a complete dictionary form with the same explicit okurigana in both sources."""
+def kun_candidates(conn, inherited, *, standalone=False):
+    """Require the full spelling in the official examples and an exact dictionary reading."""
     available = {c for c, record in card_records(conn, inherited) if learner_vocabulary.available_for_kun(record)}
     official = {(c, kana, word) for c, kana, words in conn.execute("""
         SELECT character_literal,character_reading,example_text FROM official_joyo_main_table_reading
         WHERE reading_kind='kun' AND is_indented=0 AND example_text IS NOT NULL
     """) for word in words.split("，")}
     for c, reading in conn.execute("SELECT char(scalar),reading FROM kanjidic_reading WHERE kind='ja_kun'"):
-        if c not in available or not re.fullmatch(r"[ぁ-ゖ]+\.[ぁ-ゖ]+", reading):
+        if c not in available:
+            continue
+        if standalone:
+            # JMdict 1322990 marks 者 as rarely used without a qualifier (e.g. 若者).
+            if c != "者" and re.fullmatch(r"[ぁ-ゖ]+", reading) and (c, reading, c) in official:
+                yield c, c, reading, reading
+            continue
+        if not re.fullmatch(r"[ぁ-ゖ]+\.[ぁ-ゖ]+", reading):
             continue
         stem, suffix = reading.split(".")
         if (c, stem + suffix, c + suffix) in official:
@@ -124,7 +138,8 @@ def select_example(result, c, item, *, kun):
     result[c] = item
 
 
-def generate(conn, directory, *, kun=False):
+def generate(conn, directory, *, kun=False, standalone=False):
+    kun = kun or standalone
     joyo_main_table.verify_projection(conn)
     hashes = check_sources(conn, directory)
     donor_path = learner.source_path(directory, "kanji-explanations.zip")
@@ -135,7 +150,10 @@ def generate(conn, directory, *, kun=False):
     if kun:
         on_data = (Path(__file__).resolve().parents[1] / "data/learner" / learner_vocabulary.ASSET).read_bytes()
         inherited.update(learner_vocabulary.selections(conn, on_data))
-    choices = set(kun_candidates(conn, inherited) if kun else candidates(conn, inherited))
+    if standalone:
+        kun_data = (Path(__file__).resolve().parents[1] / "data/learner" / learner_vocabulary.KUN_ASSET).read_bytes()
+        inherited.update(learner_vocabulary.selections(conn, kun_data, kun=True))
+    choices = set(kun_candidates(conn, inherited, standalone=standalone) if kun else candidates(conn, inherited))
     rank_limit = 5000 if kun else RANK_LIMIT
     pairs = {(w, k) for _, w, k, _ in choices}
     ranks = defaultdict(list)
@@ -144,8 +162,9 @@ def generate(conn, directory, *, kun=False):
             pair = item["Word"], item["Form"]
             if pair in pairs and 0 < int(item["Rank"]) <= rank_limit:
                 ranks[pair].append(int(item["Rank"]))
+    preferred = STANDALONE_SENSES if standalone else KUN_SENSES if kun else {}
     with gzip.open(directory / INPUTS["compound-jmdict-permitted-pairs"]) as xml:
-        eligible = current_pairs(xml, pairs, with_locators=True, preferred_senses=KUN_SENSES if kun else None)
+        eligible = current_pairs(xml, pairs, with_locators=True, preferred_senses=preferred)
     rows = defaultdict(list)
     with ZipFile(directory / INPUTS["compound-furigana-alignments"]) as archive:
         for i, row in enumerate(json.loads(archive.read("JmdictFurigana.json").decode("utf-8-sig")), 1):
@@ -165,10 +184,11 @@ def generate(conn, directory, *, kun=False):
         item = dict(word=word, reading=reading, targetReading=rt, readingOffset=offset, furiganaRow=i,
                     entryID=int(entry), sense=sense, globalRank=min(ranks[pair]))
         if kun:
-            item["kunReading"] = rt + "." + word[1:]
+            item["kunReading"] = rt if standalone else rt + "." + word[1:]
         select_example(result, c, item, kun=kun)
     if kun:
-        for word, kana in (*KUN_SENSES, *KUN_WORDS.values()):
+        reviewed = preferred.keys() if standalone else (*preferred, *KUN_WORDS.values())
+        for word, kana in reviewed:
             selected = result.get(word[0])
             if not selected or (selected["word"], selected["reading"]) != (word, kana):
                 raise ValueError(f"reviewed kun selection no longer eligible: {word} ({kana})")
@@ -179,10 +199,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("database", type=Path)
     parser.add_argument("directory", type=Path, help="directory of pinned October lexical archives")
-    parser.add_argument("--kun", action="store_true", help="select common kun words with written okurigana")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--standalone", action="store_true", help="select single-kanji kun words without okurigana")
+    mode.add_argument("--kun", action="store_true", help="select common kun words with written okurigana")
     args = parser.parse_args()
     with closing(sqlite3.connect(args.database.resolve(strict=True).as_uri() + "?mode=ro", uri=True)) as conn:
-        print(json.dumps(generate(conn, args.directory, kun=args.kun), ensure_ascii=False, indent=2))
+        print(json.dumps(generate(conn, args.directory, kun=args.kun, standalone=args.standalone), ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":
