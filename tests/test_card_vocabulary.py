@@ -142,6 +142,68 @@ class KunVocabularyTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "invalid kun vocabulary evidence size"):
                 vocabulary.verification_inputs(self.conn, {})
 
+    def test_standalone_requires_exact_whole_word_and_undotted_reading(self):
+        self.conn.executescript(learner_explainer.SCHEMA)
+        self.conn.executescript("""
+            INSERT INTO official_joyo_main_table_reading VALUES ('床','ゆか','kun',0,'床，床下');
+            INSERT INTO kanjidic_reading VALUES (unicode('床'),'ja_kun','ゆか');
+        """)
+        learner_explainer.write_block(self.conn, 0, [(ord("床"), self.record | {"character": "床"})])
+        self.assertEqual(list(kun_candidates(self.conn, set(), standalone=True)), [("床", "床", "ゆか", "ゆか")])
+        self.assertEqual(list(kun_candidates(self.conn, {"床"}, standalone=True)), [])
+        self.assertEqual(list(kun_candidates(self.conn, set())), [])
+
+        def checked(**changes):
+            item = dict(word="床", reading="ゆか", kunReading="ゆか", targetReading="ゆか", readingOffset=0)
+            raw = json.dumps({"sources": {}, "characters": {"床": item | changes}}).encode()
+            with patch.object(vocabulary, "STANDALONE_SHA256", hashlib.sha256(raw).hexdigest()):
+                return vocabulary.selections(self.conn, raw, standalone=True)
+
+        self.assertEqual(checked()["床"]["reading"], "ゆか")
+        for wrong in ({"word": "床下"}, {"reading": "とこ"}, {"targetReading": "ゆ"},
+                      {"kunReading": "ゆ.か"}, {"readingOffset": 1}):
+            with self.subTest(wrong=wrong), self.assertRaisesRegex(ValueError, "standalone kun"):
+                checked(**wrong)
+        for change in ("example_text='床下'", "is_indented=1", "character_reading='とこ'"):
+            with self.subTest(change=change):
+                self.conn.execute("SAVEPOINT edit")
+                self.conn.execute("UPDATE official_joyo_main_table_reading SET " + change)
+                self.assertEqual(list(kun_candidates(self.conn, set(), standalone=True)), [])
+                with self.assertRaisesRegex(ValueError, "dictionary kun-reading"):
+                    checked()
+                self.conn.execute("ROLLBACK TO edit")
+                self.conn.execute("RELEASE edit")
+
+    def test_standalone_evidence_requires_prior_assets_and_distinct_slots(self):
+        self.conn.execute("CREATE TABLE asset(name TEXT PRIMARY KEY, data BLOB)")
+        self.conn.executemany("INSERT INTO asset VALUES (?,?)", [
+            (vocabulary.ASSET, b"on"), (vocabulary.STANDALONE_ASSET, b"single")])
+        with patch.object(vocabulary, "selections", return_value={"床": {}}):
+            with self.assertRaisesRegex(ValueError, "requires kun evidence"):
+                vocabulary.verification_inputs(self.conn, {})
+        with patch.object(vocabulary, "selections", side_effect=[{}, {"床": {}}, {"床": {}}]):
+            with self.assertRaisesRegex(ValueError, "duplicate card vocabulary"):
+                vocabulary.combined(self.conn, b"on", b"kun", b"single")
+        self.conn.execute("UPDATE asset SET data=zeroblob(131073) WHERE name=?", (vocabulary.STANDALONE_ASSET,))
+        with self.assertRaisesRegex(ValueError, "invalid standalone"):
+            vocabulary.verification_inputs(self.conn, {})
+
+    def test_reviewed_standalone_words_and_senses(self):
+        base = Path(__file__).resolve().parents[1] / "data/learner"
+        raw = (base / vocabulary.STANDALONE_ASSET).read_bytes()
+        self.assertEqual(hashlib.sha256(raw).hexdigest(), vocabulary.STANDALONE_SHA256)
+        words = json.loads(raw)["characters"]
+        self.assertEqual(len(words), 152)
+        self.assertNotIn("者", words)
+        for asset in (vocabulary.ASSET, vocabulary.KUN_ASSET):
+            self.assertTrue(words.keys().isdisjoint(json.loads((base / asset).read_bytes())["characters"]))
+        for c, item in words.items():
+            self.assertEqual((item["word"], item["reading"], item["targetReading"], item["readingOffset"]),
+                             (c, item["kunReading"], item["kunReading"], 0))
+            self.assertTrue(0 < item["globalRank"] <= 5000)
+        for c, entry, sense in (("脚", 1404630, 2), ("街", 1603990, 2), ("様", 1545790, 3)):
+            self.assertEqual((words[c]["entryID"], words[c]["sense"]), (entry, sense))
+
     def test_reviewed_kun_words_and_senses(self):
         base = Path(__file__).resolve().parents[1] / "data/learner"
         raw = (base / vocabulary.KUN_ASSET).read_bytes()

@@ -11,6 +11,8 @@ ASSET = "card-vocabulary.json"
 SHA256 = "a4de7010060a4f99c20480bc19e97a779b326d456457cc2ac8df89b6b694f460"
 KUN_ASSET = "card-vocabulary-kun.json"
 KUN_SHA256 = "3d5c6bacba718d823053f9f226017caf14ea9923ab92dd63f41f132a7862207c"
+STANDALONE_ASSET = "card-vocabulary-standalone.json"
+STANDALONE_SHA256 = "5cc11ed0444e05bfc5d4c7e2e35b6a3a9ba62906c42becf23f56dff93174a14b"
 # Preserve all 118 existing vocabulary slots, including whole-word readings.
 INHERITED_SHA256 = "cdef1ed568eb4382e3a902b5fe312cb29d121f7c1ea3c3fac97b7481d2b58141"
 COUNT_FIELDS = ("cardVocabularyExamples", "joyoCardVocabularyAdditions")
@@ -23,8 +25,8 @@ def available_for_kun(record):
     return not any(p.get("readingRelationship") for p in record["components"] if "Sound" in p["roles"])
 
 
-def selections(conn, data, *, kun=False):
-    pin = KUN_SHA256 if kun else SHA256
+def selections(conn, data, *, kun=False, standalone=False):
+    pin = STANDALONE_SHA256 if standalone else KUN_SHA256 if kun else SHA256
     if not isinstance(data, bytes) or hashlib.sha256(data).hexdigest() != pin:
         raise ValueError("card vocabulary evidence digest mismatch")
     evidence = json.loads(data)
@@ -37,7 +39,13 @@ def selections(conn, data, *, kun=False):
             raise ValueError(f"card vocabulary source mismatch for {ref}")
     selected = evidence["characters"]
     for c, item in selected.items():
-        if kun:
+        if standalone:
+            full = indexed = item["kunReading"]
+            if (not re.fullmatch("[ぁ-ゖ]+", full) or item["word"] != c or item["reading"] != full
+                    or item["targetReading"] != full or item["readingOffset"] != 0):
+                raise ValueError(f"incorrect standalone kun word for {c}")
+            kind = "kun"
+        elif kun:
             suffix = item["word"][1:]
             stem = item["targetReading"]
             if (not re.fullmatch("[ぁ-ゖ]+", stem) or not re.fullmatch("[ぁ-ゖ]+", suffix)
@@ -48,7 +56,7 @@ def selections(conn, data, *, kun=False):
         else:
             kind = "on"
             full = indexed = katakana(item["targetReading"])
-        restriction = " AND j.is_indented=0" if kun else ""
+        restriction = " AND j.is_indented=0" if kind == "kun" else ""
         matches = conn.execute("""
             SELECT example_text FROM official_joyo_main_table_reading j
             JOIN kanjidic_reading k ON k.scalar=? AND k.kind=? AND k.reading=?
@@ -82,19 +90,23 @@ def counts(inherited, selected):
     return {"cardVocabularyExamples": len(inherited) + len(selected), "joyoCardVocabularyAdditions": len(selected)}
 
 
-def combined(conn, on_data, kun_data):
+def combined(conn, on_data, kun_data, standalone_data=None):
     selected = selections(conn, on_data)
-    if kun_data is not None:
-        additional = selections(conn, kun_data, kun=True)
+    if standalone_data is not None and kun_data is None:
+        raise ValueError("standalone vocabulary requires kun evidence")
+    for data, standalone in ((kun_data, False), (standalone_data, True)):
+        if data is None:
+            continue
+        additional = selections(conn, data, kun=True, standalone=standalone)
         if selected.keys() & additional.keys():
-            raise ValueError("duplicate card vocabulary for on and kun readings")
+            raise ValueError("duplicate card vocabulary across selections")
         selected.update(additional)
     return selected
 
 
 def install(conn, root):
-    files = {name: (root / "data/learner" / name).read_bytes() for name in (ASSET, KUN_ASSET)}
-    selected = combined(conn, files[ASSET], files[KUN_ASSET])
+    files = {name: (root / "data/learner" / name).read_bytes() for name in (ASSET, KUN_ASSET, STANDALONE_ASSET)}
+    selected = combined(conn, files[ASSET], files[KUN_ASSET], files[STANDALONE_ASSET])
     conn.executemany("INSERT INTO asset VALUES (?,?)", files.items())
     return selected
 
@@ -112,15 +124,17 @@ def project(records, selected):
 def verification_inputs(conn, manifest):
     files = dict(conn.execute("""
         SELECT name, CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END
-        FROM asset WHERE name IN (?,?)
-    """, (ASSET, KUN_ASSET)))
+        FROM asset WHERE name IN (?,?,?)
+    """, (ASSET, KUN_ASSET, STANDALONE_ASSET)))
     if ASSET not in files:
         if files or any(k in manifest for k in COUNT_FIELDS):
             raise ValueError("missing card vocabulary evidence")
         return None
     if KUN_ASSET in files and files[KUN_ASSET] is None:
         raise ValueError("invalid kun vocabulary evidence size")
-    selected = combined(conn, files[ASSET], files.get(KUN_ASSET))
+    if STANDALONE_ASSET in files and files[STANDALONE_ASSET] is None:
+        raise ValueError("invalid standalone vocabulary evidence size")
+    selected = combined(conn, files[ASSET], files.get(KUN_ASSET), files.get(STANDALONE_ASSET))
     if any(type(manifest.get(k)) is not int for k in COUNT_FIELDS):
         raise ValueError("missing card vocabulary counts")
     return selected

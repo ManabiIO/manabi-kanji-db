@@ -234,8 +234,9 @@ Consumers of earlier snapshots should treat these three fields as optional.
 
 ### Vocabulary on the kanji card
 
-The learner build supplies 734 cards with a vocabulary example. It keeps
-118 original examples and adds 229 on-reading and 387 kun-reading examples.
+The learner build supplies 886 cards with a vocabulary example. It keeps
+118 original examples and adds 229 on-reading compounds, 387 kun words
+with okurigana and 152 single-kanji words without okurigana.
 Reader can prefer an exact spelling and reading among its dictionary results.
 Individual displays depend on the matches available in the installed dictionary.
 
@@ -316,6 +317,34 @@ checks. Replay against the same three archives with
 
 ```sh
 python -m scripts.build_card_vocabulary --kun LEARNER.sqlite ARCHIVE_DIRECTORY | cmp - data/learner/card-vocabulary-kun.json
+```
+
+#### Single-kanji words
+
+[WaniKani on 床](https://www.wanikani.com/kanji/床) leads with “floor” and
+also lists “bed”. [Kanshudo on 床](https://www.kanshudo.com/kanji/床) pairs
+ゆか with “floor” and とこ with “bed”. Both readings have the same written
+example in the official table. The [selection](data/learner/card-vocabulary-standalone.json)
+uses 床（ゆか）. In the [revised story](data/coverage/mnemonic-standalone-review-2026-12-12.json)
+planks from a tree make a dry floor under a shelter.
+
+These 152 entries fill vacant slots after both earlier selections. Each kanji
+must occur by itself under an unindented official kun reading. Its undotted
+KANJIDIC2 reading must match the whole word and the single ruby span.
+The same JMdict checks, Jiten top 5,000 limit and sound lesson exclusions
+apply. An independent agent reviewed the 153 candidates. We left out
+者（もの） because JMdict notes that it rarely stands alone without a qualifier.
+
+Three choices cite a more specific JMdict sense. [脚（あし）](https://www.wanikani.com/kanji/脚)
+denotes the leg, while the first sense favors 足 for the foot. For 街（まち）
+the second sense, downtown or main street, explicitly requires 街. For
+様（さま） we cite the noun meaning “appearance” or “manner”. Rank counts
+the spelling and reading together across senses, including the honorific
+suffix. These locators document the choice. Reader receives the spelling
+and reading and looks up its own dictionary results.
+
+```sh
+python -m scripts.build_card_vocabulary --standalone LEARNER.sqlite ARCHIVE_DIRECTORY | cmp - data/learner/card-vocabulary-standalone.json
 ```
 
 ### Historical print references
