@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 淡
   codepoint: U+6DE1
-revision: 265e3e82da1cdde795a3727ccfdfabbec64165deecf56b0c7cbd1725dda2461e
-localizedRevision: 66dc5a3d336146cb16afcd000d8b1227ecf32226c47ae393fa56f333fddd6bc6
+revision: cb85f5229fd33a6834766f73aab7e4b68720bc02592ae53cc6a2746a5ef9924a
+localizedRevision: 7da27b47832f0aeae6be7e4e1a1c13b445b7486468c548efc4935420cae29eb5
 status: approved
-claimText: The firelight reflected in the water looks pale at first light. When I cup my hands over it, the orange
-  comes back.
+claimText: I see two fires, one on the bank and one in the water below. The real flames are scarlet. The ones rippling
+  underneath are pale pink.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06de1-g3; strokes=kvg:06de1-s4,kvg:06de1-s5,kvg:06de1-s6,kvg:06de1-s7
+- reference: kanjivg-6de1
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06de1-g4; strokes=kvg:06de1-s10,kvg:06de1-s11,kvg:06de1-s8,kvg:06de1-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 265e3e82da1cdde795a3727ccfdfabbec64165deecf56b0c7cbd1725dda2461e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16b1c38c6e57b271e778cb547eaa91f2c6ec74a3a252a39e8558f6e81e75e10a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16b1c38c6e57b271e778cb547eaa91f2c6ec74a3a252a39e8558f6e81e75e10a
-  rationale: Cupping the pale reflected firelight restores its stronger orange, making the contrast visible.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: cb85f5229fd33a6834766f73aab7e4b68720bc02592ae53cc6a2746a5ef9924a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16b1c38c6e57b271e778cb547eaa91f2c6ec74a3a252a39e8558f6e81e75e10a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16b1c38c6e57b271e778cb547eaa91f2c6ec74a3a252a39e8558f6e81e75e10a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16b1c38c6e57b271e778cb547eaa91f2c6ec74a3a252a39e8558f6e81e75e10a
+  rationale: One fire burns on the bank and the other appears below it in water. The contrast makes the paler color
+    of the reflection visible.
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u706b-fire
     authoredForm: 火
     crosswalk: null
+  - structure: kv-6de1
+    occurrence: kvg:06de1-g4
+    labelClaim: visual-u706b-fire
+    authoredForm: 火
+    crosswalk: null
   fiction: true
-  textRevision: 66dc5a3d336146cb16afcd000d8b1227ecf32226c47ae393fa56f333fddd6bc6
+  textRevision: 7da27b47832f0aeae6be7e4e1a1c13b445b7486468c548efc4935420cae29eb5

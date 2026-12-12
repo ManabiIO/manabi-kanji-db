@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 湯
   codepoint: U+6E6F
-revision: 65fcb535084e73526b4aee060d75b79d559029cd14156324cbf643617051f0d1
-localizedRevision: fb48e5de88425f773156795fd867faea45b0b53e82be59b69765916355081032
+revision: 467a2876858ec026788e93c7248d37edb7e195de18251edc5552578b038b6d6e
+localizedRevision: 4d136f2f8ba7c29e2d7627f0e398ee756946e3a5fad2e4a82393c97eec80c33b
 status: approved
-claimText: At dawn, the first kettleful of hot water steams when the farmer pours it into the basin. The frosty
-  handle thaws instantly.
+claimText: At dawn I lift the kettle off its hook. Steam fogs my glasses as I pour hot water over the tea leaves.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +29,17 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06e6f-g3; strokes=kvg:06e6f-s4,kvg:06e6f-s5,kvg:06e6f-s6,kvg:06e6f-s7,kvg:06e6f-s8
+- reference: kanjivg-6e6f
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06e6f-g7; strokes=kvg:06e6f-s10,kvg:06e6f-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 65fcb535084e73526b4aee060d75b79d559029cd14156324cbf643617051f0d1
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8648b201de041b02e13e34f422ad90b34ff667420e70310a93dc1e1b6e435e43|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8648b201de041b02e13e34f422ad90b34ff667420e70310a93dc1e1b6e435e43
-  rationale: At dawn the steaming water thaws the frosty handle as it is poured.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: 467a2876858ec026788e93c7248d37edb7e195de18251edc5552578b038b6d6e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8648b201de041b02e13e34f422ad90b34ff667420e70310a93dc1e1b6e435e43|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8648b201de041b02e13e34f422ad90b34ff667420e70310a93dc1e1b6e435e43|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8648b201de041b02e13e34f422ad90b34ff667420e70310a93dc1e1b6e435e43
+  rationale: A hook supports the kettle at dawn. Steam from pouring hot water fogs the narrator’s glasses.
 story:
   locale: en
   originality: original
@@ -53,5 +56,10 @@ story:
     labelClaim: visual-u65e6-dawn
     authoredForm: 旦
     crosswalk: null
+  - structure: kv-6e6f
+    occurrence: kvg:06e6f-g7
+    labelClaim: visual-u52f9-stroke-cue
+    authoredForm: 勹
+    crosswalk: null
   fiction: true
-  textRevision: fb48e5de88425f773156795fd867faea45b0b53e82be59b69765916355081032
+  textRevision: 4d136f2f8ba7c29e2d7627f0e398ee756946e3a5fad2e4a82393c97eec80c33b

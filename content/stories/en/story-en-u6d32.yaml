@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 洲
   codepoint: U+6D32
-revision: 90b3f5dc7135f1d64e1b08d5294b399d079e60aace499866576ca734afe20c5a
-localizedRevision: e9e19f70c78166927ca09dae19cc94b2e844fe1803847e8ea13188bd67812e13
+revision: 707c30f336119e788005e2b63106553201002cfef17146aba66c8e453d8c9f7c
+localizedRevision: c9f1b523f4df7ad1392d43d9f8b27d76dfe07d86b8c26efaec1d2343d1296128
 status: approved
-claimText: At first one little dot breaks the water's surface. As the tide recedes a long, narrow sandbar rises
-  behind it, almost reaching the far bank.
+claimText: Three dots of sand break the surface of the water in a row. As the tide falls, they grow and join into
+  one long sandbar.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,21 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06d32-g3; strokes=kvg:06d32-s4
+- reference: kanjivg-6d32
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06d32-g5; strokes=kvg:06d32-s6
+- reference: kanjivg-6d32
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:06d32-g7; strokes=kvg:06d32-s8
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 90b3f5dc7135f1d64e1b08d5294b399d079e60aace499866576ca734afe20c5a
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0d178f68c49d22d2b93b610371e6e12036b7d99ce699afbd3b4d1a45f5c373e8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0d178f68c49d22d2b93b610371e6e12036b7d99ce699afbd3b4d1a45f5c373e8
-  rationale: The dot above water grows into a sandbar as the tide recedes.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: 707c30f336119e788005e2b63106553201002cfef17146aba66c8e453d8c9f7c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0d178f68c49d22d2b93b610371e6e12036b7d99ce699afbd3b4d1a45f5c373e8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0d178f68c49d22d2b93b610371e6e12036b7d99ce699afbd3b4d1a45f5c373e8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0d178f68c49d22d2b93b610371e6e12036b7d99ce699afbd3b4d1a45f5c373e8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0d178f68c49d22d2b93b610371e6e12036b7d99ce699afbd3b4d1a45f5c373e8
+  rationale: Each dot marks a patch of exposed sand. As the tide falls all three join into a single sandbar.
 story:
   locale: en
   originality: original
@@ -53,5 +61,15 @@ story:
     labelClaim: visual-u4e36-stroke-cue
     authoredForm: 丶
     crosswalk: null
+  - structure: kv-6d32
+    occurrence: kvg:06d32-g5
+    labelClaim: visual-u4e36-stroke-cue
+    authoredForm: 丶
+    crosswalk: null
+  - structure: kv-6d32
+    occurrence: kvg:06d32-g7
+    labelClaim: visual-u4e36-stroke-cue
+    authoredForm: 丶
+    crosswalk: null
   fiction: true
-  textRevision: e9e19f70c78166927ca09dae19cc94b2e844fe1803847e8ea13188bd67812e13
+  textRevision: c9f1b523f4df7ad1392d43d9f8b27d76dfe07d86b8c26efaec1d2343d1296128

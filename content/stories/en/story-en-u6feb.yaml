@@ -5,22 +5,23 @@ subject:
   type: character
   literal: 濫
   codepoint: U+6FEB
-revision: e45ffc8acba5c2b96032968036a57e819d8c5d04e788566f194cf9a9a35bf404
-localizedRevision: 3965679698ed5559b6cedb6215ed6e9500ba5dcab37d39df1b199b2367982131
+revision: 42be2b09e0c085053e976403f51a1f2049d5ff2c84f7ef84af9789186dbc58a6
+localizedRevision: 0550ec8874dfb0a953f5842edff3142213ad33326fbc06e23e192de2dc244daf
 status: approved
-claimText: Water rises to the rim of the deep plate. When the last radish goes in, it overflows and soaks the placemat.
+claimText: A retainer in a crooked cap brings me a plate and twelve buckets of water. All that water to wash one
+  plate? That’s excessive.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='濫']/reading_meaning/rmgroup[1]/meaning[2]
+  selector: character[literal='濫']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-6feb
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -28,19 +29,28 @@ evidence:
 - reference: kanjivg-6feb
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06feb-g4; strokes=kvg:06feb-s10,kvg:06feb-s4,kvg:06feb-s5,kvg:06feb-s6,kvg:06feb-s7,kvg:06feb-s8,kvg:06feb-s9
+- reference: kanjivg-6feb
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06feb-g6; strokes=kvg:06feb-s11,kvg:06feb-s12
+- reference: kanjivg-6feb
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:06feb-g7; strokes=kvg:06feb-s14,kvg:06feb-s15,kvg:06feb-s16,kvg:06feb-s17,kvg:06feb-s18
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: e45ffc8acba5c2b96032968036a57e819d8c5d04e788566f194cf9a9a35bf404
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:848f00cfd3e8ecccf63e932a9bccd066f19a2a8fd1d98f69c5797cce8c56d307|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:848f00cfd3e8ecccf63e932a9bccd066f19a2a8fd1d98f69c5797cce8c56d307
-  rationale: The added radish raises water past the rim of the plate and onto the mat.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: 42be2b09e0c085053e976403f51a1f2049d5ff2c84f7ef84af9789186dbc58a6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:848f00cfd3e8ecccf63e932a9bccd066f19a2a8fd1d98f69c5797cce8c56d307|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:848f00cfd3e8ecccf63e932a9bccd066f19a2a8fd1d98f69c5797cce8c56d307|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:848f00cfd3e8ecccf63e932a9bccd066f19a2a8fd1d98f69c5797cce8c56d307|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:848f00cfd3e8ecccf63e932a9bccd066f19a2a8fd1d98f69c5797cce8c56d307
+  rationale: The retainer in the tilted cap brings twelve buckets to wash just one plate. The disproportion cues
+    excessive use, as in 濫用, and leaves overflow to 溢.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='濫']/reading_meaning/rmgroup[1]/meaning[2]
+  targetSelector: character[literal='濫']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-6feb
     occurrence: kvg:06feb-g1
@@ -48,9 +58,19 @@ story:
     authoredForm: 氵
     crosswalk: null
   - structure: kv-6feb
+    occurrence: kvg:06feb-g4
+    labelClaim: visual-u81e3-radical-cue
+    authoredForm: 臣
+    crosswalk: null
+  - structure: kv-6feb
+    occurrence: kvg:06feb-g6
+    labelClaim: visual-u20089-slanted-cap
+    authoredForm: 𠂉
+    crosswalk: null
+  - structure: kv-6feb
     occurrence: kvg:06feb-g7
     labelClaim: visual-u76bf-radical-cue
     authoredForm: 皿
     crosswalk: null
   fiction: true
-  textRevision: 3965679698ed5559b6cedb6215ed6e9500ba5dcab37d39df1b199b2367982131
+  textRevision: 0550ec8874dfb0a953f5842edff3142213ad33326fbc06e23e192de2dc244daf

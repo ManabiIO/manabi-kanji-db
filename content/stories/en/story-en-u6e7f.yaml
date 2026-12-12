@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 湿
   codepoint: U+6E7F
-revision: 42581eb0af2a4d1d0e41392d28f3c076155bb434231671f222e05fc3eb0cfb51
-localizedRevision: 38a850415befbde9aab2cc9e7b92ea166d119307e8c075b79e6cb90a818a55b7
+revision: 525cf0775def695004b3cd78ae4baf062d4df52d083285005448c1ef23248c80
+localizedRevision: 64257ab2aac5f3b5ea6cd96db70c5f311f45c3345a035180a1b8f3108471e764
 status: approved
-claimText: The sun dries the washed shirt, except where the cuffs overlap. Water there still leaves a cold, damp
-  patch on the clothesline.
+claimText: Four wet socks hang on a four-pronged rack under the sun. No water drips off them now, but when I pull
+  one on, the toe is still damp.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,17 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06e7f-g3; strokes=kvg:06e7f-s4,kvg:06e7f-s5,kvg:06e7f-s6,kvg:06e7f-s7
+- reference: kanjivg-6e7f
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06e7f-g4; strokes=kvg:06e7f-s10,kvg:06e7f-s11,kvg:06e7f-s12,kvg:06e7f-s8,kvg:06e7f-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer B
-  reviewedAt: '2026-12-03'
-  claimRevision: 42581eb0af2a4d1d0e41392d28f3c076155bb434231671f222e05fc3eb0cfb51
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0dc20170564083990c26145021814b4ddd8df0f68f15657deeaad8e2795d86f9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0dc20170564083990c26145021814b4ddd8df0f68f15657deeaad8e2795d86f9
-  rationale: Water trapped at the folded cuffs survives the sun's drying and leaves a clearly damp patch.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: 525cf0775def695004b3cd78ae4baf062d4df52d083285005448c1ef23248c80
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0dc20170564083990c26145021814b4ddd8df0f68f15657deeaad8e2795d86f9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0dc20170564083990c26145021814b4ddd8df0f68f15657deeaad8e2795d86f9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0dc20170564083990c26145021814b4ddd8df0f68f15657deeaad8e2795d86f9
+  rationale: One sock hangs on each prong below the sun. A damp toe remains after the water stops dripping.
 story:
   locale: en
   originality: original
@@ -53,5 +57,10 @@ story:
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
+  - structure: kv-6e7f
+    occurrence: kvg:06e7f-g4
+    labelClaim: visual-u4e1a-four-prong-rack
+    authoredForm: 业
+    crosswalk: null
   fiction: true
-  textRevision: 38a850415befbde9aab2cc9e7b92ea166d119307e8c075b79e6cb90a818a55b7
+  textRevision: 64257ab2aac5f3b5ea6cd96db70c5f311f45c3345a035180a1b8f3108471e764

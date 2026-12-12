@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 況
   codepoint: U+6CC1
-revision: 28e76bbb8e86cf6667272a552383825d067eab649aa8ae8d6f7f0872edd1273e
-localizedRevision: 628e42c388a44096a2776f4135d5ff06da5050ea3d03d209ba38dacb86184d3a
+revision: 16fcfccaa95d825fe4352a2597ed5d0412c3e292e0ab5aa29c5fc1c1d8dd75f9
+localizedRevision: c5086446043e1b2778d2475609cc251a62801cee9f0aae8f67cd9f2bccfaabff
 status: approved
-claimText: Water reaches the swimmer's mouth. The lifeguard radios the swimmer's condition and gets a rope to her
-  before the next wave.
+claimText: The swimmer’s legs have stopped kicking. Water is up to his mouth. I radio the lifeguard to report his
+  condition.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06cc1-g3; strokes=kvg:06cc1-s4,kvg:06cc1-s5,kvg:06cc1-s6
+- reference: kanjivg-6cc1
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06cc1-g4; strokes=kvg:06cc1-s7,kvg:06cc1-s8
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 28e76bbb8e86cf6667272a552383825d067eab649aa8ae8d6f7f0872edd1273e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e968897e40454cdf30eef47e82b4c88d8aa9a3098795003755f84dfa2265f6e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e968897e40454cdf30eef47e82b4c88d8aa9a3098795003755f84dfa2265f6e
-  rationale: Water at the swimmer’s mouth gives the lifeguard a concrete condition to report as aid becomes urgent.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: 16fcfccaa95d825fe4352a2597ed5d0412c3e292e0ab5aa29c5fc1c1d8dd75f9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e968897e40454cdf30eef47e82b4c88d8aa9a3098795003755f84dfa2265f6e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e968897e40454cdf30eef47e82b4c88d8aa9a3098795003755f84dfa2265f6e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e968897e40454cdf30eef47e82b4c88d8aa9a3098795003755f84dfa2265f6e
+  rationale: The legs stop kicking and the water reaches the mouth. These details describe the swimmer’s condition
+    in a report.
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-6cc1
+    occurrence: kvg:06cc1-g4
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
+    crosswalk: null
   fiction: true
-  textRevision: 628e42c388a44096a2776f4135d5ff06da5050ea3d03d209ba38dacb86184d3a
+  textRevision: c5086446043e1b2778d2475609cc251a62801cee9f0aae8f67cd9f2bccfaabff
