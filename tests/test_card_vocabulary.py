@@ -102,6 +102,68 @@ class KunVocabularyTests(unittest.TestCase):
                 vocabulary.project({"帰": self.record | {"example": {"word": "帰宅", "reading": "きたく"}}},
                                    {"帰": self.item})
 
+    def test_additional_kun_keeps_whole_and_dotted_readings_distinct(self):
+        self.conn.executescript("""
+            INSERT INTO official_joyo_main_table_reading VALUES ('縁','ふち','kun',0,'縁，縁取り');
+            INSERT INTO kanjidic_reading VALUES (unicode('縁'),'ja_kun','ふち');
+        """)
+        edge = dict(word="縁", reading="ふち", targetReading="ふち", kunReading="ふち", readingOffset=0)
+
+        def checked(single, verb):
+            raw = json.dumps({"sources": {}, "characters": {"縁": single, "帰": verb}}).encode()
+            with patch.object(vocabulary, "ADDITIONAL_KUN_SHA256", hashlib.sha256(raw).hexdigest()):
+                return vocabulary.selections(self.conn, raw, additional_kun=True)
+
+        self.assertEqual(checked(edge, self.item), {"縁": edge, "帰": self.item})
+        for bad in ({"kunReading": "ふ.ち"}, {"targetReading": "ふ"}, {"readingOffset": 1}):
+            with self.subTest(bad=bad), self.assertRaisesRegex(ValueError, "standalone"):
+                checked(edge | bad, self.item)
+        for bad in ({"kunReading": "かえる"}, {"targetReading": "かえる"}, {"word": "帰り"}):
+            with self.subTest(bad=bad), self.assertRaisesRegex(ValueError, "okurigana"):
+                checked(edge, self.item | bad)
+        self.conn.execute("UPDATE official_joyo_main_table_reading SET is_indented=1 WHERE character_literal='縁'")
+        with self.assertRaisesRegex(ValueError, "dictionary kun-reading"):
+            checked(edge, self.item)
+
+    def test_additional_kun_follows_prior_assets_and_rejects_overlap(self):
+        with patch.object(vocabulary, "selections", return_value={}):
+            with self.assertRaisesRegex(ValueError, "requires expanded evidence"):
+                vocabulary.combined(self.conn, b"on", b"kun", b"single", b"two", None, b"extra")
+        with patch.object(vocabulary, "selections", side_effect=[{}, {}, {}, {}, {"帰": {}}, {"帰": {}}]):
+            with self.assertRaisesRegex(ValueError, "duplicate card vocabulary"):
+                vocabulary.combined(self.conn, b"on", b"kun", b"single", b"two", b"more", b"extra")
+        self.conn.execute("CREATE TABLE asset(name TEXT PRIMARY KEY, data BLOB)")
+        self.conn.executemany("INSERT INTO asset VALUES (?,?)", [(vocabulary.ASSET, b"on"),
+                                                                (vocabulary.ADDITIONAL_KUN_ASSET, b"")])
+        with self.assertRaisesRegex(ValueError, "invalid additional_kun vocabulary evidence size"):
+            vocabulary.verification_inputs(self.conn, {})
+
+    def test_reviewed_additional_kun_words(self):
+        base = Path(__file__).resolve().parents[1] / "data/learner"
+        raw = (base / vocabulary.ADDITIONAL_KUN_ASSET).read_bytes()
+        self.assertEqual(hashlib.sha256(raw).hexdigest(), vocabulary.ADDITIONAL_KUN_SHA256)
+        words = json.loads(raw)["characters"]
+        self.assertEqual(len(words), 152)
+        self.assertEqual(sum(i["word"] == c for c, i in words.items()), 85)
+        for name in vocabulary.ASSETS:
+            self.assertTrue(words.keys().isdisjoint(json.loads((base / name).read_bytes())["characters"]))
+        self.assertTrue(words.keys().isdisjoint("童亡善且又"))
+        for c, item in words.items():
+            self.assertTrue(5000 < item["globalRank"] <= 50000)
+            self.assertEqual(item["word"][0], c)
+            suffix = item["word"][1:]
+            self.assertEqual(item["kunReading"], item["targetReading"] + ("." + suffix if suffix else ""))
+            self.assertEqual(item["reading"], item["targetReading"] + suffix)
+            self.assertEqual(item["readingOffset"], 0)
+        for c, word, reading, entry, sense in (
+                ("謹", "謹む", "つつしむ", 1598000, 3), ("憂", "憂い", "うれい", 1540740, 2),
+                ("搾", "搾る", "しぼる", 1594520, 2), ("辛", "辛い", "からい", 1365850, 1),
+                ("兼", "兼ねる", "かねる", 1256520, 2), ("綿", "綿", "わた", 1533340, 2),
+                ("疎", "疎む", "うとむ", 1396650, 1)):
+            item = words[c]
+            self.assertEqual((item["word"], item["reading"], item["entryID"], item["sense"]),
+                             (word, reading, entry, sense))
+
     def test_rank_resolves_multiple_kun_choices_only(self):
         for ranks in ((40, 100), (100, 40)):
             result = {}
