@@ -5,42 +5,40 @@ subject:
   type: character
   literal: 才
   codepoint: U+624D
-revision: 91f5d9a6855e4b172880e7f0dce7e270d53f6c263f30ff1d74429b9ab00388d9
-localizedRevision: 4fd9764f8fcb5193a42264ec6a9b1b511971f2b807d2e7780f3a51ba206a7a44
+revision: bf5fafbaa27eedebb9af59bb75f80b04e1532a7880697814b096bcb9b89e6bf6
+localizedRevision: c960787228f9b6dd2c7de9d1255c8929768d958623658b95f52439e2372cb33e
 status: approved
-claimText: At the talent show a little singer leans under the microphone stand’s crossbar and pulls its
-  slanting arm down to her level. Before her birthday solo, five candles tell the audience how old she
-  is.
+claimText: At the talent show a child ducks under the microphone stand’s crossbar and tilts its slanting arm down.
+  She sings a whole opera from memory. The judges are on their feet, applauding a musical genius.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='才']/reading_meaning/rmgroup[1]/meaning[2]
+  selector: character[literal='才']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-624d
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:0624d; strokes=kvg:0624d-s1,kvg:0624d-s2,kvg:0624d-s3
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic reviewer (/root/history_joyo)
-  reviewedAt: '2026-12-04'
-  claimRevision: 91f5d9a6855e4b172880e7f0dce7e270d53f6c263f30ff1d74429b9ab00388d9
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: bf5fafbaa27eedebb9af59bb75f80b04e1532a7880697814b096bcb9b89e6bf6
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a70d90cab738362173b774ff9aff1d176e4731771bb5d79475df56d241b0f8a4
-  rationale: The complete three-stroke outline matches the stand’s crossbar, upright and slanting arm.
-    The talent-show cue fits the approved label, and the candles recover age. Kanjipedia confirms use
-    as the abbreviated form of 歳 for years of age.
+  rationale: The crossbar and slanting microphone arm cue the shape, and the child’s performance demonstrates the
+    exceptional ability associated with 才能.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='才']/reading_meaning/rmgroup[1]/meaning[2]
+  targetSelector: character[literal='才']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-624d
     occurrence: kvg:0624d
@@ -48,4 +46,4 @@ story:
     authoredForm: 才
     crosswalk: null
   fiction: true
-  textRevision: 4fd9764f8fcb5193a42264ec6a9b1b511971f2b807d2e7780f3a51ba206a7a44
+  textRevision: c960787228f9b6dd2c7de9d1255c8929768d958623658b95f52439e2372cb33e
