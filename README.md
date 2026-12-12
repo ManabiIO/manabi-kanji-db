@@ -234,9 +234,9 @@ Consumers of earlier snapshots should treat these three fields as optional.
 
 ### Vocabulary on the kanji card
 
-The learner build supplies 1,141 cards with a vocabulary example. It keeps
+The learner build supplies 1,491 cards with a vocabulary example. It keeps
 118 original examples and adds 229 compounds from sound lessons, 387 kun
-words with okurigana, 152 single-kanji words without okurigana and 255
+words with okurigana, 152 single-kanji words without okurigana and 605
 examples with separate readings for both kanji.
 Reader can prefer an exact spelling and reading among its dictionary results.
 Individual displays depend on the matches available in the installed dictionary.
@@ -371,6 +371,37 @@ of JMdict entry 1418410 for “husband”.
 
 ```sh
 python -m scripts.build_card_vocabulary --compound LEARNER.sqlite ARCHIVE_DIRECTORY | cmp - data/learner/card-vocabulary-compound.json
+```
+
+#### When pronunciation changes in a compound
+
+[WaniKani on 輩](https://www.wanikani.com/kanji/輩) lists はい and gives
+both 後輩（こうはい） and 先輩（せんぱい）. Replacing はい with ぱい
+everywhere would get one of those words wrong. [Kanshudo on 列](https://www.kanshudo.com/kanji/列)
+includes 列車（れっしゃ）, where the change happens in the first kanji.
+
+The [additional selections](data/learner/card-vocabulary-expanded.json)
+fill 350 more slots with 341 distinct spelling and reading pairs. This pass uses
+the top 15,000 pairs in the pinned Jiten global sample to
+include words such as 列車 and 鉛筆. All four earlier selections take
+precedence. The same official example, dictionary, JMdict and furigana
+checks apply. In 317 placements both readings match directly. The other
+33 have an explicit entry for that word in `COMPOUND_FORMS`.
+
+| Word | Dictionary readings | Furigana spans | Reading on the target kanji |
+| --- | --- | --- | --- |
+| 先輩 | せん + はい | せん + ぱい | 輩 → ぱい |
+| 列車 | れつ + しゃ | れっ + しゃ | 列 → れっ |
+| 結局 | けつ + きょく | けっ + きょく | 局 → きょく |
+
+For these words, `dictionaryReadings` records the forms checked against
+the Jōyō table and KANJIDIC2. The `compoundReadings` spans reconstruct
+the word exactly, and `targetReading` follows the actual pronunciation.
+The card still carries just the spelling and full kana reading. These
+examples leave the dictionary reading lists and sound lessons unchanged.
+
+```sh
+python -m scripts.build_card_vocabulary --expanded LEARNER.sqlite ARCHIVE_DIRECTORY | cmp - data/learner/card-vocabulary-expanded.json
 ```
 
 ### Historical print references

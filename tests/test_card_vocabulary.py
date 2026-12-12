@@ -277,6 +277,71 @@ class CompoundVocabularyTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "duplicate card vocabulary"):
                 vocabulary.combined(self.conn, b"on", b"kun", b"single", b"compound")
 
+    def test_changed_reading_is_word_specific_and_requires_both_dictionary_forms(self):
+        self.conn.executescript("""
+            INSERT INTO official_joyo_main_table_reading VALUES
+                ('先','セン','on',0,'先生'), ('輩','ハイ','on',0,'先輩，後輩'), ('後','コウ','on',0,'後輩');
+            INSERT INTO kanjidic_reading VALUES (unicode('先'),'ja_on','セン'), (unicode('輩'),'ja_on','ハイ'),
+                (unicode('後'),'ja_on','コウ');
+        """)
+        spoken = ("輩", "先輩", "せんぱい", "ぱい")
+        self.assertNotIn(spoken, set(vocabulary.compound_readings(self.conn)))
+        choices = set(vocabulary.compound_readings(self.conn, expanded=True))
+        self.assertIn(spoken, choices)
+        self.assertNotIn(("輩", "後輩", "こうぱい", "ぱい"), choices)
+        item = dict(word="先輩", reading="せんぱい", targetReading="ぱい", readingOffset=2,
+                    dictionaryReadings=["せん", "はい"], compoundReadings=["せん", "ぱい"])
+
+        def checked(changes):
+            raw = json.dumps({"sources": {}, "characters": {"輩": item | changes}}).encode()
+            with patch.object(vocabulary, "EXPANDED_SHA256", hashlib.sha256(raw).hexdigest()):
+                return vocabulary.selections(self.conn, raw, expanded=True)
+
+        self.assertEqual(checked({}), {"輩": item})
+        for change in ({"dictionaryReadings": None}, {"dictionaryReadings": ["せん", "ぱい"]},
+                       {"targetReading": "はい"}, {"readingOffset": 1},
+                       {"reading": "せんはい", "compoundReadings": ["せん", "はい"], "targetReading": "はい"}):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                checked(change)
+        self.conn.execute("DELETE FROM kanjidic_reading WHERE scalar=unicode('先')")
+        with self.assertRaisesRegex(ValueError, "unattested compound"):
+            checked({})
+
+    def test_expanded_requires_prior_compounds(self):
+        with patch.object(vocabulary, "selections", return_value={}):
+            with self.assertRaisesRegex(ValueError, "requires compound evidence"):
+                vocabulary.combined(self.conn, b"on", b"kun", b"single", None, b"extra")
+        self.conn.execute("CREATE TABLE asset(name TEXT PRIMARY KEY, data BLOB)")
+        self.conn.executemany("INSERT INTO asset VALUES (?,?)", [(vocabulary.ASSET, b"on"),
+                                                                (vocabulary.EXPANDED_ASSET, b"")])
+        with self.assertRaisesRegex(ValueError, "invalid expanded vocabulary evidence size"):
+            vocabulary.verification_inputs(self.conn, {})
+
+    def test_expanded_compound_evidence(self):
+        base = Path(__file__).resolve().parents[1] / "data/learner"
+        raw = (base / vocabulary.EXPANDED_ASSET).read_bytes()
+        self.assertEqual(hashlib.sha256(raw).hexdigest(), vocabulary.EXPANDED_SHA256)
+        words = json.loads(raw)["characters"]
+        self.assertEqual(len(words), 350)
+        self.assertEqual(len({(i["word"], i["reading"]) for i in words.values()}), 341)
+        for name in vocabulary.ASSETS[:-1]:
+            self.assertTrue(words.keys().isdisjoint(json.loads((base / name).read_bytes())["characters"]))
+        forms = {}
+        for c, item in words.items():
+            spans = item["compoundReadings"]
+            word = item["word"]
+            self.assertEqual(len(spans), 2)
+            self.assertEqual("".join(spans), item["reading"])
+            self.assertEqual(spans[word.index(c)], item["targetReading"])
+            self.assertEqual(item["readingOffset"], 0 if word[0] == c else len(spans[0]))
+            self.assertTrue(0 < item["globalRank"] <= 15000)
+            if "dictionaryReadings" in item:
+                forms[word] = (tuple(item["dictionaryReadings"]), tuple(spans))
+        self.assertEqual(forms, vocabulary.COMPOUND_FORMS)
+        self.assertEqual(forms["列車"], (("れつ", "しゃ"), ("れっ", "しゃ")))
+        self.assertEqual(words["局"]["targetReading"], "きょく")
+        self.assertEqual(words["輩"]["targetReading"], "ぱい")
+
     def test_reviewed_compounds(self):
         base = Path(__file__).resolve().parents[1] / "data/learner"
         raw = (base / vocabulary.COMPOUND_ASSET).read_bytes()

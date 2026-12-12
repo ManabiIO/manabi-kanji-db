@@ -15,7 +15,9 @@ STANDALONE_ASSET = "card-vocabulary-standalone.json"
 STANDALONE_SHA256 = "5cc11ed0444e05bfc5d4c7e2e35b6a3a9ba62906c42becf23f56dff93174a14b"
 COMPOUND_ASSET = "card-vocabulary-compound.json"
 COMPOUND_SHA256 = "2a45ce0ad5b1fef84339406b7a556818da5b7090d5fb6ef8f272712be9f16cbb"
-ASSETS = (ASSET, KUN_ASSET, STANDALONE_ASSET, COMPOUND_ASSET)
+EXPANDED_ASSET = "card-vocabulary-expanded.json"
+EXPANDED_SHA256 = "e9cc194516287b01e7cf92e153712eb27bca3c1fbc3ea56c1da2be339e6f2ed0"
+ASSETS = (ASSET, KUN_ASSET, STANDALONE_ASSET, COMPOUND_ASSET, EXPANDED_ASSET)
 # Preserve all 118 existing vocabulary slots, including whole-word readings.
 INHERITED_SHA256 = "cdef1ed568eb4382e3a902b5fe312cb29d121f7c1ea3c3fac97b7481d2b58141"
 COUNT_FIELDS = ("cardVocabularyExamples", "joyoCardVocabularyAdditions")
@@ -28,7 +30,47 @@ def available_for_general_example(record):
     return not any(p.get("readingRelationship") for p in record["components"] if "Sound" in p["roles"])
 
 
-def compound_readings(conn):
+# Each exception is scoped to one reviewed word. The left tuple contains
+# dictionary readings in word order, the right tuple the two actual ruby spans.
+# Never apply a substitution to other words sharing the same kanji.
+COMPOUND_FORMS = {
+    "結局": (("けつ", "きょく"), ("けっ", "きょく")),
+    "先輩": (("せん", "はい"), ("せん", "ぱい")),
+    "完璧": (("かん", "へき"), ("かん", "ぺき")),
+    "嫉妬": (("しつ", "と"), ("しっ", "と")),
+    "誕生": (("たん", "しょう"), ("たん", "じょう")),
+    "患者": (("かん", "しゃ"), ("かん", "じゃ")),
+    "頂戴": (("ちょう", "たい"), ("ちょう", "だい")),
+    "却下": (("きゃく", "か"), ("きゃっ", "か")),
+    "実践": (("じつ", "せん"), ("じっ", "せん")),
+    "黄金": (("おう", "こん"), ("おう", "ごん")),
+    "葛藤": (("かつ", "とう"), ("かっ", "とう")),
+    "必須": (("ひつ", "す"), ("ひっ", "す")),
+    "撤回": (("てつ", "かい"), ("てっ", "かい")),
+    "漆黒": (("しつ", "こく"), ("しっ", "こく")),
+    "匹敵": (("ひつ", "てき"), ("ひっ", "てき")),
+    "沸騰": (("ふつ", "とう"), ("ふっ", "とう")),
+    "店舗": (("てん", "ほ"), ("てん", "ぽ")),
+    "傑作": (("けつ", "さく"), ("けっ", "さく")),
+    "没収": (("ぼつ", "しゅう"), ("ぼっ", "しゅう")),
+    "乳房": (("ち", "ふさ"), ("ち", "ぶさ")),
+    "列車": (("れつ", "しゃ"), ("れっ", "しゃ")),
+    "摂取": (("せつ", "しゅ"), ("せっ", "しゅ")),
+    "隠蔽": (("いん", "へい"), ("いん", "ぺい")),
+    "別荘": (("べつ", "そう"), ("べっ", "そう")),
+    "井戸": (("い", "と"), ("い", "ど")),
+    "殿方": (("との", "かた"), ("との", "がた")),
+    "窒息": (("ちつ", "そく"), ("ちっ", "そく")),
+    "鉛筆": (("えん", "ひつ"), ("えん", "ぴつ")),
+    "寸法": (("すん", "ほう"), ("すん", "ぽう")),
+    "洪水": (("こう", "すい"), ("こう", "ずい")),
+    "直径": (("ちょく", "けい"), ("ちょっ", "けい")),
+    "復旧": (("ふく", "きゅう"), ("ふっ", "きゅう")),
+    "疾走": (("しつ", "そう"), ("しっ", "そう")),
+}
+
+
+def compound_readings(conn, *, expanded=False):
     """Index exact two-kanji readings by the character whose official example names the word."""
     rows = conn.execute("""
         SELECT DISTINCT j.character_literal,j.character_reading,j.example_text
@@ -50,12 +92,17 @@ def compound_readings(conn):
     for c, word, target in sorted(examples):
         index = word.index(c)
         for other in sorted(readings.get(word[1 - index], ())):
-            reading = other + target if index else target + other
-            yield c, word, reading, target
+            bases = (other, target) if index else (target, other)
+            yield c, word, "".join(bases), target
+            if expanded and word in COMPOUND_FORMS and COMPOUND_FORMS[word][0] == bases:
+                spans = COMPOUND_FORMS[word][1]
+                yield c, word, "".join(spans), spans[index]
 
 
-def selections(conn, data, *, kun=False, standalone=False, compound=False):
-    if compound:
+def selections(conn, data, *, kun=False, standalone=False, compound=False, expanded=False):
+    if expanded:
+        pin = EXPANDED_SHA256
+    elif compound:
         pin = COMPOUND_SHA256
     else:
         pin = STANDALONE_SHA256 if standalone else KUN_SHA256 if kun else SHA256
@@ -70,8 +117,8 @@ def selections(conn, data, *, kun=False, standalone=False, compound=False):
         if bindings != [(digest, digest)]:
             raise ValueError(f"card vocabulary source mismatch for {ref}")
     selected = evidence["characters"]
-    if compound:
-        choices = set(compound_readings(conn))
+    if compound or expanded:
+        choices = set(compound_readings(conn, expanded=expanded))
         for c, item in selected.items():
             word, reading, target = item["word"], item["reading"], item["targetReading"]
             if (c, word, reading, target) not in choices:
@@ -81,6 +128,13 @@ def selections(conn, data, *, kun=False, standalone=False, compound=False):
             if (len(spans) != 2 or "".join(spans) != reading or spans[index] != target
                     or item["readingOffset"] != (len(spans[0]) if index else 0)):
                 raise ValueError(f"incorrect compound spans for {c}")
+            if expanded:
+                if word in COMPOUND_FORMS:
+                    bases, surface = COMPOUND_FORMS[word]
+                    if item.get("dictionaryReadings") != list(bases) or spans != list(surface):
+                        raise ValueError(f"incorrect dictionary or spoken readings for {c}")
+                elif "dictionaryReadings" in item:
+                    raise ValueError(f"unreviewed compound form for {c}")
         return selected
     for c, item in selected.items():
         if standalone:
@@ -138,13 +192,15 @@ def counts(inherited, selected):
     return {"cardVocabularyExamples": len(inherited) + len(selected), "joyoCardVocabularyAdditions": len(selected)}
 
 
-def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None):
+def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None, expanded_data=None):
     selected = selections(conn, on_data)
-    if standalone_data is not None and kun_data is None:
-        raise ValueError("standalone vocabulary requires kun evidence")
-    if compound_data is not None and standalone_data is None:
-        raise ValueError("compound vocabulary requires standalone evidence")
-    for data, mode in ((kun_data, "kun"), (standalone_data, "standalone"), (compound_data, "compound")):
+    previous = "on"
+    previous_data = on_data
+    for mode, data in (("kun", kun_data), ("standalone", standalone_data),
+                       ("compound", compound_data), ("expanded", expanded_data)):
+        if data is not None and previous_data is None:
+            raise ValueError(f"{mode} vocabulary requires {previous} evidence")
+        previous, previous_data = mode, data
         if data is None:
             continue
         additional = selections(conn, data, **{mode: True})
@@ -174,18 +230,15 @@ def project(records, selected):
 def verification_inputs(conn, manifest):
     files = dict(conn.execute("""
         SELECT name, CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END
-        FROM asset WHERE name IN (?,?,?,?)
+        FROM asset WHERE name IN (?,?,?,?,?)
     """, ASSETS))
     if ASSET not in files:
         if files or any(k in manifest for k in COUNT_FIELDS):
             raise ValueError("missing card vocabulary evidence")
         return None
-    if KUN_ASSET in files and files[KUN_ASSET] is None:
-        raise ValueError("invalid kun vocabulary evidence size")
-    if STANDALONE_ASSET in files and files[STANDALONE_ASSET] is None:
-        raise ValueError("invalid standalone vocabulary evidence size")
-    if COMPOUND_ASSET in files and files[COMPOUND_ASSET] is None:
-        raise ValueError("invalid compound vocabulary evidence size")
+    for mode, name in zip(("kun", "standalone", "compound", "expanded"), ASSETS[1:], strict=True):
+        if name in files and files[name] is None:
+            raise ValueError(f"invalid {mode} vocabulary evidence size")
     selected = combined(conn, *(files.get(name) for name in ASSETS))
     if any(type(manifest.get(k)) is not int for k in COUNT_FIELDS):
         raise ValueError("missing card vocabulary counts")
