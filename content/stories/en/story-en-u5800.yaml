@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 堀
   codepoint: U+5800
-revision: 1f59cbc7f225825e8fb38da2fcacc3791d80917f7e62ba742e52c8588f2e83d5
-localizedRevision: 6511d6f11563c8e87e7beb3fa54e90e26f4758bed59d6d3b1a11304da3d430f9
+revision: d5c9042b46a55ed321e550362118a7fe5383679a9b50cbcd198903932284d785
+localizedRevision: a9bf1e1e372504ea039ba754b37b8df801254cdcc7a2307afbf731bbd9a29f11
 status: approved
-claimText: A striped awning shades the cross on the bridge base. Lean over it and you see the castle moat all the
-  way round to the far tower.
+claimText: I build a cardboard castle under the awning. Beside the cross on its sloping bank sits an open box of
+  water. I pour it into the ditch around the castle to make a moat.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-11'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05800-g3; strokes=kvg:05800-s4,kvg:05800-s5,kvg:05800-s6
+- reference: kanjivg-5800
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05800-g6; strokes=kvg:05800-s10,kvg:05800-s11
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 1f59cbc7f225825e8fb38da2fcacc3791d80917f7e62ba742e52c8588f2e83d5
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:271882ce215e00acd392748f8495ed14426a278b29159d47aee99778064bb546|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:271882ce215e00acd392748f8495ed14426a278b29159d47aee99778064bb546
-  rationale: The awning and cross on its base draw the viewer to the bridge overlooking the moat.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-11'
+  claimRevision: d5c9042b46a55ed321e550362118a7fe5383679a9b50cbcd198903932284d785
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:271882ce215e00acd392748f8495ed14426a278b29159d47aee99778064bb546|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:271882ce215e00acd392748f8495ed14426a278b29159d47aee99778064bb546|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:271882ce215e00acd392748f8495ed14426a278b29159d47aee99778064bb546
+  rationale: An open box under the awning supplies water for a ditch. Pouring it around a miniature castle turns
+    the ditch into a moat.
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u5c38-ka-radical
     authoredForm: 尸
     crosswalk: null
+  - structure: kv-5800
+    occurrence: kvg:05800-g6
+    labelClaim: visual-u51f5-stroke-cue
+    authoredForm: 凵
+    crosswalk: null
   fiction: true
-  textRevision: 6511d6f11563c8e87e7beb3fa54e90e26f4758bed59d6d3b1a11304da3d430f9
+  textRevision: a9bf1e1e372504ea039ba754b37b8df801254cdcc7a2307afbf731bbd9a29f11

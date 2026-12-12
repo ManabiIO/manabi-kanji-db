@@ -29,6 +29,41 @@ gesture, a short stroke, or a contrast in viewpoint may already separate them.
 The bound stroke count tells you which part of the drawing the review covers.
 It does not measure how well a person will remember a character.
 
+### Telling apart stories with 土 on the left
+
+At `b9ab9d9`, 36 stories bound 土 in the left position. Fourteen shared
+an ordered cue sequence with at least one other story in that set.
+For example, 坦, 場 and 壇 all used the cross on its base and dawn.
+Now a marble stays put on the level line in 坦. A jacket on the hook
+identifies a meeting place in 場. A mouth above the sun leads to a
+speaker on a podium in 壇.
+
+We also checked the meanings against public teaching examples.
+
+- [WaniKani on 均](https://www.wanikani.com/kanji/均) starts with “equal”
+  and [Kanshudo](https://www.kanshudo.com/kanji/均) with “level”. Both
+  include 平均. We chose “average” for 均 and kept “level” for
+  [坦 as in 平坦](https://www.kanshudo.com/kanji/坦). The old 均 story
+  described two horizontal strokes where one rises sharply. Now two baskets
+  hang from the wrapping hook. One holds two apples and the other six. Moving
+  two to the lighter basket leaves four in each.
+- WaniKani distinguishes [塚](https://www.wanikani.com/kanji/塚) from
+  [墳](https://www.wanikani.com/kanji/墳) with “mound” and “tomb”.
+  We selected the tomb sense of 墳 for the shell offering. 塚 keeps
+  the mound sense. Both characters can refer to burial mounds.
+- [Kanshudo on 填](https://www.kanshudo.com/kanji/填) links it to
+  [塡](https://www.kanshudo.com/kanji/塡). Both stories use clay to fill
+  holes. Look above the box to recover the spelling. There is a ten in 填
+  and a spoon in 塡.
+
+A separate agent checked [21 revised scenes](../data/coverage/mnemonic-soil-review-2026-12-11.json)
+against the Japanese drawings and source meanings. Only 均 and 墳 changed
+meaning selectors. Running the same audit on the revised learner database
+found 36 distinct sequences. The bound groups cover 299 of 405 strokes,
+up from 249. Some characters still have few cues. The story for 坪, for
+example, illustrates the size of a tsubo with roughly two tatami mats.
+Only the left side is bound. We have yet to test recall with learners.
+
 ## Recall review on December 11
 
 We found 17 English stories that printed the answer character in the scene.

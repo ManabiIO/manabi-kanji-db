@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 埼
   codepoint: U+57FC
-revision: 06f42b505428edd0748bc121fb510ce3bcb3476470c97d57c01a47a8ecef436e
-localizedRevision: 5b803bacfa6e27e547374507e55aaa6b814585b55d22d2c167bdc5d71138e41f
+revision: 2ff2aa7e177f1e20b0456796caeadb19f3440fe2e6076f5118980ec8314d0ae0
+localizedRevision: 796c0eacce1d0bb60640c8b424b9337a9fa293e26d4dbb4b770985da1da5f251
 status: approved
-claimText: A big spit of land sticks out into the sea. The surveyor sets a cross on its marked base exactly where
-  waves begin to reach both sides.
+claimText: A big sign by the cross on the bank says we need permission to go farther. Beyond it the land juts out
+  into the sea. A lighthouse stands at the tip of the cape.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-11'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:057fc-g3; strokes=kvg:057fc-s4,kvg:057fc-s5,kvg:057fc-s6
+- reference: kanjivg-57fc
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:057fc-g4; strokes=kvg:057fc-s10,kvg:057fc-s11,kvg:057fc-s7,kvg:057fc-s8,kvg:057fc-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 06f42b505428edd0748bc121fb510ce3bcb3476470c97d57c01a47a8ecef436e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a0e7eb18155b209725bd01dfebae49a007fe00c5898ce740eed228729b61e65a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a0e7eb18155b209725bd01dfebae49a007fe00c5898ce740eed228729b61e65a
-  rationale: The large landform and cross-marked base meet just where the cape has waves on both sides.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-11'
+  claimRevision: 2ff2aa7e177f1e20b0456796caeadb19f3440fe2e6076f5118980ec8314d0ae0
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a0e7eb18155b209725bd01dfebae49a007fe00c5898ce740eed228729b61e65a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a0e7eb18155b209725bd01dfebae49a007fe00c5898ce740eed228729b61e65a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a0e7eb18155b209725bd01dfebae49a007fe00c5898ce740eed228729b61e65a
+  rationale: The big sign requires permission to go farther. A lighthouse marks the tip of the land extending into
+    the sea.
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u5927-big
     authoredForm: 大
     crosswalk: null
+  - structure: kv-57fc
+    occurrence: kvg:057fc-g4
+    labelClaim: visual-u53ef-permission
+    authoredForm: 可
+    crosswalk: null
   fiction: true
-  textRevision: 5b803bacfa6e27e547374507e55aaa6b814585b55d22d2c167bdc5d71138e41f
+  textRevision: 796c0eacce1d0bb60640c8b424b9337a9fa293e26d4dbb4b770985da1da5f251

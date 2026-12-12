@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 填
   codepoint: U+586B
-revision: bc800e343b92e544cc60c9d0eb6e96e78afdfa68a835ae8a8896eb555c293363
-localizedRevision: dfc6a82fed81321696ca77fcd62e5a4dfa5e404be94c6469af9db10dc9d9f5db
+revision: 109147aad6ecbbe32eb53c56fbed4ef8026d4170781c73b42b6fd90572710bdf
+localizedRevision: 3fdb1c73bd9e2d12b05f34a89214d45d70264cebd296f93a94c7eb816ded410b
 status: approved
-claimText: A tall box has two crossbars above the cross-marked base. The builder fills in the spaces between them
-  so dust can no longer blow through.
+claimText: Above the tall box with two crossbars I see a cross-shaped mark for ten. Sure enough, ten little holes
+  let in the rain. I scoop clay from the base of the cross beside the box and fill in every hole.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-11'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-586b
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0586b-g3; strokes=kvg:0586b-s4,kvg:0586b-s5
+- reference: kanjivg-586b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0586b-g5; strokes=kvg:0586b-s10,kvg:0586b-s6,kvg:0586b-s7,kvg:0586b-s8,kvg:0586b-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: bc800e343b92e544cc60c9d0eb6e96e78afdfa68a835ae8a8896eb555c293363
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:25473741f3bfd196627e2352137a84d480b5b14cd5b4d380acf8887aa9d21205|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:25473741f3bfd196627e2352137a84d480b5b14cd5b4d380acf8887aa9d21205
-  rationale: Filling the gaps physically joins the cross-marked base and the tall frame with two crossbars.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-11'
+  claimRevision: 109147aad6ecbbe32eb53c56fbed4ef8026d4170781c73b42b6fd90572710bdf
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:25473741f3bfd196627e2352137a84d480b5b14cd5b4d380acf8887aa9d21205|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:25473741f3bfd196627e2352137a84d480b5b14cd5b4d380acf8887aa9d21205|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:25473741f3bfd196627e2352137a84d480b5b14cd5b4d380acf8887aa9d21205
+  rationale: The cross-shaped ten above the box distinguishes this spelling from the spoon in 塡. Clay plugs ten
+    holes to keep out the rain.
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 土
     crosswalk: null
   - structure: kv-586b
+    occurrence: kvg:0586b-g3
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  - structure: kv-586b
     occurrence: kvg:0586b-g5
     labelClaim: visual-u76ee-stroke-cue
     authoredForm: 目
     crosswalk: null
   fiction: true
-  textRevision: dfc6a82fed81321696ca77fcd62e5a4dfa5e404be94c6469af9db10dc9d9f5db
+  textRevision: 3fdb1c73bd9e2d12b05f34a89214d45d70264cebd296f93a94c7eb816ded410b

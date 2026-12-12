@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 場
   codepoint: U+5834
-revision: cd1a0f067d53dd8ca4007e7465e86f6ddae6b3b3232ac2fe224401861715cb05
-localizedRevision: dd42f7ecfff151264ebfd388e4fa89ac87ece7d314af16af9d899181e67c6ffb
+revision: 7d024e48767f6c16d49a7b2d13eb613a1bb41b314d2d5b5d4795c044ee5d4a95
+localizedRevision: 2fb8ca9d384e3548b2b643a4a0c0ffe8a3fb0cfde5f34ed4c73dbb5d14c91406
 status: approved
-claimText: At dawn we put a cross-shaped marker on a wooden base. It shows the visiting teams the exact place to
-  pitch their tents.
+claimText: “Meet at dawn,” says the note. But where? I spot a cross on a bank and a coat hook below the sunrise
+  sign. My friend’s jacket is hanging there. I’ve found the right place.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-11'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,17 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05834-g3; strokes=kvg:05834-s4,kvg:05834-s5,kvg:05834-s6,kvg:05834-s7,kvg:05834-s8
+- reference: kanjivg-5834
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05834-g7; strokes=kvg:05834-s10,kvg:05834-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: cd1a0f067d53dd8ca4007e7465e86f6ddae6b3b3232ac2fe224401861715cb05
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a962b951a431e3090aa6a216b3fbee41eb7e0e75b059256ff77b6e970c96aea1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a962b951a431e3090aa6a216b3fbee41eb7e0e75b059256ff77b6e970c96aea1
-  rationale: Dawn makes the cross-shaped marker visible and that base locates the exact tent site.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-11'
+  claimRevision: 7d024e48767f6c16d49a7b2d13eb613a1bb41b314d2d5b5d4795c044ee5d4a95
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a962b951a431e3090aa6a216b3fbee41eb7e0e75b059256ff77b6e970c96aea1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a962b951a431e3090aa6a216b3fbee41eb7e0e75b059256ff77b6e970c96aea1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a962b951a431e3090aa6a216b3fbee41eb7e0e75b059256ff77b6e970c96aea1
+  rationale: The hook below the dawn sign holds the jacket that identifies the meeting place.
 story:
   locale: en
   originality: original
@@ -53,5 +57,10 @@ story:
     labelClaim: visual-u65e6-dawn
     authoredForm: 旦
     crosswalk: null
+  - structure: kv-5834
+    occurrence: kvg:05834-g7
+    labelClaim: visual-u52f9-stroke-cue
+    authoredForm: 勹
+    crosswalk: null
   fiction: true
-  textRevision: dd42f7ecfff151264ebfd388e4fa89ac87ece7d314af16af9d899181e67c6ffb
+  textRevision: 2fb8ca9d384e3548b2b643a4a0c0ffe8a3fb0cfde5f34ed4c73dbb5d14c91406

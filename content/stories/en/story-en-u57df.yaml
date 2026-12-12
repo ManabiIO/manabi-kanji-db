@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 域
   codepoint: U+57DF
-revision: 7c0477ca3dd4385859e686e0a3569aeeaf1c5c1c3194ce6785738ddb0e088047
-localizedRevision: 4514077e1bec65823943be78c65807b12244ff89c83452df6bd33733f10b527c
+revision: 033836e75dd2ab83eb4caa8a0a932b4cfb5193b9b12289d1450f78de1da56f0a
+localizedRevision: e3d90cd6bd7a1c2ee98413e11fc1c04392cb06af5945fdedeb8cc011b745a9cc
 status: approved
-claimText: A cross on a base marks the mouth of the river. The region on your old map starts right there and follows
-  the water inland.
+claimText: On my map a cross on a bank marks the river mouth. A dot high to the right marks the capital. I shade
+  in the whole region between the two.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-11'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:057df-g5; strokes=kvg:057df-s5,kvg:057df-s6,kvg:057df-s7
+- reference: kanjivg-57df
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:057df-g11; strokes=kvg:057df-s11
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 7c0477ca3dd4385859e686e0a3569aeeaf1c5c1c3194ce6785738ddb0e088047
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0013a37c7e3e57e6e5fbf08414cf9f09ceb56dfa102200504a906ffa06ac089c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0013a37c7e3e57e6e5fbf08414cf9f09ceb56dfa102200504a906ffa06ac089c
-  rationale: The marker and river mouth give the mapped region a traceable boundary.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-11'
+  claimRevision: 033836e75dd2ab83eb4caa8a0a932b4cfb5193b9b12289d1450f78de1da56f0a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0013a37c7e3e57e6e5fbf08414cf9f09ceb56dfa102200504a906ffa06ac089c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0013a37c7e3e57e6e5fbf08414cf9f09ceb56dfa102200504a906ffa06ac089c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0013a37c7e3e57e6e5fbf08414cf9f09ceb56dfa102200504a906ffa06ac089c
+  rationale: The river mouth and the dot for the capital mark two places on a map. Shading the land between them
+    picks out the region.
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-57df
+    occurrence: kvg:057df-g11
+    labelClaim: visual-u4e36-stroke-cue
+    authoredForm: 丶
+    crosswalk: null
   fiction: true
-  textRevision: 4514077e1bec65823943be78c65807b12244ff89c83452df6bd33733f10b527c
+  textRevision: e3d90cd6bd7a1c2ee98413e11fc1c04392cb06af5945fdedeb8cc011b745a9cc
