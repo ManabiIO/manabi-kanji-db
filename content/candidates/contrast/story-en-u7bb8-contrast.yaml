@@ -5,11 +5,11 @@ subject:
   type: character
   literal: 箸
   codepoint: U+7BB8
-revision: 7681ab8907d04fd685ca1c59b7cc30255dac2425927f611d38db482e2d919096
-localizedRevision: 37fe46a06a024ad8e8b96f04d6918c6fb2cf62b6ce880adf0fdfdcbba566cae6
+revision: ad50db08535b99b0fd197326b691accbfa486e4e96941df17a930b9eb5303e66
+localizedRevision: db3ee6c16f2be55cf20be367b3a6726bf55a387de099ae85c92f7f54d959cd83
 status: candidate
-claimText: I hold my bamboo chopsticks up to the sun. The thin line of light between them disappears when the
-  tips meet.
+claimText: The old man holds two bamboo sticks up to the sun. When the tips meet, the last ray disappears. His
+  new chopsticks can pick up a single grain of rice.
 targetLanguage: ja
 locale: en
 author:
@@ -28,6 +28,10 @@ evidence:
   selector: kvg:07bb8-g1; strokes=kvg:07bb8-s1,kvg:07bb8-s2,kvg:07bb8-s3,kvg:07bb8-s4,kvg:07bb8-s5,kvg:07bb8-s6
 - reference: kanjivg-7bb8
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07bb8-g5; strokes=kvg:07bb8-s10,kvg:07bb8-s7,kvg:07bb8-s8,kvg:07bb8-s9
+- reference: kanjivg-7bb8
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:07bb8-g7; strokes=kvg:07bb8-s12,kvg:07bb8-s13,kvg:07bb8-s14,kvg:07bb8-s15
 review:
@@ -49,9 +53,14 @@ story:
     authoredForm: 竹
     crosswalk: null
   - structure: kv-7bb8
+    occurrence: kvg:07bb8-g5
+    labelClaim: visual-u8001-old-man
+    authoredForm: 耂
+    crosswalk: null
+  - structure: kv-7bb8
     occurrence: kvg:07bb8-g7
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
   fiction: true
-  textRevision: 37fe46a06a024ad8e8b96f04d6918c6fb2cf62b6ce880adf0fdfdcbba566cae6
+  textRevision: db3ee6c16f2be55cf20be367b3a6726bf55a387de099ae85c92f7f54d959cd83

@@ -5,11 +5,11 @@ subject:
   type: character
   literal: 第
   codepoint: U+7B2C
-revision: 3985fd3bcb546fa4351c2b8173cef9874e0af99b2daec71ef2b898ab35c16b46
-localizedRevision: 8de0cba17b5c65a2128b65486330a2d1aae7a23bce4ebe19b9d7ab3579c12733
+revision: 02f725e02b7c6ac5d1132c805ec0b461e54171ef73c6b5daea0ca92aeeb94189
+localizedRevision: 50cb3b2cdf6bb9fb72ae3040d463efcc86e0daa2deca5b3b4c5b86a94feeb495
 status: candidate
-claimText: At the archery contest the judge numbers the bamboo bows. One leftward sweep of her brush marks bow
-  No. 1. Two sweeps mark No. 2.
+claimText: The judge plants a bamboo pole upright beside each archer’s bow. One sweep of the flag to the left
+  and the first in line steps forward. Bow No. 1 is up.
 targetLanguage: ja
 locale: en
 author:
@@ -32,6 +32,10 @@ evidence:
   selector: kvg:07b2c-g6; strokes=kvg:07b2c-s7,kvg:07b2c-s8,kvg:07b2c-s9
 - reference: kanjivg-7b2c
   claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07b2c-g7; strokes=kvg:07b2c-s10
+- reference: kanjivg-7b2c
+  claimField: story.occurrences[3]
   supportType: exact-component-occurrence
   selector: kvg:07b2c-g8; strokes=kvg:07b2c-s11
 review:
@@ -58,9 +62,14 @@ story:
     authoredForm: 弓
     crosswalk: null
   - structure: kv-7b2c
+    occurrence: kvg:07b2c-g7
+    labelClaim: visual-u4e28-stroke-cue
+    authoredForm: 丨
+    crosswalk: null
+  - structure: kv-7b2c
     occurrence: kvg:07b2c-g8
     labelClaim: visual-u4e3f-stroke-cue
     authoredForm: 丿
     crosswalk: null
   fiction: true
-  textRevision: 8de0cba17b5c65a2128b65486330a2d1aae7a23bce4ebe19b9d7ab3579c12733
+  textRevision: 50cb3b2cdf6bb9fb72ae3040d463efcc86e0daa2deca5b3b4c5b86a94feeb495

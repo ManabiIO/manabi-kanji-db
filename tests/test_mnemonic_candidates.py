@@ -39,6 +39,7 @@ class ContrastCandidateTests(unittest.TestCase):
         number, index, literal, meaning = {
             "visual-u9801-head": (181, 279, "頁", "head"),
             "visual-u9149-sake-jar": (164, 251, "酉", "sake jar"),
+            "visual-u9b3c-demon": (194, 294, "鬼", "demon"),
         }[label["id"]]
         row, = (r for r in load(ROOT / "data/radicals.yaml")["items"] if r["id"] == f"ka-radical-{index}")
         symbol, code, source_row = row["literal"], row["codepoint"], row["sourceRow"]
@@ -60,7 +61,8 @@ class ContrastCandidateTests(unittest.TestCase):
         # Other valid selectors include "repay" for 酬 and "bitterness" for 酸.
         senses = kanjidic_senses(ROOT / "sources/kanjidic2-2026-332.xml.gz")
         targets = {"酬": "reward", "酸": "sour", "配": "distribute", "酌": "serving sake",
-                   "酔": "drunk", "魔": "demon", "魅": "fascination", "孝": "child's respect"}
+                   "酔": "drunk", "魔": "demon", "魅": "fascination", "孝": "child's respect",
+                   "鬼": "devil", "頃": "time", "璃": "lapis lazuli", "箋": "paper", "面": "mask"}
         for claim in self.claims:
             if claim["kind"] != "mnemonic" or claim["subject"]["literal"] not in targets:
                 continue
@@ -82,7 +84,9 @@ class ContrastCandidateTests(unittest.TestCase):
             with self.subTest(character=literal):
                 for i, cue in enumerate(cues):
                     expected = {"visual-u9149-sake-jar": ("酉", 7), "visual-u9b3c-ghost": ("鬼", 10),
-                                "visual-u8001-old-man": ("耂", 4)}.get(cue["labelClaim"])
+                                "visual-u9b3c-demon": ("鬼", 10), "visual-u8001-old-man": ("耂", 4),
+                                "visual-u8012-plough": ("耒", 6), "visual-u808b-rib": ("肋", 6),
+                                "visual-u5b98-bureaucrat": ("官", 8), "visual-u53f8-director": ("司", 5)}.get(cue["labelClaim"])
                     if expected:
                         selector = evidence[f"story.occurrences[{i}]"]
                         self.assertEqual((cue["authoredForm"], len(set(selector.split("; strokes=")[1].split(",")))),
@@ -91,6 +95,21 @@ class ContrastCandidateTests(unittest.TestCase):
                     self.assertEqual([c["authoredForm"] for c in cues], ["酉", "丶", "丶", "丶"])
                 if literal == "醜":
                     self.assertEqual([c["authoredForm"] for c in cues], ["酉", "鬼"])
+
+    def test_variant_shapes_and_context_specific_labels(self):
+        forms = {"嫌": "女丨丨", "飼": "飠司", "筋": "竹肋", "籍": "竹耒昔", "管": "竹官",
+                 "鬼": "丿田儿厶", "箸": "竹耂日", "第": "竹弓丨丿"}
+        for claim in self.claims:
+            if claim["kind"] != "mnemonic":
+                continue
+            literal = claim["subject"]["literal"]
+            cues = claim["story"]["occurrences"]
+            with self.subTest(character=literal):
+                if literal in forms:
+                    self.assertEqual("".join(c["authoredForm"] for c in cues), forms[literal])
+                if literal in "魔魂魄":
+                    label, = [c["labelClaim"] for c in cues if c["authoredForm"] == "鬼"]
+                    self.assertEqual(label, "visual-u9b3c-demon" if literal == "魔" else "visual-u9b3c-ghost")
 
     def test_whole_head_and_repeated_jade_shapes(self):
         stories = {c["subject"]["literal"]: c for c in self.claims if c["kind"] == "mnemonic"}
@@ -124,7 +143,7 @@ class ContrastCandidateTests(unittest.TestCase):
             if label["kind"] != "visual-name":
                 continue
             with self.subTest(label=label["id"]):
-                if label["id"] in {"visual-u9801-head", "visual-u9149-sake-jar"}:
+                if label["id"] in {"visual-u9801-head", "visual-u9149-sake-jar", "visual-u9b3c-demon"}:
                     self.check_radical_label(label)
                 else:
                     literal = chr(int(label["subject"]["id"].removeprefix("cmp-u"), 16))
