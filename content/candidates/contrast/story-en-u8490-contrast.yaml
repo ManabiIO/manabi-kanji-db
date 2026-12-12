@@ -1,0 +1,56 @@
+---
+id: story-en-u8490-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 蒐
+  codepoint: U+8490
+revision: 7af152676b72e0e3b7275e025a5251674bb95443334debd1b07fed2ffec4de1d
+localizedRevision: 2de8aab73ef63439956a384cfc5ad13de0995dc3aff393ff24dd4ec1f399555f
+status: candidate
+claimText: At night a ghost gathers dewdrops from the grass. By dawn it has enough to fill a teacup.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蒐']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8490
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08490-g1; strokes=kvg:08490-s1,kvg:08490-s2,kvg:08490-s3
+- reference: kanjivg-8490
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08490-g2; strokes=kvg:08490-s10,kvg:08490-s11,kvg:08490-s12,kvg:08490-s13,kvg:08490-s4,kvg:08490-s5,kvg:08490-s6,kvg:08490-s7,kvg:08490-s8,kvg:08490-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蒐']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8490
+    occurrence: kvg:08490-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-8490
+    occurrence: kvg:08490-g2
+    labelClaim: visual-u9b3c-ghost
+    authoredForm: 鬼
+    crosswalk: null
+  fiction: true
+  textRevision: 2de8aab73ef63439956a384cfc5ad13de0995dc3aff393ff24dd4ec1f399555f

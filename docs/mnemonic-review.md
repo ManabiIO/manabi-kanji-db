@@ -11,7 +11,7 @@ Start with the exact Japanese target and the visible occurrences in the learner�
 ## Checking the word against the scene
 
 The [example matches](../data/learner/mnemonic-examples.json) replace
-87 general vocabulary choices after the ranked selections run. A word
+100 general vocabulary choices and fill 105 empty slots after ranking. A word
 can be common and have the right reading while still cueing an unrelated
 sense. Compare the action in the scene with the word the reader will see.
 
@@ -32,7 +32,7 @@ sense. Compare the action in the scene with the word the reader will see.
 | 親 a father at the gate | 親しい | 親（おや） | The actor is a parent. |
 | 都 village and skyline | 都合 | 都会（とかい） | The scene contrasts the village and the city. |
 
-The table shows the first 14 selections. The remaining 73 use the same
+The table shows the first 14 selections. The remaining 86 use the same
 evidence checks. These cases explain the decisions a frequency ranking
 alone cannot make.
 
@@ -69,9 +69,41 @@ alone cannot make.
   review the proposed cycling route below. The same English gloss
   can hide a spelling distinction in Japanese.
 
-The original evidence stays in the database. The builder checks the earlier
-pair, the approved story’s reference and exact selector, and the replacement
-reading. A changed sense requires a fresh decision. The selections leave
+### Giving a card its first example
+
+We found 204 empty cards with a two-kanji Jōyō example that also passed
+the dictionary, furigana and top-50,000 frequency checks. For 105 of
+those cards we selected a word after reading the scene. For example, the
+dog’s radio loses its signal in 圏, so the card shows 圏外（けんがい）,
+“out of range.” The scene for 旬 groups the first ten days of the month.
+[WaniKani’s 旬 lesson](https://www.wanikani.com/kanji/旬) includes 上旬,
+中旬 and 下旬. Only 上旬（じょうじゅん）names the part of the month
+shown in that scene.
+
+Two pairs of cards share an example. The reading offset counts kana from
+zero. It points to the part of the word that belongs to this character.
+
+| Example | First character | Second character |
+| --- | --- | --- |
+| 凹凸（おうとつ）, unevenness | 凹, the dip, おう at 0 | 凸, the bump, とつ at 2 |
+| 胃腸（いちょう）, stomach and intestines | 胃, stomach, い at 0 | 腸, intestines, ちょう at 1 |
+
+[Kanshudo on 凹](https://www.kanshudo.com/kanji/凹) and
+[凸](https://www.kanshudo.com/kanji/凸) both include 凹凸.
+[WaniKani on 胃](https://www.wanikani.com/kanji/胃) and
+[腸](https://www.wanikani.com/kanji/腸) both include 胃腸. The readings
+above come from the project’s pinned Japanese lexical sources.
+
+The reading alone can give a false match. The scene for 脊 follows a
+skeleton bending. 脊髄 names the spinal cord, a different structure.
+The illustration for 伐 shows felling a tree. The available words
+征伐 and 殺伐 do little to recall that action. We left both cards open.
+
+The original evidence stays in the database. Each entry records the
+previous pair or `null` for a new slot. The builder checks this against
+the six vocabulary assets and verifies the approved reference, selector,
+text revision and word reading. Reassess the match whenever the story
+changes, even if its dictionary meaning stays the same. The selections leave
 sound lessons and donor examples alone. Reproduce the matches using the
 [lexical archives](../README.md#vocabulary-on-the-kanji-card).
 
@@ -82,7 +114,7 @@ python -m scripts.build_mnemonic_examples LEARNER.sqlite ARCHIVE_DIRECTORY | cmp
 ### Reviewing the proposed replacement stories
 
 The [contrast candidates](../content/candidates/contrast) remain outside
-the learner export. Check the ten visual labels before approving stories
+the learner export. Check the 16 visual labels before approving stories
 that use them. Each label cites its dictionary or radical source and the Japanese
 stroke groups where it appears. A visual cue alone makes no historical
 claim. When accepting a replacement, retire the previous approval for that
@@ -150,6 +182,42 @@ identifies its knife by two jade inlays. In 斑 two jade tiles frame
 letters on a sign. One has a permanent dark spot. Highlight the two
 four-stroke groups separately and check what stands between them.
 
+### Recognizing a whole jar or a whole ghost
+
+On 酌, 酬 and 酵 start with the same seven strokes of 酉. The label
+“sake jar” selects one meaning from row 252 of
+[Kanji Alive’s Japanese Radicals](https://kanjialive.com/credits/)
+([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+Unicode radical 164 links ⾣ to 酉. The vessel can hold something else.
+The lids come off a row of reused jars in 酪 to reveal dairy products.
+
+* In 酌 the finger hooks the handle and a single drop lands on the cloth.
+  In 酬 the potter pays a **reward** for three days of work. The painter
+  marks each day with its own dot. Check all three groups against the
+  Japanese drawing. Both [WaniKani](https://www.wanikani.com/kanji/酬)
+  and [Kanshudo](https://www.kanshudo.com/kanji/酬) include 報酬, the
+  example on this card. The approved scene has the customer repay a debt.
+* In 酵 the old man and child listen to fermentation. The visible 耂
+  has four strokes. KanjiVG gives 老 as its original form. The same two
+  people appear in 孝 and 教, where the child helps a parent sit down
+  or learns to draw. Only 酵 includes the jar.
+* [WaniKani on 魂](https://www.wanikani.com/kanji/魂) and its lesson on
+  [酵](https://www.wanikani.com/kanji/酵) use recurring components.
+  Compare the full ten strokes of 鬼 across 魂, 魄 and 醜. The spoken
+  secret in 魂 and white ghost in 魄 cue different images for a soul.
+  In 醜 the distorted reflection of a ghost in a jar supplies the
+  adjective “ugly.” The cue applies to a fictional image.
+* In 魅 the ghost paints a short stripe across the treetop. Compare
+  the stripe in 未. The Japanese drawing nests 木 inside 未. The tree
+  label covers the four strokes of 木 and the stripe cues the first
+  stroke of 未. That stroke has no label of its own.
+
+In 酸 the judge puckers after a sip. 酸味（さんみ）names that sour
+taste, while the earlier 酸素 means oxygen. In 魔 the example comes
+from a sound lesson, so we kept 邪魔（じゃま）. The ghost passes
+through the doorway, but the demon blocks the way. Ask whether the
+reader can recall both the demon and the obstruction.
+
 ### Reproducing the comparison
 
 Run the project validator first, then compare the local drafts with a
@@ -167,8 +235,8 @@ that group cannot supply this field. Compare the images even if two
 labels differ only slightly. A tree in 格 can be a useful visual cue
 alongside a wood label.
 
-We checked the 108 proposed replacements against all 3,136 English stories.
-In the approved set, 64 of those 108 had the same ordered sequence of visible
+We checked the 145 proposed replacements against all 3,136 English stories.
+In the approved set, 77 of those 145 had the same ordered sequence of visible
 forms and label IDs as at least one other character. Substituting all the
 drafts in memory leaves four such cases. Repeated occurrences count
 separately. This check ignores unbound strokes, so the next step is to
@@ -181,10 +249,10 @@ compare the scenes.
 | 司 and 否 | The line above the director’s mouth jumps when the director speaks. The witness’s denial prompts a line through a statement. |
 | 本, 未 and 末 | Look for the short mark near the base, the short stripe at the top or the wide upper branch. All three use the same tree label. |
 
-Together the proposed groups cover 1,189 of 1,324 strokes, compared with 713
+Together the proposed groups cover 1,633 of 1,822 strokes, compared with 928
 in the corresponding approved stories. All 24 jōyō characters with a
 non-root 竹 group in this drawing set would gain a bamboo cue. The
-[candidate tests](../tests/test_mnemonic_candidates.py) check the ten
+[candidate tests](../tests/test_mnemonic_candidates.py) check the 16
 new labels against their sources and drawings and catch overlap.
 These comparisons measure the coverage of the drawings. They cannot
 establish a learning advantage.

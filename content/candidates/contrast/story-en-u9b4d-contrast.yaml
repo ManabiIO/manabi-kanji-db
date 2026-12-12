@@ -1,0 +1,57 @@
+---
+id: story-en-u9b4d-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 魍
+  codepoint: U+9B4D
+revision: 3c0c1be5bd8608d493063e5d060f89fc2378fa6a32153e1aa95e08e25f43578d
+localizedRevision: d5e1a43bb89c9072e894bc99007ced6321b9b61686f7287b18d0cac6a2ffd588
+status: candidate
+claimText: I cast a net into a mountain stream. Two ghosts pull it back. One rises from the peak reflected in
+  the water, the other from the current.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='魍']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-9b4d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09b4d-g1; strokes=kvg:09b4d-s1,kvg:09b4d-s10,kvg:09b4d-s2,kvg:09b4d-s3,kvg:09b4d-s4,kvg:09b4d-s5,kvg:09b4d-s6,kvg:09b4d-s7,kvg:09b4d-s8,kvg:09b4d-s9
+- reference: kanjivg-9b4d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09b4d-g11; strokes=kvg:09b4d-s11,kvg:09b4d-s12,kvg:09b4d-s13,kvg:09b4d-s14,kvg:09b4d-s15
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='魍']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-9b4d
+    occurrence: kvg:09b4d-g1
+    labelClaim: visual-u9b3c-ghost
+    authoredForm: 鬼
+    crosswalk: null
+  - structure: kv-9b4d
+    occurrence: kvg:09b4d-g11
+    labelClaim: visual-u7f52-net
+    authoredForm: 罒
+    crosswalk: null
+  fiction: true
+  textRevision: d5e1a43bb89c9072e894bc99007ced6321b9b61686f7287b18d0cac6a2ffd588

@@ -1,0 +1,57 @@
+---
+id: story-en-u8003-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 考
+  codepoint: U+8003
+revision: a4c069c218d3bc1aef9cc4ff5dd5cf82ad192aee0f286704c53487e580f2e6ea
+localizedRevision: 417379366b6e725b003e12fcc76aa98427ca9aaddf0bce458efd80624e8a9084
+status: candidate
+claimText: The old man starts to sweep his last chess piece to the left. His hand stops halfway. He needs to think
+  the move over.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='考']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-8003
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08003-g1; strokes=kvg:08003-s1,kvg:08003-s2,kvg:08003-s3,kvg:08003-s4
+- reference: kanjivg-8003
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08003-g4; strokes=kvg:08003-s5
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='考']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-8003
+    occurrence: kvg:08003-g1
+    labelClaim: visual-u8001-old-man
+    authoredForm: 耂
+    crosswalk: null
+  - structure: kv-8003
+    occurrence: kvg:08003-g4
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  fiction: true
+  textRevision: 417379366b6e725b003e12fcc76aa98427ca9aaddf0bce458efd80624e8a9084

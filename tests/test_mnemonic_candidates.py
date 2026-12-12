@@ -34,23 +34,63 @@ class ContrastCandidateTests(unittest.TestCase):
                         self.assertFalse(seen & strokes, seen & strokes)
                         seen.update(strokes)
 
-    def check_head_radical(self, label):
-        # 頁 as a standalone character has "page" and "leaf" in KANJIDIC2.
-        # The cue "head" comes from the radical record, with a separate Unicode mapping.
-        row, = (r for r in load(ROOT / "data/radicals.yaml")["items"] if r["id"] == "ka-radical-279")
-        self.assertEqual((row["literal"], row["codepoint"], row["kangxiNumber"], row["sourceRow"]),
-                         ("⾴", "U+2FB4", "181", 280))
-        self.assertEqual((label["subject"]["id"], label["claimText"]), ("cmp-u9801", "head"))
-        self.assertIn(label["claimText"], row["englishMeaning"].split(", "))
-        mapping = "181; 2FB4; 9801"
+    def check_radical_label(self, label):
+        # The radical block and the actual Japanese component are separate codepoints.
+        number, index, literal, meaning = {
+            "visual-u9801-head": (181, 279, "頁", "head"),
+            "visual-u9149-sake-jar": (164, 251, "酉", "sake jar"),
+        }[label["id"]]
+        row, = (r for r in load(ROOT / "data/radicals.yaml")["items"] if r["id"] == f"ka-radical-{index}")
+        symbol, code, source_row = row["literal"], row["codepoint"], row["sourceRow"]
+        self.assertEqual(code, f"U+{ord(symbol):04X}")
+        self.assertEqual((row["kangxiNumber"], source_row), (str(number), index + 1))
+        self.assertEqual((label["subject"]["id"], label["claimText"]), (f"cmp-u{ord(literal):x}", meaning))
+        self.assertIn(meaning, row["englishMeaning"].split(", "))
+        mapping = f"{number}; {ord(symbol):04X}; {ord(literal):04X}"
         self.assertIn(mapping, (ROOT / "sources/CJKRadicals-17.0.0.txt").read_text().splitlines())
         self.assertCountEqual(
             [(e["reference"], e["selector"]) for e in label["evidence"]
              if e["supportType"] != "visible-japanese-form"],
-            [(row["reference"], "row=280; Radical=⾴ (U+2FB4); columns=Meaning"),
-             (row["idsReference"], "CSV row 280; ID=279; Kangxi#=181; Codepoint=U+2FB4; Radical=⾴"),
+            [(row["reference"], f"row={source_row}; Radical={symbol} ({code}); columns=Meaning"),
+             (row["idsReference"], f"CSV row {source_row}; ID={index}; Kangxi#={number}; Codepoint={code}; Radical={symbol}"),
              ("unicode-cjk-radicals-17.0.0", mapping)],
         )
+
+    def test_scenes_select_the_intended_sense_among_competing_glosses(self):
+        # Other valid selectors include "repay" for 酬 and "bitterness" for 酸.
+        senses = kanjidic_senses(ROOT / "sources/kanjidic2-2026-332.xml.gz")
+        targets = {"酬": "reward", "酸": "sour", "配": "distribute", "酌": "serving sake",
+                   "酔": "drunk", "魔": "demon", "魅": "fascination", "孝": "child's respect"}
+        for claim in self.claims:
+            if claim["kind"] != "mnemonic" or claim["subject"]["literal"] not in targets:
+                continue
+            c = claim["subject"]["literal"]
+            with self.subTest(character=c):
+                story = claim["story"]
+                self.assertEqual(story["targetReference"], "kanjidic2-priority-mnemonic-meanings-2026-332")
+                selected = [text for group in senses[c] for g, m, text in group
+                            if source_selector(c, g, m) == story["targetSelector"]]
+                self.assertEqual(selected, [targets[c]])
+
+    def test_full_jar_and_ghost_groups_and_repeated_dots(self):
+        for claim in self.claims:
+            if claim["kind"] != "mnemonic":
+                continue
+            literal = claim["subject"]["literal"]
+            evidence = {e["claimField"]: e["selector"] for e in claim["evidence"]}
+            cues = claim["story"]["occurrences"]
+            with self.subTest(character=literal):
+                for i, cue in enumerate(cues):
+                    expected = {"visual-u9149-sake-jar": ("酉", 7), "visual-u9b3c-ghost": ("鬼", 10),
+                                "visual-u8001-old-man": ("耂", 4)}.get(cue["labelClaim"])
+                    if expected:
+                        selector = evidence[f"story.occurrences[{i}]"]
+                        self.assertEqual((cue["authoredForm"], len(set(selector.split("; strokes=")[1].split(",")))),
+                                         expected)
+                if literal == "酬":
+                    self.assertEqual([c["authoredForm"] for c in cues], ["酉", "丶", "丶", "丶"])
+                if literal == "醜":
+                    self.assertEqual([c["authoredForm"] for c in cues], ["酉", "鬼"])
 
     def test_whole_head_and_repeated_jade_shapes(self):
         stories = {c["subject"]["literal"]: c for c in self.claims if c["kind"] == "mnemonic"}
@@ -84,8 +124,8 @@ class ContrastCandidateTests(unittest.TestCase):
             if label["kind"] != "visual-name":
                 continue
             with self.subTest(label=label["id"]):
-                if label["id"] == "visual-u9801-head":
-                    self.check_head_radical(label)
+                if label["id"] in {"visual-u9801-head", "visual-u9149-sake-jar"}:
+                    self.check_radical_label(label)
                 else:
                     literal = chr(int(label["subject"]["id"].removeprefix("cmp-u"), 16))
                     meanings = {source_selector(literal, g, m): text

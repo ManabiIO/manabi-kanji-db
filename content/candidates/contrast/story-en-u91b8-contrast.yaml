@@ -1,0 +1,57 @@
+---
+id: story-en-u91b8-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 醸
+  codepoint: U+91B8
+revision: fab50603961d09ff4af55230c534c1b6721c1cf094ddb80e98fb1a67c3fac282
+localizedRevision: 34e88063c623bf78b7302bf244750f4df8c4d9828f5adb0832d353cbb2d936d9
+status: candidate
+claimText: I tie up the wide hem of my apron, scrub the sake jar and measure out the rice. This year I’m brewing
+  my own batch.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='醸']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-91b8
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:091b8-g1; strokes=kvg:091b8-s1,kvg:091b8-s2,kvg:091b8-s3,kvg:091b8-s4,kvg:091b8-s5,kvg:091b8-s6,kvg:091b8-s7
+- reference: kanjivg-91b8
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:091b8-g14; strokes=kvg:091b8-s17,kvg:091b8-s18,kvg:091b8-s19,kvg:091b8-s20
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='醸']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-91b8
+    occurrence: kvg:091b8-g1
+    labelClaim: visual-u9149-sake-jar
+    authoredForm: 酉
+    crosswalk: null
+  - structure: kv-91b8
+    occurrence: kvg:091b8-g14
+    labelClaim: visual-u27607-splayed-hem
+    authoredForm: 𧘇
+    crosswalk: null
+  fiction: true
+  textRevision: 34e88063c623bf78b7302bf244750f4df8c4d9828f5adb0832d353cbb2d936d9
