@@ -222,6 +222,81 @@ class KunVocabularyTests(unittest.TestCase):
         self.assertEqual((kun["速"]["entryID"], kun["速"]["sense"]), (1404975, 1))
 
 
+class CompoundVocabularyTests(unittest.TestCase):
+    def setUp(self):
+        self.conn = sqlite3.connect(":memory:")
+        self.addCleanup(self.conn.close)
+        self.conn.executescript("""
+            CREATE TABLE official_joyo_main_table_reading(character_literal, character_reading,
+                reading_kind, is_indented, example_text);
+            INSERT INTO official_joyo_main_table_reading VALUES
+                ('法','ホウ','on',0,'方法，法律'), ('方','ホウ','on',0,'方角，方法'),
+                ('四','よ','kun',0,'四人'), ('人','ニン','on',0,'人気');
+            CREATE TABLE kanjidic_reading(scalar, kind, reading);
+            INSERT INTO kanjidic_reading VALUES (unicode('法'),'ja_on','ホウ'), (unicode('方'),'ja_on','ホウ'),
+                (unicode('四'),'ja_kun','よ'), (unicode('人'),'ja_on','ニン');
+        """)
+        self.item = dict(word="方法", reading="ほうほう", targetReading="ほう", readingOffset=2,
+                         compoundReadings=["ほう", "ほう"])
+
+    def checked(self, **changes):
+        raw = json.dumps({"sources": {}, "characters": {"法": self.item | changes}}).encode()
+        with patch.object(vocabulary, "COMPOUND_SHA256", hashlib.sha256(raw).hexdigest()):
+            return vocabulary.selections(self.conn, raw, compound=True)
+
+    def test_both_readings_required_but_only_target_needs_official_example(self):
+        self.assertEqual(set(vocabulary.compound_readings(self.conn)), {
+            ("法", "方法", "ほうほう", "ほう"), ("方", "方法", "ほうほう", "ほう"),
+            ("四", "四人", "よにん", "よ")})
+        self.assertEqual(self.checked(), {"法": self.item})
+        for mutation in ("UPDATE official_joyo_main_table_reading SET is_indented=1 WHERE character_literal='方'",
+                         "UPDATE official_joyo_main_table_reading SET example_text='方法論' WHERE character_literal='法'",
+                         "DELETE FROM kanjidic_reading WHERE scalar=unicode('方')",
+                         "UPDATE kanjidic_reading SET kind='ja_kun' WHERE scalar=unicode('法')"):
+            with self.subTest(mutation=mutation):
+                self.conn.execute("SAVEPOINT edit")
+                self.conn.execute(mutation)
+                with self.assertRaisesRegex(ValueError, "unattested compound"):
+                    self.checked()
+                self.conn.execute("ROLLBACK TO edit")
+                self.conn.execute("RELEASE edit")
+
+    def test_identical_readings_have_distinct_offsets(self):
+        for bad in ({"readingOffset": 0}, {"compoundReadings": ["ほうほう"]},
+                    {"compoundReadings": ["ほ", "うほう"]}, {"reading": "ほうぼう"}):
+            with self.subTest(bad=bad), self.assertRaisesRegex(ValueError, "compound"):
+                self.checked(**bad)
+
+    def test_preserve_sound_lessons_and_previous_evidence(self):
+        with self.assertRaisesRegex(ValueError, "sound evidence"):
+            vocabulary.example({"character": "法", "takeaway": {"kind": "reading"}}, self.item)
+        with patch.object(vocabulary, "selections", return_value={}):
+            with self.assertRaisesRegex(ValueError, "requires standalone evidence"):
+                vocabulary.combined(self.conn, b"on", b"kun", None, b"compound")
+        with patch.object(vocabulary, "selections", side_effect=[{}, {}, {"法": {}}, {"法": {}}]):
+            with self.assertRaisesRegex(ValueError, "duplicate card vocabulary"):
+                vocabulary.combined(self.conn, b"on", b"kun", b"single", b"compound")
+
+    def test_reviewed_compounds(self):
+        base = Path(__file__).resolve().parents[1] / "data/learner"
+        raw = (base / vocabulary.COMPOUND_ASSET).read_bytes()
+        self.assertEqual(hashlib.sha256(raw).hexdigest(), vocabulary.COMPOUND_SHA256)
+        words = json.loads(raw)["characters"]
+        self.assertEqual(len(words), 255)
+        self.assertEqual(len({(i["word"], i["reading"]) for i in words.values()}), 232)
+        for c, item in words.items():
+            spans = item["compoundReadings"]
+            self.assertEqual(len(spans), 2)
+            self.assertEqual("".join(spans), item["reading"])
+            self.assertEqual(spans[item["word"].index(c)], item["targetReading"])
+            self.assertTrue(0 < item["globalRank"] <= 5000)
+        for c in "旦那":
+            self.assertEqual((words[c]["entryID"], words[c]["sense"]), (1418410, 2))
+        self.assertEqual(words["者"]["word"], "医者")
+        self.assertEqual(words["四"]["compoundReadings"], ["よ", "にん"])
+        self.assertEqual([words[c]["readingOffset"] for c in "方法"], [0, 2])
+
+
 class VocabularyProjectionTests(unittest.TestCase):
     def setUp(self):
         conn = self.conn = sqlite3.connect(":memory:")

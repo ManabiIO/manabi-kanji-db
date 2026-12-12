@@ -45,6 +45,11 @@ STANDALONE_SENSES = {
 }
 
 
+COMPOUND_SENSES = {
+    ("旦那", "だんな"): ("1418410", 2),  # husband
+}
+
+
 def check_sources(conn, directory):
     hashes = {}
     for ref, name in INPUTS.items():
@@ -92,7 +97,7 @@ def candidates(conn, inherited):
 
 def kun_candidates(conn, inherited, *, standalone=False):
     """Require the full spelling in the official examples and an exact dictionary reading."""
-    available = {c for c, record in card_records(conn, inherited) if learner_vocabulary.available_for_kun(record)}
+    available = {c for c, record in card_records(conn, inherited) if learner_vocabulary.available_for_general_example(record)}
     official = {(c, kana, word) for c, kana, words in conn.execute("""
         SELECT character_literal,character_reading,example_text FROM official_joyo_main_table_reading
         WHERE reading_kind='kun' AND is_indented=0 AND example_text IS NOT NULL
@@ -112,6 +117,14 @@ def kun_candidates(conn, inherited, *, standalone=False):
             yield c, c + suffix, stem + suffix, stem
 
 
+def compound_candidates(conn, inherited):
+    available = {c for c, record in card_records(conn, inherited)
+                 if learner_vocabulary.available_for_general_example(record)}
+    for choice in learner_vocabulary.compound_readings(conn):
+        if choice[0] in available:
+            yield choice
+
+
 def reading_offset(row, c, rt):
     """Return the exact kana span start. In 経緯 (けいい), 緯 is the second い."""
     spans = row["furigana"]
@@ -126,19 +139,19 @@ def reading_offset(row, c, rt):
     return None
 
 
-def select_example(result, c, item, *, kun):
+def select_example(result, c, item, *, kun, compound=False):
     if kun and c in KUN_WORDS and (item["word"], item["reading"]) != KUN_WORDS[c]:
         return
     prior = result.get(c)
     if prior is not None:
-        if not kun or item["globalRank"] == prior["globalRank"]:
+        if not (kun or compound) or item["globalRank"] == prior["globalRank"]:
             raise ValueError(f"multiple eligible examples require selection for {c}")
         if prior["globalRank"] < item["globalRank"]:
             return
     result[c] = item
 
 
-def generate(conn, directory, *, kun=False, standalone=False):
+def generate(conn, directory, *, kun=False, standalone=False, compound=False):
     kun = kun or standalone
     joyo_main_table.verify_projection(conn)
     hashes = check_sources(conn, directory)
@@ -147,14 +160,20 @@ def generate(conn, directory, *, kun=False, standalone=False):
         raise ValueError("unexpected donor digest")
     with ZipFile(donor_path) as archive:
         inherited = {c for c, r in learner_explainer.donor_records(archive).items() if r.get("example")}
-    if kun:
-        on_data = (Path(__file__).resolve().parents[1] / "data/learner" / learner_vocabulary.ASSET).read_bytes()
-        inherited.update(learner_vocabulary.selections(conn, on_data))
-    if standalone:
-        kun_data = (Path(__file__).resolve().parents[1] / "data/learner" / learner_vocabulary.KUN_ASSET).read_bytes()
-        inherited.update(learner_vocabulary.selections(conn, kun_data, kun=True))
-    choices = set(kun_candidates(conn, inherited, standalone=standalone) if kun else candidates(conn, inherited))
-    rank_limit = 5000 if kun else RANK_LIMIT
+    base = Path(__file__).resolve().parents[1] / "data/learner"
+    if kun or compound:
+        inherited.update(learner_vocabulary.selections(conn, (base / learner_vocabulary.ASSET).read_bytes()))
+    if standalone or compound:
+        inherited.update(learner_vocabulary.selections(conn, (base / learner_vocabulary.KUN_ASSET).read_bytes(), kun=True))
+    if compound:
+        inherited.update(learner_vocabulary.selections(
+            conn, (base / learner_vocabulary.STANDALONE_ASSET).read_bytes(), standalone=True))
+        choices = set(compound_candidates(conn, inherited))
+    elif kun:
+        choices = set(kun_candidates(conn, inherited, standalone=standalone))
+    else:
+        choices = set(candidates(conn, inherited))
+    rank_limit = 5000 if kun or compound else RANK_LIMIT
     pairs = {(w, k) for _, w, k, _ in choices}
     ranks = defaultdict(list)
     with (directory / INPUTS["compound-jiten-global-ranks"]).open(encoding="utf-8-sig", newline="") as stream:
@@ -162,7 +181,12 @@ def generate(conn, directory, *, kun=False, standalone=False):
             pair = item["Word"], item["Form"]
             if pair in pairs and 0 < int(item["Rank"]) <= rank_limit:
                 ranks[pair].append(int(item["Rank"]))
-    preferred = STANDALONE_SENSES if standalone else KUN_SENSES if kun else {}
+    if compound:
+        preferred = COMPOUND_SENSES
+    elif kun:
+        preferred = STANDALONE_SENSES if standalone else KUN_SENSES
+    else:
+        preferred = {}
     with gzip.open(directory / INPUTS["compound-jmdict-permitted-pairs"]) as xml:
         eligible = current_pairs(xml, pairs, with_locators=True, preferred_senses=preferred)
     rows = defaultdict(list)
@@ -185,7 +209,18 @@ def generate(conn, directory, *, kun=False, standalone=False):
                     entryID=int(entry), sense=sense, globalRank=min(ranks[pair]))
         if kun:
             item["kunReading"] = rt if standalone else rt + "." + word[1:]
-        select_example(result, c, item, kun=kun)
+        if compound:
+            spans = row["furigana"]
+            if len(spans) != 2 or any(not span.get("rt") for span in spans):
+                continue
+            item["compoundReadings"] = [span["rt"] for span in spans]
+        select_example(result, c, item, kun=kun, compound=compound)
+    if compound:
+        for word, kana in preferred:
+            for c in word:
+                selected = result.get(c)
+                if not selected or (selected["word"], selected["reading"]) != (word, kana):
+                    raise ValueError(f"reviewed compound no longer eligible for {c}: {word} ({kana})")
     if kun:
         reviewed = preferred.keys() if standalone else (*preferred, *KUN_WORDS.values())
         for word, kana in reviewed:
@@ -200,11 +235,13 @@ def main():
     parser.add_argument("database", type=Path)
     parser.add_argument("directory", type=Path, help="directory of pinned October lexical archives")
     mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--compound", action="store_true", help="select two-kanji words with both readings attested")
     mode.add_argument("--standalone", action="store_true", help="select single-kanji kun words without okurigana")
     mode.add_argument("--kun", action="store_true", help="select common kun words with written okurigana")
     args = parser.parse_args()
     with closing(sqlite3.connect(args.database.resolve(strict=True).as_uri() + "?mode=ro", uri=True)) as conn:
-        print(json.dumps(generate(conn, args.directory, kun=args.kun, standalone=args.standalone), ensure_ascii=False, indent=2))
+        result = generate(conn, args.directory, kun=args.kun, standalone=args.standalone, compound=args.compound)
+        print(json.dumps(result, ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":

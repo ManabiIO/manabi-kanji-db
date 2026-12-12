@@ -234,9 +234,10 @@ Consumers of earlier snapshots should treat these three fields as optional.
 
 ### Vocabulary on the kanji card
 
-The learner build supplies 886 cards with a vocabulary example. It keeps
-118 original examples and adds 229 on-reading compounds, 387 kun words
-with okurigana and 152 single-kanji words without okurigana.
+The learner build supplies 1,141 cards with a vocabulary example. It keeps
+118 original examples and adds 229 compounds from sound lessons, 387 kun
+words with okurigana, 152 single-kanji words without okurigana and 255
+examples with separate readings for both kanji.
 Reader can prefer an exact spelling and reading among its dictionary results.
 Individual displays depend on the matches available in the installed dictionary.
 
@@ -345,6 +346,31 @@ and reading and looks up its own dictionary results.
 
 ```sh
 python -m scripts.build_card_vocabulary --standalone LEARNER.sqlite ARCHIVE_DIRECTORY | cmp - data/learner/card-vocabulary-standalone.json
+```
+
+#### Two-kanji words with both readings checked
+
+[WaniKani on 者](https://www.wanikani.com/kanji/者) includes 医者（いしゃ）.
+That word lets us show 者 in context. The official table lists 医者 under
+シャ, and the furigana row assigns い to 医 and しゃ to 者. A word can
+also help with two different cards. [Kanshudo on 法](https://www.kanshudo.com/kanji/法)
+lists 方法（ほうほう）. The two ほう readings sound identical. The
+[compound evidence](data/learner/card-vocabulary-compound.json) records
+the first at offset 0 on 方 and the second at offset 2 on 法.
+
+The generator considers cards still empty after the earlier selections
+and leaves sound lessons alone. The official table must list the whole
+word under the target reading. Both kanji need unindented readings
+that also occur exactly in KANJIDIC2. A single furigana row must assign
+those readings to the two kanji in order. This excludes readings shared
+across a whole word and unlisted changes in sound. We require a modern
+JMdict sense and take the highest-ranked eligible pair in the Jiten
+top 5,000. An independent agent checked all 255 placements covering 232
+distinct spelling and reading pairs. Both cards using 旦那 cite sense 2
+of JMdict entry 1418410 for “husband”.
+
+```sh
+python -m scripts.build_card_vocabulary --compound LEARNER.sqlite ARCHIVE_DIRECTORY | cmp - data/learner/card-vocabulary-compound.json
 ```
 
 ### Historical print references
