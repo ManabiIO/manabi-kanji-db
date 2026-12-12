@@ -23,6 +23,14 @@ def describe_card(record, bindings, labels):
         covered.update(group["strokes"])
         cues.append({"group": group_id, "form": form, "position": group["attributes"].get("position"),
                      "labelClaim": label_id, "label": text})
+    # Compare the teaching label to the exact same group's meaning in both versions.
+    for cue in cues:
+        for part in record.get("components", ()):
+            if cue["group"] not in part.get("groups", ()) or "Meaning" not in part.get("roles", ()):
+                continue
+            meaning = learner_explainer.family_preview_clue(record["character"], part, "Meaning")
+            if meaning:
+                cue["meaningLabel"] = meaning
     return {"character": record["character"], "story": record["memoryAid"], "cues": cues,
             "boundStrokes": len(covered), "totalStrokes": len(record["strokes"]),
             "unboundStrokeIDs": [stroke["id"] for i, stroke in enumerate(record["strokes"]) if i not in covered]}
@@ -66,14 +74,6 @@ def proposed_card(record, claim, labels):
     card = describe_card(record, bindings, names)
     card["story"] = claim["claimText"]
     card["example"] = record.get("example")
-    # Keep the same group's meaning visible beside the fictional cue.
-    for cue in card["cues"]:
-        for part in record["components"]:
-            if cue["group"] not in part["groups"] or "Meaning" not in part["roles"]:
-                continue
-            meaning = learner_explainer.family_preview_clue(literal, part, "Meaning")
-            if meaning:
-                cue["meaningLabel"] = meaning
     return card
 
 
