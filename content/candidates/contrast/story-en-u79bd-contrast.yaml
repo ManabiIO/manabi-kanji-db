@@ -1,0 +1,66 @@
+---
+id: story-en-u79bd-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 禽
+  codepoint: U+79BD
+revision: 7e32e83a6dac779adf8ec56f2d36380a38dea422b001224d675f2c60fe6541dd
+localizedRevision: d2a90ffcfa45fb4ae853dbe4eab90aea304732cbe1f86ba2fe44fcd65b416e1c
+status: candidate
+claimText: A person lifts two crossed sticks off the open box. A bird shoots out through the gap, leaving a single
+  feather behind.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='禽']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-79bd
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:079bd-g1; strokes=kvg:079bd-s1,kvg:079bd-s2
+- reference: kanjivg-79bd
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:079bd-g5; strokes=kvg:079bd-s5,kvg:079bd-s6
+- reference: kanjivg-79bd
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:079bd-g7; strokes=kvg:079bd-s7,kvg:079bd-s8
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='禽']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-79bd
+    occurrence: kvg:079bd-g1
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  - structure: kv-79bd
+    occurrence: kvg:079bd-g5
+    labelClaim: visual-u4e42-stroke-cue
+    authoredForm: 乂
+    crosswalk: null
+  - structure: kv-79bd
+    occurrence: kvg:079bd-g7
+    labelClaim: visual-u51f5-stroke-cue
+    authoredForm: 凵
+    crosswalk: null
+  fiction: true
+  textRevision: d2a90ffcfa45fb4ae853dbe4eab90aea304732cbe1f86ba2fe44fcd65b416e1c

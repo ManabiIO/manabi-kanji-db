@@ -1,0 +1,66 @@
+---
+id: story-en-u5e7d-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 幽
+  codepoint: U+5E7D
+revision: 72a264a3f7c5426319d924a9a3a800e88dbae0a6c16d55289f538bae742093ab
+localizedRevision: e22ac9fbf34e41904a067230fc118afef29acb006082f0476028ee2224e66a5c
+status: candidate
+claimText: Beside a lonely post, two paths each bend twice and end in a little side trail. A ghost drifts across
+  them, so faint I can see both paths through it.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='幽']/reading_meaning/rmgroup[1]/meaning[6]
+- reference: kanjivg-5e7d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05e7d-g2; strokes=kvg:05e7d-s1
+- reference: kanjivg-5e7d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05e7d-g3; strokes=kvg:05e7d-s2,kvg:05e7d-s3,kvg:05e7d-s4
+- reference: kanjivg-5e7d
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05e7d-g4; strokes=kvg:05e7d-s5,kvg:05e7d-s6,kvg:05e7d-s7
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='幽']/reading_meaning/rmgroup[1]/meaning[6]
+  occurrences:
+  - structure: kv-5e7d
+    occurrence: kvg:05e7d-g2
+    labelClaim: visual-u4e28-stroke-cue
+    authoredForm: 丨
+    crosswalk: null
+  - structure: kv-5e7d
+    occurrence: kvg:05e7d-g3
+    labelClaim: visual-u5e7a-priority-drawing
+    authoredForm: 幺
+    crosswalk: null
+  - structure: kv-5e7d
+    occurrence: kvg:05e7d-g4
+    labelClaim: visual-u5e7a-priority-drawing
+    authoredForm: 幺
+    crosswalk: null
+  fiction: true
+  textRevision: e22ac9fbf34e41904a067230fc118afef29acb006082f0476028ee2224e66a5c

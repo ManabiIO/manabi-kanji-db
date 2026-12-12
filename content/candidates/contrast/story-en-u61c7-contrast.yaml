@@ -1,0 +1,66 @@
+---
+id: story-en-u61c7-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 懇
+  codepoint: U+61C7
+revision: 6f9354cd17cd3114c9c5a53c777ea1305b439d630392c98a37db0c56ff66ed7f
+localizedRevision: 2aa90ccd23ff559f384a12f977f9728847c2b3904d6f90b3e0224505c50dcf07
+status: candidate
+claimText: A badger peeks over our garden boundary. My neighbor leaves it a heart-shaped biscuit. She saves one
+  for me, too. What a cordial welcome!
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='懇']/reading_meaning/rmgroup[1]/meaning[5]
+- reference: kanjivg-61c7
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:061c7-g2; strokes=kvg:061c7-s1,kvg:061c7-s2,kvg:061c7-s3,kvg:061c7-s4,kvg:061c7-s5,kvg:061c7-s6,kvg:061c7-s7
+- reference: kanjivg-61c7
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:061c7-g3; strokes=kvg:061c7-s10,kvg:061c7-s11,kvg:061c7-s12,kvg:061c7-s13,kvg:061c7-s8,kvg:061c7-s9
+- reference: kanjivg-61c7
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:061c7-g4; strokes=kvg:061c7-s14,kvg:061c7-s15,kvg:061c7-s16,kvg:061c7-s17
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='懇']/reading_meaning/rmgroup[1]/meaning[5]
+  occurrences:
+  - structure: kv-61c7
+    occurrence: kvg:061c7-g2
+    labelClaim: visual-u8c78-badger
+    authoredForm: 豸
+    crosswalk: null
+  - structure: kv-61c7
+    occurrence: kvg:061c7-g3
+    labelClaim: visual-u826e-boundary
+    authoredForm: 艮
+    crosswalk: null
+  - structure: kv-61c7
+    occurrence: kvg:061c7-g4
+    labelClaim: visual-u5fc3-heart
+    authoredForm: 心
+    crosswalk: null
+  fiction: true
+  textRevision: 2aa90ccd23ff559f384a12f977f9728847c2b3904d6f90b3e0224505c50dcf07

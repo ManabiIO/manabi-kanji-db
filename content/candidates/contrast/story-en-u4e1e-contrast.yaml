@@ -1,0 +1,57 @@
+---
+id: story-en-u4e1e-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 丞
+  codepoint: U+4E1E
+revision: 84e0674adc6acd728dee183448c7dd15dfac0810711f6f67588371d41587f640
+localizedRevision: 623036811c6b5757c86b105a59effad2c553980b07c0df8986758f9c93d58dde
+status: candidate
+claimText: I’m waist deep in water when I hear my friend shout, “Need help?” She slides a plank straight across
+  the stream. I grab it with both hands.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='丞']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-4e1e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:04e1e-g4; strokes=kvg:04e1e-s3,kvg:04e1e-s4,kvg:04e1e-s5
+- reference: kanjivg-4e1e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04e1e-g5; strokes=kvg:04e1e-s6
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='丞']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-4e1e
+    occurrence: kvg:04e1e-g4
+    labelClaim: visual-u6c34-water
+    authoredForm: 水
+    crosswalk: null
+  - structure: kv-4e1e
+    occurrence: kvg:04e1e-g5
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  fiction: true
+  textRevision: 623036811c6b5757c86b105a59effad2c553980b07c0df8986758f9c93d58dde

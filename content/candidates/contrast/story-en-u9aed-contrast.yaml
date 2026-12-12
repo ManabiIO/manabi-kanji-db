@@ -1,0 +1,65 @@
+---
+id: story-en-u9aed-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 髭
+  codepoint: U+9AED
+revision: 49b4647ed3b11ac598f9bdb4521db7e50ee408459a47c951c096fa47e39c942a
+localizedRevision: 7fffbc3aa761f30219dfe34fb9e79cc83d4024f99588b7674be343d31fc4fdef
+status: candidate
+claimText: Long hair dips into the soup. I stop with the spoon halfway to my mouth. Time to trim my mustache.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='髭']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-9aed
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09aed-g1; strokes=kvg:09aed-s1,kvg:09aed-s10,kvg:09aed-s2,kvg:09aed-s3,kvg:09aed-s4,kvg:09aed-s5,kvg:09aed-s6,kvg:09aed-s7,kvg:09aed-s8,kvg:09aed-s9
+- reference: kanjivg-9aed
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09aed-g6; strokes=kvg:09aed-s11,kvg:09aed-s12,kvg:09aed-s13,kvg:09aed-s14
+- reference: kanjivg-9aed
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09aed-g8; strokes=kvg:09aed-s15,kvg:09aed-s16
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='髭']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-9aed
+    occurrence: kvg:09aed-g1
+    labelClaim: visual-u9adf-hair-hanging-long
+    authoredForm: 髟
+    crosswalk: null
+  - structure: kv-9aed
+    occurrence: kvg:09aed-g6
+    labelClaim: visual-u6b62-radical-cue
+    authoredForm: 止
+    crosswalk: null
+  - structure: kv-9aed
+    occurrence: kvg:09aed-g8
+    labelClaim: visual-u5315-spoon
+    authoredForm: 匕
+    crosswalk: null
+  fiction: true
+  textRevision: 7fffbc3aa761f30219dfe34fb9e79cc83d4024f99588b7674be343d31fc4fdef

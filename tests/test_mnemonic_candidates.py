@@ -40,6 +40,10 @@ class ContrastCandidateTests(unittest.TestCase):
             "visual-u9801-head": (181, 279, "頁", "head"),
             "visual-u9149-sake-jar": (164, 251, "酉", "sake jar"),
             "visual-u9b3c-demon": (194, 294, "鬼", "demon"),
+            "visual-u826e-boundary": (138, 213, "艮", "boundary"),
+            "visual-u897e-cover": (146, 222, "襾", "cover"),
+            "visual-u8c78-badger": (153, 235, "豸", "badger"),
+            "visual-u9b25-fighting": (191, 291, "鬥", "fighting"),
         }[label["id"]]
         row, = (r for r in load(ROOT / "data/radicals.yaml")["items"] if r["id"] == f"ka-radical-{index}")
         symbol, code, source_row = row["literal"], row["codepoint"], row["sourceRow"]
@@ -62,7 +66,8 @@ class ContrastCandidateTests(unittest.TestCase):
         senses = kanjidic_senses(ROOT / "sources/kanjidic2-2026-332.xml.gz")
         targets = {"酬": "reward", "酸": "sour", "配": "distribute", "酌": "serving sake",
                    "酔": "drunk", "魔": "demon", "魅": "fascination", "孝": "child's respect",
-                   "鬼": "devil", "頃": "time", "璃": "lapis lazuli", "箋": "paper", "面": "mask"}
+                   "鬼": "devil", "頃": "time", "璃": "lapis lazuli", "箋": "paper", "面": "mask",
+                   "幽": "faint", "餓": "starve", "飢": "hungry", "率": "ratio"}
         for claim in self.claims:
             if claim["kind"] != "mnemonic" or claim["subject"]["literal"] not in targets:
                 continue
@@ -73,6 +78,19 @@ class ContrastCandidateTests(unittest.TestCase):
                 selected = [text for group in senses[c] for g, m, text in group
                             if source_selector(c, g, m) == story["targetSelector"]]
                 self.assertEqual(selected, [targets[c]])
+
+    def test_keep_scoped_japanese_targets_without_guessing_dictionary_equivalents(self):
+        for claim in self.claims:
+            if claim["kind"] != "mnemonic":
+                continue
+            c = claim["subject"]["literal"]
+            if c not in "巷恍摑瑞褄邁":
+                continue
+            with self.subTest(character=c):
+                original = load(ROOT / f"content/stories/en/story-en-u{ord(c):x}.yaml")["story"]
+                self.assertTrue(original["targetReference"].startswith("kanjipedia-"))
+                for field in ("targetReference", "targetSelector"):
+                    self.assertEqual(claim["story"][field], original[field])
 
     def test_full_jar_and_ghost_groups_and_repeated_dots(self):
         for claim in self.claims:
@@ -86,7 +104,10 @@ class ContrastCandidateTests(unittest.TestCase):
                     expected = {"visual-u9149-sake-jar": ("酉", 7), "visual-u9b3c-ghost": ("鬼", 10),
                                 "visual-u9b3c-demon": ("鬼", 10), "visual-u8001-old-man": ("耂", 4),
                                 "visual-u8012-plough": ("耒", 6), "visual-u808b-rib": ("肋", 6),
-                                "visual-u5b98-bureaucrat": ("官", 8), "visual-u53f8-director": ("司", 5)}.get(cue["labelClaim"])
+                                "visual-u5b98-bureaucrat": ("官", 8), "visual-u53f8-director": ("司", 5),
+                                "visual-u70cf-crow": ("烏", 10), "visual-u9f52-tooth": ("齒", 15),
+                                "visual-u897e-cover": ("覀", 6), "visual-u8c78-badger": ("豸", 7),
+                                "visual-u9b25-fighting": ("鬥", 10)}.get(cue["labelClaim"])
                     if expected:
                         selector = evidence[f"story.occurrences[{i}]"]
                         self.assertEqual((cue["authoredForm"], len(set(selector.split("; strokes=")[1].split(",")))),
@@ -98,7 +119,10 @@ class ContrastCandidateTests(unittest.TestCase):
 
     def test_variant_shapes_and_context_specific_labels(self):
         forms = {"嫌": "女丨丨", "飼": "飠司", "筋": "竹肋", "籍": "竹耒昔", "管": "竹官",
-                 "鬼": "丿田儿厶", "箸": "竹耂日", "第": "竹弓丨丿"}
+                 "鬼": "丿田儿厶", "箸": "竹耂日", "第": "竹弓丨丿",
+                 "嗚": "口烏", "嚙": "口齒", "齬": "齒吾", "飢": "飠几", "餓": "飠我",
+                 "飯": "飠反", "墾": "豸艮土", "懇": "豸艮心", "覆": "覀復",
+                 "幽": "丨幺幺", "幾": "幺幺人", "兼": "⺕丨丨", "笹": "竹十"}
         for claim in self.claims:
             if claim["kind"] != "mnemonic":
                 continue
@@ -143,7 +167,7 @@ class ContrastCandidateTests(unittest.TestCase):
             if label["kind"] != "visual-name":
                 continue
             with self.subTest(label=label["id"]):
-                if label["id"] in {"visual-u9801-head", "visual-u9149-sake-jar", "visual-u9b3c-demon"}:
+                if any(e["supportType"] == "radical-number-evidence" for e in label["evidence"]):
                     self.check_radical_label(label)
                 else:
                     literal = chr(int(label["subject"]["id"].removeprefix("cmp-u"), 16))

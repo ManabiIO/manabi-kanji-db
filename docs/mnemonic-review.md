@@ -137,7 +137,7 @@ python -m scripts.build_mnemonic_examples LEARNER.sqlite ARCHIVE_DIRECTORY | cmp
 ### Reviewing the proposed replacement stories
 
 The [contrast candidates](../content/candidates/contrast) remain outside
-the learner export. Check the 20 visual labels before approving stories
+the learner export. Check the 45 visual labels before approving stories
 that use them. Each label cites its dictionary or radical source and the Japanese
 stroke groups where it appears. A visual cue alone makes no historical
 claim. When accepting a replacement, retire the previous approval for that
@@ -274,6 +274,97 @@ field sprouts human legs. A horn sweeps to the left through its hat.
 All ten strokes have a cue. Keep “ghost” as a fictional visual label in
 the soul stories, where it helps distinguish a visit from the dead.
 
+### Screening every English story
+
+After validating the repository and qualifying the learner database, run
+the [corpus check](../scripts/audit_mnemonic_corpus.py) with the same
+[lexical archives](../README.md#vocabulary-on-the-kanji-card) used by the build.
+
+```sh
+python -m scripts.audit_mnemonic_corpus LEARNER.sqlite ARCHIVE_DIRECTORY --summary-only
+```
+
+Omit `--summary-only` to inspect any character. Each record includes the
+approved text, target citation, drawing groups, labels, uncovered strokes
+and example if present. A replacement appears alongside the approved
+scene. For both versions, compare the fictional label with the same
+group’s meaning when Reader supplies one.
+
+The screen checks for empty or duplicate scenes, the answer character
+in the story, missing or split groups, strokes bound twice, mismatched
+forms and incorrect reading spans. It treats repeated shapes such as
+the two 幺 in 幾 as separate occurrences. A small number of bound strokes
+is a reason to read a scene, not grounds to reject it.
+
+| Full English corpus | Approved | With all proposals |
+| --- | ---: | ---: |
+| Stories | 3,136 | 3,136 |
+| Cited component occurrences | 5,855 | 6,045 |
+| Distinct visual labels | 285 | 330 |
+| Cues with a meaning on the same group in Reader | 1,035 | 1,082 |
+| Strokes covered out of 35,140 | 23,514 | 24,753 |
+| Stories with less than a quarter of the drawing bound | 78 | 4 |
+
+The current approved corpus has 2,928 targets in the pinned KANJIDIC2
+2026-332 XML. For these the report resolves the exact English gloss.
+It preserves the citations for 138 earlier KANJIDIC2 targets, two Kanji
+Alive targets, 67 Kanjipedia targets and one Nipponica target. These
+208 require checking against their own editions. A gloss at the same
+position in a different edition cannot verify the original wording.
+
+The 1,748 examples use 1,681 distinct spelling and reading pairs. Each
+pair has an eligible JMdict entry and one matching JmdictFurigana row.
+For 1,630 cards we also verified the exact selected entry and sense,
+furigana row number, kana and offset. The 118 inherited examples have
+whole-word checks only. A valid pair can still illustrate the wrong sense.
+The counts above describe an automated screen, not editorial approval.
+
+### Reading the scenes flagged by the drawing check
+
+The first 147 proposals addressed 17 of the 78 stories with few bound
+strokes. We read the remaining 61 with their drawings. A second check
+also caught 齬 because its “I” and “person” labels competed with 俄.
+A tooth out of line in the apple bite now uses the entire 齒 in 齬.
+The startled person facing a mirror in 俄 has 亻 and 我.
+
+* **A single missing line.** In [鳴](https://www.wanikani.com/kanji/鳴)
+  the bird calls. Compare the upper body of 鳥 with 烏 in
+  [嗚](https://www.kanshudo.com/kanji/嗚), where the crow returns to
+  an empty chair. The mourner tries to speak and weeps. The public
+  examples 鳴く and 嗚咽 help distinguish the sounds.
+* **Hunger and food.** [WaniKani on 飢](https://www.wanikani.com/kanji/飢)
+  includes 飢える and 飢餓. [Kanshudo on 餓](https://www.kanshudo.com/kanji/餓)
+  also includes 飢餓. For 飢 the table has less food each night. For 餓
+  the narrator tries to call out “I do!” but is too weak. In 飯 the
+  cook reverses the bowl to leave a dome of cooked rice. The same
+  eight strokes of 飠 anchor all three. The labels use 食, the original
+  form recorded on each of those exact groups.
+* **Two endings.** A badger appears at a boundary in both 墾 and 懇.
+  Soil below leads to clearing farmland in 墾. A heart-shaped biscuit
+  below leads to a cordial welcome in 懇. The cover in 覆 protects a
+  piano each time rain interrupts practice. Lifting it lets the pianist
+  resume, 復. The drawing records 襾 as the original form of 覀 here.
+* **Usage.** [WaniKani](https://www.wanikani.com/kanji/幽) and
+  [Kanshudo](https://www.kanshudo.com/kanji/幽) include 幽霊. The draft
+  selects “faint” for 幽 and shows the path through the ghost. In 表
+  the letters on the clothing chart represent sizes, connecting the
+  chart to 表す. In 前 the place card with a name sits in front of the
+  knife. 名前 supplies a reading, while the position comes from the scene.
+
+The boundary, cover, badger and fighting labels use rows 214, 223, 236
+and 292 of [Kanji Alive’s Japanese Radicals](https://kanjialive.com/credits/)
+([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+The tests check their symbol identities and Unicode radical numbers
+138, 146, 153 and 191. These are visual cues for fiction.
+
+Four proposals still fall below a quarter. In 氷 the dot sits at the
+upper left of the splash. KanjiVG splits 水 across two groups. In 年
+the leftward sweep clears snow from three horizontal year marks. In
+衰 the peg above a rail and the rip across the coat distinguish the
+shape. In 飛 the tail sweeps left and two wings with paired feathers
+sit on the right. The extra details belong to the scenes. The highlights
+stay on the groups the drawing can support.
+
 ### Reproducing the comparison
 
 Run the project validator first, then compare the local drafts with a
@@ -291,10 +382,10 @@ that group cannot supply this field. Compare the images even if two
 labels differ only slightly. A tree in 格 can be a useful visual cue
 alongside a wood label.
 
-We checked the 147 proposed replacements against all 3,136 English stories.
-In the approved set, 77 of those 147 had the same ordered sequence of visible
+We checked the 209 proposed replacements against all 3,136 English stories.
+In the approved set, 134 of those 209 had the same ordered sequence of visible
 forms and label IDs as at least one other character. Substituting all the
-drafts in memory leaves four such cases. Repeated occurrences count
+drafts in memory leaves eight such cases. Repeated occurrences count
 separately. This check ignores unbound strokes, so the next step is to
 compare the scenes.
 
@@ -312,9 +403,9 @@ review set.
 
 | Same cues as another story | Approved | With drafts |
 | --- | ---: | ---: |
-| Forms and label IDs in order | 77 | 4 |
-| English labels in any order | 87 | 4 |
-| Visible forms in any order | 83 | 7 |
+| Forms and label IDs in order | 134 | 8 |
+| English labels in any order | 146 | 8 |
+| Visible forms in any order | 140 | 11 |
 
 Read `sameFormsAnyOrder` and `sameLabelsAnyOrder` to see the other
 characters too. A full group can resolve a misleading similarity. With
@@ -323,10 +414,10 @@ in 飼 now uses the whole 司. By contrast, 月 and 艹 still occur in
 both 朦 and 臓. The moon in the first scene and flesh in the second
 give learners different ways to recall the same visible shape.
 
-Together the proposed groups cover 1,668 of 1,841 strokes, compared with 941
+Together the proposed groups cover 2,333 of 2,641 strokes, compared with 1,094
 in the corresponding approved stories. All 24 jōyō characters with a
 non-root 竹 group in this drawing set would gain a bamboo cue. The
-[candidate tests](../tests/test_mnemonic_candidates.py) check the 20
+[candidate tests](../tests/test_mnemonic_candidates.py) check the 45
 new labels against their sources and drawings and catch overlap.
 These comparisons measure the coverage of the drawings. They cannot
 establish a learning advantage.
@@ -610,7 +701,7 @@ same character and unchanged target if that exact XML position still exists.
 It stops on an unsupported or ambiguous new choice. An English paraphrase
 such as “road” for “road-way” needs an explicit editorial selection.
 
-On this revision, validation resolves 2,926 targets against the pinned
+In the December 11 review, validation resolved 2,926 targets against the pinned
 2026-332 KANJIDIC2 XML. Positions count all languages in source order. The
 140 earlier KANJIDIC2 citations keep their original 2026-331 references.
 Only the literal and selector format are checked for that earlier edition.

@@ -1,0 +1,66 @@
+---
+id: story-en-u517c-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 兼
+  codepoint: U+517C
+revision: 75873540d9d8c1c63c513b99c2b900d90538808d6e8abf218838b344f50d8b06
+localizedRevision: 958a2612c072cc4f139483dbc33a878748731487fb8daa1ddd89f953626b9a18
+status: candidate
+claimText: A wooden pig’s head has two upright handles. I squeeze them together. The snout stamps a ticket and
+  rings a bell at the same time.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='兼']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-517c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0517c-g5; strokes=kvg:0517c-s4,kvg:0517c-s5,kvg:0517c-s6
+- reference: kanjivg-517c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0517c-g6; strokes=kvg:0517c-s7
+- reference: kanjivg-517c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0517c-g7; strokes=kvg:0517c-s8
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='兼']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-517c
+    occurrence: kvg:0517c-g5
+    labelClaim: visual-u2e95-ka-radical
+    authoredForm: ⺕
+    crosswalk: null
+  - structure: kv-517c
+    occurrence: kvg:0517c-g6
+    labelClaim: visual-u4e28-stroke-cue
+    authoredForm: 丨
+    crosswalk: null
+  - structure: kv-517c
+    occurrence: kvg:0517c-g7
+    labelClaim: visual-u4e28-stroke-cue
+    authoredForm: 丨
+    crosswalk: null
+  fiction: true
+  textRevision: 958a2612c072cc4f139483dbc33a878748731487fb8daa1ddd89f953626b9a18

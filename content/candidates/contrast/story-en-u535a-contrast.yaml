@@ -1,0 +1,66 @@
+---
+id: story-en-u535a-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 博
+  codepoint: U+535A
+revision: 0279aa9aa97d5e4339c80ae52d23c15be3571da2383daa8cf45d02b22dc6d8ad
+localizedRevision: 37cb7300c672f3f2fc93428d7b7eb34bde39a56a25abbcd624f383a27b9fded3
+status: candidate
+claimText: At the railway exposition I see a working steam engine for the first time. It’s only ten inches long,
+  but it pulls a full cup of tea.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='博']/reading_meaning/rmgroup[1]/meaning[6]
+- reference: kanjivg-535a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0535a-g1; strokes=kvg:0535a-s1,kvg:0535a-s2
+- reference: kanjivg-535a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0535a-g3; strokes=kvg:0535a-s3,kvg:0535a-s4,kvg:0535a-s5,kvg:0535a-s6,kvg:0535a-s7,kvg:0535a-s8,kvg:0535a-s9
+- reference: kanjivg-535a
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0535a-g8; strokes=kvg:0535a-s10,kvg:0535a-s11,kvg:0535a-s12
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='博']/reading_meaning/rmgroup[1]/meaning[6]
+  occurrences:
+  - structure: kv-535a
+    occurrence: kvg:0535a-g1
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  - structure: kv-535a
+    occurrence: kvg:0535a-g3
+    labelClaim: visual-u752b-for-the-first-time
+    authoredForm: 甫
+    crosswalk: null
+  - structure: kv-535a
+    occurrence: kvg:0535a-g8
+    labelClaim: visual-u5bf8-inch
+    authoredForm: 寸
+    crosswalk: null
+  fiction: true
+  textRevision: 37cb7300c672f3f2fc93428d7b7eb34bde39a56a25abbcd624f383a27b9fded3

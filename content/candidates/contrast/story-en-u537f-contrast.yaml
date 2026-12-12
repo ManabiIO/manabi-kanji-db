@@ -1,0 +1,57 @@
+---
+id: story-en-u537f-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 卿
+  codepoint: U+537F
+revision: d94c205822ea1d14990b0704b084c8c4661b0681e8e628e52e44b73b5945014c
+localizedRevision: ac66666a1d6009c68599c3689fe5e34ab0ddbf0d2afce3ba7e4bd102a52057b7
+status: candidate
+claimText: At the boundary of the estate, a rider hands me a letter. I know which lord owns the land by the lion
+  pressed into the wax seal.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='卿']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-537f
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0537f-g4; strokes=kvg:0537f-s10,kvg:0537f-s4,kvg:0537f-s5,kvg:0537f-s6,kvg:0537f-s7,kvg:0537f-s8,kvg:0537f-s9
+- reference: kanjivg-537f
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0537f-g5; strokes=kvg:0537f-s11,kvg:0537f-s12
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='卿']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-537f
+    occurrence: kvg:0537f-g4
+    labelClaim: visual-u826e-boundary
+    authoredForm: 艮
+    crosswalk: null
+  - structure: kv-537f
+    occurrence: kvg:0537f-g5
+    labelClaim: visual-u5369-ka-radical
+    authoredForm: 卩
+    crosswalk: null
+  fiction: true
+  textRevision: ac66666a1d6009c68599c3689fe5e34ab0ddbf0d2afce3ba7e4bd102a52057b7

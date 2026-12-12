@@ -1,0 +1,57 @@
+---
+id: story-en-u8868-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 表
+  codepoint: U+8868
+revision: d47e041aeb1c50b53b70d04f58781048756600ff9fbe996dc973257f17011341
+localizedRevision: 3893a37945d533788f5b0bbfb5f8438f7233d8d551e028418f9dda4ee7f3c892
+status: candidate
+claimText: On the clothing chart, a vertical line separates two columns of letters. One represents the shirt size.
+  The other stands for the sleeve length.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='表']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-8868
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08868-g3; strokes=kvg:08868-s2
+- reference: kanjivg-8868
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08868-g5; strokes=kvg:08868-s4,kvg:08868-s5,kvg:08868-s6,kvg:08868-s7,kvg:08868-s8
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='表']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-8868
+    occurrence: kvg:08868-g3
+    labelClaim: visual-u4e28-stroke-cue
+    authoredForm: 丨
+    crosswalk: null
+  - structure: kv-8868
+    occurrence: kvg:08868-g5
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衣
+    crosswalk: null
+  fiction: true
+  textRevision: 3893a37945d533788f5b0bbfb5f8438f7233d8d551e028418f9dda4ee7f3c892
