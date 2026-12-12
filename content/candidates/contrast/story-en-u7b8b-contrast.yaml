@@ -1,0 +1,66 @@
+---
+id: story-en-u7b8b-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 箋
+  codepoint: U+7B8B
+revision: af2441b8dad8187ce66a3a9da611230f50b1b4033f7baa8877813fbb01113dda
+localizedRevision: 231915ae0883ba024d52065f4f1d20a5539fd17285a142e046649bd080f00885
+status: candidate
+claimText: A letter arrives rolled around a bamboo stick. Two tiny spears pin it shut. I pull out the top spear,
+  then the bottom one, to read the news.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='箋']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-7b8b
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07b8b-g1; strokes=kvg:07b8b-s1,kvg:07b8b-s2,kvg:07b8b-s3,kvg:07b8b-s4,kvg:07b8b-s5,kvg:07b8b-s6
+- reference: kanjivg-7b8b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07b8b-g5; strokes=kvg:07b8b-s10,kvg:07b8b-s7,kvg:07b8b-s8,kvg:07b8b-s9
+- reference: kanjivg-7b8b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07b8b-g10; strokes=kvg:07b8b-s11,kvg:07b8b-s12,kvg:07b8b-s13,kvg:07b8b-s14
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='箋']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-7b8b
+    occurrence: kvg:07b8b-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
+  - structure: kv-7b8b
+    occurrence: kvg:07b8b-g5
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
+  - structure: kv-7b8b
+    occurrence: kvg:07b8b-g10
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
+  fiction: true
+  textRevision: 231915ae0883ba024d52065f4f1d20a5539fd17285a142e046649bd080f00885

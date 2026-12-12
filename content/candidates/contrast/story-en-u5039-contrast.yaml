@@ -1,0 +1,75 @@
+---
+id: story-en-u5039-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 倹
+  codepoint: U+5039
+revision: cf6bc4a7d34dc6de7f3a4fad2758dc1c7f3605c620809b6e284cf42e83d21abd
+localizedRevision: 73ff76ffbc6b0a0d9c7abca8a79995d6e6c95608a655a0262da7df0636e30c03
+status: candidate
+claimText: Three frugal friends share one tea bag. The first person makes a cup, the second brews it again, and
+  the third squeezes the last drops into his mouth.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='倹']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5039
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05039-g1; strokes=kvg:05039-s1,kvg:05039-s2
+- reference: kanjivg-5039
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05039-g3; strokes=kvg:05039-s3,kvg:05039-s4
+- reference: kanjivg-5039
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05039-g7; strokes=kvg:05039-s10,kvg:05039-s9
+- reference: kanjivg-5039
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:05039-g6; strokes=kvg:05039-s6,kvg:05039-s7,kvg:05039-s8
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='倹']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5039
+    occurrence: kvg:05039-g1
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
+  - structure: kv-5039
+    occurrence: kvg:05039-g3
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  - structure: kv-5039
+    occurrence: kvg:05039-g7
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  - structure: kv-5039
+    occurrence: kvg:05039-g6
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 73ff76ffbc6b0a0d9c7abca8a79995d6e6c95608a655a0262da7df0636e30c03

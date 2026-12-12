@@ -1,0 +1,57 @@
+---
+id: story-en-u672d-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 札
+  codepoint: U+672D
+revision: 9129e03e4def68c642a6d55c43bb44da82ee2d4995f75ab9ffc4e7687cd80423
+localizedRevision: edbe87b3bd50bca25b51d3fede3d6dcce826420bf65b1d960d95052dd9238ad1
+status: candidate
+claimText: I bend a wire up at the tip to make a hook. The price tag hangs from it until someone buys the little
+  tree.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='札']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-672d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0672d-g1; strokes=kvg:0672d-s1,kvg:0672d-s2,kvg:0672d-s3,kvg:0672d-s4
+- reference: kanjivg-672d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0672d-g2; strokes=kvg:0672d-s5
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='札']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-672d
+    occurrence: kvg:0672d-g1
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  - structure: kv-672d
+    occurrence: kvg:0672d-g2
+    labelClaim: visual-u4e59-priority-drawing
+    authoredForm: 乙
+    crosswalk: null
+  fiction: true
+  textRevision: edbe87b3bd50bca25b51d3fede3d6dcce826420bf65b1d960d95052dd9238ad1

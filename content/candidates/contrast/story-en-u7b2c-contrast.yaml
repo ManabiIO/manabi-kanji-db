@@ -1,0 +1,66 @@
+---
+id: story-en-u7b2c-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 第
+  codepoint: U+7B2C
+revision: 3985fd3bcb546fa4351c2b8173cef9874e0af99b2daec71ef2b898ab35c16b46
+localizedRevision: 8de0cba17b5c65a2128b65486330a2d1aae7a23bce4ebe19b9d7ab3579c12733
+status: candidate
+claimText: At the archery contest the judge numbers the bamboo bows. One leftward sweep of her brush marks bow
+  No. 1. Two sweeps mark No. 2.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='第']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-7b2c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07b2c-g1; strokes=kvg:07b2c-s1,kvg:07b2c-s2,kvg:07b2c-s3,kvg:07b2c-s4,kvg:07b2c-s5,kvg:07b2c-s6
+- reference: kanjivg-7b2c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07b2c-g6; strokes=kvg:07b2c-s7,kvg:07b2c-s8,kvg:07b2c-s9
+- reference: kanjivg-7b2c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07b2c-g8; strokes=kvg:07b2c-s11
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='第']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-7b2c
+    occurrence: kvg:07b2c-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
+  - structure: kv-7b2c
+    occurrence: kvg:07b2c-g6
+    labelClaim: visual-u5f13-radical-cue
+    authoredForm: 弓
+    crosswalk: null
+  - structure: kv-7b2c
+    occurrence: kvg:07b2c-g8
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  fiction: true
+  textRevision: 8de0cba17b5c65a2128b65486330a2d1aae7a23bce4ebe19b9d7ab3579c12733

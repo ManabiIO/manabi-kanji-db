@@ -11,7 +11,7 @@ Start with the exact Japanese target and the visible occurrences in the learner�
 ## Checking the word against the scene
 
 The [example matches](../data/learner/mnemonic-examples.json) replace
-14 general vocabulary choices after the ranked selections run. A word
+50 general vocabulary choices after the ranked selections run. A word
 can be common and have the right reading while still cueing an unrelated
 sense. Compare the action in the scene with the word the reader will see.
 
@@ -32,6 +32,31 @@ sense. Compare the action in the scene with the word the reader will see.
 | 親 a father at the gate | 親しい | 親（おや） | The actor is a parent. |
 | 都 village and skyline | 都合 | 都会（とかい） | The scene contrasts the village and the city. |
 
+The table shows the first 14 selections. The next 36 use the same
+evidence checks. These cases explain the decisions a frequency ranking
+alone cannot make.
+
+* **Position or motion.** The post in 上 already sticks up above the water.
+  The cord in 下 hangs below a ceiling. 上（うえ）and 下（した）
+  name those positions. 上がる and 下がる would imply movement.
+* **Whole object or related word.** In 亀 the shell walks away, so the word
+  is 亀（かめ）, a turtle. A crack in the shell could suggest 亀裂. In 的
+  the archer aims at a physical target, 的（まと）. A purpose, 目的, is
+  a different kind of goal.
+* **One example slot.** [WaniKani on 料](https://www.wanikani.com/kanji/料)
+  includes 料理 and 料金. The rice in the ferry scene is payment for the
+  crossing, so the example is 料金（りょうきん）. [Its 干 page](https://www.wanikani.com/kanji/干)
+  includes both 干渉 and 干す. The socks drying on the line call for 干す（ほす）.
+* **A spell or a curse.** [Kanshudo on 呪](https://www.kanshudo.com/kanji/呪)
+  includes 呪文 and 呪う. [WaniKani](https://www.wanikani.com/kanji/呪)
+  also includes 呪う. The words spoken by the stone mouth unlock a gate.
+  Choose 呪文（じゅもん）for this spell. Nobody is being cursed.
+* **Revisit the story.** [Kanshudo on 計](https://www.kanshudo.com/kanji/計)
+  includes 計る and [WaniKani](https://www.wanikani.com/kanji/計) includes
+  計画. For measuring a wrist, 測る is the usual spelling. Keep 計画 and
+  review the proposed ten-word rescue plan below. The same English gloss
+  can hide a spelling distinction in Japanese.
+
 The original evidence stays in the database. The builder checks the earlier
 pair, the approved story’s reference and exact selector, and the replacement
 reading. A changed sense requires a fresh decision. The selections leave
@@ -45,7 +70,7 @@ python -m scripts.build_mnemonic_examples LEARNER.sqlite ARCHIVE_DIRECTORY | cmp
 ### Reviewing the proposed replacement stories
 
 The [contrast candidates](../content/candidates/contrast) remain outside
-the learner export. Check the four visual labels before approving stories
+the learner export. Check the eight visual labels before approving stories
 that use them. Each label cites its own KANJIDIC2 gloss and the Japanese
 stroke groups where it appears. A visual cue alone makes no historical
 claim. When accepting a replacement, retire the previous approval for that
@@ -64,6 +89,28 @@ character and locale so the learner still gets a single story.
   lunar month. Keep flesh for body imagery where it helps, as in 肌.
 * **Lookalikes.** Compare 萌 with 蒔 and 吼 with 哮. Ask a reviewer to
   identify the distinguishing parts from the story before showing the glyph.
+* **Count the cues.** In 計, 言 supplies the words and 十 supplies the
+  limit. Count the ten words in the radio message. Choosing the 口 inside
+  言 would highlight three strokes twice and leave 十 untouched.
+  In 箋, check that the two spears pinning the letter highlight separate 戈 groups.
+* **Meaning in context.** [WaniKani](https://www.wanikani.com/kanji/篤)
+  and [Kanshudo](https://www.kanshudo.com/kanji/篤) both list 危篤. The
+  horse that can barely raise its head cues serious illness more directly
+  than a caretaker taking a job seriously. In 飼, keeping a kitten means
+  taking responsibility for feeding it every day. That gives the decision
+  in 飼う more weight than a single meal would.
+* **Still open.** A model for others to follow in 範 is easier to connect
+  with 模範 than with Reader’s current 範囲. Membership in 籍 is also
+  a poor fit for 書籍. Reconsider those examples with the proposed scenes
+  before approval. The outer frame 囗 in 固 is split across two groups.
+  Only the intact inner 十 and 口 receive labels here.
+
+Across 72 proposed replacements the labeled groups cover 726 distinct
+strokes, compared with 413 in the corresponding approved stories. The
+eight proposed labels cite both the dictionary sense and each drawing.
+The [candidate tests](../tests/test_mnemonic_candidates.py) check those
+citations and catch unintended overlap. These are checks on the drawings.
+They cannot establish a learning advantage.
 
 These checks draw on the teaching approaches described by
 [Kanji Damage](https://www.kanjidamage.com/) for distinguishing similar

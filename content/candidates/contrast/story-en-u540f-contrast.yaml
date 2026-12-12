@@ -1,0 +1,66 @@
+---
+id: story-en-u540f-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 吏
+  codepoint: U+540F
+revision: 59115764d08683f337462c1dde383bfcff8567c28ec13560648db4f495c918c3
+localizedRevision: fba92be9c2b00b01a8ac5ff837d25f164f8e9db6b759ed10701112b49f3d514c
+status: candidate
+claimText: At the border, the official opens his mouth. “Sign on the line.” He marks the spot with two crossed
+  strokes and hands me his pen.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='吏']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-540f
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0540f-g2; strokes=kvg:0540f-s1
+- reference: kanjivg-540f
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0540f-g3; strokes=kvg:0540f-s2,kvg:0540f-s3,kvg:0540f-s4
+- reference: kanjivg-540f
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0540f-g5; strokes=kvg:0540f-s5,kvg:0540f-s6
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='吏']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-540f
+    occurrence: kvg:0540f-g2
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-540f
+    occurrence: kvg:0540f-g3
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-540f
+    occurrence: kvg:0540f-g5
+    labelClaim: visual-u4e42-stroke-cue
+    authoredForm: 乂
+    crosswalk: null
+  fiction: true
+  textRevision: fba92be9c2b00b01a8ac5ff837d25f164f8e9db6b759ed10701112b49f3d514c
