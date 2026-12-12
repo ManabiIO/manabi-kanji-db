@@ -86,8 +86,11 @@ membership index with the actual cards. For each English memory aid the verifier
 checks the approved fictional text, its target citation, and the drawing's
 exact groups, forms and stroke IDs. It reports both displayed and unmapped
 stories. A missing or outdated scene on a matching drawing fails verification.
-Qualify the standalone SQLite without
-adjacent SQLite journal, WAL, or shared-memory files. The current-projection
+For snapshots with `meaningFamilyPreviews` and `soundFamilyPreviews` counts,
+the verifier reconstructs reverse family membership and compares every preview
+with the receiving card, including the dictionary on-reading for sound clues.
+Older snapshots without those counts retain their previous verification scope.
+Qualify the standalone SQLite without adjacent SQLite journal, WAL, or shared-memory files. The current-projection
 flags require these new layers. When qualifying an older snapshot, use the
 checksum from its own release and omit the current-projection flags.
 
@@ -147,8 +150,16 @@ location, available evidence, and missing audit features. Sound-family previews
 also consider priority characters without a newspaper rank when an example
 matches the word, pronunciation, character position and aligned reading and
 has a positive word rank. This brings examples such as 曖昧 and 覚醒 into
-the families for 愛 and 星. Membership marks
-the editorial target. Approval-backed history requires an exact English
+the families for 愛 and 星.
+
+For meaning links, a newspaper-ranked peer keeps precedence. If none qualifies,
+a priority peer can supply the example when the exact Japanese group and all
+its strokes match a single unchanged component with a meaning role. Its label
+must match the plain gloss in the supported, revision-pinned formation evidence
+for that character. For example, 卵 now links to the egg component in 孵.
+The clue describes that component. The whole character means “hatch” or “incubate.”
+
+Membership marks the editorial target. Approval-backed history requires an exact English
 origin claim on the card. Approval-backed mnemonics require displayed text
 that matches an approved fictional story. An IDS structure or historical
 form reference can be available while either kind of text is still missing.

@@ -308,7 +308,6 @@ def main() -> int:
     generated_by_id = {claim["id"]: claim for claim in all_claims}
     structures_by_id = {structure["id"]: structure for structure in structures}
     reviewed_claims = 0
-    invalidated_reviews = 0
     for claim in all_claims:
         old = prior_reviews.get(claim["id"], {})
         review = old.get("review", {})
@@ -316,15 +315,12 @@ def main() -> int:
             continue
         if (old.get("revision") != claim["revision"] or old.get("localizedRevision") != claim["localizedRevision"]
                 or review.get("claimRevision", old.get("revision")) != claim["revision"]):
-            invalidated_reviews += 1
             continue
         expected_source_revision = source_revision(claim["evidence"], refs)
         if review.get("sourceRevision") != expected_source_revision:
-            invalidated_reviews += 1
             continue
         fingerprint = claim_review_fingerprint(claim, generated_by_id, refs, structures_by_id)
         if reviewed_fingerprints.get(claim["id"]) != fingerprint:
-            invalidated_reviews += 1
             continue
         reviewer = review.get("reviewer")
         reviewed_at = review.get("reviewedAt")
@@ -398,8 +394,13 @@ def main() -> int:
         if not path.exists() or path.read_bytes() != content:
             path.write_bytes(content)
     print(f"Generated {len(story_claims)} original stories and {len(claims)} sourced visual labels; {reviewed_claims} exact claim revisions carry their recorded independent review")
+    # Receipt-backed changes may have restored earlier approvals during replay.
+    invalidated_reviews = sum(
+        prior_reviews.get(claim["id"], {}).get("review", {}).get("state") == "approved"
+        and claim["review"]["state"] != "approved" for claim in all_claims
+    )
     if invalidated_reviews:
-        print(f"Review reset to pending for {invalidated_reviews} claims whose content, evidence, or dependencies differ from the frozen review")
+        print(f"Review reset to pending for {invalidated_reviews} previously approved claims")
     print(f"Candidate review projection: data/story-seed-manifest.yaml")
     return 0
 

@@ -56,6 +56,48 @@ class LearnerVerificationTests(unittest.TestCase):
             "dictionaryCharacters": 1, "glyphs": 1, "componentMemberships": 1,
         })
 
+    def test_cross_block_preview_requires_the_exact_peer_role_label_and_counts(self):
+        self.conn.executescript("""
+            CREATE TABLE learner_priority_character(scalar INTEGER PRIMARY KEY);
+            UPDATE asset SET data=json_set(data,'$.glyphs',2,'$.meaningFamilyPreviews',1,'$.soundFamilyPreviews',0);
+        """)
+        self.replace_dictionary_record(ord("林"), {"literal": "林", "misc": {"frequency": 1}})
+        self.record["components"][0]["label"] = "tree"
+        self.replace_explainer_record(self.record)
+        family = {"role": "Meaning", "characters": ["林"], "previewCharacter": "林", "previewClue": "tree"}
+        root = {"character": "木", "components": [], "usedAsComponent": [family]}
+        learner_explainer.write_block(self.conn, 1, [(ord("木"), root)])
+        self.assertEqual(learner.verify_lookup_payloads(self.conn)["meaningFamilyPreviews"], 1)
+        for wrong in ([], [family, family], [family | {"characters": ["林", "林"]}],
+                      [family | {"role": "Sound"}], [family | {"previewCharacter": "森"}],
+                      [family | {"previewClue": "wood"}], [{"role": "Meaning", "characters": ["林"]}]):
+            with self.subTest(wrong=wrong):
+                self.conn.execute("SAVEPOINT mutation")
+                self.conn.execute("DELETE FROM explainer_glyph WHERE block_id=1")
+                self.conn.execute("DELETE FROM explainer_block WHERE id=1")
+                learner_explainer.write_block(self.conn, 1, [(ord("木"), root | {"usedAsComponent": wrong})])
+                with self.assertRaisesRegex(ValueError, "family"):
+                    learner.verify_lookup_payloads(self.conn)
+                self.conn.execute("ROLLBACK TO mutation")
+                self.conn.execute("RELEASE mutation")
+        self.conn.execute("UPDATE asset SET data=json_set(data,'$.meaningFamilyPreviews',0)")
+        with self.assertRaisesRegex(ValueError, "family preview counts"):
+            learner.verify_lookup_payloads(self.conn)
+
+    def test_sound_preview_requires_a_matching_dictionary_on_reading(self):
+        self.conn.execute("UPDATE component_membership SET scalar=?, form='中', canonical='中', role='Sound'",
+                          (ord("忠"),))
+        families = {"中": [{"role": "Sound", "characters": ["忠"], "previewCharacter": "忠",
+                            "previewClue": "チュウ"}]}
+        options = {("中", "Sound", "忠"): [(3470, "チュウ")]}
+        manifest = {"soundFamilyPreviews": 1, "meaningFamilyPreviews": 0}
+        for kind, character in (("ja_kun", "忠"), ("ja_on", "中")):
+            with self.subTest(kind=kind), self.assertRaisesRegex(ValueError, "on-reading"):
+                learner.verify_family_previews(self.conn, manifest, families, options,
+                                               {("チュウ", kind, ord(character))})
+        self.assertEqual(learner.verify_family_previews(self.conn, manifest, families, options,
+                                                        {("チュウ", "ja_on", ord("忠"))}), manifest)
+
     def install_story(self):
         self.conn.executescript("""
             CREATE TABLE approved_claim(id, kind, subject_type, subject_literal, locale, text_revision, text,

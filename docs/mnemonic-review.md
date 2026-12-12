@@ -8,6 +8,48 @@ Start with the exact Japanese target and the visible occurrences in the learner�
 4. For a reading mnemonic, identify the exact reading and verify it against the cited Japanese source. The stories screened in this review all targeted meanings. Historical sound roles and modern Japanese readings have their own evidence.
 5. Draft from the project’s sourced cues. A reviewer can compare another course’s treatment of the same character and give a cue-level brief to a separate author. Use original wording and scenes. Record the target, occurrence IDs, exact text revision, outcome, and reviewer.
 
+## Recall review on December 11
+
+We found 17 English stories that printed the answer character in the scene.
+Most put it in a useful word or a quotation. We moved those written forms into
+the [review record](../data/coverage/mnemonic-recall-review-2026-12-11.json)
+and revised the scenes so they work with the character hidden. The record
+keeps the earlier selectors, the new text hashes and each decision. A separate
+agent checked every final scene against the Japanese drawing and source sense.
+The project test searches approved English character stories for the answer
+even when it occurs inside a longer word.
+
+### Teach the counting word
+
+[WaniKani on 匹](https://www.wanikani.com/kanji/匹) gives a small-animal
+keyword and links to counted examples. [Its lesson on 枚](https://www.wanikani.com/kanji/枚)
+names the flat-object counter. [Kanshudo on 枚](https://www.kanshudo.com/kanji/枚)
+starts with a sheet and gives a broader use for counting flat things.
+[Its entry for 匹](https://www.kanshudo.com/kanji/匹) distinguishes small
+animals from uses such as counting rolls of cloth. We compared the public
+headings and examples. Both revised scenes use original wording.
+
+* **匹** now selects KANJIDIC2 meaning 3, “counter for small animals.”
+  The earlier “head” was ambiguous. Strokes 2 and 3 belong to both the
+  parent 儿 and a nested variant 八. The keeper's legs use the parent
+  group. One click per rabbit works for any number of rabbits.
+* **枚** now selects meaning 2, “counter for flat thin objects or sheets.”
+  The bark sheets become postcards. Using one counting word for both
+  makes the category easier to infer than counting sheets alone.
+
+### Keep the whole word and the character distinct
+
+For 薔 the rose belongs to the word 薔薇. The scene identifies the first
+position without dividing the reading ばら between the characters. For 那
+the instant belongs to 刹那. The shutters close on the short final *na*
+of *setsuna*. The scene for 耶 instead makes the listener hear what a
+sentence-final question particle does in a classical text.
+
+For an editorial check, read the scene first, draw or choose a character,
+then reveal the written form and compare the exact strokes. Record whether
+the learner confused the shape, the word or the character’s function.
+We have checked the content and its projection. Delayed recall remains unmeasured.
+
 ## Contrast review on December 11
 
 We checked the English corpus for scenes that reveal the answer character,
