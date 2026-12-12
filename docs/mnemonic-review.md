@@ -29,6 +29,26 @@ locators. The match can be partial. For 申す, “have the honor to” supplies
 the formal register while the speaker bows and says the introduction.
 The phrase alone would leave the act of speaking unclear.
 
+## Checking a meaning against a compound
+
+Read the [compound](../data/learner/card-vocabulary-compound.json) first.
+What does this character contribute to the word? Then check whether the
+scene brings that meaning to mind. The [December 12 review](../data/coverage/mnemonic-compound-review-2026-12-12.json)
+records the previous selector, the new one and the dictionary sense for
+each example.
+
+**才 and 歳** both had stories about birthdays. [WaniKani on 才](https://www.wanikani.com/kanji/才)
+includes both age and 才能. Reader’s example is 才能（さいのう）, so the
+singer now performs a whole opera from memory. The microphone stand
+still cues the strokes. 歳 keeps the birthday and height marks.
+
+**透 and 排** both had plausible meanings that sent the learner toward
+another word. [WaniKani on 透](https://www.wanikani.com/kanji/透)
+includes 透明, and [its 排 entry](https://www.wanikani.com/kanji/排)
+includes 排除. For 透 the narrator walks into glass so clear that grains
+are visible through it. For 排 one hand holds a gate whose two rows of
+teeth keep beetles out. A straight row of blocks would cue 排列 instead.
+
 ## Comparing stories that use the same cues
 
 Run the audit against a qualified standalone learner database. To compare stories
