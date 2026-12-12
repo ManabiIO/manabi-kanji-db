@@ -5,38 +5,38 @@ subject:
   type: character
   literal: 甘
   codepoint: U+7518
-revision: b4de428616718c82065461a0c08a6efa40942fff02fe0ee232449779d281a740
-localizedRevision: 96c47bdcb7196c725a2452c2024757afe5274660165bd4e5182ee8f1df9b2993
+revision: 59a6fe805c425fc119eef6977bd22648b29e16e9dc52fb013da257236590c49c
+localizedRevision: 54eb855dd117f33d82c3296a3b96e1cce429dab6d49867ddc7ba95a21d89a83a
 status: approved
-claimText: The innkeeper pampers her guest with a sweet bun before she even shows him to his room.
+claimText: A drop of honey hangs from the little bar inside the open jar. One lick tells me just how sweet it is.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='甘']/reading_meaning/rmgroup[1]/meaning[3]
+  selector: character[literal='甘']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-7518
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:07518; strokes=kvg:07518-s1,kvg:07518-s2,kvg:07518-s3,kvg:07518-s4,kvg:07518-s5
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: b4de428616718c82065461a0c08a6efa40942fff02fe0ee232449779d281a740
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: 59a6fe805c425fc119eef6977bd22648b29e16e9dc52fb013da257236590c49c
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a19b0569211232fe12eca7f02ff8e3a3f11f94e58bd699d4b835cda452f1ff7f
-  rationale: The room and sweet bun give the pampering a specific recipient and action.
+  rationale: The interior bar locates the honey. Tasting it makes the sense of 甘い clear.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='甘']/reading_meaning/rmgroup[1]/meaning[3]
+  targetSelector: character[literal='甘']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-7518
     occurrence: kvg:07518
@@ -44,4 +44,4 @@ story:
     authoredForm: 甘
     crosswalk: null
   fiction: true
-  textRevision: 96c47bdcb7196c725a2452c2024757afe5274660165bd4e5182ee8f1df9b2993
+  textRevision: 54eb855dd117f33d82c3296a3b96e1cce429dab6d49867ddc7ba95a21d89a83a
