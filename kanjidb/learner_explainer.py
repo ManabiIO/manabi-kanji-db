@@ -15,6 +15,7 @@ from zipfile import ZipFile
 
 import yaml
 
+from . import learner_vocabulary
 from .learner_metadata import katakana
 from .learner_visual_names import project_names
 from .learner_geometry import KANJIVG_REVISION, read_geometry, verified_drawings
@@ -685,7 +686,7 @@ def write_block(conn, block_id, entries):
 
 def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, root: Path,
                      donor_path: Path, kanjivg_path: Path, literals: set[str],
-                     ranked_characters: set[str] | None = None, *, priority_characters=()) -> dict:
+                     ranked_characters: set[str] | None = None, *, priority_characters=(), vocabulary=None) -> dict:
     """Both inputs are content addressed; the completed file has no runtime archive dependency."""
     with donor_path.open("rb") as donor:
         if hashlib.file_digest(donor, "sha256").hexdigest() != DONOR_SHA256:
@@ -764,6 +765,7 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
     connect_component_roles(records)
     history_selections = load_history_selections(root)
     apply_history_selections(records, research, history_selections, include_claim_id=True)
+    vocabulary_counts = learner_vocabulary.project(records, vocabulary) if vocabulary is not None else {}
     previews = select_family_previews(records, ranked_characters or set(), priority_characters=priority_characters)
     for literal, record in sorted(records.items(), key=lambda item: ord(item[0])):
         record.pop("memoryAid", None)
@@ -783,7 +785,7 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
             block_id += 1
     if entries:
         write_block(conn, block_id, entries)
-    return {**previews, "classicalRadicalIndexVersion": 1, "projectedVisualNames": visual_names,
+    return {**vocabulary_counts, **previews, "classicalRadicalIndexVersion": 1, "projectedVisualNames": visual_names,
             "glyphs": len(records), "originalExplainerGlyphs": len(original),
             "newDrawings": len(records.keys() - original), "dictionaryWithoutDrawing": len(literals - records.keys()), "namespaceRepairs": sorted(repairs), "donorSHA256": DONOR_SHA256,
             "kanjivgRevision": KANJIVG_REVISION, "memoryAids": applied_stories,
