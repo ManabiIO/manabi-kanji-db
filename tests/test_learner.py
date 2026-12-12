@@ -111,6 +111,31 @@ class StandaloneDictionaryTests(unittest.TestCase):
         self.assertNotIn("previewCharacter", family)
         self.assertNotIn("previewClue", family)
 
+    def test_priority_sound_preview_requires_a_ranked_exact_alignment(self):
+        # A priority character may lack a KANJIDIC2 newspaper rank.
+        family = {"role": "Sound", "characters": ["嘩"]}
+        meaning = {"role": "Meaning", "characters": ["嘩"]}
+        row = {"surface": "喧嘩", "reading": "けんか", "alignedReading": "か",
+               "character": "嘩", "position": 1, "rank": 3800}
+        part = {"shape": "華", "roles": ["Sound", "Meaning"], "strokes": [0],
+                "roleContent": {"Meaning": {"label": "flower"}},
+                "readingRelationship": {"defaultReading": "カ",
+                    "usefulExamples": [{"word": "喧嘩", "reading": "けんか", "kanjiReading": "か"}],
+                    "readingPattern": {"examples": [row]}}}
+        records = {"華": {"usedAsComponent": [family, meaning]}, "嘩": {"components": [part]}}
+        learner_explainer.select_family_previews(records, set())
+        self.assertNotIn("previewCharacter", family)
+        learner_explainer.select_family_previews(records, set(), priority_characters={"嘩"})
+        self.assertEqual((family["previewCharacter"], family["previewClue"]), ("嘩", "カ"))
+        self.assertNotIn("previewCharacter", meaning)
+        for field, wrong in (("position", 0), ("reading", "けんが"), ("rank", 0), ("alignedReading", "が")):
+            with self.subTest(field=field):
+                original = row[field]
+                row[field] = wrong
+                learner_explainer.select_family_previews(records, set(), priority_characters={"嘩"})
+                self.assertNotIn("previewCharacter", family)
+                row[field] = original
+
     def test_sound_preview_prefers_the_better_attested_exact_word_reading(self):
         def receiver(peer, word, reading, rank):
             return {"components": [{"shape": "中", "roles": ["Sound"], "strokes": [0],

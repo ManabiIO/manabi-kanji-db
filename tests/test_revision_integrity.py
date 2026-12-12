@@ -3,12 +3,15 @@ from __future__ import annotations
 import copy
 import tempfile
 import unittest
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
+from kanjidb import learner_kanjidic
 from kanjidb.validation import (
     REVIEWED_REVISIONS,
     ValidationError,
     _validate_claim_graph,
+    _validate_story_target,
     claim_review_fingerprint,
     load_reviewed_fingerprints,
     source_revision,
@@ -81,6 +84,34 @@ class RevisionIntegrityTests(unittest.TestCase):
         for claim in claims:
             validate_claim(claim, self.root / f"{claim['id']}.yaml", self.refs)
         _validate_claim_graph(self.root, list(claims), self.refs, self.imported, [])
+
+    def test_story_target_resolves_exact_english_xml_position(self):
+        xml = ET.fromstring("""<kanjidic2><character><literal>泳</literal><reading_meaning>
+            <rmgroup><meaning m_lang="fr">nager</meaning><meaning m_lang="en">swim</meaning></rmgroup>
+            <rmgroup><meaning>swimming</meaning><meaning> </meaning></rmgroup>
+            </reading_meaning></character></kanjidic2>""")
+        positions = learner_kanjidic.english_meaning_positions(xml)
+        self.assertEqual(positions, {("泳", 1, 2), ("泳", 2, 1)})
+        target = {"source": f"kanjidic2-selected-meanings-{learner_kanjidic.VERSION}"}
+        for literal, group, meaning in (("泳", 1, 1), ("泳", 1, 3), ("泳", 0, 1), ("泳", 2, 2), ("永", 1, 2)):
+            with self.subTest(literal=literal, group=group, meaning=meaning):
+                self.story["story"]["targetSelector"] = (
+                    f"character[literal='{literal}']/reading_meaning/rmgroup[{group}]/meaning[{meaning}]")
+                with self.assertRaisesRegex(ValidationError, "targetSelector"):
+                    _validate_story_target(self.root, self.story, target, positions)
+        self.story["story"]["targetSelector"] = "character[literal='泳']/reading_meaning/rmgroup[1]/meaning[2]"
+        _validate_story_target(self.root, self.story, target, positions)
+        # Never resolve a previous revision against another edition's offsets.
+        _validate_story_target(self.root, self.story, {"source": "kanjidic2-2026-331"}, set())
+
+    def test_scoped_story_meaning_cannot_cross_characters_or_extend_source_grant(self):
+        target = {"source": "kanji-alive-scoped-kmeaning"}
+        for literal in ("泳", "曜"):
+            self.story["story"]["targetSelector"] = f"ka_data.csv[kanji='{literal}']/kmeaning"
+            with self.assertRaisesRegex(ValidationError, "scoped Kanji Alive"):
+                _validate_story_target(self.root, self.story, target, None)
+        self.story["subject"]["literal"] = "曜"
+        _validate_story_target(self.root, self.story, target, None)
 
     def test_approved_text_evidence_and_reference_must_match_reviewed_content(self) -> None:
         self.pin(self.label)

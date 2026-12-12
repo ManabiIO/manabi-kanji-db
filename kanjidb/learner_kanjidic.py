@@ -78,7 +78,7 @@ def classical_radical(record):
     return values[0]
 
 
-def import_baseline(conn, archive: Path, display: dict, *, ranked_characters=None):
+def pinned_xml(archive: Path) -> ET.Element:
     with archive.open("rb") as source:
         if hashlib.file_digest(source, "sha256").hexdigest() != SHA256:
             raise ValueError("unexpected KANJIDIC2 archive; use the pinned snapshot")
@@ -87,6 +87,22 @@ def import_baseline(conn, archive: Path, display: dict, *, ranked_characters=Non
             doc = ET.parse(stream).getroot()
     if doc.tag != "kanjidic2" or doc.findtext("header/database_version") != VERSION:
         raise ValueError("unexpected KANJIDIC2 edition")
+    return doc
+
+
+def english_meaning_positions(doc: ET.Element) -> set[tuple[str, int, int]]:
+    """One-based XML positions include intervening non-English meanings."""
+    return {
+        (entry.findtext("literal"), group_number, number)
+        for entry in doc.findall("character")
+        for group_number, group in enumerate(entry.findall("reading_meaning/rmgroup"), 1)
+        for number, meaning in enumerate(group.findall("meaning"), 1)
+        if meaning.get("m_lang", "en") == "en" and (meaning.text or "").strip()
+    }
+
+
+def import_baseline(conn, archive: Path, display: dict, *, ranked_characters=None):
+    doc = pinned_xml(archive)
     literals = set()
     languages = set()
     for entry in sorted(doc.findall("character"), key=lambda n: ord(n.findtext("literal"))):

@@ -39,9 +39,9 @@ def apply_approved_drafts(root: Path, claims: list[dict], manifest: dict) -> int
         by_id.setdefault(existing["id"], existing)
     structure_by_id = {item["id"]: item for item in
                        yaml.safe_load((root / "data/structures.yaml").read_text(encoding="utf-8"))["items"]}
-    revisions_path = root / "data/reviewed-claim-revisions.yaml"
-    revisions_doc = yaml.safe_load(revisions_path.read_text(encoding="utf-8"))
-    revisions = revisions_doc["revisions"]
+    from kanjidb.validation import claim_review_fingerprint, load_reviewed_fingerprints
+
+    revisions = load_reviewed_fingerprints(root)
     attributions = [item for item in manifest.get("revisionAttributions", [])]
     applied = 0
     for item in receipt["reviews"]:
@@ -109,19 +109,10 @@ def apply_approved_drafts(root: Path, claims: list[dict], manifest: dict) -> int
         claim["review"] = {"state": "approved", "reviewer": item["reviewer"], "reviewedAt": item["reviewedAt"],
                            "claimRevision": claim["revision"], "sourceRevision": source_revision,
                            "rationale": rationale}
-        revisions[claim["id"]] = _sha(json.dumps({"claim": {key: value for key, value in claim.items()
-                                                               if key not in {"status", "review"}},
-                                                    "references": [refs[row["reference"]] for row in claim["evidence"]],
-                                                    "bindings": [
-                                                        {"structure": {key: value for key, value in structure_by_id[binding["structure"]].items()
-                                                                        if key != "occurrences"},
-                                                         "occurrence": next(row for row in structure_by_id[binding["structure"]]["occurrences"]
-                                                                            if row["id"] == binding["occurrence"]),
-                                                         "label": {"claim": {key: value for key, value in by_id[binding["labelClaim"]].items()
-                                                                             if key not in {"status", "review"}},
-                                                                   "references": [refs[e["reference"]] for e in by_id[binding["labelClaim"]]["evidence"]]}}
-                                                        for binding in bindings]}, ensure_ascii=False,
-                                                    sort_keys=True, separators=(",", ":")).encode("utf-8"))
+        # A replay may consume an approval, never issue a new one.
+        fingerprint = claim_review_fingerprint(claim, by_id, refs, structure_by_id)
+        if revisions.get(claim["id"]) != fingerprint:
+            raise ValueError(f"mnemonic differs from its reviewed fingerprint: {claim['id']}")
         if item.get("previousClaimRevision"):
             attributions = [row for row in attributions if row.get("claim") != claim["id"]]
             attributions.append({"claim": claim["id"], "previousRevision": item["previousClaimRevision"],
@@ -131,8 +122,6 @@ def apply_approved_drafts(root: Path, claims: list[dict], manifest: dict) -> int
                                  "reviewedAt": item["reviewedAt"], "rationale": item["rationale"]})
         applied += 1
 
-    revisions_path.write_bytes(yaml.safe_dump(revisions_doc, allow_unicode=True, sort_keys=False, width=110,
-                                               explicit_start=True).encode("utf-8"))
     manifest.setdefault("sourceInputs", []).append({"batch": receipt_path.name, "sha256": _sha(receipt_bytes)})
     manifest["sourceInputs"] = sorted(manifest["sourceInputs"], key=lambda row: row["batch"])
     manifest["revisionAttributions"] = sorted(attributions, key=lambda row: (row.get("claim", ""), row.get("revision", "")))

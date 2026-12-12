@@ -56,6 +56,79 @@ class LearnerVerificationTests(unittest.TestCase):
             "dictionaryCharacters": 1, "glyphs": 1, "componentMemberships": 1,
         })
 
+    def install_story(self):
+        self.conn.executescript("""
+            CREATE TABLE approved_claim(id, kind, subject_type, subject_literal, locale, text_revision, text,
+                status DEFAULT 'approved', review_state DEFAULT 'approved', revision DEFAULT 'r',
+                review_claim_revision DEFAULT 'r', target_language DEFAULT 'ja');
+            CREATE TABLE story(claim_id, fictional, text_revision, target_reference_id, target_selector);
+            CREATE TABLE story_occurrence(claim_id, ordinal, group_id, visible_form, label_claim_id);
+            CREATE TABLE claim_evidence(claim_id, claim_field, support_type, reference_id, selector);
+            INSERT INTO approved_claim (id,kind,subject_type,subject_literal,locale,text_revision,text) VALUES
+                ('scene', 'mnemonic', 'character', '林', 'en', 'v1', 'Two trees grow into a grove.'),
+                ('tree', 'visual-name', 'component', NULL, 'en', 'v2', 'tree');
+            INSERT INTO story VALUES ('scene', 1, 'v1', 'dictionary', 'grove');
+            INSERT INTO story_occurrence VALUES ('scene', 0, 'left', '木', 'tree'),
+                                                ('scene', 1, 'right', '木', 'tree');
+            INSERT INTO claim_evidence VALUES
+                ('scene', 'story.targetReference', 'exact-source-meaning-selector', 'dictionary', 'grove'),
+                ('scene', 'story.occurrences[0]', 'exact-component-occurrence', 'drawing', 'left; strokes=s1'),
+                ('scene', 'story.occurrences[1]', 'exact-component-occurrence', 'drawing', 'right; strokes=s2');
+            UPDATE asset SET data=json_set(data,'$.memoryAids',1,'$.unmappedMemoryAids',0)
+                WHERE name='manifest.json';
+        """)
+        self.record.update(memoryAid="Two trees grow into a grove.",
+                           strokes=[{"id": "s1"}, {"id": "s2"}],
+                           groups=[{"id": "left", "attributes": {"element": "木"}, "strokes": [0]},
+                                   {"id": "right", "attributes": {"element": "木"}, "strokes": [1]}])
+        self.replace_explainer_record(self.record)
+
+    def test_memory_aid_must_match_reviewed_text_and_each_occurrence(self):
+        self.install_story()
+        self.assertEqual(learner.verify_lookup_payloads(self.conn)["memoryAids"], 1)
+        for text in ("A different story", None):
+            with self.subTest(text=text), self.assertRaisesRegex(ValueError, "memory aid.*林"):
+                self.replace_explainer_record(self.record | {"memoryAid": text})
+                learner.verify_lookup_payloads(self.conn)
+        for indexes in ([0], [-1], [True], [2], [1, 1]):
+            self.record["groups"][1]["strokes"] = indexes
+            self.replace_explainer_record(self.record)
+            with self.subTest(indexes=indexes), self.assertRaisesRegex(ValueError, "memory aid.*林"):
+                learner.verify_lookup_payloads(self.conn)
+
+    def test_unmapped_story_is_counted_but_never_displayed(self):
+        self.install_story()
+        self.record["groups"].pop()
+        self.record.pop("memoryAid")
+        self.replace_explainer_record(self.record)
+        with self.assertRaisesRegex(ValueError, "memory aid counts"):
+            learner.verify_lookup_payloads(self.conn)
+        self.conn.execute("UPDATE asset SET data=json_set(data,'$.memoryAids',0,'$.unmappedMemoryAids',1)")
+        self.assertEqual(learner.verify_lookup_payloads(self.conn)["unmappedMemoryAids"], 1)
+
+    def test_memory_aid_requires_reviewed_cues_and_fictional_target(self):
+        self.install_story()
+        for mutation in ("UPDATE story SET fictional=0", "UPDATE story SET text_revision='old'",
+                         "UPDATE story SET target_selector='different'",
+                         "UPDATE approved_claim SET status='withheld' WHERE id='scene'",
+                         "UPDATE approved_claim SET review_claim_revision='old' WHERE id='tree'",
+                         "DELETE FROM approved_claim WHERE id='tree'",
+                         "DELETE FROM story_occurrence WHERE ordinal=0",
+                         "DELETE FROM story_occurrence WHERE ordinal=1",
+                         "DELETE FROM claim_evidence WHERE selector='right; strokes=s2'"):
+            with self.subTest(mutation=mutation):
+                self.conn.execute("SAVEPOINT mutation")
+                self.conn.execute(mutation)
+                with self.assertRaisesRegex(ValueError, "mnemonic.*林"):
+                    learner.verify_lookup_payloads(self.conn)
+                self.conn.execute("ROLLBACK TO mutation")
+                self.conn.execute("RELEASE mutation")
+
+    def test_unapproved_donor_story_cannot_appear_on_a_card(self):
+        self.replace_explainer_record(self.record | {"memoryAid": "Old unreviewed text"})
+        with self.assertRaisesRegex(ValueError, "memory aid.*林"):
+            learner.verify_lookup_payloads(self.conn)
+
     def test_dictionary_reading_index_matches_grouped_and_supplemental_readings(self):
         literal = "林"
         scalar = ord(literal)

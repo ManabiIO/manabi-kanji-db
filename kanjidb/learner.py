@@ -307,8 +307,11 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
             learner_structure.verify_source_binding(conn)
             structure = learner_structure.build_structure(conn, root)
             verify_metadata_citations(conn, citations)
-            info = learner_explainer.import_explainer(conn, review, root, paths["kanji-explanations.zip"],
-                                                      paths["kanjivg.tar.gz"], literals, ranked_characters)
+            priority_characters = {chr(scalar) for scalar, in conn.execute("SELECT scalar FROM learner_priority_character")}
+            info = learner_explainer.import_explainer(
+                conn, review, root, paths["kanji-explanations.zip"], paths["kanjivg.tar.gz"], literals,
+                ranked_characters, priority_characters=priority_characters,
+            )
             info.update(inputHashes={k: pin[0] for k, pin in INPUTS.items()}, dictionaryCharacters=len(literals))
             info.update(official | historical | catalogue | priority | structure)
             conn.execute("INSERT INTO metadata VALUES ('explainer',?)", (compact_json(info),))
@@ -556,6 +559,12 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
             f"missing={format_reading_difference(missing)}; extra={format_reading_difference(extra)}"
         )
 
+    story_fields = {"memoryAids", "unmappedMemoryAids"}
+    check_stories = bool(story_fields.intersection(manifest)) or conn.execute(
+        "SELECT 1 FROM sqlite_schema WHERE type='table' AND name='story'"
+    ).fetchone() is not None
+    stories = learner_explainer.approved_memory_aids(conn) if check_stories else {}
+    displayed_stories = 0
     membership = set(conn.execute("SELECT scalar,group_id,form,canonical,role FROM component_membership"))
     membership_count = len(membership)
     seen_history_claim_ids = set()
@@ -589,6 +598,13 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
                 raise ValueError(f"missing learner strokes for U+{scalar:04X}")
             if strokes is not None and (not isinstance(strokes, list) or len(strokes) > MAX_EXPLAINER_STROKES):
                 raise ValueError(f"invalid learner strokes for U+{scalar:04X}: maximum {MAX_EXPLAINER_STROKES}")
+            story = stories.get(chr(scalar))
+            expected_text = None
+            if story and learner_explainer.story_matches_drawing(record, story[1]):
+                expected_text = story[0]
+                displayed_stories += 1
+            if record.get("memoryAid") != expected_text:
+                raise ValueError(f"memory aid does not match approved text and drawing for {chr(scalar)}")
             tagged = [part for part in record["components"] if "visualNameClaim" in part]
             if tagged:
                 eligible = {part["id"]: (claim, text) for part, claim, text in
@@ -617,6 +633,11 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
     if version is not None and (type(manifest.get("projectedVisualNames")) is not int
                                 or projected_names != manifest["projectedVisualNames"]):
         raise ValueError("projected visual-name count differs from the manifest")
+    if check_stories:
+        story_counts = {"memoryAids": displayed_stories, "unmappedMemoryAids": len(stories) - displayed_stories}
+        if any(type(manifest.get(k)) is not int or manifest[k] != v for k, v in story_counts.items()):
+            raise ValueError("learner memory aid counts differ from the manifest")
+        counts.update(story_counts)
     missing_history_claim_ids = set(required_history_claim_ids or {}) - seen_history_claim_ids
     if missing_history_claim_ids:
         missing = " ".join(sorted(missing_history_claim_ids))

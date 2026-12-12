@@ -15,10 +15,7 @@ from pathlib import Path
 import yaml
 
 KANJIDIC_SHA256 = "65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4"
-SCOPED_TARGETS = {
-    "記": ("kanji-alive-meaning-u8a18", "ka_data.csv[kanji='記']/kmeaning"),
-    "曜": ("kanji-alive-meaning-u8a18", "ka_data.csv[kanji='曜']/kmeaning"),
-}
+SCOPED_TARGETS = {"記": "write down", "曜": "day of the week"}
 
 
 def sha(data: bytes) -> str:
@@ -34,31 +31,72 @@ def slug(value: str) -> str:
     return text or "sense"
 
 
-def exact_sense(groups: list[list[tuple[int, int, str]]], query: str) -> tuple[int, int]:
-    q = re.sub(r"[^a-z0-9 ]", " ", query.lower())
-    q = " ".join(q.split())
+def normalize_gloss(value: str) -> str:
+    return " ".join(value.casefold().split())
+
+
+def exact_sense(
+    groups: list[list[tuple[int, int, str]]], query: str, *, literal: str | None = None,
+) -> tuple[int, int]:
+    """Resolve only a unique complete gloss or comma/semicolon-delimited sense."""
+    character = f"U+{ord(literal):04X} ({literal!r})" if literal else "KANJIDIC2 entry"
+    if not isinstance(query, str) or not query.strip():
+        raise ValueError(f"{character}: target meaning is empty; supply an exact English gloss or delimited sense")
+    q = normalize_gloss(query)
     candidates = [item for group in groups for item in group]
     if not candidates:
-        raise ValueError("KANJIDIC2 has no English meaning selectors for this character")
+        raise ValueError(f"{character}: KANJIDIC2 has no English meaning selectors for this character")
+
+    full_matches = [(group, meaning, text) for group, meaning, text in candidates
+                    if normalize_gloss(text) == q]
+    if len(full_matches) == 1:
+        return full_matches[0][:2]
+    if len(full_matches) > 1:
+        matches = ", ".join(f"meaning[{group}:{meaning}] {text!r}" for group, meaning, text in full_matches)
+        raise ValueError(f"{character}: target meaning {query!r} ambiguously matches full English glosses: {matches}")
+
+    delimited_matches = []
     for group, meaning, text in candidates:
-        t = re.sub(r"[^a-z0-9 ]", " ", text.lower())
-        t = " ".join(t.split())
-        if q == t or q in {piece.strip() for piece in re.split(r"[,;/]", text.lower())}:
-            return group, meaning
-    q_words = {word for word in q.split() if len(word) > 2}
-    scored = []
-    for group, meaning, text in candidates:
-        t = re.sub(r"[^a-z0-9 ]", " ", text.lower())
-        words = set(t.split())
-        score = len(q_words & words)
-        if q and q in t:
-            score += 4
-        scored.append((score, group, meaning, text))
-    score, group, meaning, _text = max(scored, default=(0, 0, 0, ""))
-    if score <= 0:
-        # Keep the author-selected sense explicitly queued for human review.
-        return candidates[0][:2]
-    return group, meaning
+        senses = (piece.strip() for piece in re.split(r"[,;]", text))
+        if any(normalize_gloss(piece) == q for piece in senses):
+            delimited_matches.append((group, meaning, text))
+    if len(delimited_matches) == 1:
+        return delimited_matches[0][:2]
+    if len(delimited_matches) > 1:
+        matches = ", ".join(f"meaning[{group}:{meaning}] {text!r}"
+                              for group, meaning, text in delimited_matches)
+        raise ValueError(f"{character}: target meaning {query!r} ambiguously matches delimited English senses: {matches}")
+
+    available = "; ".join(f"meaning[{group}:{meaning}] {text!r}" for group, meaning, text in candidates)
+    raise ValueError(
+        f"{character}: target meaning {query!r} is unsupported; use a complete English gloss or an exact "
+        f"comma/semicolon-delimited sense from the pinned KANJIDIC2 entry. Available senses: {available}"
+    )
+
+
+def scoped_story_target(literal: str, query: str) -> tuple[str, str]:
+    if literal not in SCOPED_TARGETS:
+        return "kanjidic2-identity-snapshot", ""
+    if normalize_gloss(query) != SCOPED_TARGETS[literal]:
+        raise ValueError(f"{literal}: selected meaning must match the scoped Kanji Alive field")
+    return "kanji-alive-meaning-u8a18", f"ka_data.csv[kanji='{literal}']/kmeaning"
+
+
+def reusable_prior_selector(
+    literal: str, query: str, groups: list[list[tuple[int, int, str]]], prior_entries: list[dict],
+) -> str | None:
+    """Reuse one unchanged, conflict-free manifest selector that resolves in this XML entry."""
+    entries = [item for item in prior_entries if item.get("literal") == literal]
+    signatures = {(item.get("targetCandidate"), item.get("selector")) for item in entries}
+    if len(signatures) != 1:
+        return None
+    target_candidate, selector = next(iter(signatures))
+    if target_candidate != query or not isinstance(selector, str):
+        return None
+    for group, meaning, _text in (item for sense_group in groups for item in sense_group):
+        if selector == source_selector(literal, group, meaning):
+            return selector
+    return None
 
 
 def evidence_strokes(structure: dict, chosen: dict) -> list[str]:
@@ -77,7 +115,8 @@ def evidence_strokes(structure: dict, chosen: dict) -> list[str]:
 
 
 def kanjidic_senses(path: Path) -> dict[str, list[list[tuple[int, int, str]]]]:
-    root = ET.fromstring(gzip.open(path, "rb").read())
+    with gzip.open(path, "rb") as stream:
+        root = ET.parse(stream).getroot()
     result = {}
     for entry in root.findall("character"):
         literal = entry.findtext("literal")
@@ -130,8 +169,9 @@ def main() -> int:
         raise SystemExit("refusing symlink prior story review manifest")
     prior_manifest = yaml.safe_load(prior_manifest_path.read_text(encoding="utf-8")) if prior_manifest_path.is_file() else {}
     prior_reviews = {item["id"]: item for item in prior_manifest.get("claims", [])}
-    prior_targets = {item["literal"]: item["selector"]
-                     for item in prior_manifest.get("targetSenseSelectors", [])}
+    prior_targets: dict[str, list[dict]] = {}
+    for item in prior_manifest.get("targetSenseSelectors", []):
+        prior_targets.setdefault(item.get("literal"), []).append(item)
 
     rows = []
     inputs = [{"batch": cue_path.name, "sha256": cue_hash},
@@ -166,7 +206,11 @@ def main() -> int:
         available = [occ for occ in structure["occurrences"] if occ["id"] != root_id]
         used: set[str] = set()
         story_occurrences = []
-        target_reference, target_sel = SCOPED_TARGETS.get(literal, ("kanjidic2-identity-snapshot", ""))
+        try:
+            target_reference, target_sel = scoped_story_target(literal, row["target"])
+        except ValueError as exc:
+            issues.append(str(exc))
+            continue
         story_evidence = [{"reference": target_reference, "claimField": "story.targetReference",
                            "supportType": "exact-source-meaning-selector", "selector": target_sel}]
         component_refs = []
@@ -221,9 +265,16 @@ def main() -> int:
             if not target_groups:
                 issues.append(f"U+{ord(literal):04X}: no KANJIDIC2 English target meaning")
                 continue
-            target_sel = prior_targets.get(literal)
+            target_sel = reusable_prior_selector(literal, row["target"], target_groups,
+                                                 prior_targets.get(literal, []))
             if target_sel is None:
-                target_group, target_index = exact_sense(target_groups, row["target"])
+                try:
+                    target_group, target_index = exact_sense(
+                        target_groups, row["target"], literal=literal,
+                    )
+                except ValueError as exc:
+                    issues.append(str(exc))
+                    continue
                 target_sel = source_selector(literal, target_group, target_index)
             story_evidence[0]["selector"] = target_sel
         target_revision = sha(row["text"].encode("utf-8"))
