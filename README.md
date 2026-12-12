@@ -234,14 +234,20 @@ Consumers of earlier snapshots should treat these three fields as optional.
 
 ### Vocabulary on the kanji card
 
-The learner build fills 229 empty vocabulary slots with 223 distinct
-spelling and reading pairs. It preserves the 118 existing examples. The
+The learner build supplies 734 cards with a vocabulary example. It keeps
+118 original examples and adds 229 on-reading and 387 kun-reading examples.
+Reader can prefer an exact spelling and reading among its dictionary results.
+Individual displays depend on the matches available in the installed dictionary.
+
+#### On readings in compounds
+
+The 229 on-reading examples cover 223 distinct spelling and reading pairs. The
 card’s `example` contains the written word and its full reading. For example,
 想 and 像 both show 想像（そうぞう）. The evidence for 想 identifies そう,
 while the evidence for 像 identifies ぞう. These placements leave the 106
 independently approved reading examples in `approved_reading_example` unchanged.
 
-For each addition, the sound component already gives that exact word, whole
+For each on-reading addition, the sound component already gives that exact word, whole
 reading and character reading. The Jōyō table lists the complete word under
 that on-reading, which must also occur in the kanji’s dictionary entry.
 The source table does not supply a full kana transcription of every word.
@@ -275,6 +281,41 @@ To reproduce the file, use a qualified learner database and the pinned
 
 ```sh
 python -m scripts.build_card_vocabulary LEARNER.sqlite ARCHIVE_DIRECTORY | cmp - data/learner/card-vocabulary.json
+```
+
+#### Kun readings with okurigana
+
+For 帰る the word reading is かえる, the reading of 帰 in this word is かえ,
+and る is already written. [WaniKani on 帰](https://www.wanikani.com/kanji/帰)
+uses both 帰る and 帰す. The [kun selection file](data/learner/card-vocabulary-kun.json)
+preserves the dictionary boundary as `かえ.る` for 帰る. Reader receives the
+same `word` and `reading` fields as before. The additional evidence ships
+as `card-vocabulary-kun.json`.
+
+The generator preserves existing examples. It skips cards that teach a
+reading or have a sound component with reading evidence. For each
+remaining card it looks for an unindented official kun reading and an
+exact example consisting of the kanji and its written ending. The full
+reading, spelling and kana assigned to the kanji must match the dotted
+dictionary reading and a single furigana row. The same JMdict eligibility
+checks apply. We limit the selection to the first 5,000 pairs in the
+Jiten global sample. The highest-ranked eligible pair wins unless a
+reviewer chose another eligible pair. Rank ties require review.
+
+An independent agent checked the 387 word choices and their kana boundaries.
+We chose 好む over the higher-ranked 好く as a clearer standalone verb.
+[WaniKani on 好](https://www.wanikani.com/kanji/好) also teaches 好む and
+好き. The official examples for すく include 好き嫌い and 好きな絵.
+Neither is an exact standalone example of 好き under this rule.
+
+Seven pairs use explicit sense locators where the spelling helps distinguish
+an intended sense. For example, 早い and 速い share はやい and JMdict
+entry 1404975. We cite sense 2 for 早い (early) and sense 1 for 速い (fast).
+A preferred sense still has to pass the entry, spelling, reading and usage
+checks. Replay against the same three archives with
+
+```sh
+python -m scripts.build_card_vocabulary --kun LEARNER.sqlite ARCHIVE_DIRECTORY | cmp - data/learner/card-vocabulary-kun.json
 ```
 
 ### Historical print references

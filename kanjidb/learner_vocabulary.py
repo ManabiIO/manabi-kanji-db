@@ -1,20 +1,31 @@
-"""Display selected whole words already attested on the same card and in the Jōyō table."""
+"""Project attested Jōyō words into vacant vocabulary slots on learner cards."""
 from __future__ import annotations
 
 import hashlib
 import json
+import re
 
 from .learner_metadata import katakana
 
 ASSET = "card-vocabulary.json"
 SHA256 = "a4de7010060a4f99c20480bc19e97a779b326d456457cc2ac8df89b6b694f460"
+KUN_ASSET = "card-vocabulary-kun.json"
+KUN_SHA256 = "3d5c6bacba718d823053f9f226017caf14ea9923ab92dd63f41f132a7862207c"
 # Preserve all 118 existing vocabulary slots, including whole-word readings.
 INHERITED_SHA256 = "cdef1ed568eb4382e3a902b5fe312cb29d121f7c1ea3c3fac97b7481d2b58141"
 COUNT_FIELDS = ("cardVocabularyExamples", "joyoCardVocabularyAdditions")
 
 
-def selections(conn, data):
-    if not isinstance(data, bytes) or hashlib.sha256(data).hexdigest() != SHA256:
+def available_for_kun(record):
+    """Leave cards teaching a sound free to select a matching sound example."""
+    if (record.get("takeaway") or {}).get("kind") == "reading":
+        return False
+    return not any(p.get("readingRelationship") for p in record["components"] if "Sound" in p["roles"])
+
+
+def selections(conn, data, *, kun=False):
+    pin = KUN_SHA256 if kun else SHA256
+    if not isinstance(data, bytes) or hashlib.sha256(data).hexdigest() != pin:
         raise ValueError("card vocabulary evidence digest mismatch")
     evidence = json.loads(data)
     for ref, digest in evidence["sources"].items():
@@ -26,19 +37,34 @@ def selections(conn, data):
             raise ValueError(f"card vocabulary source mismatch for {ref}")
     selected = evidence["characters"]
     for c, item in selected.items():
-        on = katakana(item["targetReading"])
+        if kun:
+            suffix = item["word"][1:]
+            stem = item["targetReading"]
+            if (not re.fullmatch("[ぁ-ゖ]+", stem) or not re.fullmatch("[ぁ-ゖ]+", suffix)
+                    or item["word"] != c + suffix or item["reading"] != stem + suffix
+                    or item["kunReading"] != stem + "." + suffix or item["readingOffset"] != 0):
+                raise ValueError(f"incorrect okurigana in card vocabulary for {c}")
+            kind, full, indexed = "kun", item["reading"], item["kunReading"]
+        else:
+            kind = "on"
+            full = indexed = katakana(item["targetReading"])
+        restriction = " AND j.is_indented=0" if kun else ""
         matches = conn.execute("""
             SELECT example_text FROM official_joyo_main_table_reading j
-            JOIN kanjidic_reading k ON k.scalar=? AND k.kind='ja_on' AND k.reading=j.character_reading
-            WHERE j.character_literal=? AND j.reading_kind='on' AND j.character_reading=?
-        """, (ord(c), c, on))
+            JOIN kanjidic_reading k ON k.scalar=? AND k.kind=? AND k.reading=?
+            WHERE j.character_literal=? AND j.reading_kind=? AND j.character_reading=?
+        """ + restriction, (ord(c), "ja_" + kind, indexed, c, kind, full))
         if not any(item["word"] in (examples or "").split("，") for examples, in matches):
-            raise ValueError(f"card vocabulary lacks an exact Jōyō example and dictionary on-reading for {c}")
+            raise ValueError(f"card vocabulary lacks an exact Jōyō example and dictionary {kind}-reading for {c}")
     return selected
 
 
 def example(record, item):
     word, reading, rt = item["word"], item["reading"], item["targetReading"]
+    if "kunReading" in item:
+        if not available_for_kun(record):
+            raise ValueError(f"kun example conflicts with sound evidence for {record['character']}")
+        return {"word": word, "reading": reading}
     for part in record["components"]:
         rel = part.get("readingRelationship") or {}
         if "Sound" not in part["roles"] or rel.get("defaultReading") != katakana(rt):
@@ -56,10 +82,20 @@ def counts(inherited, selected):
     return {"cardVocabularyExamples": len(inherited) + len(selected), "joyoCardVocabularyAdditions": len(selected)}
 
 
+def combined(conn, on_data, kun_data):
+    selected = selections(conn, on_data)
+    if kun_data is not None:
+        additional = selections(conn, kun_data, kun=True)
+        if selected.keys() & additional.keys():
+            raise ValueError("duplicate card vocabulary for on and kun readings")
+        selected.update(additional)
+    return selected
+
+
 def install(conn, root):
-    data = (root / "data/learner" / ASSET).read_bytes()
-    selected = selections(conn, data)
-    conn.execute("INSERT INTO asset VALUES (?,?)", (ASSET, data))
+    files = {name: (root / "data/learner" / name).read_bytes() for name in (ASSET, KUN_ASSET)}
+    selected = combined(conn, files[ASSET], files[KUN_ASSET])
+    conn.executemany("INSERT INTO asset VALUES (?,?)", files.items())
     return selected
 
 
@@ -74,14 +110,17 @@ def project(records, selected):
 
 
 def verification_inputs(conn, manifest):
-    row = conn.execute("""
-        SELECT CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END FROM asset WHERE name=?
-    """, (ASSET,)).fetchone()
-    if row is None:
-        if any(k in manifest for k in COUNT_FIELDS):
+    files = dict(conn.execute("""
+        SELECT name, CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END
+        FROM asset WHERE name IN (?,?)
+    """, (ASSET, KUN_ASSET)))
+    if ASSET not in files:
+        if files or any(k in manifest for k in COUNT_FIELDS):
             raise ValueError("missing card vocabulary evidence")
         return None
-    selected = selections(conn, row[0])
+    if KUN_ASSET in files and files[KUN_ASSET] is None:
+        raise ValueError("invalid kun vocabulary evidence size")
+    selected = combined(conn, files[ASSET], files.get(KUN_ASSET))
     if any(type(manifest.get(k)) is not int for k in COUNT_FIELDS):
         raise ValueError("missing card vocabulary counts")
     return selected
