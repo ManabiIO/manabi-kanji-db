@@ -349,6 +349,11 @@ class ProjectValidationTests(unittest.TestCase):
             with closing(sqlite3.connect(database)) as db:
                 story_count = db.execute("SELECT count(*) FROM current_approved_claim WHERE kind='mnemonic'").fetchone()[0]
                 label_count = db.execute("SELECT count(*) FROM current_approved_claim WHERE kind='visual-name'").fetchone()[0]
+                self.assertEqual(db.execute("""
+                    SELECT subject_literal FROM current_approved_claim
+                    WHERE kind='mnemonic' AND locale='en' AND subject_type='character'
+                      AND instr(text, subject_literal) > 0
+                """).fetchall(), [], "Keep the written answer outside the English recall cue")
                 representative_labels = {
                     row[0] for row in db.execute("""
                         SELECT id FROM current_approved_claim
