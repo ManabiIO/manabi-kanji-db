@@ -122,3 +122,15 @@ class MnemonicExamplesTests(unittest.TestCase):
         self.assertEqual(rows["交"]["example"]["sense"], 2)
         self.assertEqual(rows["写"]["example"]["word"], "写す")
         self.assertEqual(rows["楽"]["example"]["word"], "音楽")
+
+    def test_match_position_instead_of_movement_and_object_instead_of_idiom(self):
+        rows = json.loads(self.raw)["characters"]
+        for c, word, reading in (("上", "上", "うえ"), ("下", "下", "した"),
+                                 ("亀", "亀", "かめ"), ("的", "的", "まと"),
+                                 ("呪", "呪文", "じゅもん"), ("漠", "砂漠", "さばく"),
+                                 ("干", "干す", "ほす"), ("料", "料金", "りょうきん")):
+            with self.subTest(character=c):
+                item = rows[c]["example"]
+                self.assertEqual((item["word"], item["reading"]), (word, reading))
+                start = item["readingOffset"]
+                self.assertTrue(reading.startswith(item["targetReading"], start))
