@@ -104,6 +104,32 @@ class RevisionIntegrityTests(unittest.TestCase):
         # Never resolve a previous revision against another edition's offsets.
         _validate_story_target(self.root, self.story, {"source": "kanjidic2-2026-331"}, set())
 
+    def test_kanjipedia_targets_bind_scalar_entry_and_locator_even_for_variants(self):
+        for c, entry, locator in (("渕", "kanji/0000460700", "Kanjipedia 淵 > 漢字一字 > 意味 > sense 1"),
+                                  ("奈", "kotoba/0005372000", "奈良漬 (ならづけ), 由来, place spelling 奈良地方")):
+            target = {"source": "kanjipedia-citation-only", "locator": locator, "externalId": entry,
+                      "url": "https://www.kanjipedia.jp/" + entry,
+                      "id": f"kanjipedia-priority-{entry.split('/')[1]}-u{ord(c):x}"}
+            self.story["subject"]["literal"] = c
+            self.story["story"]["targetSelector"] = locator
+            _validate_story_target(self.root, self.story, target, None)
+            for change in ({"locator": "another sense"}, {"id": target["id"][:-4] + "6df5"},
+                           {"url": target["url"] + "1"}, {"externalId": "kanji/0000000001"},
+                           {"externalId": "other/0000460700"}):
+                with self.subTest(c=c, change=change), self.assertRaisesRegex(ValidationError, "Kanjipedia"):
+                    _validate_story_target(self.root, self.story, target | change, None)
+
+    def test_nipponica_surname_is_scoped_to_liu_and_the_cited_passage(self):
+        target = {"source": "nipponica-priority-name", "id": "nipponica-liu-family-name",
+                  "locator": "Nipponica family tree caption, 漢（劉氏）"}
+        self.story["story"]["targetSelector"] = target["locator"]
+        with self.assertRaisesRegex(ValidationError, "Nipponica"):
+            _validate_story_target(self.root, self.story, target, None)
+        self.story["subject"]["literal"] = "劉"
+        _validate_story_target(self.root, self.story, target, None)
+        with self.assertRaisesRegex(ValidationError, "Nipponica"):
+            _validate_story_target(self.root, self.story, target | {"locator": "another passage"}, None)
+
     def test_scoped_story_meaning_cannot_cross_characters_or_extend_source_grant(self):
         target = {"source": "kanji-alive-scoped-kmeaning"}
         for literal in ("泳", "曜"):

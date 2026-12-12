@@ -49,6 +49,20 @@ includes 排除. For 透 the narrator walks into glass so clear that grains
 are visible through it. For 排 one hand holds a gate whose two rows of
 teeth keep beetles out. A straight row of blocks would cue 排列 instead.
 
+## Checking a citation against the right character
+
+The Kanjipedia reference ID combines the entry number with the code point
+of the character being taught. Check both. The [entry for 淵](https://www.kanjipedia.jp/kanji/0000460700)
+also supports the variant 渕. A search for the headword alone would miss
+that connection. The [entry for 奈良漬](https://www.kanjipedia.jp/kotoba/0005372000)
+uses the place name 奈良 and gives the story for 奈 its context.
+
+The validator compares the ID with the character, the entry path with
+the URL, and the selected passage with the registered locator. The
+Nipponica family name citation is limited to 劉 and its registered
+passage. These checks establish which passage the author selected.
+A reviewer still has to read it and assess the meaning.
+
 ## Comparing stories that use the same cues
 
 Run the audit against a qualified standalone learner database. To compare stories
