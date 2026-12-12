@@ -54,7 +54,7 @@ alone cannot make.
 * **Revisit the story.** [Kanshudo on 計](https://www.kanshudo.com/kanji/計)
   includes 計る and [WaniKani](https://www.wanikani.com/kanji/計) includes
   計画. For measuring a wrist, 測る is the usual spelling. Keep 計画 and
-  review the proposed ten-word rescue plan below. The same English gloss
+  review the proposed cycling route below. The same English gloss
   can hide a spelling distinction in Japanese.
 
 The original evidence stays in the database. The builder checks the earlier
@@ -80,7 +80,7 @@ character and locale so the learner still gets a single story.
   a strip slips out on its own. In 割れる the roof splits before the knife
   touches it. Check who makes the action happen.
 * **Components.** Compare 筆, 箱 and 等. The bamboo handle carries the brush,
-  the bamboo lid hides the kitten and two bamboo poles hold the temple
+  the bamboo lid hides all but one eye and two bamboo poles hold the temple
   banner level. The lower part should still distinguish the three.
 * **Competing images.** In [朦](https://www.kanjipedia.jp/kanji/0006736300)
   the moon barely lights the grass. In [朧](https://www.kanjipedia.jp/kanji/0007374600)
@@ -89,9 +89,9 @@ character and locale so the learner still gets a single story.
   lunar month. Keep flesh for body imagery where it helps, as in 肌.
 * **Lookalikes.** Compare 萌 with 蒔 and 吼 with 哮. Ask a reviewer to
   identify the distinguishing parts from the story before showing the glyph.
-* **Count the cues.** In 計, 言 supplies the words and 十 supplies the
-  limit. Count the ten words in the radio message. Choosing the 口 inside
-  言 would highlight three strokes twice and leave 十 untouched.
+* **Count the cues.** In 計, 言 supplies a word and 十 marks the tenth
+  stop. Choosing the 口 inside 言 would highlight three strokes twice
+  and leave 十 untouched.
   In 箋, check that the two spears pinning the letter highlight separate 戈 groups.
 * **Meaning in context.** [WaniKani](https://www.wanikani.com/kanji/篤)
   and [Kanshudo](https://www.kanshudo.com/kanji/篤) both list 危篤. The
@@ -102,15 +102,29 @@ character and locale so the learner still gets a single story.
 * **Still open.** A model for others to follow in 範 is easier to connect
   with 模範 than with Reader’s current 範囲. Membership in 籍 is also
   a poor fit for 書籍. Reconsider those examples with the proposed scenes
-  before approval. The outer frame 囗 in 固 is split across two groups.
-  Only the intact inner 十 and 口 receive labels here.
+  before approval.
 
-Across 72 proposed replacements the labeled groups cover 726 distinct
-strokes, compared with 413 in the corresponding approved stories. The
-eight proposed labels cite both the dictionary sense and each drawing.
-The [candidate tests](../tests/test_mnemonic_candidates.py) check those
-citations and catch unintended overlap. These are checks on the drawings.
-They cannot establish a learning advantage.
+We checked the 72 proposed replacements against all 3,136 English stories.
+In the approved set, 45 of those 72 had the same ordered sequence of visible
+forms and label IDs as at least one other character. Substituting all the
+drafts in memory leaves four such cases. Repeated occurrences count
+separately. This check ignores unbound strokes, so the next step is to
+compare the scenes.
+
+| Characters | What distinguishes the proposed scene |
+| --- | --- |
+| 計 and 訊 | Both have 言 and 十. Stop ten on the route plan has a single word beside it. The detective in 訊 asks a ten-word question. |
+| 固 and 古 | The candy hardens in a square mold. The tortoise’s birthday candles have no frame. The outer 囗 in 固 is split across two groups, so only the intact 十 and 口 receive labels. |
+| 司 and 否 | The line above the director’s mouth jumps when the director speaks. The witness’s denial prompts a line through a statement. |
+| 本, 未 and 末 | Look for the short mark near the base, the short stripe at the top or the wide upper branch. All three use the same tree label. |
+
+Together the proposed groups cover 729 of 822 strokes, compared with 413
+in the corresponding approved stories. All 24 jōyō characters with a
+non-root 竹 group in this drawing set would gain a bamboo cue. The
+[candidate tests](../tests/test_mnemonic_candidates.py) check the eight
+new labels against their dictionary senses and drawings and catch overlap.
+These comparisons measure the coverage of the drawings. They cannot
+establish a learning advantage.
 
 These checks draw on the teaching approaches described by
 [Kanji Damage](https://www.kanjidamage.com/) for distinguishing similar

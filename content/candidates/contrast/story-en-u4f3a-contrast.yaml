@@ -5,10 +5,11 @@ subject:
   type: character
   literal: 伺
   codepoint: U+4F3A
-revision: f933cb95067bda3eb411e04a28423e48660baba5b3dfa0ebcff3d732d4ee81ed
-localizedRevision: 29f93ce8dc8bc6f6b860002ba853dc11fb011fc6e57a2fa576bf5f7ef8d31098
+revision: fd35ad6948ca99b09b0ecb5d2f685be3bf9b4169e3c4237395c30f5a528adda7
+localizedRevision: 12b100e40135705aac5eb358a11faeac9470d03a3745bb23311d6bf521c995da
 status: candidate
-claimText: The person at the gate cups a hand around her mouth. “May I pay you a visit, Professor?”
+claimText: The person at the door bends until her mouth is level with the narrow horizontal mail slot. “Professor,
+  I’ve come to pay you a visit.”
 targetLanguage: ja
 locale: en
 author:
@@ -27,6 +28,10 @@ evidence:
   selector: kvg:04f3a-g1; strokes=kvg:04f3a-s1,kvg:04f3a-s2
 - reference: kanjivg-4f3a
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04f3a-g3; strokes=kvg:04f3a-s4
+- reference: kanjivg-4f3a
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:04f3a-g4; strokes=kvg:04f3a-s5,kvg:04f3a-s6,kvg:04f3a-s7
 review:
@@ -48,9 +53,14 @@ story:
     authoredForm: 亻
     crosswalk: null
   - structure: kv-4f3a
+    occurrence: kvg:04f3a-g3
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-4f3a
     occurrence: kvg:04f3a-g4
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
   fiction: true
-  textRevision: 29f93ce8dc8bc6f6b860002ba853dc11fb011fc6e57a2fa576bf5f7ef8d31098
+  textRevision: 12b100e40135705aac5eb358a11faeac9470d03a3745bb23311d6bf521c995da
