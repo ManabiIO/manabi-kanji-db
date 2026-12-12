@@ -128,7 +128,8 @@ class StandaloneDictionaryTests(unittest.TestCase):
         learner_explainer.select_family_previews(records, set(), priority_characters={"嘩"})
         self.assertEqual((family["previewCharacter"], family["previewClue"]), ("嘩", "カ"))
         self.assertNotIn("previewCharacter", meaning)
-        for field, wrong in (("position", 0), ("reading", "けんが"), ("rank", 0), ("alignedReading", "が")):
+        for field, wrong in (("position", 0), ("position", True), ("reading", "けんが"),
+                             ("rank", 0), ("rank", True), ("alignedReading", "が")):
             with self.subTest(field=field):
                 original = row[field]
                 row[field] = wrong
@@ -157,6 +158,40 @@ class StandaloneDictionaryTests(unittest.TestCase):
             self.assertEqual(family["previewCharacter"], "仲")
             row[field] = original
         self.assertEqual(family["characters"], ["仲", "忠"])
+
+    def test_unranked_meaning_preview_requires_a_matching_group_and_pinned_gloss(self):
+        family = {"role": "Meaning", "characters": ["孵", "別"]}
+        part = {"shape": "卵", "roles": ["Meaning"], "strokes": [0], "id": "egg", "groups": ["egg"],
+                "roleContent": {"Meaning": {"label": "egg"}}}
+        group = {"id": "egg", "strokes": [0], "attributes": {"element": "卵"}}
+        claim = {"shape": "卵", "roles": ["Meaning"], "changed": False, "sourceGloss": "egg",
+                 "sourceGlossStatus": "plain", "source": {"character": "孵", "revisionID": 87640444}}
+        evidence = {"character": "孵", "claims": [claim], "status": "supported",
+                    "sourceURL": "https://en.wiktionary.org/w/index.php?title=%E5%AD%B5&oldid=87640444#Glyph_origin"}
+        receiver = {"components": [part], "groups": [group], "formationEvidence": [evidence]}
+        records = {"卵": {"usedAsComponent": [family]}, "孵": receiver}
+        learner_explainer.select_family_previews(records, set())
+        self.assertNotIn("previewCharacter", family)
+        counts = learner_explainer.select_family_previews(records, set(), priority_characters={"孵"})
+        self.assertEqual(counts["meaningFamilyPreviews"], 1)
+        self.assertEqual((family["previewCharacter"], family["previewClue"]), ("孵", "egg"))
+        for item, field, wrong in (
+            (evidence, "status", "unsupported"), (evidence, "character", "別"),
+            (claim, "sourceGloss", "spawn"), (claim, "changed", True), (claim, "roles", ["Sound"]),
+            (claim["source"], "revisionID", None), (claim["source"], "revisionID", 123),
+            (claim["source"], "character", "別"), (evidence, "sourceURL", "https://en.wiktionary.org/wiki/孵"),
+            (group, "strokes", [1]), (group, "attributes", {"element": "卵", "variant": "true"}),
+            (part, "groups", ["egg", "other"]),
+        ):
+            with self.subTest(field=field, wrong=wrong):
+                original = item[field]
+                item[field] = wrong
+                learner_explainer.select_family_previews(records, set(), priority_characters={"孵"})
+                self.assertNotIn("previewCharacter", family)
+                item[field] = original
+        records["別"] = {"components": [part]}
+        learner_explainer.select_family_previews(records, {"別"}, priority_characters={"孵"})
+        self.assertEqual(family["previewCharacter"], "別")
 
     def test_meaning_preview_uses_the_label_for_its_role(self):
         part = {"roles": ["Meaning", "Sound"], "label": "セイ"}

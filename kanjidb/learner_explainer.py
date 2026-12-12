@@ -10,6 +10,7 @@ import zlib
 from collections import defaultdict
 from datetime import date
 from pathlib import Path
+from urllib.parse import quote
 from zipfile import ZipFile
 
 import yaml
@@ -22,6 +23,7 @@ from .yamlio import load
 
 DONOR_SHA256 = "707c16fb4fbf0ce4301052bdee86bf7effcd349c5006e7fd935e97062296134d"
 BLOCK_GLYPHS = 32
+PREVIEW_FIELDS = {"Sound": "soundFamilyPreviews", "Meaning": "meaningFamilyPreviews"}
 
 
 def is_valid_iso_date(value: object) -> bool:
@@ -358,7 +360,8 @@ def sound_example_rank(peer, part, reading):
     ranks = []
     for item in (relationship.get("readingPattern") or {}).get("examples") or []:
         surface, position = item["surface"], item["position"]
-        if (item["character"] == peer and 0 <= position < len(surface) and surface[position] == peer
+        if (item["character"] == peer and type(position) is int and 0 <= position < len(surface)
+                and surface[position] == peer and type(item["rank"]) is int
                 and katakana(item["alignedReading"]) == reading and (surface, item["reading"]) in examples
                 and item["rank"] > 0):
             ranks.append(item["rank"])
@@ -379,36 +382,87 @@ def family_preview_clue(peer, part, role):
     return None
 
 
+def supported_meaning_preview(peer, record, part, label):
+    """A priority fallback needs a single visible group and the cited component's exact gloss."""
+    shape = part["shape"]
+    if (record.get("conflict") or not part.get("id") or part.get("groups") != [part["id"]]
+            or component_identity(part) != shape or part["roles"] != ["Meaning"]):
+        return False
+    groups = [g for g in record.get("groups", []) if g["id"] == part["id"]]
+    if len(groups) != 1 or groups[0]["strokes"] != part["strokes"]:
+        return False
+    attrs = groups[0]["attributes"]
+    if (attrs.get("element") != shape or attrs.get("original", shape) != shape
+            or {"partial", "part", "variant"}.intersection(attrs)):
+        return False
+    for evidence in record.get("formationEvidence") or []:
+        if evidence.get("status") != "supported" or evidence.get("character") != peer:
+            continue
+        for claim in evidence["claims"]:
+            source = claim.get("source") or {}
+            revision = source.get("revisionID")
+            if type(revision) is not int or revision <= 0:
+                continue
+            url = f"https://en.wiktionary.org/w/index.php?title={quote(peer)}&oldid={revision}#Glyph_origin"
+            if (claim.get("shape") == shape and claim.get("changed") is False
+                    and "Meaning" in claim["roles"] and claim.get("sourceGlossStatus") == "plain"
+                    and claim.get("sourceGloss") == label and source.get("character") == peer
+                    and evidence.get("sourceURL") == url):
+                return True
+    return False
+
+
+def preview_candidates(peer, record, ranked, priority):
+    """Index only the information needed to check a reverse link across compressed blocks."""
+    if not (ranked or priority):
+        return
+    for part in record.get("components", []):
+        if not part.get("strokes"):
+            continue
+        for role in part["roles"]:
+            if role not in {"Sound", "Meaning"}:
+                continue
+            label = family_preview_clue(peer, part, role)
+            if not label:
+                continue
+            if role == "Sound":
+                rank = sound_example_rank(peer, part, label)
+                if not ranked and rank == float("inf"):
+                    continue
+            else:
+                # Keep an existing newspaper-ranked meaning peer ahead of any new fallback.
+                if not ranked and not supported_meaning_preview(peer, record, part, label):
+                    continue
+                rank = 0 if ranked else 1
+            yield (component_identity(part), role, peer), (rank, label)
+
+
+def best_preview(literal, use, candidates):
+    best = None
+    for peer in use["characters"]:
+        if peer == literal:
+            continue
+        for rank, label in candidates.get((literal, use["role"], peer), ()):
+            if best is None or rank < best[0]:
+                best = rank, peer, label
+    return best[1:] if best else None
+
+
 def select_family_previews(records, ranked_characters, *, priority_characters=()):
-    """Prefer a ranked word. Admit additional priority peers only with exact sound evidence."""
+    candidates = defaultdict(list)
+    for peer, record in records.items():
+        for key, option in preview_candidates(peer, record, peer in ranked_characters, peer in priority_characters):
+            candidates[key].append(option)
+    counts = dict.fromkeys(PREVIEW_FIELDS.values(), 0)
     for literal, record in records.items():
         for use in record.get("usedAsComponent") or []:
             use.pop("previewCharacter", None)
             use.pop("previewClue", None)
-            role = use["role"]
-            if role not in {"Meaning", "Sound"}:
-                continue
-            best = None
-            for peer in use["characters"]:
-                ranked = peer in ranked_characters
-                if peer == literal or not (ranked or role == "Sound" and peer in priority_characters):
-                    continue
-                for part in records.get(peer, {}).get("components", []):
-                    if ((part.get("canonical") or part["shape"]) != literal
-                            or role not in part["roles"] or not part["strokes"]):
-                        continue
-                    label = family_preview_clue(peer, part, role)
-                    if not label:
-                        continue
-                    rank = sound_example_rank(peer, part, label) if role == "Sound" else 0
-                    if not ranked and rank == float("inf"):
-                        continue
-                    if best is None or rank < best[0]:
-                        best = rank, peer, label
-                if role == "Meaning" and best:
-                    break
+            best = best_preview(literal, use, candidates)
             if best:
-                _, use["previewCharacter"], use["previewClue"] = best
+                use["previewCharacter"], use["previewClue"] = best
+                counts[PREVIEW_FIELDS[use["role"]]] += 1
+    return counts
 
 
 def validate_compact_selection(row, location):
@@ -710,7 +764,7 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
     connect_component_roles(records)
     history_selections = load_history_selections(root)
     apply_history_selections(records, research, history_selections, include_claim_id=True)
-    select_family_previews(records, ranked_characters or set(), priority_characters=priority_characters)
+    previews = select_family_previews(records, ranked_characters or set(), priority_characters=priority_characters)
     for literal, record in sorted(records.items(), key=lambda item: ord(item[0])):
         record.pop("memoryAid", None)
         if literal in stories:
@@ -729,7 +783,7 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
             block_id += 1
     if entries:
         write_block(conn, block_id, entries)
-    return {"classicalRadicalIndexVersion": 1, "projectedVisualNames": visual_names,
+    return {**previews, "classicalRadicalIndexVersion": 1, "projectedVisualNames": visual_names,
             "glyphs": len(records), "originalExplainerGlyphs": len(original),
             "newDrawings": len(records.keys() - original), "dictionaryWithoutDrawing": len(literals - records.keys()), "namespaceRepairs": sorted(repairs), "donorSHA256": DONOR_SHA256,
             "kanjivgRevision": KANJIVG_REVISION, "memoryAids": applied_stories,

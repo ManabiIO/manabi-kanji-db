@@ -9,6 +9,7 @@ import re
 import sqlite3
 import tempfile
 import zlib
+from collections import defaultdict
 from contextlib import closing
 from urllib.request import urlopen
 
@@ -530,6 +531,13 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
         raise ValueError("unsupported learner classical radical index version")
     expected_families = {}
     expected_readings = set()
+    ranked = set()
+    check_previews = any(field in manifest for field in learner_explainer.PREVIEW_FIELDS.values())
+    priority = set()
+    if check_previews:
+        priority = {chr(scalar) for scalar, in conn.execute("SELECT scalar FROM learner_priority_character")}
+    preview_options = defaultdict(list)
+    family_links = {}
     for scalar, size, payload in lookup_payload_rows(conn, "kanjidic_glyph", "scalar", MAX_KANJIDIC_COMPRESSED_BYTES):
         character = chr(scalar)
         record = json.loads(decode_lookup_payload(
@@ -538,6 +546,8 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
         if record.get("literal") != character:
             raise ValueError(f"dictionary glyph does not match its index for {character}")
         expected_readings.update(kanjidic_reading_rows(record, scalar))
+        if check_previews and (record.get("misc") or {}).get("frequency") is not None:
+            ranked.add(character)
         if version is not None:
             expected_families[character] = learner_kanjidic.classical_radical(record)
     names = {}
@@ -605,6 +615,11 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
                 displayed_stories += 1
             if record.get("memoryAid") != expected_text:
                 raise ValueError(f"memory aid does not match approved text and drawing for {chr(scalar)}")
+            if check_previews:
+                peer = chr(scalar)
+                family_links[peer] = record.get("usedAsComponent") or []
+                for key, option in learner_explainer.preview_candidates(peer, record, peer in ranked, peer in priority):
+                    preview_options[key].append(option)
             tagged = [part for part in record["components"] if "visualNameClaim" in part]
             if tagged:
                 eligible = {part["id"]: (claim, text) for part, claim, text in
@@ -645,7 +660,48 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
     if membership:
         scalar, group, _, _, role = min(membership)
         raise ValueError(f"stale learner component membership for U+{scalar:04X} {group} {role}")
+    if check_previews:
+        counts.update(verify_family_previews(conn, manifest, family_links, preview_options, actual_readings))
     return {**counts, "componentMemberships": membership_count}
+
+
+def verify_family_previews(conn, manifest, families, options, readings):
+    """Reconcile every reverse family and selected clue with the final receiving cards."""
+    members = defaultdict(set)
+    for scalar, shape, canonical, role in conn.execute(
+        "SELECT scalar,form,canonical,role FROM component_membership WHERE role IN ('Sound','Meaning','Picture')"
+    ):
+        peer = chr(scalar)
+        if canonical in families and canonical != peer:
+            members[canonical, role].add(peer)
+        if shape == "亻" and canonical == "人" and role == "Meaning" and "亻" in families and peer != "亻":
+            members["亻", role].add(peer)
+
+    counts = dict.fromkeys(learner_explainer.PREVIEW_FIELDS.values(), 0)
+    for literal, uses in families.items():
+        for use in uses:
+            role = use["role"]
+            expected = members.pop((literal, role), None)
+            peers = use["characters"]
+            if (not isinstance(peers, list) or not expected or len(peers) != len(expected)
+                    or set(peers) != expected):
+                raise ValueError(f"incorrect {role} family members for {literal}")
+            best = learner_explainer.best_preview(literal, use, options)
+            actual = ((use.get("previewCharacter"), use.get("previewClue"))
+                      if "previewCharacter" in use or "previewClue" in use else None)
+            if actual != best:
+                raise ValueError(f"incorrect {role} family preview for {literal}")
+            if best:
+                peer, clue = best
+                if role == "Sound" and (clue, "ja_on", ord(peer)) not in readings:
+                    raise ValueError(f"sound preview for {literal} lacks an on-reading for {peer}")
+                counts[learner_explainer.PREVIEW_FIELDS[role]] += 1
+    if members:
+        literal, role = min(members)
+        raise ValueError(f"missing {role} family for {literal}")
+    if any(type(manifest.get(k)) is not int or manifest[k] != v for k, v in counts.items()):
+        raise ValueError("learner family preview counts differ from the manifest")
+    return counts
 
 
 def kanjidic_reading_rows(record, scalar):
