@@ -5,23 +5,23 @@ subject:
   type: character
   literal: 著
   codepoint: U+8457
-revision: cd9fb0bad41dbc167b4d2c28c42c8c81372a80c9af89e3b544af54427ae6be18
-localizedRevision: 66f90d2e46cca3977a745979f3e3ab298547598c192cbbbf9a9352860747b454
+revision: 92f38fdd881259401eb192073a732117536dc57ffc79c3fb7dff39731ef1d5a1
+localizedRevision: 7c4ac53aed68980d5c463d04e0a54da81b61f25add0f86e2d08f2b03d460c8ca
 status: approved
-claimText: She splits a blade of grass for a nib and writes a letter in green sap. She holds the page
-  in the sun until the last line dries.
+claimText: One day of sun and the grass has grown past the garden gate. By the second day I need a ladder to trim
+  it. What remarkable growth!
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex editorial author (/root)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='著']/reading_meaning/rmgroup[1]/meaning[3]
+  selector: character[literal='著']/reading_meaning/rmgroup[1]/meaning[4]
 - reference: kanjivg-8457
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -32,17 +32,17 @@ evidence:
   selector: kvg:08457-g5; strokes=kvg:08457-s10,kvg:08457-s11,kvg:08457-s8,kvg:08457-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic reviewer (/root/history_joyo)
-  reviewedAt: '2026-12-04'
-  claimRevision: cd9fb0bad41dbc167b4d2c28c42c8c81372a80c9af89e3b544af54427ae6be18
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: 92f38fdd881259401eb192073a732117536dc57ffc79c3fb7dff39731ef1d5a1
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f120cfe6d162b32629cd98525711760708c271e60e26b7dcf46cb9f047f0feb6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f120cfe6d162b32629cd98525711760708c271e60e26b7dcf46cb9f047f0feb6
-  rationale: The three-stroke grass group supplies the writing instrument, and the four-stroke sun group
-    dries the page. The act of composing the letter fits the pinned sense of writing.
+  rationale: Grass growing from gate height to ladder height in two days makes the change conspicuous, matching
+    著しい.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='著']/reading_meaning/rmgroup[1]/meaning[3]
+  targetSelector: character[literal='著']/reading_meaning/rmgroup[1]/meaning[4]
   occurrences:
   - structure: kv-8457
     occurrence: kvg:08457-g1
@@ -55,4 +55,4 @@ story:
     authoredForm: 日
     crosswalk: null
   fiction: true
-  textRevision: 66f90d2e46cca3977a745979f3e3ab298547598c192cbbbf9a9352860747b454
+  textRevision: 7c4ac53aed68980d5c463d04e0a54da81b61f25add0f86e2d08f2b03d460c8ca

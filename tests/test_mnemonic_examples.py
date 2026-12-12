@@ -109,7 +109,7 @@ class MnemonicExamplesTests(unittest.TestCase):
         self.assertEqual(hashlib.sha256(self.raw).hexdigest(), vocabulary.MATCH_SHA256)
         rows = json.loads(self.raw)["characters"]
         self.assertEqual(set(rows), set(MATCHES))
-        prior = {c: item for name in vocabulary.ASSETS
+        prior = {c: item for name in vocabulary.ALL_ASSETS
                  for c, item in json.loads((ROOT / "data/learner" / name).read_bytes())["characters"].items()}
         for c, row in rows.items():
             story = load(ROOT / f"content/stories/en/story-en-u{ord(c):x}.yaml")["story"]

@@ -17,7 +17,12 @@ COMPOUND_ASSET = "card-vocabulary-compound.json"
 COMPOUND_SHA256 = "2a45ce0ad5b1fef84339406b7a556818da5b7090d5fb6ef8f272712be9f16cbb"
 EXPANDED_ASSET = "card-vocabulary-expanded.json"
 EXPANDED_SHA256 = "e9cc194516287b01e7cf92e153712eb27bca3c1fbc3ea56c1da2be339e6f2ed0"
+# The first five assets form the frozen input to the additional kun selection.
 ASSETS = (ASSET, KUN_ASSET, STANDALONE_ASSET, COMPOUND_ASSET, EXPANDED_ASSET)
+ADDITIONAL_KUN_ASSET = "card-vocabulary-additional-kun.json"
+ADDITIONAL_KUN_SHA256 = "2b8a5cd38b207d66bdd1494687db317e74cca922aef6598b99017d57c883d3cc"
+ALL_ASSETS = (*ASSETS, ADDITIONAL_KUN_ASSET)
+MODES = ("kun", "standalone", "compound", "expanded", "additional_kun")
 # Preserve all 118 existing vocabulary slots, including whole-word readings.
 INHERITED_SHA256 = "cdef1ed568eb4382e3a902b5fe312cb29d121f7c1ea3c3fac97b7481d2b58141"
 COUNT_FIELDS = ("cardVocabularyExamples", "joyoCardVocabularyAdditions")
@@ -99,8 +104,10 @@ def compound_readings(conn, *, expanded=False):
                 yield c, word, "".join(spans), spans[index]
 
 
-def selections(conn, data, *, kun=False, standalone=False, compound=False, expanded=False):
-    if expanded:
+def selections(conn, data, *, kun=False, standalone=False, compound=False, expanded=False, additional_kun=False):
+    if additional_kun:
+        pin = ADDITIONAL_KUN_SHA256
+    elif expanded:
         pin = EXPANDED_SHA256
     elif compound:
         pin = COMPOUND_SHA256
@@ -114,13 +121,13 @@ def selections(conn, data, *, kun=False, standalone=False, compound=False, expan
     if compound or expanded:
         return check_compounds(conn, selected, expanded=expanded)
     for c, item in selected.items():
-        if standalone:
+        if standalone or (additional_kun and item["word"] == c):
             full = indexed = item["kunReading"]
             if (not re.fullmatch("[ぁ-ゖ]+", full) or item["word"] != c or item["reading"] != full
                     or item["targetReading"] != full or item["readingOffset"] != 0):
                 raise ValueError(f"incorrect standalone kun word for {c}")
             kind = "kun"
-        elif kun:
+        elif kun or additional_kun:
             suffix = item["word"][1:]
             stem = item["targetReading"]
             if (not re.fullmatch("[ぁ-ゖ]+", stem) or not re.fullmatch("[ぁ-ゖ]+", suffix)
@@ -204,12 +211,13 @@ def counts(inherited, selected):
     return {"cardVocabularyExamples": len(inherited) + len(selected), "joyoCardVocabularyAdditions": len(selected)}
 
 
-def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None, expanded_data=None):
+def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None, expanded_data=None,
+             additional_kun_data=None):
     selected = selections(conn, on_data)
     previous = "on"
     previous_data = on_data
-    for mode, data in (("kun", kun_data), ("standalone", standalone_data),
-                       ("compound", compound_data), ("expanded", expanded_data)):
+    inputs = (kun_data, standalone_data, compound_data, expanded_data, additional_kun_data)
+    for mode, data in zip(MODES, inputs, strict=True):
         if data is not None and previous_data is None:
             raise ValueError(f"{mode} vocabulary requires {previous} evidence")
         previous, previous_data = mode, data
@@ -270,8 +278,8 @@ def match_examples(conn, selected, data):
 
 
 def install(conn, root):
-    files = {name: (root / "data/learner" / name).read_bytes() for name in ASSETS}
-    selected = combined(conn, *(files[name] for name in ASSETS))
+    files = {name: (root / "data/learner" / name).read_bytes() for name in ALL_ASSETS}
+    selected = combined(conn, *(files[name] for name in ALL_ASSETS))
     conn.executemany("INSERT INTO asset VALUES (?,?)", files.items())
     data = (root / "data/learner" / MATCH_ASSET).read_bytes()
     conn.execute("INSERT INTO asset VALUES (?,?)", (MATCH_ASSET, data))
@@ -289,19 +297,20 @@ def project(records, selected):
 
 
 def verification_inputs(conn, manifest):
-    files = dict(conn.execute("""
+    slots = ",".join("?" for _ in ALL_ASSETS)
+    files = dict(conn.execute(f"""
         SELECT name, CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END
-        FROM asset WHERE name IN (?,?,?,?,?)
-    """, ASSETS))
+        FROM asset WHERE name IN ({slots})
+    """, ALL_ASSETS))
     if ASSET not in files:
         if (files or any(k in manifest for k in COUNT_FIELDS)
                 or conn.execute("SELECT 1 FROM asset WHERE name=?", (MATCH_ASSET,)).fetchone()):
             raise ValueError("missing card vocabulary evidence")
         return None
-    for mode, name in zip(("kun", "standalone", "compound", "expanded"), ASSETS[1:], strict=True):
+    for mode, name in zip(MODES, ALL_ASSETS[1:], strict=True):
         if name in files and files[name] is None:
             raise ValueError(f"invalid {mode} vocabulary evidence size")
-    selected = combined(conn, *(files.get(name) for name in ASSETS))
+    selected = combined(conn, *(files.get(name) for name in ALL_ASSETS))
     if any(type(manifest.get(k)) is not int for k in COUNT_FIELDS):
         raise ValueError("missing card vocabulary counts")
     match = conn.execute("""

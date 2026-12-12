@@ -5,23 +5,23 @@ subject:
   type: character
   literal: 賄
   codepoint: U+8CC4
-revision: 8a00289661834135a18eaa5744c5949f26cbdaa836f6ca36a887a705ec757ea9
-localizedRevision: 5d13a063f5e4f2c45a14441af12b9df5b32105def1c87e75625f3fc7b70ca6f5
+revision: be04895d04cbc3096bf0c8aca3f741b2e4028d69ad275f9f87cda760c2c5b293
+localizedRevision: 5c3b3e282e903fcafb66a37eb695dbf67bb481061228f84f9c18629d509afd04
 status: approved
-claimText: By moonlight a smuggler hands the guard a rare shell. The bribe works when the guard leaves the gate
-  open.
+claimText: By moonlight we string little shells into necklaces. Selling them at the school fair will finance our
+  class garden, from the first seed to the last watering can.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='賄']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='賄']/reading_meaning/rmgroup[1]/meaning[4]
 - reference: kanjivg-8cc4
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -32,16 +32,17 @@ evidence:
   selector: kvg:08cc4-g5; strokes=kvg:08cc4-s10,kvg:08cc4-s11,kvg:08cc4-s12,kvg:08cc4-s13
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 8a00289661834135a18eaa5744c5949f26cbdaa836f6ca36a887a705ec757ea9
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: be04895d04cbc3096bf0c8aca3f741b2e4028d69ad275f9f87cda760c2c5b293
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5016339af65a118a1b18dcf9c65404846b37f51cd0dd9f75f123a1d68eb90624|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5016339af65a118a1b18dcf9c65404846b37f51cd0dd9f75f123a1d68eb90624
-  rationale: The moonlit shell payment changes the guard’s behavior, demonstrating a bribe.
+  rationale: Selling shell necklaces made by moonlight pays for the class garden, making the financing sense of
+    賄う clear and avoiding the ferry scene.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='賄']/reading_meaning/rmgroup[1]/meaning[1]
+  targetSelector: character[literal='賄']/reading_meaning/rmgroup[1]/meaning[4]
   occurrences:
   - structure: kv-8cc4
     occurrence: kvg:08cc4-g1
@@ -54,4 +55,4 @@ story:
     authoredForm: 月
     crosswalk: null
   fiction: true
-  textRevision: 5d13a063f5e4f2c45a14441af12b9df5b32105def1c87e75625f3fc7b70ca6f5
+  textRevision: 5c3b3e282e903fcafb66a37eb695dbf67bb481061228f84f9c18629d509afd04

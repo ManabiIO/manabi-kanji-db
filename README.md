@@ -234,9 +234,9 @@ Consumers of earlier snapshots should treat these three fields as optional.
 
 ### Vocabulary on the kanji card
 
-The learner build supplies 1,491 cards with a vocabulary example. It keeps
-118 original examples and adds 229 compounds from sound lessons, 387 kun
-words with okurigana, 152 single-kanji words without okurigana and 605
+The learner build supplies 1,643 cards with a vocabulary example. It keeps
+118 original examples and adds 229 compounds from sound lessons, 454 kun
+words with okurigana, 237 single-kanji words without okurigana and 605
 examples with separate readings for both kanji.
 These counts describe the initial selections. The final
 [mnemonic check](docs/mnemonic-review.md#checking-the-word-against-the-scene)
@@ -406,6 +406,45 @@ examples leave the dictionary reading lists and sound lessons unchanged.
 
 ```sh
 python -m scripts.build_card_vocabulary --expanded LEARNER.sqlite ARCHIVE_DIRECTORY | cmp - data/learner/card-vocabulary-expanded.json
+```
+
+#### Matching additional kun words to their stories
+
+[WaniKani on 円](https://www.wanikani.com/kanji/円) leads with yen and
+includes 円い（まるい）. Reader’s example is 円い. The round yen coin
+rolls out of the frame while a square stamp stays wedged inside.
+[Kanshudo on 縁](https://www.kanshudo.com/kanji/縁) distinguishes the
+edge or hem (ふち) from a connection (えん). Our example is 縁（ふち）,
+so the red thread now follows the edge of a hole in a quilt. The
+[review record](data/coverage/mnemonic-additional-kun-review-2026-12-12.json)
+links nine revised stories to the example words and dictionary senses.
+
+The [additional kun selection](data/learner/card-vocabulary-additional-kun.json)
+fills 152 remaining slots, 85 with a single kanji and 67 with written
+okurigana. The generator takes both kinds of words together, after all
+five earlier selections. It keeps the same sound lesson exclusions,
+unindented Jōyō examples, KANJIDIC2 boundaries and exact furigana checks.
+It considers pairs in the Jiten global top 50,000. For each card it
+chooses the highest-ranked eligible pair, with one editorial choice.
+The story for 疎 shows someone shunning visitors, so we chose the verb
+疎む（うとむ） over the adjective 疎い（うとい）.
+
+An independent agent checked all 157 candidate cards. We held back
+童（わらべ）, marked dated in JMdict, and 亡い（ない）, which the official
+table says usually appears as 亡き. The general sense “good” for 善い
+did little to distinguish that spelling. For 且つ and 又 the cited uses
+are usually written in kana. We also reviewed which sense to cite when
+JMdict lists more than one.
+
+| Word | JMdict entry and sense | What to check |
+| --- | --- | --- |
+| 辛い（からい） | 1365850, 1 | Spicy, also listed by [WaniKani](https://www.wanikani.com/kanji/辛). 辛い（つらい） has a separate entry. |
+| 兼ねる（かねる） | 1256520, 2 | Serving two roles works on its own. Sense 1 needs a preceding verb stem. |
+| 謹む（つつしむ） | 1598000, 3 | The reverent sense specifies 謹む. The first two senses favor 慎む. |
+| 搾る（しぼる） | 1594520, 2 | The orange in the story gives juice. Wringing a towel usually takes 絞る. |
+
+```sh
+python -m scripts.build_card_vocabulary --additional-kun LEARNER.sqlite ARCHIVE_DIRECTORY | cmp - data/learner/card-vocabulary-additional-kun.json
 ```
 
 ### Historical print references

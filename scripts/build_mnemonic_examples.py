@@ -76,7 +76,7 @@ def generate(conn, directory):
     hashes = check_sources(conn, directory)
     base = Path(__file__).resolve().parents[1] / "data/learner"
     prior = learner_vocabulary.combined(
-        conn, *((base / name).read_bytes() for name in learner_vocabulary.ASSETS))
+        conn, *((base / name).read_bytes() for name in learner_vocabulary.ALL_ASSETS))
     pairs = {(w, k): (entry, sense) for w, k, entry, sense in MATCHES.values()}
     with gzip.open(directory / INPUTS["compound-jmdict-permitted-pairs"]) as xml:
         eligible = current_pairs(xml, pairs, with_locators=True, preferred_senses=pairs)
