@@ -445,6 +445,18 @@ def _validate_story_target(root, claim, target, meaning_positions):
         if target["source"] == f"kanjidic2-selected-meanings-{learner_kanjidic.VERSION}":
             need((literal, int(match[2]), int(match[3])) in meaning_positions, root, field,
                  "must resolve to a nonempty English meaning in the cited KANJIDIC2 edition")
+    elif target["source"] == "kanjipedia-citation-only":
+        # The cited headword may be a variant (e.g. 淵 for 渕) or a whole
+        # word (奈良漬 for 奈). The reference ID records the reviewed scalar.
+        entry = re.fullmatch(r"(?:kanji|kotoba)/([0-9]+)", target["externalId"])
+        need(entry and target["id"] == f"kanjipedia-priority-{entry[1]}-u{ord(literal):x}"
+             and target["url"] == "https://www.kanjipedia.jp/" + target["externalId"]
+             and selector == target["locator"], root, field,
+             "must match the exact Kanjipedia entry, character and cited sense")
+    elif target["source"] == "nipponica-priority-name":
+        need(literal == "劉" and target["id"] == "nipponica-liu-family-name"
+             and selector == target["locator"], root, field,
+             "must match the scoped Nipponica surname citation for 劉")
     elif target["source"] == "kanji-alive-scoped-kmeaning":
         need(literal in {"記", "曜"} and selector == f"ka_data.csv[kanji='{literal}']/kmeaning", root, field,
              "must select the scoped Kanji Alive meaning for this exact character")
