@@ -49,6 +49,22 @@ includes 排除. For 透 the narrator walks into glass so clear that grains
 are visible through it. For 排 one hand holds a gate whose two rows of
 teeth keep beetles out. A straight row of blocks would cue 排列 instead.
 
+### Giving repeated shapes different jobs
+
+[WaniKani on 営](https://www.wanikani.com/kanji/営) emphasizes management.
+[Kanshudo on 営](https://www.kanshudo.com/kanji/営) lists 経営, Reader’s
+example. To distinguish 営 from 売, ask what changes after the scene.
+Selling the last peaches empties a stall. Counting the customers waiting
+before dawn changes the bakery’s opening hours. The two mouths in 営
+have separate roles. One counts the queue and the other announces
+the decision.
+
+The [same review](../data/coverage/mnemonic-institutions-review-2026-12-12.json)
+also covers 院. [WaniKani on 院](https://www.wanikani.com/kanji/院)
+gives “institution” and includes 病院, also listed by
+[Kanshudo](https://www.kanshudo.com/kanji/院). The hill and roof locate
+the hospital. Its wards and departments work together as one institution.
+
 ## Checking a citation against the right character
 
 The Kanjipedia reference ID combines the entry number with the code point

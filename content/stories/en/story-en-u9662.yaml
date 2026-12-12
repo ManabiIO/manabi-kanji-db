@@ -5,23 +5,23 @@ subject:
   type: character
   literal: 院
   codepoint: U+9662
-revision: eaf9b89df7d079756f2ba160c88f2cb1b501855ff67439cc43ba7d1be7d6717d
-localizedRevision: 23d3061163ab55e715044ea17c1245b8f3f8154ec17f0bb5f1fe9e61b6f9b054
+revision: 23101301331055c017845910749e11acd3b028aeb9f56e2d10933ca2d4cd7c41
+localizedRevision: aef1783bad59f62b52b1f12f76e2f40893473206320549ba4e21bbaf4539ae4f
 status: approved
-claimText: On the hillside the temple roof appears before the path does. We follow its curve through the trees until
-  we hear the bell.
+claimText: On the hill, the children’s ward, surgery and the emergency room all sit under one roof. The whole hospital
+  is a single medical institution.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='院']/reading_meaning/rmgroup[1]/meaning[3]
+  selector: character[literal='院']/reading_meaning/rmgroup[1]/meaning[2]
 - reference: kanjivg-9662
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -32,16 +32,17 @@ evidence:
   selector: kvg:09662-g3; strokes=kvg:09662-s4,kvg:09662-s5,kvg:09662-s6
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: eaf9b89df7d079756f2ba160c88f2cb1b501855ff67439cc43ba7d1be7d6717d
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: 23101301331055c017845910749e11acd3b028aeb9f56e2d10933ca2d4cd7c41
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:018631e4f64246b5e40fc764762d0b67b4a5f8927e597faff449184dd68a5361|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:018631e4f64246b5e40fc764762d0b67b4a5f8927e597faff449184dd68a5361
-  rationale: The roof on the hill gives the temple an initial landmark, and the bell confirms their destination.
+  rationale: The wards and emergency room belong to one hospital under one roof on the hill. The departments make
+    the institution sense concrete and connect it directly to 病院.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='院']/reading_meaning/rmgroup[1]/meaning[3]
+  targetSelector: character[literal='院']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-9662
     occurrence: kvg:09662-g1
@@ -54,4 +55,4 @@ story:
     authoredForm: 宀
     crosswalk: null
   fiction: true
-  textRevision: 23d3061163ab55e715044ea17c1245b8f3f8154ec17f0bb5f1fe9e61b6f9b054
+  textRevision: aef1783bad59f62b52b1f12f76e2f40893473206320549ba4e21bbaf4539ae4f
