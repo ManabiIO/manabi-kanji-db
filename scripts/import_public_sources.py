@@ -256,6 +256,11 @@ def read_priority_variants() -> tuple[dict, list[tuple[dict, list[dict], dict]]]
         filename = f"{scalar:05x}.svg"
         svg_path = variant_dir / filename
         expected_url = f"https://raw.githubusercontent.com/KanjiVG/kanjivg/{pin['revision']}/kanji/{filename}"
+        if pin["source"] == "kanjivg-manabi-adaptations":
+            from kanjidb.learner_geometry import ADAPTED_DRAWINGS, ADAPTED_URL
+            if literal not in ADAPTED_DRAWINGS or pin["snapshotHash"] != ADAPTED_DRAWINGS[literal][2]:
+                raise SystemExit(f"unrecognized adapted SVG: {literal}")
+            expected_url = f"{ADAPTED_URL}/{filename}"
         if pin["externalId"] != filename or pin["url"] != expected_url or svg_path.is_symlink():
             raise SystemExit(f"priority variant SVG pin does not match {svg_path}")
         if literal not in identities or item["codepoint"] != identities[literal]["codepoint"]:

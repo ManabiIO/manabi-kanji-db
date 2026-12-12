@@ -35,6 +35,41 @@
       "literal": "麵",
       "codepoint": "U+9EB5",
       "reference": "kanjivg-variant-9eb5"
+    },
+    {
+      "literal": "鹼",
+      "codepoint": "U+9E7C",
+      "reference": "kanjivg-variant-9e7c"
+    },
+    {
+      "literal": "潑",
+      "codepoint": "U+6F51",
+      "reference": "kanjivg-variant-6f51"
+    },
+    {
+      "literal": "囊",
+      "codepoint": "U+56CA",
+      "reference": "kanjivg-variant-56ca"
+    },
+    {
+      "literal": "俠",
+      "codepoint": "U+4FE0",
+      "reference": "kanjivg-variant-4fe0"
+    },
+    {
+      "literal": "你",
+      "codepoint": "U+4F60",
+      "reference": "kanjivg-variant-4f60"
+    },
+    {
+      "literal": "吧",
+      "codepoint": "U+5427",
+      "reference": "kanjivg-variant-5427"
+    },
+    {
+      "literal": "﨑",
+      "codepoint": "U+FA11",
+      "reference": "kanjivg-variant-fa11"
     }
   ],
   "sources": [
@@ -46,13 +81,13 @@
       "license": "CC-BY-SA",
       "licenseVersion": "3.0",
       "licenseEvidenceURL": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "scope": "The seven individually pinned Japanese SVG files for 嚙, 搔, 啞, 瘦, 軀, 蠟, and 麵.",
+      "scope": "Individually pinned Japanese SVG files for 嚙, 搔, 啞, 瘦, 軀, 蠟, 麵, 鹼, 潑, 囊 and 俠.",
       "attribution": "KanjiVG, Ulrich Apel and contributors, https://kanjivg.tagaini.net/",
       "modifications": "Selected the exact Unicode root and transcribed original group, parent, attribute, and stroke identifiers for each entry.",
       "sourceLanguage": "ja",
       "upstream": [],
       "revision": "70a0b7ae0c18ceb5cb358274b029cce0234a43bc",
-      "acquisitionMethod": "Fetched each raw SVG at its exact commit and compared SHA-256 with the Japanese learner drawing.",
+      "acquisitionMethod": "Selected individual SVGs from the pinned KanjiVG revision and compared SHA-256 with the Japanese learner drawing.",
       "retrievedAt": "2026-12-04T00:14:15.242Z"
     },
     {
@@ -63,7 +98,7 @@
       "license": "CC-BY-SA",
       "licenseVersion": "4.0",
       "licenseEvidenceURL": "https://www.edrdg.org/edrdg/licence.html",
-      "scope": "The literal and Unicode codepoint of each of the seven named Japanese character variants.",
+      "scope": "The exact literal and Unicode codepoint of each character in the priority variant manifest.",
       "attribution": "EDRDG, KANJIDIC2, https://www.edrdg.org/edrdg/licence.html",
       "modifications": "Selected exact literal/codepoint pairs without normalization.",
       "sourceLanguage": "ja",
@@ -72,6 +107,25 @@
       "acquisitionMethod": "Selected from the frozen KANJIDIC2 XML distributed with this overlay.",
       "retrievedAt": "2026-12-03T19:32:36Z",
       "sha256": "65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4"
+    },
+    {
+      "id": "kanjivg-manabi-adaptations",
+      "author": "Manabi using KanjiVG by Ulrich Apel and contributors",
+      "project": "Manabi component drawings",
+      "url": "https://github.com/ManabiIO/manabi-kanji-db/tree/main/sources/kanjivg-priority-variants",
+      "license": "CC-BY-SA",
+      "licenseVersion": "3.0",
+      "licenseEvidenceURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "scope": "Composite drawings for 你, 吧 and 﨑 only.",
+      "attribution": "KanjiVG, Ulrich Apel and contributors, https://kanjivg.tagaini.net/",
+      "modifications": "Combined left and right components to match Japanese IDS. Redrew the hook of 尔, narrowed 竒 and assigned new local group and stroke IDs.",
+      "sourceLanguage": "ja",
+      "upstream": [
+        "kanjivg-priority-70a0b7ae"
+      ],
+      "revision": "2026-12-12",
+      "acquisitionMethod": "Adapted paths from the verified KanjiVG archive at 70a0b7ae0c18ceb5cb358274b029cce0234a43bc.",
+      "retrievedAt": "2026-12-12T21:29:51Z"
     }
   ],
   "references": [
@@ -171,12 +225,103 @@
       "source": "kanjidic2-priority-variant-identities",
       "url": "https://www.edrdg.org/kanjidic/kanjidic2.xml.gz",
       "externalId": "kanjidic2.xml.gz",
-      "locator": "Exact character/literal and codepoint/cp_value[@cp_type=ucs] for 嚙搔啞瘦軀蠟麵",
+      "locator": "Exact character/literal and codepoint/cp_value[@cp_type=ucs] for 嚙搔啞瘦軀蠟麵鹼潑囊俠你吧﨑",
       "revision": "file-4/database-2026-332",
       "snapshotHash": "65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4",
       "retrievedAt": "2026-12-03T19:32:36Z",
       "supports": [
         "Unicode identity of each selected Japanese character."
+      ]
+    },
+    {
+      "id": "kanjivg-variant-9e7c",
+      "source": "kanjivg-priority-70a0b7ae",
+      "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/70a0b7ae0c18ceb5cb358274b029cce0234a43bc/kanji/09e7c.svg",
+      "externalId": "09e7c.svg",
+      "locator": "Japanese SVG root 鹼 and all descendant groups and paths",
+      "revision": "70a0b7ae0c18ceb5cb358274b029cce0234a43bc",
+      "snapshotHash": "0f85e0fd1085eda0a95d245e39f01fc287902b516309a44cc8da13bbf6fd3575",
+      "retrievedAt": "2026-12-12T21:29:51Z",
+      "supports": [
+        "Visible form and stroke selectors for 鹼"
+      ]
+    },
+    {
+      "id": "kanjivg-variant-6f51",
+      "source": "kanjivg-priority-70a0b7ae",
+      "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/70a0b7ae0c18ceb5cb358274b029cce0234a43bc/kanji/06f51.svg",
+      "externalId": "06f51.svg",
+      "locator": "Japanese SVG root 潑 and all descendant groups and paths",
+      "revision": "70a0b7ae0c18ceb5cb358274b029cce0234a43bc",
+      "snapshotHash": "f0424a09eb7c844e24e84c3fb9d0e499217e2c8a0dce70d37ddf014be4ac6f15",
+      "retrievedAt": "2026-12-12T21:29:51Z",
+      "supports": [
+        "Visible form and stroke selectors for 潑"
+      ]
+    },
+    {
+      "id": "kanjivg-variant-56ca",
+      "source": "kanjivg-priority-70a0b7ae",
+      "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/70a0b7ae0c18ceb5cb358274b029cce0234a43bc/kanji/056ca.svg",
+      "externalId": "056ca.svg",
+      "locator": "Japanese SVG root 囊 and all descendant groups and paths",
+      "revision": "70a0b7ae0c18ceb5cb358274b029cce0234a43bc",
+      "snapshotHash": "342f956b65a556bf542bac6fbd52ff2761652ac37f44f6f22c8a73a2b018dc17",
+      "retrievedAt": "2026-12-12T21:29:51Z",
+      "supports": [
+        "Visible form and stroke selectors for 囊"
+      ]
+    },
+    {
+      "id": "kanjivg-variant-4fe0",
+      "source": "kanjivg-priority-70a0b7ae",
+      "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/70a0b7ae0c18ceb5cb358274b029cce0234a43bc/kanji/04fe0.svg",
+      "externalId": "04fe0.svg",
+      "locator": "Japanese SVG root 俠 and all descendant groups and paths",
+      "revision": "70a0b7ae0c18ceb5cb358274b029cce0234a43bc",
+      "snapshotHash": "9a96cf074f75275b6fdc08dd3b5977750aafcf5007e1bfea0678c7db5b970236",
+      "retrievedAt": "2026-12-12T21:29:51Z",
+      "supports": [
+        "Visible form and stroke selectors for 俠"
+      ]
+    },
+    {
+      "id": "kanjivg-variant-4f60",
+      "source": "kanjivg-manabi-adaptations",
+      "url": "https://github.com/ManabiIO/manabi-kanji-db/blob/main/sources/kanjivg-priority-variants/04f60.svg",
+      "externalId": "04f60.svg",
+      "locator": "Manabi composite 你 adapted from KanjiVG 仁 弥, adapted the second stroke of the right side to a hook for 尔",
+      "revision": "2026-12-12",
+      "snapshotHash": "d276971d2b289b474f713f43a928b8e01cd8e236aa660ffac3a7ba340714e814",
+      "retrievedAt": "2026-12-12T21:29:51Z",
+      "supports": [
+        "Visible form and stroke selectors for 你"
+      ]
+    },
+    {
+      "id": "kanjivg-variant-5427",
+      "source": "kanjivg-manabi-adaptations",
+      "url": "https://github.com/ManabiIO/manabi-kanji-db/blob/main/sources/kanjivg-priority-variants/05427.svg",
+      "externalId": "05427.svg",
+      "locator": "Manabi composite 吧 adapted from KanjiVG 吃 把",
+      "revision": "2026-12-12",
+      "snapshotHash": "57fd6c8fb8a7c4e90124ef8452c28c4f3e80686389292dab4e3c7e9ad8166c92",
+      "retrievedAt": "2026-12-12T21:29:51Z",
+      "supports": [
+        "Visible form and stroke selectors for 吧"
+      ]
+    },
+    {
+      "id": "kanjivg-variant-fa11",
+      "source": "kanjivg-manabi-adaptations",
+      "url": "https://github.com/ManabiIO/manabi-kanji-db/blob/main/sources/kanjivg-priority-variants/0fa11.svg",
+      "externalId": "0fa11.svg",
+      "locator": "Manabi composite 﨑 adapted from KanjiVG 崎 竒, narrowed the right side to fit beside 山",
+      "revision": "2026-12-12",
+      "snapshotHash": "c741b5cd5906812e396135a4e143dc71544025b030ce6997c414a07749c9c47f",
+      "retrievedAt": "2026-12-12T21:29:51Z",
+      "supports": [
+        "Visible form and stroke selectors for 﨑"
       ]
     }
   ]

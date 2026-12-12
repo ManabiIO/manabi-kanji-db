@@ -71,6 +71,74 @@ class LearnerPriorityTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "rows differ from the pinned selection"):
                 learner_priority.verify_priority(db, ROOT)
 
+    def test_extended_selection_preserves_every_prior_row_and_binds_the_next_500(self):
+        path = ROOT / "sources" / f"kanjidic2-{learner_kanjidic.VERSION}.xml.gz"
+        with gzip.open(path, "rb") as stream:
+            chars = ET.parse(stream).getroot().findall("character")
+        rows = []
+        for char in chars:
+            grade = char.findtext("misc/grade")
+            rank = char.findtext("misc/freq")
+            rows.append(_baseline_row(char.findtext("literal"), grade and int(grade), rank and int(rank)))
+        with closing(sqlite3.connect(":memory:")) as db:
+            db.executescript("CREATE TABLE kanjidic_glyph(scalar INTEGER PRIMARY KEY, payload);" + learner_priority.SCHEMA)
+            db.executemany("INSERT INTO kanjidic_glyph VALUES (?, ?)", rows)
+            _create_citations(db)
+            learner_priority.build_priority(db, ROOT)
+            prior = set(db.execute("SELECT * FROM learner_priority_character"))
+            db.execute("DELETE FROM learner_priority_character")
+            counts = learner_priority.build_priority(db, ROOT, extended=True)
+            self.assertEqual(counts, dict(COUNTS, priorityCharacters=3636, priorityFrequentNonJoyoCharacters=1500))
+            self.assertEqual(learner_priority.verify_priority(db, ROOT, extended=True), counts)
+            current = set(db.execute("SELECT * FROM learner_priority_character"))
+            self.assertTrue(prior < current)
+            extra = sorted((pos, chr(s), rank) for s, cohort, pos, _, _, rank, _, _ in current - prior
+                           if cohort == "frequent-non-joyo")
+            self.assertEqual(len(extra), 500)
+            self.assertEqual((extra[0], extra[-1]), ((1001, "畠", 3110), (1500, "榮", 3648)))
+            self.assertIn("﨑", {c for _, c, _ in extra})
+            with self.assertRaisesRegex(ValueError, "rows differ"):
+                learner_priority.verify_priority(db, ROOT)
+            db.execute("DELETE FROM learner_priority_character WHERE scalar=unicode('榮')")
+            with self.assertRaisesRegex(ValueError, "rows differ"):
+                learner_priority.verify_priority(db, ROOT, extended=True)
+
+    def test_name_readings_and_similar_glyphs_cannot_fill_a_priority_slot(self):
+        with closing(sqlite3.connect(":memory:")) as db:
+            db.executescript("""
+                CREATE TABLE learner_priority_character(scalar);
+                CREATE TABLE explainer_glyph(scalar);
+                CREATE TABLE kanjidic_reading(scalar, kind);
+                INSERT INTO learner_priority_character VALUES (unicode('﨑'));
+                INSERT INTO explainer_glyph VALUES (unicode('崎'));
+                INSERT INTO kanjidic_reading VALUES (unicode('﨑'),'nanori');
+            """)
+            with self.assertRaisesRegex(ValueError, "﨑"):
+                learner_priority.verify_card_coverage(db)
+            db.execute("INSERT INTO explainer_glyph VALUES (unicode('﨑'))")
+            with self.assertRaisesRegex(ValueError, "﨑"):
+                learner_priority.verify_card_coverage(db)
+            db.execute("INSERT INTO kanjidic_reading VALUES (unicode('﨑'),'ja_kun')")
+            learner_priority.verify_card_coverage(db)
+
+    def test_adaptations_match_pinned_character_and_component_identities(self):
+        from kanjidb.learner_geometry import adapted_geometry, ADAPTED_URL
+        from scripts.import_public_sources import read_priority_variants
+        manifest, variants = read_priority_variants()
+        references = {row["id"]: row for row in manifest["references"]}
+        drawings = {s["literal"]: s for _, _, s in variants}
+        for literal, shapes, counts in (("你", "亻尔", [2, 5]), ("吧", "口巴", [3, 4]), ("﨑", "山竒", [3, 9])):
+            record = adapted_geometry(ROOT, literal)
+            ref = references[drawings[literal]["reference"]]
+            self.assertEqual(record["sourceSHA256"], ref["snapshotHash"])
+            self.assertEqual(record["sourceURLs"], [ref["url"]])
+            self.assertTrue(ref["url"].startswith(ADAPTED_URL + "/"))
+            self.assertEqual([c["shape"] for c in record["components"]], list(shapes))
+            self.assertEqual([len(c["strokes"]) for c in record["components"]], counts)
+            self.assertEqual(record["groups"][0]["attributes"]["element"], literal)
+            self.assertEqual([g["id"] for g in record["groups"]],
+                             [o["id"] for o in drawings[literal]["occurrences"]])
+
     def test_grade_precedes_ranking_and_ties_use_exact_scalar(self):
         rows = [(ord("神"), None, None), (ord("神"), 3, 100), (ord("虱"), 9, 1),
                 (ord("朋"), 9, 30), (ord("丐"), None, None)]

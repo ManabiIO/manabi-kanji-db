@@ -304,7 +304,7 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
             historical = codh_history.build_historical_references(conn, root)
             catalogue = codh_catalogue.build_catalogue(conn, root)
             learner_priority.verify_source_binding(conn)
-            priority = learner_priority.build_priority(conn, root)
+            priority = learner_priority.build_priority(conn, root, extended=True)
             learner_structure.verify_source_binding(conn)
             structure = learner_structure.build_structure(conn, root)
             verify_metadata_citations(conn, citations)
@@ -394,8 +394,11 @@ def verify_optional_projections(
         conn, root, required=require_historical_catalogue or any(key in manifest for key in codh_catalogue.COUNT_FIELDS)
     )
     priority = learner_priority.verify_priority(
-        conn, root, required=require_priority_cohort or any(key in manifest for key in learner_priority.COUNT_FIELDS)
+        conn, root, required=require_priority_cohort or any(key in manifest for key in learner_priority.COUNT_FIELDS),
+        extended=manifest.get("priorityFrequentNonJoyoCharacters") == learner_priority.EXTENDED_NON_JOYO,
     )
+    if priority.get("priorityFrequentNonJoyoCharacters") == learner_priority.EXTENDED_NON_JOYO:
+        learner_priority.verify_card_coverage(conn)
     structure = learner_structure.verify_structure(
         conn, root,
         required=require_japanese_structure or any(key in manifest for key in learner_structure.COUNT_FIELDS),
