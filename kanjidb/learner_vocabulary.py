@@ -231,16 +231,16 @@ def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None, 
 
 
 MATCH_ASSET = "mnemonic-examples.json"
-MATCH_SHA256 = "8d10f37d0aeb244ab7e85ca83377d34a289ced2664a9fe733849846635a0c0da"
+MATCH_SHA256 = "4722053f51d2811bef473723fa91d28abcc66c6c5c4b801bededb297ff3f5d9a"
 
 
 def mnemonic_target(conn, c):
     rows = conn.execute("""
-        SELECT s.target_reference_id, s.target_selector FROM story s
+        SELECT s.target_reference_id, s.target_selector, s.text_revision FROM story s
         JOIN approved_claim a ON a.id=s.claim_id
         WHERE a.kind='mnemonic' AND a.subject_type='character' AND a.subject_literal=?
           AND a.locale='en' AND a.target_language='ja' AND a.status='approved'
-          AND a.review_state='approved' AND s.fictional=1
+          AND a.review_state='approved' AND s.fictional=1 AND s.text_revision=a.text_revision
     """, (c,)).fetchall()
     if len(rows) != 1:
         raise ValueError(f"expected one approved mnemonic for {c}")
@@ -248,20 +248,23 @@ def mnemonic_target(conn, c):
 
 
 def match_examples(conn, selected, data):
-    """Replace only the specified general example for the exact cited story sense."""
+    """Check the previous slot and exact approved scene before applying each example."""
     if not isinstance(data, bytes) or hashlib.sha256(data).hexdigest() != MATCH_SHA256:
         raise ValueError("mnemonic example evidence digest mismatch")
     evidence = json.loads(data)
     check_sources(conn, evidence)
-    compounds, replacements = {}, {}
+    compounds, matches = {}, {}
     for c, row in evidence["characters"].items():
         prior = selected.get(c)
-        if (not prior or not ("compoundReadings" in prior or "kunReading" in prior)
-                or [prior["word"], prior["reading"]] != row["previous"]):
-            raise ValueError(f"wrong prior example for {c}")
-        if mnemonic_target(conn, c) != (row["reference"], row["selector"]):
-            raise ValueError(f"mnemonic target changed for {c}")
         item = row["example"]
+        if row["previous"] is None:
+            if c in selected or "compoundReadings" not in item:
+                raise ValueError(f"mnemonic compound needs a vacant slot for {c}")
+        elif (not prior or not ("compoundReadings" in prior or "kunReading" in prior)
+              or [prior["word"], prior["reading"]] != row["previous"]):
+            raise ValueError(f"wrong prior example for {c}")
+        if mnemonic_target(conn, c) != (row["reference"], row["selector"], row["textRevision"]):
+            raise ValueError(f"mnemonic target or wording changed for {c}")
         if "compoundReadings" in item:
             compounds[c] = item
         else:
@@ -272,9 +275,9 @@ def match_examples(conn, selected, data):
                     or item["readingOffset"] != 0 or item["targetReading"] != stem):
                 raise ValueError(f"incorrect mnemonic kun reading for {c}")
             check_single_reading(conn, c, item, "kun", item["reading"], item["kunReading"])
-        replacements[c] = item
+        matches[c] = item
     check_compounds(conn, compounds)
-    return selected | replacements
+    return selected | matches
 
 
 def install(conn, root):

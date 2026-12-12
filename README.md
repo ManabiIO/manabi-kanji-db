@@ -234,14 +234,14 @@ Consumers of earlier snapshots should treat these three fields as optional.
 
 ### Vocabulary on the kanji card
 
-The learner build supplies 1,643 cards with a vocabulary example. It keeps
+The learner build supplies 1,748 cards with a vocabulary example. It keeps
 118 original examples and adds 229 compounds from sound lessons, 454 kun
 words with okurigana, 237 single-kanji words without okurigana and 605
 examples with separate readings for both kanji.
 These counts describe the initial selections. The final
 [mnemonic check](docs/mnemonic-review.md#checking-the-word-against-the-scene)
-replaces 87 examples to match the meanings taught by the stories, without
-changing the number of cards.
+replaces 100 examples and fills 105 previously empty slots. All 205 choices
+refer to the exact approved story text and its selected meaning.
 Reader can prefer an exact spelling and reading among its dictionary results.
 Individual displays depend on the matches available in the installed dictionary.
 
