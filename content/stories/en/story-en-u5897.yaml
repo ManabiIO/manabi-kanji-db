@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 増
   codepoint: U+5897
-revision: 919f15a6f7edace8af32a9ddd521706c1b3cd1f9fc999d8dbacbed1af4cfdd73
-localizedRevision: 6138d90adfa7ea1f919030cd0a528e05494df524a8b71a52591e9133e6955229
+revision: 57cb30fe9d0173a6f35111792f905d572a4efed8bffae06f8f0d1ad03f2e4045
+localizedRevision: c133c6cac9dfa9a9ffaf00d565476f431ca85e943906b5c97806e2fb93bd939a
 status: approved
-claimText: Place a cross on a base beside the rice field to mark the first row. As you add seedlings, the planted
-  rows increase beyond the marker.
+claimText: The flooded rice field reflects the sun below it. I cut a row of notches in the base of a cross. Each
+  time I open the sluice the water rises to the next mark. The depth keeps increasing.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-11'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05897-g4; strokes=kvg:05897-s10,kvg:05897-s6,kvg:05897-s7,kvg:05897-s8,kvg:05897-s9
+- reference: kanjivg-5897
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05897-g5; strokes=kvg:05897-s11,kvg:05897-s12,kvg:05897-s13,kvg:05897-s14
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 919f15a6f7edace8af32a9ddd521706c1b3cd1f9fc999d8dbacbed1af4cfdd73
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e9deaa42d6b29e5d2d9b23030140697211655a02e59919c76a12577aeb5d7690|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e9deaa42d6b29e5d2d9b23030140697211655a02e59919c76a12577aeb5d7690
-  rationale: The cross fixes a starting point from which the growing number of planted rows can be counted.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-11'
+  claimRevision: 57cb30fe9d0173a6f35111792f905d572a4efed8bffae06f8f0d1ad03f2e4045
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e9deaa42d6b29e5d2d9b23030140697211655a02e59919c76a12577aeb5d7690|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e9deaa42d6b29e5d2d9b23030140697211655a02e59919c76a12577aeb5d7690|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e9deaa42d6b29e5d2d9b23030140697211655a02e59919c76a12577aeb5d7690
+  rationale: The sun reflected below the field places the two shapes. Rising water reaches successive notches on
+    the cross, making the increase visible.
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u7530-rice-field
     authoredForm: 田
     crosswalk: null
+  - structure: kv-5897
+    occurrence: kvg:05897-g5
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
   fiction: true
-  textRevision: 6138d90adfa7ea1f919030cd0a528e05494df524a8b71a52591e9133e6955229
+  textRevision: c133c6cac9dfa9a9ffaf00d565476f431ca85e943906b5c97806e2fb93bd939a

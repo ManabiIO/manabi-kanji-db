@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 垣
   codepoint: U+57A3
-revision: 4b260071be2a37e897afdfea6b94773452d74df6a32efef8ba6b76b20837c6d8
-localizedRevision: e31fbd19f2e92056764da5362bb0279be2745992ed78890fc19a1b889d93e9b4
+revision: 08fbb862c37d932c6cf165b04ff1496bedb0d1dc09687f74f142084014bfb2ee
+localizedRevision: 6b7e4b1b051de057b619cdf11930c05488ef0f0d51b1e9838ba2817ef2b113da
 status: approved
-claimText: The sun casts a crisp shadow of the cross on its base until the gardener trims the hedge. Light pours
-  through the new gap.
+claimText: I tie two guide strings to the cross on the bank, one high and one low. The sun shines straight between
+  them. By midsummer the hedge has grown from the bottom string to the top and blocks the glare.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-11'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-57a3
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:057a3-g4; strokes=kvg:057a3-s4
+- reference: kanjivg-57a3
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:057a3-g6; strokes=kvg:057a3-s5,kvg:057a3-s6,kvg:057a3-s7,kvg:057a3-s8
+- reference: kanjivg-57a3
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:057a3-g8; strokes=kvg:057a3-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 4b260071be2a37e897afdfea6b94773452d74df6a32efef8ba6b76b20837c6d8
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:333678975428cde9d73585707e7e7b85c16082c8d6c45bc580b6499db3928c4f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:333678975428cde9d73585707e7e7b85c16082c8d6c45bc580b6499db3928c4f
-  rationale: The hedge controls where the sun and the cross on its base can cast light and shadow.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-11'
+  claimRevision: 08fbb862c37d932c6cf165b04ff1496bedb0d1dc09687f74f142084014bfb2ee
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:333678975428cde9d73585707e7e7b85c16082c8d6c45bc580b6499db3928c4f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:333678975428cde9d73585707e7e7b85c16082c8d6c45bc580b6499db3928c4f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:333678975428cde9d73585707e7e7b85c16082c8d6c45bc580b6499db3928c4f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:333678975428cde9d73585707e7e7b85c16082c8d6c45bc580b6499db3928c4f
+  rationale: Two guide strings frame the sun. When the hedge grows from the bottom string to the top it blocks the
+    glare.
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 土
     crosswalk: null
   - structure: kv-57a3
+    occurrence: kvg:057a3-g4
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-57a3
     occurrence: kvg:057a3-g6
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
+  - structure: kv-57a3
+    occurrence: kvg:057a3-g8
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
   fiction: true
-  textRevision: e31fbd19f2e92056764da5362bb0279be2745992ed78890fc19a1b889d93e9b4
+  textRevision: 6b7e4b1b051de057b619cdf11930c05488ef0f0d51b1e9838ba2817ef2b113da

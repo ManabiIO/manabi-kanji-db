@@ -8,6 +8,62 @@ Start with the exact Japanese target and the visible occurrences in the learner�
 4. For a reading mnemonic, identify the exact reading and verify it against the cited Japanese source. The stories screened in this review all targeted meanings. Historical sound roles and modern Japanese readings have their own evidence.
 5. Draft from the project’s sourced cues. A reviewer can compare another course’s treatment of the same character and give a cue-level brief to a separate author. Use original wording and scenes. Record the target, occurrence IDs, exact text revision, outcome, and reviewer.
 
+## Comparing stories that use the same cues
+
+Run the audit against a qualified standalone learner database. To compare stories
+that bind a 土 group explicitly marked on the left in KanjiVG, use
+
+```sh
+python scripts/audit_mnemonic_cues.py dist/manabi-kanji.sqlite --form 土 --position left --summary-only
+```
+
+Omit the filters to include all English character stories. Omit `--summary-only`
+to see the story, ordered labels, group IDs and strokes outside the bound groups.
+Both filters apply to the same occurrence. A 月 shape keeps its displayed form
+even when its label refers to flesh. The comparison uses the ordered pairs of
+visible form and label claim ID, retaining repeated groups. It compares only
+the selected stories and counts a stroke once even when nested cues overlap.
+
+A shared sequence is a reason to read the scenes side by side. A distinctive
+gesture, a short stroke, or a contrast in viewpoint may already separate them.
+The bound stroke count tells you which part of the drawing the review covers.
+It does not measure how well a person will remember a character.
+
+### Telling apart stories with 土 on the left
+
+At `b9ab9d9`, 36 stories bound 土 in the left position. Fourteen shared
+an ordered cue sequence with at least one other story in that set.
+For example, 坦, 場 and 壇 all used the cross on its base and dawn.
+Now a marble stays put on the level line in 坦. A jacket on the hook
+identifies a meeting place in 場. A mouth above the sun leads to a
+speaker on a podium in 壇.
+
+We also checked the meanings against public teaching examples.
+
+- [WaniKani on 均](https://www.wanikani.com/kanji/均) starts with “equal”
+  and [Kanshudo](https://www.kanshudo.com/kanji/均) with “level”. Both
+  include 平均. We chose “average” for 均 and kept “level” for
+  [坦 as in 平坦](https://www.kanshudo.com/kanji/坦). The old 均 story
+  described two horizontal strokes where one rises sharply. Now two baskets
+  hang from the wrapping hook. One holds two apples and the other six. Moving
+  two to the lighter basket leaves four in each.
+- WaniKani distinguishes [塚](https://www.wanikani.com/kanji/塚) from
+  [墳](https://www.wanikani.com/kanji/墳) with “mound” and “tomb”.
+  We selected the tomb sense of 墳 for the shell offering. 塚 keeps
+  the mound sense. Both characters can refer to burial mounds.
+- [Kanshudo on 填](https://www.kanshudo.com/kanji/填) links it to
+  [塡](https://www.kanshudo.com/kanji/塡). Both stories use clay to fill
+  holes. Look above the box to recover the spelling. There is a ten in 填
+  and a spoon in 塡.
+
+A separate agent checked [21 revised scenes](../data/coverage/mnemonic-soil-review-2026-12-11.json)
+against the Japanese drawings and source meanings. Only 均 and 墳 changed
+meaning selectors. Running the same audit on the revised learner database
+found 36 distinct sequences. The bound groups cover 299 of 405 strokes,
+up from 249. Some characters still have few cues. The story for 坪, for
+example, illustrates the size of a tsubo with roughly two tatami mats.
+Only the left side is bound. We have yet to test recall with learners.
+
 ## Recall review on December 11
 
 We found 17 English stories that printed the answer character in the scene.

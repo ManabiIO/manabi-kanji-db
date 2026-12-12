@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 塡
   codepoint: U+5861
-revision: fa144e287a3fb6bb1171bb7ef2252fc2066f39da442860f6f3ac192f34e1ea36
-localizedRevision: 26e48127db594a8d0f87ce3a8c343fea16102e23caa72a95a43135d3dff0d603
+revision: 0486cfe68b0912ea049b750b7ebc0eaf20a0e21651552d26e1fe76c17d7fb2a6
+localizedRevision: 1b42b1a53d741f23a62f424ee3043bbc770f01b03bbf0b4de1abcdc173c41401
 status: approved
-claimText: She fills in the gaps around the cross-marked base with a small spoon. The fresh clay reaches the level
-  of the old tiles.
+claimText: A spoon rests on top of a tall box with two crossbars. Rain gets in through little holes in the wood.
+  I spoon up clay from the base of the cross beside it and fill in the holes.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-11'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05861-g3; strokes=kvg:05861-s4,kvg:05861-s5
+- reference: kanjivg-5861
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05861-g5; strokes=kvg:05861-s10,kvg:05861-s6,kvg:05861-s7,kvg:05861-s8,kvg:05861-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: fa144e287a3fb6bb1171bb7ef2252fc2066f39da442860f6f3ac192f34e1ea36
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa949176345295933f329b8056e82b2e38b4b8747ef192552c5540aabbeed9f1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa949176345295933f329b8056e82b2e38b4b8747ef192552c5540aabbeed9f1
-  rationale: The spoon packs clay into the remaining spaces around the marked base.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-11'
+  claimRevision: 0486cfe68b0912ea049b750b7ebc0eaf20a0e21651552d26e1fe76c17d7fb2a6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa949176345295933f329b8056e82b2e38b4b8747ef192552c5540aabbeed9f1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa949176345295933f329b8056e82b2e38b4b8747ef192552c5540aabbeed9f1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa949176345295933f329b8056e82b2e38b4b8747ef192552c5540aabbeed9f1
+  rationale: A spoon above the barred box supplies clay to fill in the holes. The spoon distinguishes this spelling
+    from 填.
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u5315-spoon
     authoredForm: 匕
     crosswalk: null
+  - structure: kv-5861
+    occurrence: kvg:05861-g5
+    labelClaim: visual-u76ee-stroke-cue
+    authoredForm: 目
+    crosswalk: null
   fiction: true
-  textRevision: 26e48127db594a8d0f87ce3a8c343fea16102e23caa72a95a43135d3dff0d603
+  textRevision: 1b42b1a53d741f23a62f424ee3043bbc770f01b03bbf0b4de1abcdc173c41401

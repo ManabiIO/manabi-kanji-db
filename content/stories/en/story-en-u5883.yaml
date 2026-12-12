@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 境
   codepoint: U+5883
-revision: fe8049c7956ba23b19fb620f7b5425eed6b83141e10e6ba2d2b037296dbb989c
-localizedRevision: 03d06ac302450c887a37b0996446b8e7d9adc7318e309a7ece99eaa630dba528
+revision: 52958c913d0e4e4375833b863ce4309aee486b7305891cbb9a3e8b05e41d9b20
+localizedRevision: 38d5445f6d445fbeb503011ae99c25a92b0460c0f6f25c04b1f70bc3d8f81c6d
 status: approved
-claimText: A cross on a base marks the end of the orchard. The boundary starts right at its foot and runs down to
-  the stream.
+claimText: I stand astride the boundary marked by a cross on a low bank. The sun hangs just above my legs. My left
+  boot is in one country and my right boot is in another.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-11'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,22 @@ evidence:
 - reference: kanjivg-5883
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05883-g2; strokes=kvg:05883-s10,kvg:05883-s11,kvg:05883-s12,kvg:05883-s13,kvg:05883-s14,kvg:05883-s4,kvg:05883-s5,kvg:05883-s6,kvg:05883-s7,kvg:05883-s8,kvg:05883-s9
+  selector: kvg:05883-g4; strokes=kvg:05883-s4,kvg:05883-s5,kvg:05883-s6,kvg:05883-s7,kvg:05883-s8
+- reference: kanjivg-5883
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05883-g7; strokes=kvg:05883-s10,kvg:05883-s11,kvg:05883-s12,kvg:05883-s9
+- reference: kanjivg-5883
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:05883-g8; strokes=kvg:05883-s13,kvg:05883-s14
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: fe8049c7956ba23b19fb620f7b5425eed6b83141e10e6ba2d2b037296dbb989c
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4c6b9f80a541d4411285fb01463a661588cb9c7bc5255a32096ab34a17daa25c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4c6b9f80a541d4411285fb01463a661588cb9c7bc5255a32096ab34a17daa25c
-  rationale: The cross marks the orchard's end and starts a traceable boundary down to the stream.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-11'
+  claimRevision: 52958c913d0e4e4375833b863ce4309aee486b7305891cbb9a3e8b05e41d9b20
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4c6b9f80a541d4411285fb01463a661588cb9c7bc5255a32096ab34a17daa25c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4c6b9f80a541d4411285fb01463a661588cb9c7bc5255a32096ab34a17daa25c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4c6b9f80a541d4411285fb01463a661588cb9c7bc5255a32096ab34a17daa25c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4c6b9f80a541d4411285fb01463a661588cb9c7bc5255a32096ab34a17daa25c
+  rationale: Standing with the sun above the legs and a boot in each country locates a boundary between countries.
 story:
   locale: en
   originality: original
@@ -49,9 +57,19 @@ story:
     authoredForm: 土
     crosswalk: null
   - structure: kv-5883
-    occurrence: kvg:05883-g2
-    labelClaim: visual-u7adf-end
-    authoredForm: 竟
+    occurrence: kvg:05883-g4
+    labelClaim: visual-u7acb-ka-radical
+    authoredForm: 立
+    crosswalk: null
+  - structure: kv-5883
+    occurrence: kvg:05883-g7
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-5883
+    occurrence: kvg:05883-g8
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
     crosswalk: null
   fiction: true
-  textRevision: 03d06ac302450c887a37b0996446b8e7d9adc7318e309a7ece99eaa630dba528
+  textRevision: 38d5445f6d445fbeb503011ae99c25a92b0460c0f6f25c04b1f70bc3d8f81c6d

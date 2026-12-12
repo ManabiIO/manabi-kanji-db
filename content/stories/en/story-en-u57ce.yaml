@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 城
   codepoint: U+57CE
-revision: bd78e4023620d8589873752d0b402a14fc328eeb2988934873e8fd82d1332e0b
-localizedRevision: 31a62aa350924bfa696f82cbf1325176446432777f7631372b491dd567d94706
+revision: 5dc65d878cfca2364555943c906ea9cb138825a534aabcf8064d14830c1eeed9
+localizedRevision: 5e54b551439a14196cec57949ec1f6a96f12787f2b2c3a4fb57c9c831f2832b0
 status: approved
-claimText: A cross on a base shows how far the castle’s drawbridge reaches when lowered. The gatekeeper makes the
-  delivery carts stop outside the mark while the bridge comes down.
+claimText: Night falls. A tiny dot of light appears high to the right of a cross on a sloping base. Then the rest
+  of the windows light up, revealing a castle on the hill.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-11'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,17 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:057ce-g1; strokes=kvg:057ce-s1,kvg:057ce-s2,kvg:057ce-s3
+- reference: kanjivg-57ce
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:057ce-g11; strokes=kvg:057ce-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: bd78e4023620d8589873752d0b402a14fc328eeb2988934873e8fd82d1332e0b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ad6b84adcb1b2abee201e914dfde373406a9c3ffb947f0e2302b5026e757724c
-  rationale: The marker measures the travel of a castle drawbridge and tells carts where to stop.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-11'
+  claimRevision: 5dc65d878cfca2364555943c906ea9cb138825a534aabcf8064d14830c1eeed9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ad6b84adcb1b2abee201e914dfde373406a9c3ffb947f0e2302b5026e757724c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ad6b84adcb1b2abee201e914dfde373406a9c3ffb947f0e2302b5026e757724c
+  rationale: The first dot of light appears high to the right of the sloping base. The other windows reveal a castle.
 story:
   locale: en
   originality: original
@@ -44,5 +48,10 @@ story:
     labelClaim: visual-u571f-stroke-cue
     authoredForm: 土
     crosswalk: null
+  - structure: kv-57ce
+    occurrence: kvg:057ce-g11
+    labelClaim: visual-u4e36-stroke-cue
+    authoredForm: 丶
+    crosswalk: null
   fiction: true
-  textRevision: 31a62aa350924bfa696f82cbf1325176446432777f7631372b491dd567d94706
+  textRevision: 5e54b551439a14196cec57949ec1f6a96f12787f2b2c3a4fb57c9c831f2832b0
