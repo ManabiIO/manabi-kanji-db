@@ -754,7 +754,9 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
         raise ValueError("missing pinned geometry for existing explainer: " + "".join(sorted(original-seen)))
 
     for literal, (ids, _, _) in ADAPTED_DRAWINGS.items():
-        if literal in records or literal not in literals:
+        if literal not in literals:
+            continue
+        if literal in records:
             raise ValueError(f"unexpected inventory for adapted drawing {literal}")
         row = conn.execute("SELECT ids FROM japanese_structure WHERE scalar=? AND status='complete'",
                            (ord(literal),)).fetchone()
