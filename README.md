@@ -232,6 +232,51 @@ Look up the English row in `approved_claim` using the ID and both revisions,
 then follow `claim_evidence` to the cited passage and drawing occurrence.
 Consumers of earlier snapshots should treat these three fields as optional.
 
+### Vocabulary on the kanji card
+
+The learner build fills 229 empty vocabulary slots with 223 distinct
+spelling and reading pairs. It preserves the 118 existing examples. The
+card’s `example` contains the written word and its full reading. For example,
+想 and 像 both show 想像（そうぞう）. The evidence for 想 identifies そう,
+while the evidence for 像 identifies ぞう. These placements leave the 106
+independently approved reading examples in `approved_reading_example` unchanged.
+
+For each addition, the sound component already gives that exact word, whole
+reading and character reading. The Jōyō table lists the complete word under
+that on-reading, which must also occur in the kanji’s dictionary entry.
+The source table does not supply a full kana transcription of every word.
+We check the spelling and reading together against October 2026 JMdict,
+require an applicable modern sense, and use a single JmdictFurigana row
+that reconstructs both strings and assigns the reading to the target alone.
+The spelling and reading must also rank in the first 50,000 pairs in the
+pinned Jiten global sample. If several qualify for one slot, generation
+stops for review.
+
+[WaniKani on 想](https://www.wanikani.com/kanji/想) includes 想像する in its
+vocabulary list. [Kanshudo on 像](https://www.kanshudo.com/kanji/像) groups
+想像 under ゾウ. We use the same noun on both cards so a learner can
+trace the two sounds through one word. Word context also matters for
+restricted readings. [Kanshudo on 壇](https://www.kanshudo.com/kanji/壇)
+lists 土壇場 under タン. The official table indents タン and gives 土壇場
+as its example. The new card shows 土壇場（どたんば） and leaves the
+dictionary reading order intact.
+
+An independent agent checked all 229 selections. The
+[selection file](data/learner/card-vocabulary.json) ships as the
+`card-vocabulary.json` asset. Its `sources` keys resolve to the database
+references and its `characters` entries give the one-based furigana row,
+target reading, JMdict entry ID and one applicable sense number, and
+Jiten global rank. The zero-based `readingOffset` counts Unicode scalars in
+the full kana reading. In 経緯（けいい） the second い belongs to 緯, so
+the offset is 2. The verifier checks the pinned evidence, original slots,
+displayed pairs, sound examples, dictionary readings and official groups.
+To reproduce the file, use a qualified learner database and the pinned
+`JMdict_e.gz`, `JmdictFurigana-2.3.1+2026-10-25.json.zip` and `jiten-global.csv`.
+
+```sh
+python -m scripts.build_card_vocabulary LEARNER.sqlite ARCHIVE_DIRECTORY | cmp - data/learner/card-vocabulary.json
+```
+
 ### Historical print references
 
 The SQLite view `historical_form_reference` indexes CODH’s seal-script

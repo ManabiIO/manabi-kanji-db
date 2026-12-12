@@ -15,7 +15,7 @@ from urllib.request import urlopen
 
 from . import (
     codh_catalogue, codh_history, database, joyo_main_table, learner_explainer, learner_geometry, learner_kanjidic,
-    learner_priority, learner_structure,
+    learner_priority, learner_structure, learner_vocabulary,
 )
 from .learner_metadata import (
     ASSET_NAME, COMPOUND_EVIDENCE_ASSET, project_compound_readings, release_metadata,
@@ -312,6 +312,7 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
             info = learner_explainer.import_explainer(
                 conn, review, root, paths["kanji-explanations.zip"], paths["kanjivg.tar.gz"], literals,
                 ranked_characters, priority_characters=priority_characters,
+                vocabulary=learner_vocabulary.install(conn, root),
             )
             info.update(inputHashes={k: pin[0] for k, pin in INPUTS.items()}, dictionaryCharacters=len(literals))
             info.update(official | historical | catalogue | priority | structure)
@@ -569,6 +570,9 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
             f"missing={format_reading_difference(missing)}; extra={format_reading_difference(extra)}"
         )
 
+    vocabulary = learner_vocabulary.verification_inputs(conn, manifest)
+    inherited_examples = {}
+    confirmed_examples = set()
     story_fields = {"memoryAids", "unmappedMemoryAids"}
     check_stories = bool(story_fields.intersection(manifest)) or conn.execute(
         "SELECT 1 FROM sqlite_schema WHERE type='table' AND name='story'"
@@ -608,6 +612,14 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
                 raise ValueError(f"missing learner strokes for U+{scalar:04X}")
             if strokes is not None and (not isinstance(strokes, list) or len(strokes) > MAX_EXPLAINER_STROKES):
                 raise ValueError(f"invalid learner strokes for U+{scalar:04X}: maximum {MAX_EXPLAINER_STROKES}")
+            if vocabulary is not None:
+                c = chr(scalar)
+                if c in vocabulary:
+                    if record.get("example") != learner_vocabulary.example(record, vocabulary[c]):
+                        raise ValueError(f"incorrect card vocabulary example for {c}")
+                    confirmed_examples.add(c)
+                elif record.get("example") is not None:
+                    inherited_examples[c] = record["example"]
             story = stories.get(chr(scalar))
             expected_text = None
             if story and learner_explainer.story_matches_drawing(record, story[1]):
@@ -648,6 +660,13 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
     if version is not None and (type(manifest.get("projectedVisualNames")) is not int
                                 or projected_names != manifest["projectedVisualNames"]):
         raise ValueError("projected visual-name count differs from the manifest")
+    if vocabulary is not None:
+        if confirmed_examples != vocabulary.keys():
+            raise ValueError("missing card vocabulary glyph")
+        totals = learner_vocabulary.counts(inherited_examples, vocabulary)
+        if any(manifest[k] != v for k, v in totals.items()):
+            raise ValueError("card vocabulary counts differ from the manifest")
+        counts.update(totals)
     if check_stories:
         story_counts = {"memoryAids": displayed_stories, "unmappedMemoryAids": len(stories) - displayed_stories}
         if any(type(manifest.get(k)) is not int or manifest[k] != v for k, v in story_counts.items()):
