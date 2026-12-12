@@ -1,0 +1,66 @@
+---
+id: story-en-u73ed-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 班
+  codepoint: U+73ED
+revision: 63560b6b614b77b0e3427ee08def9b66dc8aa2aef17f5f089b0af1cb97046c45
+localizedRevision: aa04d1c7b9a3b3e3b9d9459979102326abef67e127955133cb86d510a160fd42
+status: candidate
+claimText: At camp each cooking squad gets one knife. I can always pick out our squad’s knife by the two strips
+  of jade, one on each side of the handle.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='班']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-73ed
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:073ed-g1; strokes=kvg:073ed-s1,kvg:073ed-s2,kvg:073ed-s3,kvg:073ed-s4
+- reference: kanjivg-73ed
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:073ed-g3; strokes=kvg:073ed-s5,kvg:073ed-s6
+- reference: kanjivg-73ed
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:073ed-g4; strokes=kvg:073ed-s10,kvg:073ed-s7,kvg:073ed-s8,kvg:073ed-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='班']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-73ed
+    occurrence: kvg:073ed-g1
+    labelClaim: visual-u7389-jade
+    authoredForm: 王
+    crosswalk: null
+  - structure: kv-73ed
+    occurrence: kvg:073ed-g3
+    labelClaim: visual-u5202-knife
+    authoredForm: 刂
+    crosswalk: null
+  - structure: kv-73ed
+    occurrence: kvg:073ed-g4
+    labelClaim: visual-u7389-jade
+    authoredForm: 王
+    crosswalk: null
+  fiction: true
+  textRevision: aa04d1c7b9a3b3e3b9d9459979102326abef67e127955133cb86d510a160fd42

@@ -1,0 +1,66 @@
+---
+id: story-en-u985e-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 類
+  codepoint: U+985E
+revision: d03ea3cec2e901763be3e9364bb37121a58e56fb03b478e4db0a345b0948b0cf
+localizedRevision: 5c866febe3bafaf204a0be194c54dd05fd99d6e21c0238586cf7ff07e8dcb7a6
+status: candidate
+claimText: The rice catalog is as big as a dictionary. Each page shows a different variety, from short white grains
+  to long purple ones.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='類']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-985e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0985e-g2; strokes=kvg:0985e-s1,kvg:0985e-s2,kvg:0985e-s3,kvg:0985e-s4,kvg:0985e-s5,kvg:0985e-s6
+- reference: kanjivg-985e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0985e-g3; strokes=kvg:0985e-s7,kvg:0985e-s8,kvg:0985e-s9
+- reference: kanjivg-985e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0985e-g4; strokes=kvg:0985e-s10,kvg:0985e-s11,kvg:0985e-s12,kvg:0985e-s13,kvg:0985e-s14,kvg:0985e-s15,kvg:0985e-s16,kvg:0985e-s17,kvg:0985e-s18
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='類']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-985e
+    occurrence: kvg:0985e-g2
+    labelClaim: visual-u7c73-radical-cue
+    authoredForm: 米
+    crosswalk: null
+  - structure: kv-985e
+    occurrence: kvg:0985e-g3
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
+  - structure: kv-985e
+    occurrence: kvg:0985e-g4
+    labelClaim: visual-u9801-page
+    authoredForm: 頁
+    crosswalk: null
+  fiction: true
+  textRevision: 5c866febe3bafaf204a0be194c54dd05fd99d6e21c0238586cf7ff07e8dcb7a6

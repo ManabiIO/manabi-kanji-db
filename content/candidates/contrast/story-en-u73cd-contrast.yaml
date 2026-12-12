@@ -1,0 +1,66 @@
+---
+id: story-en-u73cd-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 珍
+  codepoint: U+73CD
+revision: dead124a4d8cc5d66cb539e1f6fb919132feb1c997cf9c078c17b5b06d611a8f
+localizedRevision: 166809e0f1798fe47911b7ea265786dc3154d8bf4cd3ce0884d72ae8d56d18b9
+status: candidate
+claimText: Only one person at the auction spots the three slanting strokes on the jade cup. That tiny maker’s
+  mark makes it exceptionally rare.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='珍']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-73cd
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:073cd-g1; strokes=kvg:073cd-s1,kvg:073cd-s2,kvg:073cd-s3,kvg:073cd-s4
+- reference: kanjivg-73cd
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:073cd-g3; strokes=kvg:073cd-s5,kvg:073cd-s6
+- reference: kanjivg-73cd
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:073cd-g4; strokes=kvg:073cd-s7,kvg:073cd-s8,kvg:073cd-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='珍']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-73cd
+    occurrence: kvg:073cd-g1
+    labelClaim: visual-u7389-jade
+    authoredForm: 王
+    crosswalk: null
+  - structure: kv-73cd
+    occurrence: kvg:073cd-g3
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  - structure: kv-73cd
+    occurrence: kvg:073cd-g4
+    labelClaim: visual-u5f61-stroke-cue
+    authoredForm: 彡
+    crosswalk: null
+  fiction: true
+  textRevision: 166809e0f1798fe47911b7ea265786dc3154d8bf4cd3ce0884d72ae8d56d18b9

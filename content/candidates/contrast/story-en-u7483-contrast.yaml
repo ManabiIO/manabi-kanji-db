@@ -1,0 +1,66 @@
+---
+id: story-en-u7483-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 璃
+  codepoint: U+7483
+revision: 574cae9f68446345408a52bfeee9afe98092a0c309eddc1219d3dafde113d4e5
+localizedRevision: 8e0089fe80d97a931349820505445cb711fe692628efba626e1618b378fb95c8
+status: candidate
+claimText: I set a piece of jade in an open box lined with blue silk. The crossed stitches in the silk show through
+  the stone’s thin, glassy edge.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='璃']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-7483
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07483-g1; strokes=kvg:07483-s1,kvg:07483-s2,kvg:07483-s3,kvg:07483-s4
+- reference: kanjivg-7483
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07483-g5; strokes=kvg:07483-s7,kvg:07483-s8
+- reference: kanjivg-7483
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07483-g7; strokes=kvg:07483-s10,kvg:07483-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='璃']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-7483
+    occurrence: kvg:07483-g1
+    labelClaim: visual-u7389-jade
+    authoredForm: 王
+    crosswalk: null
+  - structure: kv-7483
+    occurrence: kvg:07483-g5
+    labelClaim: visual-u4e42-stroke-cue
+    authoredForm: 乂
+    crosswalk: null
+  - structure: kv-7483
+    occurrence: kvg:07483-g7
+    labelClaim: visual-u51f5-stroke-cue
+    authoredForm: 凵
+    crosswalk: null
+  fiction: true
+  textRevision: 8e0089fe80d97a931349820505445cb711fe692628efba626e1618b378fb95c8

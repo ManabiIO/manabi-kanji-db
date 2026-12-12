@@ -1,0 +1,66 @@
+---
+id: story-en-u984d-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 額
+  codepoint: U+984D
+revision: e2d6d2f9d982449526877a2b6e821efa74c12a401f02cd093d5e9b910adc43d1
+localizedRevision: 3ca56c9512a6b33104d8a069af8a0d0cc47b03a6266078ba0fed1c7e30641817
+status: candidate
+claimText: Each time I duck under the low roof, I tuck my head a little lower. The first time left a red stripe
+  across my forehead, just above my eyebrows.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='額']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-984d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0984d-g2; strokes=kvg:0984d-s1,kvg:0984d-s2,kvg:0984d-s3
+- reference: kanjivg-984d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0984d-g4; strokes=kvg:0984d-s4,kvg:0984d-s5,kvg:0984d-s6,kvg:0984d-s7,kvg:0984d-s8,kvg:0984d-s9
+- reference: kanjivg-984d
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0984d-g7; strokes=kvg:0984d-s10,kvg:0984d-s11,kvg:0984d-s12,kvg:0984d-s13,kvg:0984d-s14,kvg:0984d-s15,kvg:0984d-s16,kvg:0984d-s17,kvg:0984d-s18
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='額']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-984d
+    occurrence: kvg:0984d-g2
+    labelClaim: visual-u5b80-roof
+    authoredForm: 宀
+    crosswalk: null
+  - structure: kv-984d
+    occurrence: kvg:0984d-g4
+    labelClaim: visual-u5404-each
+    authoredForm: 各
+    crosswalk: null
+  - structure: kv-984d
+    occurrence: kvg:0984d-g7
+    labelClaim: visual-u9801-head
+    authoredForm: 頁
+    crosswalk: null
+  fiction: true
+  textRevision: 3ca56c9512a6b33104d8a069af8a0d0cc47b03a6266078ba0fed1c7e30641817
