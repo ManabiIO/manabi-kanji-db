@@ -11,7 +11,7 @@ Start with the exact Japanese target and the visible occurrences in the learner�
 ## Checking the word against the scene
 
 The [example matches](../data/learner/mnemonic-examples.json) replace
-50 general vocabulary choices after the ranked selections run. A word
+87 general vocabulary choices after the ranked selections run. A word
 can be common and have the right reading while still cueing an unrelated
 sense. Compare the action in the scene with the word the reader will see.
 
@@ -32,7 +32,7 @@ sense. Compare the action in the scene with the word the reader will see.
 | 親 a father at the gate | 親しい | 親（おや） | The actor is a parent. |
 | 都 village and skyline | 都合 | 都会（とかい） | The scene contrasts the village and the city. |
 
-The table shows the first 14 selections. The next 36 use the same
+The table shows the first 14 selections. The remaining 73 use the same
 evidence checks. These cases explain the decisions a frequency ranking
 alone cannot make.
 
@@ -51,6 +51,18 @@ alone cannot make.
   includes 呪文 and 呪う. [WaniKani](https://www.wanikani.com/kanji/呪)
   also includes 呪う. The words spoken by the stone mouth unlock a gate.
   Choose 呪文（じゅもん）for this spell. Nobody is being cursed.
+* **Count the right thing.** [WaniKani on 匹](https://www.wanikani.com/kanji/匹)
+  includes 一匹. Reader’s rabbit keeper now gets 数匹（すうひき）,
+  “several animals,” in place of 匹敵, “to rival.” The evidence for
+  数匹 supports ひき in that word. The counter changes sound in 一匹（いっぴき）.
+* **Select the sense within the word.** The rope maker uses 麻（あさ）.
+  JMdict entry 1524290 distinguishes the plant in sense 1 from fiber
+  in sense 2. The story specifically uses the fiber. For 源 the river
+  leads to 源（みなもと）, its source, instead of 資源, resources.
+* **Check how something is carried.** The hand in 提 holds a lantern
+  hanging down, as in 提げる（さげる）. The nurse in 担 carries a
+  gosling in one hand. 担ぐ would put it on her shoulder. Leave that
+  card for a joint story and word review.
 * **Revisit the story.** [Kanshudo on 計](https://www.kanshudo.com/kanji/計)
   includes 計る and [WaniKani](https://www.wanikani.com/kanji/計) includes
   計画. For measuring a wrist, 測る is the usual spelling. Keep 計画 and
@@ -70,8 +82,8 @@ python -m scripts.build_mnemonic_examples LEARNER.sqlite ARCHIVE_DIRECTORY | cmp
 ### Reviewing the proposed replacement stories
 
 The [contrast candidates](../content/candidates/contrast) remain outside
-the learner export. Check the eight visual labels before approving stories
-that use them. Each label cites its own KANJIDIC2 gloss and the Japanese
+the learner export. Check the ten visual labels before approving stories
+that use them. Each label cites its dictionary or radical source and the Japanese
 stroke groups where it appears. A visual cue alone makes no historical
 claim. When accepting a replacement, retire the previous approval for that
 character and locale so the learner still gets a single story.
@@ -104,8 +116,59 @@ character and locale so the learner still gets a single story.
   a poor fit for 書籍. Reconsider those examples with the proposed scenes
   before approval.
 
-We checked the 72 proposed replacements against all 3,136 English stories.
-In the approved set, 45 of those 72 had the same ordered sequence of visible
+### When the smaller shape gives the wrong hint
+
+**頁 and 貝.** In 頭, 顔 and 額, all nine strokes on the right belong
+to 頁. The seven-stroke 貝 inside it led to three shell stories. The
+[WaniKani lessons for 頭](https://www.wanikani.com/kanji/頭),
+[顔](https://www.wanikani.com/kanji/顔) and [額](https://www.wanikani.com/kanji/額)
+reuse a single component for the full right side. We checked the extent of
+that component and chose our own cue from Japanese radical data.
+
+In the drafts, a beanbag hat covers the **head** in 頭. Three strokes on
+the front of a painted head reveal a familiar **face** in 顔. A low roof
+leaves a mark just above the eyebrows on the **forehead** in 額. In 顎
+both mouths on the puppet’s head snap shut on one **jaw**. Check both
+口 occurrences separately.
+
+The “head” label selects one of two meanings in row 280 of
+[Kanji Alive’s Japanese Radicals](https://kanjialive.com/credits/)
+([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+[Unicode radical 181](../sources/CJKRadicals-17.0.0.txt) maps ⾴ to 頁.
+KANJIDIC2 gives “page” and “leaf” for the standalone character. The
+drafts use “head” 22 times, including all 13 occurrences where Reader
+already displays that meaning. In 頃, 須, 顕 and 類 a page does useful
+work. Hold the page up to the sun in 顕 to see a watermark appear.
+These fictional uses do not determine a component’s historical role.
+
+**王 and 玉.** The lessons from [WaniKani on 理](https://www.wanikani.com/kanji/理) and
+[現](https://www.wanikani.com/kanji/現) use the standalone 王 cue.
+Reader already explains the jade connection on both cards. The drafts
+retain 王 as drawn and use the 玉 label only on specific groups where
+the Japanese source records 玉 as the original form. In 班 a camp squad
+identifies its knife by two jade inlays. In 斑 two jade tiles frame
+letters on a sign. One has a permanent dark spot. Highlight the two
+four-stroke groups separately and check what stands between them.
+
+### Reproducing the comparison
+
+Run the project validator first, then compare the local drafts with a
+qualified learner database. The comparison leaves all stored claims intact.
+
+```sh
+python -m kanjidb validate
+python scripts/audit_mnemonic_cues.py LEARNER.sqlite --compare-candidates --summary-only
+```
+
+Omit `--summary-only` to read both versions and see the example word,
+exact group IDs and labels. A `meaningLabel` beside a proposed cue comes
+from the same group in Reader. A sound label or a group nested inside
+that group cannot supply this field. Compare the images even if two
+labels differ only slightly. A tree in 格 can be a useful visual cue
+alongside a wood label.
+
+We checked the 108 proposed replacements against all 3,136 English stories.
+In the approved set, 64 of those 108 had the same ordered sequence of visible
 forms and label IDs as at least one other character. Substituting all the
 drafts in memory leaves four such cases. Repeated occurrences count
 separately. This check ignores unbound strokes, so the next step is to
@@ -118,11 +181,11 @@ compare the scenes.
 | 司 and 否 | The line above the director’s mouth jumps when the director speaks. The witness’s denial prompts a line through a statement. |
 | 本, 未 and 末 | Look for the short mark near the base, the short stripe at the top or the wide upper branch. All three use the same tree label. |
 
-Together the proposed groups cover 729 of 822 strokes, compared with 413
+Together the proposed groups cover 1,189 of 1,324 strokes, compared with 713
 in the corresponding approved stories. All 24 jōyō characters with a
 non-root 竹 group in this drawing set would gain a bamboo cue. The
-[candidate tests](../tests/test_mnemonic_candidates.py) check the eight
-new labels against their dictionary senses and drawings and catch overlap.
+[candidate tests](../tests/test_mnemonic_candidates.py) check the ten
+new labels against their sources and drawings and catch overlap.
 These comparisons measure the coverage of the drawings. They cannot
 establish a learning advantage.
 
