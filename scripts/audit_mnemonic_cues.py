@@ -1,0 +1,104 @@
+"""Find English stories with the same drawing cues in a standalone learner database."""
+from __future__ import annotations
+
+import argparse
+from collections import defaultdict
+from contextlib import closing
+import json
+from pathlib import Path
+import sqlite3
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from kanjidb import learner, learner_explainer
+
+
+def describe_card(record, bindings, labels):
+    """Count each stroke once, even for nested groups. Keep repeated labels in order."""
+    groups = {group["id"]: group for group in record["groups"]}
+    covered = set()
+    cues = []
+    for (group_id, form, _), (label_id, text) in zip(bindings, labels, strict=True):
+        group = groups[group_id]
+        covered.update(group["strokes"])
+        cues.append({"group": group_id, "form": form, "position": group["attributes"].get("position"),
+                     "labelClaim": label_id, "label": text})
+    return {"character": record["character"], "story": record["memoryAid"], "cues": cues,
+            "boundStrokes": len(covered), "totalStrokes": len(record["strokes"]),
+            "unboundStrokeIDs": [stroke["id"] for i, stroke in enumerate(record["strokes"]) if i not in covered]}
+
+
+def summarize(cards, *, form=None, position=None):
+    selected = []
+    peers = defaultdict(list)
+    for card in sorted(cards, key=lambda row: row["character"]):
+        if not any((form is None or cue["form"] == form) and
+                   (position is None or cue["position"] == position) for cue in card["cues"]):
+            continue
+        selected.append(card)
+        key = tuple((cue["form"], cue["labelClaim"]) for cue in card["cues"])
+        peers[key].append(card["character"])
+    shared = [chars for chars in peers.values() if len(chars) > 1]
+    shared.sort(key=lambda chars: (-len(chars), chars))
+    return {"form": form, "position": position, "storyCount": len(selected),
+            "boundStrokes": sum(c["boundStrokes"] for c in selected),
+            "totalStrokes": sum(c["totalStrokes"] for c in selected),
+            "storiesWithSharedCues": sum(map(len, shared)), "sharedSequences": shared,
+            "characters": selected}
+
+
+def audit(conn, *, form=None, position=None):
+    """Check the actual displayed stories and their citations before comparing them."""
+    stories = learner_explainer.approved_memory_aids(conn)
+    labels = defaultdict(list)
+    for literal, label_id, text in conn.execute("""
+        SELECT s.subject_literal, label.id, label.text
+        FROM story_occurrence b
+        JOIN approved_claim s ON s.id=b.claim_id
+        JOIN approved_claim label ON label.id=b.label_claim_id AND label.locale=s.locale
+        WHERE s.kind='mnemonic' AND s.locale='en' AND s.subject_type='character'
+        ORDER BY s.subject_literal,b.ordinal
+    """):
+        labels[literal].append((label_id, text))
+
+    cards = []
+    limit = learner.MAX_EXPLAINER_BLOCK_BYTES
+    for block_id, size, payload in learner.lookup_payload_rows(conn, "explainer_block", "id", limit):
+        block = learner.decode_lookup_payload(payload, size, f"explainer block {block_id}", max_decoded=limit)
+        for scalar, offset, length in conn.execute("""
+            SELECT scalar, byte_offset, byte_length FROM explainer_glyph WHERE block_id=?
+        """, (block_id,)):
+            literal = chr(scalar)
+            if offset < 0 or not 0 < length <= learner.MAX_EXPLAINER_GLYPH_BYTES or offset + length > len(block):
+                raise ValueError(f"invalid learner glyph range for {literal}")
+            record = json.loads(block[offset:offset + length])
+            if record["character"] != literal:
+                raise ValueError(f"wrong drawing for {literal}")
+            story = stories.pop(literal, None)
+            if story is None and record.get("memoryAid") is None:
+                continue
+            if (not story or record.get("memoryAid") != story[0]
+                    or not learner_explainer.story_matches_drawing(record, story[1])):
+                raise ValueError(f"unmapped or inconsistent memory aid for {literal}")
+            cards.append(describe_card(record, story[1], labels[literal]))
+    if stories:
+        raise ValueError(f"missing learner drawing for {min(stories)}")
+    return summarize(cards, form=form, position=position)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("database", type=Path)
+    parser.add_argument("--form", help="exact visible form in a bound group, e.g. 土")
+    parser.add_argument("--position", help="KanjiVG position of the same bound group, e.g. left")
+    parser.add_argument("--summary-only", action="store_true", help="omit individual cards")
+    args = parser.parse_args()
+    try:
+        path = args.database.resolve(strict=True)
+        with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as conn:
+            report = audit(conn, form=args.form, position=args.position)
+    except (OSError, sqlite3.Error, ValueError) as exc:
+        parser.error(str(exc))
+    if args.summary_only:
+        report.pop("characters")
+    print(json.dumps(report, ensure_ascii=False, indent=2))

@@ -8,6 +8,7 @@ import unittest
 import zlib
 
 from kanjidb import learner, learner_explainer, learner_kanjidic
+from scripts.audit_mnemonic_cues import audit as audit_mnemonic_cues
 
 
 class LearnerVerificationTests(unittest.TestCase):
@@ -124,6 +125,19 @@ class LearnerVerificationTests(unittest.TestCase):
                            groups=[{"id": "left", "attributes": {"element": "木"}, "strokes": [0]},
                                    {"id": "right", "attributes": {"element": "木"}, "strokes": [1]}])
         self.replace_explainer_record(self.record)
+
+    def test_story_cue_audit_requires_displayed_text_and_matching_groups(self):
+        self.install_story()
+        report = audit_mnemonic_cues(self.conn, form="木")
+        self.assertEqual((report["storyCount"], report["boundStrokes"], report["totalStrokes"]), (1, 2, 2))
+        self.assertEqual([x["group"] for x in report["characters"][0]["cues"]], ["left", "right"])
+        self.replace_explainer_record(self.record | {"memoryAid": "Stale text"})
+        with self.assertRaisesRegex(ValueError, "inconsistent memory aid"):
+            audit_mnemonic_cues(self.conn)
+        self.record["groups"][1]["strokes"] = [0]
+        self.replace_explainer_record(self.record)
+        with self.assertRaisesRegex(ValueError, "inconsistent memory aid"):
+            audit_mnemonic_cues(self.conn, form="土")
 
     def test_memory_aid_must_match_reviewed_text_and_each_occurrence(self):
         self.install_story()

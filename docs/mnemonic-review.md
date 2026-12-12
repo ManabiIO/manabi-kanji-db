@@ -8,6 +8,27 @@ Start with the exact Japanese target and the visible occurrences in the learner�
 4. For a reading mnemonic, identify the exact reading and verify it against the cited Japanese source. The stories screened in this review all targeted meanings. Historical sound roles and modern Japanese readings have their own evidence.
 5. Draft from the project’s sourced cues. A reviewer can compare another course’s treatment of the same character and give a cue-level brief to a separate author. Use original wording and scenes. Record the target, occurrence IDs, exact text revision, outcome, and reviewer.
 
+## Comparing stories that use the same cues
+
+Run the audit against a qualified standalone learner database. To compare stories
+that bind a 土 group explicitly marked on the left in KanjiVG, use
+
+```sh
+python scripts/audit_mnemonic_cues.py dist/manabi-kanji.sqlite --form 土 --position left --summary-only
+```
+
+Omit the filters to include all English character stories. Omit `--summary-only`
+to see the story, ordered labels, group IDs and strokes outside the bound groups.
+Both filters apply to the same occurrence. A 月 shape keeps its displayed form
+even when its label refers to flesh. The comparison uses the ordered pairs of
+visible form and label claim ID, retaining repeated groups. It compares only
+the selected stories and counts a stroke once even when nested cues overlap.
+
+A shared sequence is a reason to read the scenes side by side. A distinctive
+gesture, a short stroke, or a contrast in viewpoint may already separate them.
+The bound stroke count tells you which part of the drawing the review covers.
+It does not measure how well a person will remember a character.
+
 ## Recall review on December 11
 
 We found 17 English stories that printed the answer character in the scene.
