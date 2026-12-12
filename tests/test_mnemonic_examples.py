@@ -120,6 +120,11 @@ class MnemonicExamplesTests(unittest.TestCase):
             self.assertEqual((item["word"], item["reading"], str(item["entryID"]), item["sense"]), MATCHES[c])
             self.assertTrue(0 < item["globalRank"] <= 50000)
         self.assertEqual(rows["交"]["example"]["sense"], 2)
+        # The rope is made of hemp fiber, not the growing plant.
+        self.assertEqual((rows["麻"]["example"]["entryID"], rows["麻"]["example"]["sense"]),
+                         (1524290, 2))
+        self.assertEqual(rows["匹"]["example"]["compoundReadings"], ["すう", "ひき"])
+        self.assertEqual(rows["退"]["example"]["kunReading"], "しりぞ.く")
         self.assertEqual(rows["写"]["example"]["word"], "写す")
         self.assertEqual(rows["楽"]["example"]["word"], "音楽")
 
