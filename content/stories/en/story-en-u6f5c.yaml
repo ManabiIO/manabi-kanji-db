@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 潜
   codepoint: U+6F5C
-revision: c849306130b10ad141c62377fe84fa1993e0167b135bcae555e011054c7adb47
-localizedRevision: 96ea2b4a1fe2f1044dca4732a7ff1d8a7efe2a4b4b99eac6ce6a73a0eec7eb29
+revision: 59e8f4506deed2fe78f0e36d7fdae0be944226a5cdee33b77e816bf59c5c5476
+localizedRevision: 434efe63773cbcccfcc92472447f3413a529709329e4654ffb0d427c3d491fd3
 status: approved
-claimText: From the pier I watch the big stone break the water. Once fully submerged, it leaves only a widening
-  ring.
+claimText: Two big divers stand side by side on a raft. The sun shines in the water below them. They jump together
+  and submerge, shattering the reflection.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,22 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06f5c-g5; strokes=kvg:06f5c-s5,kvg:06f5c-s6,kvg:06f5c-s7
+- reference: kanjivg-6f5c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06f5c-g7; strokes=kvg:06f5c-s10,kvg:06f5c-s11,kvg:06f5c-s9
+- reference: kanjivg-6f5c
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:06f5c-g8; strokes=kvg:06f5c-s12,kvg:06f5c-s13,kvg:06f5c-s14,kvg:06f5c-s15
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: c849306130b10ad141c62377fe84fa1993e0167b135bcae555e011054c7adb47
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a60b49d70e85ae710787add9619d6f085c0d56e6134a6023c7e57baa641dc151|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a60b49d70e85ae710787add9619d6f085c0d56e6134a6023c7e57baa641dc151
-  rationale: Water covers the big stone and leaves only the surface ripple visible.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: 59e8f4506deed2fe78f0e36d7fdae0be944226a5cdee33b77e816bf59c5c5476
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a60b49d70e85ae710787add9619d6f085c0d56e6134a6023c7e57baa641dc151|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a60b49d70e85ae710787add9619d6f085c0d56e6134a6023c7e57baa641dc151|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a60b49d70e85ae710787add9619d6f085c0d56e6134a6023c7e57baa641dc151|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a60b49d70e85ae710787add9619d6f085c0d56e6134a6023c7e57baa641dc151
+  rationale: Two big divers stand above the reflected sun. Both disappear below the surface together, breaking up
+    the reflection.
 story:
   locale: en
   originality: original
@@ -53,5 +62,15 @@ story:
     labelClaim: visual-u5927-big
     authoredForm: 大
     crosswalk: null
+  - structure: kv-6f5c
+    occurrence: kvg:06f5c-g7
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
+  - structure: kv-6f5c
+    occurrence: kvg:06f5c-g8
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
   fiction: true
-  textRevision: 96ea2b4a1fe2f1044dca4732a7ff1d8a7efe2a4b4b99eac6ce6a73a0eec7eb29
+  textRevision: 434efe63773cbcccfcc92472447f3413a529709329e4654ffb0d427c3d491fd3

@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 温
   codepoint: U+6E29
-revision: 6ef891a7e864df3738b78d0bb5040cf0d620f46a09014352547ad6556fd0900d
-localizedRevision: df8e606801ebff0c8f2c88137eee6484d84087c5ddc3a119a52e56c955093644
+revision: 579ea8dadeb4ac257405af174cff94f5c54acd634b1f8e94e9e5f7409612fe0c
+localizedRevision: fc419456278bf6150723bd8f104b2240a27cf2b5883a14de9e58a52776f176b5
 status: approved
-claimText: Water in the black basin warms in the sun. The cat dips a paw and stays instead of jumping back.
+claimText: The sun shines down on a plate of water. The cat tests it with one paw, then settles both front paws
+  in the warm water.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06e29-g3; strokes=kvg:06e29-s4,kvg:06e29-s5,kvg:06e29-s6,kvg:06e29-s7
+- reference: kanjivg-6e29
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06e29-g4; strokes=kvg:06e29-s10,kvg:06e29-s11,kvg:06e29-s12,kvg:06e29-s8,kvg:06e29-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 6ef891a7e864df3738b78d0bb5040cf0d620f46a09014352547ad6556fd0900d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d7efbc14b22e89638c187b8ae362f4c08f67c456c5d2a1ffd3a0aa1644a8fb60|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d7efbc14b22e89638c187b8ae362f4c08f67c456c5d2a1ffd3a0aa1644a8fb60
-  rationale: The sun warms the water, and the cat's reaction makes the change tangible.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: 579ea8dadeb4ac257405af174cff94f5c54acd634b1f8e94e9e5f7409612fe0c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d7efbc14b22e89638c187b8ae362f4c08f67c456c5d2a1ffd3a0aa1644a8fb60|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d7efbc14b22e89638c187b8ae362f4c08f67c456c5d2a1ffd3a0aa1644a8fb60|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d7efbc14b22e89638c187b8ae362f4c08f67c456c5d2a1ffd3a0aa1644a8fb60
+  rationale: Sunlight heats the water on a plate. The cat tests the temperature and then rests both paws in the
+    warm water.
 story:
   locale: en
   originality: original
@@ -52,5 +58,10 @@ story:
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
+  - structure: kv-6e29
+    occurrence: kvg:06e29-g4
+    labelClaim: visual-u76bf-radical-cue
+    authoredForm: 皿
+    crosswalk: null
   fiction: true
-  textRevision: df8e606801ebff0c8f2c88137eee6484d84087c5ddc3a119a52e56c955093644
+  textRevision: fc419456278bf6150723bd8f104b2240a27cf2b5883a14de9e58a52776f176b5

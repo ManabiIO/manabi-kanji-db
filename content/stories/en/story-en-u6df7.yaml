@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 混
   codepoint: U+6DF7
-revision: 6deb4861f9920821bbfb2d06e2b1422b0d800a8d3539277805c8bf88f29e1e74
-localizedRevision: 9112ad61f7ac511594ebc621500e974942f447dec08dac0942f9941c0acab66e
+revision: 22b364adb2ba6114c4396c551dd89d5f398f1e2c5f019f0126c89b928194d52d
+localizedRevision: faeadb280c045f91cb6b423b49cdc617b813177aaa57b572235ccc726ea5e5a7
 status: approved
-claimText: The sun warms juice in one jug while I pour cool water into it. They mix into a single pale drink.
+claimText: In the sun I compare two glasses of water, one dyed blue and one yellow. I mix them in a pitcher. Green
+  light spills across the table.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +30,17 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06df7-g3; strokes=kvg:06df7-s4,kvg:06df7-s5,kvg:06df7-s6,kvg:06df7-s7
+- reference: kanjivg-6df7
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06df7-g4; strokes=kvg:06df7-s10,kvg:06df7-s11,kvg:06df7-s8,kvg:06df7-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 6deb4861f9920821bbfb2d06e2b1422b0d800a8d3539277805c8bf88f29e1e74
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4fd8a832d99d92876b96ec9267cd53229e73e0437fdf47616432517293e202cd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4fd8a832d99d92876b96ec9267cd53229e73e0437fdf47616432517293e202cd
-  rationale: Water mixes with the sun-warmed drink, giving the change a visible result.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: 22b364adb2ba6114c4396c551dd89d5f398f1e2c5f019f0126c89b928194d52d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4fd8a832d99d92876b96ec9267cd53229e73e0437fdf47616432517293e202cd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4fd8a832d99d92876b96ec9267cd53229e73e0437fdf47616432517293e202cd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4fd8a832d99d92876b96ec9267cd53229e73e0437fdf47616432517293e202cd
+  rationale: Comparing the two colors in the sun makes their change to green visible as the waters mix.
 story:
   locale: en
   originality: original
@@ -52,5 +57,10 @@ story:
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
+  - structure: kv-6df7
+    occurrence: kvg:06df7-g4
+    labelClaim: visual-u6bd4-radical-cue
+    authoredForm: 比
+    crosswalk: null
   fiction: true
-  textRevision: 9112ad61f7ac511594ebc621500e974942f447dec08dac0942f9941c0acab66e
+  textRevision: faeadb280c045f91cb6b423b49cdc617b813177aaa57b572235ccc726ea5e5a7

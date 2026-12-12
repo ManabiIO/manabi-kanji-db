@@ -5,23 +5,23 @@ subject:
   type: character
   literal: 添
   codepoint: U+6DFB
-revision: f6e7e08b97aec2d3bc3ec4163117326b0017499db42e7a25897bd19f78173fd0
-localizedRevision: a5938d3fa2c6f361887fe84186087a7ab596e82eb3c648ddd7bd47a7efe0b016
+revision: f87b1f0167c242722564492851f568bdf3e21f7535a3ee321c3c097d08b3badc
+localizedRevision: 33ecef0a4fab1bbc3b2ed2b0f6c4f30d16bdfe16e422774e7aa490eb69849d56
 status: approved
-claimText: The cook pours water into the big soup bowl, then garnishes it with one strip of pepper so the plain
-  surface gets a bright edge.
+claimText: I cut a big heart out of red paper. A dab of water wakes up the glue on the back. I attach the heart
+  to the bottom of my letter.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='添']/reading_meaning/rmgroup[1]/meaning[9]
+  selector: character[literal='添']/reading_meaning/rmgroup[1]/meaning[7]
 - reference: kanjivg-6dfb
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -30,18 +30,23 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06dfb-g5; strokes=kvg:06dfb-s5,kvg:06dfb-s6,kvg:06dfb-s7
+- reference: kanjivg-6dfb
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06dfb-g6; strokes=kvg:06dfb-s10,kvg:06dfb-s11,kvg:06dfb-s8,kvg:06dfb-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: f6e7e08b97aec2d3bc3ec4163117326b0017499db42e7a25897bd19f78173fd0
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d38c35bf4c2f0ef2136d809f373b55cbdf4973a1418d3c58f38318b411fac81|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d38c35bf4c2f0ef2136d809f373b55cbdf4973a1418d3c58f38318b411fac81
-  rationale: The large bowl of water-based soup gains a clearly separate strip as garnish.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: f87b1f0167c242722564492851f568bdf3e21f7535a3ee321c3c097d08b3badc
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d38c35bf4c2f0ef2136d809f373b55cbdf4973a1418d3c58f38318b411fac81|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d38c35bf4c2f0ef2136d809f373b55cbdf4973a1418d3c58f38318b411fac81|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d38c35bf4c2f0ef2136d809f373b55cbdf4973a1418d3c58f38318b411fac81
+  rationale: A dab of water makes the big paper heart stick at the bottom of a letter. Attaching it recalls the
+    sense used in 添付.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='添']/reading_meaning/rmgroup[1]/meaning[9]
+  targetSelector: character[literal='添']/reading_meaning/rmgroup[1]/meaning[7]
   occurrences:
   - structure: kv-6dfb
     occurrence: kvg:06dfb-g1
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u5927-big
     authoredForm: 大
     crosswalk: null
+  - structure: kv-6dfb
+    occurrence: kvg:06dfb-g6
+    labelClaim: visual-u2e97-ka-radical
+    authoredForm: ⺗
+    crosswalk: null
   fiction: true
-  textRevision: a5938d3fa2c6f361887fe84186087a7ab596e82eb3c648ddd7bd47a7efe0b016
+  textRevision: 33ecef0a4fab1bbc3b2ed2b0f6c4f30d16bdfe16e422774e7aa490eb69849d56

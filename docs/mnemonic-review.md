@@ -29,6 +29,43 @@ gesture, a short stroke, or a contrast in viewpoint may already separate them.
 The bound stroke count tells you which part of the drawing the review covers.
 It does not measure how well a person will remember a character.
 
+### Separating water scenes in Reader
+
+The [December 12 review](../data/coverage/mnemonic-water-review-2026-12-12.json)
+covers 31 English stories. We read scenes with similar wording side by side
+and checked which strokes each label would highlight in Reader. A second
+agent reviewed the final wording, the meaning selectors and each occurrence
+against the Japanese drawings.
+
+**Desert or thirst?** Both old scenes began with the sun beating down and
+ended at a nearly empty water bottle. In 漠 the grass gives way to dunes
+and the big lake turns out to be a mirage. In 渇 a spoon hangs from a hook
+under the sun. A single spoonful cannot quench the narrator’s thirst.
+[WaniKani on 漠](https://www.wanikani.com/kanji/漠) includes both 砂漠
+and 漠然. We kept the sense in 砂漠. [Its entry for 渇](https://www.wanikani.com/kanji/渇)
+includes 渇く, which also appears in the official Jōyō table.
+
+**How much water?** [Kanshudo on 溢](https://www.kanshudo.com/kanji/溢)
+and [Kanshudo on 濫](https://www.kanshudo.com/kanji/濫) give “overflow” for both.
+Our two scenes even used the same overflowing plate. 溢 keeps that scene.
+For 濫 a retainer brings twelve buckets of water to wash a single plate.
+The selected meaning is now “excessive”, as in 濫費. The other change of
+meaning was 添, from “garnish” to “attach”. The official table and
+[WaniKani](https://www.wanikani.com/kanji/添) both include 添付.
+The story attaches a paper heart to a letter.
+
+**Which occurrence?** In 洲 three separate dots of sand join into one
+sandbar. In 淡 a fire and its reflection use two separate 火 groups.
+In 源 the small trickle uses 小 below 白. Binding 日 inside 白 would
+highlight part of the white cliff twice and leave the trickle unmarked.
+
+On the same 31 cards, the bound groups covered 179 of 348 strokes at
+`063f241` and 309 after revision. Twenty-one cards shared an ordered cue
+sequence with another card in the sample before revision. All 31 now have
+distinct sequences. The broader `--form 氵 --position left` filter also
+picks up 浸 for the first time because its water is now explicitly bound.
+These figures describe the drawings. We have no learner recall results.
+
 ### Telling apart stories with 土 on the left
 
 At `b9ab9d9`, 36 stories bound 土 in the left position. Fourteen shared

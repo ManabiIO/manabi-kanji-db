@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 渦
   codepoint: U+6E26
-revision: a85559ce6b09b9cd864446f7d3565c9ab3a38eddc459d1ce7b90cc9a52668e40
-localizedRevision: 1da744e34bd090af3864f2c14b5910d885fecd208027f897186cc434cab6a47b
+revision: 6bb95ee8da42d192ad143e0962ac67a004f807cf09194bd7b2612531d87fb705
+localizedRevision: 9b31637eeb85e047c81d973cc607b19c3c235b25b83acfaf81d17ec223c1c3e5
 status: approved
-claimText: The drain opens like a mouth. Water spins above it until the whirlpool pulls down the last strip of paper.
+claimText: A gate frame straddles the canal. Between its two posts, just below the crossbar, the water spins into
+  a dark mouth. A leaf circles the whirlpool twice and vanishes.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,18 @@ evidence:
 - reference: kanjivg-6e26
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06e26-g3; strokes=kvg:06e26-s8,kvg:06e26-s9
+- reference: kanjivg-6e26
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:06e26-g4; strokes=kvg:06e26-s10,kvg:06e26-s11,kvg:06e26-s12
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: a85559ce6b09b9cd864446f7d3565c9ab3a38eddc459d1ce7b90cc9a52668e40
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:687a088f9f893f4b3b9e82d5acfbbc357c0090aca6070f8b12c0d3319044df2c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:687a088f9f893f4b3b9e82d5acfbbc357c0090aca6070f8b12c0d3319044df2c
-  rationale: Water turns above the mouth-shaped drain until the whirlpool pulls paper beneath it.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: 6bb95ee8da42d192ad143e0962ac67a004f807cf09194bd7b2612531d87fb705
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:687a088f9f893f4b3b9e82d5acfbbc357c0090aca6070f8b12c0d3319044df2c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:687a088f9f893f4b3b9e82d5acfbbc357c0090aca6070f8b12c0d3319044df2c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:687a088f9f893f4b3b9e82d5acfbbc357c0090aca6070f8b12c0d3319044df2c
+  rationale: The mouth between the gateposts pulls a leaf around twice. The circular path identifies a whirlpool.
 story:
   locale: en
   originality: original
@@ -48,9 +53,14 @@ story:
     authoredForm: 氵
     crosswalk: null
   - structure: kv-6e26
+    occurrence: kvg:06e26-g3
+    labelClaim: visual-u5182-stroke-cue
+    authoredForm: 冂
+    crosswalk: null
+  - structure: kv-6e26
     occurrence: kvg:06e26-g4
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
   fiction: true
-  textRevision: 1da744e34bd090af3864f2c14b5910d885fecd208027f897186cc434cab6a47b
+  textRevision: 9b31637eeb85e047c81d973cc607b19c3c235b25b83acfaf81d17ec223c1c3e5

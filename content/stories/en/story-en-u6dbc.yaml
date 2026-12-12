@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 涼
   codepoint: U+6DBC
-revision: 75a23c704d09106f8d17d1ea232a418129f978dcedb7c9d458a46b5b59a556d0
-localizedRevision: a0cca8e7e155ae36d7625b45afaf385b164f9303d33ced25715af85f528d4ad1
+revision: 62df809008ff447eec6ad6f88059b2b4878320bdee9175534e8aefbcd8b470c0
+localizedRevision: 1edb01a0b42f85ae23319756dbb005f59b77851839f9d14b7d3e8f536a8537dd
 status: approved
-claimText: The drink reaches my mouth just after the hike. The water is so cool I leave a wet ring on the warm bench.
+claimText: A small chip of ice slips into my mouth as I drink. Even after the water is gone, my tongue feels nice
+  and cool.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +30,17 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06dbc-g5; strokes=kvg:06dbc-s6,kvg:06dbc-s7,kvg:06dbc-s8
+- reference: kanjivg-6dbc
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06dbc-g6; strokes=kvg:06dbc-s10,kvg:06dbc-s11,kvg:06dbc-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 75a23c704d09106f8d17d1ea232a418129f978dcedb7c9d458a46b5b59a556d0
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5e427a5ae36b37a99a4b7c23fe70ccfbb047e8e14c653b6a3097252b1bc8c37d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5e427a5ae36b37a99a4b7c23fe70ccfbb047e8e14c653b6a3097252b1bc8c37d
-  rationale: The up-close mouth receives the cool water, and the ring on the warm bench reinforces the contrast.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: 62df809008ff447eec6ad6f88059b2b4878320bdee9175534e8aefbcd8b470c0
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5e427a5ae36b37a99a4b7c23fe70ccfbb047e8e14c653b6a3097252b1bc8c37d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5e427a5ae36b37a99a4b7c23fe70ccfbb047e8e14c653b6a3097252b1bc8c37d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5e427a5ae36b37a99a4b7c23fe70ccfbb047e8e14c653b6a3097252b1bc8c37d
+  rationale: A small piece of ice in the mouth leaves a cool sensation even after the drink is gone.
 story:
   locale: en
   originality: original
@@ -52,5 +57,10 @@ story:
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-6dbc
+    occurrence: kvg:06dbc-g6
+    labelClaim: visual-u5c0f-radical-cue
+    authoredForm: 小
+    crosswalk: null
   fiction: true
-  textRevision: a0cca8e7e155ae36d7625b45afaf385b164f9303d33ced25715af85f528d4ad1
+  textRevision: 1edb01a0b42f85ae23319756dbb005f59b77851839f9d14b7d3e8f536a8537dd

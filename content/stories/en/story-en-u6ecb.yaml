@@ -5,18 +5,17 @@ subject:
   type: character
   literal: 滋
   codepoint: U+6ECB
-revision: 8f8c6172521556d6b54a4ecefd82eebe3b1b4f02d54ceff0571f83149c4c1344
-localizedRevision: 3ad14fa2e86b4eee22c36f7fb12f1da48521cb79ab7f19b243179f1057689376
+revision: c776b4c5147384a584168f261c99c13e6b9a824dcb2abdda97c0c36dc0e07b4c
+localizedRevision: 257cf3f8165c3c5884718ce7def20a4924e7830a7338df6f23edc744e731a483
 status: approved
-claimText: The cook lifts the lid by a wire handle bent twice with a short side prong. She adds water
-  to the barley and beans and simmers them into a thick soup. After a bowl the tired hikers have the strength
-  to keep going.
+claimText: The soup pot has two wire handles, each bent twice with a short prong on the side. I lift it with both
+  hands. Just water, beans and barley, yet one nourishing bowl gets me back on the trail.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root/history_joyo)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -31,14 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06ecb-g8; strokes=kvg:06ecb-s7,kvg:06ecb-s8,kvg:06ecb-s9
+- reference: kanjivg-6ecb
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06ecb-g10; strokes=kvg:06ecb-s10,kvg:06ecb-s11,kvg:06ecb-s12
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic reviewer (/root)
-  reviewedAt: '2026-12-04'
-  claimRevision: 8f8c6172521556d6b54a4ecefd82eebe3b1b4f02d54ceff0571f83149c4c1344
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bdc51cddec5d4a0a61475673d3a2591222604ae13dcb85f9fa19255208eb33e9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bdc51cddec5d4a0a61475673d3a2591222604ae13dcb85f9fa19255208eb33e9
-  rationale: The bent handle belongs to the pot and water goes into the soup. Nourishment becomes visible
-    when the hikers have the strength to carry on.
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: c776b4c5147384a584168f261c99c13e6b9a824dcb2abdda97c0c36dc0e07b4c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bdc51cddec5d4a0a61475673d3a2591222604ae13dcb85f9fa19255208eb33e9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bdc51cddec5d4a0a61475673d3a2591222604ae13dcb85f9fa19255208eb33e9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bdc51cddec5d4a0a61475673d3a2591222604ae13dcb85f9fa19255208eb33e9
+  rationale: The cook uses both matching handles to lift the pot. Their bends and prongs repeat, and a nourishing
+    bowl restores the hiker’s strength.
 story:
   locale: en
   originality: original
@@ -52,8 +55,13 @@ story:
     crosswalk: null
   - structure: kv-6ecb
     occurrence: kvg:06ecb-g8
+    labelClaim: visual-u5e7a-priority-drawing
     authoredForm: 幺
     crosswalk: null
+  - structure: kv-6ecb
+    occurrence: kvg:06ecb-g10
     labelClaim: visual-u5e7a-priority-drawing
+    authoredForm: 幺
+    crosswalk: null
   fiction: true
-  textRevision: 3ad14fa2e86b4eee22c36f7fb12f1da48521cb79ab7f19b243179f1057689376
+  textRevision: 257cf3f8165c3c5884718ce7def20a4924e7830a7338df6f23edc744e731a483
