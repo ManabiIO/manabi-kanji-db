@@ -9,7 +9,7 @@ The snapshot SHA-256 is
 The source ranks characters in Jiten's Japanese media corpus, which includes
 anime, drama, films, books, games, and manga. The project combines exact
 Jiten scalars and ranks with the pinned KANJIDIC2 dictionary to select the
-top 1,000 ranked non-Jōyō entries. In the learner SQLite, the cohort table
+top 1,500 ranked non-Jōyō entries. In the learner SQLite, the cohort table
 preserves the rank, line locator, and citation for each selected scalar.
 The separate KANJIDIC2 newspaper rank is retained where available.
 
