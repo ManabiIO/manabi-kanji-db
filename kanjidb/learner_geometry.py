@@ -105,6 +105,34 @@ def read_geometry(literal: str, data: bytes) -> dict:
             "sourceURLs": [f"https://github.com/KanjiVG/kanjivg/blob/{KANJIVG_REVISION}/kanji/{ord(literal):05x}.svg"]}
 
 
+# KanjiVG has no base files for these exact scalars. The component arrangements
+# follow the Japanese IDS entries. These are attributed local adaptations.
+ADAPTED_DRAWINGS = {
+    "你": ("⿰亻尔", 7, "d276971d2b289b474f713f43a928b8e01cd8e236aa660ffac3a7ba340714e814"),
+    "吧": ("⿰口巴", 7, "57fd6c8fb8a7c4e90124ef8452c28c4f3e80686389292dab4e3c7e9ad8166c92"),
+    "﨑": ("⿰山竒", 12, "c741b5cd5906812e396135a4e143dc71544025b030ce6997c414a07749c9c47f"),
+}
+ADAPTED_URL = "https://github.com/ManabiIO/manabi-kanji-db/blob/main/sources/kanjivg-priority-variants"
+
+
+def adapted_geometry(root: Path, literal: str) -> dict:
+    ids, count, digest = ADAPTED_DRAWINGS[literal]
+    name = f"{ord(literal):05x}.svg"
+    path = root / "sources" / "kanjivg-priority-variants" / name
+    if path.is_symlink() or not path.is_file() or path.stat().st_size > 200_000:
+        raise ValueError(f"missing or invalid adapted drawing for {literal}")
+    data = path.read_bytes()
+    if hashlib.sha256(data).hexdigest() != digest:
+        raise ValueError(f"adapted drawing digest mismatch for {literal}")
+    record = read_geometry(literal, data)
+    record["sourceURLs"] = [f"{ADAPTED_URL}/{name}"]
+    components = record["components"]
+    if (len(record["strokes"]) != count or "".join(p["shape"] for p in components) != ids[1:]
+            or [i for p in components for i in p["strokes"]] != list(range(count))):
+        raise ValueError(f"adapted drawing does not match component or stroke inventory for {literal}")
+    return record
+
+
 def verified_drawings(path: Path, literals: set[str]):
     """Iterate exact base SVGs from the bytes whose digest was verified."""
     with path.open("rb") as source:

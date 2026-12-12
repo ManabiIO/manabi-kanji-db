@@ -18,7 +18,7 @@ import yaml
 from . import learner_vocabulary
 from .learner_metadata import katakana
 from .learner_visual_names import project_names
-from .learner_geometry import KANJIVG_REVISION, read_geometry, verified_drawings
+from .learner_geometry import ADAPTED_DRAWINGS, KANJIVG_REVISION, adapted_geometry, read_geometry, verified_drawings
 from .validation import ID, SHA256, parse_reading_example_evidence
 from .yamlio import load
 
@@ -752,6 +752,18 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
         seen.add(literal)
     if original - seen:
         raise ValueError("missing pinned geometry for existing explainer: " + "".join(sorted(original-seen)))
+
+    for literal, (ids, _, _) in ADAPTED_DRAWINGS.items():
+        if literal in records or literal not in literals:
+            raise ValueError(f"unexpected inventory for adapted drawing {literal}")
+        row = conn.execute("SELECT ids FROM japanese_structure WHERE scalar=? AND status='complete'",
+                           (ord(literal),)).fetchone()
+        if row != (ids,):
+            raise ValueError(f"adapted drawing lacks matching Japanese structure for {literal}")
+        record = adapted_geometry(root, literal)
+        record.update(explanation=None, example=None, history=None, conflict=None,
+                      formationEvidence=[], historicalForms=[])
+        records[literal] = record
 
     connect_new_shapes(records, (records.keys() - original) | set(repairs))
     selections = load_compact_component_selections(root)

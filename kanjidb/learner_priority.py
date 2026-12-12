@@ -20,6 +20,8 @@ MEMBERSHIP_SHA256 = "8551fbf9a3608de2bca550cc8a3499b1d4c368c4c782dd00e6a9ea6ccf4
 TOTAL_DICTIONARY = 13108
 TOTAL_JOYO = 2136
 TOTAL_FREQUENT_NON_JOYO = 1000
+EXTENDED_NON_JOYO = 1500
+EXTENDED_MEMBERSHIP_SHA256 = "2a2949af1f12a6d9a9a592b1d6c3640ee423073ae349738ad690c5bff26e09c1"
 JOYO_GRADES = {1, 2, 3, 4, 5, 6, 8}
 COUNT_FIELDS = ("priorityCharacters", "priorityJoyoCharacters", "priorityFrequentNonJoyoCharacters")
 
@@ -72,7 +74,9 @@ def select_members(records, ranks, *, limit=TOTAL_FREQUENT_NON_JOYO):
         for position, (scalar, grade, frequency) in enumerate(selected, 1)]
 
 
-def _expected(conn: sqlite3.Connection, root: Path):
+def _expected(conn: sqlite3.Connection, root: Path, *, extended: bool):
+    limit = EXTENDED_NON_JOYO if extended else TOTAL_FREQUENT_NON_JOYO
+    expected_digest = EXTENDED_MEMBERSHIP_SHA256 if extended else MEMBERSHIP_SHA256
     records = []
     for scalar, payload in conn.execute("SELECT scalar,payload FROM kanjidic_glyph"):
         glyph = json.loads(zlib.decompress(payload, -15))
@@ -80,24 +84,26 @@ def _expected(conn: sqlite3.Connection, root: Path):
         records.append((scalar, misc.get("grade"), misc.get("frequency")))
     if len(records) != TOTAL_DICTIONARY:
         raise ValueError("unexpected KANJIDIC2 inventory size for the learner priority cohort")
-    members = select_members(records, _rank_rows(root))
+    members = select_members(records, _rank_rows(root), limit=limit)
     serialized = "".join(f"{scalar:06X}\t{cohort}\t{position}\t{rank}\n"
                          for scalar, cohort, position, _, _, rank, _, _ in members)
-    if hashlib.sha256(serialized.encode("ascii")).hexdigest() != MEMBERSHIP_SHA256:
+    if hashlib.sha256(serialized.encode("ascii")).hexdigest() != expected_digest:
         raise ValueError("learner priority cohort differs from the frozen character selection")
     joyo = sum(row[1] == "joyo" for row in members)
-    if (joyo, len(members) - joyo) != (TOTAL_JOYO, TOTAL_FREQUENT_NON_JOYO):
+    if (joyo, len(members) - joyo) != (TOTAL_JOYO, limit):
         raise ValueError("unexpected Jōyō and non-Jōyō priority cohort sizes")
     return sorted(members), dict(zip(COUNT_FIELDS, (len(members), joyo, len(members) - joyo)))
 
 
-def build_priority(conn: sqlite3.Connection, root: Path) -> dict[str, int]:
-    members, counts = _expected(conn, root)
+def build_priority(conn: sqlite3.Connection, root: Path, *, extended: bool = False) -> dict[str, int]:
+    """Keep the original 1,000-member selection reproducible for older editions."""
+    members, counts = _expected(conn, root, extended=extended)
     conn.executemany("INSERT INTO learner_priority_character VALUES (?, ?, ?, ?, ?, ?, ?, ?)", members)
     return counts
 
 
-def verify_priority(conn: sqlite3.Connection, root: Path, *, required: bool = False) -> dict[str, int]:
+def verify_priority(conn: sqlite3.Connection, root: Path, *, required: bool = False,
+                    extended: bool = False) -> dict[str, int]:
     installed = conn.execute(
         "SELECT type FROM sqlite_schema WHERE name='learner_priority_character'"
     ).fetchone()
@@ -105,12 +111,27 @@ def verify_priority(conn: sqlite3.Connection, root: Path, *, required: bool = Fa
         return {}
     if installed != ("table",):
         raise ValueError("learner priority cohort table is missing")
-    members, counts = _expected(conn, root)
+    members, counts = _expected(conn, root, extended=extended)
     actual = conn.execute("SELECT * FROM learner_priority_character ORDER BY scalar").fetchall()
     if actual != members:
         raise ValueError("learner priority cohort rows differ from the pinned selection")
     verify_source_binding(conn)
     return counts
+
+
+def verify_card_coverage(conn: sqlite3.Connection) -> None:
+    """Every member needs its own glyph and at least one Japanese dictionary reading."""
+    missing = conn.execute("""
+        SELECT char(p.scalar) FROM learner_priority_character p
+        LEFT JOIN explainer_glyph g ON g.scalar=p.scalar
+        WHERE g.scalar IS NULL OR NOT EXISTS (
+            SELECT 1 FROM kanjidic_reading r
+            WHERE r.scalar=p.scalar AND r.kind IN ('ja_on', 'ja_kun')
+        )
+        ORDER BY p.scalar LIMIT 1
+    """).fetchone()
+    if missing:
+        raise ValueError(f"priority character lacks a glyph or Japanese reading: {missing[0]}")
 
 
 def verify_source_binding(conn: sqlite3.Connection) -> None:

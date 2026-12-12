@@ -122,13 +122,27 @@ The source-specific waiver and upstream lineage are recorded in
 
 ### Editorial priority cohort
 
-The learner indexes all 2,136 Jōyō characters and the 1,000 most frequent
+The learner indexes all 2,136 Jōyō characters and the 1,500 most frequent
 non-Jōyō characters in the pinned Jiten kanji ranking. It intersects Jiten's
 Japanese media corpus with exact KANJIDIC2 scalars, excludes grades 1–6 and 8
 from the non-Jōyō selection, and breaks rank ties by Unicode scalar.
 KANJIDIC2's newspaper frequency ranking covers 464 entries outside Jōyō.
 The Jiten snapshot provides the broader coverage needed for this selection.
 The two frequency ranks remain in separate columns.
+
+Positions 1–1,000 retain the previous edition’s selection. The next 500
+run from 畠 (Jiten rank 3,110) to 榮 (3,648). Each of the 3,636 characters
+must have its own explainer glyph and at least one Japanese on or kun
+reading. A name reading alone cannot satisfy that check. The rank is a
+measure of occurrence in the corpus, including names and quotations.
+It does not imply that every character is usual in modern Japanese prose.
+
+KanjiVG supplies the forms of 鹼, 潑, 囊 and 俠 directly. For 你, 吧 and
+﨑, the [drawing manifest](sources/kanjivg-priority-variants/manifest.json)
+identifies Manabi adaptations of KanjiVG parts. We checked the arrangements
+against Japanese IDS and the stroke counts against KANJIDIC2. For example,
+﨑 has 山 next to 竒. Substituting the eleven-stroke 崎 would erase a
+distinction in names.
 
 ```sql
 SELECT char(p.scalar) AS character, p.cohort, p.cohort_position,
