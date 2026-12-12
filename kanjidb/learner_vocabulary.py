@@ -13,20 +13,52 @@ KUN_ASSET = "card-vocabulary-kun.json"
 KUN_SHA256 = "3d5c6bacba718d823053f9f226017caf14ea9923ab92dd63f41f132a7862207c"
 STANDALONE_ASSET = "card-vocabulary-standalone.json"
 STANDALONE_SHA256 = "5cc11ed0444e05bfc5d4c7e2e35b6a3a9ba62906c42becf23f56dff93174a14b"
+COMPOUND_ASSET = "card-vocabulary-compound.json"
+COMPOUND_SHA256 = "2a45ce0ad5b1fef84339406b7a556818da5b7090d5fb6ef8f272712be9f16cbb"
+ASSETS = (ASSET, KUN_ASSET, STANDALONE_ASSET, COMPOUND_ASSET)
 # Preserve all 118 existing vocabulary slots, including whole-word readings.
 INHERITED_SHA256 = "cdef1ed568eb4382e3a902b5fe312cb29d121f7c1ea3c3fac97b7481d2b58141"
 COUNT_FIELDS = ("cardVocabularyExamples", "joyoCardVocabularyAdditions")
 
 
-def available_for_kun(record):
+def available_for_general_example(record):
     """Leave cards teaching a sound free to select a matching sound example."""
     if (record.get("takeaway") or {}).get("kind") == "reading":
         return False
     return not any(p.get("readingRelationship") for p in record["components"] if "Sound" in p["roles"])
 
 
-def selections(conn, data, *, kun=False, standalone=False):
-    pin = STANDALONE_SHA256 if standalone else KUN_SHA256 if kun else SHA256
+def compound_readings(conn):
+    """Index exact two-kanji readings by the character whose official example names the word."""
+    rows = conn.execute("""
+        SELECT DISTINCT j.character_literal,j.character_reading,j.example_text
+        FROM official_joyo_main_table_reading j JOIN kanjidic_reading k
+          ON k.scalar=unicode(j.character_literal) AND k.kind='ja_' || j.reading_kind
+          AND k.reading=j.character_reading
+        WHERE j.reading_kind IN ('on','kun') AND j.is_indented=0
+    """)
+    readings = {}
+    examples = set()
+    for c, reading, words in rows:
+        kana = "".join(chr(ord(ch) - 96) if "ァ" <= ch <= "ヶ" else ch for ch in reading)
+        if not re.fullmatch("[ぁ-ゖ]+", kana):
+            continue
+        readings.setdefault(c, set()).add(kana)
+        for word in (words or "").split("，"):
+            if len(word) == 2 and word.count(c) == 1:
+                examples.add((c, word, kana))
+    for c, word, target in sorted(examples):
+        index = word.index(c)
+        for other in sorted(readings.get(word[1 - index], ())):
+            reading = other + target if index else target + other
+            yield c, word, reading, target
+
+
+def selections(conn, data, *, kun=False, standalone=False, compound=False):
+    if compound:
+        pin = COMPOUND_SHA256
+    else:
+        pin = STANDALONE_SHA256 if standalone else KUN_SHA256 if kun else SHA256
     if not isinstance(data, bytes) or hashlib.sha256(data).hexdigest() != pin:
         raise ValueError("card vocabulary evidence digest mismatch")
     evidence = json.loads(data)
@@ -38,6 +70,18 @@ def selections(conn, data, *, kun=False, standalone=False):
         if bindings != [(digest, digest)]:
             raise ValueError(f"card vocabulary source mismatch for {ref}")
     selected = evidence["characters"]
+    if compound:
+        choices = set(compound_readings(conn))
+        for c, item in selected.items():
+            word, reading, target = item["word"], item["reading"], item["targetReading"]
+            if (c, word, reading, target) not in choices:
+                raise ValueError(f"unattested compound reading for {c}")
+            spans = item["compoundReadings"]
+            index = word.index(c)
+            if (len(spans) != 2 or "".join(spans) != reading or spans[index] != target
+                    or item["readingOffset"] != (len(spans[0]) if index else 0)):
+                raise ValueError(f"incorrect compound spans for {c}")
+        return selected
     for c, item in selected.items():
         if standalone:
             full = indexed = item["kunReading"]
@@ -69,8 +113,12 @@ def selections(conn, data, *, kun=False, standalone=False):
 
 def example(record, item):
     word, reading, rt = item["word"], item["reading"], item["targetReading"]
+    if "compoundReadings" in item:
+        if not available_for_general_example(record):
+            raise ValueError(f"compound example conflicts with sound evidence for {record['character']}")
+        return {"word": word, "reading": reading}
     if "kunReading" in item:
-        if not available_for_kun(record):
+        if not available_for_general_example(record):
             raise ValueError(f"kun example conflicts with sound evidence for {record['character']}")
         return {"word": word, "reading": reading}
     for part in record["components"]:
@@ -90,14 +138,16 @@ def counts(inherited, selected):
     return {"cardVocabularyExamples": len(inherited) + len(selected), "joyoCardVocabularyAdditions": len(selected)}
 
 
-def combined(conn, on_data, kun_data, standalone_data=None):
+def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None):
     selected = selections(conn, on_data)
     if standalone_data is not None and kun_data is None:
         raise ValueError("standalone vocabulary requires kun evidence")
-    for data, standalone in ((kun_data, False), (standalone_data, True)):
+    if compound_data is not None and standalone_data is None:
+        raise ValueError("compound vocabulary requires standalone evidence")
+    for data, mode in ((kun_data, "kun"), (standalone_data, "standalone"), (compound_data, "compound")):
         if data is None:
             continue
-        additional = selections(conn, data, kun=True, standalone=standalone)
+        additional = selections(conn, data, **{mode: True})
         if selected.keys() & additional.keys():
             raise ValueError("duplicate card vocabulary across selections")
         selected.update(additional)
@@ -105,8 +155,8 @@ def combined(conn, on_data, kun_data, standalone_data=None):
 
 
 def install(conn, root):
-    files = {name: (root / "data/learner" / name).read_bytes() for name in (ASSET, KUN_ASSET, STANDALONE_ASSET)}
-    selected = combined(conn, files[ASSET], files[KUN_ASSET], files[STANDALONE_ASSET])
+    files = {name: (root / "data/learner" / name).read_bytes() for name in ASSETS}
+    selected = combined(conn, *(files[name] for name in ASSETS))
     conn.executemany("INSERT INTO asset VALUES (?,?)", files.items())
     return selected
 
@@ -124,8 +174,8 @@ def project(records, selected):
 def verification_inputs(conn, manifest):
     files = dict(conn.execute("""
         SELECT name, CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END
-        FROM asset WHERE name IN (?,?,?)
-    """, (ASSET, KUN_ASSET, STANDALONE_ASSET)))
+        FROM asset WHERE name IN (?,?,?,?)
+    """, ASSETS))
     if ASSET not in files:
         if files or any(k in manifest for k in COUNT_FIELDS):
             raise ValueError("missing card vocabulary evidence")
@@ -134,7 +184,9 @@ def verification_inputs(conn, manifest):
         raise ValueError("invalid kun vocabulary evidence size")
     if STANDALONE_ASSET in files and files[STANDALONE_ASSET] is None:
         raise ValueError("invalid standalone vocabulary evidence size")
-    selected = combined(conn, files[ASSET], files.get(KUN_ASSET), files.get(STANDALONE_ASSET))
+    if COMPOUND_ASSET in files and files[COMPOUND_ASSET] is None:
+        raise ValueError("invalid compound vocabulary evidence size")
+    selected = combined(conn, *(files.get(name) for name in ASSETS))
     if any(type(manifest.get(k)) is not int for k in COUNT_FIELDS):
         raise ValueError("missing card vocabulary counts")
     return selected
