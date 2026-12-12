@@ -77,6 +77,17 @@ def proposed_card(record, claim, labels):
     return card
 
 
+def competing_cues(population, drafts, field):
+    """Find the same visible forms or learner-facing words in any order, retaining repeats."""
+    groups = defaultdict(list)
+    for card in population:
+        key = tuple(sorted(cue[field] for cue in card["cues"]))
+        if key:
+            groups[key].append(card["character"])
+    return sorted(sorted(chars) for chars in groups.values()
+                  if len(chars) > 1 and any(c in drafts for c in chars))
+
+
 def compare_candidates(cards, drafts):
     """Count collisions against all stories, including unchanged neighbors."""
     results = {}
@@ -88,6 +99,8 @@ def compare_candidates(cards, drafts):
         results[name] = {
             "boundStrokes": sum(c["boundStrokes"] for c in selected),
             "sharedWithAnotherStory": sorted(c for group in peers for c in group if c in drafts),
+            "sameFormsAnyOrder": competing_cues(population, drafts, "form"),
+            "sameLabelsAnyOrder": competing_cues(population, drafts, "label"),
         }
     results["storyCount"] = len(drafts)
     results["totalStrokes"] = sum(c["totalStrokes"] for c in drafts.values())
