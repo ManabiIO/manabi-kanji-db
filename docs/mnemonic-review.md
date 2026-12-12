@@ -8,6 +8,73 @@ Start with the exact Japanese target and the visible occurrences in the learner�
 4. For a reading mnemonic, identify the exact reading and verify it against the cited Japanese source. The stories screened in this review all targeted meanings. Historical sound roles and modern Japanese readings have their own evidence.
 5. Draft from the project’s sourced cues. A reviewer can compare another course’s treatment of the same character and give a cue-level brief to a separate author. Use original wording and scenes. Record the target, occurrence IDs, exact text revision, outcome, and reviewer.
 
+## Checking the word against the scene
+
+The [example matches](../data/learner/mnemonic-examples.json) replace
+14 general vocabulary choices after the ranked selections run. A word
+can be common and have the right reading while still cueing an unrelated
+sense. Compare the action in the scene with the word the reader will see.
+
+| Story cue | Earlier choice | Selected word | Why it fits |
+| --- | --- | --- | --- |
+| 交 guests mingle | 交わす | 交わる（まじわる） | JMdict 1271700 sense 2 covers associating with people. Sense 1 concerns crossing. |
+| 写 tracing paper | 写る | 写す（うつす） | The narrator copies a line. |
+| 参 joining a band | 参る | 参加（さんか） | The drummer takes part. |
+| 収 pay envelopes | 収まる | 収入（しゅうにゅう） | The tally tracks income. |
+| 束 tied stems | 約束 | 花束（はなたば） | The stems form a bundle. |
+| 楽 bells in a tree | 楽しい | 音楽（おんがく） | The story recalls music. |
+| 池 tadpole | 電池 | 池（いけ） | The pond works as a word on its own. |
+| 照 mirror and fire | 照れる | 照らす（てらす） | The mirror illuminates the map. |
+| 率 red and white marbles | 軽率 | 比率（ひりつ） | The two counts make a ratio. |
+| 由 travel via a station | 理由 | 経由（けいゆ） | The cited source uses the same example for this sense. |
+| 略 shortened names | 侵略 | 略称（りゃくしょう） | The mapmaker uses abbreviations. |
+| 苦 a rabbit tasting grass | 苦しい | 苦い（にがい） | The taste is bitter. |
+| 親 a father at the gate | 親しい | 親（おや） | The actor is a parent. |
+| 都 village and skyline | 都合 | 都会（とかい） | The scene contrasts the village and the city. |
+
+The original evidence stays in the database. The builder checks the earlier
+pair, the approved story’s reference and exact selector, and the replacement
+reading. A changed sense requires a fresh decision. The selections leave
+sound lessons and donor examples alone. Reproduce the matches using the
+[lexical archives](../README.md#vocabulary-on-the-kanji-card).
+
+```sh
+python -m scripts.build_mnemonic_examples LEARNER.sqlite ARCHIVE_DIRECTORY | cmp - data/learner/mnemonic-examples.json
+```
+
+### Reviewing the proposed replacement stories
+
+The [contrast candidates](../content/candidates/contrast) remain outside
+the learner export. Check the four visual labels before approving stories
+that use them. Each label cites its own KANJIDIC2 gloss and the Japanese
+stroke groups where it appears. A visual cue alone makes no historical
+claim. When accepting a replacement, retire the previous approval for that
+character and locale so the learner still gets a single story.
+
+* **Action.** Cover the word. In 入る the narrator enters the tent. In 抜ける
+  a strip slips out on its own. In 割れる the roof splits before the knife
+  touches it. Check who makes the action happen.
+* **Components.** Compare 筆, 箱 and 等. The bamboo handle carries the brush,
+  the bamboo lid hides the kitten and two bamboo poles hold the temple
+  banner level. The lower part should still distinguish the three.
+* **Competing images.** In [朦](https://www.kanjipedia.jp/kanji/0006736300)
+  the moon barely lights the grass. In [朧](https://www.kanjipedia.jp/kanji/0007374600)
+  haze hides the boundary between a dragon and the moon. In
+  [朔](https://www.kanjipedia.jp/kanji/0002569400) the new moon starts the
+  lunar month. Keep flesh for body imagery where it helps, as in 肌.
+* **Lookalikes.** Compare 萌 with 蒔 and 吼 with 哮. Ask a reviewer to
+  identify the distinguishing parts from the story before showing the glyph.
+
+These checks draw on the teaching approaches described by
+[Kanji Damage](https://www.kanjidamage.com/) for distinguishing similar
+forms, [WaniKani](https://knowledge.wanikani.com/getting-started/how-wanikani-works/)
+and [Kanshudo](https://www.kanshudo.com/how-to-master-the-kanji) for reusable
+components, and [Migaku](https://migaku.com/blog/japanese/how-to-learn-kanji)
+for learning through vocabulary. [Kanji Koohii](https://kanji.koohii.com/)
+illustrates the value of considering alternate scenes. The drafts use
+original wording and imagery. Comparing these methods does not measure
+learner retention.
+
 ## Comparing a story with Reader’s kun example
 
 Read the [example word](../data/learner/card-vocabulary-kun.json) with its

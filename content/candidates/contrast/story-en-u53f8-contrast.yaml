@@ -1,0 +1,57 @@
+---
+id: story-en-u53f8-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 司
+  codepoint: U+53F8
+revision: d38b06c06b029f0442b0e8299f8fcc854529da2ad75a4f064c84f0222cf805d1
+localizedRevision: b027ababcc0f5d154f99abe752c831424ac40fb1cb64367a9ac31311e02e0c1c
+status: candidate
+claimText: On the studio monitor a horizontal line runs just above the director’s mouth. When he shouts “Cut!”
+  the line jumps into jagged peaks.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='司']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-53f8
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:053f8-g1; strokes=kvg:053f8-s2
+- reference: kanjivg-53f8
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:053f8-g2; strokes=kvg:053f8-s3,kvg:053f8-s4,kvg:053f8-s5
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='司']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-53f8
+    occurrence: kvg:053f8-g1
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-53f8
+    occurrence: kvg:053f8-g2
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: b027ababcc0f5d154f99abe752c831424ac40fb1cb64367a9ac31311e02e0c1c

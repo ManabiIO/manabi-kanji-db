@@ -1,0 +1,66 @@
+---
+id: story-en-u5824-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 堤
+  codepoint: U+5824
+revision: ea2fe04821fb8cc361c0b59520dde4c8f16297d70265d1e7a9a98b630bfbe4ab
+localizedRevision: eb6569f00ec1050fc2431777b81d2d059253fad3360eca767ea1ccdeab75984f
+status: candidate
+claimText: At sunrise I step onto the dike of packed soil. From up here I can see the river running higher than
+  the dry fields beside it.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='堤']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5824
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05824-g1; strokes=kvg:05824-s1,kvg:05824-s2,kvg:05824-s3
+- reference: kanjivg-5824
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05824-g3; strokes=kvg:05824-s4,kvg:05824-s5,kvg:05824-s6,kvg:05824-s7
+- reference: kanjivg-5824
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05824-g5; strokes=kvg:05824-s10,kvg:05824-s11,kvg:05824-s12,kvg:05824-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='堤']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5824
+    occurrence: kvg:05824-g1
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
+  - structure: kv-5824
+    occurrence: kvg:05824-g3
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-5824
+    occurrence: kvg:05824-g5
+    labelClaim: visual-u9fb0-stepping-foot
+    authoredForm: 龰
+    crosswalk: null
+  fiction: true
+  textRevision: eb6569f00ec1050fc2431777b81d2d059253fad3360eca767ea1ccdeab75984f

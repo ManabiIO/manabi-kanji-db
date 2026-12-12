@@ -1,0 +1,57 @@
+---
+id: story-en-u5742-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 坂
+  codepoint: U+5742
+revision: 870b5d05399c9ad3566a7f7a98bc9abafbc43b6f227685a2a719e200a7848a2a
+localizedRevision: e0abba10f5635f8f601811b11d873052228cc593abcd3342c9abb380d88b5a38
+status: candidate
+claimText: I push a cart up a slope of loose soil. The moment I let go, it rolls in reverse all the way to the
+  bottom.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='坂']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5742
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05742-g1; strokes=kvg:05742-s1,kvg:05742-s2,kvg:05742-s3
+- reference: kanjivg-5742
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05742-g2; strokes=kvg:05742-s4,kvg:05742-s5,kvg:05742-s6,kvg:05742-s7
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='坂']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5742
+    occurrence: kvg:05742-g1
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
+  - structure: kv-5742
+    occurrence: kvg:05742-g2
+    labelClaim: visual-u53cd-reverse
+    authoredForm: 反
+    crosswalk: null
+  fiction: true
+  textRevision: e0abba10f5635f8f601811b11d873052228cc593abcd3342c9abb380d88b5a38

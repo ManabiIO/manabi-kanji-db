@@ -1,0 +1,56 @@
+---
+id: story-en-u7b4b-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 筋
+  codepoint: U+7B4B
+revision: 448f7e77e9c558a85bad6748b2f5db68bb564380de3b9dd3d35de25a745548a1
+localizedRevision: 7531e9c3365281dbdba0e0f0dc31f34437d202e7a3efa915d90299911cfcbba6
+status: candidate
+claimText: I use all my strength to bend a thick bamboo pole. The muscles in my arms stand out like cords.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='筋']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-7b4b
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07b4b-g1; strokes=kvg:07b4b-s1,kvg:07b4b-s2,kvg:07b4b-s3,kvg:07b4b-s4,kvg:07b4b-s5,kvg:07b4b-s6
+- reference: kanjivg-7b4b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07b4b-g6; strokes=kvg:07b4b-s11,kvg:07b4b-s12
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='筋']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-7b4b
+    occurrence: kvg:07b4b-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
+  - structure: kv-7b4b
+    occurrence: kvg:07b4b-g6
+    labelClaim: visual-u529b-strength
+    authoredForm: 力
+    crosswalk: null
+  fiction: true
+  textRevision: 7531e9c3365281dbdba0e0f0dc31f34437d202e7a3efa915d90299911cfcbba6

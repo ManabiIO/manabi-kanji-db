@@ -1,0 +1,75 @@
+---
+id: story-en-u5acc-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 嫌
+  codepoint: U+5ACC
+revision: 619c2cad4008a8f908d46f7575b2253811c527e199a27eafb4093216fbec5887
+localizedRevision: 273b7ebc2a07a6d7f0d9eb7945142ca23549f7aead1f3dabc823a87347c844e6
+status: candidate
+claimText: A woman sorts eight flavor samples into two tall columns. The ones she likes go on the left. Every
+  flavor she dislikes goes on the right.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='嫌']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5acc
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05acc-g1; strokes=kvg:05acc-s1,kvg:05acc-s2,kvg:05acc-s3
+- reference: kanjivg-5acc
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05acc-g3; strokes=kvg:05acc-s4,kvg:05acc-s5
+- reference: kanjivg-5acc
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05acc-g8; strokes=kvg:05acc-s10
+- reference: kanjivg-5acc
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:05acc-g9; strokes=kvg:05acc-s11
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='嫌']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5acc
+    occurrence: kvg:05acc-g1
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  - structure: kv-5acc
+    occurrence: kvg:05acc-g3
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
+  - structure: kv-5acc
+    occurrence: kvg:05acc-g8
+    labelClaim: visual-u4e28-stroke-cue
+    authoredForm: 丨
+    crosswalk: null
+  - structure: kv-5acc
+    occurrence: kvg:05acc-g9
+    labelClaim: visual-u4e28-stroke-cue
+    authoredForm: 丨
+    crosswalk: null
+  fiction: true
+  textRevision: 273b7ebc2a07a6d7f0d9eb7945142ca23549f7aead1f3dabc823a87347c844e6

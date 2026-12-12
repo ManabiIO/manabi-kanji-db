@@ -238,6 +238,10 @@ The learner build supplies 1,491 cards with a vocabulary example. It keeps
 118 original examples and adds 229 compounds from sound lessons, 387 kun
 words with okurigana, 152 single-kanji words without okurigana and 605
 examples with separate readings for both kanji.
+These counts describe the initial selections. The final
+[mnemonic check](docs/mnemonic-review.md#checking-the-word-against-the-scene)
+replaces 14 examples to match the meanings taught by the stories, without
+changing the number of cards.
 Reader can prefer an exact spelling and reading among its dictionary results.
 Individual displays depend on the matches available in the installed dictionary.
 
