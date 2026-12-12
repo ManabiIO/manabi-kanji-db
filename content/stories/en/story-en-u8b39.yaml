@@ -5,23 +5,23 @@ subject:
   type: character
   literal: 謹
   codepoint: U+8B39
-revision: 7a528b33777faf87b77da775477656dd81740cfae9bd3f6019b5b68d9b3ef32c
-localizedRevision: bd6345cb8e2b9a824da3640bf0f7cda26ffac783992001f0701f5a88accd236e
+revision: 3ff43dbbfac6ed55e29bffe24ea45ce31d7592c801f7f158c0ceebb6de868c76
+localizedRevision: 2d2c64c7bdf9040c8d92b09b77321d51b8aa7e9555762580c53d987f4c13e90c
 status: approved
-claimText: She hides the note in tall grass. Its words reach the birthday girl’s brother discreetly, without spoiling
-  the surprise for anyone else.
+claimText: My teacher sits on the grass to hear her first poem read aloud. I stand before her and recite each word
+  reverently, just as she taught me.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='謹']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='謹']/reading_meaning/rmgroup[1]/meaning[2]
 - reference: kanjivg-8b39
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -32,16 +32,17 @@ evidence:
   selector: kvg:08b39-g4; strokes=kvg:08b39-s10,kvg:08b39-s8,kvg:08b39-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 7a528b33777faf87b77da775477656dd81740cfae9bd3f6019b5b68d9b3ef32c
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: 3ff43dbbfac6ed55e29bffe24ea45ce31d7592c801f7f158c0ceebb6de868c76
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5c5bb750d9aea61e0de780e6a22c4ee87f4f24081b82ed9ff7f27358d7bfebaf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5c5bb750d9aea61e0de780e6a22c4ee87f4f24081b82ed9ff7f27358d7bfebaf
-  rationale: The grassy hiding place keeps the note’s words discreet until they reach the right person.
+  rationale: The student recites each word to her teacher on the grass. The delivery shows reverence and distinguishes
+    the scene from 恭’s memorial bow.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='謹']/reading_meaning/rmgroup[1]/meaning[1]
+  targetSelector: character[literal='謹']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-8b39
     occurrence: kvg:08b39-g1
@@ -54,4 +55,4 @@ story:
     authoredForm: 艹
     crosswalk: null
   fiction: true
-  textRevision: bd6345cb8e2b9a824da3640bf0f7cda26ffac783992001f0701f5a88accd236e
+  textRevision: 2d2c64c7bdf9040c8d92b09b77321d51b8aa7e9555762580c53d987f4c13e90c
