@@ -5,23 +5,23 @@ subject:
   type: character
   literal: 編
   codepoint: U+7DE8
-revision: 3571ae7af213643e90c12203fe723278a2e52748f11f157fa582a1c5038c9670
-localizedRevision: 43b482c7faf80843d07a73dc33103ab49e21751f0b0dd936dd3512b2bb92166d
+revision: 2cf960b7db66f0fea984b6f0edf4a2e6f98a313c1f0efa77276dbcc02187e6da
+localizedRevision: 2ecbd4a8e2e8e2e8d4ef1e5d6a5c6b4511a23a217c8f529d1d1be1711b15688b
 status: approved
-claimText: In the open doorway, my grandmother knits red thread into a mitten. The last stitch makes a loop so she
-  can hang it on the latch.
+claimText: I pin the pages of my novel to a door and trace the plot with red thread. Editing out one chapter untangles
+  a whole knot.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='編']/reading_meaning/rmgroup[1]/meaning[2]
+  selector: character[literal='編']/reading_meaning/rmgroup[1]/meaning[6]
 - reference: kanjivg-7de8
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -32,16 +32,17 @@ evidence:
   selector: kvg:07de8-g3; strokes=kvg:07de8-s10,kvg:07de8-s7,kvg:07de8-s8,kvg:07de8-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 3571ae7af213643e90c12203fe723278a2e52748f11f157fa582a1c5038c9670
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: 2cf960b7db66f0fea984b6f0edf4a2e6f98a313c1f0efa77276dbcc02187e6da
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:af1dfc06bd54475d8bc7ce30fb4d1d65ce436855ce31150ccf11a71a53d0f779|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:af1dfc06bd54475d8bc7ce30fb4d1d65ce436855ce31150ccf11a71a53d0f779
-  rationale: The thread becomes a mitten at the doorway, where its newly made loop has a use.
+  rationale: The door and red thread make the plot visible, and removing a chapter untangles it, giving 編集 a concrete
+    consequence.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='編']/reading_meaning/rmgroup[1]/meaning[2]
+  targetSelector: character[literal='編']/reading_meaning/rmgroup[1]/meaning[6]
   occurrences:
   - structure: kv-7de8
     occurrence: kvg:07de8-g1
@@ -54,4 +55,4 @@ story:
     authoredForm: 戸
     crosswalk: null
   fiction: true
-  textRevision: 43b482c7faf80843d07a73dc33103ab49e21751f0b0dd936dd3512b2bb92166d
+  textRevision: 2ecbd4a8e2e8e2e8d4ef1e5d6a5c6b4511a23a217c8f529d1d1be1711b15688b

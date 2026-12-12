@@ -5,23 +5,23 @@ subject:
   type: character
   literal: 市
   codepoint: U+5E02
-revision: b392b53b5897a89f414c47aafcd818f256ce60e9e0be41460a80a202fa9e33ef
-localizedRevision: 0bd82cb901b1744113a4c05bb2b4942594596c79d91e9c7e636dd185c5101637
+revision: b84283012dc91cd1f7d39e6867c3938ad0b1384291b397d5ec874cb62b64d0ad
+localizedRevision: c68e13a227db544e884f7d551f700f5a3aec3f96ac329ea1a2418cbbf1c17a35
 status: approved
-claimText: Tie the striped cloth to the short upright above the stall's crossbar. Shoppers can now spot the cloth
-  market from across the square.
+claimText: The short post above the crossbar holds a cloth flag. From the train I spot the same flag on every skyscraper
+  in the city.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='市']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='市']/reading_meaning/rmgroup[1]/meaning[2]
 - reference: kanjivg-5e02
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -32,16 +32,17 @@ evidence:
   selector: kvg:05e02-g2; strokes=kvg:05e02-s3,kvg:05e02-s4,kvg:05e02-s5
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: b392b53b5897a89f414c47aafcd818f256ce60e9e0be41460a80a202fa9e33ef
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: b84283012dc91cd1f7d39e6867c3938ad0b1384291b397d5ec874cb62b64d0ad
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:48dda94dd6b42a4b6c63f7708cc4c8ab0d02423fce5b2a1757419f6104fefc3f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:48dda94dd6b42a4b6c63f7708cc4c8ab0d02423fce5b2a1757419f6104fefc3f
-  rationale: The post and crossbar hold up the cloth marker, directing shoppers to the market from across the square.
+  rationale: The cloth flag and skyline identify a whole city, moving the cue from a single market stall to the
+    sense in 都市.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='市']/reading_meaning/rmgroup[1]/meaning[1]
+  targetSelector: character[literal='市']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-5e02
     occurrence: kvg:05e02-g1
@@ -54,4 +55,4 @@ story:
     authoredForm: 巾
     crosswalk: null
   fiction: true
-  textRevision: 0bd82cb901b1744113a4c05bb2b4942594596c79d91e9c7e636dd185c5101637
+  textRevision: c68e13a227db544e884f7d551f700f5a3aec3f96ac329ea1a2418cbbf1c17a35

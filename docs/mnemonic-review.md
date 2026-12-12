@@ -65,6 +65,23 @@ gives “institution” and includes 病院, also listed by
 [Kanshudo](https://www.kanshudo.com/kanji/院). The hill and roof locate
 the hospital. Its wards and departments work together as one institution.
 
+### Choosing a meaning for a compound
+
+[WaniKani on 編](https://www.wanikani.com/kanji/編) leads with knitting
+and includes 編集. [Kanshudo](https://www.kanshudo.com/kanji/編) also
+lists 編集. Reader’s example is 編集. The thread can serve
+both meanings. Pinning pages to a door and tracing the plot in thread
+makes the effect of editing visible when one chapter comes out.
+
+[WaniKani on 俳](https://www.wanikani.com/kanji/俳) teaches haiku and
+lists both 俳句 and 俳優. Reader’s example is 俳優, also listed by
+[Kanshudo](https://www.kanshudo.com/kanji/俳). Compare the two rows of
+teeth in 俳, 排 and 扉. In 俳 the teeth give an actor two grins.
+In 排 they keep beetles from passing through a gate. In 扉 they serve
+as handles on a dentist’s door.
+
+[Review decisions and example words](../data/coverage/mnemonic-expanded-review-2026-12-12.json)
+
 ## Checking a citation against the right character
 
 The Kanjipedia reference ID combines the entry number with the code point
