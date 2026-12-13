@@ -1,0 +1,57 @@
+---
+id: story-en-u80e4
+kind: mnemonic
+subject:
+  type: character
+  literal: 胤
+  codepoint: U+80E4
+revision: b9bcbd0c8c0b8fbc270efaa6427327111277487cecc54d0f06edb83195fb8561
+localizedRevision: e844425e35d4c91b29d0680cbe717c9f751a52c98485c43bfad45a028083a37c
+status: candidate
+claimText: By the light of the moon, the twins take their first steps. Those long legs leave no doubt whose offspring
+  they are.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='胤']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-80e4
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:080e4-g1; strokes=kvg:080e4-s1
+- reference: kanjivg-80e4
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:080e4-g5; strokes=kvg:080e4-s5,kvg:080e4-s6,kvg:080e4-s7,kvg:080e4-s8
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='胤']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-80e4
+    occurrence: kvg:080e4-g1
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
+    crosswalk: null
+  - structure: kv-80e4
+    occurrence: kvg:080e4-g5
+    labelClaim: visual-u6708-moon
+    authoredForm: 月
+    crosswalk: null
+  fiction: true
+  textRevision: e844425e35d4c91b29d0680cbe717c9f751a52c98485c43bfad45a028083a37c

@@ -1,0 +1,57 @@
+---
+id: story-en-u5636
+kind: mnemonic
+subject:
+  type: character
+  literal: 嘶
+  codepoint: U+5636
+revision: 37d5887b4e6a68a697d7711fdb623b15b50b9e5e65658a4fc534b3ba9478bd8e
+localizedRevision: 0da3e095f2c9a9fd6a107608de4b4f6b7fbd22ae675158b12806c069a944a21a
+status: candidate
+claimText: The pony smells something sweet in my pocket. Before I can unwrap the apple candy, he opens his mouth
+  and lets out a loud neigh.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='嘶']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5636
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05636-g1; strokes=kvg:05636-s1,kvg:05636-s2,kvg:05636-s3
+- reference: kanjivg-5636
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05636-g5; strokes=kvg:05636-s4,kvg:05636-s5,kvg:05636-s6,kvg:05636-s7,kvg:05636-s8
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='嘶']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5636
+    occurrence: kvg:05636-g1
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-5636
+    occurrence: kvg:05636-g5
+    labelClaim: visual-u7518-radical-cue
+    authoredForm: 甘
+    crosswalk: null
+  fiction: true
+  textRevision: 0da3e095f2c9a9fd6a107608de4b4f6b7fbd22ae675158b12806c069a944a21a

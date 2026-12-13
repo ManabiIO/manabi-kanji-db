@@ -1,0 +1,56 @@
+---
+id: story-en-u70f9
+kind: mnemonic
+subject:
+  type: character
+  literal: 烹
+  codepoint: U+70F9
+revision: 8a2379c3827d24b7657d1febdbe755b55356b8c8b814753942e3eed1922c4263
+localizedRevision: 2d5ad6cf862a316ac33d38259466ad33cedfe0c5a5105a15d016080438e249f1
+status: candidate
+claimText: I cook soup over the fire until the beans are soft enough to melt in my mouth.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='烹']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-70f9
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:070f9-g7; strokes=kvg:070f9-s10,kvg:070f9-s11,kvg:070f9-s8,kvg:070f9-s9
+- reference: kanjivg-70f9
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:070f9-g4; strokes=kvg:070f9-s3,kvg:070f9-s4,kvg:070f9-s5
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='烹']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-70f9
+    occurrence: kvg:070f9-g7
+    labelClaim: visual-u706c-fire
+    authoredForm: 灬
+    crosswalk: null
+  - structure: kv-70f9
+    occurrence: kvg:070f9-g4
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 2d5ad6cf862a316ac33d38259466ad33cedfe0c5a5105a15d016080438e249f1

@@ -1,0 +1,56 @@
+---
+id: story-en-u5967
+kind: mnemonic
+subject:
+  type: character
+  literal: 奧
+  codepoint: U+5967
+revision: 7a8df0ec605bf9c53eefbb5b7090b2024ffe8f942664a33abbdba7c1a509ffea
+localizedRevision: 357c2bacaaf481ec49089fecef98a69f2ddd358a224d32c413e98f25a5313f5d
+status: candidate
+claimText: The big rice ball looks plain from the outside. A bite reveals a bright red plum hidden deep in the interior.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='奧']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-5967
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05967-g5; strokes=kvg:05967-s10,kvg:05967-s5,kvg:05967-s6,kvg:05967-s7,kvg:05967-s8,kvg:05967-s9
+- reference: kanjivg-5967
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05967-g6; strokes=kvg:05967-s11,kvg:05967-s12,kvg:05967-s13
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='奧']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-5967
+    occurrence: kvg:05967-g5
+    labelClaim: visual-u7c73-radical-cue
+    authoredForm: 米
+    crosswalk: null
+  - structure: kv-5967
+    occurrence: kvg:05967-g6
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
+  fiction: true
+  textRevision: 357c2bacaaf481ec49089fecef98a69f2ddd358a224d32c413e98f25a5313f5d

@@ -1,0 +1,57 @@
+---
+id: story-en-u7e3a
+kind: mnemonic
+subject:
+  type: character
+  literal: 縺
+  codepoint: U+7E3A
+revision: 2f13a265c1b1b85b8a7fe5ecaf5dae68e5a94c82c04fecad0231ea9ad2993773
+localizedRevision: 9a0913328f4a3a74dbc29e36ccfa68bad3441b513c50bea1ac8fb31a2624cc52
+status: candidate
+claimText: My toy car speeds across the sewing table. A tangle of thread winds around the wheels until the car stops
+  dead.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='縺']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-7e3a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07e3a-g1; strokes=kvg:07e3a-s1,kvg:07e3a-s2,kvg:07e3a-s3,kvg:07e3a-s4,kvg:07e3a-s5,kvg:07e3a-s6
+- reference: kanjivg-7e3a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07e3a-g3; strokes=kvg:07e3a-s10,kvg:07e3a-s11,kvg:07e3a-s12,kvg:07e3a-s13,kvg:07e3a-s7,kvg:07e3a-s8,kvg:07e3a-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='縺']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-7e3a
+    occurrence: kvg:07e3a-g1
+    labelClaim: visual-u7cf8-thread
+    authoredForm: 糸
+    crosswalk: null
+  - structure: kv-7e3a
+    occurrence: kvg:07e3a-g3
+    labelClaim: visual-u8eca-car
+    authoredForm: 車
+    crosswalk: null
+  fiction: true
+  textRevision: 9a0913328f4a3a74dbc29e36ccfa68bad3441b513c50bea1ac8fb31a2624cc52

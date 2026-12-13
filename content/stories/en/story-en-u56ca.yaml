@@ -1,0 +1,57 @@
+---
+id: story-en-u56ca
+kind: mnemonic
+subject:
+  type: character
+  literal: 囊
+  codepoint: U+56CA
+revision: 52abdf9446d02b8df4321484c53e4e77b643fc3b680cff26b731e47ecb9f6e98
+localizedRevision: 04375bd9ec685c25a4152c052cbf57fbc04a02e4bd8d7e79e72d2fcd56545da6
+status: candidate
+claimText: I stuff my winter clothing into a canvas sack. The mouth of the sack is so wide that even my thickest
+  coat slides in.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='囊']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-variant-56ca
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:056ca-g2; strokes=kvg:056ca-s1
+- reference: kanjivg-variant-56ca
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:056ca-g3; strokes=kvg:056ca-s2,kvg:056ca-s3,kvg:056ca-s4
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='囊']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-56ca
+    occurrence: kvg:056ca-g2
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衣
+    crosswalk: null
+  - structure: kv-56ca
+    occurrence: kvg:056ca-g3
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 04375bd9ec685c25a4152c052cbf57fbc04a02e4bd8d7e79e72d2fcd56545da6

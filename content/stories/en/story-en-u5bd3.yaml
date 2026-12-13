@@ -1,0 +1,56 @@
+---
+id: story-en-u5bd3
+kind: mnemonic
+subject:
+  type: character
+  literal: 寓
+  codepoint: U+5BD3
+revision: 5c11bb9f2af79cb91a07dacba60735a4eb5c9f8e64f639aebb5d01d74c5bad7f
+localizedRevision: fca6c08deb169a6d4cbc670debda12de45ab4dd2a01d13d8e4d911158f197200
+status: candidate
+claimText: My temporary home has a roof of woven leaves. As soon as the sun dries my tent, I’ll be on my way.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='寓']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5bd3
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05bd3-g1; strokes=kvg:05bd3-s1,kvg:05bd3-s2,kvg:05bd3-s3
+- reference: kanjivg-5bd3
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05bd3-g4; strokes=kvg:05bd3-s4,kvg:05bd3-s5,kvg:05bd3-s6,kvg:05bd3-s7
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='寓']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5bd3
+    occurrence: kvg:05bd3-g1
+    labelClaim: visual-u5b80-roof
+    authoredForm: 宀
+    crosswalk: null
+  - structure: kv-5bd3
+    occurrence: kvg:05bd3-g4
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  fiction: true
+  textRevision: fca6c08deb169a6d4cbc670debda12de45ab4dd2a01d13d8e4d911158f197200

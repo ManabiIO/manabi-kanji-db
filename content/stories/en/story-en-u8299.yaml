@@ -1,0 +1,56 @@
+---
+id: story-en-u8299
+kind: mnemonic
+subject:
+  type: character
+  literal: 芙
+  codepoint: U+8299
+revision: e1ba8774d7ac295f87097dc5ae34f7693199917f2b84b8d50b1b5181cde095ff
+localizedRevision: ecf3833d3da4a3d97a78c423c8f0cca8ea1707e50c096286bea3d17e52735893
+status: candidate
+claimText: Something big and pink rises above the pond grass. A lotus opens petal by petal.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='芙']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8299
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08299-g1; strokes=kvg:08299-s1,kvg:08299-s2,kvg:08299-s3
+- reference: kanjivg-8299
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08299-g3; strokes=kvg:08299-s5,kvg:08299-s6,kvg:08299-s7
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='芙']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8299
+    occurrence: kvg:08299-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-8299
+    occurrence: kvg:08299-g3
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
+  fiction: true
+  textRevision: ecf3833d3da4a3d97a78c423c8f0cca8ea1707e50c096286bea3d17e52735893

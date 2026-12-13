@@ -1,0 +1,56 @@
+---
+id: story-en-u6241
+kind: mnemonic
+subject:
+  type: character
+  literal: 扁
+  codepoint: U+6241
+revision: 20fdf4299f86265723ab98e37a04d9a9222613cbfe7ee846966c9d991c0af021
+localizedRevision: 87412ad87a0f26605e0a23f03899dfe0ba14924fef1fa31d5a249e09e8d8cfdb
+status: candidate
+claimText: The door keeps swinging shut. Ten thin shims under the frame finally bring it level.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='扁']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6241
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06241-g1; strokes=kvg:06241-s1,kvg:06241-s2,kvg:06241-s3,kvg:06241-s4
+- reference: kanjivg-6241
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06241-g5; strokes=kvg:06241-s7
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='扁']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6241
+    occurrence: kvg:06241-g1
+    labelClaim: visual-u6238-door
+    authoredForm: 戸
+    crosswalk: null
+  - structure: kv-6241
+    occurrence: kvg:06241-g5
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  fiction: true
+  textRevision: 87412ad87a0f26605e0a23f03899dfe0ba14924fef1fa31d5a249e09e8d8cfdb

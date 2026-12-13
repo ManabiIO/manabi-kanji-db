@@ -1,0 +1,57 @@
+---
+id: story-en-u9b4f
+kind: mnemonic
+subject:
+  type: character
+  literal: 魏
+  codepoint: U+9B4F
+revision: 4401fb949f3c07de6bad33a476fe1da040d1f9416e730186a6d7967f16d6a6f0
+localizedRevision: 50963e90676ce71f199e93a6f4cc1d5a018993f87621a480e278431998425435
+status: candidate
+claimText: A woman unrolls an ancient map to show where the grain ships sailed. She traces a route up the river
+  into the Kingdom of Wei.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='魏']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-9b4f
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09b4f-g2; strokes=kvg:09b4f-s1,kvg:09b4f-s2,kvg:09b4f-s3,kvg:09b4f-s4,kvg:09b4f-s5
+- reference: kanjivg-9b4f
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09b4f-g5; strokes=kvg:09b4f-s6,kvg:09b4f-s7,kvg:09b4f-s8
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='魏']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-9b4f
+    occurrence: kvg:09b4f-g2
+    labelClaim: visual-u79be-grain
+    authoredForm: 禾
+    crosswalk: null
+  - structure: kv-9b4f
+    occurrence: kvg:09b4f-g5
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  fiction: true
+  textRevision: 50963e90676ce71f199e93a6f4cc1d5a018993f87621a480e278431998425435

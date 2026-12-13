@@ -1,0 +1,57 @@
+---
+id: story-en-u67e9
+kind: mnemonic
+subject:
+  type: character
+  literal: 柩
+  codepoint: U+67E9
+revision: 3d86c205e77cf68569c557cc12c6406d99cbeef37b1c03e0e4c5edf7b9545d83
+localizedRevision: 99efa4630054c5a809f869e4f6e06de4476e94a0dbcc5683300b4e26e27e029b
+status: candidate
+claimText: At the carpenter’s bench, a box of fragrant wood from a cypress tree is still open on the right. He fits
+  the last panel into the coffin.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='柩']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-67e9
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:067e9-g1; strokes=kvg:067e9-s1,kvg:067e9-s2,kvg:067e9-s3,kvg:067e9-s4
+- reference: kanjivg-67e9
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:067e9-g3; strokes=kvg:067e9-s5
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='柩']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-67e9
+    occurrence: kvg:067e9-g1
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  - structure: kv-67e9
+    occurrence: kvg:067e9-g3
+    labelClaim: visual-u531a-stroke-cue
+    authoredForm: 匚
+    crosswalk: null
+  fiction: true
+  textRevision: 99efa4630054c5a809f869e4f6e06de4476e94a0dbcc5683300b4e26e27e029b

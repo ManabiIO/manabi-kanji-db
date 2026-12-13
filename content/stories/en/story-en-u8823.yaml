@@ -1,0 +1,56 @@
+---
+id: story-en-u8823
+kind: mnemonic
+subject:
+  type: character
+  literal: 蠣
+  codepoint: U+8823
+revision: c9e7ec738b6825b69a6dfd1dd32b1b37e6c3819bfd51990c81733661a2a05859
+localizedRevision: 2fb061ee4f2eae34563d567e518090ca0b38879bac7868b6d1522a17eb83b7d5
+status: candidate
+claimText: I find an oyster bar at the foot of the cliff. One salty mouthful tastes like the whole ocean.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蠣']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8823
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08823-g3; strokes=kvg:08823-s1,kvg:08823-s2,kvg:08823-s3
+- reference: kanjivg-8823
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08823-g7; strokes=kvg:08823-s7,kvg:08823-s8
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蠣']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8823
+    occurrence: kvg:08823-g3
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-8823
+    occurrence: kvg:08823-g7
+    labelClaim: visual-u5382-cliff
+    authoredForm: 厂
+    crosswalk: null
+  fiction: true
+  textRevision: 2fb061ee4f2eae34563d567e518090ca0b38879bac7868b6d1522a17eb83b7d5

@@ -1,0 +1,57 @@
+---
+id: story-en-u620c
+kind: mnemonic
+subject:
+  type: character
+  literal: 戌
+  codepoint: U+620C
+revision: dc51ae95fffa4ea1007fc607274fc84dc756df5484f8903a2ed402337fab57c9
+localizedRevision: 4a0c122e65a01509c433d642ca4d88c528c42c0c73339f5cd3fe8b2511d810c7
+status: candidate
+claimText: On the zodiac mural a horizontal line marks the top of a cliff. A dog guards the edge, marking the sign
+  of the dog.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='戌']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-620c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0620c-g2; strokes=kvg:0620c-s1
+- reference: kanjivg-620c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0620c-g6; strokes=kvg:0620c-s3
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='戌']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-620c
+    occurrence: kvg:0620c-g2
+    labelClaim: visual-u5382-cliff
+    authoredForm: 厂
+    crosswalk: null
+  - structure: kv-620c
+    occurrence: kvg:0620c-g6
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  fiction: true
+  textRevision: 4a0c122e65a01509c433d642ca4d88c528c42c0c73339f5cd3fe8b2511d810c7

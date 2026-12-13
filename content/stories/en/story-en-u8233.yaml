@@ -1,0 +1,56 @@
+---
+id: story-en-u8233
+kind: mnemonic
+subject:
+  type: character
+  literal: 舳
+  codepoint: U+8233
+revision: f3b619f91b264fd78ae42b3771a8e917b3b2852b83fe36b953e153a85539b6be
+localizedRevision: ffc928503541080a47844c25894df9302f51f1638bb57db2f14efe9a3948883c
+status: candidate
+claimText: The rising sun glints off the very front of the boat. A dolphin leaps across the prow.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='舳']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-8233
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08233-g1; strokes=kvg:08233-s1,kvg:08233-s2,kvg:08233-s3,kvg:08233-s4,kvg:08233-s5,kvg:08233-s6
+- reference: kanjivg-8233
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08233-g3; strokes=kvg:08233-s7,kvg:08233-s8
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='舳']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-8233
+    occurrence: kvg:08233-g1
+    labelClaim: visual-u821f-radical-cue
+    authoredForm: 舟
+    crosswalk: null
+  - structure: kv-8233
+    occurrence: kvg:08233-g3
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  fiction: true
+  textRevision: ffc928503541080a47844c25894df9302f51f1638bb57db2f14efe9a3948883c

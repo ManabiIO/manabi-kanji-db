@@ -1,0 +1,56 @@
+---
+id: story-en-u558a
+kind: mnemonic
+subject:
+  type: character
+  literal: 喊
+  codepoint: U+558A
+revision: 8537ad51ce2088f8670f0c02ae594f22dc99da8a8d167b3e02afe17abece6b33
+localizedRevision: 6e039ab52f2e7496a3a706e1f87acbbaa5bc6644c2b82b103a2c63fa5f048eca
+status: candidate
+claimText: I cup my hands around my mouth and call across the valley. The cliff calls back a second later.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='喊']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-558a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0558a-g1; strokes=kvg:0558a-s1,kvg:0558a-s2,kvg:0558a-s3
+- reference: kanjivg-558a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0558a-g4; strokes=kvg:0558a-s4
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='喊']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-558a
+    occurrence: kvg:0558a-g1
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-558a
+    occurrence: kvg:0558a-g4
+    labelClaim: visual-u5382-cliff
+    authoredForm: 厂
+    crosswalk: null
+  fiction: true
+  textRevision: 6e039ab52f2e7496a3a706e1f87acbbaa5bc6644c2b82b103a2c63fa5f048eca

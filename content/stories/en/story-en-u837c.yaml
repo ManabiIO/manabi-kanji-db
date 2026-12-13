@@ -1,0 +1,56 @@
+---
+id: story-en-u837c
+kind: mnemonic
+subject:
+  type: character
+  literal: 荼
+  codepoint: U+837C
+revision: 2fa6413555b9dcc1934d3f0178db10e952918b63bfee13d4bce9366a145e0966
+localizedRevision: e55d24615c262cfebc7a80ae9c13635747a73904f18d443bd91e9bceb023bc75
+status: candidate
+claimText: A tiny weed pokes up through the grass. When I pull it out, the root trails halfway across the lawn.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='荼']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-837c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0837c-g1; strokes=kvg:0837c-s1,kvg:0837c-s2,kvg:0837c-s3
+- reference: kanjivg-837c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0837c-g5; strokes=kvg:0837c-s10,kvg:0837c-s8,kvg:0837c-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='荼']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-837c
+    occurrence: kvg:0837c-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-837c
+    occurrence: kvg:0837c-g5
+    labelClaim: visual-u5c0f-radical-cue
+    authoredForm: 小
+    crosswalk: null
+  fiction: true
+  textRevision: e55d24615c262cfebc7a80ae9c13635747a73904f18d443bd91e9bceb023bc75

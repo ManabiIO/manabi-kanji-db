@@ -1,0 +1,47 @@
+---
+id: story-en-u8139
+kind: mnemonic
+subject:
+  type: character
+  literal: 脹
+  codepoint: U+8139
+revision: 6111b2a685161b8b455e092b34d9d7b29925784f98f711dc143ed9124968c991
+localizedRevision: d0abb0d20e92083e12e8df96a35b148a53bf376974f0d9ce595d3d7b3e7d7d87
+status: candidate
+claimText: A bee stings my finger. The flesh begins to swell until I can barely bend the knuckle.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='脹']/reading_meaning/rmgroup[1]/meaning[5]
+- reference: kanjivg-8139
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08139-g1; strokes=kvg:08139-s1,kvg:08139-s2,kvg:08139-s3,kvg:08139-s4
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='脹']/reading_meaning/rmgroup[1]/meaning[5]
+  occurrences:
+  - structure: kv-8139
+    occurrence: kvg:08139-g1
+    labelClaim: visual-u6708-flesh
+    authoredForm: 月
+    crosswalk: null
+  fiction: true
+  textRevision: d0abb0d20e92083e12e8df96a35b148a53bf376974f0d9ce595d3d7b3e7d7d87

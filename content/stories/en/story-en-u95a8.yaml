@@ -1,0 +1,56 @@
+---
+id: story-en-u95a8
+kind: mnemonic
+subject:
+  type: character
+  literal: 閨
+  codepoint: U+95A8
+revision: 9ecf46321751385e2bc2537afbc73e7cafb06051644a6fbc50c97051f86e1f6a
+localizedRevision: be17e5e622badd63ec3128bb50ac79d09707e1a7cef33e55bcaf573de1b259bf
+status: candidate
+claimText: A wooden cross on a stone base marks the gate to the old abbey. Behind it each nun has a tiny bedroom.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='閨']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-95a8
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:095a8-g1; strokes=kvg:095a8-s1,kvg:095a8-s2,kvg:095a8-s3,kvg:095a8-s4,kvg:095a8-s5,kvg:095a8-s6,kvg:095a8-s7,kvg:095a8-s8
+- reference: kanjivg-95a8
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:095a8-g5; strokes=kvg:095a8-s10,kvg:095a8-s11,kvg:095a8-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='閨']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-95a8
+    occurrence: kvg:095a8-g1
+    labelClaim: visual-u9580-gate
+    authoredForm: 門
+    crosswalk: null
+  - structure: kv-95a8
+    occurrence: kvg:095a8-g5
+    labelClaim: visual-u571f-stroke-cue
+    authoredForm: 土
+    crosswalk: null
+  fiction: true
+  textRevision: be17e5e622badd63ec3128bb50ac79d09707e1a7cef33e55bcaf573de1b259bf

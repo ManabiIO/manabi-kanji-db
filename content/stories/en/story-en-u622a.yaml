@@ -1,0 +1,57 @@
+---
+id: story-en-u622a
+kind: mnemonic
+subject:
+  type: character
+  literal: 截
+  codepoint: U+622A
+revision: 0cbf771b02e29a6d2aa3dd7b358463fef1a5fe7fd6532ad04a05031b73e66657
+localizedRevision: fb30e6a06723147959a77ca7aa414ab671db57562dbe9703b79e46d3f9f54c5f
+status: candidate
+claimText: Ten small birds sit on the phone line. A falling branch snaps the wire and cuts off my call in the middle
+  of a word.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='截']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-622a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0622a-g2; strokes=kvg:0622a-s1,kvg:0622a-s2
+- reference: kanjivg-622a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0622a-g5; strokes=kvg:0622a-s10,kvg:0622a-s11,kvg:0622a-s4,kvg:0622a-s5,kvg:0622a-s6,kvg:0622a-s7,kvg:0622a-s8,kvg:0622a-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='截']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-622a
+    occurrence: kvg:0622a-g2
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  - structure: kv-622a
+    occurrence: kvg:0622a-g5
+    labelClaim: visual-u96b9-radical-cue
+    authoredForm: 隹
+    crosswalk: null
+  fiction: true
+  textRevision: fb30e6a06723147959a77ca7aa414ab671db57562dbe9703b79e46d3f9f54c5f

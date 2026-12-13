@@ -1,0 +1,47 @@
+---
+id: story-en-u8671
+kind: mnemonic
+subject:
+  type: character
+  literal: 虱
+  codepoint: U+8671
+revision: 967989f6a2ccae8185a7d4016ca9c5a25254899c0c0e60a3f887148fd3f17650
+localizedRevision: b4daa24b200a623ad0da1cb09dc9ab39740ce9afc8b0b5d23c75b2e1b0159e27
+status: candidate
+claimText: A tiny insect clings to a tooth of the fine comb. I check the other teeth and find more lice.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='虱']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8671
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08671-g3; strokes=kvg:08671-s3,kvg:08671-s4,kvg:08671-s5,kvg:08671-s6,kvg:08671-s7,kvg:08671-s8
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='虱']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8671
+    occurrence: kvg:08671-g3
+    labelClaim: visual-u866b-radical-cue
+    authoredForm: 虫
+    crosswalk: null
+  fiction: true
+  textRevision: b4daa24b200a623ad0da1cb09dc9ab39740ce9afc8b0b5d23c75b2e1b0159e27

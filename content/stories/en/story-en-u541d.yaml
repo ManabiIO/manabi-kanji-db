@@ -1,0 +1,56 @@
+---
+id: story-en-u541d
+kind: mnemonic
+subject:
+  type: character
+  literal: 吝
+  codepoint: U+541D
+revision: 35dfa6464db3f2b2057f756c189f52d347f972b9c5acac8a9ec62b298c21b0c8
+localizedRevision: 2abc3a0ec60c8221df51d350d7e53707c0cb8999ca465455dc2f5bedd3f14d0c
+status: candidate
+claimText: My stingy landlord charges by the letter. I open my mouth to protest and he starts counting.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='吝']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-541d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0541d-g1; strokes=kvg:0541d-s1,kvg:0541d-s2,kvg:0541d-s3,kvg:0541d-s4
+- reference: kanjivg-541d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0541d-g4; strokes=kvg:0541d-s5,kvg:0541d-s6,kvg:0541d-s7
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='吝']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-541d
+    occurrence: kvg:0541d-g1
+    labelClaim: visual-u6587-radical-cue
+    authoredForm: 文
+    crosswalk: null
+  - structure: kv-541d
+    occurrence: kvg:0541d-g4
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 2abc3a0ec60c8221df51d350d7e53707c0cb8999ca465455dc2f5bedd3f14d0c

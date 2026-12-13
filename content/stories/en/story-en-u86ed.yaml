@@ -1,0 +1,56 @@
+---
+id: story-en-u86ed
+kind: mnemonic
+subject:
+  type: character
+  literal: 蛭
+  codepoint: U+86ED
+revision: e53b926ecd2dad7965b10e0c956bb35748c681483491fe51256d75899828ddb3
+localizedRevision: 7353b04c13de3dfd10f699b02225c7edf6df66e072923214769c4ac3c35dc7f8
+status: candidate
+claimText: When we arrive at the riverbank, I notice a leech. Its tiny mouth is stuck to my ankle.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蛭']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-86ed
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:086ed-g3; strokes=kvg:086ed-s1,kvg:086ed-s2,kvg:086ed-s3
+- reference: kanjivg-86ed
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:086ed-g5; strokes=kvg:086ed-s10,kvg:086ed-s11,kvg:086ed-s12,kvg:086ed-s7,kvg:086ed-s8,kvg:086ed-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蛭']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-86ed
+    occurrence: kvg:086ed-g3
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-86ed
+    occurrence: kvg:086ed-g5
+    labelClaim: visual-u81f3-arrive
+    authoredForm: 至
+    crosswalk: null
+  fiction: true
+  textRevision: 7353b04c13de3dfd10f699b02225c7edf6df66e072923214769c4ac3c35dc7f8

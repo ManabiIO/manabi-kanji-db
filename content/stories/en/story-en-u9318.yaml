@@ -1,0 +1,56 @@
+---
+id: story-en-u9318
+kind: mnemonic
+subject:
+  type: character
+  literal: 錘
+  codepoint: U+9318
+revision: 18796a5a14603d94d404544af73f2982140f811ec28ed62e375240867af42c2f
+localizedRevision: ff85d0ab6862652a1731d880b3aa029672c007dc6c1d427e6602bba6b2967155
+status: candidate
+claimText: My fishing line floats on the surface. A metal sinker takes the bait ten feet down.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='錘']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-9318
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09318-g1; strokes=kvg:09318-s1,kvg:09318-s2,kvg:09318-s3,kvg:09318-s4,kvg:09318-s5,kvg:09318-s6,kvg:09318-s7,kvg:09318-s8
+- reference: kanjivg-9318
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09318-g5; strokes=kvg:09318-s10
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='錘']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-9318
+    occurrence: kvg:09318-g1
+    labelClaim: visual-u91d1-metal
+    authoredForm: 金
+    crosswalk: null
+  - structure: kv-9318
+    occurrence: kvg:09318-g5
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  fiction: true
+  textRevision: ff85d0ab6862652a1731d880b3aa029672c007dc6c1d427e6602bba6b2967155

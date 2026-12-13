@@ -1,0 +1,48 @@
+---
+id: story-en-u535c
+kind: mnemonic
+subject:
+  type: character
+  literal: 卜
+  codepoint: U+535C
+revision: 9f250658c945997d2c64378d0bd05a5525527ccaf5386e6704fec32dd2ba36de
+localizedRevision: bcda3bd6aef49afdf34819acd40cfd8d5494511aac915f5689201f785d5898e3
+status: candidate
+claimText: The fortune teller draws an upright line with a short stroke branching right. That fork, she says, predicts
+  a choice I’ll face tomorrow.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='卜']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-535c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0535c; strokes=kvg:0535c-s1,kvg:0535c-s2
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='卜']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-535c
+    occurrence: kvg:0535c
+    labelClaim: visual-u535c-priority-drawing
+    authoredForm: 卜
+    crosswalk: null
+  fiction: true
+  textRevision: bcda3bd6aef49afdf34819acd40cfd8d5494511aac915f5689201f785d5898e3

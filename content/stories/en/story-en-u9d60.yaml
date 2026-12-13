@@ -1,0 +1,57 @@
+---
+id: story-en-u9d60
+kind: mnemonic
+subject:
+  type: character
+  literal: 鵠
+  codepoint: U+9D60
+revision: aab13c8cdb795e54c48cc254393523ee697aa52cf67d5a5005c110c863453a47
+localizedRevision: d2c304a8e08caab1ace16e73100f276875f298f1da9033a029cf123470a6d176
+status: candidate
+claimText: The cow wades into the pond beside a white bird. The swan stretches its long neck until the two are nose
+  to beak.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='鵠']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-9d60
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09d60-g2; strokes=kvg:09d60-s1,kvg:09d60-s2,kvg:09d60-s3,kvg:09d60-s4
+- reference: kanjivg-9d60
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09d60-g4; strokes=kvg:09d60-s10,kvg:09d60-s11,kvg:09d60-s12,kvg:09d60-s13,kvg:09d60-s14,kvg:09d60-s15,kvg:09d60-s16,kvg:09d60-s17,kvg:09d60-s18,kvg:09d60-s8,kvg:09d60-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='鵠']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-9d60
+    occurrence: kvg:09d60-g2
+    labelClaim: visual-u725b-radical-cue
+    authoredForm: 牛
+    crosswalk: null
+  - structure: kv-9d60
+    occurrence: kvg:09d60-g4
+    labelClaim: visual-u9ce5-bird
+    authoredForm: 鳥
+    crosswalk: null
+  fiction: true
+  textRevision: d2c304a8e08caab1ace16e73100f276875f298f1da9033a029cf123470a6d176

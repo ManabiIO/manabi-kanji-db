@@ -1,0 +1,57 @@
+---
+id: story-en-u8ad2
+kind: mnemonic
+subject:
+  type: character
+  literal: 諒
+  codepoint: U+8AD2
+revision: f0d61bf2aff9839e00e8f08772f57676c9d26a02dacf08bff5d0dc216a829083
+localizedRevision: be5200fdb505b9baca8bc54a40c52d52782feaa5a7d8ad219b5b2555643341ee
+status: candidate
+claimText: One small word changes the whole sentence. When I spot the missing “if,” I finally understand why she’s
+  still waiting.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='諒']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-8ad2
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08ad2-g1; strokes=kvg:08ad2-s1,kvg:08ad2-s2,kvg:08ad2-s3,kvg:08ad2-s4,kvg:08ad2-s5,kvg:08ad2-s6,kvg:08ad2-s7
+- reference: kanjivg-8ad2
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08ad2-g7; strokes=kvg:08ad2-s13,kvg:08ad2-s14,kvg:08ad2-s15
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='諒']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-8ad2
+    occurrence: kvg:08ad2-g1
+    labelClaim: visual-u8a00-word
+    authoredForm: 言
+    crosswalk: null
+  - structure: kv-8ad2
+    occurrence: kvg:08ad2-g7
+    labelClaim: visual-u5c0f-radical-cue
+    authoredForm: 小
+    crosswalk: null
+  fiction: true
+  textRevision: be5200fdb505b9baca8bc54a40c52d52782feaa5a7d8ad219b5b2555643341ee

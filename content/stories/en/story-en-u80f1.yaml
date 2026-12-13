@@ -1,0 +1,56 @@
+---
+id: story-en-u80f1
+kind: mnemonic
+subject:
+  type: character
+  literal: 胱
+  codepoint: U+80F1
+revision: 1303913c17dcc68419ee469a4e1e53de13f7c862d8ec27d7c5b5dc808f10825b
+localizedRevision: e60c81e418f0d181983e54198e4de43859de3264c8c9853ace728af88c2e6a8c
+status: candidate
+claimText: The moon is still high when my full bladder wakes me. My legs know the way to the bathroom in the dark.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='胱']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-80f1
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:080f1-g1; strokes=kvg:080f1-s1,kvg:080f1-s2,kvg:080f1-s3,kvg:080f1-s4
+- reference: kanjivg-80f1
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:080f1-g6; strokes=kvg:080f1-s10,kvg:080f1-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='胱']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-80f1
+    occurrence: kvg:080f1-g1
+    labelClaim: visual-u6708-moon
+    authoredForm: 月
+    crosswalk: null
+  - structure: kv-80f1
+    occurrence: kvg:080f1-g6
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
+    crosswalk: null
+  fiction: true
+  textRevision: e60c81e418f0d181983e54198e4de43859de3264c8c9853ace728af88c2e6a8c

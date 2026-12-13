@@ -1,0 +1,56 @@
+---
+id: story-en-u6ffe
+kind: mnemonic
+subject:
+  type: character
+  literal: 濾
+  codepoint: U+6FFE
+revision: ccacfe40849bbd118b0a232b07c0a2a2c700230f220c7a8c9c1654b7756e4f09
+localizedRevision: 76ecc55dd226df8eb1495413fdea0d6e8e123ab673b52b417b40ccbc3baa076b
+status: candidate
+claimText: Muddy water runs off the rice field into a sand filter. A clear trickle comes out the other side.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='濾']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6ffe
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06ffe-g1; strokes=kvg:06ffe-s1,kvg:06ffe-s2,kvg:06ffe-s3
+- reference: kanjivg-6ffe
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06ffe-g7; strokes=kvg:06ffe-s10,kvg:06ffe-s11,kvg:06ffe-s12,kvg:06ffe-s13,kvg:06ffe-s14
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='濾']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6ffe
+    occurrence: kvg:06ffe-g1
+    labelClaim: visual-u6c35-water
+    authoredForm: 氵
+    crosswalk: null
+  - structure: kv-6ffe
+    occurrence: kvg:06ffe-g7
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  fiction: true
+  textRevision: 76ecc55dd226df8eb1495413fdea0d6e8e123ab673b52b417b40ccbc3baa076b
