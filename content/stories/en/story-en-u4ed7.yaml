@@ -1,0 +1,57 @@
+---
+id: story-en-u4ed7
+kind: mnemonic
+subject:
+  type: character
+  literal: 仗
+  codepoint: U+4ED7
+revision: f6ce1e5067f2250ebda5ae85789d0371ae0debf11064619374534ac1ae0bd4c7
+localizedRevision: 6c25c4411033ce9292ee38c18daa446ba0e23923f3fe4bea5e9f094e2156369b
+status: candidate
+claimText: A person with a silver cane taps the paving stone marked with two crossed strokes. A secret door slides
+  open.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='仗']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-4ed7
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:04ed7-g1; strokes=kvg:04ed7-s1,kvg:04ed7-s2
+- reference: kanjivg-4ed7
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04ed7-g4; strokes=kvg:04ed7-s4,kvg:04ed7-s5
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='仗']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-4ed7
+    occurrence: kvg:04ed7-g1
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
+  - structure: kv-4ed7
+    occurrence: kvg:04ed7-g4
+    labelClaim: visual-u4e42-stroke-cue
+    authoredForm: 乂
+    crosswalk: null
+  fiction: true
+  textRevision: 6c25c4411033ce9292ee38c18daa446ba0e23923f3fe4bea5e9f094e2156369b

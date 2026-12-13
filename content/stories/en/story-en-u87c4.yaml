@@ -1,0 +1,57 @@
+---
+id: story-en-u87c4
+kind: mnemonic
+subject:
+  type: character
+  literal: 蟄
+  codepoint: U+87C4
+revision: 8ce7929d4e43de6c0a2d5343e1eee88b1473e038d1863276bdc9ffc7c331226a
+localizedRevision: ba77dffd80edbea9a6a83d9b3f2e3fb8470614bfa62353192c7423625d5615fb
+status: candidate
+claimText: A beetle lies motionless under a dry leaf all winter. The first warmth of spring brings the insect out
+  of hibernation.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蟄']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-87c4
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:087c4-g6; strokes=kvg:087c4-s6,kvg:087c4-s7,kvg:087c4-s8
+- reference: kanjivg-87c4
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:087c4-g13; strokes=kvg:087c4-s12,kvg:087c4-s13,kvg:087c4-s14,kvg:087c4-s15,kvg:087c4-s16,kvg:087c4-s17
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蟄']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-87c4
+    occurrence: kvg:087c4-g6
+    labelClaim: visual-u5e72-dry
+    authoredForm: 干
+    crosswalk: null
+  - structure: kv-87c4
+    occurrence: kvg:087c4-g13
+    labelClaim: visual-u866b-radical-cue
+    authoredForm: 虫
+    crosswalk: null
+  fiction: true
+  textRevision: ba77dffd80edbea9a6a83d9b3f2e3fb8470614bfa62353192c7423625d5615fb

@@ -1,0 +1,56 @@
+---
+id: story-en-u69c7
+kind: mnemonic
+subject:
+  type: character
+  literal: 槇
+  codepoint: U+69C7
+revision: 7e097a421afaec171ef797484285afd458a6a7251874e44aa0401690ead1eb54
+localizedRevision: 2379c7334b9f9205c4d6ecb7d9b8239ea501e3203e958dec48fc73fc10181d20
+status: candidate
+claimText: A twig drops from the tree into my soup. I scoop it out with a spoon, leaves and all.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='槇']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-69c7
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:069c7-g1; strokes=kvg:069c7-s1,kvg:069c7-s2,kvg:069c7-s3,kvg:069c7-s4
+- reference: kanjivg-69c7
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:069c7-g3; strokes=kvg:069c7-s5,kvg:069c7-s6
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='槇']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-69c7
+    occurrence: kvg:069c7-g1
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  - structure: kv-69c7
+    occurrence: kvg:069c7-g3
+    labelClaim: visual-u5315-spoon
+    authoredForm: 匕
+    crosswalk: null
+  fiction: true
+  textRevision: 2379c7334b9f9205c4d6ecb7d9b8239ea501e3203e958dec48fc73fc10181d20

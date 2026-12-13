@@ -1,0 +1,57 @@
+---
+id: story-en-u5f6c
+kind: mnemonic
+subject:
+  type: character
+  literal: 彬
+  codepoint: U+5F6C
+revision: 0b3b433a945fe8b2256ffe32b3c60748bde77bbcacaa093af606b0c09c922a30
+localizedRevision: 68d5d493eb8b5d70d7bb959811a05fde85e47c310c1455411dfbed0d7435c1a1
+status: candidate
+claimText: Three slanting brushstrokes suggest rain falling through a grove. The painting looks so refined that
+  even the frame seems too ornate.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='彬']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5f6c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05f6c-g1; strokes=kvg:05f6c-s1,kvg:05f6c-s2,kvg:05f6c-s3,kvg:05f6c-s4
+- reference: kanjivg-5f6c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05f6c-g6; strokes=kvg:05f6c-s10,kvg:05f6c-s11,kvg:05f6c-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='彬']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5f6c
+    occurrence: kvg:05f6c-g1
+    labelClaim: visual-u6797-grove
+    authoredForm: 林
+    crosswalk: null
+  - structure: kv-5f6c
+    occurrence: kvg:05f6c-g6
+    labelClaim: visual-u5f61-stroke-cue
+    authoredForm: 彡
+    crosswalk: null
+  fiction: true
+  textRevision: 68d5d493eb8b5d70d7bb959811a05fde85e47c310c1455411dfbed0d7435c1a1

@@ -1,0 +1,57 @@
+---
+id: story-en-u4f91
+kind: mnemonic
+subject:
+  type: character
+  literal: 侑
+  codepoint: U+4F91
+revision: 8828aa87e40d350099ab3068498e0aca407f6ec82231a5f3bc4a882f1e0bbadd
+localizedRevision: b52af5141f1b2c6ce46e24dcaa5e730c15a098d01ed8fe42afbe577e9084ac27
+status: candidate
+claimText: By the time the moon comes up, I’m the only person at the table with an empty bowl. My host urges me
+  to eat another dumpling.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='侑']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-4f91
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:04f91-g1; strokes=kvg:04f91-s1,kvg:04f91-s2
+- reference: kanjivg-4f91
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04f91-g3; strokes=kvg:04f91-s5,kvg:04f91-s6,kvg:04f91-s7,kvg:04f91-s8
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='侑']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-4f91
+    occurrence: kvg:04f91-g1
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
+  - structure: kv-4f91
+    occurrence: kvg:04f91-g3
+    labelClaim: visual-u6708-moon
+    authoredForm: 月
+    crosswalk: null
+  fiction: true
+  textRevision: b52af5141f1b2c6ce46e24dcaa5e730c15a098d01ed8fe42afbe577e9084ac27

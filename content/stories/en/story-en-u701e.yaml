@@ -1,0 +1,57 @@
+---
+id: story-en-u701e
+kind: mnemonic
+subject:
+  type: character
+  literal: 瀞
+  codepoint: U+701E
+revision: 971982ca0d485907e42a63ee80f242922bb43dd70ef9a6610853e43e80ec767a
+localizedRevision: af4bdee932674e67854888c1b90b846c44ace958e7212cb3f78b2fe148c82afc
+status: candidate
+claimText: White water tumbles over the rocks, then slows to a deep blue pool in the river. A leaf circles there
+  for hours.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='瀞']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-701e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0701e-g1; strokes=kvg:0701e-s1,kvg:0701e-s2,kvg:0701e-s3
+- reference: kanjivg-701e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0701e-g3; strokes=kvg:0701e-s10,kvg:0701e-s11,kvg:0701e-s4,kvg:0701e-s5,kvg:0701e-s6,kvg:0701e-s7,kvg:0701e-s8,kvg:0701e-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='瀞']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-701e
+    occurrence: kvg:0701e-g1
+    labelClaim: visual-u6c35-water
+    authoredForm: 氵
+    crosswalk: null
+  - structure: kv-701e
+    occurrence: kvg:0701e-g3
+    labelClaim: visual-u9752-blue
+    authoredForm: 青
+    crosswalk: null
+  fiction: true
+  textRevision: af4bdee932674e67854888c1b90b846c44ace958e7212cb3f78b2fe148c82afc

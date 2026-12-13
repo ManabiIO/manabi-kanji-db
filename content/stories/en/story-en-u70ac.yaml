@@ -1,0 +1,57 @@
+---
+id: story-en-u70ac
+kind: mnemonic
+subject:
+  type: character
+  literal: 炬
+  codepoint: U+70AC
+revision: 0c89941728ac1397954b7e6da0db6d6f699968440ca3a6ed69f8bb8ec49361cc
+localizedRevision: 79fd3b678aa4429b1e27568f5180fe39e92ef1c679e6b6567bcd29b9de77e85e
+status: candidate
+claimText: A square bracket with a little shelf holds a burning torch. A tongue of fire licks the stone wall above
+  it.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='炬']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-70ac
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:070ac-g1; strokes=kvg:070ac-s1,kvg:070ac-s2,kvg:070ac-s3,kvg:070ac-s4
+- reference: kanjivg-70ac
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:070ac-g2; strokes=kvg:070ac-s5,kvg:070ac-s6,kvg:070ac-s7,kvg:070ac-s8,kvg:070ac-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='炬']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-70ac
+    occurrence: kvg:070ac-g1
+    labelClaim: visual-u706b-fire
+    authoredForm: 火
+    crosswalk: null
+  - structure: kv-70ac
+    occurrence: kvg:070ac-g2
+    labelClaim: visual-u5de8-priority-drawing
+    authoredForm: 巨
+    crosswalk: null
+  fiction: true
+  textRevision: 79fd3b678aa4429b1e27568f5180fe39e92ef1c679e6b6567bcd29b9de77e85e

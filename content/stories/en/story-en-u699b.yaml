@@ -1,0 +1,57 @@
+---
+id: story-en-u699b
+kind: mnemonic
+subject:
+  type: character
+  literal: 榛
+  codepoint: U+699B
+revision: 73bfb8adba650e4a9d80059f593b11c143ee22cbf04bb8890821795ab68656d5
+localizedRevision: a11532fc7a032e38643998595a17e19fd2f02ec908d7c9f87fd1ed8f29860424
+status: candidate
+claimText: A squirrel buries one hazelnut under a tree. I mark the spot with a few grains of corn and it steals
+  those too.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='榛']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-699b
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0699b-g1; strokes=kvg:0699b-s1,kvg:0699b-s2,kvg:0699b-s3,kvg:0699b-s4
+- reference: kanjivg-699b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0699b-g12; strokes=kvg:0699b-s10,kvg:0699b-s11,kvg:0699b-s12,kvg:0699b-s13,kvg:0699b-s14
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='榛']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-699b
+    occurrence: kvg:0699b-g1
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  - structure: kv-699b
+    occurrence: kvg:0699b-g12
+    labelClaim: visual-u79be-grain
+    authoredForm: 禾
+    crosswalk: null
+  fiction: true
+  textRevision: a11532fc7a032e38643998595a17e19fd2f02ec908d7c9f87fd1ed8f29860424

@@ -1,0 +1,56 @@
+---
+id: story-en-u6b05
+kind: mnemonic
+subject:
+  type: character
+  literal: 欅
+  codepoint: U+6B05
+revision: de51e20dd828b5f44574c14d4b1e377725c2417c523ac8654b4e9df2acc59fba
+localizedRevision: ecc301b733291cbd47f86cad4211234f2899ecafb965229bfdeeaa56e3e48805
+status: candidate
+claimText: I run my hand over the mottled bark of a zelkova tree. Its branches spread above me like an open fan.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='欅']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-6b05
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06b05-g1; strokes=kvg:06b05-s1,kvg:06b05-s2,kvg:06b05-s3,kvg:06b05-s4
+- reference: kanjivg-6b05
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06b05-g9; strokes=kvg:06b05-s18,kvg:06b05-s19,kvg:06b05-s20,kvg:06b05-s21
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='欅']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-6b05
+    occurrence: kvg:06b05-g1
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  - structure: kv-6b05
+    occurrence: kvg:06b05-g9
+    labelClaim: visual-u624b-radical-cue
+    authoredForm: 手
+    crosswalk: null
+  fiction: true
+  textRevision: ecc301b733291cbd47f86cad4211234f2899ecafb965229bfdeeaa56e3e48805

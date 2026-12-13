@@ -1,0 +1,57 @@
+---
+id: story-en-u80db
+kind: mnemonic
+subject:
+  type: character
+  literal: 胛
+  codepoint: U+80DB
+revision: 6ad3c76098aaebb8d83bd5a933cf4888c4ecbf19f0eb2890b65c7a339f0b918c
+localizedRevision: afaa03c0e424c2296e067319c96317c02427db6db7973d852d2bc1db5048b30e
+status: candidate
+claimText: The costume designer fits two pieces of foam armor to my back. I can feel each shoulder blade slide under
+  the flesh as I reach forward.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='胛']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-80db
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:080db-g1; strokes=kvg:080db-s1,kvg:080db-s2,kvg:080db-s3,kvg:080db-s4
+- reference: kanjivg-80db
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:080db-g2; strokes=kvg:080db-s5,kvg:080db-s6,kvg:080db-s7,kvg:080db-s8,kvg:080db-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='胛']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-80db
+    occurrence: kvg:080db-g1
+    labelClaim: visual-u6708-flesh
+    authoredForm: 月
+    crosswalk: null
+  - structure: kv-80db
+    occurrence: kvg:080db-g2
+    labelClaim: visual-u7532-armor
+    authoredForm: 甲
+    crosswalk: null
+  fiction: true
+  textRevision: afaa03c0e424c2296e067319c96317c02427db6db7973d852d2bc1db5048b30e

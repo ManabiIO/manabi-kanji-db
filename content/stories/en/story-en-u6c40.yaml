@@ -1,0 +1,56 @@
+---
+id: story-en-u6c40
+kind: mnemonic
+subject:
+  type: character
+  literal: 汀
+  codepoint: U+6C40
+revision: 8a52622bbd4e74b9fcd5d9b2761d9004d95d1c34b76af50900173a2d7108b2e5
+localizedRevision: 5d7fa26d21e82b27a14529cec98a67cb2693eb3779529a0b05bea4ef67ab9531
+status: candidate
+claimText: At high tide the water comes right up to the last city block. At low tide we have a wide sandy shore.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='汀']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-6c40
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06c40-g1; strokes=kvg:06c40-s1,kvg:06c40-s2,kvg:06c40-s3
+- reference: kanjivg-6c40
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06c40-g2; strokes=kvg:06c40-s4,kvg:06c40-s5
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='汀']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-6c40
+    occurrence: kvg:06c40-g1
+    labelClaim: visual-u6c35-water
+    authoredForm: 氵
+    crosswalk: null
+  - structure: kv-6c40
+    occurrence: kvg:06c40-g2
+    labelClaim: visual-u4e01-city-block
+    authoredForm: 丁
+    crosswalk: null
+  fiction: true
+  textRevision: 5d7fa26d21e82b27a14529cec98a67cb2693eb3779529a0b05bea4ef67ab9531

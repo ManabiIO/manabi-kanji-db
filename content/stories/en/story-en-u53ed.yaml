@@ -1,0 +1,56 @@
+---
+id: story-en-u53ed
+kind: mnemonic
+subject:
+  type: character
+  literal: 叭
+  codepoint: U+53ED
+revision: cfd48e5be8707e760a7db122a6a48e8e465b02a55214c1434cb5d9dadb0febc4
+localizedRevision: 79929cef8ec301724fea021508e7e164b69c93fb30a5f232d85c52ed59294bab
+status: candidate
+claimText: Eight singers open their mouths together. The conductor waits a whole beat before letting a sound out.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='叭']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-53ed
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:053ed-g1; strokes=kvg:053ed-s1,kvg:053ed-s2,kvg:053ed-s3
+- reference: kanjivg-53ed
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:053ed-g2; strokes=kvg:053ed-s4,kvg:053ed-s5
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='叭']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-53ed
+    occurrence: kvg:053ed-g1
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-53ed
+    occurrence: kvg:053ed-g2
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
+  fiction: true
+  textRevision: 79929cef8ec301724fea021508e7e164b69c93fb30a5f232d85c52ed59294bab

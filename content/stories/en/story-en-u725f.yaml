@@ -1,0 +1,56 @@
+---
+id: story-en-u725f
+kind: mnemonic
+subject:
+  type: character
+  literal: 牟
+  codepoint: U+725F
+revision: 7ebb14895352d266b406c6551d0c1d2bcdae5e7c131fa71581e501c7d2667c7e
+localizedRevision: e35f1b16207d3e2ce5d44f841c1d7bd07ac4f6df4560f1c53681ac022cc881e2
+status: candidate
+claimText: I lean in for a private word with the cow. She answers with a moo so loud the whole barn hears.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='牟']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-725f
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0725f-g1; strokes=kvg:0725f-s1,kvg:0725f-s2
+- reference: kanjivg-725f
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0725f-g2; strokes=kvg:0725f-s3,kvg:0725f-s4,kvg:0725f-s5,kvg:0725f-s6
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='牟']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-725f
+    occurrence: kvg:0725f-g1
+    labelClaim: visual-u53b6-private
+    authoredForm: 厶
+    crosswalk: null
+  - structure: kv-725f
+    occurrence: kvg:0725f-g2
+    labelClaim: visual-u725b-radical-cue
+    authoredForm: 牛
+    crosswalk: null
+  fiction: true
+  textRevision: e35f1b16207d3e2ce5d44f841c1d7bd07ac4f6df4560f1c53681ac022cc881e2

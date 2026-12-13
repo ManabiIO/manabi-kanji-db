@@ -1,0 +1,57 @@
+---
+id: story-en-u5436
+kind: mnemonic
+subject:
+  type: character
+  literal: 吶
+  codepoint: U+5436
+revision: 8cf30593126b9eae84927c7d875d135e04a70a73aecba8892175fd0c6ec76288
+localizedRevision: e71c2893b9cb76b9215fa49438c7380bac75c665814b6097ab5c009989d71c09
+status: candidate
+claimText: As I enter the room I open my mouth to introduce myself. I stutter on the first sound of my name, then
+  finish at my own pace.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='吶']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5436
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05436-g1; strokes=kvg:05436-s1,kvg:05436-s2,kvg:05436-s3
+- reference: kanjivg-5436
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05436-g5; strokes=kvg:05436-s6,kvg:05436-s7
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='吶']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5436
+    occurrence: kvg:05436-g1
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-5436
+    occurrence: kvg:05436-g5
+    labelClaim: visual-u5165-radical-cue
+    authoredForm: 入
+    crosswalk: null
+  fiction: true
+  textRevision: e71c2893b9cb76b9215fa49438c7380bac75c665814b6097ab5c009989d71c09

@@ -1,0 +1,57 @@
+---
+id: story-en-u95be
+kind: mnemonic
+subject:
+  type: character
+  literal: 閾
+  codepoint: U+95BE
+revision: a15db6427e350ca994036f5893fcab9e1b614a86df18a0f9e97cf40694ebac1d
+localizedRevision: 423172d24e074b8a084badf845042a0eafda711f34437b2365172c8a41750dd8
+status: candidate
+claimText: A single horizontal line crosses the bottom of the gate. I trip over the raised threshold every time
+  I step across it.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='閾']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-95be
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:095be-g1; strokes=kvg:095be-s1,kvg:095be-s2,kvg:095be-s3,kvg:095be-s4,kvg:095be-s5,kvg:095be-s6,kvg:095be-s7,kvg:095be-s8
+- reference: kanjivg-95be
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:095be-g8; strokes=kvg:095be-s13
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='閾']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-95be
+    occurrence: kvg:095be-g1
+    labelClaim: visual-u9580-gate
+    authoredForm: 門
+    crosswalk: null
+  - structure: kv-95be
+    occurrence: kvg:095be-g8
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  fiction: true
+  textRevision: 423172d24e074b8a084badf845042a0eafda711f34437b2365172c8a41750dd8

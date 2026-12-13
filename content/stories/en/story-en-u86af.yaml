@@ -1,0 +1,57 @@
+---
+id: story-en-u86af
+kind: mnemonic
+subject:
+  type: character
+  literal: 蚯
+  codepoint: U+86AF
+revision: 728cb0e707a6ed034fc813630254a874aec061fba60ebfc066b69acc8607419f
+localizedRevision: 3cd0010827178ada45abecd353c7813f36191b95067a071505b64d9344e7eb45
+status: candidate
+claimText: I draw a horizontal line under the insect in my garden sketch. Below that line, deep in the soil, I draw
+  an earthworm.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蚯']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-86af
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:086af-g1; strokes=kvg:086af-s1,kvg:086af-s2,kvg:086af-s3,kvg:086af-s4,kvg:086af-s5,kvg:086af-s6
+- reference: kanjivg-86af
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:086af-g7; strokes=kvg:086af-s11
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蚯']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-86af
+    occurrence: kvg:086af-g1
+    labelClaim: visual-u866b-radical-cue
+    authoredForm: 虫
+    crosswalk: null
+  - structure: kv-86af
+    occurrence: kvg:086af-g7
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  fiction: true
+  textRevision: 3cd0010827178ada45abecd353c7813f36191b95067a071505b64d9344e7eb45

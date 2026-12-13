@@ -1,0 +1,57 @@
+---
+id: story-en-u8778
+kind: mnemonic
+subject:
+  type: character
+  literal: 蝸
+  codepoint: U+8778
+revision: b7f338e945f6d8d0325477e5b8dcef959b811dd7db33ef409d1ae540a0a82248
+localizedRevision: ec16819d61bbb30cf08626bb56614c0dfbe160640ce62bb3b3507657ae5743f7
+status: candidate
+claimText: A flying insect pauses at the mouth of a spiral shell. A snail pokes out a pair of feelers and the visitor
+  takes off.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蝸']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8778
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08778-g1; strokes=kvg:08778-s1,kvg:08778-s2,kvg:08778-s3,kvg:08778-s4,kvg:08778-s5,kvg:08778-s6
+- reference: kanjivg-8778
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08778-g7; strokes=kvg:08778-s13,kvg:08778-s14,kvg:08778-s15
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蝸']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8778
+    occurrence: kvg:08778-g1
+    labelClaim: visual-u866b-radical-cue
+    authoredForm: 虫
+    crosswalk: null
+  - structure: kv-8778
+    occurrence: kvg:08778-g7
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: ec16819d61bbb30cf08626bb56614c0dfbe160640ce62bb3b3507657ae5743f7

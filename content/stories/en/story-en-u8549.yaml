@@ -1,0 +1,57 @@
+---
+id: story-en-u8549
+kind: mnemonic
+subject:
+  type: character
+  literal: 蕉
+  codepoint: U+8549
+revision: 5ffdb7708868c085e6a8fc8da1ddc7d3d0511af2c7922a3a69d605c4cd3ac420
+localizedRevision: 19dc28de994f158e5069613f5b4d96f740b98fb9d9079aa2beefeea45e96c75a
+status: candidate
+claimText: A small bird flutters down to the grass and pecks at a ripe banana. It leaves a row of tiny holes in
+  the yellow skin.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蕉']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8549
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08549-g1; strokes=kvg:08549-s1,kvg:08549-s2,kvg:08549-s3
+- reference: kanjivg-8549
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08549-g3; strokes=kvg:08549-s10,kvg:08549-s11,kvg:08549-s4,kvg:08549-s5,kvg:08549-s6,kvg:08549-s7,kvg:08549-s8,kvg:08549-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蕉']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8549
+    occurrence: kvg:08549-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-8549
+    occurrence: kvg:08549-g3
+    labelClaim: visual-u96b9-radical-cue
+    authoredForm: 隹
+    crosswalk: null
+  fiction: true
+  textRevision: 19dc28de994f158e5069613f5b4d96f740b98fb9d9079aa2beefeea45e96c75a

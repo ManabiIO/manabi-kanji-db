@@ -1,0 +1,57 @@
+---
+id: story-en-u7dde
+kind: mnemonic
+subject:
+  type: character
+  literal: 緞
+  codepoint: U+7DDE
+revision: 0d11dd471295e86e1c13d587bb497610b49d076b23325a7770af944beca39ad8
+localizedRevision: 7dc240e4da7389d5d5207b95edc58e2c383426d419450609991954c51a7351cd
+status: candidate
+claimText: I smooth the damask over the table. The roses woven in white thread appear and disappear as I move around
+  it.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='緞']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-7dde
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07dde-g1; strokes=kvg:07dde-s1,kvg:07dde-s2,kvg:07dde-s3,kvg:07dde-s4,kvg:07dde-s5,kvg:07dde-s6
+- reference: kanjivg-7dde
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07dde-g5; strokes=kvg:07dde-s12,kvg:07dde-s13
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='緞']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-7dde
+    occurrence: kvg:07dde-g1
+    labelClaim: visual-u7cf8-thread
+    authoredForm: 糸
+    crosswalk: null
+  - structure: kv-7dde
+    occurrence: kvg:07dde-g5
+    labelClaim: visual-u51e0-ka-radical
+    authoredForm: 几
+    crosswalk: null
+  fiction: true
+  textRevision: 7dc240e4da7389d5d5207b95edc58e2c383426d419450609991954c51a7351cd

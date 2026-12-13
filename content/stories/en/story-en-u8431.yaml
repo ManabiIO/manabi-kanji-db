@@ -1,0 +1,57 @@
+---
+id: story-en-u8431
+kind: mnemonic
+subject:
+  type: character
+  literal: 萱
+  codepoint: U+8431
+revision: f8cf921e4d4afac92db29a5efb0fdf03c86046ed8cab7b1c05a192c45faefa6f
+localizedRevision: bbdfc7351775e17fc8540bf6c761e9c04a90a52e1621ca4420984a8211c2176c
+status: candidate
+claimText: Tall silver grass sways beside the cottage. Bundles of those same miscanthus reeds form its thick thatched
+  roof.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='萱']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8431
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08431-g1; strokes=kvg:08431-s1,kvg:08431-s2,kvg:08431-s3
+- reference: kanjivg-8431
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08431-g3; strokes=kvg:08431-s4,kvg:08431-s5,kvg:08431-s6
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='萱']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8431
+    occurrence: kvg:08431-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-8431
+    occurrence: kvg:08431-g3
+    labelClaim: visual-u5b80-roof
+    authoredForm: 宀
+    crosswalk: null
+  fiction: true
+  textRevision: bbdfc7351775e17fc8540bf6c761e9c04a90a52e1621ca4420984a8211c2176c

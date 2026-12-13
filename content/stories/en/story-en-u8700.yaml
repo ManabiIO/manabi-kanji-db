@@ -1,0 +1,56 @@
+---
+id: story-en-u8700
+kind: mnemonic
+subject:
+  type: character
+  literal: 蜀
+  codepoint: U+8700
+revision: 43790e8e78625fc499e69577e204f3781142c6233d3a5ba5209e017ec8ea8ff7
+localizedRevision: a4b9e762ea95aa105ed74c4f6556d41cb0f83a43b837163da41b9af8836496e3
+status: candidate
+claimText: My insect net looks empty until a green caterpillar inches along the rim.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蜀']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8700
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08700-g1; strokes=kvg:08700-s1,kvg:08700-s2,kvg:08700-s3,kvg:08700-s4,kvg:08700-s5
+- reference: kanjivg-8700
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08700-g5; strokes=kvg:08700-s10,kvg:08700-s11,kvg:08700-s12,kvg:08700-s13,kvg:08700-s8,kvg:08700-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蜀']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8700
+    occurrence: kvg:08700-g1
+    labelClaim: visual-u7f52-net
+    authoredForm: 罒
+    crosswalk: null
+  - structure: kv-8700
+    occurrence: kvg:08700-g5
+    labelClaim: visual-u866b-radical-cue
+    authoredForm: 虫
+    crosswalk: null
+  fiction: true
+  textRevision: a4b9e762ea95aa105ed74c4f6556d41cb0f83a43b837163da41b9af8836496e3

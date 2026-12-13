@@ -1,0 +1,56 @@
+---
+id: story-en-u9c10
+kind: mnemonic
+subject:
+  type: character
+  literal: 鰐
+  codepoint: U+9C10
+revision: 2a108a0ac845f3c215eaa811e5dfdba4e75c803e4d56312f178f61580cfd3542
+localizedRevision: 5e2476dca4083b81f90cd835ce97da8c9a3bcb4b1f56ecca4b68a4b142117db9
+status: candidate
+claimText: A fish disappears into what looks like a crack in a log. The crack snaps shut. It’s a crocodile’s mouth.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='鰐']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-9c10
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09c10-g1; strokes=kvg:09c10-s1,kvg:09c10-s10,kvg:09c10-s11,kvg:09c10-s2,kvg:09c10-s3,kvg:09c10-s4,kvg:09c10-s5,kvg:09c10-s6,kvg:09c10-s7,kvg:09c10-s8,kvg:09c10-s9
+- reference: kanjivg-9c10
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09c10-g8; strokes=kvg:09c10-s12,kvg:09c10-s13,kvg:09c10-s14
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='鰐']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-9c10
+    occurrence: kvg:09c10-g1
+    labelClaim: visual-u9b5a-fish
+    authoredForm: 魚
+    crosswalk: null
+  - structure: kv-9c10
+    occurrence: kvg:09c10-g8
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 5e2476dca4083b81f90cd835ce97da8c9a3bcb4b1f56ecca4b68a4b142117db9

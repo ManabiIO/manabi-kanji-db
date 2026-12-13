@@ -1,0 +1,57 @@
+---
+id: story-en-u592d
+kind: mnemonic
+subject:
+  type: character
+  literal: 夭
+  codepoint: U+592D
+revision: d1ab52a46a23f9cee741da46157c98b24aebb576689b7b09b78c9fa94d323f36
+localizedRevision: 323a2214bde34a583575ebf9a4a99bab1208b9d6b257512daa04ba40ac41eacf
+status: candidate
+claimText: One leftward sweep of a big brush ends the young prince’s story. The ink runs down the page as the poet
+  mourns his early death.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='夭']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-592d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0592d-g1; strokes=kvg:0592d-s1
+- reference: kanjivg-592d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0592d-g2; strokes=kvg:0592d-s2,kvg:0592d-s3,kvg:0592d-s4
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='夭']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-592d
+    occurrence: kvg:0592d-g1
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  - structure: kv-592d
+    occurrence: kvg:0592d-g2
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
+  fiction: true
+  textRevision: 323a2214bde34a583575ebf9a4a99bab1208b9d6b257512daa04ba40ac41eacf

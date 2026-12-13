@@ -1,0 +1,57 @@
+---
+id: story-en-u887f
+kind: mnemonic
+subject:
+  type: character
+  literal: 衿
+  codepoint: U+887F
+revision: 62acb976ea29dea1d4e28b2463fd74381c509a2d1a231ab5e7172e8e9b788a13
+localizedRevision: 2076986d6634d914717960bbd5ef0c68e0801c873e40758272c48466e84c1c68
+status: candidate
+claimText: The person at the dry cleaner draws a horizontal line on the ticket to mark where my shirt collar needs
+  pressing.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='衿']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-887f
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0887f-g3; strokes=kvg:0887f-s6,kvg:0887f-s7
+- reference: kanjivg-887f
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0887f-g5; strokes=kvg:0887f-s8
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='衿']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-887f
+    occurrence: kvg:0887f-g3
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  - structure: kv-887f
+    occurrence: kvg:0887f-g5
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  fiction: true
+  textRevision: 2076986d6634d914717960bbd5ef0c68e0801c873e40758272c48466e84c1c68

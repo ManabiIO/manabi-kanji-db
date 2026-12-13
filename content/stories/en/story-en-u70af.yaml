@@ -1,0 +1,56 @@
+---
+id: story-en-u70af
+kind: mnemonic
+subject:
+  type: character
+  literal: 炯
+  codepoint: U+70AF
+revision: 1cb3a4d9f1049089086dc0fccb6ce6fab9f39c4851dba39f7905456b2e9c1a80
+localizedRevision: 4341d65a6095e04fc882bc75c55968320598fce19b7f231108ad0afbbb2a61d5
+status: candidate
+claimText: A fire burns at the mouth of the cave. Its light reaches all the way to the paintings on the back wall.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='炯']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-70af
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:070af-g1; strokes=kvg:070af-s1,kvg:070af-s2,kvg:070af-s3,kvg:070af-s4
+- reference: kanjivg-70af
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:070af-g4; strokes=kvg:070af-s7,kvg:070af-s8,kvg:070af-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='炯']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-70af
+    occurrence: kvg:070af-g1
+    labelClaim: visual-u706b-fire
+    authoredForm: 火
+    crosswalk: null
+  - structure: kv-70af
+    occurrence: kvg:070af-g4
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 4341d65a6095e04fc882bc75c55968320598fce19b7f231108ad0afbbb2a61d5

@@ -1,0 +1,56 @@
+---
+id: story-en-u8b92
+kind: mnemonic
+subject:
+  type: character
+  literal: 讒
+  codepoint: U+8B92
+revision: b41cb0e726edeb340bea8329126b6d0a4ab1e62fb753bb3774fad8d79b00161b
+localizedRevision: 29c998bc950ca66cb9ff3fe710f5d942fb46522609672a0df94b828ae317fa2f
+status: candidate
+claimText: Words spill from the gossip’s mouth and ruin an innocent baker’s name. The court calls those lies defamation.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='讒']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8b92
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08b92-g1; strokes=kvg:08b92-s1,kvg:08b92-s2,kvg:08b92-s3,kvg:08b92-s4,kvg:08b92-s5,kvg:08b92-s6,kvg:08b92-s7
+- reference: kanjivg-8b92
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08b92-g6; strokes=kvg:08b92-s10,kvg:08b92-s11,kvg:08b92-s12
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='讒']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8b92
+    occurrence: kvg:08b92-g1
+    labelClaim: visual-u8a00-word
+    authoredForm: 言
+    crosswalk: null
+  - structure: kv-8b92
+    occurrence: kvg:08b92-g6
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 29c998bc950ca66cb9ff3fe710f5d942fb46522609672a0df94b828ae317fa2f

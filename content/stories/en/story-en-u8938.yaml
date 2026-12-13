@@ -1,0 +1,56 @@
+---
+id: story-en-u8938
+kind: mnemonic
+subject:
+  type: character
+  literal: 褸
+  codepoint: U+8938
+revision: 0e9bab92c6f3e3b41f5a7e7203d7eaace1cffd47df331c29fd693a712aae6582
+localizedRevision: 653e0b668811904627b172510902742c0ffc6b18eae6734e79a26a8f836bdf46
+status: candidate
+claimText: A woman covers her mouth as dust flies from the old trunk. The fine dresses inside have fallen to rags.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='褸']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8938
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08938-g9; strokes=kvg:08938-s10,kvg:08938-s11,kvg:08938-s12
+- reference: kanjivg-8938
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08938-g11; strokes=kvg:08938-s14,kvg:08938-s15,kvg:08938-s16
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='褸']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8938
+    occurrence: kvg:08938-g9
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-8938
+    occurrence: kvg:08938-g11
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  fiction: true
+  textRevision: 653e0b668811904627b172510902742c0ffc6b18eae6734e79a26a8f836bdf46

@@ -1,0 +1,66 @@
+---
+id: story-en-u8ae4
+kind: mnemonic
+subject:
+  type: character
+  literal: 諤
+  codepoint: U+8AE4
+revision: c5ad49e5ec351ce9723b7eee728674a667dbc6488d07a173eaa354b1f262657a
+localizedRevision: f9c73ae78d88ebded1a975016e66cf2e100f4b9917dcc7505f644e0ccab0d2dc
+status: candidate
+claimText: Two mouths tell the same story, word for word. Only the child who admits to eating the cake is speaking
+  the truth.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='諤']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8ae4
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08ae4-g1; strokes=kvg:08ae4-s1,kvg:08ae4-s2,kvg:08ae4-s3,kvg:08ae4-s4,kvg:08ae4-s5,kvg:08ae4-s6,kvg:08ae4-s7
+- reference: kanjivg-8ae4
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08ae4-g5; strokes=kvg:08ae4-s10,kvg:08ae4-s8,kvg:08ae4-s9
+- reference: kanjivg-8ae4
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08ae4-g6; strokes=kvg:08ae4-s11,kvg:08ae4-s12,kvg:08ae4-s13
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='諤']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8ae4
+    occurrence: kvg:08ae4-g1
+    labelClaim: visual-u8a00-word
+    authoredForm: 言
+    crosswalk: null
+  - structure: kv-8ae4
+    occurrence: kvg:08ae4-g5
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-8ae4
+    occurrence: kvg:08ae4-g6
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: f9c73ae78d88ebded1a975016e66cf2e100f4b9917dcc7505f644e0ccab0d2dc

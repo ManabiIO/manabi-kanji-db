@@ -1,0 +1,57 @@
+---
+id: story-en-u9ea9
+kind: mnemonic
+subject:
+  type: character
+  literal: 麩
+  codepoint: U+9EA9
+revision: 14c4ca7e7a35ca8dbc1a1f2fef82d892203cae221811455cbc829bcb4ee1fdec
+localizedRevision: 5f4c4be7fdd51e13707f6a58e4c750c814012a4c6f7dd3df1396d86040e384c4
+status: candidate
+claimText: The person beside me drops a big piece of light wheat gluten into the soup. It floats like a little loaf
+  of bread.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='麩']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-9ea9
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09ea9-g5; strokes=kvg:09ea9-s2,kvg:09ea9-s3
+- reference: kanjivg-9ea9
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09ea9-g10; strokes=kvg:09ea9-s13,kvg:09ea9-s14,kvg:09ea9-s15
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='麩']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-9ea9
+    occurrence: kvg:09ea9-g5
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  - structure: kv-9ea9
+    occurrence: kvg:09ea9-g10
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
+  fiction: true
+  textRevision: 5f4c4be7fdd51e13707f6a58e4c750c814012a4c6f7dd3df1396d86040e384c4

@@ -1,0 +1,56 @@
+---
+id: story-en-u98dc
+kind: mnemonic
+subject:
+  type: character
+  literal: 飜
+  codepoint: U+98DC
+revision: fffaa28a7497d9bda928aa64af36ddd2edfe1e9eb0d16f38eb9f30e4440dadef
+localizedRevision: 7a14049cfbc7e664ce02e83b342a62e327895e0ac329c51393c047241e4c7d35
+status: candidate
+claimText: I count to ten and flip the bowl over. A perfect dome of rice slides onto the plate.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='飜']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-98dc
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:098dc-g4; strokes=kvg:098dc-s2,kvg:098dc-s3,kvg:098dc-s4,kvg:098dc-s5,kvg:098dc-s6,kvg:098dc-s7
+- reference: kanjivg-98dc
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:098dc-g10; strokes=kvg:098dc-s18
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='飜']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-98dc
+    occurrence: kvg:098dc-g4
+    labelClaim: visual-u7c73-radical-cue
+    authoredForm: 米
+    crosswalk: null
+  - structure: kv-98dc
+    occurrence: kvg:098dc-g10
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  fiction: true
+  textRevision: 7a14049cfbc7e664ce02e83b342a62e327895e0ac329c51393c047241e4c7d35

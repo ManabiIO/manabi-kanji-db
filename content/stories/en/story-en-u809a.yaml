@@ -1,0 +1,57 @@
+---
+id: story-en-u809a
+kind: mnemonic
+subject:
+  type: character
+  literal: 肚
+  codepoint: U+809A
+revision: 7730060ff2b9a60e67fc621905be374e87df34673cf85d868e1bef3aa37a2573
+localizedRevision: ca3e635b517dfc8015157f9f43cb1befa9259a3afb37fceb7c570ffe5491cf4f
+status: candidate
+claimText: My belly is round as the moon after supper. The little cross on its base, my belt buckle, has vanished
+  from view.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='肚']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-809a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0809a-g1; strokes=kvg:0809a-s1,kvg:0809a-s2,kvg:0809a-s3,kvg:0809a-s4
+- reference: kanjivg-809a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0809a-g2; strokes=kvg:0809a-s5,kvg:0809a-s6,kvg:0809a-s7
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='肚']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-809a
+    occurrence: kvg:0809a-g1
+    labelClaim: visual-u6708-moon
+    authoredForm: 月
+    crosswalk: null
+  - structure: kv-809a
+    occurrence: kvg:0809a-g2
+    labelClaim: visual-u571f-stroke-cue
+    authoredForm: 土
+    crosswalk: null
+  fiction: true
+  textRevision: ca3e635b517dfc8015157f9f43cb1befa9259a3afb37fceb7c570ffe5491cf4f

@@ -1,0 +1,57 @@
+---
+id: story-en-u8087
+kind: mnemonic
+subject:
+  type: character
+  literal: 肇
+  codepoint: U+8087
+revision: c22577e3e1e223b3154bda577b24a08e6441e017f281bed573146269a1a99952
+localizedRevision: ee5e796fa4d956074e4e686d3db6c04315e445663144d3f0544fb5cc945b930b
+status: candidate
+claimText: I slide open the classroom door and pick up a writing brush. My first drop of ink marks the beginning
+  of a long apprenticeship.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='肇']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8087
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08087-g2; strokes=kvg:08087-s1,kvg:08087-s2,kvg:08087-s3,kvg:08087-s4
+- reference: kanjivg-8087
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08087-g7; strokes=kvg:08087-s10,kvg:08087-s11,kvg:08087-s12,kvg:08087-s13,kvg:08087-s14,kvg:08087-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='肇']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8087
+    occurrence: kvg:08087-g2
+    labelClaim: visual-u6238-door
+    authoredForm: 戸
+    crosswalk: null
+  - structure: kv-8087
+    occurrence: kvg:08087-g7
+    labelClaim: visual-u807f-radical-cue
+    authoredForm: 聿
+    crosswalk: null
+  fiction: true
+  textRevision: ee5e796fa4d956074e4e686d3db6c04315e445663144d3f0544fb5cc945b930b

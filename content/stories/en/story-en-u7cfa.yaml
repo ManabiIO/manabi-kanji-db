@@ -1,0 +1,57 @@
+---
+id: story-en-u7cfa
+kind: mnemonic
+subject:
+  type: character
+  literal: 糺
+  codepoint: U+7CFA
+revision: f4ed9f749ce215cbe09363094f53f5513bf8f7e575d4636764e7f0058dfc69b6
+localizedRevision: 41f6054a8c2303a20c88757f088670ce845217717b682abf6b60e8eba6a21bc9
+status: candidate
+claimText: The detective finds a red thread caught on a bent nail with an upturned tip. She investigates where it
+  came from, starting at the tailor’s shop.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='糺']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-7cfa
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07cfa-g1; strokes=kvg:07cfa-s1,kvg:07cfa-s2,kvg:07cfa-s3,kvg:07cfa-s4,kvg:07cfa-s5,kvg:07cfa-s6
+- reference: kanjivg-7cfa
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07cfa-g2; strokes=kvg:07cfa-s7
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='糺']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-7cfa
+    occurrence: kvg:07cfa-g1
+    labelClaim: visual-u7cf8-thread
+    authoredForm: 糸
+    crosswalk: null
+  - structure: kv-7cfa
+    occurrence: kvg:07cfa-g2
+    labelClaim: visual-u4e59-priority-drawing
+    authoredForm: 乙
+    crosswalk: null
+  fiction: true
+  textRevision: 41f6054a8c2303a20c88757f088670ce845217717b682abf6b60e8eba6a21bc9

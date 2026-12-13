@@ -1,0 +1,57 @@
+---
+id: story-en-u775b
+kind: mnemonic
+subject:
+  type: character
+  literal: 睛
+  codepoint: U+775B
+revision: ac01ec0251495304fd56c80479d84ad9141dd5b5e003f5a0bcc1a3400ff47b51
+localizedRevision: 7ed4707969beebe1b91075ad8ce4aec2c1f8c152b2fb47bf0b935e776d81130a
+status: candidate
+claimText: A tall window with two crossbars is reflected in a blue eye. Right at the center, the black pupil grows
+  wider as the room goes dark.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='睛']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-775b
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0775b-g1; strokes=kvg:0775b-s1,kvg:0775b-s2,kvg:0775b-s3,kvg:0775b-s4,kvg:0775b-s5
+- reference: kanjivg-775b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0775b-g2; strokes=kvg:0775b-s10,kvg:0775b-s11,kvg:0775b-s12,kvg:0775b-s13,kvg:0775b-s6,kvg:0775b-s7,kvg:0775b-s8,kvg:0775b-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='睛']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-775b
+    occurrence: kvg:0775b-g1
+    labelClaim: visual-u76ee-stroke-cue
+    authoredForm: 目
+    crosswalk: null
+  - structure: kv-775b
+    occurrence: kvg:0775b-g2
+    labelClaim: visual-u9752-blue
+    authoredForm: 青
+    crosswalk: null
+  fiction: true
+  textRevision: 7ed4707969beebe1b91075ad8ce4aec2c1f8c152b2fb47bf0b935e776d81130a

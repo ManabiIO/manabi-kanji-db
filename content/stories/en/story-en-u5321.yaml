@@ -1,0 +1,57 @@
+---
+id: story-en-u5321
+kind: mnemonic
+subject:
+  type: character
+  literal: 匡
+  codepoint: U+5321
+revision: f150414feb19c5d7bc42532b6ee08eeacc2e738382232a3f6600161538650b49
+localizedRevision: e9996528e86129ddda061dd5cbc0adfc14a91ad15854e38ba9096629ec7c320f
+status: candidate
+claimText: The carpenter spots a mistake in my box. She slides three bars on one upright into the open right side
+  to correct the crooked frame.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='匡']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5321
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05321-g1; strokes=kvg:05321-s1
+- reference: kanjivg-5321
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05321-g2; strokes=kvg:05321-s2,kvg:05321-s3,kvg:05321-s4,kvg:05321-s5
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='匡']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5321
+    occurrence: kvg:05321-g1
+    labelClaim: visual-u531a-stroke-cue
+    authoredForm: 匚
+    crosswalk: null
+  - structure: kv-5321
+    occurrence: kvg:05321-g2
+    labelClaim: visual-u738b-priority-drawing
+    authoredForm: 王
+    crosswalk: null
+  fiction: true
+  textRevision: e9996528e86129ddda061dd5cbc0adfc14a91ad15854e38ba9096629ec7c320f

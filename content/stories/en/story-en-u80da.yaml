@@ -1,0 +1,57 @@
+---
+id: story-en-u80da
+kind: mnemonic
+subject:
+  type: character
+  literal: 胚
+  codepoint: U+80DA
+revision: 12d3d94fa8f84145dcb5273e9320f19d6d60a07d3018bd76c24246fc06aebc38
+localizedRevision: 3f2098818ff4477e9e684ed3bfd430a6140978ea45d1a8a080f4815a5b608444
+status: candidate
+claimText: A horizontal line on the chart separates two stages of development. Above it the embryo is a tiny curved
+  form with buds of flesh where limbs will grow.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='胚']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-80da
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:080da-g1; strokes=kvg:080da-s1,kvg:080da-s2,kvg:080da-s3,kvg:080da-s4
+- reference: kanjivg-80da
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:080da-g4; strokes=kvg:080da-s5
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='胚']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-80da
+    occurrence: kvg:080da-g1
+    labelClaim: visual-u6708-flesh
+    authoredForm: 月
+    crosswalk: null
+  - structure: kv-80da
+    occurrence: kvg:080da-g4
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  fiction: true
+  textRevision: 3f2098818ff4477e9e684ed3bfd430a6140978ea45d1a8a080f4815a5b608444

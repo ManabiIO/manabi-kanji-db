@@ -1,0 +1,56 @@
+---
+id: story-en-u908a
+kind: mnemonic
+subject:
+  type: character
+  literal: 邊
+  codepoint: U+908A
+revision: a030113a108a3245ab9ced2b17aa62cba8db674073d0890a269aa597907b00b2
+localizedRevision: a3ce9f59ebc0e0bc4e58711223e857e2377662cec5f4a4d5e4e4d864e67e2664
+status: candidate
+claimText: A hole in the fence lets rabbits cross the border in either direction. The rest of us need passports.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='邊']/reading_meaning/rmgroup[1]/meaning[4]
+- reference: kanjivg-908a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0908a-g5; strokes=kvg:0908a-s10,kvg:0908a-s11,kvg:0908a-s7,kvg:0908a-s8,kvg:0908a-s9
+- reference: kanjivg-908a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0908a-g9; strokes=kvg:0908a-s12,kvg:0908a-s13,kvg:0908a-s14,kvg:0908a-s15
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='邊']/reading_meaning/rmgroup[1]/meaning[4]
+  occurrences:
+  - structure: kv-908a
+    occurrence: kvg:0908a-g5
+    labelClaim: visual-u7a74-hole
+    authoredForm: 穴
+    crosswalk: null
+  - structure: kv-908a
+    occurrence: kvg:0908a-g9
+    labelClaim: visual-u65b9-direction
+    authoredForm: 方
+    crosswalk: null
+  fiction: true
+  textRevision: a3ce9f59ebc0e0bc4e58711223e857e2377662cec5f4a4d5e4e4d864e67e2664

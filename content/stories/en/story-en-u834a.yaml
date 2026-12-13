@@ -1,0 +1,56 @@
+---
+id: story-en-u834a
+kind: mnemonic
+subject:
+  type: character
+  literal: 荊
+  codepoint: U+834A
+revision: fb3d433375a3248fc050646a8ad7d3f881f0678783ad7f2dd18e814f0e9b1ff1
+localizedRevision: d8f0759c1cddf0e168c5f747f1b64f3ec44afdfeb818457cb1bececfdebde90f
+status: candidate
+claimText: I cross the dry grass in bare feet. A sharp prick makes me stop and pull a thorn from my heel.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='荊']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-834a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0834a-g1; strokes=kvg:0834a-s1,kvg:0834a-s2,kvg:0834a-s3
+- reference: kanjivg-834a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0834a-g4; strokes=kvg:0834a-s4,kvg:0834a-s5,kvg:0834a-s6
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='荊']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-834a
+    occurrence: kvg:0834a-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-834a
+    occurrence: kvg:0834a-g4
+    labelClaim: visual-u5e72-dry
+    authoredForm: 干
+    crosswalk: null
+  fiction: true
+  textRevision: d8f0759c1cddf0e168c5f747f1b64f3ec44afdfeb818457cb1bececfdebde90f

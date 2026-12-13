@@ -1,0 +1,57 @@
+---
+id: story-en-u5f11
+kind: mnemonic
+subject:
+  type: character
+  literal: 弑
+  codepoint: U+5F11
+revision: 359330582349d16b3203f5c4b47bef93debc06bdb7f9741b70044ad123a5944a
+localizedRevision: 1de94a20404200fa33b7e7e1e9f14a72b347f20f03421c8444e02a1a1d0c9870
+status: candidate
+claimText: The playbill shows two strokes crossed over a family tree. In this tragedy the prince murders his own
+  father.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='弑']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5f11
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05f11-g2; strokes=kvg:05f11-s1,kvg:05f11-s2
+- reference: kanjivg-5f11
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05f11-g4; strokes=kvg:05f11-s3,kvg:05f11-s4,kvg:05f11-s5,kvg:05f11-s6
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='弑']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5f11
+    occurrence: kvg:05f11-g2
+    labelClaim: visual-u4e42-stroke-cue
+    authoredForm: 乂
+    crosswalk: null
+  - structure: kv-5f11
+    occurrence: kvg:05f11-g4
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  fiction: true
+  textRevision: 1de94a20404200fa33b7e7e1e9f14a72b347f20f03421c8444e02a1a1d0c9870

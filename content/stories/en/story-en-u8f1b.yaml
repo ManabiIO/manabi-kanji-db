@@ -1,0 +1,66 @@
+---
+id: story-en-u8f1b
+kind: mnemonic
+subject:
+  type: character
+  literal: 輛
+  codepoint: U+8F1B
+revision: 3e7466bef01b2529f784e6f64f5fa3f881c86f0671877e84f460d2587febf7d4
+localizedRevision: 1828cbacf2c19829cd9d5950414543a08b1629520b0dfa89b1a51ce45f3e2767
+status: candidate
+claimText: I count the train cars as they enter the tunnel. One goes in, then another. I use the counter for large
+  vehicles to count all twelve.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='輛']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8f1b
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08f1b-g1; strokes=kvg:08f1b-s1,kvg:08f1b-s2,kvg:08f1b-s3,kvg:08f1b-s4,kvg:08f1b-s5,kvg:08f1b-s6,kvg:08f1b-s7
+- reference: kanjivg-8f1b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08f1b-g4; strokes=kvg:08f1b-s12,kvg:08f1b-s13
+- reference: kanjivg-8f1b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08f1b-g5; strokes=kvg:08f1b-s14,kvg:08f1b-s15
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='輛']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8f1b
+    occurrence: kvg:08f1b-g1
+    labelClaim: visual-u8eca-car
+    authoredForm: 車
+    crosswalk: null
+  - structure: kv-8f1b
+    occurrence: kvg:08f1b-g4
+    labelClaim: visual-u5165-radical-cue
+    authoredForm: 入
+    crosswalk: null
+  - structure: kv-8f1b
+    occurrence: kvg:08f1b-g5
+    labelClaim: visual-u5165-radical-cue
+    authoredForm: 入
+    crosswalk: null
+  fiction: true
+  textRevision: 1828cbacf2c19829cd9d5950414543a08b1629520b0dfa89b1a51ce45f3e2767

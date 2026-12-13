@@ -1,0 +1,57 @@
+---
+id: story-en-u93ac
+kind: mnemonic
+subject:
+  type: character
+  literal: 鎬
+  codepoint: U+93AC
+revision: a19a8213bca89a88029dad1940b51125dd840cefc8c6cb8f87c063113f82adbb
+localizedRevision: ad49eb2b5cb0e8dbbb8a1f627cca4ee64874825a24871fdbb1a1f7d526ca675c
+status: candidate
+claimText: In the museum painting, a high window casts a streak of light across the metal. The caption calls those
+  bright lines the ridges of a sword blade.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='鎬']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-93ac
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:093ac-g1; strokes=kvg:093ac-s1,kvg:093ac-s2,kvg:093ac-s3,kvg:093ac-s4,kvg:093ac-s5,kvg:093ac-s6,kvg:093ac-s7,kvg:093ac-s8
+- reference: kanjivg-93ac
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:093ac-g2; strokes=kvg:093ac-s10,kvg:093ac-s11,kvg:093ac-s12,kvg:093ac-s13,kvg:093ac-s14,kvg:093ac-s15,kvg:093ac-s16,kvg:093ac-s17,kvg:093ac-s18,kvg:093ac-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='鎬']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-93ac
+    occurrence: kvg:093ac-g1
+    labelClaim: visual-u91d1-metal
+    authoredForm: 金
+    crosswalk: null
+  - structure: kv-93ac
+    occurrence: kvg:093ac-g2
+    labelClaim: visual-u9ad8-radical-cue
+    authoredForm: 高
+    crosswalk: null
+  fiction: true
+  textRevision: ad49eb2b5cb0e8dbbb8a1f627cca4ee64874825a24871fdbb1a1f7d526ca675c

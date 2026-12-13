@@ -1,0 +1,56 @@
+---
+id: story-en-u7562
+kind: mnemonic
+subject:
+  type: character
+  literal: 畢
+  codepoint: U+7562
+revision: 76d6cb16a56cc88cb24e0a13eabe7c31d97e528f83d3eae9f9f893ecdf912e5f
+localizedRevision: cd2be845881fa36c922ebf817f052ec984fbfaea0662d8423ca8355394e3f9df
+status: candidate
+claimText: I draw one last vertical line on the map to finish marking the boundary of the rice field.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='畢']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-7562
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07562-g1; strokes=kvg:07562-s1,kvg:07562-s2,kvg:07562-s3,kvg:07562-s4,kvg:07562-s5
+- reference: kanjivg-7562
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07562-g3; strokes=kvg:07562-s11
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='畢']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-7562
+    occurrence: kvg:07562-g1
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  - structure: kv-7562
+    occurrence: kvg:07562-g3
+    labelClaim: visual-u4e28-stroke-cue
+    authoredForm: 丨
+    crosswalk: null
+  fiction: true
+  textRevision: cd2be845881fa36c922ebf817f052ec984fbfaea0662d8423ca8355394e3f9df

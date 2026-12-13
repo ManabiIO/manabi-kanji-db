@@ -1,0 +1,56 @@
+---
+id: story-en-u9706
+kind: mnemonic
+subject:
+  type: character
+  literal: 霆
+  codepoint: U+9706
+revision: 03f66f7aa17b22372fcc7d3512077e6bb84717fa24bcba8bd58f97d2dcce2537
+localizedRevision: 9ff3c1cc4a4eb58b1a5bb6f5c83f4609d281fe41fd693d1f49690ba42d3d154f
+status: candidate
+claimText: Rain clears the tennis court. A roll of thunder drowns out the umpire’s announcement.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='霆']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-9706
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09706-g1; strokes=kvg:09706-s1,kvg:09706-s2,kvg:09706-s3,kvg:09706-s4,kvg:09706-s5,kvg:09706-s6,kvg:09706-s7,kvg:09706-s8
+- reference: kanjivg-9706
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09706-g2; strokes=kvg:09706-s10,kvg:09706-s11,kvg:09706-s12,kvg:09706-s13,kvg:09706-s14,kvg:09706-s15,kvg:09706-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='霆']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-9706
+    occurrence: kvg:09706-g1
+    labelClaim: visual-u96e8-radical-cue
+    authoredForm: 雨
+    crosswalk: null
+  - structure: kv-9706
+    occurrence: kvg:09706-g2
+    labelClaim: visual-u5ef7-court
+    authoredForm: 廷
+    crosswalk: null
+  fiction: true
+  textRevision: 9ff3c1cc4a4eb58b1a5bb6f5c83f4609d281fe41fd693d1f49690ba42d3d154f

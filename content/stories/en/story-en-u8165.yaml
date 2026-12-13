@@ -1,0 +1,56 @@
+---
+id: story-en-u8165
+kind: mnemonic
+subject:
+  type: character
+  literal: 腥
+  codepoint: U+8165
+revision: 43bf99f65c1efa8bbedad7a479bc5b3eee0eb4cf6a0f3f1908ea89871b0d29c6
+localizedRevision: bccbd60f035ec07b6d340bc7494c125c84de3adeb59a69ca9b30440b42568258
+status: candidate
+claimText: A scrap of fish flesh has been sitting in the sun. Now even the empty basket smells of fish.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='腥']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-8165
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08165-g1; strokes=kvg:08165-s1,kvg:08165-s2,kvg:08165-s3,kvg:08165-s4
+- reference: kanjivg-8165
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08165-g3; strokes=kvg:08165-s5,kvg:08165-s6,kvg:08165-s7,kvg:08165-s8
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='腥']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-8165
+    occurrence: kvg:08165-g1
+    labelClaim: visual-u6708-flesh
+    authoredForm: 月
+    crosswalk: null
+  - structure: kv-8165
+    occurrence: kvg:08165-g3
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  fiction: true
+  textRevision: bccbd60f035ec07b6d340bc7494c125c84de3adeb59a69ca9b30440b42568258

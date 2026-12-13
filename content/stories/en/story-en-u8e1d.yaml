@@ -1,0 +1,56 @@
+---
+id: story-en-u8e1d
+kind: mnemonic
+subject:
+  type: character
+  literal: 踝
+  codepoint: U+8E1D
+revision: 78bc60ab8b03728cb28fa22a9e2ece04b42465409ed9ebf26ee6ec69eab7b4fa
+localizedRevision: f2d07799e33e12c704b83d8b182c5ec3a652249d742161d2a6bca7ca3c4905bb
+status: candidate
+claimText: My foot lands on a piece of fallen fruit. I slip and twist my ankle.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='踝']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8e1d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08e1d-g1; strokes=kvg:08e1d-s1,kvg:08e1d-s2,kvg:08e1d-s3,kvg:08e1d-s4,kvg:08e1d-s5,kvg:08e1d-s6,kvg:08e1d-s7
+- reference: kanjivg-8e1d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08e1d-g3; strokes=kvg:08e1d-s10,kvg:08e1d-s11,kvg:08e1d-s12,kvg:08e1d-s13,kvg:08e1d-s14,kvg:08e1d-s15,kvg:08e1d-s8,kvg:08e1d-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='踝']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8e1d
+    occurrence: kvg:08e1d-g1
+    labelClaim: visual-u8db3-radical-cue
+    authoredForm: 足
+    crosswalk: null
+  - structure: kv-8e1d
+    occurrence: kvg:08e1d-g3
+    labelClaim: visual-u679c-fruit
+    authoredForm: 果
+    crosswalk: null
+  fiction: true
+  textRevision: f2d07799e33e12c704b83d8b182c5ec3a652249d742161d2a6bca7ca3c4905bb

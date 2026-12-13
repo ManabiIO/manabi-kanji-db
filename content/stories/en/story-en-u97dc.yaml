@@ -1,0 +1,56 @@
+---
+id: story-en-u97dc
+kind: mnemonic
+subject:
+  type: character
+  literal: 韜
+  codepoint: U+97DC
+revision: 6565330d0726a7ab201d61335eb79b3ed4ab0428db07c4eacd45412bb08f545d
+localizedRevision: 8b4a85ac64c11947aa7a208b06c7b973c3f6c0eef597ed90f53489c89442f961
+status: candidate
+claimText: A kitten slips one claw into the mouth of my bag. Out comes the ball of wool I thought I’d hidden.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='韜']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-97dc
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:097dc-g4; strokes=kvg:097dc-s4,kvg:097dc-s5,kvg:097dc-s6
+- reference: kanjivg-97dc
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:097dc-g6; strokes=kvg:097dc-s11,kvg:097dc-s12,kvg:097dc-s13,kvg:097dc-s14
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='韜']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-97dc
+    occurrence: kvg:097dc-g4
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-97dc
+    occurrence: kvg:097dc-g6
+    labelClaim: visual-u2ea4-ka-radical
+    authoredForm: ⺤
+    crosswalk: null
+  fiction: true
+  textRevision: 8b4a85ac64c11947aa7a208b06c7b973c3f6c0eef597ed90f53489c89442f961

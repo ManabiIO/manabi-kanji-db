@@ -1,0 +1,56 @@
+---
+id: story-en-u920e
+kind: mnemonic
+subject:
+  type: character
+  literal: 鈎
+  codepoint: U+920E
+revision: b8a6e74f3dce9105c2aec6728bf17057209c2fed54190a92f978ba4a77359b0f
+localizedRevision: 649769b37e822fa65c101f422d7109015563402087a1b7c3d11ecc036f3450b9
+status: candidate
+claimText: I unwrap my parcel and find a shiny metal hook. Its curved tip is still caught in the wrapping.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='鈎']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-920e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0920e-g1; strokes=kvg:0920e-s1,kvg:0920e-s2,kvg:0920e-s3,kvg:0920e-s4,kvg:0920e-s5,kvg:0920e-s6,kvg:0920e-s7,kvg:0920e-s8
+- reference: kanjivg-920e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0920e-g3; strokes=kvg:0920e-s10,kvg:0920e-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='鈎']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-920e
+    occurrence: kvg:0920e-g1
+    labelClaim: visual-u91d1-metal
+    authoredForm: 金
+    crosswalk: null
+  - structure: kv-920e
+    occurrence: kvg:0920e-g3
+    labelClaim: visual-u52f9-stroke-cue
+    authoredForm: 勹
+    crosswalk: null
+  fiction: true
+  textRevision: 649769b37e822fa65c101f422d7109015563402087a1b7c3d11ecc036f3450b9

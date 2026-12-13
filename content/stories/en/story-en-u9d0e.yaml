@@ -1,0 +1,57 @@
+---
+id: story-en-u9d0e
+kind: mnemonic
+subject:
+  type: character
+  literal: 鴎
+  codepoint: U+9D0E
+revision: 9c264f83051d64f153900042d79be1d3255010baa804eb52f238e4db86f99f49
+localizedRevision: 9bebf1536567628f20f4154c31f0e394515f861baa56268a1d196777ad45921c
+status: candidate
+claimText: The picnic box was open on the right. A white bird slipped its beak inside, and now a seagull is flying
+  off with my sandwich.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='鴎']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-9d0e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09d0e-g2; strokes=kvg:09d0e-s1
+- reference: kanjivg-9d0e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09d0e-g6; strokes=kvg:09d0e-s10,kvg:09d0e-s11,kvg:09d0e-s12,kvg:09d0e-s13,kvg:09d0e-s14,kvg:09d0e-s15,kvg:09d0e-s5,kvg:09d0e-s6,kvg:09d0e-s7,kvg:09d0e-s8,kvg:09d0e-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='鴎']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-9d0e
+    occurrence: kvg:09d0e-g2
+    labelClaim: visual-u531a-stroke-cue
+    authoredForm: 匚
+    crosswalk: null
+  - structure: kv-9d0e
+    occurrence: kvg:09d0e-g6
+    labelClaim: visual-u9ce5-bird
+    authoredForm: 鳥
+    crosswalk: null
+  fiction: true
+  textRevision: 9bebf1536567628f20f4154c31f0e394515f861baa56268a1d196777ad45921c

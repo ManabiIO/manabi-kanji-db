@@ -1,0 +1,57 @@
+---
+id: story-en-u7db8
+kind: mnemonic
+subject:
+  type: character
+  literal: 綸
+  codepoint: U+7DB8
+revision: 275c00764a2a3543a6eecb764d3fcfdb484cfdcb209e818e4f0835f49a619bdc
+localizedRevision: a87957480de429f226a832f58fa9d0ea28584a305623d510d6473d25f1d70bc3
+status: candidate
+claimText: A person in the front row pulls a loose thread from my costume. By the final bow it stretches halfway
+  across the stage.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='綸']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-7db8
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07db8-g1; strokes=kvg:07db8-s1,kvg:07db8-s2,kvg:07db8-s3,kvg:07db8-s4,kvg:07db8-s5,kvg:07db8-s6
+- reference: kanjivg-7db8
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07db8-g3; strokes=kvg:07db8-s7,kvg:07db8-s8
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='綸']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-7db8
+    occurrence: kvg:07db8-g1
+    labelClaim: visual-u7cf8-thread
+    authoredForm: 糸
+    crosswalk: null
+  - structure: kv-7db8
+    occurrence: kvg:07db8-g3
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  fiction: true
+  textRevision: a87957480de429f226a832f58fa9d0ea28584a305623d510d6473d25f1d70bc3

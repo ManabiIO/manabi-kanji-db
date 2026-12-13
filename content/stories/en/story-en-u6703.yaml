@@ -1,0 +1,56 @@
+---
+id: story-en-u6703
+kind: mnemonic
+subject:
+  type: character
+  literal: 會
+  codepoint: U+6703
+revision: 43e4add091d7a64214e01827c79c6a15826c0208a30a8a51376d1a42da13b744
+localizedRevision: 8aff5b28d2e6ff5d4bf8e9f56f3bf7604f906245b549bb1f6ad3e8df7d25a4bd
+status: candidate
+claimText: We agree to meet at sunrise. As the sun clears the ridge, I see one other person coming up the trail.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='會']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6703
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06703-g2; strokes=kvg:06703-s1,kvg:06703-s2
+- reference: kanjivg-6703
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06703-g3; strokes=kvg:06703-s10,kvg:06703-s11,kvg:06703-s12,kvg:06703-s13
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='會']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6703
+    occurrence: kvg:06703-g2
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  - structure: kv-6703
+    occurrence: kvg:06703-g3
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  fiction: true
+  textRevision: 8aff5b28d2e6ff5d4bf8e9f56f3bf7604f906245b549bb1f6ad3e8df7d25a4bd

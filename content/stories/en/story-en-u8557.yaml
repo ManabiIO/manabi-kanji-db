@@ -1,0 +1,57 @@
+---
+id: story-en-u8557
+kind: mnemonic
+subject:
+  type: character
+  literal: 蕗
+  codepoint: U+8557
+revision: 9c494ef5310a8bfdae4426872e87423b18ed7ab7f7c83a0196365929306df12d
+localizedRevision: ae1a5fec7ab95829789e3a6845ea63c5ecc352d4ec8cbc54012ed85930ac8bad
+status: candidate
+claimText: A butterbur leaf spreads over the grass like an umbrella. I put my foot beside it and the leaf is twice
+  as wide.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蕗']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8557
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08557-g1; strokes=kvg:08557-s1,kvg:08557-s2,kvg:08557-s3
+- reference: kanjivg-8557
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08557-g3; strokes=kvg:08557-s10,kvg:08557-s4,kvg:08557-s5,kvg:08557-s6,kvg:08557-s7,kvg:08557-s8,kvg:08557-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蕗']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8557
+    occurrence: kvg:08557-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-8557
+    occurrence: kvg:08557-g3
+    labelClaim: visual-u8db3-radical-cue
+    authoredForm: 足
+    crosswalk: null
+  fiction: true
+  textRevision: ae1a5fec7ab95829789e3a6845ea63c5ecc352d4ec8cbc54012ed85930ac8bad

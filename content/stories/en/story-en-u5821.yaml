@@ -1,0 +1,56 @@
+---
+id: story-en-u5821
+kind: mnemonic
+subject:
+  type: character
+  literal: 堡
+  codepoint: U+5821
+revision: 79504506bab56ed17046d6c5340b532a2c9679f8ff421e5423d3298ae5262ec3
+localizedRevision: fe378334f39482874905c6c522c09cf264b353cc6f5edac57fe0330e442bf1a0
+status: candidate
+claimText: We build a fort in the old oak tree. A little cross on a wooden base marks the lookout tower.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='堡']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5821
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05821-g5; strokes=kvg:05821-s6,kvg:05821-s7,kvg:05821-s8,kvg:05821-s9
+- reference: kanjivg-5821
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05821-g6; strokes=kvg:05821-s10,kvg:05821-s11,kvg:05821-s12
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='堡']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5821
+    occurrence: kvg:05821-g5
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  - structure: kv-5821
+    occurrence: kvg:05821-g6
+    labelClaim: visual-u571f-stroke-cue
+    authoredForm: 土
+    crosswalk: null
+  fiction: true
+  textRevision: fe378334f39482874905c6c522c09cf264b353cc6f5edac57fe0330e442bf1a0

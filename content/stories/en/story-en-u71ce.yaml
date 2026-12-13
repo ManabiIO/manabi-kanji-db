@@ -1,0 +1,56 @@
+---
+id: story-en-u71ce
+kind: mnemonic
+subject:
+  type: character
+  literal: 燎
+  codepoint: U+71CE
+revision: 6be0ffb51c6002de6816fe4066c512fa7c4392b568d248198dc79265ffa689a5
+localizedRevision: c147e8a2ae8f925ba01d1333892f582eeafc0cd4ea3eab3ebd4b50b4f7524d13
+status: candidate
+claimText: The fire on the beach is so big that every boat in the harbor can see our bonfire.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='燎']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-71ce
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:071ce-g1; strokes=kvg:071ce-s1,kvg:071ce-s2,kvg:071ce-s3,kvg:071ce-s4
+- reference: kanjivg-71ce
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:071ce-g3; strokes=kvg:071ce-s5,kvg:071ce-s6,kvg:071ce-s7
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='燎']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-71ce
+    occurrence: kvg:071ce-g1
+    labelClaim: visual-u706b-fire
+    authoredForm: 火
+    crosswalk: null
+  - structure: kv-71ce
+    occurrence: kvg:071ce-g3
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
+  fiction: true
+  textRevision: c147e8a2ae8f925ba01d1333892f582eeafc0cd4ea3eab3ebd4b50b4f7524d13

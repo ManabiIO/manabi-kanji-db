@@ -1,0 +1,57 @@
+---
+id: story-en-u84c9
+kind: mnemonic
+subject:
+  type: character
+  literal: 蓉
+  codepoint: U+84C9
+revision: 16a7bfe47c6f7d16733eeede264a4032419b75b92b80a8180b00b426d2013dd5
+localizedRevision: 53fd277c19f0c42f2850f00172679320885646fbd5a16999e79fdb308af01775
+status: candidate
+claimText: A lotus leaf makes a perfect roof for the little frog. He watches the rain flatten the grass from his
+  dry spot beneath it.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蓉']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-84c9
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:084c9-g1; strokes=kvg:084c9-s1,kvg:084c9-s2,kvg:084c9-s3
+- reference: kanjivg-84c9
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:084c9-g3; strokes=kvg:084c9-s4,kvg:084c9-s5,kvg:084c9-s6
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蓉']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-84c9
+    occurrence: kvg:084c9-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-84c9
+    occurrence: kvg:084c9-g3
+    labelClaim: visual-u5b80-roof
+    authoredForm: 宀
+    crosswalk: null
+  fiction: true
+  textRevision: 53fd277c19f0c42f2850f00172679320885646fbd5a16999e79fdb308af01775

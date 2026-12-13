@@ -1,0 +1,57 @@
+---
+id: story-en-u6883
+kind: mnemonic
+subject:
+  type: character
+  literal: 梃
+  codepoint: U+6883
+revision: 2c91ab07043c02591d54e6ead64d6a85388a9fb1918dae31f0ac311416135041
+localizedRevision: 188725a229ef52ffe38b982d75dc281bb5e138d4d3fcd7c831cc979fe8c72214
+status: candidate
+claimText: The samurai wedges a fallen tree branch under the boulder. With a smaller rock as a pivot, the branch
+  becomes a lever.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='梃']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6883
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06883-g1; strokes=kvg:06883-s1,kvg:06883-s2,kvg:06883-s3,kvg:06883-s4
+- reference: kanjivg-6883
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06883-g5; strokes=kvg:06883-s6,kvg:06883-s7,kvg:06883-s8
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='梃']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6883
+    occurrence: kvg:06883-g1
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  - structure: kv-6883
+    occurrence: kvg:06883-g5
+    labelClaim: visual-u58eb-samurai
+    authoredForm: 士
+    crosswalk: null
+  fiction: true
+  textRevision: 188725a229ef52ffe38b982d75dc281bb5e138d4d3fcd7c831cc979fe8c72214

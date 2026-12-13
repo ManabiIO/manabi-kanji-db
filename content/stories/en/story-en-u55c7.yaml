@@ -1,0 +1,56 @@
+---
+id: story-en-u55c7
+kind: mnemonic
+subject:
+  type: character
+  literal: 嗇
+  codepoint: U+55C7
+revision: 5ad56f268bd6a8ffcc4d1116a9ac8dd5a2734adff52dc85ed8cf1d50a9b11514
+localizedRevision: 46790016f742a5b86b17337c9b9098d33e8680d57a5ce2911a96d832758652c4
+status: candidate
+claimText: One person orders a single pea for two. The other person is so stingy he asks for half the money back.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='嗇']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-55c7
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:055c7-g7; strokes=kvg:055c7-s3,kvg:055c7-s4
+- reference: kanjivg-55c7
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:055c7-g8; strokes=kvg:055c7-s5,kvg:055c7-s6
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='嗇']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-55c7
+    occurrence: kvg:055c7-g7
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  - structure: kv-55c7
+    occurrence: kvg:055c7-g8
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  fiction: true
+  textRevision: 46790016f742a5b86b17337c9b9098d33e8680d57a5ce2911a96d832758652c4

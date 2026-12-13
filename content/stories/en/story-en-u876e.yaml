@@ -1,0 +1,57 @@
+---
+id: story-en-u876e
+kind: mnemonic
+subject:
+  type: character
+  literal: 蝮
+  codepoint: U+876E
+revision: f1bc5726a2ad91ab843b569e3808f320f8cb91ffb15d206286899454007c9aff
+localizedRevision: 6f6238c9c7e7a7f845757b8e25259693f0a4f8ee3ac43fa914afb2d568b9af40
+status: candidate
+claimText: An insect crawls across a patch of sun on the path. The patterned coil beside it stirs and a viper slips
+  into the weeds.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蝮']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-876e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0876e-g1; strokes=kvg:0876e-s1,kvg:0876e-s2,kvg:0876e-s3,kvg:0876e-s4,kvg:0876e-s5,kvg:0876e-s6
+- reference: kanjivg-876e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0876e-g7; strokes=kvg:0876e-s10,kvg:0876e-s11,kvg:0876e-s12,kvg:0876e-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蝮']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-876e
+    occurrence: kvg:0876e-g1
+    labelClaim: visual-u866b-radical-cue
+    authoredForm: 虫
+    crosswalk: null
+  - structure: kv-876e
+    occurrence: kvg:0876e-g7
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  fiction: true
+  textRevision: 6f6238c9c7e7a7f845757b8e25259693f0a4f8ee3ac43fa914afb2d568b9af40

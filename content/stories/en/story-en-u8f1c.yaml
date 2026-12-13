@@ -1,0 +1,57 @@
+---
+id: story-en-u8f1c
+kind: mnemonic
+subject:
+  type: character
+  literal: 輜
+  codepoint: U+8F1C
+revision: d33fc3bd3f352c5804361652df33bb01e1d9ffdb2f62cac781a4e70b51a444e4
+localizedRevision: c47cf4bd569c81184defbe4be1e03bbed94d183f8d3572478b8735fbd9195e81
+status: candidate
+claimText: A car is stuck in the mud beside the rice field. A farmer gives the passengers a ride home in a horse-drawn
+  wagon.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='輜']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8f1c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08f1c-g1; strokes=kvg:08f1c-s1,kvg:08f1c-s2,kvg:08f1c-s3,kvg:08f1c-s4,kvg:08f1c-s5,kvg:08f1c-s6,kvg:08f1c-s7
+- reference: kanjivg-8f1c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08f1c-g4; strokes=kvg:08f1c-s11,kvg:08f1c-s12,kvg:08f1c-s13,kvg:08f1c-s14,kvg:08f1c-s15
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='輜']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8f1c
+    occurrence: kvg:08f1c-g1
+    labelClaim: visual-u8eca-car
+    authoredForm: 車
+    crosswalk: null
+  - structure: kv-8f1c
+    occurrence: kvg:08f1c-g4
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  fiction: true
+  textRevision: c47cf4bd569c81184defbe4be1e03bbed94d183f8d3572478b8735fbd9195e81

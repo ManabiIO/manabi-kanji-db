@@ -1,0 +1,56 @@
+---
+id: story-en-u76e7
+kind: mnemonic
+subject:
+  type: character
+  literal: 盧
+  codepoint: U+76E7
+revision: fb00d9f5ab0433b6213d0683363daabc72d3a9318f64e5c7d426d9aec7373aff
+localizedRevision: 62f12e080e363d2e9da6c216d8faa6b3952b99d25520da70770b91dd77bf299c
+status: candidate
+claimText: A single plate dries on the windowsill of the tiny hut beside the rice field. Only one farmer lives here.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='盧']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-76e7
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:076e7-g5; strokes=kvg:076e7-s10,kvg:076e7-s11,kvg:076e7-s7,kvg:076e7-s8,kvg:076e7-s9
+- reference: kanjivg-76e7
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:076e7-g6; strokes=kvg:076e7-s12,kvg:076e7-s13,kvg:076e7-s14,kvg:076e7-s15,kvg:076e7-s16
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='盧']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-76e7
+    occurrence: kvg:076e7-g5
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  - structure: kv-76e7
+    occurrence: kvg:076e7-g6
+    labelClaim: visual-u76bf-radical-cue
+    authoredForm: 皿
+    crosswalk: null
+  fiction: true
+  textRevision: 62f12e080e363d2e9da6c216d8faa6b3952b99d25520da70770b91dd77bf299c

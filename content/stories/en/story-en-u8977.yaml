@@ -1,0 +1,57 @@
+---
+id: story-en-u8977
+kind: mnemonic
+subject:
+  type: character
+  literal: 襷
+  codepoint: U+8977
+revision: 36a15bed8befa0a5359f8e92e869006d6558825ead81fa495ec99ebc596b389d
+localizedRevision: e077316c4b825362ac52817d1abe23d04ac3e0d48ceb6e2babea4d083d5f05cb
+status: candidate
+claimText: I pass a cord from hand to hand behind my back. It makes a figure eight that holds my sleeves up while
+  I work.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='襷']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8977
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08977-g6; strokes=kvg:08977-s17,kvg:08977-s18
+- reference: kanjivg-8977
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08977-g9; strokes=kvg:08977-s19,kvg:08977-s20,kvg:08977-s21,kvg:08977-s22
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='襷']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8977
+    occurrence: kvg:08977-g6
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
+  - structure: kv-8977
+    occurrence: kvg:08977-g9
+    labelClaim: visual-u624b-radical-cue
+    authoredForm: 手
+    crosswalk: null
+  fiction: true
+  textRevision: e077316c4b825362ac52817d1abe23d04ac3e0d48ceb6e2babea4d083d5f05cb

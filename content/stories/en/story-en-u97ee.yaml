@@ -1,0 +1,57 @@
+---
+id: story-en-u97ee
+kind: mnemonic
+subject:
+  type: character
+  literal: 韮
+  codepoint: U+97EE
+revision: cf51a15c9133eaf0da33691aa26ead7cbe47ea50e272726f87799828e0dd05ca
+localizedRevision: 00fc6f900d2ffbd3dafa6b83142acd5eafe19543f42055fc2eae4f16f289b70c
+status: candidate
+claimText: Two combs with three teeth each sit back to back in the grass. They mark the row of garlic chives the
+  gardener calls Chinese leeks.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='韮']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-97ee
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:097ee-g1; strokes=kvg:097ee-s1,kvg:097ee-s2,kvg:097ee-s3
+- reference: kanjivg-97ee
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:097ee-g3; strokes=kvg:097ee-s10,kvg:097ee-s11,kvg:097ee-s4,kvg:097ee-s5,kvg:097ee-s6,kvg:097ee-s7,kvg:097ee-s8,kvg:097ee-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='韮']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-97ee
+    occurrence: kvg:097ee-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-97ee
+    occurrence: kvg:097ee-g3
+    labelClaim: visual-u975e-priority-drawing
+    authoredForm: 非
+    crosswalk: null
+  fiction: true
+  textRevision: 00fc6f900d2ffbd3dafa6b83142acd5eafe19543f42055fc2eae4f16f289b70c

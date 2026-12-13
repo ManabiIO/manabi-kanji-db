@@ -1,0 +1,57 @@
+---
+id: story-en-u8925
+kind: mnemonic
+subject:
+  type: character
+  literal: 褥
+  codepoint: U+8925
+revision: 47c45d1c5bf2bd1cb721b78fe8988725aca07302f5fb4d32d7892560384527e4
+localizedRevision: 0dcaa30353aaae66ec7e59d9e9f6f7237d8f3db5dcec3a905b05ba1b6365fa6f
+status: candidate
+claimText: The lodge sits on the edge of a cliff. My mattress is only an inch thick, but after that climb it feels
+  like a feather bed.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='褥']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-8925
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08925-g4; strokes=kvg:08925-s6,kvg:08925-s7
+- reference: kanjivg-8925
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08925-g5; strokes=kvg:08925-s13,kvg:08925-s14,kvg:08925-s15
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='褥']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-8925
+    occurrence: kvg:08925-g4
+    labelClaim: visual-u5382-cliff
+    authoredForm: 厂
+    crosswalk: null
+  - structure: kv-8925
+    occurrence: kvg:08925-g5
+    labelClaim: visual-u5bf8-inch
+    authoredForm: 寸
+    crosswalk: null
+  fiction: true
+  textRevision: 0dcaa30353aaae66ec7e59d9e9f6f7237d8f3db5dcec3a905b05ba1b6365fa6f

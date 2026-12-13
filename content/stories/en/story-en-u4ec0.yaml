@@ -1,0 +1,57 @@
+---
+id: story-en-u4ec0
+kind: mnemonic
+subject:
+  type: character
+  literal: 什
+  codepoint: U+4EC0
+revision: eacdb0583a812ba5df8d0eb4b244ef20d20cdf29016811b42f4cf4baa064602f
+localizedRevision: 6815fc670b2b9bcfef2fdb88bbf5aae8b44f3c6f1b53a281f2ac90309131ea43
+status: candidate
+claimText: Each person at the table gets ten different utensils. I’m still trying to work out which spoon is for
+  soup.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='什']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-4ec0
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:04ec0-g1; strokes=kvg:04ec0-s1,kvg:04ec0-s2
+- reference: kanjivg-4ec0
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04ec0-g2; strokes=kvg:04ec0-s3,kvg:04ec0-s4
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='什']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-4ec0
+    occurrence: kvg:04ec0-g1
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
+  - structure: kv-4ec0
+    occurrence: kvg:04ec0-g2
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  fiction: true
+  textRevision: 6815fc670b2b9bcfef2fdb88bbf5aae8b44f3c6f1b53a281f2ac90309131ea43

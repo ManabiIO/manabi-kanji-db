@@ -1,0 +1,57 @@
+---
+id: story-en-u8086
+kind: mnemonic
+subject:
+  type: character
+  literal: 肆
+  codepoint: U+8086
+revision: 9a74cef30983e6d294f8ddec3ea32d4fb211bdb69e56dd2d6bd890f2b020249f
+localizedRevision: d84757fadd28f16f4238b578c5b027338d04e2f78029ad0c0715e17788b51776
+status: candidate
+claimText: The shopkeeper dips a writing brush in ink and writes the formal number four on my receipt. That’s one
+  for each long-backed comb with a split foot.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='肆']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8086
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08086-g1; strokes=kvg:08086-s1,kvg:08086-s2,kvg:08086-s3,kvg:08086-s4,kvg:08086-s5,kvg:08086-s6,kvg:08086-s7
+- reference: kanjivg-8086
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08086-g3; strokes=kvg:08086-s10,kvg:08086-s11,kvg:08086-s12,kvg:08086-s13,kvg:08086-s8,kvg:08086-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='肆']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8086
+    occurrence: kvg:08086-g1
+    labelClaim: visual-u9577-priority-drawing
+    authoredForm: 長
+    crosswalk: null
+  - structure: kv-8086
+    occurrence: kvg:08086-g3
+    labelClaim: visual-u807f-radical-cue
+    authoredForm: 聿
+    crosswalk: null
+  fiction: true
+  textRevision: d84757fadd28f16f4238b578c5b027338d04e2f78029ad0c0715e17788b51776

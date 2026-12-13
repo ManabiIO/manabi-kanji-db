@@ -1,0 +1,57 @@
+---
+id: story-en-u7c95
+kind: mnemonic
+subject:
+  type: character
+  literal: 粕
+  codepoint: U+7C95
+revision: 7a2e14df2af70daa7da1e178ee5b0377cab02eb58ef2293d3c3eabcfd4abed21
+localizedRevision: 8cf4c178573a8585d8b983155150eee995a7084b43dc99dd291b40ce39919ee2
+status: candidate
+claimText: After we press the sake, a white cake of rice solids is left behind. Grandma puts the waste to good use
+  in soup.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='粕']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-7c95
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07c95-g1; strokes=kvg:07c95-s1,kvg:07c95-s2,kvg:07c95-s3,kvg:07c95-s4,kvg:07c95-s5,kvg:07c95-s6
+- reference: kanjivg-7c95
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07c95-g2; strokes=kvg:07c95-s10,kvg:07c95-s11,kvg:07c95-s7,kvg:07c95-s8,kvg:07c95-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='粕']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-7c95
+    occurrence: kvg:07c95-g1
+    labelClaim: visual-u7c73-radical-cue
+    authoredForm: 米
+    crosswalk: null
+  - structure: kv-7c95
+    occurrence: kvg:07c95-g2
+    labelClaim: visual-u767d-white
+    authoredForm: 白
+    crosswalk: null
+  fiction: true
+  textRevision: 8cf4c178573a8585d8b983155150eee995a7084b43dc99dd291b40ce39919ee2

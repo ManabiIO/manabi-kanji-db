@@ -1,0 +1,65 @@
+---
+id: story-en-u5492
+kind: mnemonic
+subject:
+  type: character
+  literal: 咒
+  codepoint: U+5492
+revision: 8deb9a391a39f121ba6de0f5220708065abae61857848d825412e0aab439b453
+localizedRevision: c5256471587b1c927af07c1dfbbbb011842ba386210fdbe03b9dbf176bffc7c9
+status: candidate
+claimText: Two mouths whisper the same spell at once. The table rises off the floor with our dinner still on it.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='咒']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5492
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05492-g2; strokes=kvg:05492-s1,kvg:05492-s2,kvg:05492-s3
+- reference: kanjivg-5492
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05492-g3; strokes=kvg:05492-s4,kvg:05492-s5,kvg:05492-s6
+- reference: kanjivg-5492
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05492-g4; strokes=kvg:05492-s7,kvg:05492-s8
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='咒']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5492
+    occurrence: kvg:05492-g2
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-5492
+    occurrence: kvg:05492-g3
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-5492
+    occurrence: kvg:05492-g4
+    labelClaim: visual-u51e0-ka-radical
+    authoredForm: 几
+    crosswalk: null
+  fiction: true
+  textRevision: c5256471587b1c927af07c1dfbbbb011842ba386210fdbe03b9dbf176bffc7c9

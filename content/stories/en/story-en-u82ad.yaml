@@ -1,0 +1,57 @@
+---
+id: story-en-u82ad
+kind: mnemonic
+subject:
+  type: character
+  literal: 芭
+  codepoint: U+82AD
+revision: 5d82b1ef2daf4efd314b5f6276151c1ee27671f2706c6c49b28e5d3a463d2876
+localizedRevision: c4c7bcef4ed9557522f16ae5049fe53f78137b5e0c75b9838995880bede23842
+status: candidate
+claimText: A divided lunch box lies in the grass. A long yellow tail curls out of one compartment. It’s a banana
+  peel.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='芭']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-82ad
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:082ad-g1; strokes=kvg:082ad-s1,kvg:082ad-s2,kvg:082ad-s3
+- reference: kanjivg-82ad
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:082ad-g2; strokes=kvg:082ad-s4,kvg:082ad-s5,kvg:082ad-s6,kvg:082ad-s7
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='芭']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-82ad
+    occurrence: kvg:082ad-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-82ad
+    occurrence: kvg:082ad-g2
+    labelClaim: visual-u5df4-priority-drawing
+    authoredForm: 巴
+    crosswalk: null
+  fiction: true
+  textRevision: c4c7bcef4ed9557522f16ae5049fe53f78137b5e0c75b9838995880bede23842

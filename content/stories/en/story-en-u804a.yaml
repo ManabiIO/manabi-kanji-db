@@ -1,0 +1,57 @@
+---
+id: story-en-u804a
+kind: mnemonic
+subject:
+  type: character
+  literal: 聊
+  codepoint: U+804A
+revision: 3635a5d98f60cc9f1203da054ce6b9e6664719b570cd1a97bfaa4f8d6428693e
+localizedRevision: 7fc92e663e271021858ce306ca8f90f32b21c46d0d074cfbbce2b922470185ef
+status: candidate
+claimText: I hold the envelope to my ear and shake it. The wax seal is only slightly loose, just enough to make
+  a faint click.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='聊']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-804a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0804a-g1; strokes=kvg:0804a-s1,kvg:0804a-s2,kvg:0804a-s3,kvg:0804a-s4,kvg:0804a-s5,kvg:0804a-s6
+- reference: kanjivg-804a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0804a-g5; strokes=kvg:0804a-s10,kvg:0804a-s11
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='聊']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-804a
+    occurrence: kvg:0804a-g1
+    labelClaim: visual-u8033-ear
+    authoredForm: 耳
+    crosswalk: null
+  - structure: kv-804a
+    occurrence: kvg:0804a-g5
+    labelClaim: visual-u5369-ka-radical
+    authoredForm: 卩
+    crosswalk: null
+  fiction: true
+  textRevision: 7fc92e663e271021858ce306ca8f90f32b21c46d0d074cfbbce2b922470185ef

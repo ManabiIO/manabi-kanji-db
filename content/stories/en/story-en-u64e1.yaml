@@ -1,0 +1,56 @@
+---
+id: story-en-u64e1
+kind: mnemonic
+subject:
+  type: character
+  literal: 擡
+  codepoint: U+64E1
+revision: aaa25d3f751334b101c458fef3f8906d7e5fc59c01b968554b6755143b9b753d
+localizedRevision: f9d9c117c372c677b3fb7d39b41e78b8414b5dea6659239c505623cd1477d354
+status: candidate
+claimText: I lift the shallow cover with one hand. A puff of steam fogs my glasses.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='擡']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-64e1
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:064e1-g1; strokes=kvg:064e1-s1,kvg:064e1-s2,kvg:064e1-s3
+- reference: kanjivg-64e1
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:064e1-g6; strokes=kvg:064e1-s10,kvg:064e1-s11
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='擡']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-64e1
+    occurrence: kvg:064e1-g1
+    labelClaim: visual-u624c-hand
+    authoredForm: 扌
+    crosswalk: null
+  - structure: kv-64e1
+    occurrence: kvg:064e1-g6
+    labelClaim: visual-u5196-stroke-cue
+    authoredForm: 冖
+    crosswalk: null
+  fiction: true
+  textRevision: f9d9c117c372c677b3fb7d39b41e78b8414b5dea6659239c505623cd1477d354

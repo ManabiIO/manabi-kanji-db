@@ -1,0 +1,56 @@
+---
+id: story-en-u502d
+kind: mnemonic
+subject:
+  type: character
+  literal: 倭
+  codepoint: U+502D
+revision: 9aa1c0ccce94811c4fc52bf4f496e59cc07764087f7db5802c436567d75eeeff
+localizedRevision: 6a6cc3b733ec62a686a719a59b79edfe597bdd42a50d0856e65f84c0df3aec38
+status: candidate
+claimText: On the museum mural a woman pounds grain in a wooden mortar. The scene shows daily life in ancient Japan.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='倭']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-502d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0502d-g3; strokes=kvg:0502d-s3,kvg:0502d-s4,kvg:0502d-s5,kvg:0502d-s6,kvg:0502d-s7
+- reference: kanjivg-502d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0502d-g6; strokes=kvg:0502d-s10,kvg:0502d-s8,kvg:0502d-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='倭']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-502d
+    occurrence: kvg:0502d-g3
+    labelClaim: visual-u79be-grain
+    authoredForm: 禾
+    crosswalk: null
+  - structure: kv-502d
+    occurrence: kvg:0502d-g6
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  fiction: true
+  textRevision: 6a6cc3b733ec62a686a719a59b79edfe597bdd42a50d0856e65f84c0df3aec38

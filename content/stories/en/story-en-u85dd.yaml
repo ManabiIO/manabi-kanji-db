@@ -1,0 +1,57 @@
+---
+id: story-en-u85dd
+kind: mnemonic
+subject:
+  type: character
+  literal: 藝
+  codepoint: U+85DD
+revision: 1b1e48ff22f674658acc2f9852ed6284ab5ba41a62367c2108f6c4801fb5522f
+localizedRevision: f5d0b79e1e3754eddb191b8b29f839ea8eb6f985db682f004a2bb4aadea4d9a5
+status: candidate
+claimText: From the hilltop I see a face in the grass. The artist made this enormous work of art with nothing but
+  the tracks of her own two legs.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='藝']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-85dd
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:085dd-g1; strokes=kvg:085dd-s1,kvg:085dd-s2,kvg:085dd-s3
+- reference: kanjivg-85dd
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:085dd-g5; strokes=kvg:085dd-s7,kvg:085dd-s8
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='藝']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-85dd
+    occurrence: kvg:085dd-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-85dd
+    occurrence: kvg:085dd-g5
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
+    crosswalk: null
+  fiction: true
+  textRevision: f5d0b79e1e3754eddb191b8b29f839ea8eb6f985db682f004a2bb4aadea4d9a5

@@ -1,0 +1,57 @@
+---
+id: story-en-u65f1
+kind: mnemonic
+subject:
+  type: character
+  literal: 旱
+  codepoint: U+65F1
+revision: 2d418f06a8fdeef227342ceccf3c8920b554b80d02ee4ad73aa8ca42640788f4
+localizedRevision: d031085fb892c8ed557adadcec1a0549b7c41b2e2282c4e072dbdba8e6cc3db3
+status: candidate
+claimText: The sun beats down on a dry riverbed. The drought has lasted so long that we can walk across without
+  wetting our shoes.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='旱']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-65f1
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:065f1-g1; strokes=kvg:065f1-s1,kvg:065f1-s2,kvg:065f1-s3,kvg:065f1-s4
+- reference: kanjivg-65f1
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:065f1-g2; strokes=kvg:065f1-s5,kvg:065f1-s6,kvg:065f1-s7
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='旱']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-65f1
+    occurrence: kvg:065f1-g1
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-65f1
+    occurrence: kvg:065f1-g2
+    labelClaim: visual-u5e72-dry
+    authoredForm: 干
+    crosswalk: null
+  fiction: true
+  textRevision: d031085fb892c8ed557adadcec1a0549b7c41b2e2282c4e072dbdba8e6cc3db3

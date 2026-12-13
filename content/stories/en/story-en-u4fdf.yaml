@@ -1,0 +1,56 @@
+---
+id: story-en-u4fdf
+kind: mnemonic
+subject:
+  type: character
+  literal: 俟
+  codepoint: U+4FDF
+revision: 31fc1f8b1cbbaf4896ce590ba0efe0c22708f1560ec23075ff2a60bc0a79d1db
+localizedRevision: c47d05297b99922dc997398ba7dd149e12a6ff353c7a2fdaebee3451a7864b3b
+status: candidate
+claimText: One person is still outside the door marked PRIVATE. She’s been waiting for her interview since breakfast.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='俟']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-4fdf
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:04fdf-g1; strokes=kvg:04fdf-s1,kvg:04fdf-s2
+- reference: kanjivg-4fdf
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04fdf-g3; strokes=kvg:04fdf-s3,kvg:04fdf-s4
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='俟']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-4fdf
+    occurrence: kvg:04fdf-g1
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
+  - structure: kv-4fdf
+    occurrence: kvg:04fdf-g3
+    labelClaim: visual-u53b6-private
+    authoredForm: 厶
+    crosswalk: null
+  fiction: true
+  textRevision: c47d05297b99922dc997398ba7dd149e12a6ff353c7a2fdaebee3451a7864b3b

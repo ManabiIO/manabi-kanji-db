@@ -1,0 +1,57 @@
+---
+id: story-en-u50b3
+kind: mnemonic
+subject:
+  type: character
+  literal: 傳
+  codepoint: U+50B3
+revision: b51a18bee5f9550cb5768de6f76020b5f16bc79b2c437ffb1cec7555b3cb4ae3
+localizedRevision: eabbd5b43b9fb67131a6559f1e766189db45f910ac38b458c72073684e22bbd5
+status: candidate
+claimText: One person whispers a message to the next. By the time ten people have transmitted it, the cat has become
+  a tiger.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='傳']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-50b3
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:050b3-g1; strokes=kvg:050b3-s1,kvg:050b3-s2
+- reference: kanjivg-50b3
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:050b3-g4; strokes=kvg:050b3-s3
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='傳']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-50b3
+    occurrence: kvg:050b3-g1
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
+  - structure: kv-50b3
+    occurrence: kvg:050b3-g4
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  fiction: true
+  textRevision: eabbd5b43b9fb67131a6559f1e766189db45f910ac38b458c72073684e22bbd5

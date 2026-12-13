@@ -1,0 +1,56 @@
+---
+id: story-en-u86cb
+kind: mnemonic
+subject:
+  type: character
+  literal: 蛋
+  codepoint: U+86CB
+revision: bad7354fec3d6bb8696244b6b0001bdd541d42d88642a9bf1e18e958bb7a49af
+localizedRevision: f1d2c70b8c2f40ac541f9a6eb7cca69ce2e98bd7392bdcf3577aee97ad095fa0
+status: candidate
+claimText: The person beside me points to a tiny pearl under a leaf. It’s an insect egg, just beginning to hatch.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蛋']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-86cb
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:086cb-g3; strokes=kvg:086cb-s4,kvg:086cb-s5
+- reference: kanjivg-86cb
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:086cb-g4; strokes=kvg:086cb-s10,kvg:086cb-s11,kvg:086cb-s6,kvg:086cb-s7,kvg:086cb-s8,kvg:086cb-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蛋']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-86cb
+    occurrence: kvg:086cb-g3
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  - structure: kv-86cb
+    occurrence: kvg:086cb-g4
+    labelClaim: visual-u866b-radical-cue
+    authoredForm: 虫
+    crosswalk: null
+  fiction: true
+  textRevision: f1d2c70b8c2f40ac541f9a6eb7cca69ce2e98bd7392bdcf3577aee97ad095fa0

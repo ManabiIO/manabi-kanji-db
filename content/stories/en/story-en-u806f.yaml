@@ -1,0 +1,57 @@
+---
+id: story-en-u806f
+kind: mnemonic
+subject:
+  type: character
+  literal: 聯
+  codepoint: U+806F
+revision: 3aa5765510e4a33f0f65e350ba7a3a03ec44d15b18bfc8eb06760b9d313171a8
+localizedRevision: 1331633fecf597779e6a93868dbaa679539368766c39641b57313cef092002a1
+status: candidate
+claimText: The girls in the clique all wear a single vertical stripe of blue paint behind one ear. Even their club
+  mascot has one.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='聯']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-806f
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0806f-g1; strokes=kvg:0806f-s1,kvg:0806f-s2,kvg:0806f-s3,kvg:0806f-s4,kvg:0806f-s5,kvg:0806f-s6
+- reference: kanjivg-806f
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0806f-g10; strokes=kvg:0806f-s15
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='聯']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-806f
+    occurrence: kvg:0806f-g1
+    labelClaim: visual-u8033-ear
+    authoredForm: 耳
+    crosswalk: null
+  - structure: kv-806f
+    occurrence: kvg:0806f-g10
+    labelClaim: visual-u4e28-stroke-cue
+    authoredForm: 丨
+    crosswalk: null
+  fiction: true
+  textRevision: 1331633fecf597779e6a93868dbaa679539368766c39641b57313cef092002a1

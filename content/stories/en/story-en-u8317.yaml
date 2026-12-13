@@ -1,0 +1,56 @@
+---
+id: story-en-u8317
+kind: mnemonic
+subject:
+  type: character
+  literal: 茗
+  codepoint: U+8317
+revision: 0f2ed99060c0d75afefa816db3d4ee9c8756326a08d333582c6426f60f94071c
+localizedRevision: bef8aad313fe89a0d15b0a8443ab923d6f7b5c94476d3d3d6fd506ce8426d85d
+status: candidate
+claimText: We sit on the grass in the cool of the evening. Steam curls up from our cups of green tea.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='茗']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8317
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08317-g1; strokes=kvg:08317-s1,kvg:08317-s2,kvg:08317-s3
+- reference: kanjivg-8317
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08317-g3; strokes=kvg:08317-s4,kvg:08317-s5,kvg:08317-s6
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='茗']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8317
+    occurrence: kvg:08317-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-8317
+    occurrence: kvg:08317-g3
+    labelClaim: visual-u5915-evening
+    authoredForm: 夕
+    crosswalk: null
+  fiction: true
+  textRevision: bef8aad313fe89a0d15b0a8443ab923d6f7b5c94476d3d3d6fd506ce8426d85d

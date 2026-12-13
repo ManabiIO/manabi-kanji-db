@@ -1,0 +1,56 @@
+---
+id: story-en-u5944
+kind: mnemonic
+subject:
+  type: character
+  literal: 奄
+  codepoint: U+5944
+revision: 110377fe8e1880e9e6699f148eb8799e7c535f092e273a511536c74c9b591492
+localizedRevision: 50bbcb4520116e7a56613c530a0d79c682f2babcadda0a9eb87f0ccb2478c65e
+status: candidate
+claimText: A cloud so big it covers the sun drifts over the stadium. For a moment the whole field goes dark.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='奄']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5944
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05944-g1; strokes=kvg:05944-s1,kvg:05944-s2,kvg:05944-s3
+- reference: kanjivg-5944
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05944-g3; strokes=kvg:05944-s4,kvg:05944-s5,kvg:05944-s6,kvg:05944-s7
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='奄']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5944
+    occurrence: kvg:05944-g1
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
+  - structure: kv-5944
+    occurrence: kvg:05944-g3
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  fiction: true
+  textRevision: 50bbcb4520116e7a56613c530a0d79c682f2babcadda0a9eb87f0ccb2478c65e

@@ -1,0 +1,56 @@
+---
+id: story-en-u76e5
+kind: mnemonic
+subject:
+  type: character
+  literal: 盥
+  codepoint: U+76E5
+revision: c882327602b6e8715e767116b1a2c8eab56a701656cb7c1bd637e38b1a0de9ad
+localizedRevision: e708bd1950d371a209686c007073b6419dbf36b5457482dd6b619fbd90db9b58
+status: candidate
+claimText: The enamel plate slips into the washbasin. A ring of water leaps over the rim and soaks my apron.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='盥']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-76e5
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:076e5-g2; strokes=kvg:076e5-s1,kvg:076e5-s2,kvg:076e5-s3,kvg:076e5-s4
+- reference: kanjivg-76e5
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:076e5-g4; strokes=kvg:076e5-s12,kvg:076e5-s13,kvg:076e5-s14,kvg:076e5-s15,kvg:076e5-s16
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='盥']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-76e5
+    occurrence: kvg:076e5-g2
+    labelClaim: visual-u6c34-water
+    authoredForm: 水
+    crosswalk: null
+  - structure: kv-76e5
+    occurrence: kvg:076e5-g4
+    labelClaim: visual-u76bf-radical-cue
+    authoredForm: 皿
+    crosswalk: null
+  fiction: true
+  textRevision: e708bd1950d371a209686c007073b6419dbf36b5457482dd6b619fbd90db9b58

@@ -1,0 +1,56 @@
+---
+id: story-en-u80b1
+kind: mnemonic
+subject:
+  type: character
+  literal: 肱
+  codepoint: U+80B1
+revision: c2f31f682f48ee7b5eb4520c8d3a9295427cd091a1036e8d2e7bf8931fbe915c
+localizedRevision: 4807dba3f53bbdbb084ba93afa4b47983bbfaf902e347bc78d7cc01c43a6b3c9
+status: candidate
+claimText: My elbow nudges the soft flesh of my friend’s arm. It’s our private signal to leave the party.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='肱']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-80b1
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:080b1-g1; strokes=kvg:080b1-s1,kvg:080b1-s2,kvg:080b1-s3,kvg:080b1-s4
+- reference: kanjivg-80b1
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:080b1-g3; strokes=kvg:080b1-s7,kvg:080b1-s8
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='肱']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-80b1
+    occurrence: kvg:080b1-g1
+    labelClaim: visual-u6708-flesh
+    authoredForm: 月
+    crosswalk: null
+  - structure: kv-80b1
+    occurrence: kvg:080b1-g3
+    labelClaim: visual-u53b6-private
+    authoredForm: 厶
+    crosswalk: null
+  fiction: true
+  textRevision: 4807dba3f53bbdbb084ba93afa4b47983bbfaf902e347bc78d7cc01c43a6b3c9

@@ -1,0 +1,56 @@
+---
+id: story-en-u95a4
+kind: mnemonic
+subject:
+  type: character
+  literal: 閤
+  codepoint: U+95A4
+revision: cd83a89730246682391ff07f95899c001c55f33ebd0943a5dda46c2ca5749608
+localizedRevision: 5016d2edadde209798d5356f4fb71d4ebf7b8a870dc870871d60a46200527483
+status: candidate
+claimText: The main gate is locked. I can just fit through a small side gate if I take off my backpack.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='閤']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-95a4
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:095a4-g1; strokes=kvg:095a4-s1,kvg:095a4-s2,kvg:095a4-s3,kvg:095a4-s4,kvg:095a4-s5,kvg:095a4-s6,kvg:095a4-s7,kvg:095a4-s8
+- reference: kanjivg-95a4
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:095a4-g4; strokes=kvg:095a4-s10,kvg:095a4-s11,kvg:095a4-s12,kvg:095a4-s13,kvg:095a4-s14,kvg:095a4-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='閤']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-95a4
+    occurrence: kvg:095a4-g1
+    labelClaim: visual-u9580-gate
+    authoredForm: 門
+    crosswalk: null
+  - structure: kv-95a4
+    occurrence: kvg:095a4-g4
+    labelClaim: visual-u5408-fit
+    authoredForm: 合
+    crosswalk: null
+  fiction: true
+  textRevision: 5016d2edadde209798d5356f4fb71d4ebf7b8a870dc870871d60a46200527483

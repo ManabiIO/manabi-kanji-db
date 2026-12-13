@@ -1,0 +1,57 @@
+---
+id: story-en-u839e
+kind: mnemonic
+subject:
+  type: character
+  literal: 莞
+  codepoint: U+839E
+revision: 5f0bd8729461d0db4501c3597ec3876c0cb1326d3e4b7c5f354fdf5c6ddea124
+localizedRevision: 076720b3b108089e34247e513fc27564742c5f9ede0acb92349bbbf8968030ca
+status: candidate
+claimText: Two little legs stick out of the tall grass. I’m already smiling when my grandson pops up and shouts
+  “Surprise!”
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='莞']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-839e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0839e-g1; strokes=kvg:0839e-s1,kvg:0839e-s2,kvg:0839e-s3
+- reference: kanjivg-839e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0839e-g7; strokes=kvg:0839e-s10,kvg:0839e-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='莞']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-839e
+    occurrence: kvg:0839e-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-839e
+    occurrence: kvg:0839e-g7
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
+    crosswalk: null
+  fiction: true
+  textRevision: 076720b3b108089e34247e513fc27564742c5f9ede0acb92349bbbf8968030ca

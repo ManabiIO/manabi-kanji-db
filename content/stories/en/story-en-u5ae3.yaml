@@ -1,0 +1,56 @@
+---
+id: story-en-u5ae3
+kind: mnemonic
+subject:
+  type: character
+  literal: 嫣
+  codepoint: U+5AE3
+revision: 93062a7596fd882b9cae6867991842f1355c83c5fdf3d4090589a4960875afe8
+localizedRevision: e4d3f0cd1c1658badaa4d97e6818d28892be3d56deadb3d45a314c06445dd4c5
+status: candidate
+claimText: A woman stops in front of a portrait. She’s struck by the beauty of the smile, then recognizes her grandmother.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='嫣']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5ae3
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05ae3-g1; strokes=kvg:05ae3-s1,kvg:05ae3-s2,kvg:05ae3-s3
+- reference: kanjivg-5ae3
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05ae3-g4; strokes=kvg:05ae3-s5,kvg:05ae3-s6,kvg:05ae3-s7,kvg:05ae3-s8
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='嫣']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5ae3
+    occurrence: kvg:05ae3-g1
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  - structure: kv-5ae3
+    occurrence: kvg:05ae3-g4
+    labelClaim: visual-u6b62-radical-cue
+    authoredForm: 止
+    crosswalk: null
+  fiction: true
+  textRevision: e4d3f0cd1c1658badaa4d97e6818d28892be3d56deadb3d45a314c06445dd4c5

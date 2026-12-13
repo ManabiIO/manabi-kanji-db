@@ -1,0 +1,57 @@
+---
+id: story-en-u5310
+kind: mnemonic
+subject:
+  type: character
+  literal: 匐
+  codepoint: U+5310
+revision: 936be7f6d10975c719e9c1781bdce0d2d27b8593eb8ccb7691e6eb01968e7855
+localizedRevision: 47722856c327cad479319737e9ef3c3b6a2e19cd3b6ff6015f2a03bdb1c4b08f
+status: candidate
+claimText: The mountaineer hooks a gloved finger around the lip of the cave mouth. It’s too low to enter unless
+  she crawls.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='匐']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5310
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05310-g1; strokes=kvg:05310-s1,kvg:05310-s2
+- reference: kanjivg-5310
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05310-g5; strokes=kvg:05310-s4,kvg:05310-s5,kvg:05310-s6
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='匐']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5310
+    occurrence: kvg:05310-g1
+    labelClaim: visual-u52f9-stroke-cue
+    authoredForm: 勹
+    crosswalk: null
+  - structure: kv-5310
+    occurrence: kvg:05310-g5
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 47722856c327cad479319737e9ef3c3b6a2e19cd3b6ff6015f2a03bdb1c4b08f

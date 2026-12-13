@@ -1,0 +1,57 @@
+---
+id: story-en-u8f0c
+kind: mnemonic
+subject:
+  type: character
+  literal: 輌
+  codepoint: U+8F0C
+revision: ffa8a841fac2bb1184289537f6bb34d436c20bd142ea601acb73860ba7d368c1
+localizedRevision: c86c5e3c3a101a2838fcf007266d151fe32831ac505486c79c6f2deea878245a
+status: candidate
+claimText: I count the cars of a mountain train as they come out of the tunnel. One car, two cars, three cars, and
+  the same counter for each.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='輌']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8f0c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08f0c-g1; strokes=kvg:08f0c-s1,kvg:08f0c-s2,kvg:08f0c-s3,kvg:08f0c-s4,kvg:08f0c-s5,kvg:08f0c-s6,kvg:08f0c-s7
+- reference: kanjivg-8f0c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08f0c-g5; strokes=kvg:08f0c-s11,kvg:08f0c-s12,kvg:08f0c-s13
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='輌']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8f0c
+    occurrence: kvg:08f0c-g1
+    labelClaim: visual-u8eca-car
+    authoredForm: 車
+    crosswalk: null
+  - structure: kv-8f0c
+    occurrence: kvg:08f0c-g5
+    labelClaim: visual-u5c71-radical-cue
+    authoredForm: 山
+    crosswalk: null
+  fiction: true
+  textRevision: c86c5e3c3a101a2838fcf007266d151fe32831ac505486c79c6f2deea878245a

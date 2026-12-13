@@ -1,0 +1,57 @@
+---
+id: story-en-u8b2c
+kind: mnemonic
+subject:
+  type: character
+  literal: 謬
+  codepoint: U+8B2C
+revision: dc277c725532428b50c05086a2188a9ce2c6085d4cc7eb55225a2e997e72afe8
+localizedRevision: 650bc074a98e1b2d9f7c30c1897d1a50a1f4d531c66b2ea381ec8c23336f6d8e
+status: candidate
+claimText: A feather brushes the wet ink and wipes out one word. The printer’s mistake turns “Do not enter” into
+  “Do enter.”
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='謬']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8b2c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08b2c-g1; strokes=kvg:08b2c-s1,kvg:08b2c-s2,kvg:08b2c-s3,kvg:08b2c-s4,kvg:08b2c-s5,kvg:08b2c-s6,kvg:08b2c-s7
+- reference: kanjivg-8b2c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08b2c-g4; strokes=kvg:08b2c-s10,kvg:08b2c-s11,kvg:08b2c-s12,kvg:08b2c-s13,kvg:08b2c-s8,kvg:08b2c-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='謬']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8b2c
+    occurrence: kvg:08b2c-g1
+    labelClaim: visual-u8a00-word
+    authoredForm: 言
+    crosswalk: null
+  - structure: kv-8b2c
+    occurrence: kvg:08b2c-g4
+    labelClaim: visual-u7fbd-ka-radical
+    authoredForm: 羽
+    crosswalk: null
+  fiction: true
+  textRevision: 650bc074a98e1b2d9f7c30c1897d1a50a1f4d531c66b2ea381ec8c23336f6d8e

@@ -1,0 +1,57 @@
+---
+id: story-en-u856a
+kind: mnemonic
+subject:
+  type: character
+  literal: 蕪
+  codepoint: U+856A
+revision: 8be71077bac27b15024b0147064decbc9f72b4c4319b7a59e4dfe7620a6ba13f
+localizedRevision: ed29e4088f203686f77efffa69a89dd9a724ecdd69724b213ae8fa03aa07fea0
+status: candidate
+claimText: I pull a turnip out of the long grass and roast it over the fire. The white root turns golden at the
+  edges.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蕪']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-856a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0856a-g1; strokes=kvg:0856a-s1,kvg:0856a-s2,kvg:0856a-s3
+- reference: kanjivg-856a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0856a-g6; strokes=kvg:0856a-s12,kvg:0856a-s13,kvg:0856a-s14,kvg:0856a-s15
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蕪']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-856a
+    occurrence: kvg:0856a-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-856a
+    occurrence: kvg:0856a-g6
+    labelClaim: visual-u706c-fire
+    authoredForm: 灬
+    crosswalk: null
+  fiction: true
+  textRevision: ed29e4088f203686f77efffa69a89dd9a724ecdd69724b213ae8fa03aa07fea0

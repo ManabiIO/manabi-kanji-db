@@ -1,0 +1,56 @@
+---
+id: story-en-u54ab
+kind: mnemonic
+subject:
+  type: character
+  literal: 咫
+  codepoint: U+54AB
+revision: 230a3ecc8a12de914c7560189da122a3f291a9de2588b8ec8fa5ba5e4c795d43
+localizedRevision: 4a5a5643b8d25a0d369bfda146606ba651a544c4ec7c288e744708d822124e72
+status: candidate
+claimText: I lay a ruler across the mouth of a jar. The span from rim to rim is exactly the width of my hand.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='咫']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-54ab
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:054ab-g1; strokes=kvg:054ab-s1,kvg:054ab-s2,kvg:054ab-s3,kvg:054ab-s4
+- reference: kanjivg-54ab
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:054ab-g7; strokes=kvg:054ab-s5,kvg:054ab-s6,kvg:054ab-s7
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='咫']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-54ab
+    occurrence: kvg:054ab-g1
+    labelClaim: visual-u5c3a-ruler
+    authoredForm: 尺
+    crosswalk: null
+  - structure: kv-54ab
+    occurrence: kvg:054ab-g7
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 4a5a5643b8d25a0d369bfda146606ba651a544c4ec7c288e744708d822124e72
