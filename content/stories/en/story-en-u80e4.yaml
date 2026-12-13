@@ -5,11 +5,11 @@ subject:
   type: character
   literal: 胤
   codepoint: U+80E4
-revision: b9bcbd0c8c0b8fbc270efaa6427327111277487cecc54d0f06edb83195fb8561
-localizedRevision: e844425e35d4c91b29d0680cbe717c9f751a52c98485c43bfad45a028083a37c
+revision: c21cce4a899f8b8f149017207def7067d35cbf9625be295bc302f48299f71cc9
+localizedRevision: 2685501a8bf5730c21afc58e1e2d91877be64c0aa4aa95fcf5f5e81cd3b20478
 status: candidate
-claimText: By the light of the moon, the twins take their first steps. Those long legs leave no doubt whose offspring
-  they are.
+claimText: In the moonlight I see a child take a first step, one leg forward and the other trailing behind. Those
+  long legs give away whose offspring this is.
 targetLanguage: ja
 locale: en
 author:
@@ -28,6 +28,10 @@ evidence:
   selector: kvg:080e4-g1; strokes=kvg:080e4-s1
 - reference: kanjivg-80e4
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:080e4-g6; strokes=kvg:080e4-s9
+- reference: kanjivg-80e4
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:080e4-g5; strokes=kvg:080e4-s5,kvg:080e4-s6,kvg:080e4-s7,kvg:080e4-s8
 review:
@@ -49,9 +53,14 @@ story:
     authoredForm: 儿
     crosswalk: null
   - structure: kv-80e4
+    occurrence: kvg:080e4-g6
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
+    crosswalk: null
+  - structure: kv-80e4
     occurrence: kvg:080e4-g5
     labelClaim: visual-u6708-moon
     authoredForm: 月
     crosswalk: null
   fiction: true
-  textRevision: e844425e35d4c91b29d0680cbe717c9f751a52c98485c43bfad45a028083a37c
+  textRevision: 2685501a8bf5730c21afc58e1e2d91877be64c0aa4aa95fcf5f5e81cd3b20478

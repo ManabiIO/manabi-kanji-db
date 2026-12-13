@@ -5,7 +5,7 @@ subject:
   type: character
   literal: 彬
   codepoint: U+5F6C
-revision: 0b3b433a945fe8b2256ffe32b3c60748bde77bbcacaa093af606b0c09c922a30
+revision: ff578e8e0a7be0850a16cd0b699a060c410ccd67479a77ad1bc0873490e7992f
 localizedRevision: 68d5d493eb8b5d70d7bb959811a05fde85e47c310c1455411dfbed0d7435c1a1
 status: candidate
 claimText: Three slanting brushstrokes suggest rain falling through a grove. The painting looks so refined that
@@ -29,6 +29,10 @@ evidence:
 - reference: kanjivg-5f6c
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05f6c-g4; strokes=kvg:05f6c-s5,kvg:05f6c-s6,kvg:05f6c-s7,kvg:05f6c-s8
+- reference: kanjivg-5f6c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05f6c-g6; strokes=kvg:05f6c-s10,kvg:05f6c-s11,kvg:05f6c-s9
 review:
   state: pending
@@ -45,6 +49,11 @@ story:
   occurrences:
   - structure: kv-5f6c
     occurrence: kvg:05f6c-g1
+    labelClaim: visual-u6797-grove
+    authoredForm: 林
+    crosswalk: null
+  - structure: kv-5f6c
+    occurrence: kvg:05f6c-g4
     labelClaim: visual-u6797-grove
     authoredForm: 林
     crosswalk: null

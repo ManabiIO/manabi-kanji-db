@@ -5,7 +5,7 @@ subject:
   type: character
   literal: 褻
   codepoint: U+893B
-revision: 4e52a56cd16ca78e092032691dc52dcbe4f1fce2481892def202f49f3c7e6116
+revision: 9004655c398cdf9576f69e3a5e7b58d1f5c39ba488af0aeae10991d2a494f949
 localizedRevision: ead698512f6928da79fd833a6639fdfeed957927700936e68151300ccabfb513
 status: candidate
 claimText: I count nine muddy paw prints on my shirt. My clothes are filthy and the dog still wants a hug.
@@ -28,6 +28,10 @@ evidence:
 - reference: kanjivg-893b
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0893b-g16; strokes=kvg:0893b-s14,kvg:0893b-s15,kvg:0893b-s16,kvg:0893b-s17
+- reference: kanjivg-893b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0893b-g13; strokes=kvg:0893b-s11,kvg:0893b-s12
 review:
   state: pending
@@ -44,6 +48,11 @@ story:
   occurrences:
   - structure: kv-893b
     occurrence: kvg:0893b-g1
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衣
+    crosswalk: null
+  - structure: kv-893b
+    occurrence: kvg:0893b-g16
     labelClaim: visual-u8863-radical-cue
     authoredForm: 衣
     crosswalk: null

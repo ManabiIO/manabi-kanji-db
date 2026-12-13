@@ -5,7 +5,7 @@ subject:
   type: character
   literal: 圃
   codepoint: U+5703
-revision: c1f60fe37fa98db371eaf5e113235e9741c17762e61e0d85049985ec72ef13d9
+revision: 23d337cf89545e6f5b4216da44f1dcafc013041c4e7483de39aa88520cb8c406
 localizedRevision: fd3e7e43052fada48662f05cf0d896939b87361e316e2bd01a30831b7114e156
 status: candidate
 claimText: I put the patch of ground inside the outer enclosure to good use. By autumn it’s a vegetable garden full
@@ -29,6 +29,10 @@ evidence:
 - reference: kanjivg-5703
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05703-g5; strokes=kvg:05703-s10
+- reference: kanjivg-5703
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05703-g3; strokes=kvg:05703-s4,kvg:05703-s5,kvg:05703-s6,kvg:05703-s7,kvg:05703-s8
 review:
   state: pending
@@ -45,6 +49,11 @@ story:
   occurrences:
   - structure: kv-5703
     occurrence: kvg:05703-g1
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
+    crosswalk: null
+  - structure: kv-5703
+    occurrence: kvg:05703-g5
     labelClaim: visual-u56d7-stroke-cue
     authoredForm: 囗
     crosswalk: null

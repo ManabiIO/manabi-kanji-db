@@ -5,11 +5,11 @@ subject:
   type: character
   literal: 戌
   codepoint: U+620C
-revision: dc51ae95fffa4ea1007fc607274fc84dc756df5484f8903a2ed402337fab57c9
-localizedRevision: 4a0c122e65a01509c433d642ca4d88c528c42c0c73339f5cd3fe8b2511d810c7
+revision: 27213c25c29d8923ace808e6578718049afa26918281424aa10e46e4eaddb83c
+localizedRevision: cac2298ee2f3fa52254381b2bcbaeabc1e5d12ce91ab25ab54c8ab6acf58e67a
 status: candidate
-claimText: On the zodiac mural a horizontal line marks the top of a cliff. A dog guards the edge, marking the sign
-  of the dog.
+claimText: I draw a horizontal line below the dog on the zodiac chart. A red dot on that line marks my birth year,
+  the year of the dog.
 targetLanguage: ja
 locale: en
 author:
@@ -25,11 +25,11 @@ evidence:
 - reference: kanjivg-620c
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0620c-g2; strokes=kvg:0620c-s1
+  selector: kvg:0620c-g6; strokes=kvg:0620c-s3
 - reference: kanjivg-620c
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0620c-g6; strokes=kvg:0620c-s3
+  selector: kvg:0620c-g12; strokes=kvg:0620c-s6
 review:
   state: pending
   reviewer: null
@@ -44,14 +44,14 @@ story:
   targetSelector: character[literal='戌']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-620c
-    occurrence: kvg:0620c-g2
-    labelClaim: visual-u5382-cliff
-    authoredForm: 厂
-    crosswalk: null
-  - structure: kv-620c
     occurrence: kvg:0620c-g6
     labelClaim: visual-u4e00-stroke-cue
     authoredForm: 一
     crosswalk: null
+  - structure: kv-620c
+    occurrence: kvg:0620c-g12
+    labelClaim: visual-u4e36-stroke-cue
+    authoredForm: 丶
+    crosswalk: null
   fiction: true
-  textRevision: 4a0c122e65a01509c433d642ca4d88c528c42c0c73339f5cd3fe8b2511d810c7
+  textRevision: cac2298ee2f3fa52254381b2bcbaeabc1e5d12ce91ab25ab54c8ab6acf58e67a

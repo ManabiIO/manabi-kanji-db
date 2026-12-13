@@ -5,7 +5,7 @@ subject:
   type: character
   literal: 匣
   codepoint: U+5323
-revision: af6a5396c3000227445f06ff8827f158f13910901dd6f3236186613fd14b64c3
+revision: 0602b0041da85350c7c91f55f9093797a539dbd681abc571cd07f67c38e381d9
 localizedRevision: fc2bf4bee5e0f8c74fd379bf101e5e9ad24ce678c3d5949cf3d5207e517a44d9
 status: candidate
 claimText: The box is open on the right. A miniature suit of armor slides out when I tip it sideways.
@@ -28,6 +28,10 @@ evidence:
 - reference: kanjivg-5323
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05323-g5; strokes=kvg:05323-s7
+- reference: kanjivg-5323
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05323-g2; strokes=kvg:05323-s2,kvg:05323-s3,kvg:05323-s4,kvg:05323-s5,kvg:05323-s6
 review:
   state: pending
@@ -44,6 +48,11 @@ story:
   occurrences:
   - structure: kv-5323
     occurrence: kvg:05323-g1
+    labelClaim: visual-u531a-stroke-cue
+    authoredForm: 匚
+    crosswalk: null
+  - structure: kv-5323
+    occurrence: kvg:05323-g5
     labelClaim: visual-u531a-stroke-cue
     authoredForm: 匚
     crosswalk: null

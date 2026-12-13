@@ -5,11 +5,11 @@ subject:
   type: character
   literal: 賎
   codepoint: U+8CCE
-revision: fac15df0dc2c5679284b0e97569fecde0160cdcdeb8a71aa6f872a1d67a7fe55
-localizedRevision: 96b062ab83e49062c719bbd0171e4b5eda96ff5443add8c76196f90e38403ea6
+revision: 32a967c40fe828d939c4b0710b35c848204237c0933a683909134e4588e9cd0f
+localizedRevision: 788997ab0c623c3f947d0dc367dfb2ef655f37063481f5c6cb47465384310f6c
 status: candidate
-claimText: The child slides a shell between the three bars of his empty money box. In those years of poverty he
-  had no coins to save.
+claimText: The child slides a shell between the three horizontal bars of his empty money box. In those years of
+  poverty he had no coins to save.
 targetLanguage: ja
 locale: en
 author:
@@ -21,7 +21,7 @@ evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='賎']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='賎']/reading_meaning/rmgroup[1]/meaning[3]
 - reference: kanjivg-8cce
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -30,6 +30,10 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08cce-g5; strokes=kvg:08cce-s8,kvg:08cce-s9
+- reference: kanjivg-8cce
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08cce-g10; strokes=kvg:08cce-s10
 review:
   state: pending
   reviewer: null
@@ -41,7 +45,7 @@ story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='賎']/reading_meaning/rmgroup[1]/meaning[1]
+  targetSelector: character[literal='賎']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-8cce
     occurrence: kvg:08cce-g1
@@ -53,5 +57,10 @@ story:
     labelClaim: visual-u4e09-stroke-cue
     authoredForm: 三
     crosswalk: null
+  - structure: kv-8cce
+    occurrence: kvg:08cce-g10
+    labelClaim: visual-u4e09-stroke-cue
+    authoredForm: 三
+    crosswalk: null
   fiction: true
-  textRevision: 96b062ab83e49062c719bbd0171e4b5eda96ff5443add8c76196f90e38403ea6
+  textRevision: 788997ab0c623c3f947d0dc367dfb2ef655f37063481f5c6cb47465384310f6c

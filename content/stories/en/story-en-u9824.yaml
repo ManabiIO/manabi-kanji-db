@@ -5,7 +5,7 @@ subject:
   type: character
   literal: 頤
   codepoint: U+9824
-revision: b8a0c220e032dcd9765ed071a835318ff2b013194c6c74bb7ec35192b45fbdbc
+revision: 5a433e0b22d552e8914f65cc52d015a0e374eb310384961d20d16d041fb62443
 localizedRevision: 07b513493c511cf96451906d12ed70e380326adcb43cde3bd5531da1e101e08a
 status: candidate
 claimText: I open the right side of a box and a string of shells slides out. The necklace is so short that the biggest
@@ -29,6 +29,10 @@ evidence:
 - reference: kanjivg-9824
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:09824-g3; strokes=kvg:09824-s7
+- reference: kanjivg-9824
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:09824-g6; strokes=kvg:09824-s10,kvg:09824-s11,kvg:09824-s12,kvg:09824-s13,kvg:09824-s14,kvg:09824-s15,kvg:09824-s16
 review:
   state: pending
@@ -45,6 +49,11 @@ story:
   occurrences:
   - structure: kv-9824
     occurrence: kvg:09824-g2
+    labelClaim: visual-u531a-stroke-cue
+    authoredForm: 匚
+    crosswalk: null
+  - structure: kv-9824
+    occurrence: kvg:09824-g3
     labelClaim: visual-u531a-stroke-cue
     authoredForm: 匚
     crosswalk: null

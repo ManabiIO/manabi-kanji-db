@@ -5,7 +5,7 @@ subject:
   type: character
   literal: 棗
   codepoint: U+68D7
-revision: 87009cf10a6cfbfc6bc9dcca22ae233bce0f3efd27d5800aa002e4665f2b74e4
+revision: c5f4b5acdb64976760bbf3ae5aefed91054d3b62f1823a2e41b52081743ac4c3
 localizedRevision: 3fe7c8caba017230fcdf56074f9f66459db8ab131460b6c36443c59f4218e1d3
 status: candidate
 claimText: Two fruit trees lean toward each other. A red jujube falls from one and lands in a fork of the other.
@@ -28,7 +28,15 @@ evidence:
 - reference: kanjivg-68d7
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:068d7-g4; strokes=kvg:068d7-s4,kvg:068d7-s5,kvg:068d7-s6
+- reference: kanjivg-68d7
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:068d7-g6; strokes=kvg:068d7-s7
+- reference: kanjivg-68d7
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:068d7-g8; strokes=kvg:068d7-s10,kvg:068d7-s11,kvg:068d7-s12
 review:
   state: pending
   reviewer: null
@@ -48,7 +56,17 @@ story:
     authoredForm: 木
     crosswalk: null
   - structure: kv-68d7
+    occurrence: kvg:068d7-g4
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  - structure: kv-68d7
     occurrence: kvg:068d7-g6
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  - structure: kv-68d7
+    occurrence: kvg:068d7-g8
     labelClaim: visual-u6728-tree
     authoredForm: 木
     crosswalk: null

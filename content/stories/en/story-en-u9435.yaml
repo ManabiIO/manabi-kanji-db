@@ -5,7 +5,7 @@ subject:
   type: character
   literal: 鐵
   codepoint: U+9435
-revision: 1dabf9722c1fcbfce2ca52720e17bc64608474c154397ce9209de74815b08056
+revision: 4037a562d8750d7dbb816f8e2959b8bfe3da5875b74c33934a460144b562f716
 localizedRevision: dff85d9d6e920c3a74263a7cfdb14a6db5f6034400e43290281191d81de732d2
 status: candidate
 claimText: The blacksmith hangs a horseshoe over the door for good luck. I recognize the dark metal from the lumps
@@ -30,6 +30,10 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:09435-g5; strokes=kvg:09435-s10,kvg:09435-s11,kvg:09435-s9
+- reference: kanjivg-9435
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09435-g12; strokes=kvg:09435-s12,kvg:09435-s13,kvg:09435-s14
 review:
   state: pending
   reviewer: null
@@ -50,6 +54,11 @@ story:
     crosswalk: null
   - structure: kv-9435
     occurrence: kvg:09435-g5
+    labelClaim: visual-u5409-good-luck
+    authoredForm: 吉
+    crosswalk: null
+  - structure: kv-9435
+    occurrence: kvg:09435-g12
     labelClaim: visual-u5409-good-luck
     authoredForm: 吉
     crosswalk: null

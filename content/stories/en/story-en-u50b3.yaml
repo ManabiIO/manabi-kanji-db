@@ -5,7 +5,7 @@ subject:
   type: character
   literal: 傳
   codepoint: U+50B3
-revision: b51a18bee5f9550cb5768de6f76020b5f16bc79b2c437ffb1cec7555b3cb4ae3
+revision: 881abebfe7db5ced298e4f9ace006dd5023faf9ed8f8c83b7f02ba0c45d1cc03
 localizedRevision: eabbd5b43b9fb67131a6559f1e766189db45f910ac38b458c72073684e22bbd5
 status: candidate
 claimText: One person whispers a message to the next. By the time ten people have transmitted it, the cat has become
@@ -30,6 +30,10 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:050b3-g4; strokes=kvg:050b3-s3
+- reference: kanjivg-50b3
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:050b3-g5; strokes=kvg:050b3-s8
 review:
   state: pending
   reviewer: null
@@ -50,6 +54,11 @@ story:
     crosswalk: null
   - structure: kv-50b3
     occurrence: kvg:050b3-g4
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  - structure: kv-50b3
+    occurrence: kvg:050b3-g5
     labelClaim: visual-u5341-ten
     authoredForm: 十
     crosswalk: null
