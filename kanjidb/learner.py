@@ -470,6 +470,9 @@ def verify_learner(
             lookup = verify_lookup_payloads(
                 conn, require_strokes=True, require_generation=True,
                 required_history_projections=history_projections,
+                require_priority_stories=require_priority_cohort and (
+                    optional.get("priorityFrequentNonJoyoCharacters") == learner_priority.EXTENDED_NON_JOYO
+                ),
             )
             return {**result, "metadataCitations": len(citations), **lookup, **optional}
     except (sqlite3.DatabaseError, AttributeError, KeyError, TypeError) as exc:
@@ -507,7 +510,8 @@ def decode_lookup_payload(payload, size, label, *, max_decoded):
 
 
 def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=False,
-                           required_history_claim_ids=None, required_history_projections=None):
+                           required_history_claim_ids=None, required_history_projections=None,
+                           require_priority_stories=False):
     """Read the same indexed records and compressed bytes as the consumer."""
     if required_history_projections is not None:
         required_history_claim_ids = {character: history["claimID"]
@@ -538,7 +542,7 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
     ranked = set()
     check_previews = any(field in manifest for field in learner_explainer.PREVIEW_FIELDS.values())
     priority = set()
-    if check_previews:
+    if check_previews or require_priority_stories:
         priority = {chr(scalar) for scalar, in conn.execute("SELECT scalar FROM learner_priority_character")}
     preview_options = defaultdict(list)
     family_links = {}
@@ -628,6 +632,8 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
             if story and learner_explainer.story_matches_drawing(record, story[1]):
                 expected_text = story[0]
                 displayed_stories += 1
+            if require_priority_stories and chr(scalar) in priority and not expected_text:
+                raise ValueError(f"priority character lacks a mapped memory aid: {chr(scalar)}")
             if record.get("memoryAid") != expected_text:
                 raise ValueError(f"memory aid does not match approved text and drawing for {chr(scalar)}")
             if check_previews:
