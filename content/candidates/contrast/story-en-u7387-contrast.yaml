@@ -1,0 +1,57 @@
+---
+id: story-en-u7387-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 率
+  codepoint: U+7387
+revision: f14b3e9e62750d0920dd93a7c131f7d9e0852e9837294c40ca137c50a8f31986
+localizedRevision: 16bc74898e9276e194a182f0065f2d2cb12259ba7cbf9b219de23b6b26a98dff
+status: candidate
+claimText: I tip ten beads onto the table. Two are black and eight are white. I put one black bead beside every
+  four white ones. The ratio is one to four.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='率']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-7387
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07387-g1; strokes=kvg:07387-s1,kvg:07387-s2,kvg:07387-s3,kvg:07387-s4,kvg:07387-s5
+- reference: kanjivg-7387
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07387-g7; strokes=kvg:07387-s10,kvg:07387-s11
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='率']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-7387
+    occurrence: kvg:07387-g1
+    labelClaim: visual-u7384-black
+    authoredForm: 玄
+    crosswalk: null
+  - structure: kv-7387
+    occurrence: kvg:07387-g7
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  fiction: true
+  textRevision: 16bc74898e9276e194a182f0065f2d2cb12259ba7cbf9b219de23b6b26a98dff

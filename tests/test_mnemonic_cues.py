@@ -1,6 +1,6 @@
 import unittest
 
-from scripts.audit_mnemonic_cues import describe_card, summarize
+from scripts.audit_mnemonic_cues import compare_candidates, competing_cues, describe_card, proposed_card, summarize
 
 
 class MnemonicCueTests(unittest.TestCase):
@@ -35,3 +35,56 @@ class MnemonicCueTests(unittest.TestCase):
         self.assertEqual(report["boundStrokes"], 7)
         self.assertEqual(report["totalStrokes"], 14)
         self.assertEqual(report, summarize(cards))
+
+    def test_compare_uses_unchanged_neighbors_and_only_counts_reviewed_strokes(self):
+        def card(c, label, strokes):
+            return {"character": c, "boundStrokes": strokes, "totalStrokes": 10,
+                    "cues": [{"form": "頁", "labelClaim": label, "label": label}]}
+
+        current = [card("項", "head", 9), card("額", "head", 9), card("類", "page", 10)]
+        report = compare_candidates(current, {"項": card("項", "other", 10)})
+        self.assertEqual(report["current"]["boundStrokes"], 9)
+        self.assertEqual(report["proposed"]["boundStrokes"], 10)
+        self.assertEqual(report["current"]["sharedWithAnotherStory"], ["項"])
+        self.assertEqual(report["proposed"]["sharedWithAnotherStory"], [])
+        self.assertEqual(report["current"]["sameLabelsAnyOrder"], [sorted("項額")])
+        self.assertEqual(report["proposed"]["sameLabelsAnyOrder"], [])
+        self.assertEqual(report["proposed"]["sameFormsAnyOrder"], [sorted("項額類")])
+        self.assertEqual(report["totalStrokes"], 10)
+        self.assertEqual(report["characters"][0]["current"], current[0])
+        self.assertEqual(current[0]["cues"][0]["labelClaim"], "head")
+
+    def test_competition_by_word_or_form_preserves_multiplicity(self):
+        def card(c, *parts):
+            return {"character": c, "cues": [dict(form=g, label=word) for g, word in parts]}
+
+        mouth, food = ("口", "mouth"), ("食", "food")
+        cards = [card("喰", mouth, food), card("飼", ("飠", "food"), mouth),
+                 card("呪", mouth, mouth, food), card("固", mouth), card("否", mouth),
+                 card("朦", ("月", "moon"), ("艹", "grass")),
+                 card("臓", ("艹", "grass"), ("月", "flesh"))]
+        # Synthetic bindings isolate order, spelling variants and repeated occurrences.
+        drafts = {"飼", "朦"}
+        self.assertEqual(competing_cues(cards, drafts, "label"), [sorted("喰飼")])
+        self.assertEqual(competing_cues(reversed(cards), drafts, "form"), [sorted("朦臓")])
+
+    def test_candidate_requires_exact_drawing_and_shows_matching_meaning_only(self):
+        record = {"character": "理", "memoryAid": "Approved.",
+                  "groups": [{"id": "left", "attributes": {"element": "王"}, "strokes": [0]}],
+                  "components": [{"groups": ["right"], "roles": ["Meaning"], "label": "village"},
+                                 {"groups": ["left"], "roles": ["Sound"], "label": "オウ"},
+                                 {"groups": ["left"], "roles": ["Meaning"], "label": "jade"},
+                                 {"groups": ["left"], "roles": ["Sound", "Meaning"], "label": "オウ"}],
+                  "strokes": [{"id": "s1"}]}
+        claim = {"subject": {"literal": "理"}, "claimText": "Draft.",
+                 "evidence": [{"claimField": "story.occurrences[0]", "selector": "left; strokes=s1"}],
+                 "story": {"occurrences": [{"occurrence": "left", "authoredForm": "王", "labelClaim": "j"}]}}
+        card = proposed_card(record, claim, {"j": "jade"})
+        self.assertEqual(card["story"], "Draft.")
+        self.assertEqual(record["memoryAid"], "Approved.")
+        self.assertEqual(card["cues"][0]["meaningLabel"], "jade")
+        with self.assertRaisesRegex(ValueError, "missing visual label"):
+            proposed_card(record, claim, {})
+        claim["evidence"][0]["selector"] = "left; strokes=s2"
+        with self.assertRaisesRegex(ValueError, "drawing"):
+            proposed_card(record, claim, {"j": "jade"})

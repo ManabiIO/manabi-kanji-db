@@ -1,0 +1,66 @@
+---
+id: story-en-u7121-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 無
+  codepoint: U+7121
+revision: 2f18c4617a1b330d4f493feac896e9ffc2ca0429df9524ec2c29b6866ad2298f
+localizedRevision: f4e8635ab206426fdfe2fc4153e196015175bd7c0bfb17ea1a0b4f2bdb406754
+status: candidate
+claimText: I sweep the cold ashes of the fire to the left. Nothing remains of the letter except one straight horizontal
+  line of ink.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='無']/reading_meaning/rmgroup[1]/meaning[4]
+- reference: kanjivg-7121
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07121-g2; strokes=kvg:07121-s1
+- reference: kanjivg-7121
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07121-g3; strokes=kvg:07121-s3
+- reference: kanjivg-7121
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07121-g4; strokes=kvg:07121-s10,kvg:07121-s11,kvg:07121-s12,kvg:07121-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='無']/reading_meaning/rmgroup[1]/meaning[4]
+  occurrences:
+  - structure: kv-7121
+    occurrence: kvg:07121-g2
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  - structure: kv-7121
+    occurrence: kvg:07121-g3
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-7121
+    occurrence: kvg:07121-g4
+    labelClaim: visual-u706c-fire
+    authoredForm: 灬
+    crosswalk: null
+  fiction: true
+  textRevision: f4e8635ab206426fdfe2fc4153e196015175bd7c0bfb17ea1a0b4f2bdb406754

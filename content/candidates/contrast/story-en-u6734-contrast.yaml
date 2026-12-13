@@ -1,0 +1,57 @@
+---
+id: story-en-u6734-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 朴
+  codepoint: U+6734
+revision: d1494102c2deb1af5aec83716d61ed24dafebc749fe2fde6b3150ff135da2ed9
+localizedRevision: a4f13186c7317d8d65cc39c0ffbac28005c900c717d57c8941296822d6bcd96c
+status: candidate
+claimText: Every tree on the painted screen drips with gold except one. It’s so plain that a straight trunk and
+  one short branch to the right are all you see.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='朴']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-6734
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06734-g1; strokes=kvg:06734-s1,kvg:06734-s2,kvg:06734-s3,kvg:06734-s4
+- reference: kanjivg-6734
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06734-g2; strokes=kvg:06734-s5,kvg:06734-s6
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='朴']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-6734
+    occurrence: kvg:06734-g1
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  - structure: kv-6734
+    occurrence: kvg:06734-g2
+    labelClaim: visual-u535c-priority-drawing
+    authoredForm: 卜
+    crosswalk: null
+  fiction: true
+  textRevision: a4f13186c7317d8d65cc39c0ffbac28005c900c717d57c8941296822d6bcd96c

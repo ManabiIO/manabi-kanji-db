@@ -8,6 +8,430 @@ Start with the exact Japanese target and the visible occurrences in the learner�
 4. For a reading mnemonic, identify the exact reading and verify it against the cited Japanese source. The stories screened in this review all targeted meanings. Historical sound roles and modern Japanese readings have their own evidence.
 5. Draft from the project’s sourced cues. A reviewer can compare another course’s treatment of the same character and give a cue-level brief to a separate author. Use original wording and scenes. Record the target, occurrence IDs, exact text revision, outcome, and reviewer.
 
+## Checking the word against the scene
+
+The [example matches](../data/learner/mnemonic-examples.json) replace
+135 general vocabulary choices and fill 105 empty slots after ranking. A word
+can be common and have the right reading while still cueing an unrelated
+sense. Compare the action in the scene with the word the reader will see.
+
+| Story cue | Earlier choice | Selected word | Why it fits |
+| --- | --- | --- | --- |
+| 交 guests mingle | 交わす | 交わる（まじわる） | JMdict 1271700 sense 2 covers associating with people. Sense 1 concerns crossing. |
+| 写 tracing paper | 写る | 写す（うつす） | The narrator copies a line. |
+| 参 joining a band | 参る | 参加（さんか） | The drummer takes part. |
+| 収 pay envelopes | 収まる | 収入（しゅうにゅう） | The tally tracks income. |
+| 束 tied stems | 約束 | 花束（はなたば） | The stems form a bundle. |
+| 楽 bells in a tree | 楽しい | 音楽（おんがく） | The story recalls music. |
+| 池 tadpole | 電池 | 池（いけ） | The pond works as a word on its own. |
+| 照 mirror and fire | 照れる | 照らす（てらす） | The mirror illuminates the map. |
+| 率 red and white marbles | 軽率 | 比率（ひりつ） | The two counts make a ratio. |
+| 由 travel via a station | 理由 | 経由（けいゆ） | The cited source uses the same example for this sense. |
+| 略 shortened names | 侵略 | 略称（りゃくしょう） | The mapmaker uses abbreviations. |
+| 苦 a rabbit tasting grass | 苦しい | 苦い（にがい） | The taste is bitter. |
+| 親 a father at the gate | 親しい | 親（おや） | The actor is a parent. |
+| 都 village and skyline | 都合 | 都会（とかい） | The scene contrasts the village and the city. |
+
+The table shows the first 14 selections. The remaining 121 use the same
+evidence checks. These cases explain the decisions a frequency ranking
+alone cannot make.
+
+* **Position or motion.** The post in 上 already sticks up above the water.
+  The cord in 下 hangs below a ceiling. 上（うえ）and 下（した）
+  name those positions. 上がる and 下がる would imply movement.
+* **Whole object or related word.** In 亀 the shell walks away, so the word
+  is 亀（かめ）, a turtle. A crack in the shell could suggest 亀裂. In 的
+  the archer aims at a physical target, 的（まと）. A purpose, 目的, is
+  a different kind of goal.
+* **One example slot.** [WaniKani on 料](https://www.wanikani.com/kanji/料)
+  includes 料理 and 料金. The rice in the ferry scene is payment for the
+  crossing, so the example is 料金（りょうきん）. [Its 干 page](https://www.wanikani.com/kanji/干)
+  includes both 干渉 and 干す. The socks drying on the line call for 干す（ほす）.
+* **A spell or a curse.** [Kanshudo on 呪](https://www.kanshudo.com/kanji/呪)
+  includes 呪文 and 呪う. [WaniKani](https://www.wanikani.com/kanji/呪)
+  also includes 呪う. The words spoken by the stone mouth unlock a gate.
+  Choose 呪文（じゅもん）for this spell. Nobody is being cursed.
+* **Count the right thing.** [WaniKani on 匹](https://www.wanikani.com/kanji/匹)
+  includes 一匹. Reader’s rabbit keeper now gets 数匹（すうひき）,
+  “several animals,” in place of 匹敵, “to rival.” The evidence for
+  数匹 supports ひき in that word. The counter changes sound in 一匹（いっぴき）.
+* **Select the sense within the word.** The rope maker uses 麻（あさ）.
+  JMdict entry 1524290 distinguishes the plant in sense 1 from fiber
+  in sense 2. The story specifically uses the fiber. For 源 the river
+  leads to 源（みなもと）, its source, instead of 資源, resources.
+* **Check how something is carried.** The hand in 提 holds a lantern
+  hanging down, as in 提げる（さげる）. The nurse in 担 carries a
+  gosling in one hand. 担ぐ would put it on her shoulder. Leave that
+  card for a joint story and word review.
+* **Revisit the story.** [Kanshudo on 計](https://www.kanshudo.com/kanji/計)
+  includes 計る and [WaniKani](https://www.wanikani.com/kanji/計) includes
+  計画. For measuring a wrist, 測る is the usual spelling. Keep 計画 and
+  review the proposed cycling route below. The same English gloss
+  can hide a spelling distinction in Japanese.
+
+### Check the Japanese word, including the sense number
+
+* **Who makes the sound?** [WaniKani on 鳴](https://www.wanikani.com/kanji/鳴)
+  includes both 鳴る and 鳴く. A train whistle can sound, 汽笛が鳴る.
+  In this scene a bird makes the noise, 鳥が鳴く. The whistle is only
+  a comparison. The example now gives 鳴く（なく）.
+* **What sets the standard?** [WaniKani on 準](https://www.wanikani.com/kanji/準)
+  includes 準備 and 基準. In the approved scene, pieces of ice conform
+  to one outline. In the draft, a bird measures the water against its
+  knees. 基準（きじゅん）gives the standard in both cases. 準備 means
+  preparation. For a sequence of turns in 順 we chose 順序（じゅんじょ）,
+  also on [WaniKani’s 順 page](https://www.wanikani.com/kanji/順).
+* **Who won?** [Kanshudo on 覇](https://www.kanshudo.com/kanji/覇)
+  includes 制覇. [WaniKani](https://www.wanikani.com/kanji/覇)
+  also lists 覇者. The person wearing the belt is a sports champion,
+  覇者（はしゃ）, JMdict 1470960 sense 2. For 兵, [the same course](https://www.wanikani.com/kanji/兵)
+  has both 兵器 and 兵隊. The soldiers sharing an ax need 兵隊（へいたい）,
+  entry 1506590 sense 2. 兵器 would describe equipment.
+* **Which reading?** The stage mask in 面 is おもて, JMdict 1584680
+  sense 3. This is a theatrical use. A search for 面 alone also returns
+  つら for a face. The example carries its own reading so the two
+  dictionary entries stay distinct.
+
+### Giving a card its first example
+
+We found 204 empty cards with a two-kanji Jōyō example that also passed
+the dictionary, furigana and top-50,000 frequency checks. For 105 of
+those cards we selected a word after reading the scene. For example, the
+dog’s radio loses its signal in 圏, so the card shows 圏外（けんがい）,
+“out of range.” The scene for 旬 groups the first ten days of the month.
+[WaniKani’s 旬 lesson](https://www.wanikani.com/kanji/旬) includes 上旬,
+中旬 and 下旬. Only 上旬（じょうじゅん）names the part of the month
+shown in that scene.
+
+Two pairs of cards share an example. The reading offset counts kana from
+zero. It points to the part of the word that belongs to this character.
+
+| Example | First character | Second character |
+| --- | --- | --- |
+| 凹凸（おうとつ）, unevenness | 凹, the dip, おう at 0 | 凸, the bump, とつ at 2 |
+| 胃腸（いちょう）, stomach and intestines | 胃, stomach, い at 0 | 腸, intestines, ちょう at 1 |
+
+[Kanshudo on 凹](https://www.kanshudo.com/kanji/凹) and
+[凸](https://www.kanshudo.com/kanji/凸) both include 凹凸.
+[WaniKani on 胃](https://www.wanikani.com/kanji/胃) and
+[腸](https://www.wanikani.com/kanji/腸) both include 胃腸. The readings
+above come from the project’s pinned Japanese lexical sources.
+
+The reading alone can give a false match. The scene for 脊 follows a
+skeleton bending. 脊髄 names the spinal cord, a different structure.
+The illustration for 伐 shows felling a tree. The available words
+征伐 and 殺伐 do little to recall that action. We left both cards open.
+
+The original evidence stays in the database. Each entry records the
+previous pair or `null` for a new slot. The builder checks this against
+the six vocabulary assets and verifies the approved reference, selector,
+text revision and word reading. Reassess the match whenever the story
+changes, even if its dictionary meaning stays the same. The selections leave
+sound lessons and donor examples alone. Reproduce the matches using the
+[lexical archives](../README.md#vocabulary-on-the-kanji-card).
+
+```sh
+python -m scripts.build_mnemonic_examples LEARNER.sqlite ARCHIVE_DIRECTORY | cmp - data/learner/mnemonic-examples.json
+```
+
+### Reviewing the proposed replacement stories
+
+The [contrast candidates](../content/candidates/contrast) remain outside
+the learner export. Check the 45 visual labels before approving stories
+that use them. Each label cites its dictionary or radical source and the Japanese
+stroke groups where it appears. A visual cue alone makes no historical
+claim. When accepting a replacement, retire the previous approval for that
+character and locale so the learner still gets a single story.
+
+* **Action.** Cover the word. In 入る the narrator enters the tent. In 抜ける
+  a strip slips out on its own. In 割れる the roof splits before the knife
+  touches it. Check who makes the action happen.
+* **Components.** Compare 筆, 箱 and 等. The bamboo handle carries the brush,
+  the bamboo lid hides all but one eye and two bamboo poles hold the temple
+  banner level. The lower part should still distinguish the three.
+* **Competing images.** In [朦](https://www.kanjipedia.jp/kanji/0006736300)
+  the moon barely lights the grass. In [朧](https://www.kanjipedia.jp/kanji/0007374600)
+  haze hides the boundary between a dragon and the moon. In
+  [朔](https://www.kanjipedia.jp/kanji/0002569400) the new moon starts the
+  lunar month. Keep flesh for body imagery where it helps, as in 肌.
+* **Lookalikes.** Compare 萌 with 蒔 and 吼 with 哮. Ask a reviewer to
+  identify the distinguishing parts from the story before showing the glyph.
+* **Count the cues.** In 計, 言 supplies a word and 十 marks the tenth
+  stop. Choosing the 口 inside 言 would highlight three strokes twice
+  and leave 十 untouched.
+  In 箋, check that the two spears pinning the letter paper highlight separate 戈 groups.
+* **Meaning in context.** [WaniKani](https://www.wanikani.com/kanji/篤)
+  and [Kanshudo](https://www.kanshudo.com/kanji/篤) both list 危篤. The
+  horse that can barely raise its head cues serious illness more directly
+  than a caretaker taking a job seriously. In 飼, keeping a kitten means
+  taking responsibility for feeding it every day. That gives the decision
+  in 飼う more weight than a single meal would.
+* **A model for others.** [Kanshudo on 範](https://www.kanshudo.com/kanji/範)
+  includes 範囲. [WaniKani](https://www.wanikani.com/kanji/範) includes
+  both 範囲 and 模範. A car approved as the example for later cars
+  illustrates 模範（もはん）. 範囲 means scope.
+* **Partial matches.** The farmers in 籍 record their membership in a
+  book. 書籍 names a book. It cannot by itself teach membership. In 顧
+  the adviser is 顧問. The learner must still get “look back” from the
+  action in the story. The word comes from a separate sound lesson.
+
+### Check the drawing and the Japanese usage
+
+* In 嫌 the two short strokes at the top right point inward. KanjiVG
+  calls this group a variant of 八. The eyebrows in the scene suggest
+  the slant. Only the woman and the two vertical chopsticks get labels.
+  In 頂, follow the rope down from the horizontal ledge. Its hook is at
+  the bottom of the second stroke.
+* In 筋 check the six strokes of 肋 against the ribs that hurt when the
+  narrator laughs. In 管 the official directing the water uses all eight
+  strokes of 官. In 籍 the farmer’s plow is 耒, with six strokes. A tree
+  label would explain only four of them.
+* In 頃 the page shows the speaker as a baby, as in 子供の頃, “when I
+  was a child.” JMdict 1579080 sense 1 distinguishes the suffix ごろ,
+  as in 七時ごろ, “around seven o’clock.” For an approximate duration
+  such as twenty minutes, use 二十分くらい.
+* In 璃, check the deep blue ring against 瑠璃, lapis lazuli. Both
+  characters select the stone. The rice field in 瑠 and the crossed
+  stitches in the open box in 璃 distinguish the two drawings.
+
+### When the smaller shape gives the wrong hint
+
+**頁 and 貝.** In 頭, 顔 and 額, all nine strokes on the right belong
+to 頁. The seven-stroke 貝 inside it led to three shell stories. The
+[WaniKani lessons for 頭](https://www.wanikani.com/kanji/頭),
+[顔](https://www.wanikani.com/kanji/顔) and [額](https://www.wanikani.com/kanji/額)
+reuse a single component for the full right side. We checked the extent of
+that component and chose our own cue from Japanese radical data.
+
+In the drafts, a beanbag hat covers the **head** in 頭. Three strokes on
+the front of a painted head reveal a familiar **face** in 顔. A low roof
+leaves a mark just above the eyebrows on the **forehead** in 額. In 顎
+both mouths on the puppet’s head snap shut on one **jaw**. Check both
+口 occurrences separately.
+
+The “head” label selects one of two meanings in row 280 of
+[Kanji Alive’s Japanese Radicals](https://kanjialive.com/credits/)
+([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+[Unicode radical 181](../sources/CJKRadicals-17.0.0.txt) maps ⾴ to 頁.
+KANJIDIC2 gives “page” and “leaf” for the standalone character. The
+drafts use “head” 22 times, including all 13 occurrences where Reader
+already displays that meaning. In 頃, 須, 顕 and 類 a page does useful
+work. Hold the page up to the sun in 顕 to see a watermark appear.
+These fictional uses do not determine a component’s historical role.
+
+**王 and 玉.** The lessons from [WaniKani on 理](https://www.wanikani.com/kanji/理) and
+[現](https://www.wanikani.com/kanji/現) use the standalone 王 cue.
+Reader already explains the jade connection on both cards. The drafts
+retain 王 as drawn and use the 玉 label only on specific groups where
+the Japanese source records 玉 as the original form. In 班 a camp squad
+identifies its knife by two jade inlays. In 斑 two jade tiles frame
+letters on a sign. One has a permanent dark spot. Highlight the two
+four-stroke groups separately and check what stands between them.
+
+### Recognizing a whole jar or a whole ghost
+
+On 酌, 酬 and 酵 start with the same seven strokes of 酉. The label
+“sake jar” selects one meaning from row 252 of
+[Kanji Alive’s Japanese Radicals](https://kanjialive.com/credits/)
+([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+Unicode radical 164 links ⾣ to 酉. The vessel can hold something else.
+The lids come off a row of reused jars in 酪 to reveal dairy products.
+
+* In 酌 the finger hooks the handle and a single drop lands on the cloth.
+  In 酬 the potter pays a **reward** for three days of work. The painter
+  marks each day with its own dot. Check all three groups against the
+  Japanese drawing. Both [WaniKani](https://www.wanikani.com/kanji/酬)
+  and [Kanshudo](https://www.kanshudo.com/kanji/酬) include 報酬, the
+  example on this card. The approved scene has the customer repay a debt.
+* In 酵 the old man and child listen to fermentation. The visible 耂
+  has four strokes. KanjiVG gives 老 as its original form. The same two
+  people appear in 孝 and 教, where the child helps a parent sit down
+  or learns to draw. Only 酵 includes the jar.
+* [WaniKani on 魂](https://www.wanikani.com/kanji/魂) and its lesson on
+  [酵](https://www.wanikani.com/kanji/酵) use recurring components.
+  Compare the full ten strokes of 鬼 across 魂, 魄 and 醜. The spoken
+  secret in 魂 and white ghost in 魄 cue different images for a soul.
+  In 醜 the distorted reflection of a ghost in a jar supplies the
+  adjective “ugly.” The cue applies to a fictional image.
+* In 魅 the ghost paints a short stripe across the treetop. Compare
+  the stripe in 未. The Japanese drawing nests 木 inside 未. The tree
+  label covers the four strokes of 木 and the stripe cues the first
+  stroke of 未. That stroke has no label of its own.
+
+In 酸 the judge puckers after a sip. 酸味（さんみ）names that sour
+taste, while the earlier 酸素 means oxygen. In 魔 the example comes
+from a sound lesson, so we kept 邪魔（じゃま）. A single demon
+under a hemp curtain blocks the doorway. The ten strokes of 鬼 match
+Reader’s meaning label for this group. “Demon” comes from row 295 of
+[Kanji Alive’s Japanese Radicals](https://kanjialive.com/credits/),
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Unicode
+radical 194 links ⿁ to 鬼.
+
+For standalone 鬼（おに）, the pinned word is JMdict 1224190 sense 1,
+an ogre or demon. A spirit of the dead belongs to sense 2. The draft
+selects the KANJIDIC2 meaning “devil.” The scarecrow in a private rice
+field sprouts human legs. A horn sweeps to the left through its hat.
+All ten strokes have a cue. Keep “ghost” as a fictional visual label in
+the soul stories, where it helps distinguish a visit from the dead.
+
+### Screening every English story
+
+After validating the repository and qualifying the learner database, run
+the [corpus check](../scripts/audit_mnemonic_corpus.py) with the same
+[lexical archives](../README.md#vocabulary-on-the-kanji-card) used by the build.
+
+```sh
+python -m scripts.audit_mnemonic_corpus LEARNER.sqlite ARCHIVE_DIRECTORY --summary-only
+```
+
+Omit `--summary-only` to inspect any character. Each record includes the
+approved text, target citation, drawing groups, labels, uncovered strokes
+and example if present. A replacement appears alongside the approved
+scene. For both versions, compare the fictional label with the same
+group’s meaning when Reader supplies one.
+
+The screen checks for empty or duplicate scenes, the answer character
+in the story, missing or split groups, strokes bound twice, mismatched
+forms and incorrect reading spans. It treats repeated shapes such as
+the two 幺 in 幾 as separate occurrences. A small number of bound strokes
+is a reason to read a scene, not grounds to reject it.
+
+| Full English corpus | Approved | With all proposals |
+| --- | ---: | ---: |
+| Stories | 3,136 | 3,136 |
+| Cited component occurrences | 5,855 | 6,045 |
+| Distinct visual labels | 285 | 330 |
+| Cues with a meaning on the same group in Reader | 1,035 | 1,082 |
+| Strokes covered out of 35,140 | 23,514 | 24,753 |
+| Stories with less than a quarter of the drawing bound | 78 | 4 |
+
+The current approved corpus has 2,928 targets in the pinned KANJIDIC2
+2026-332 XML. For these the report resolves the exact English gloss.
+It preserves the citations for 138 earlier KANJIDIC2 targets, two Kanji
+Alive targets, 67 Kanjipedia targets and one Nipponica target. These
+208 require checking against their own editions. A gloss at the same
+position in a different edition cannot verify the original wording.
+
+The 1,748 examples use 1,681 distinct spelling and reading pairs. Each
+pair has an eligible JMdict entry and one matching JmdictFurigana row.
+For 1,630 cards we also verified the exact selected entry and sense,
+furigana row number, kana and offset. The 118 inherited examples have
+whole-word checks only. A valid pair can still illustrate the wrong sense.
+The counts above describe an automated screen, not editorial approval.
+
+### Reading the scenes flagged by the drawing check
+
+The first 147 proposals addressed 17 of the 78 stories with few bound
+strokes. We read the remaining 61 with their drawings. A second check
+also caught 齬 because its “I” and “person” labels competed with 俄.
+A tooth out of line in the apple bite now uses the entire 齒 in 齬.
+The startled person facing a mirror in 俄 has 亻 and 我.
+
+* **A single missing line.** In [鳴](https://www.wanikani.com/kanji/鳴)
+  the bird calls. Compare the upper body of 鳥 with 烏 in
+  [嗚](https://www.kanshudo.com/kanji/嗚), where the crow returns to
+  an empty chair. The mourner tries to speak and weeps. The public
+  examples 鳴く and 嗚咽 help distinguish the sounds.
+* **Hunger and food.** [WaniKani on 飢](https://www.wanikani.com/kanji/飢)
+  includes 飢える and 飢餓. [Kanshudo on 餓](https://www.kanshudo.com/kanji/餓)
+  also includes 飢餓. For 飢 the table has less food each night. For 餓
+  the narrator tries to call out “I do!” but is too weak. In 飯 the
+  cook reverses the bowl to leave a dome of cooked rice. The same
+  eight strokes of 飠 anchor all three. The labels use 食, the original
+  form recorded on each of those exact groups.
+* **Two endings.** A badger appears at a boundary in both 墾 and 懇.
+  Soil below leads to clearing farmland in 墾. A heart-shaped biscuit
+  below leads to a cordial welcome in 懇. The cover in 覆 protects a
+  piano each time rain interrupts practice. Lifting it lets the pianist
+  resume, 復. The drawing records 襾 as the original form of 覀 here.
+* **Usage.** [WaniKani](https://www.wanikani.com/kanji/幽) and
+  [Kanshudo](https://www.kanshudo.com/kanji/幽) include 幽霊. The draft
+  selects “faint” for 幽 and shows the path through the ghost. In 表
+  the letters on the clothing chart represent sizes, connecting the
+  chart to 表す. In 前 the place card with a name sits in front of the
+  knife. 名前 supplies a reading, while the position comes from the scene.
+
+The boundary, cover, badger and fighting labels use rows 214, 223, 236
+and 292 of [Kanji Alive’s Japanese Radicals](https://kanjialive.com/credits/)
+([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+The tests check their symbol identities and Unicode radical numbers
+138, 146, 153 and 191. These are visual cues for fiction.
+
+Four proposals still fall below a quarter. In 氷 the dot sits at the
+upper left of the splash. KanjiVG splits 水 across two groups. In 年
+the leftward sweep clears snow from three horizontal year marks. In
+衰 the peg above a rail and the rip across the coat distinguish the
+shape. In 飛 the tail sweeps left and two wings with paired feathers
+sit on the right. The extra details belong to the scenes. The highlights
+stay on the groups the drawing can support.
+
+### Reproducing the comparison
+
+Run the project validator first, then compare the local drafts with a
+qualified learner database. The comparison leaves all stored claims intact.
+
+```sh
+python -m kanjidb validate
+python scripts/audit_mnemonic_cues.py LEARNER.sqlite --compare-candidates --summary-only
+```
+
+Omit `--summary-only` to read both versions and see the example word,
+exact group IDs and labels. A `meaningLabel` beside a proposed cue comes
+from the same group in Reader. A sound label or a group nested inside
+that group cannot supply this field. Compare the images even if two
+labels differ only slightly. A tree in 格 can be a useful visual cue
+alongside a wood label.
+
+We checked the 209 proposed replacements against all 3,136 English stories.
+In the approved set, 134 of those 209 had the same ordered sequence of visible
+forms and label IDs as at least one other character. Substituting all the
+drafts in memory leaves eight such cases. Repeated occurrences count
+separately. This check ignores unbound strokes, so the next step is to
+compare the scenes.
+
+| Characters | What distinguishes the proposed scene |
+| --- | --- |
+| 計 and 訊 | Both have 言 and 十. Stop ten on the route plan has a single word beside it. The detective in 訊 asks a ten-word question. |
+| 固 and 古 | The candy hardens in a square mold. The tortoise’s birthday candles have no frame. The outer 囗 in 固 is split across two groups, so only the intact 十 and 口 receive labels. |
+| 司 and 否 | The line above the director’s mouth jumps when the director speaks. The witness’s denial prompts a line through a statement. |
+| 本, 未 and 末 | Look for the short mark near the base, the short stripe at the top or the wide upper branch. All three use the same tree label. |
+
+The comparison also checks the forms alone and the English labels
+alone in any order. It keeps repeated occurrences. Counts below include
+only the reviewed characters, even when the other story is outside the
+review set.
+
+| Same cues as another story | Approved | With drafts |
+| --- | ---: | ---: |
+| Forms and label IDs in order | 134 | 8 |
+| English labels in any order | 146 | 8 |
+| Visible forms in any order | 140 | 11 |
+
+Read `sameFormsAnyOrder` and `sameLabelsAnyOrder` to see the other
+characters too. A full group can resolve a misleading similarity. With
+just food and mouth, 飼 competes with 喰 and 餉. The shelter director
+in 飼 now uses the whole 司. By contrast, 月 and 艹 still occur in
+both 朦 and 臓. The moon in the first scene and flesh in the second
+give learners different ways to recall the same visible shape.
+
+Together the proposed groups cover 2,333 of 2,641 strokes, compared with 1,094
+in the corresponding approved stories. All 24 jōyō characters with a
+non-root 竹 group in this drawing set would gain a bamboo cue. The
+[candidate tests](../tests/test_mnemonic_candidates.py) check the 45
+new labels against their sources and drawings and catch overlap.
+These comparisons measure the coverage of the drawings. They cannot
+establish a learning advantage.
+
+These checks draw on the teaching approaches described by
+[Kanji Damage](https://www.kanjidamage.com/) for distinguishing similar
+forms, [WaniKani](https://knowledge.wanikani.com/getting-started/how-wanikani-works/)
+and [Kanshudo](https://www.kanshudo.com/how-to-master-the-kanji) for reusable
+components, and [Migaku](https://migaku.com/blog/japanese/how-to-learn-kanji)
+for learning through vocabulary. [Kanji Koohii](https://kanji.koohii.com/)
+illustrates the value of considering alternate scenes. The drafts use
+original wording and imagery. Comparing these methods does not measure
+learner retention.
+
 ## Comparing a story with Reader’s kun example
 
 Read the [example word](../data/learner/card-vocabulary-kun.json) with its
@@ -277,7 +701,7 @@ same character and unchanged target if that exact XML position still exists.
 It stops on an unsupported or ambiguous new choice. An English paraphrase
 such as “road” for “road-way” needs an explicit editorial selection.
 
-On this revision, validation resolves 2,926 targets against the pinned
+In the December 11 review, validation resolved 2,926 targets against the pinned
 2026-332 KANJIDIC2 XML. Positions count all languages in source order. The
 140 earlier KANJIDIC2 citations keep their original 2026-331 references.
 Only the literal and selector format are checked for that earlier edition.

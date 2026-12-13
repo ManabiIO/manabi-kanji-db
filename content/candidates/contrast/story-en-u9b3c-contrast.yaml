@@ -1,0 +1,75 @@
+---
+id: story-en-u9b3c-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 鬼
+  codepoint: U+9B3C
+revision: f7be4372cf659c4615f7f91dafb61709677d173185ce0c2e1d576271d5d8d300
+localizedRevision: 262920ee08194bf4c3c829142c5cbff9304f87ddcaf81a4672707edb404cbad0
+status: candidate
+claimText: In my private rice field the scarecrow sprouts two human legs and runs after me. A single horn sweeps
+  left through its straw hat. It’s a red-faced devil!
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='鬼']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-9b3c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09b3c-g2; strokes=kvg:09b3c-s1
+- reference: kanjivg-9b3c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09b3c-g3; strokes=kvg:09b3c-s2,kvg:09b3c-s3,kvg:09b3c-s4,kvg:09b3c-s5,kvg:09b3c-s6
+- reference: kanjivg-9b3c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09b3c-g5; strokes=kvg:09b3c-s7,kvg:09b3c-s8
+- reference: kanjivg-9b3c
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:09b3c-g9; strokes=kvg:09b3c-s10,kvg:09b3c-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='鬼']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-9b3c
+    occurrence: kvg:09b3c-g2
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  - structure: kv-9b3c
+    occurrence: kvg:09b3c-g3
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  - structure: kv-9b3c
+    occurrence: kvg:09b3c-g5
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
+    crosswalk: null
+  - structure: kv-9b3c
+    occurrence: kvg:09b3c-g9
+    labelClaim: visual-u53b6-private
+    authoredForm: 厶
+    crosswalk: null
+  fiction: true
+  textRevision: 262920ee08194bf4c3c829142c5cbff9304f87ddcaf81a4672707edb404cbad0

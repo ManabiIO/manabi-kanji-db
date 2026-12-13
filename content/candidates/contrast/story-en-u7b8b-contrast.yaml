@@ -1,0 +1,66 @@
+---
+id: story-en-u7b8b-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 箋
+  codepoint: U+7B8B
+revision: 1194ae52d86f0a1e66f9ecde5c52607b04cb960b15db23c88018a3eb29be4474
+localizedRevision: c1ec74d6c386bf299bc1b0f9faf2b71cdaef45cf8b98a7e1e44ce52b3157cffa
+status: candidate
+claimText: I pull two tiny spears out of a bamboo roll, one above the other. Inside is a sheet of letter paper,
+  still blank. It’s my turn to write.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='箋']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-7b8b
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07b8b-g1; strokes=kvg:07b8b-s1,kvg:07b8b-s2,kvg:07b8b-s3,kvg:07b8b-s4,kvg:07b8b-s5,kvg:07b8b-s6
+- reference: kanjivg-7b8b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07b8b-g5; strokes=kvg:07b8b-s10,kvg:07b8b-s7,kvg:07b8b-s8,kvg:07b8b-s9
+- reference: kanjivg-7b8b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07b8b-g10; strokes=kvg:07b8b-s11,kvg:07b8b-s12,kvg:07b8b-s13,kvg:07b8b-s14
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='箋']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-7b8b
+    occurrence: kvg:07b8b-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
+  - structure: kv-7b8b
+    occurrence: kvg:07b8b-g5
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
+  - structure: kv-7b8b
+    occurrence: kvg:07b8b-g10
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
+  fiction: true
+  textRevision: c1ec74d6c386bf299bc1b0f9faf2b71cdaef45cf8b98a7e1e44ce52b3157cffa

@@ -1,0 +1,57 @@
+---
+id: story-en-u7b46-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 筆
+  codepoint: U+7B46
+revision: 0b03541cde031f100dde16dbabf2c704398db9cdc2359df30d1f094d5542b860
+localizedRevision: 7d1b560fc6c35d6be14d4f11058a6b7c0bc7919de54d11b02048e36be90ac560
+status: candidate
+claimText: I dip my writing brush too deep. Ink creeps up the hollow bamboo handle and dots the page when I lift
+  it.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='筆']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-7b46
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07b46-g1; strokes=kvg:07b46-s1,kvg:07b46-s2,kvg:07b46-s3,kvg:07b46-s4,kvg:07b46-s5,kvg:07b46-s6
+- reference: kanjivg-7b46
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07b46-g4; strokes=kvg:07b46-s10,kvg:07b46-s11,kvg:07b46-s12,kvg:07b46-s7,kvg:07b46-s8,kvg:07b46-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='筆']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-7b46
+    occurrence: kvg:07b46-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
+  - structure: kv-7b46
+    occurrence: kvg:07b46-g4
+    labelClaim: visual-u807f-radical-cue
+    authoredForm: 聿
+    crosswalk: null
+  fiction: true
+  textRevision: 7d1b560fc6c35d6be14d4f11058a6b7c0bc7919de54d11b02048e36be90ac560

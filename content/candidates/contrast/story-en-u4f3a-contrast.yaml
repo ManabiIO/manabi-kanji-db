@@ -1,0 +1,66 @@
+---
+id: story-en-u4f3a-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 伺
+  codepoint: U+4F3A
+revision: fd35ad6948ca99b09b0ecb5d2f685be3bf9b4169e3c4237395c30f5a528adda7
+localizedRevision: 12b100e40135705aac5eb358a11faeac9470d03a3745bb23311d6bf521c995da
+status: candidate
+claimText: The person at the door bends until her mouth is level with the narrow horizontal mail slot. “Professor,
+  I’ve come to pay you a visit.”
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='伺']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-4f3a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:04f3a-g1; strokes=kvg:04f3a-s1,kvg:04f3a-s2
+- reference: kanjivg-4f3a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04f3a-g3; strokes=kvg:04f3a-s4
+- reference: kanjivg-4f3a
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:04f3a-g4; strokes=kvg:04f3a-s5,kvg:04f3a-s6,kvg:04f3a-s7
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='伺']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-4f3a
+    occurrence: kvg:04f3a-g1
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
+  - structure: kv-4f3a
+    occurrence: kvg:04f3a-g3
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-4f3a
+    occurrence: kvg:04f3a-g4
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 12b100e40135705aac5eb358a11faeac9470d03a3745bb23311d6bf521c995da

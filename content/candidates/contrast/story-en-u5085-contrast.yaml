@@ -1,0 +1,66 @@
+---
+id: story-en-u5085-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 傅
+  codepoint: U+5085
+revision: fc1cd4bd0c35a1140612a33a2a5ba1c8e6ab360acd7e5c13490932c63f4424a5
+localizedRevision: 0694341b4753071f4b1846b087e31ec0eae2a4f595dda8c06b0b07a7d321d524
+status: candidate
+claimText: For the first time I can read the ruler. The person who tutors me covers all but the first inch and
+  asks me to find the halfway mark.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='傅']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5085
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05085-g1; strokes=kvg:05085-s1,kvg:05085-s2
+- reference: kanjivg-5085
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05085-g3; strokes=kvg:05085-s3,kvg:05085-s4,kvg:05085-s5,kvg:05085-s6,kvg:05085-s7,kvg:05085-s8,kvg:05085-s9
+- reference: kanjivg-5085
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05085-g8; strokes=kvg:05085-s10,kvg:05085-s11,kvg:05085-s12
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='傅']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5085
+    occurrence: kvg:05085-g1
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
+  - structure: kv-5085
+    occurrence: kvg:05085-g3
+    labelClaim: visual-u752b-for-the-first-time
+    authoredForm: 甫
+    crosswalk: null
+  - structure: kv-5085
+    occurrence: kvg:05085-g8
+    labelClaim: visual-u5bf8-inch
+    authoredForm: 寸
+    crosswalk: null
+  fiction: true
+  textRevision: 0694341b4753071f4b1846b087e31ec0eae2a4f595dda8c06b0b07a7d321d524

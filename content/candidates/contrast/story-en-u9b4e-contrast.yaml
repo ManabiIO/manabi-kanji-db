@@ -1,0 +1,66 @@
+---
+id: story-en-u9b4e-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 魎
+  codepoint: U+9B4E
+revision: a3201983467f8c36d2bea3ac48e0f51c18778a1a19af123c6241a02342cd5379
+localizedRevision: 7386c0439baac398cca0461b856ad2c93e7b5754b447c6de0a9526297096e298
+status: candidate
+claimText: At sunrise one ghost enters a hollow tree. Another enters a crack in a rock. The spirits of trees and
+  rocks are home for the day.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='魎']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-9b4e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09b4e-g1; strokes=kvg:09b4e-s1,kvg:09b4e-s10,kvg:09b4e-s2,kvg:09b4e-s3,kvg:09b4e-s4,kvg:09b4e-s5,kvg:09b4e-s6,kvg:09b4e-s7,kvg:09b4e-s8,kvg:09b4e-s9
+- reference: kanjivg-9b4e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09b4e-g12; strokes=kvg:09b4e-s15,kvg:09b4e-s16
+- reference: kanjivg-9b4e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09b4e-g13; strokes=kvg:09b4e-s17,kvg:09b4e-s18
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='魎']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-9b4e
+    occurrence: kvg:09b4e-g1
+    labelClaim: visual-u9b3c-ghost
+    authoredForm: 鬼
+    crosswalk: null
+  - structure: kv-9b4e
+    occurrence: kvg:09b4e-g12
+    labelClaim: visual-u5165-radical-cue
+    authoredForm: 入
+    crosswalk: null
+  - structure: kv-9b4e
+    occurrence: kvg:09b4e-g13
+    labelClaim: visual-u5165-radical-cue
+    authoredForm: 入
+    crosswalk: null
+  fiction: true
+  textRevision: 7386c0439baac398cca0461b856ad2c93e7b5754b447c6de0a9526297096e298

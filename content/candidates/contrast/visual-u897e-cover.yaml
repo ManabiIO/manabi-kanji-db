@@ -1,0 +1,41 @@
+---
+id: visual-u897e-cover
+kind: visual-name
+subject:
+  type: component
+  id: cmp-u897e
+revision: 3fa405a8301ace34d11cf44a816080b8f0e49a48fbd048b8aef1543a8c58bdb6
+localizedRevision: 3fa405a8301ace34d11cf44a816080b8f0e49a48fbd048b8aef1543a8c58bdb6
+status: candidate
+claimText: cover
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=223; Radical=⾑ (U+2F91); columns=Meaning
+- reference: kanji-alive-radicals-ids-csv
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: CSV row 223; ID=222; Kangxi#=146; Codepoint=U+2F91; Radical=⾑
+- reference: unicode-cjk-radicals-17.0.0
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: 146; 2F91; 897E
+- reference: kanjivg-8986
+  claimField: subject
+  supportType: visible-japanese-form
+  selector: kvg:08986-g1; strokes=kvg:08986-s1,kvg:08986-s2,kvg:08986-s3,kvg:08986-s4,kvg:08986-s5,kvg:08986-s6
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null

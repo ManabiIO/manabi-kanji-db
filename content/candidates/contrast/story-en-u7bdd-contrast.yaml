@@ -1,0 +1,56 @@
+---
+id: story-en-u7bdd-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 篝
+  codepoint: U+7BDD
+revision: 37693e122afdd596490745096185042a704d3bbfbf144c7bae92ba919968b787
+localizedRevision: 84408eda0fa489c3c6d0d698a2f5a17d8dca899e953b4fc055d59268038e3aaa
+status: candidate
+claimText: We put three bamboo poles together over the campfire. A kettle hangs from the point where they meet.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='篝']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-7bdd
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07bdd-g1; strokes=kvg:07bdd-s1,kvg:07bdd-s2,kvg:07bdd-s3,kvg:07bdd-s4,kvg:07bdd-s5,kvg:07bdd-s6
+- reference: kanjivg-7bdd
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07bdd-g4; strokes=kvg:07bdd-s10,kvg:07bdd-s11,kvg:07bdd-s12,kvg:07bdd-s13,kvg:07bdd-s14,kvg:07bdd-s15,kvg:07bdd-s16,kvg:07bdd-s7,kvg:07bdd-s8,kvg:07bdd-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='篝']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-7bdd
+    occurrence: kvg:07bdd-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
+  - structure: kv-7bdd
+    occurrence: kvg:07bdd-g4
+    labelClaim: visual-u5193-put-together
+    authoredForm: 冓
+    crosswalk: null
+  fiction: true
+  textRevision: 84408eda0fa489c3c6d0d698a2f5a17d8dca899e953b4fc055d59268038e3aaa

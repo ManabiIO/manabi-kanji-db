@@ -1,0 +1,65 @@
+---
+id: story-en-u840c-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 萌
+  codepoint: U+840C
+revision: 574302bb8849ead888fc247e2de1be500f4cf779bc63c74fb4eb1c4e85323fb3
+localizedRevision: df17ed99e45fcde6d1355fe4feb175c4e09894614b7fcd73f94a3ff9f8e059c7
+status: candidate
+claimText: At sunset the soil is bare. By the time the moon rises, a single blade of grass has sprouted.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='萌']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-840c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0840c-g1; strokes=kvg:0840c-s1,kvg:0840c-s2,kvg:0840c-s3
+- reference: kanjivg-840c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0840c-g3; strokes=kvg:0840c-s4,kvg:0840c-s5,kvg:0840c-s6,kvg:0840c-s7
+- reference: kanjivg-840c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0840c-g4; strokes=kvg:0840c-s10,kvg:0840c-s11,kvg:0840c-s8,kvg:0840c-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='萌']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-840c
+    occurrence: kvg:0840c-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-840c
+    occurrence: kvg:0840c-g3
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-840c
+    occurrence: kvg:0840c-g4
+    labelClaim: visual-u6708-moon
+    authoredForm: 月
+    crosswalk: null
+  fiction: true
+  textRevision: df17ed99e45fcde6d1355fe4feb175c4e09894614b7fcd73f94a3ff9f8e059c7

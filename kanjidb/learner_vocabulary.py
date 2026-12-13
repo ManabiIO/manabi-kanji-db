@@ -116,33 +116,10 @@ def selections(conn, data, *, kun=False, standalone=False, compound=False, expan
     if not isinstance(data, bytes) or hashlib.sha256(data).hexdigest() != pin:
         raise ValueError("card vocabulary evidence digest mismatch")
     evidence = json.loads(data)
-    for ref, digest in evidence["sources"].items():
-        bindings = conn.execute("""
-            SELECT r.snapshot_hash,s.sha256 FROM reference r JOIN source s ON s.id=r.source_id
-            WHERE r.id=?
-        """, (ref,)).fetchall()
-        if bindings != [(digest, digest)]:
-            raise ValueError(f"card vocabulary source mismatch for {ref}")
+    check_sources(conn, evidence)
     selected = evidence["characters"]
     if compound or expanded:
-        choices = set(compound_readings(conn, expanded=expanded))
-        for c, item in selected.items():
-            word, reading, target = item["word"], item["reading"], item["targetReading"]
-            if (c, word, reading, target) not in choices:
-                raise ValueError(f"unattested compound reading for {c}")
-            spans = item["compoundReadings"]
-            index = word.index(c)
-            if (len(spans) != 2 or "".join(spans) != reading or spans[index] != target
-                    or item["readingOffset"] != (len(spans[0]) if index else 0)):
-                raise ValueError(f"incorrect compound spans for {c}")
-            if expanded:
-                if word in COMPOUND_FORMS:
-                    bases, surface = COMPOUND_FORMS[word]
-                    if item.get("dictionaryReadings") != list(bases) or spans != list(surface):
-                        raise ValueError(f"incorrect dictionary or spoken readings for {c}")
-                elif "dictionaryReadings" in item:
-                    raise ValueError(f"unreviewed compound form for {c}")
-        return selected
+        return check_compounds(conn, selected, expanded=expanded)
     for c, item in selected.items():
         if standalone or (additional_kun and item["word"] == c):
             full = indexed = item["kunReading"]
@@ -161,15 +138,50 @@ def selections(conn, data, *, kun=False, standalone=False, compound=False, expan
         else:
             kind = "on"
             full = indexed = katakana(item["targetReading"])
-        restriction = " AND j.is_indented=0" if kind == "kun" else ""
-        matches = conn.execute("""
-            SELECT example_text FROM official_joyo_main_table_reading j
-            JOIN kanjidic_reading k ON k.scalar=? AND k.kind=? AND k.reading=?
-            WHERE j.character_literal=? AND j.reading_kind=? AND j.character_reading=?
-        """ + restriction, (ord(c), "ja_" + kind, indexed, c, kind, full))
-        if not any(item["word"] in (examples or "").split("，") for examples, in matches):
-            raise ValueError(f"card vocabulary lacks an exact Jōyō example and dictionary {kind}-reading for {c}")
+        check_single_reading(conn, c, item, kind, full, indexed)
     return selected
+
+
+def check_sources(conn, evidence):
+    for ref, digest in evidence["sources"].items():
+        bindings = conn.execute("""
+            SELECT r.snapshot_hash,s.sha256 FROM reference r JOIN source s ON s.id=r.source_id
+            WHERE r.id=?
+        """, (ref,)).fetchall()
+        if bindings != [(digest, digest)]:
+            raise ValueError(f"card vocabulary source mismatch for {ref}")
+
+
+def check_compounds(conn, selected, *, expanded=False):
+    choices = set(compound_readings(conn, expanded=expanded))
+    for c, item in selected.items():
+        word, reading, target = item["word"], item["reading"], item["targetReading"]
+        if (c, word, reading, target) not in choices:
+            raise ValueError(f"unattested compound reading for {c}")
+        spans = item["compoundReadings"]
+        index = word.index(c)
+        if (len(spans) != 2 or "".join(spans) != reading or spans[index] != target
+                or item["readingOffset"] != (len(spans[0]) if index else 0)):
+            raise ValueError(f"incorrect compound spans for {c}")
+        if expanded:
+            if word in COMPOUND_FORMS:
+                bases, surface = COMPOUND_FORMS[word]
+                if item.get("dictionaryReadings") != list(bases) or spans != list(surface):
+                    raise ValueError(f"incorrect dictionary or spoken readings for {c}")
+            elif "dictionaryReadings" in item:
+                raise ValueError(f"unreviewed compound form for {c}")
+    return selected
+
+
+def check_single_reading(conn, c, item, kind, full, indexed):
+    restriction = " AND j.is_indented=0" if kind == "kun" else ""
+    matches = conn.execute("""
+        SELECT example_text FROM official_joyo_main_table_reading j
+        JOIN kanjidic_reading k ON k.scalar=? AND k.kind=? AND k.reading=?
+        WHERE j.character_literal=? AND j.reading_kind=? AND j.character_reading=?
+    """ + restriction, (ord(c), "ja_" + kind, indexed, c, kind, full))
+    if not any(item["word"] in (examples or "").split("，") for examples, in matches):
+        raise ValueError(f"card vocabulary lacks an exact Jōyō example and dictionary {kind}-reading for {c}")
 
 
 def example(record, item):
@@ -218,11 +230,63 @@ def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None, 
     return selected
 
 
+MATCH_ASSET = "mnemonic-examples.json"
+MATCH_SHA256 = "45f5b4d240f69ef3bdd38e8326ca488fa087fbc3075285cc22d658762e39ef29"
+
+
+def mnemonic_target(conn, c):
+    rows = conn.execute("""
+        SELECT s.target_reference_id, s.target_selector, s.text_revision FROM story s
+        JOIN approved_claim a ON a.id=s.claim_id
+        WHERE a.kind='mnemonic' AND a.subject_type='character' AND a.subject_literal=?
+          AND a.locale='en' AND a.target_language='ja' AND a.status='approved'
+          AND a.review_state='approved' AND s.fictional=1 AND s.text_revision=a.text_revision
+    """, (c,)).fetchall()
+    if len(rows) != 1:
+        raise ValueError(f"expected one approved mnemonic for {c}")
+    return rows[0]
+
+
+def match_examples(conn, selected, data):
+    """Check the previous slot and exact approved scene before applying each example."""
+    if not isinstance(data, bytes) or hashlib.sha256(data).hexdigest() != MATCH_SHA256:
+        raise ValueError("mnemonic example evidence digest mismatch")
+    evidence = json.loads(data)
+    check_sources(conn, evidence)
+    compounds, matches = {}, {}
+    for c, row in evidence["characters"].items():
+        prior = selected.get(c)
+        item = row["example"]
+        if row["previous"] is None:
+            if c in selected or "compoundReadings" not in item:
+                raise ValueError(f"mnemonic compound needs a vacant slot for {c}")
+        elif (not prior or not ("compoundReadings" in prior or "kunReading" in prior)
+              or [prior["word"], prior["reading"]] != row["previous"]):
+            raise ValueError(f"wrong prior example for {c}")
+        if mnemonic_target(conn, c) != (row["reference"], row["selector"], row["textRevision"]):
+            raise ValueError(f"mnemonic target or wording changed for {c}")
+        if "compoundReadings" in item:
+            compounds[c] = item
+        else:
+            # The same replacement set can contain standalone kanji and words with okurigana.
+            stem, _, ending = item["kunReading"].partition(".")
+            if (not re.fullmatch(r"[ぁ-ゖ]+(?:\.[ぁ-ゖ]+)?", item["kunReading"])
+                    or item["word"] != c + ending or item["reading"] != stem + ending
+                    or item["readingOffset"] != 0 or item["targetReading"] != stem):
+                raise ValueError(f"incorrect mnemonic kun reading for {c}")
+            check_single_reading(conn, c, item, "kun", item["reading"], item["kunReading"])
+        matches[c] = item
+    check_compounds(conn, compounds)
+    return selected | matches
+
+
 def install(conn, root):
     files = {name: (root / "data/learner" / name).read_bytes() for name in ALL_ASSETS}
     selected = combined(conn, *(files[name] for name in ALL_ASSETS))
     conn.executemany("INSERT INTO asset VALUES (?,?)", files.items())
-    return selected
+    data = (root / "data/learner" / MATCH_ASSET).read_bytes()
+    conn.execute("INSERT INTO asset VALUES (?,?)", (MATCH_ASSET, data))
+    return match_examples(conn, selected, data)
 
 
 def project(records, selected):
@@ -242,7 +306,8 @@ def verification_inputs(conn, manifest):
         FROM asset WHERE name IN ({slots})
     """, ALL_ASSETS))
     if ASSET not in files:
-        if files or any(k in manifest for k in COUNT_FIELDS):
+        if (files or any(k in manifest for k in COUNT_FIELDS)
+                or conn.execute("SELECT 1 FROM asset WHERE name=?", (MATCH_ASSET,)).fetchone()):
             raise ValueError("missing card vocabulary evidence")
         return None
     for mode, name in zip(MODES, ALL_ASSETS[1:], strict=True):
@@ -251,4 +316,8 @@ def verification_inputs(conn, manifest):
     selected = combined(conn, *(files.get(name) for name in ALL_ASSETS))
     if any(type(manifest.get(k)) is not int for k in COUNT_FIELDS):
         raise ValueError("missing card vocabulary counts")
-    return selected
+    match = conn.execute("""
+        SELECT CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END
+        FROM asset WHERE name=?
+    """, (MATCH_ASSET,)).fetchone()
+    return match_examples(conn, selected, match[0]) if match else selected

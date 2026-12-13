@@ -1,0 +1,57 @@
+---
+id: story-en-u98fd-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 飽
+  codepoint: U+98FD
+revision: 32122efac94974ec26f239be1fa38f50d5586d56edd5dccc6d6a4174e907c97f
+localizedRevision: 08c6947760575e8cff920626935f03df820acb010d50570a9efa3504690ce090
+status: candidate
+claimText: Another food parcel arrives. I know the shape through the paper. After twelve days of the same sandwich,
+  I’m tired of it.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='飽']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-98fd
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:098fd-g1; strokes=kvg:098fd-s1,kvg:098fd-s2,kvg:098fd-s3,kvg:098fd-s4,kvg:098fd-s5,kvg:098fd-s6,kvg:098fd-s7,kvg:098fd-s8
+- reference: kanjivg-98fd
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:098fd-g2; strokes=kvg:098fd-s10,kvg:098fd-s11,kvg:098fd-s12,kvg:098fd-s13,kvg:098fd-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='飽']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-98fd
+    occurrence: kvg:098fd-g1
+    labelClaim: visual-u98df-radical-cue
+    authoredForm: 飠
+    crosswalk: null
+  - structure: kv-98fd
+    occurrence: kvg:098fd-g2
+    labelClaim: visual-u5305-parcel
+    authoredForm: 包
+    crosswalk: null
+  fiction: true
+  textRevision: 08c6947760575e8cff920626935f03df820acb010d50570a9efa3504690ce090

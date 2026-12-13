@@ -1,0 +1,66 @@
+---
+id: story-en-u905c-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 遜
+  codepoint: U+905C
+revision: 95856da35971f9c925768ff5ec98de137fc265ec2f4de156aad520ab44a312df
+localizedRevision: 4d5fef147d690ff030370c519eef845570090d1d20d75d05d9302ee75c3e8762
+status: candidate
+claimText: A child wins first prize for embroidery. Two dots, a zigzag and a long sweep of gold thread make a
+  perfect little fish. “It’s just a few stitches,” she says modestly.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='遜']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-905c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0905c-g2; strokes=kvg:0905c-s1,kvg:0905c-s2,kvg:0905c-s3
+- reference: kanjivg-905c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0905c-g5; strokes=kvg:0905c-s10,kvg:0905c-s5,kvg:0905c-s6,kvg:0905c-s7,kvg:0905c-s8,kvg:0905c-s9
+- reference: kanjivg-905c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0905c-g6; strokes=kvg:0905c-s11,kvg:0905c-s12,kvg:0905c-s13,kvg:0905c-s14
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='遜']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-905c
+    occurrence: kvg:0905c-g2
+    labelClaim: visual-u5b50-child
+    authoredForm: 子
+    crosswalk: null
+  - structure: kv-905c
+    occurrence: kvg:0905c-g5
+    labelClaim: visual-u7cf8-thread
+    authoredForm: 糸
+    crosswalk: null
+  - structure: kv-905c
+    occurrence: kvg:0905c-g6
+    labelClaim: visual-u8fb6-priority-drawing
+    authoredForm: 辶
+    crosswalk: null
+  fiction: true
+  textRevision: 4d5fef147d690ff030370c519eef845570090d1d20d75d05d9302ee75c3e8762

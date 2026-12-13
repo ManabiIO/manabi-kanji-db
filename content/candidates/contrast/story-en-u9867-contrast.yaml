@@ -1,0 +1,66 @@
+---
+id: story-en-u9867-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 顧
+  codepoint: U+9867
+revision: db45d3bfd87d41d5ef6b6567672b29c0dbcb1577d4676551b04da64f5e56cbb2
+localizedRevision: ceeb078ed6f6c540a51ad8a67e27e1522b67a6d0aaa52fdc9843ae4e0f54aba5
+status: candidate
+claimText: My adviser always says to look back before I close the door. I turn my head just in time to see a small
+  bird perched on the hinge.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='顧']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-9867
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09867-g2; strokes=kvg:09867-s1,kvg:09867-s2,kvg:09867-s3,kvg:09867-s4
+- reference: kanjivg-9867
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09867-g3; strokes=kvg:09867-s10,kvg:09867-s11,kvg:09867-s12,kvg:09867-s5,kvg:09867-s6,kvg:09867-s7,kvg:09867-s8,kvg:09867-s9
+- reference: kanjivg-9867
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09867-g5; strokes=kvg:09867-s13,kvg:09867-s14,kvg:09867-s15,kvg:09867-s16,kvg:09867-s17,kvg:09867-s18,kvg:09867-s19,kvg:09867-s20,kvg:09867-s21
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='顧']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-9867
+    occurrence: kvg:09867-g2
+    labelClaim: visual-u6238-door
+    authoredForm: 戸
+    crosswalk: null
+  - structure: kv-9867
+    occurrence: kvg:09867-g3
+    labelClaim: visual-u96b9-radical-cue
+    authoredForm: 隹
+    crosswalk: null
+  - structure: kv-9867
+    occurrence: kvg:09867-g5
+    labelClaim: visual-u9801-head
+    authoredForm: 頁
+    crosswalk: null
+  fiction: true
+  textRevision: ceeb078ed6f6c540a51ad8a67e27e1522b67a6d0aaa52fdc9843ae4e0f54aba5

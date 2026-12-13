@@ -1,0 +1,57 @@
+---
+id: story-en-u4ff5-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 俵
+  codepoint: U+4FF5
+revision: a3083fda09d278920eabcdfcb7ff569bce5a2d3d86599a7a779bdc6a4578c6b9
+localizedRevision: e8b3d1e9c409556a814e9e9af29d70ef7025810c479c2e5f7e963882d8cd1d11
+status: candidate
+claimText: One person on the dock keeps a chart of the rice shipment. Every time a straw sack lands with a thump,
+  she adds a tally mark.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='俵']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-4ff5
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:04ff5-g1; strokes=kvg:04ff5-s1,kvg:04ff5-s2
+- reference: kanjivg-4ff5
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04ff5-g2; strokes=kvg:04ff5-s10,kvg:04ff5-s3,kvg:04ff5-s4,kvg:04ff5-s5,kvg:04ff5-s6,kvg:04ff5-s7,kvg:04ff5-s8,kvg:04ff5-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='俵']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-4ff5
+    occurrence: kvg:04ff5-g1
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
+  - structure: kv-4ff5
+    occurrence: kvg:04ff5-g2
+    labelClaim: visual-u8868-chart
+    authoredForm: 表
+    crosswalk: null
+  fiction: true
+  textRevision: e8b3d1e9c409556a814e9e9af29d70ef7025810c479c2e5f7e963882d8cd1d11

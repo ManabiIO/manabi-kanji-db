@@ -1,0 +1,66 @@
+---
+id: story-en-u7b87-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 箇
+  codepoint: U+7B87
+revision: 30961ca35f7dca6930b47b81a1aaf12e33d0cde91171e34ce5a2acd245066859
+localizedRevision: b228ea82322cac62d36f5d1edfb8bb6511b48e801fdcd71cde11a187b58e53c4
+status: candidate
+claimText: I push a bamboo peg into each leak in the roof. My mouth repeats the same counting word for each spot.
+  Ten pegs, ten leaks.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='箇']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-7b87
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07b87-g1; strokes=kvg:07b87-s1,kvg:07b87-s2,kvg:07b87-s3,kvg:07b87-s4,kvg:07b87-s5,kvg:07b87-s6
+- reference: kanjivg-7b87
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07b87-g7; strokes=kvg:07b87-s10,kvg:07b87-s9
+- reference: kanjivg-7b87
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07b87-g8; strokes=kvg:07b87-s11,kvg:07b87-s12,kvg:07b87-s13
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='箇']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-7b87
+    occurrence: kvg:07b87-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
+  - structure: kv-7b87
+    occurrence: kvg:07b87-g7
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  - structure: kv-7b87
+    occurrence: kvg:07b87-g8
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: b228ea82322cac62d36f5d1edfb8bb6511b48e801fdcd71cde11a187b58e53c4

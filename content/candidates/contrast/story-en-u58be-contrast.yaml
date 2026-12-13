@@ -1,0 +1,66 @@
+---
+id: story-en-u58be-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 墾
+  codepoint: U+58BE
+revision: 68edad4ecf8671476b5a4d15d4fefe3c89b0a55334179e4223be824ab3eb662d
+localizedRevision: 38eeef1f4b6768f759e47139284f1adee26a154ea9b6a9b9bdb1b4b20752c047
+status: candidate
+claimText: A badger has already loosened the soil along the boundary of my field. I follow its example and dig
+  up the rest to open new farmland.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='墾']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-58be
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:058be-g2; strokes=kvg:058be-s1,kvg:058be-s2,kvg:058be-s3,kvg:058be-s4,kvg:058be-s5,kvg:058be-s6,kvg:058be-s7
+- reference: kanjivg-58be
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:058be-g3; strokes=kvg:058be-s10,kvg:058be-s11,kvg:058be-s12,kvg:058be-s13,kvg:058be-s8,kvg:058be-s9
+- reference: kanjivg-58be
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:058be-g4; strokes=kvg:058be-s14,kvg:058be-s15,kvg:058be-s16
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='墾']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-58be
+    occurrence: kvg:058be-g2
+    labelClaim: visual-u8c78-badger
+    authoredForm: 豸
+    crosswalk: null
+  - structure: kv-58be
+    occurrence: kvg:058be-g3
+    labelClaim: visual-u826e-boundary
+    authoredForm: 艮
+    crosswalk: null
+  - structure: kv-58be
+    occurrence: kvg:058be-g4
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
+  fiction: true
+  textRevision: 38eeef1f4b6768f759e47139284f1adee26a154ea9b6a9b9bdb1b4b20752c047

@@ -1,0 +1,41 @@
+---
+id: visual-u9b25-fighting
+kind: visual-name
+subject:
+  type: component
+  id: cmp-u9b25
+revision: b84707239ea1484db0110700aa7f4298d7212d69618f17167409790efa290b08
+localizedRevision: b84707239ea1484db0110700aa7f4298d7212d69618f17167409790efa290b08
+status: candidate
+claimText: fighting
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=292; Radical=⾾ (U+2FBE); columns=Meaning
+- reference: kanji-alive-radicals-ids-csv
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: CSV row 292; ID=291; Kangxi#=191; Codepoint=U+2FBE; Radical=⾾
+- reference: unicode-cjk-radicals-17.0.0
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: 191; 2FBE; 9B25
+- reference: kanjivg-9b28
+  claimField: subject
+  supportType: visible-japanese-form
+  selector: kvg:09b28-g1; strokes=kvg:09b28-s1,kvg:09b28-s10,kvg:09b28-s2,kvg:09b28-s3,kvg:09b28-s4,kvg:09b28-s5,kvg:09b28-s6,kvg:09b28-s7,kvg:09b28-s8,kvg:09b28-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null

@@ -1,0 +1,57 @@
+---
+id: story-en-u5102-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 儂
+  codepoint: U+5102
+revision: d06bd49ab9141531f56072cd9bf783dd4b5b32423a75867020662ac108c1b13e
+localizedRevision: 341dbdc067633b40d5b86aa702a31545b3c394c7c7893d1bba8f8a82d28a1212
+status: candidate
+claimText: “Which of you farmers built this boat?” Just one person raises a hand. An old man grins through his
+  white beard. “I did.”
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='儂']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5102
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05102-g1; strokes=kvg:05102-s1,kvg:05102-s2
+- reference: kanjivg-5102
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05102-g2; strokes=kvg:05102-s10,kvg:05102-s11,kvg:05102-s12,kvg:05102-s13,kvg:05102-s14,kvg:05102-s15,kvg:05102-s3,kvg:05102-s4,kvg:05102-s5,kvg:05102-s6,kvg:05102-s7,kvg:05102-s8,kvg:05102-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='儂']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5102
+    occurrence: kvg:05102-g1
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
+  - structure: kv-5102
+    occurrence: kvg:05102-g2
+    labelClaim: visual-u8fb2-farmers
+    authoredForm: 農
+    crosswalk: null
+  fiction: true
+  textRevision: 341dbdc067633b40d5b86aa702a31545b3c394c7c7893d1bba8f8a82d28a1212

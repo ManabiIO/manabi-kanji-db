@@ -1,0 +1,57 @@
+---
+id: story-en-u7169-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 煩
+  codepoint: U+7169
+revision: 7bfa8a1906a7deb907b62805c3d23379f089076a48eec451f90fcdaf3d14111b
+localizedRevision: 6869f9b34fa589b37abf1abe11fe24efdb3093d29cd9f4591e04749cbe7d447b
+status: candidate
+claimText: Halfway to work, a picture of the stove fire pops into my head. Did I put it out? I worry all the way
+  home.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='煩']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-7169
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07169-g1; strokes=kvg:07169-s1,kvg:07169-s2,kvg:07169-s3,kvg:07169-s4
+- reference: kanjivg-7169
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07169-g2; strokes=kvg:07169-s10,kvg:07169-s11,kvg:07169-s12,kvg:07169-s13,kvg:07169-s5,kvg:07169-s6,kvg:07169-s7,kvg:07169-s8,kvg:07169-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='煩']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-7169
+    occurrence: kvg:07169-g1
+    labelClaim: visual-u706b-fire
+    authoredForm: 火
+    crosswalk: null
+  - structure: kv-7169
+    occurrence: kvg:07169-g2
+    labelClaim: visual-u9801-head
+    authoredForm: 頁
+    crosswalk: null
+  fiction: true
+  textRevision: 6869f9b34fa589b37abf1abe11fe24efdb3093d29cd9f4591e04749cbe7d447b

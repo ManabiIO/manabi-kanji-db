@@ -23,6 +23,14 @@ def describe_card(record, bindings, labels):
         covered.update(group["strokes"])
         cues.append({"group": group_id, "form": form, "position": group["attributes"].get("position"),
                      "labelClaim": label_id, "label": text})
+    # Compare the teaching label to the exact same group's meaning in both versions.
+    for cue in cues:
+        for part in record.get("components", ()):
+            if cue["group"] not in part.get("groups", ()) or "Meaning" not in part.get("roles", ()):
+                continue
+            meaning = learner_explainer.family_preview_clue(record["character"], part, "Meaning")
+            if meaning:
+                cue["meaningLabel"] = meaning
     return {"character": record["character"], "story": record["memoryAid"], "cues": cues,
             "boundStrokes": len(covered), "totalStrokes": len(record["strokes"]),
             "unboundStrokeIDs": [stroke["id"] for i, stroke in enumerate(record["strokes"]) if i not in covered]}
@@ -47,8 +55,90 @@ def summarize(cards, *, form=None, position=None):
             "characters": selected}
 
 
-def audit(conn, *, form=None, position=None):
+def proposed_card(record, claim, labels):
+    """Compare a draft to actual Reader groups, keeping approval and export separate."""
+    literal = record["character"]
+    if claim["subject"]["literal"] != literal:
+        raise ValueError(f"wrong candidate subject for {literal}")
+    evidence = {e["claimField"]: e["selector"] for e in claim["evidence"]}
+    bindings, names = [], []
+    for i, cue in enumerate(claim["story"]["occurrences"]):
+        selector = evidence.get(f"story.occurrences[{i}]")
+        bindings.append((cue["occurrence"], cue["authoredForm"], selector))
+        label = cue["labelClaim"]
+        if label not in labels:
+            raise ValueError(f"missing visual label {label} for {literal}")
+        names.append((label, labels[label]))
+    if not learner_explainer.story_matches_drawing(record, bindings):
+        raise ValueError(f"candidate does not match the drawing for {literal}")
+    card = describe_card(record, bindings, names)
+    card["story"] = claim["claimText"]
+    card["example"] = record.get("example")
+    return card
+
+
+def competing_cues(population, drafts, field):
+    """Find the same visible forms or learner-facing words in any order, retaining repeats."""
+    groups = defaultdict(list)
+    for card in population:
+        key = tuple(sorted(cue[field] for cue in card["cues"]))
+        if key:
+            groups[key].append(card["character"])
+    return sorted(sorted(chars) for chars in groups.values()
+                  if len(chars) > 1 and any(c in drafts for c in chars))
+
+
+def compare_candidates(cards, drafts):
+    """Count collisions against all stories, including unchanged neighbors."""
+    results = {}
+    for name, population in (("current", cards), ("proposed", [drafts.get(c["character"], c) for c in cards])):
+        peers = summarize(population)["sharedSequences"]
+        selected = [c for c in population if c["character"] in drafts]
+        if len(selected) != len(drafts):
+            raise ValueError("candidate missing from approved population")
+        results[name] = {
+            "boundStrokes": sum(c["boundStrokes"] for c in selected),
+            "sharedWithAnotherStory": sorted(c for group in peers for c in group if c in drafts),
+            "sameFormsAnyOrder": competing_cues(population, drafts, "form"),
+            "sameLabelsAnyOrder": competing_cues(population, drafts, "label"),
+        }
+    results["storyCount"] = len(drafts)
+    results["totalStrokes"] = sum(c["totalStrokes"] for c in drafts.values())
+    results["characters"] = [{"current": c, "proposed": drafts[c["character"]]}
+                             for c in sorted(cards, key=lambda c: c["character"]) if c["character"] in drafts]
+    return results
+
+
+def contrast_claims(conn):
+    from kanjidb.yamlio import load
+
+    labels = dict(conn.execute("SELECT id,text FROM approved_claim WHERE kind='visual-name' AND locale='en'"))
+    claims = {}
+    directory = Path(__file__).resolve().parents[1] / "content/candidates/contrast"
+    for path in sorted(directory.glob("*.yaml")):
+        claim = load(path)
+        if claim["status"] != "candidate" or claim["review"]["state"] != "pending":
+            raise ValueError(f"expected pending candidate in {path.name}")
+        if claim["kind"] == "visual-name":
+            if claim["id"] in labels:
+                raise ValueError(f"candidate shadows approved label {claim['id']}")
+            labels[claim["id"]] = claim["claimText"]
+        elif claim["kind"] == "mnemonic":
+            literal = claim["subject"]["literal"]
+            if literal in claims:
+                raise ValueError(f"multiple replacement stories for {literal}")
+            claims[literal] = claim
+    if not claims:
+        raise ValueError("no contrast candidates to compare")
+    return claims, labels
+
+
+def audit(conn, *, form=None, position=None, compare=False):
     """Check the actual displayed stories and their citations before comparing them."""
+    if compare and (form is not None or position is not None):
+        raise ValueError("compare candidates across all characters without form or position filters")
+    pending, visual_labels = contrast_claims(conn) if compare else ({}, {})
+    drafts = {}
     stories = learner_explainer.approved_memory_aids(conn)
     labels = defaultdict(list)
     for literal, label_id, text in conn.execute("""
@@ -81,8 +171,14 @@ def audit(conn, *, form=None, position=None):
                     or not learner_explainer.story_matches_drawing(record, story[1])):
                 raise ValueError(f"unmapped or inconsistent memory aid for {literal}")
             cards.append(describe_card(record, story[1], labels[literal]))
+            if literal in pending:
+                drafts[literal] = proposed_card(record, pending.pop(literal), visual_labels)
     if stories:
         raise ValueError(f"missing learner drawing for {min(stories)}")
+    if pending:
+        raise ValueError(f"missing approved story for {min(pending)}")
+    if compare:
+        return compare_candidates(cards, drafts)
     return summarize(cards, form=form, position=position)
 
 
@@ -92,11 +188,13 @@ if __name__ == "__main__":
     parser.add_argument("--form", help="exact visible form in a bound group, e.g. 土")
     parser.add_argument("--position", help="KanjiVG position of the same bound group, e.g. left")
     parser.add_argument("--summary-only", action="store_true", help="omit individual cards")
+    parser.add_argument("--compare-candidates", action="store_true",
+                        help="compare pending contrast drafts with the full approved English corpus")
     args = parser.parse_args()
     try:
         path = args.database.resolve(strict=True)
         with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as conn:
-            report = audit(conn, form=args.form, position=args.position)
+            report = audit(conn, form=args.form, position=args.position, compare=args.compare_candidates)
     except (OSError, sqlite3.Error, ValueError) as exc:
         parser.error(str(exc))
     if args.summary_only:

@@ -1,0 +1,57 @@
+---
+id: story-en-u55da-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 嗚
+  codepoint: U+55DA
+revision: 60b6f0c330a1f5c2503e057b4e7ad6a8964dd0d1e735688a9365649ed1dbda37
+localizedRevision: a8e78235a1c412bdb903b3015c25144cd4ea1b1738ef94648e743686d993f974
+status: candidate
+claimText: A crow pecks at the empty chair outside the shop. I open my mouth to tell it the old man is gone, but
+  all I can do is weep.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='嗚']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-55da
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:055da-g1; strokes=kvg:055da-s1,kvg:055da-s2,kvg:055da-s3
+- reference: kanjivg-55da
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:055da-g2; strokes=kvg:055da-s10,kvg:055da-s11,kvg:055da-s12,kvg:055da-s13,kvg:055da-s4,kvg:055da-s5,kvg:055da-s6,kvg:055da-s7,kvg:055da-s8,kvg:055da-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='嗚']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-55da
+    occurrence: kvg:055da-g1
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-55da
+    occurrence: kvg:055da-g2
+    labelClaim: visual-u70cf-crow
+    authoredForm: 烏
+    crosswalk: null
+  fiction: true
+  textRevision: a8e78235a1c412bdb903b3015c25144cd4ea1b1738ef94648e743686d993f974

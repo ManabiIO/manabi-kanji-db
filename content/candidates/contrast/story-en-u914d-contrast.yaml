@@ -1,0 +1,57 @@
+---
+id: story-en-u914d-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 配
+  codepoint: U+914D
+revision: fd90736037664906a66acacc688170504a682e1c024ee4fefc031d4d5fd0c591
+localizedRevision: 5e7fc5e44e7e357b2b539324bef084e18f5372271ca765ecf0ac23ec5d017174
+status: candidate
+claimText: I distribute the little sake jars myself, one to each table. When I get back to my own table, my tray
+  is empty.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='配']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-914d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0914d-g1; strokes=kvg:0914d-s1,kvg:0914d-s2,kvg:0914d-s3,kvg:0914d-s4,kvg:0914d-s5,kvg:0914d-s6,kvg:0914d-s7
+- reference: kanjivg-914d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0914d-g5; strokes=kvg:0914d-s10,kvg:0914d-s8,kvg:0914d-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='配']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-914d
+    occurrence: kvg:0914d-g1
+    labelClaim: visual-u9149-sake-jar
+    authoredForm: 酉
+    crosswalk: null
+  - structure: kv-914d
+    occurrence: kvg:0914d-g5
+    labelClaim: visual-u5df1-self
+    authoredForm: 己
+    crosswalk: null
+  fiction: true
+  textRevision: 5e7fc5e44e7e357b2b539324bef084e18f5372271ca765ecf0ac23ec5d017174

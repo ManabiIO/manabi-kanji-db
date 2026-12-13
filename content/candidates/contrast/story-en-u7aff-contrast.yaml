@@ -1,0 +1,56 @@
+---
+id: story-en-u7aff-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 竿
+  codepoint: U+7AFF
+revision: 26000a4a685fa278cc28854dd7fe0e4b348673cabc37638c264d869b00707516
+localizedRevision: f507e1d9887102b520942b2526e8571fd5ab22c28a6cb7d82615e83a54fb8f51
+status: candidate
+claimText: The washing line snaps. I slide a long bamboo pole through the sleeves and hang the shirts out to dry.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='竿']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-7aff
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07aff-g1; strokes=kvg:07aff-s1,kvg:07aff-s2,kvg:07aff-s3,kvg:07aff-s4,kvg:07aff-s5,kvg:07aff-s6
+- reference: kanjivg-7aff
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07aff-g4; strokes=kvg:07aff-s7,kvg:07aff-s8,kvg:07aff-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='竿']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-7aff
+    occurrence: kvg:07aff-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
+  - structure: kv-7aff
+    occurrence: kvg:07aff-g4
+    labelClaim: visual-u5e72-dry
+    authoredForm: 干
+    crosswalk: null
+  fiction: true
+  textRevision: f507e1d9887102b520942b2526e8571fd5ab22c28a6cb7d82615e83a54fb8f51

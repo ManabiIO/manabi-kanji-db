@@ -1,0 +1,66 @@
+---
+id: story-en-u5acc-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 嫌
+  codepoint: U+5ACC
+revision: 31a9d0aaf3c8ce56d0354dc1bd6474e375386db3a493557436a213417c360344
+localizedRevision: 0f38e75ec60b9052e7bbc239ee1ac543f1c6f854ee5142c1d45b323f9b971f8f
+status: candidate
+claimText: A woman holds two chopsticks perfectly upright. The tips of her eyebrows slant inward as she smells
+  the soup. One sniff tells me how much she dislikes it.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='嫌']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5acc
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05acc-g1; strokes=kvg:05acc-s1,kvg:05acc-s2,kvg:05acc-s3
+- reference: kanjivg-5acc
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05acc-g8; strokes=kvg:05acc-s10
+- reference: kanjivg-5acc
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05acc-g9; strokes=kvg:05acc-s11
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='嫌']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5acc
+    occurrence: kvg:05acc-g1
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  - structure: kv-5acc
+    occurrence: kvg:05acc-g8
+    labelClaim: visual-u4e28-stroke-cue
+    authoredForm: 丨
+    crosswalk: null
+  - structure: kv-5acc
+    occurrence: kvg:05acc-g9
+    labelClaim: visual-u4e28-stroke-cue
+    authoredForm: 丨
+    crosswalk: null
+  fiction: true
+  textRevision: 0f38e75ec60b9052e7bbc239ee1ac543f1c6f854ee5142c1d45b323f9b971f8f

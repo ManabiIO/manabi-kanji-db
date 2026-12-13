@@ -1,0 +1,57 @@
+---
+id: story-en-u8eaf-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 躯
+  codepoint: U+8EAF
+revision: 69a5863a82b4c9b3757ce9e9f13d56d88d4fff5e5a07c4654b80995ac25de838
+localizedRevision: 347686f5f0546c21e3767a03ac7ae6544baaf4c6c945b770e99ea3b785ea8a1c
+status: candidate
+claimText: Two strips of tape cross on the striped body of the dressmaker’s dummy. I run another tape diagonally
+  up its side to measure the fit.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='躯']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8eaf
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08eaf-g1; strokes=kvg:08eaf-s1,kvg:08eaf-s2,kvg:08eaf-s3,kvg:08eaf-s4,kvg:08eaf-s5,kvg:08eaf-s6,kvg:08eaf-s7
+- reference: kanjivg-8eaf
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08eaf-g4; strokes=kvg:08eaf-s10,kvg:08eaf-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='躯']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8eaf
+    occurrence: kvg:08eaf-g1
+    labelClaim: visual-u8eab-priority-drawing
+    authoredForm: 身
+    crosswalk: null
+  - structure: kv-8eaf
+    occurrence: kvg:08eaf-g4
+    labelClaim: visual-u4e42-stroke-cue
+    authoredForm: 乂
+    crosswalk: null
+  fiction: true
+  textRevision: 347686f5f0546c21e3767a03ac7ae6544baaf4c6c945b770e99ea3b785ea8a1c

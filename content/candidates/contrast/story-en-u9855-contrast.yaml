@@ -1,0 +1,56 @@
+---
+id: story-en-u9855-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 顕
+  codepoint: U+9855
+revision: d499a6e37232013bce84db526096e9c825257fdb8f5e2db3970fea111d089a8d
+localizedRevision: 03db96d71ad247769162c13eb9f82f69fe2ac0a8541370db66b0947d37ffd8bb
+status: candidate
+claimText: I hold a blank page up to the sun. A tiny crown appears in the paper. It’s the printer’s watermark.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='顕']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-9855
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09855-g2; strokes=kvg:09855-s1,kvg:09855-s2,kvg:09855-s3,kvg:09855-s4
+- reference: kanjivg-9855
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09855-g4; strokes=kvg:09855-s10,kvg:09855-s11,kvg:09855-s12,kvg:09855-s13,kvg:09855-s14,kvg:09855-s15,kvg:09855-s16,kvg:09855-s17,kvg:09855-s18
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='顕']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-9855
+    occurrence: kvg:09855-g2
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-9855
+    occurrence: kvg:09855-g4
+    labelClaim: visual-u9801-page
+    authoredForm: 頁
+    crosswalk: null
+  fiction: true
+  textRevision: 03db96d71ad247769162c13eb9f82f69fe2ac0a8541370db66b0947d37ffd8bb

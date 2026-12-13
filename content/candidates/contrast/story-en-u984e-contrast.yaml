@@ -1,0 +1,66 @@
+---
+id: story-en-u984e-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 顎
+  codepoint: U+984E
+revision: dfa14779cd3b3814c774f367faa68c83fec9854e2af7ef687affcc61dfcd6521
+localizedRevision: 4f3f579d0b3cf1c14f24695af183f81887d9437b7b324b41ac991f52bb3e3e3a
+status: candidate
+claimText: The puppet head has two mouths. When I tug the string under its chin, both mouths snap shut. They share
+  one jaw.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='顎']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-984e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0984e-g3; strokes=kvg:0984e-s1,kvg:0984e-s2,kvg:0984e-s3
+- reference: kanjivg-984e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0984e-g4; strokes=kvg:0984e-s4,kvg:0984e-s5,kvg:0984e-s6
+- reference: kanjivg-984e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0984e-g9; strokes=kvg:0984e-s10,kvg:0984e-s11,kvg:0984e-s12,kvg:0984e-s13,kvg:0984e-s14,kvg:0984e-s15,kvg:0984e-s16,kvg:0984e-s17,kvg:0984e-s18
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='顎']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-984e
+    occurrence: kvg:0984e-g3
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-984e
+    occurrence: kvg:0984e-g4
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-984e
+    occurrence: kvg:0984e-g9
+    labelClaim: visual-u9801-head
+    authoredForm: 頁
+    crosswalk: null
+  fiction: true
+  textRevision: 4f3f579d0b3cf1c14f24695af183f81887d9437b7b324b41ac991f52bb3e3e3a

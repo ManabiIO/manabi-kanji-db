@@ -1,0 +1,182 @@
+"""Screen all English kanji stories and their examples, including cards with no draft.
+
+Run after validation and learner qualification. Output describes editorial checks,
+not approvals. Keep the per-card dictionary data local to the review.
+"""
+import argparse
+from collections import Counter
+from contextlib import closing
+import gzip
+import hashlib
+import json
+from pathlib import Path
+import sqlite3
+from zipfile import ZipFile
+
+from kanjidb import learner_vocabulary
+from scripts.audit_mnemonic_cues import audit, contrast_claims, proposed_card
+from scripts.build_card_vocabulary import INPUTS, card_records, check_sources, reading_offset
+from scripts.build_compound_reading_usage import current_pairs
+from scripts.import_story_seed import KANJIDIC_SHA256, kanjidic_senses, source_selector
+
+
+ROOT = Path(__file__).resolve().parents[1]
+EDITION = "kanjidic2-selected-meanings-2026-332"
+
+
+def word_key(item):
+    return item["word"], item["reading"]
+
+
+def lexical_checks(conn, directory, examples):
+    """Verify all pairs. Only project character offsets where the asset pins one."""
+    check_sources(conn, directory)
+    manifest = json.loads(conn.execute("SELECT data FROM asset WHERE name='manifest.json'").fetchone()[0])
+    selected = learner_vocabulary.verification_inputs(conn, manifest)
+    if not selected or not selected.keys() <= examples.keys():
+        raise ValueError("missing card examples")
+    pairs = {word_key(item) for item in examples.values()}
+    preferred = {}
+    for c, item in selected.items():
+        pair = word_key(item)
+        locator = str(item["entryID"]), item["sense"]
+        if word_key(examples[c]) != pair or preferred.setdefault(pair, locator) != locator:
+            raise ValueError(f"inconsistent example for {c}")
+    with gzip.open(directory / INPUTS["compound-jmdict-permitted-pairs"]) as xml:
+        allowed = current_pairs(xml, pairs, with_locators=True, preferred_senses=preferred)
+    if allowed.keys() != pairs:
+        raise ValueError(f"unattested example or sense: {sorted(pairs - allowed.keys())}")
+
+    aligned = {}
+    with ZipFile(directory / INPUTS["compound-furigana-alignments"]) as archive:
+        for index, row in enumerate(json.loads(archive.read("JmdictFurigana.json").decode("utf-8-sig")), 1):
+            pair = row["text"], row["reading"]
+            if pair not in pairs:
+                continue
+            check_row(row, pair)
+            if pair in aligned:
+                raise ValueError(f"ambiguous furigana for {pair}")
+            aligned[pair] = (index, row)
+    if pairs != aligned.keys():
+        raise ValueError(f"missing furigana: {sorted(pairs - aligned.keys())}")
+    for c, item in selected.items():
+        index, row = aligned[word_key(item)]
+        if index != item["furiganaRow"] or reading_offset(row, c, item["targetReading"]) != item["readingOffset"]:
+            raise ValueError(f"incorrect furigana for {c}")
+    return selected
+
+
+def check_row(row, pair):
+    spans = row["furigana"]
+    if ("".join(s["ruby"] for s in spans), "".join(s.get("rt") or s["ruby"] for s in spans)) != pair:
+        raise ValueError(f"furigana does not reconstruct {pair}")
+
+
+def check_scene(card, drawing, seen):
+    c = card["character"]
+    normalized = " ".join(card["story"].casefold().split())
+    if not normalized or c in card["story"] or normalized in seen:
+        raise ValueError(f"empty, repeated or answer-revealing scene for {c}")
+    seen.add(normalized)
+    groups = {g["id"]: g for g in drawing["groups"]}
+    bound = set()
+    for cue in card["cues"]:
+        g = groups[cue["group"]]
+        attrs = g["attributes"]
+        if attrs.get("element") != cue["form"] or attrs.get("part") or not g["strokes"]:
+            raise ValueError(f"wrong or split group for {c}")
+        if bound.intersection(g["strokes"]):
+            raise ValueError(f"overlapping groups for {c}")
+        bound.update(g["strokes"])
+    if not bound or len(bound) != card["boundStrokes"]:
+        raise ValueError(f"inconsistent coverage for {c}")
+
+
+def target_info(c, reference, selector, sources, senses):
+    source, digest = sources[reference]
+    result = dict(reference=reference, selector=selector, source=source)
+    if source == EDITION:
+        if digest != KANJIDIC_SHA256:
+            raise ValueError(f"wrong dictionary edition for {c}")
+        matches = [text for group in senses[c] for g, m, text in group
+                   if source_selector(c, g, m) == selector]
+        if len(matches) != 1:
+            raise ValueError(f"missing or ambiguous meaning for {c}")
+        result["meaning"] = matches[0]
+    return result
+
+
+def summarize(cards):
+    sparse = [r["character"] for r in cards if 4 * r["boundStrokes"] < r["totalStrokes"]]
+    return dict(stories=len(cards), cues=sum(len(r["cues"]) for r in cards),
+                withMatchingGroupMeaning=sum("meaningLabel" in i for r in cards for i in r["cues"]),
+                distinctLabels=len({i["labelClaim"] for r in cards for i in r["cues"]}),
+                boundStrokes=sum(r["boundStrokes"] for r in cards),
+                totalStrokes=sum(r["totalStrokes"] for r in cards),
+                belowQuarter=sorted(sparse),
+                targetSources=dict(sorted(Counter(r["target"]["source"] for r in cards).items())))
+
+
+def screen(conn, directory):
+    before = {r["character"]: r for r in audit(conn)["characters"]}
+    claims, labels = contrast_claims(conn)
+    if not claims.keys() <= before.keys():
+        raise ValueError("candidate lacks an approved counterpart")
+    sources = {ref: (source, digest) for ref, source, digest in
+               conn.execute("SELECT id,source_id,snapshot_hash FROM reference")}
+    targets = {c: (reference, selector) for c, reference, selector in conn.execute("""
+        SELECT a.subject_literal,s.target_reference_id,s.target_selector
+        FROM story s JOIN approved_claim a ON a.id=s.claim_id
+        WHERE a.subject_type='character' AND a.locale='en' AND a.target_language='ja'
+    """)}
+    path = ROOT / "sources/kanjidic2-2026-332.xml.gz"
+    if hashlib.sha256(path.read_bytes()).hexdigest() != KANJIDIC_SHA256:
+        raise ValueError("unexpected KANJIDIC2 archive")
+    senses = kanjidic_senses(path)
+    after, examples = {}, {}
+    seen_before, seen_after = set(), set()
+    for c, drawing in card_records(conn, set()):
+        if drawing.get("example"):
+            examples[c] = drawing["example"]
+        if c not in before:
+            continue
+        current = before[c]
+        current["target"] = target_info(c, *targets[c], sources, senses)
+        check_scene(current, drawing, seen_before)
+        if c in claims:
+            story = claims[c]["story"]
+            draft = proposed_card(drawing, claims[c], labels)
+            draft["target"] = target_info(c, story["targetReference"], story["targetSelector"], sources, senses)
+            after[c] = draft
+        else:
+            after[c] = current
+        check_scene(after[c], drawing, seen_after)
+
+    if after.keys() != before.keys() or not examples.keys() <= before.keys():
+        raise ValueError("story and example populations do not match")
+    selected = lexical_checks(conn, directory, examples)
+    records = []
+    for c in sorted(before):
+        record = dict(character=c, approved=before[c], example=examples.get(c))
+        if c in claims:
+            record["pending"] = after[c]
+        if c in selected:
+            record["evidence"] = selected[c]
+        records.append(record)
+    return dict(approved=summarize(before.values()), withCandidates=summarize(after.values()),
+                replacements=len(claims), examples=len(examples), pinnedSenses=len(selected),
+                wholeWordOnly=len(examples) - len(selected),
+                distinctPairs=len({word_key(e) for e in examples.values()}), characters=records)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("database", type=Path)
+    parser.add_argument("directory", type=Path, help="pinned lexical archives")
+    parser.add_argument("--summary-only", action="store_true")
+    args = parser.parse_args()
+    with closing(sqlite3.connect(args.database.resolve(strict=True).as_uri() + "?mode=ro", uri=True)) as conn:
+        result = screen(conn, args.directory)
+    if args.summary_only:
+        result.pop("characters")
+    print(json.dumps(result, ensure_ascii=False, indent=2))

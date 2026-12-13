@@ -1,0 +1,66 @@
+---
+id: story-en-u546a-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 呪
+  codepoint: U+546A
+revision: 9af55df98893e3d13675ae778e70854c4f4a8d212ba1942db629b6eb0da2fa3a
+localizedRevision: 10103eb202f33c6a8465d99c6d6d3514ae578aeb96c9022d6aaf96cb6d1ba8da
+status: candidate
+claimText: My mouth whispers a spell. The stone mouth on the fountain sprouts two legs and runs away, still spouting
+  water.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='呪']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-546a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0546a-g1; strokes=kvg:0546a-s1,kvg:0546a-s2,kvg:0546a-s3
+- reference: kanjivg-546a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0546a-g3; strokes=kvg:0546a-s4,kvg:0546a-s5,kvg:0546a-s6
+- reference: kanjivg-546a
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0546a-g4; strokes=kvg:0546a-s7,kvg:0546a-s8
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='呪']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-546a
+    occurrence: kvg:0546a-g1
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-546a
+    occurrence: kvg:0546a-g3
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-546a
+    occurrence: kvg:0546a-g4
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
+    crosswalk: null
+  fiction: true
+  textRevision: 10103eb202f33c6a8465d99c6d6d3514ae578aeb96c9022d6aaf96cb6d1ba8da

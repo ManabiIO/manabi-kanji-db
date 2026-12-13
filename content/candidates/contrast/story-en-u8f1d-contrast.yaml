@@ -1,0 +1,66 @@
+---
+id: story-en-u8f1d-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 輝
+  codepoint: U+8F1D
+revision: 65714d7a448ca1a0aaeab7ca8746f67998044afabe83455619a2c2a83c583865
+localizedRevision: e037060724adba9dc83c9ed34f38ec7f1450e3107917f6109aa6d835713af9b1
+status: candidate
+claimText: A beam of light slips under the car’s loose cover. The polished hood shines so brightly that the whole
+  garage ceiling lights up.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='輝']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-8f1d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08f1d-g1; strokes=kvg:08f1d-s1,kvg:08f1d-s2,kvg:08f1d-s3,kvg:08f1d-s4,kvg:08f1d-s5,kvg:08f1d-s6
+- reference: kanjivg-8f1d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08f1d-g8; strokes=kvg:08f1d-s7,kvg:08f1d-s8
+- reference: kanjivg-8f1d
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08f1d-g9; strokes=kvg:08f1d-s10,kvg:08f1d-s11,kvg:08f1d-s12,kvg:08f1d-s13,kvg:08f1d-s14,kvg:08f1d-s15,kvg:08f1d-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='輝']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-8f1d
+    occurrence: kvg:08f1d-g1
+    labelClaim: visual-u5149-light
+    authoredForm: 光
+    crosswalk: null
+  - structure: kv-8f1d
+    occurrence: kvg:08f1d-g8
+    labelClaim: visual-u5196-stroke-cue
+    authoredForm: 冖
+    crosswalk: null
+  - structure: kv-8f1d
+    occurrence: kvg:08f1d-g9
+    labelClaim: visual-u8eca-car
+    authoredForm: 車
+    crosswalk: null
+  fiction: true
+  textRevision: e037060724adba9dc83c9ed34f38ec7f1450e3107917f6109aa6d835713af9b1

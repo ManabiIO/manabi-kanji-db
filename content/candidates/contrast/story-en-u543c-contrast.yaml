@@ -1,0 +1,66 @@
+---
+id: story-en-u543c-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 吼
+  codepoint: U+543C
+revision: 20e9fe8c1653f4c0a0609eb06a1c2e50b6b024937d92c3aeb574a974ece231de
+localizedRevision: 8d2703672faff5674f57c5a64877a754757df056edcd9b102fbf48039bb706ee
+status: candidate
+claimText: A child pulls a cord with an upturned hook. The museum dinosaur opens its mouth and roars so loudly
+  the glass rattles.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='吼']/reading_meaning/rmgroup[1]/meaning[5]
+- reference: kanjivg-543c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0543c-g1; strokes=kvg:0543c-s1,kvg:0543c-s2,kvg:0543c-s3
+- reference: kanjivg-543c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0543c-g3; strokes=kvg:0543c-s4,kvg:0543c-s5,kvg:0543c-s6
+- reference: kanjivg-543c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0543c-g4; strokes=kvg:0543c-s7
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='吼']/reading_meaning/rmgroup[1]/meaning[5]
+  occurrences:
+  - structure: kv-543c
+    occurrence: kvg:0543c-g1
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-543c
+    occurrence: kvg:0543c-g3
+    labelClaim: visual-u5b50-child
+    authoredForm: 子
+    crosswalk: null
+  - structure: kv-543c
+    occurrence: kvg:0543c-g4
+    labelClaim: visual-u4e59-priority-drawing
+    authoredForm: 乙
+    crosswalk: null
+  fiction: true
+  textRevision: 8d2703672faff5674f57c5a64877a754757df056edcd9b102fbf48039bb706ee

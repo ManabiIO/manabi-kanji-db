@@ -1,0 +1,57 @@
+---
+id: story-en-u5b5d-contrast
+kind: mnemonic
+subject:
+  type: character
+  literal: 孝
+  codepoint: U+5B5D
+revision: 719f6f306fab5db1a9744718f4bb9e837ef978b83e59f0593e311e140c508da6
+localizedRevision: 57247062666230afae9db31d24c185f6e1833cea8054fe54ad60ca63ce81501c
+status: candidate
+claimText: An old man starts to sit down. His child steadies the chair, waits for him to settle, then takes her
+  own seat. A small gesture of respect for her father.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='孝']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-5b5d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05b5d-g1; strokes=kvg:05b5d-s1,kvg:05b5d-s2,kvg:05b5d-s3,kvg:05b5d-s4
+- reference: kanjivg-5b5d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05b5d-g4; strokes=kvg:05b5d-s5,kvg:05b5d-s6,kvg:05b5d-s7
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='孝']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-5b5d
+    occurrence: kvg:05b5d-g1
+    labelClaim: visual-u8001-old-man
+    authoredForm: 耂
+    crosswalk: null
+  - structure: kv-5b5d
+    occurrence: kvg:05b5d-g4
+    labelClaim: visual-u5b50-child
+    authoredForm: 子
+    crosswalk: null
+  fiction: true
+  textRevision: 57247062666230afae9db31d24c185f6e1833cea8054fe54ad60ca63ce81501c
