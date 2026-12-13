@@ -474,7 +474,8 @@ class ProjectValidationTests(unittest.TestCase):
 
     def test_approved_claim_review_must_bind_exact_revision(self) -> None:
         claims, _, refs = load_project(ROOT)
-        claim = copy.deepcopy(next(row for row in claims if row["kind"] == "mnemonic"))
+        claim = copy.deepcopy(next(row for row in claims
+                                   if row["kind"] == "mnemonic" and row["status"] == "approved"))
         claim["review"]["claimRevision"] = "0" * 64
         with self.assertRaisesRegex(ValidationError, "approved review must bind the current claim revision"):
             validate_claim(claim, ROOT / "test-claim.yaml", refs)

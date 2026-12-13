@@ -340,6 +340,9 @@ def load_project(root: Path) -> tuple[list[dict], dict[str, dict], dict[str, dic
         need(claim["id"] not in ids, path, "id", f"duplicate claim id {claim['id']}")
         ids.add(claim["id"])
         claims.append(claim)
+    # Keep proposal files from displacing established claims in ordered exports.
+    # Python's stable sort preserves source path order within each group.
+    claims.sort(key=lambda claim: claim["status"] == "candidate")
     return claims, source_by_id, ref_by_id
 
 
