@@ -152,6 +152,22 @@ class LearnerVerificationTests(unittest.TestCase):
             with self.subTest(indexes=indexes), self.assertRaisesRegex(ValueError, "memory aid.*林"):
                 learner.verify_lookup_payloads(self.conn)
 
+    def test_priority_requires_the_reviewed_story_on_its_own_drawing(self):
+        self.conn.executescript("""
+            CREATE TABLE learner_priority_character(scalar INTEGER PRIMARY KEY);
+            INSERT INTO learner_priority_character VALUES (unicode('林'));
+        """)
+        with self.assertRaisesRegex(ValueError, "mapped memory aid: 林"):
+            learner.verify_lookup_payloads(self.conn, require_priority_stories=True)
+        self.install_story()
+        self.assertEqual(learner.verify_lookup_payloads(self.conn, require_priority_stories=True)["memoryAids"], 1)
+        self.record["groups"].pop()
+        self.record.pop("memoryAid")
+        self.replace_explainer_record(self.record)
+        self.conn.execute("UPDATE asset SET data=json_set(data,'$.memoryAids',0,'$.unmappedMemoryAids',1)")
+        with self.assertRaisesRegex(ValueError, "mapped memory aid: 林"):
+            learner.verify_lookup_payloads(self.conn, require_priority_stories=True)
+
     def test_unmapped_story_is_counted_but_never_displayed(self):
         self.install_story()
         self.record["groups"].pop()

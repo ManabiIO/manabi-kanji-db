@@ -5,22 +5,23 @@ subject:
   type: character
   literal: 拱
   codepoint: U+62F1
-revision: b5a06817cddea5e7fd770777da928bca25e17f07fc13654ea5c22a8cd4320daf
-localizedRevision: 7da3172f16ed08457c722b23981105b682495278f455d1239395aa0f3c46f52d
-status: candidate
-claimText: Eight dancers raise their hands and join palms in pairs. The bride and groom walk beneath the arches.
+revision: f5d8f0df15c6a5c0fe882f2917c4e0bb19f300559cc28f4d6fef18ccd843cd67
+localizedRevision: 428f7ffc369a742020a05d6009601e99665f48e30022eb80981b94442eb0ee69
+status: approved
+claimText: Eight stern judges sit in a row without clapping a single hand. Each one tucks both hands tightly into
+  their sleeves and folds their arms to wait.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='拱']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='拱']/reading_meaning/rmgroup[1]/meaning[2]
 - reference: kanjivg-62f1
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -30,17 +31,18 @@ evidence:
   supportType: exact-component-occurrence
   selector: kvg:062f1-g4; strokes=kvg:062f1-s8,kvg:062f1-s9
 review:
-  state: pending
-  reviewer: null
-  reviewedAt: null
-  claimRevision: null
-  sourceRevision: null
-  rationale: null
+  state: approved
+  reviewer: Antigravity independent editorial reviewer agent (second pass)
+  reviewedAt: '2026-12-14'
+  claimRevision: f5d8f0df15c6a5c0fe882f2917c4e0bb19f300559cc28f4d6fef18ccd843cd67
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:23f0f00d3d0eae6fee699a908d7cdfcdbbef1449b2555cdcd8b7a24c2bf59fb7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:23f0f00d3d0eae6fee699a908d7cdfcdbbef1449b2555cdcd8b7a24c2bf59fb7
+  rationale: Retargets to Japanese fold arms with eight judges tucking hands into sleeves, cleanly distinguishing
+    this waiting posture from 挙, 撰, and 襷.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='拱']/reading_meaning/rmgroup[1]/meaning[1]
+  targetSelector: character[literal='拱']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-62f1
     occurrence: kvg:062f1-g1
@@ -53,4 +55,4 @@ story:
     authoredForm: 八
     crosswalk: null
   fiction: true
-  textRevision: 7da3172f16ed08457c722b23981105b682495278f455d1239395aa0f3c46f52d
+  textRevision: 428f7ffc369a742020a05d6009601e99665f48e30022eb80981b94442eb0ee69

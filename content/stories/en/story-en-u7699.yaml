@@ -5,22 +5,23 @@ subject:
   type: character
   literal: 皙
   codepoint: U+7699
-revision: 925feea6da8efedca5d202d1c87823f88ecf46b0d12969957c640d6b43ac690e
-localizedRevision: a2d7d49531db2ebc9c1970a0cee775dc092133689ba072b1f97598ab45b70a94
-status: candidate
-claimText: Through the open branches of the tree I see a face with a clear, milky white complexion.
+revision: 5a6a5100dd5b8674628e774cdec8d4fc1cf015837e1f9387733dcf960a04e856
+localizedRevision: c1e9e427836e367620dbf8f73c12d52856d1f74578edc29e031586df522ad9db
+status: approved
+claimText: She reads all summer in the deep shade of a broad courtyard tree, never once stepping into direct sun.
+  By autumn her skin is still remarkably fair and white.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjipedia-priority-0003971100-u7699
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='皙']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: 皙 — ① white; fair-skinned
 - reference: kanjivg-7699
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -30,17 +31,18 @@ evidence:
   supportType: exact-component-occurrence
   selector: kvg:07699-g4; strokes=kvg:07699-s10,kvg:07699-s11,kvg:07699-s12,kvg:07699-s13,kvg:07699-s9
 review:
-  state: pending
-  reviewer: null
-  reviewedAt: null
-  claimRevision: null
-  sourceRevision: null
-  rationale: null
+  state: approved
+  reviewer: Antigravity independent editorial reviewer agent (second pass)
+  reviewedAt: '2026-12-14'
+  claimRevision: 5a6a5100dd5b8674628e774cdec8d4fc1cf015837e1f9387733dcf960a04e856
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-14:9a7ba59fee5edfefb6f3320a4c3452a98d88b547b7fd64346c766af8b5e3c609|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:155fce1880d4b8c625e5ba2f222637083b772b17d33c4af93e9ab5ab46f59ee9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:155fce1880d4b8c625e5ba2f222637083b772b17d33c4af93e9ab5ab46f59ee9
+  rationale: Aligns with Kanjipedia’s fair-skinned sense, giving tree shade a causal role in keeping her complexion
+    white while clearly diverging from 柏, 楽, and 檄.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='皙']/reading_meaning/rmgroup[1]/meaning[1]
+  targetReference: kanjipedia-priority-0003971100-u7699
+  targetSelector: 皙 — ① white; fair-skinned
   occurrences:
   - structure: kv-7699
     occurrence: kvg:07699-g2
@@ -53,4 +55,4 @@ story:
     authoredForm: 白
     crosswalk: null
   fiction: true
-  textRevision: a2d7d49531db2ebc9c1970a0cee775dc092133689ba072b1f97598ab45b70a94
+  textRevision: c1e9e427836e367620dbf8f73c12d52856d1f74578edc29e031586df522ad9db
