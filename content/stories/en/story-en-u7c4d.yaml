@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 籍
   codepoint: U+7C4D
-revision: f6bf8f08f8b065de9b3ae15ac79d06c102a83a8f1d9fc87c0a889da75f3292c7
-localizedRevision: fbfd3d8ac6a602e07dafe4b1895f32b1c33419ef6df191fb94f7eebbfcf4b85a
+revision: cfb0d845b4cf967436f8f618cb05e766a556161ffb97fc508d04d9cb9b857cda
+localizedRevision: 7013b768987ff23b2d2e85110728ae60a1643eb6c9ad45d90b2c67a765c6821f
 status: approved
-claimText: Long ago, members carved their names on a tree beside the hall. The newest member searches for her grandfather’s
-  mark before adding her own.
+claimText: Long ago our farmers’ club kept a book of bamboo strips. I find my grandmother’s name beside a tiny plow,
+  the mark of membership.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-7c4d
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:07c4d-g9; strokes=kvg:07c4d-s13,kvg:07c4d-s14,kvg:07c4d-s15,kvg:07c4d-s16,kvg:07c4d-s17,kvg:07c4d-s18,kvg:07c4d-s19,kvg:07c4d-s20
+  selector: kvg:07c4d-g1; strokes=kvg:07c4d-s1,kvg:07c4d-s2,kvg:07c4d-s3,kvg:07c4d-s4,kvg:07c4d-s5,kvg:07c4d-s6
 - reference: kanjivg-7c4d
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:07c4d-g8; strokes=kvg:07c4d-s10,kvg:07c4d-s11,kvg:07c4d-s12,kvg:07c4d-s9
+  selector: kvg:07c4d-g5; strokes=kvg:07c4d-s10,kvg:07c4d-s11,kvg:07c4d-s12,kvg:07c4d-s7,kvg:07c4d-s8,kvg:07c4d-s9
+- reference: kanjivg-7c4d
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07c4d-g9; strokes=kvg:07c4d-s13,kvg:07c4d-s14,kvg:07c4d-s15,kvg:07c4d-s16,kvg:07c4d-s17,kvg:07c4d-s18,kvg:07c4d-s19,kvg:07c4d-s20
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: f6bf8f08f8b065de9b3ae15ac79d06c102a83a8f1d9fc87c0a889da75f3292c7
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:df7926f42d8a2b403f97bb977e1483ffe401ff5db4709b2b3213d1fe4246ebd9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:df7926f42d8a2b403f97bb977e1483ffe401ff5db4709b2b3213d1fe4246ebd9
-  rationale: The tree preserves earlier members' names and the child's new mark makes membership continuous.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: cfb0d845b4cf967436f8f618cb05e766a556161ffb97fc508d04d9cb9b857cda
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:df7926f42d8a2b403f97bb977e1483ffe401ff5db4709b2b3213d1fe4246ebd9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:df7926f42d8a2b403f97bb977e1483ffe401ff5db4709b2b3213d1fe4246ebd9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:df7926f42d8a2b403f97bb977e1483ffe401ff5db4709b2b3213d1fe4246ebd9
+  rationale: Finding a grandmother's name beside a plow mark on old bamboo strips warmly retrieves membership and
+    binds all twenty strokes.
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='籍']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-7c4d
+    occurrence: kvg:07c4d-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
+  - structure: kv-7c4d
+    occurrence: kvg:07c4d-g5
+    labelClaim: visual-u8012-plough
+    authoredForm: 耒
+    crosswalk: null
+  - structure: kv-7c4d
     occurrence: kvg:07c4d-g9
     labelClaim: visual-u6614-long-ago
     authoredForm: 昔
     crosswalk: null
-  - structure: kv-7c4d
-    occurrence: kvg:07c4d-g8
-    labelClaim: visual-u6728-tree
-    authoredForm: 木
-    crosswalk: null
   fiction: true
-  textRevision: fbfd3d8ac6a602e07dafe4b1895f32b1c33419ef6df191fb94f7eebbfcf4b85a
+  textRevision: 7013b768987ff23b2d2e85110728ae60a1643eb6c9ad45d90b2c67a765c6821f

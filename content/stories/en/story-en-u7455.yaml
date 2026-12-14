@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 瑕
   codepoint: U+7455
-revision: 49ddd26de92723d2ed78fbd45fe6f287cc882e77fc9b4d95c76e4db94d59dc71
-localizedRevision: 03ff6362ce0f897cd0c339c9937499a529ca23400f8cdb355e9350e980d8bde7
+revision: d8bfd3355b4b496d4f431a8f83427369f07f2916a364dce9819c51b263bffff8
+localizedRevision: 3ac5364c1c04e9a27e3427493b8fd87b41f17d2493e394752ae63491b8587c03
 status: approved
-claimText: A bent prong on the jeweler's crossed tongs leaves a scratch on the stone. She turns it under the lamp
-  and the little flaw flashes into view.
+claimText: The jeweler’s tongs cross at the hinge. I turn the jade with the bent tip. A fine crack catches the light,
+  the only flaw in the stone.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-7455
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:07455-g1; strokes=kvg:07455-s1,kvg:07455-s2,kvg:07455-s3,kvg:07455-s4
+- reference: kanjivg-7455
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:07455-g3; strokes=kvg:07455-s12,kvg:07455-s13
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 49ddd26de92723d2ed78fbd45fe6f287cc882e77fc9b4d95c76e4db94d59dc71
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ad9b9fde2bd6a3834b1d269d1893cd8cac6f20818453f67b07d8feb83390de2d
-  rationale: The bent end of the crossed tongs makes the flaw it later reveals.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: d8bfd3355b4b496d4f431a8f83427369f07f2916a364dce9819c51b263bffff8
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ad9b9fde2bd6a3834b1d269d1893cd8cac6f20818453f67b07d8feb83390de2d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ad9b9fde2bd6a3834b1d269d1893cd8cac6f20818453f67b07d8feb83390de2d
+  rationale: Jeweler’s crossed bent-tip tongs inspecting a cracked jade stone capture both cues accurately and retrieve
+    the classic jade-flaw meaning.
 story:
   locale: en
   originality: original
@@ -40,9 +45,14 @@ story:
   targetSelector: character[literal='瑕']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-7455
+    occurrence: kvg:07455-g1
+    labelClaim: visual-u7389-jade
+    authoredForm: 王
+    crosswalk: null
+  - structure: kv-7455
     occurrence: kvg:07455-g3
     labelClaim: visual-u53c8-stroke-cue
     authoredForm: 又
     crosswalk: null
   fiction: true
-  textRevision: 03ff6362ce0f897cd0c339c9937499a529ca23400f8cdb355e9350e980d8bde7
+  textRevision: 3ac5364c1c04e9a27e3427493b8fd87b41f17d2493e394752ae63491b8587c03

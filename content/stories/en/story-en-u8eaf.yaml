@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 躯
   codepoint: U+8EAF
-revision: ddefc83ef88cdc4d3789545b7e95e67f02771323703bfd8bbb6b39593011cc1f
-localizedRevision: 9257e3d01c7741c86f0f7df8aae55364a6140f0268004d73d941b5ba2af1aefe
+revision: 0c83533eb18a6003a5c6f5b30cfbd1f92e80b6e83944e712cf0da91789a195d5
+localizedRevision: 347686f5f0546c21e3767a03ac7ae6544baaf4c6c945b770e99ea3b785ea8a1c
 status: approved
-claimText: The tailor lays two tapes across the mannequin's body, one from each shoulder to the opposite hip. The
-  crossed tapes stay in place when he takes the jacket off.
+claimText: Two strips of tape cross on the striped body of the dressmaker’s dummy. I run another tape diagonally
+  up its side to measure the fit.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-8eaf
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:08eaf-g1; strokes=kvg:08eaf-s1,kvg:08eaf-s2,kvg:08eaf-s3,kvg:08eaf-s4,kvg:08eaf-s5,kvg:08eaf-s6,kvg:08eaf-s7
+- reference: kanjivg-8eaf
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:08eaf-g4; strokes=kvg:08eaf-s10,kvg:08eaf-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: ddefc83ef88cdc4d3789545b7e95e67f02771323703bfd8bbb6b39593011cc1f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:637f3ceaa0efc04a82e07f45607409b13a3c80d8980de9c2e8c7c6f22a6b428f
-  rationale: The crossed tapes map diagonals across the mannequin’s whole body.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 0c83533eb18a6003a5c6f5b30cfbd1f92e80b6e83944e712cf0da91789a195d5
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:637f3ceaa0efc04a82e07f45607409b13a3c80d8980de9c2e8c7c6f22a6b428f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:637f3ceaa0efc04a82e07f45607409b13a3c80d8980de9c2e8c7c6f22a6b428f
+  rationale: Crossed tape and a rising diagonal tape on a striped dressmaker's dummy faithfully depict both cues
+    and retrieve body.
 story:
   locale: en
   originality: original
@@ -40,9 +45,14 @@ story:
   targetSelector: character[literal='躯']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-8eaf
+    occurrence: kvg:08eaf-g1
+    labelClaim: visual-u8eab-priority-drawing
+    authoredForm: 身
+    crosswalk: null
+  - structure: kv-8eaf
     occurrence: kvg:08eaf-g4
     labelClaim: visual-u4e42-stroke-cue
     authoredForm: 乂
     crosswalk: null
   fiction: true
-  textRevision: 9257e3d01c7741c86f0f7df8aae55364a6140f0268004d73d941b5ba2af1aefe
+  textRevision: 347686f5f0546c21e3767a03ac7ae6544baaf4c6c945b770e99ea3b785ea8a1c

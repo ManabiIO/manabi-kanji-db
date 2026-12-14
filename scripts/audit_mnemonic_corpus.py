@@ -79,12 +79,23 @@ def check_scene(card, drawing, seen):
         raise ValueError(f"empty, repeated or answer-revealing scene for {c}")
     seen.add(normalized)
     groups = {g["id"]: g for g in drawing["groups"]}
+    bound_ids = {cue["group"] for cue in card["cues"]}
     bound = set()
     for cue in card["cues"]:
         g = groups[cue["group"]]
         attrs = g["attributes"]
-        if attrs.get("element") != cue["form"] or attrs.get("part") or not g["strokes"]:
+        if attrs.get("element") != cue["form"] or not g["strokes"]:
             raise ValueError(f"wrong or split group for {c}")
+        if attrs.get("part"):
+            siblings = [
+                other["id"]
+                for other in drawing["groups"]
+                if other.get("parent") == g.get("parent")
+                and other["attributes"].get("element") == attrs.get("element")
+                and other["attributes"].get("part")
+            ]
+            if len(siblings) < 2 or not set(siblings) <= bound_ids:
+                raise ValueError(f"wrong or split group for {c}")
         if bound.intersection(g["strokes"]):
             raise ValueError(f"overlapping groups for {c}")
         bound.update(g["strokes"])
@@ -119,7 +130,12 @@ def summarize(cards):
 
 def screen(conn, directory):
     before = {r["character"]: r for r in audit(conn)["characters"]}
-    claims, labels = contrast_claims(conn)
+    try:
+        claims, labels = contrast_claims(conn)
+    except ValueError as exc:
+        if "no contrast candidates" not in str(exc):
+            raise
+        claims, labels = {}, {}
     if not claims.keys() <= before.keys():
         raise ValueError("candidate lacks an approved counterpart")
     sources = {ref: (source, digest) for ref, source, digest in

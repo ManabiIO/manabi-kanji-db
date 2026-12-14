@@ -5,44 +5,54 @@ subject:
   type: character
   literal: 筆
   codepoint: U+7B46
-revision: 21924383171a0bbf1ebca5f7af7d3dc348b1fb19a3d33c3cc17b77d5bd322a69
-localizedRevision: 1a939bf5bc2bdccf8927cc51c46a66ca6ee053c256e61b72ba753fed801139de
+revision: 00b5517e4b6fd5dbbc245a9fff6e5282a2e0d4015901381aae7a8762812ce318
+localizedRevision: 7d1b560fc6c35d6be14d4f11058a6b7c0bc7919de54d11b02048e36be90ac560
 status: approved
-claimText: The sign painter needs a springy brush for the nostrils on the pig’s head. She dips its tip once and
-  paints both in a single pull.
+claimText: I dip my writing brush too deep. Ink creeps up the hollow bamboo handle and dots the page when I lift
+  it.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='筆']/reading_meaning/rmgroup[1]/meaning[3]
+  selector: character[literal='筆']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-7b46
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:07b46-g5; strokes=kvg:07b46-s7,kvg:07b46-s8,kvg:07b46-s9
+  selector: kvg:07b46-g1; strokes=kvg:07b46-s1,kvg:07b46-s2,kvg:07b46-s3,kvg:07b46-s4,kvg:07b46-s5,kvg:07b46-s6
+- reference: kanjivg-7b46
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07b46-g4; strokes=kvg:07b46-s10,kvg:07b46-s11,kvg:07b46-s12,kvg:07b46-s7,kvg:07b46-s8,kvg:07b46-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 21924383171a0bbf1ebca5f7af7d3dc348b1fb19a3d33c3cc17b77d5bd322a69
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be913516d12e2e25060aad9bb903261208b1bd051bf2f5b605f0e0ae2f801c2e
-  rationale: Painting the pig's detailed nostrils gives the springy brush a specific task and outcome.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 00b5517e4b6fd5dbbc245a9fff6e5282a2e0d4015901381aae7a8762812ce318
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be913516d12e2e25060aad9bb903261208b1bd051bf2f5b605f0e0ae2f801c2e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be913516d12e2e25060aad9bb903261208b1bd051bf2f5b605f0e0ae2f801c2e
+  rationale: Ink creeping up a hollow bamboo writing-brush handle replaces the odd pig’s-head cue, covers all twelve
+    strokes, and fits Japanese usage.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='筆']/reading_meaning/rmgroup[1]/meaning[3]
+  targetSelector: character[literal='筆']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-7b46
-    occurrence: kvg:07b46-g5
-    labelClaim: visual-u2e95-ka-radical
-    authoredForm: ⺕
+    occurrence: kvg:07b46-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
+  - structure: kv-7b46
+    occurrence: kvg:07b46-g4
+    labelClaim: visual-u807f-radical-cue
+    authoredForm: 聿
     crosswalk: null
   fiction: true
-  textRevision: 1a939bf5bc2bdccf8927cc51c46a66ca6ee053c256e61b72ba753fed801139de
+  textRevision: 7d1b560fc6c35d6be14d4f11058a6b7c0bc7919de54d11b02048e36be90ac560

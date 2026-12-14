@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 捨
   codepoint: U+6368
-revision: 70d35a122303336f650a52f1603758f68d0b1695ab41dc1f86a4c0e801a5f167
-localizedRevision: 6f594f03adc2b4bae49619c06aeab6b0892540ce74306f01c00bc03438ca5c23
+revision: a236c5d83805ddb22cc2fd990a4fb79aac37580fbf1f5d04048f0fc7e3539917
+localizedRevision: 823f57632dd62e992472c73e3c608938fff2b4397fa6003b65be17a280af5b20
 status: approved
-claimText: My hand hovers over the bin with my old good-luck charm. I throw it away and hear the tiny horseshoe
-  hit the bottom.
+claimText: A stubborn person shakes the old good-luck charm out of his hand straight into the trash bin. He decides
+  to throw away his superstitions and rely on practice instead.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-6368
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06368-g3; strokes=kvg:06368-s4,kvg:06368-s5
+- reference: kanjivg-6368
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:06368-g4; strokes=kvg:06368-s10,kvg:06368-s11,kvg:06368-s6,kvg:06368-s7,kvg:06368-s8,kvg:06368-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 70d35a122303336f650a52f1603758f68d0b1695ab41dc1f86a4c0e801a5f167
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ee0583d7ccecdcfb1bc883c6d46d33d93d83629ba4ea0c48c89084a3c7e41bc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ee0583d7ccecdcfb1bc883c6d46d33d93d83629ba4ea0c48c89084a3c7e41bc
-  rationale: The hand releases a tangible good-luck charm into the bin, with its sound confirming disposal.
+  reviewer: Antigravity independent editorial reviewer agent (competitive audit)
+  reviewedAt: '2026-12-14'
+  claimRevision: a236c5d83805ddb22cc2fd990a4fb79aac37580fbf1f5d04048f0fc7e3539917
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ee0583d7ccecdcfb1bc883c6d46d33d93d83629ba4ea0c48c89084a3c7e41bc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ee0583d7ccecdcfb1bc883c6d46d33d93d83629ba4ea0c48c89084a3c7e41bc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ee0583d7ccecdcfb1bc883c6d46d33d93d83629ba4ea0c48c89084a3c7e41bc
+  rationale: Adds the missing person cue naturally with hand and good luck in a vivid, concrete action that clearly
+    retrieves throw away.
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 扌
     crosswalk: null
   - structure: kv-6368
+    occurrence: kvg:06368-g3
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  - structure: kv-6368
     occurrence: kvg:06368-g4
     labelClaim: visual-u5409-good-luck
     authoredForm: 吉
     crosswalk: null
   fiction: true
-  textRevision: 6f594f03adc2b4bae49619c06aeab6b0892540ce74306f01c00bc03438ca5c23
+  textRevision: 823f57632dd62e992472c73e3c608938fff2b4397fa6003b65be17a280af5b20

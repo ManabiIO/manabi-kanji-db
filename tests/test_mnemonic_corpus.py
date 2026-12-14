@@ -35,6 +35,44 @@ class CorpusScreenTests(unittest.TestCase):
                 self.record["groups"][0]["attributes"] = attrs
                 check_scene(self.card, self.record, set())
 
+    def test_paired_split_component_passes_when_all_parts_are_bound(self):
+        self.record["groups"][0]["attributes"] = {"element": "木", "part": "1"}
+        self.record["groups"][1]["attributes"] = {"element": "木", "part": "2"}
+        check_scene(self.card, self.record, set())
+        half_card = describe_card(self.record, [("l", "木", "")], [("tree", "tree")])
+        with self.assertRaisesRegex(ValueError, "wrong or split"):
+            check_scene(half_card, self.record, set())
+
+    def test_approved_english_stories_have_no_leaks_duplicates_or_stroke_overlaps(self):
+        import hashlib
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        root = Path(__file__).resolve().parents[1]
+        seen = {}
+        count = 0
+        for path in sorted((root / "content/stories/en").glob("*.yaml")):
+            claim = load(path)
+            if claim["status"] != "approved":
+                continue
+            count += 1
+            literal = claim["subject"]["literal"]
+            text = claim["claimText"]
+            self.assertNotIn(literal, text, f"answer-revealing story for {literal}")
+            digest = hashlib.sha256(text.encode("utf-8")).hexdigest()
+            self.assertEqual(claim["localizedRevision"], digest, claim["id"])
+            self.assertEqual(claim["story"]["textRevision"], digest, claim["id"])
+            normalized = " ".join(text.casefold().split())
+            self.assertNotIn(normalized, seen, f"duplicate story text: {literal} vs {seen.get(normalized)}")
+            seen[normalized] = literal
+            strokes = set()
+            for item in claim["evidence"]:
+                if item["supportType"] == "exact-component-occurrence":
+                    bound = set(item["selector"].split("; strokes=")[1].split(","))
+                    self.assertFalse(strokes & bound, f"overlapping strokes in {literal}: {strokes & bound}")
+                    strokes.update(bound)
+        self.assertGreaterEqual(count, 3636)
+
     def test_compare_visible_cues_only_to_the_same_groups_meaning(self):
         left, right = self.card["cues"]
         self.assertEqual((left["label"], left["meaningLabel"]), ("tree", "wood"))

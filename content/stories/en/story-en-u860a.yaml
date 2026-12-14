@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 蘊
   codepoint: U+860A
-revision: c0eaaf31101820304cd718b4a448a8c55c08169c658a03753de42734c5ced5a2
-localizedRevision: fcddd2358f3d2cea5667a53513add895c4f51892a7423bcd03c735a3e22b3fa6
+revision: fe6154f7531b716a7f12478c73e3cada000c0de847271ad7bf2071556e8e82ee
+localizedRevision: 5c3ab118065524618fc4ad4c72ce5e68b13e43fa1c3fb7310eeb665031bd3f31
 status: approved
-claimText: After the picnic, I pile up the plates on the grass. By the time I reach the last one the stack is leaning.
+claimText: Inside the shed’s outer enclosure, a careful person ties bundles of dried grass with linen thread and
+  stacks them beside an earthenware plate. Autumn harvests pile up until the rafters creak.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,31 @@ evidence:
 - reference: kanjivg-860a
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0860a-g3; strokes=kvg:0860a-s4,kvg:0860a-s5,kvg:0860a-s6,kvg:0860a-s7,kvg:0860a-s8,kvg:0860a-s9
+- reference: kanjivg-860a
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0860a-g6; strokes=kvg:0860a-s10,kvg:0860a-s11
+- reference: kanjivg-860a
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:0860a-g8; strokes=kvg:0860a-s14
+- reference: kanjivg-860a
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
+  selector: kvg:0860a-g7; strokes=kvg:0860a-s12,kvg:0860a-s13
+- reference: kanjivg-860a
+  claimField: story.occurrences[5]
+  supportType: exact-component-occurrence
   selector: kvg:0860a-g9; strokes=kvg:0860a-s15,kvg:0860a-s16,kvg:0860a-s17,kvg:0860a-s18,kvg:0860a-s19
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: c0eaaf31101820304cd718b4a448a8c55c08169c658a03753de42734c5ced5a2
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1d855cd04e0e32c541fc2db14fbb393dc7ec68624a58b3dd584d5c5bc621d3b5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1d855cd04e0e32c541fc2db14fbb393dc7ec68624a58b3dd584d5c5bc621d3b5
-  rationale: The pile of plates grows on the grass until it leans, showing the target action.
+  reviewer: Antigravity independent editorial reviewer agent (competitive audit)
+  reviewedAt: '2026-12-14'
+  claimRevision: fe6154f7531b716a7f12478c73e3cada000c0de847271ad7bf2071556e8e82ee
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1d855cd04e0e32c541fc2db14fbb393dc7ec68624a58b3dd584d5c5bc621d3b5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1d855cd04e0e32c541fc2db14fbb393dc7ec68624a58b3dd584d5c5bc621d3b5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1d855cd04e0e32c541fc2db14fbb393dc7ec68624a58b3dd584d5c5bc621d3b5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1d855cd04e0e32c541fc2db14fbb393dc7ec68624a58b3dd584d5c5bc621d3b5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1d855cd04e0e32c541fc2db14fbb393dc7ec68624a58b3dd584d5c5bc621d3b5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1d855cd04e0e32c541fc2db14fbb393dc7ec68624a58b3dd584d5c5bc621d3b5
+  rationale: Integrates thread, person, and paired outer enclosure alongside grass and plate in a concrete autumn-harvest
+    scene that retrieves pile up.
 story:
   locale: en
   originality: original
@@ -48,9 +66,29 @@ story:
     authoredForm: 艹
     crosswalk: null
   - structure: kv-860a
+    occurrence: kvg:0860a-g3
+    labelClaim: visual-u7cf8-thread
+    authoredForm: 糸
+    crosswalk: null
+  - structure: kv-860a
+    occurrence: kvg:0860a-g6
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
+    crosswalk: null
+  - structure: kv-860a
+    occurrence: kvg:0860a-g8
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
+    crosswalk: null
+  - structure: kv-860a
+    occurrence: kvg:0860a-g7
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  - structure: kv-860a
     occurrence: kvg:0860a-g9
     labelClaim: visual-u76bf-radical-cue
     authoredForm: 皿
     crosswalk: null
   fiction: true
-  textRevision: fcddd2358f3d2cea5667a53513add895c4f51892a7423bcd03c735a3e22b3fa6
+  textRevision: 5c3ab118065524618fc4ad4c72ce5e68b13e43fa1c3fb7310eeb665031bd3f31

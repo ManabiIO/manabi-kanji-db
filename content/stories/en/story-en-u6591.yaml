@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 斑
   codepoint: U+6591
-revision: 8b1cfabf54bb3e1f5bd058799f3fedb6bd7d47727141876ca4c6211a36507f67
-localizedRevision: dd6bd06c5c60ff5e406b05542f36ce134891c2c45aca72392cf55017ba535e63
+revision: 66efffa9b412a343d0e55b9a765fce21c2a47e756b940c015d4d90f7f37a23d5
+localizedRevision: fe83c2f14382b2e45edbd98d8f2c070f6c5aa81d2dd7b038f6031e60ba2f1c4c
 status: approved
-claimText: Black spots cover the letters on the old sign. One little dot even turns an open O into a filled circle.
+claimText: Two jade tiles frame the letters on a sign. A black spot on the left tile rubs off. The matching spot
+  on the right runs deep into the stone.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,14 +25,23 @@ evidence:
 - reference: kanjivg-6591
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:06591-g1; strokes=kvg:06591-s1,kvg:06591-s2,kvg:06591-s3,kvg:06591-s4
+- reference: kanjivg-6591
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:06591-g3; strokes=kvg:06591-s5,kvg:06591-s6,kvg:06591-s7,kvg:06591-s8
+- reference: kanjivg-6591
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06591-g6; strokes=kvg:06591-s10,kvg:06591-s11,kvg:06591-s12,kvg:06591-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 8b1cfabf54bb3e1f5bd058799f3fedb6bd7d47727141876ca4c6211a36507f67
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7fa9ab8231c101858cb396bba5bb7ea7e14cda31e190207ab52950390a26048c
-  rationale: The spot even changes the appearance of an individual letter.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 66efffa9b412a343d0e55b9a765fce21c2a47e756b940c015d4d90f7f37a23d5
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7fa9ab8231c101858cb396bba5bb7ea7e14cda31e190207ab52950390a26048c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7fa9ab8231c101858cb396bba5bb7ea7e14cda31e190207ab52950390a26048c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7fa9ab8231c101858cb396bba5bb7ea7e14cda31e190207ab52950390a26048c
+  rationale: Spatial sign scene binds both jade tiles separately around letters, clearly retrieving spot across
+    twelve strokes and aligning with 斑点.
 story:
   locale: en
   originality: original
@@ -39,9 +49,19 @@ story:
   targetSelector: character[literal='斑']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-6591
+    occurrence: kvg:06591-g1
+    labelClaim: visual-u7389-jade
+    authoredForm: 王
+    crosswalk: null
+  - structure: kv-6591
     occurrence: kvg:06591-g3
     labelClaim: visual-u6587-radical-cue
     authoredForm: 文
     crosswalk: null
+  - structure: kv-6591
+    occurrence: kvg:06591-g6
+    labelClaim: visual-u7389-jade
+    authoredForm: 王
+    crosswalk: null
   fiction: true
-  textRevision: dd6bd06c5c60ff5e406b05542f36ce134891c2c45aca72392cf55017ba535e63
+  textRevision: fe83c2f14382b2e45edbd98d8f2c070f6c5aa81d2dd7b038f6031e60ba2f1c4c

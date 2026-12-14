@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 哮
   codepoint: U+54EE
-revision: 5fb2073594ee915b65ed907c5148d7649a8871a5b03537d30a80871f49bc8b32
-localizedRevision: e2c45436be6f5cd3aafae2976d76d9b552ebc938738437a1a464ace364a3dd2b
+revision: 530b79fa75f60f7feb5862f852e412388b12e5513e2ad70bc69f7bde9a618904
+localizedRevision: 86539407679eab286dafa5a69b953ff6690556bf4be6539e6a223801eba7d2a6
 status: approved
-claimText: A child opens her mouth wide and roars at the cardboard lion. Her little brother laughs when the sound
-  echoes back.
+claimText: A child molds a tiny lion out of soil. When she opens its mouth, a roar rattles the windows.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +28,19 @@ evidence:
 - reference: kanjivg-54ee
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:054ee-g4; strokes=kvg:054ee-s4,kvg:054ee-s5,kvg:054ee-s6
+- reference: kanjivg-54ee
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:054ee-g5; strokes=kvg:054ee-s10,kvg:054ee-s8,kvg:054ee-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 5fb2073594ee915b65ed907c5148d7649a8871a5b03537d30a80871f49bc8b32
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:11578a8c76970277046394c287bfb19af4db9d60aca1ceb2452ab272ca19de0f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:11578a8c76970277046394c287bfb19af4db9d60aca1ceb2452ab272ca19de0f
-  rationale: The child’s wide mouth produces a roar loud enough to echo from the lion prop.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 530b79fa75f60f7feb5862f852e412388b12e5513e2ad70bc69f7bde9a618904
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:11578a8c76970277046394c287bfb19af4db9d60aca1ceb2452ab272ca19de0f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:11578a8c76970277046394c287bfb19af4db9d60aca1ceb2452ab272ca19de0f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:11578a8c76970277046394c287bfb19af4db9d60aca1ceb2452ab272ca19de0f
+  rationale: Imaginative tiny soil-lion scene binds child, soil, and mouth causally to retrieve roar while clearly
+    separating 哮 from 吼.
 story:
   locale: en
   originality: original
@@ -49,9 +53,14 @@ story:
     authoredForm: 口
     crosswalk: null
   - structure: kv-54ee
+    occurrence: kvg:054ee-g4
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
+  - structure: kv-54ee
     occurrence: kvg:054ee-g5
     labelClaim: visual-u5b50-child
     authoredForm: 子
     crosswalk: null
   fiction: true
-  textRevision: e2c45436be6f5cd3aafae2976d76d9b552ebc938738437a1a464ace364a3dd2b
+  textRevision: 86539407679eab286dafa5a69b953ff6690556bf4be6539e6a223801eba7d2a6

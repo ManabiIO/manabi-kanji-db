@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 朴
   codepoint: U+6734
-revision: 699f15749b0e984e3e72ed0c49183cea803c5422f26ef84af38185aa8976e697
-localizedRevision: a15576f5777489f78fdb8eab50b42a67bf22971c9a57a327c0761f7b0863f24b
+revision: d3e83a890fef25cb3fe86cdc15f200cced97900d130d6f2a2cfd0306b96b7ffc
+localizedRevision: a4f13186c7317d8d65cc39c0ffbac28005c900c717d57c8941296822d6bcd96c
 status: approved
-claimText: The chair is a plain slice of tree trunk on three legs. No paint or carving hides the rings in the seat.
+claimText: Every tree on the painted screen drips with gold except one. It’s so plain that a straight trunk and
+  one short branch to the right are all you see.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:06734-g1; strokes=kvg:06734-s1,kvg:06734-s2,kvg:06734-s3,kvg:06734-s4
+- reference: kanjivg-6734
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06734-g2; strokes=kvg:06734-s5,kvg:06734-s6
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 699f15749b0e984e3e72ed0c49183cea803c5422f26ef84af38185aa8976e697
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e4c9a5d6cfda432e1260a7ca9fd9d3d9371137f4d20ac5593bd407664ff2d074
-  rationale: The undecorated chair shows the tree rings and makes plainness visible.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: d3e83a890fef25cb3fe86cdc15f200cced97900d130d6f2a2cfd0306b96b7ffc
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e4c9a5d6cfda432e1260a7ca9fd9d3d9371137f4d20ac5593bd407664ff2d074|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e4c9a5d6cfda432e1260a7ca9fd9d3d9371137f4d20ac5593bd407664ff2d074
+  rationale: Contrasting an unadorned trunk-and-branch against gilded trees vividly retrieves plain, covers all
+    six strokes, and stays distinct from neighbor 棹.
 story:
   locale: en
   originality: original
@@ -43,5 +49,10 @@ story:
     labelClaim: visual-u6728-tree
     authoredForm: 木
     crosswalk: null
+  - structure: kv-6734
+    occurrence: kvg:06734-g2
+    labelClaim: visual-u535c-priority-drawing
+    authoredForm: 卜
+    crosswalk: null
   fiction: true
-  textRevision: a15576f5777489f78fdb8eab50b42a67bf22971c9a57a327c0761f7b0863f24b
+  textRevision: a4f13186c7317d8d65cc39c0ffbac28005c900c717d57c8941296822d6bcd96c

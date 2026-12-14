@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 傅
   codepoint: U+5085
-revision: 32253b3fefa5855520da4013802e1614846d5e06314daee9ed0d3afa893272d8
-localizedRevision: a9c1ee6c746dce7274ceaf3a11b9689c59f8467bfb0c0738d0214025209595e7
+revision: 34cd1427a480f00f6a23ada02579ab353aa56fc6e2357134a5a77394a6610a3b
+localizedRevision: 0694341b4753071f4b1846b087e31ec0eae2a4f595dda8c06b0b07a7d321d524
 status: approved
-claimText: A person returns after school to work with her tutor. He sets out two new questions each time she can
-  explain an old answer.
+claimText: For the first time I can read the ruler. The person who tutors me covers all but the first inch and asks
+  me to find the halfway mark.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,22 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:05085-g1; strokes=kvg:05085-s1,kvg:05085-s2
+- reference: kanjivg-5085
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05085-g3; strokes=kvg:05085-s3,kvg:05085-s4,kvg:05085-s5,kvg:05085-s6,kvg:05085-s7,kvg:05085-s8,kvg:05085-s9
+- reference: kanjivg-5085
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05085-g8; strokes=kvg:05085-s10,kvg:05085-s11,kvg:05085-s12
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 32253b3fefa5855520da4013802e1614846d5e06314daee9ed0d3afa893272d8
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b9c24e88342aae0dd44d8046e5d38d026eb0b2d1e326ef43e1adcc0a81ec1bbb
-  rationale: The person returns to a tutor who increases the challenge after each successful explanation.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 34cd1427a480f00f6a23ada02579ab353aa56fc6e2357134a5a77394a6610a3b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b9c24e88342aae0dd44d8046e5d38d026eb0b2d1e326ef43e1adcc0a81ec1bbb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b9c24e88342aae0dd44d8046e5d38d026eb0b2d1e326ef43e1adcc0a81ec1bbb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b9c24e88342aae0dd44d8046e5d38d026eb0b2d1e326ef43e1adcc0a81ec1bbb
+  rationale: Concrete ruler lesson weaves person, for the first time, and inch causally together, clearly retrieving
+    tutor across twelve strokes.
 story:
   locale: en
   originality: original
@@ -44,5 +53,15 @@ story:
     labelClaim: visual-u4ebb-person
     authoredForm: 亻
     crosswalk: null
+  - structure: kv-5085
+    occurrence: kvg:05085-g3
+    labelClaim: visual-u752b-for-the-first-time
+    authoredForm: 甫
+    crosswalk: null
+  - structure: kv-5085
+    occurrence: kvg:05085-g8
+    labelClaim: visual-u5bf8-inch
+    authoredForm: 寸
+    crosswalk: null
   fiction: true
-  textRevision: a9c1ee6c746dce7274ceaf3a11b9689c59f8467bfb0c0738d0214025209595e7
+  textRevision: 0694341b4753071f4b1846b087e31ec0eae2a4f595dda8c06b0b07a7d321d524

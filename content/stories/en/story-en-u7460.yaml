@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 瑠
   codepoint: U+7460
-revision: 2ee676a1d1ab9ab00dbb1cdea262a0016269fe1e9d0bc33957889e469c4962c2
-localizedRevision: 79730ee028c09e5961f2c8c858b44fefe1d6c7adafda65ef80102a1d43c8e808
+revision: ebad866faaad767338351c6202cd5ab5bfdd903857b08bb4726774f0411d37aa
+localizedRevision: a013c498879e3a8bb5b7714c7b89d53377a8590bb242a5614671553eb0a8307d
 status: approved
-claimText: The rice farmer finds a blue stone beside the field. A jeweler brushes away the mud and recognizes its
-  gold-flecked blue as lapis lazuli.
+claimText: The farmer finds two stones in a rice field. The green one is jade. The deep blue one flecked with gold
+  is lapis lazuli.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-7460
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:07460-g1; strokes=kvg:07460-s1,kvg:07460-s2,kvg:07460-s3,kvg:07460-s4
+- reference: kanjivg-7460
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:07460-g7; strokes=kvg:07460-s10,kvg:07460-s11,kvg:07460-s12,kvg:07460-s13,kvg:07460-s14
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 2ee676a1d1ab9ab00dbb1cdea262a0016269fe1e9d0bc33957889e469c4962c2
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6b90a30afbb363b05b2c70477e3c738f909c19c086cfadc9472e8554abe6bdc4
-  rationale: The rice field yields the recognizable flecked blue stone.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: ebad866faaad767338351c6202cd5ab5bfdd903857b08bb4726774f0411d37aa
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6b90a30afbb363b05b2c70477e3c738f909c19c086cfadc9472e8554abe6bdc4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6b90a30afbb363b05b2c70477e3c738f909c19c086cfadc9472e8554abe6bdc4
+  rationale: Contrasting jade and gold-flecked blue lapis lazuli found in a rice field cleanly binds both cues and
+    distinguishes 瑠 from 璃.
 story:
   locale: en
   originality: original
@@ -40,9 +45,14 @@ story:
   targetSelector: character[literal='瑠']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-7460
+    occurrence: kvg:07460-g1
+    labelClaim: visual-u7389-jade
+    authoredForm: 王
+    crosswalk: null
+  - structure: kv-7460
     occurrence: kvg:07460-g7
     labelClaim: visual-u7530-rice-field
     authoredForm: 田
     crosswalk: null
   fiction: true
-  textRevision: 79730ee028c09e5961f2c8c858b44fefe1d6c7adafda65ef80102a1d43c8e808
+  textRevision: a013c498879e3a8bb5b7714c7b89d53377a8590bb242a5614671553eb0a8307d

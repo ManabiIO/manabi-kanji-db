@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 頷
   codepoint: U+9837
-revision: 154aa89a855d2448de8ebe7da4400c8fe146f84edb3d84b237c838f87b679d03
-localizedRevision: 6ffdb67559b1f002bc3da0a739c06f95640684aaa0cc7562d9c34b75bde77794
+revision: c82c6681f4cbdf501b61e9bbba7bed04e9fca0af22377024c850b962cdb25546
+localizedRevision: 8d87d7a79244ee91a12f5d9a254fa28809722041ce423c0f8bb6c9318f8295e8
 status: approved
-claimText: The shell player holds the conch to her mouth and plays one note. The bandleader nods approval and gives
-  her the solo.
+claimText: The person tasting my soup takes a second spoonful. With her mouth still full, she nods her head in approval.
+  I put the recipe on the menu.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-9837
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09837-g9; strokes=kvg:09837-s10,kvg:09837-s11,kvg:09837-s12,kvg:09837-s13,kvg:09837-s14,kvg:09837-s15,kvg:09837-s16
+  selector: kvg:09837-g3; strokes=kvg:09837-s1,kvg:09837-s2
 - reference: kanjivg-9837
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:09837-g6; strokes=kvg:09837-s5,kvg:09837-s6,kvg:09837-s7
+- reference: kanjivg-9837
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09837-g7; strokes=kvg:09837-s10,kvg:09837-s11,kvg:09837-s12,kvg:09837-s13,kvg:09837-s14,kvg:09837-s15,kvg:09837-s16,kvg:09837-s8,kvg:09837-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 154aa89a855d2448de8ebe7da4400c8fe146f84edb3d84b237c838f87b679d03
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5ca6ce5a42b00684c2a8b941aa1e9c74133a1ad225d3a997e020fe5bb30611c0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5ca6ce5a42b00684c2a8b941aa1e9c74133a1ad225d3a997e020fe5bb30611c0
-  rationale: The conch note prompts an actual nod and the solo confirms that the nod expresses approval.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: c82c6681f4cbdf501b61e9bbba7bed04e9fca0af22377024c850b962cdb25546
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5ca6ce5a42b00684c2a8b941aa1e9c74133a1ad225d3a997e020fe5bb30611c0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5ca6ce5a42b00684c2a8b941aa1e9c74133a1ad225d3a997e020fe5bb30611c0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5ca6ce5a42b00684c2a8b941aa1e9c74133a1ad225d3a997e020fe5bb30611c0
+  rationale: Causally links person, full mouth, and nodding head during a soup tasting to retrieve nod approval
+    with stronger cue coverage.
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='頷']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9837
-    occurrence: kvg:09837-g9
-    labelClaim: visual-u8c9d-shell
-    authoredForm: 貝
+    occurrence: kvg:09837-g3
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
     crosswalk: null
   - structure: kv-9837
     occurrence: kvg:09837-g6
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-9837
+    occurrence: kvg:09837-g7
+    labelClaim: visual-u9801-head
+    authoredForm: 頁
+    crosswalk: null
   fiction: true
-  textRevision: 6ffdb67559b1f002bc3da0a739c06f95640684aaa0cc7562d9c34b75bde77794
+  textRevision: 8d87d7a79244ee91a12f5d9a254fa28809722041ce423c0f8bb6c9318f8295e8

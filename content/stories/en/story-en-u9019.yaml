@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 這
   codepoint: U+9019
-revision: a543cb350d48a87778b5948b289afeef323d4ea9af4199979a7d38cd01681430
-localizedRevision: 568576f29e01efa5094ff6fcce11ed5f3cdc652343a19c5c09db1b276c9010cd
+revision: 609a6bccbad6fca651598fe8d83ca74629fcd1f1760549f479f2fd9324da224c
+localizedRevision: b19dad05c2925123f241a4555b711ab2a1487d89d6dcbfa41103174c3880d26c
 status: approved
-claimText: The toy crocodile's mouth opens and shuts as it crawls under the sofa. Soon only the snapping mouth peeks
-  out.
+claimText: Two chalk dots mark the start of a zigzag and sweeping obstacle tunnel where a baby chases every encouraging
+  word from her father. Laughing, she drops to her hands and knees and begins to crawl.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-9019
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09019-g2; strokes=kvg:09019-s5,kvg:09019-s6,kvg:09019-s7
+  selector: kvg:09019-g1; strokes=kvg:09019-s1,kvg:09019-s2,kvg:09019-s3,kvg:09019-s4,kvg:09019-s5,kvg:09019-s6,kvg:09019-s7
+- reference: kanjivg-9019
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09019-g3; strokes=kvg:09019-s10,kvg:09019-s11,kvg:09019-s8,kvg:09019-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: a543cb350d48a87778b5948b289afeef323d4ea9af4199979a7d38cd01681430
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:410530ed099d7569eb2f48d202b19274c3c3419d9d6b6254d9375160fff5a509
-  rationale: The toy’s snapping mouth stays visible as the rest of it crawls out of sight.
+  reviewer: Antigravity independent editorial reviewer agent (competitive audit)
+  reviewedAt: '2026-12-14'
+  claimRevision: 609a6bccbad6fca651598fe8d83ca74629fcd1f1760549f479f2fd9324da224c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:410530ed099d7569eb2f48d202b19274c3c3419d9d6b6254d9375160fff5a509|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:410530ed099d7569eb2f48d202b19274c3c3419d9d6b6254d9375160fff5a509
+  rationale: Smoothly weaves the shape cue and word into a warm baby-and-father obstacle tunnel scene that concretely
+    and vividly retrieves crawl.
 story:
   locale: en
   originality: original
@@ -40,9 +45,14 @@ story:
   targetSelector: character[literal='這']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9019
-    occurrence: kvg:09019-g2
-    labelClaim: visual-u53e3-mouth
-    authoredForm: 口
+    occurrence: kvg:09019-g1
+    labelClaim: visual-u8a00-word
+    authoredForm: 言
+    crosswalk: null
+  - structure: kv-9019
+    occurrence: kvg:09019-g3
+    labelClaim: visual-u8fb6-priority-drawing
+    authoredForm: 辶
     crosswalk: null
   fiction: true
-  textRevision: 568576f29e01efa5094ff6fcce11ed5f3cdc652343a19c5c09db1b276c9010cd
+  textRevision: b19dad05c2925123f241a4555b711ab2a1487d89d6dcbfa41103174c3880d26c

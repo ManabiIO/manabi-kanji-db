@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 竿
   codepoint: U+7AFF
-revision: 0dcf38d12c17b0e735c0fe2d58a88a5bb487934a2a0d29b8f2a15519d1431cd8
-localizedRevision: 4d3fc2698ef396adb4bbf7333912e4a7a65213ff6a0262fee0662eb5775d0881
+revision: 87199d1b92f42eb5ad336563f1ad8cf3119b350dba378395fa3cfd290383b585
+localizedRevision: f507e1d9887102b520942b2526e8571fd5ab22c28a6cb7d82615e83a54fb8f51
 status: approved
-claimText: The gardener lifts a dry pole from the rack to prop up the beans. By autumn the pole has disappeared
-  behind climbing leaves.
+claimText: The washing line snaps. I slide a long bamboo pole through the sleeves and hang the shirts out to dry.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +24,19 @@ evidence:
 - reference: kanjivg-7aff
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:07aff-g1; strokes=kvg:07aff-s1,kvg:07aff-s2,kvg:07aff-s3,kvg:07aff-s4,kvg:07aff-s5,kvg:07aff-s6
+- reference: kanjivg-7aff
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:07aff-g4; strokes=kvg:07aff-s7,kvg:07aff-s8,kvg:07aff-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 0dcf38d12c17b0e735c0fe2d58a88a5bb487934a2a0d29b8f2a15519d1431cd8
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b519cb5fd93acd098c32049c13796a6ed2c8f737793a620fbb6c857db1a87cc5
-  rationale: The dry pole supports the growing bean vines and disappears into their leaves.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 87199d1b92f42eb5ad336563f1ad8cf3119b350dba378395fa3cfd290383b585
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b519cb5fd93acd098c32049c13796a6ed2c8f737793a620fbb6c857db1a87cc5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b519cb5fd93acd098c32049c13796a6ed2c8f737793a620fbb6c857db1a87cc5
+  rationale: Replacing a snapped laundry line with a bamboo drying pole binds all nine strokes naturally and evokes
+    everyday Japanese 物干し竿.
 story:
   locale: en
   originality: original
@@ -40,9 +44,14 @@ story:
   targetSelector: character[literal='竿']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-7aff
+    occurrence: kvg:07aff-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
+  - structure: kv-7aff
     occurrence: kvg:07aff-g4
     labelClaim: visual-u5e72-dry
     authoredForm: 干
     crosswalk: null
   fiction: true
-  textRevision: 4d3fc2698ef396adb4bbf7333912e4a7a65213ff6a0262fee0662eb5775d0881
+  textRevision: f507e1d9887102b520942b2526e8571fd5ab22c28a6cb7d82615e83a54fb8f51

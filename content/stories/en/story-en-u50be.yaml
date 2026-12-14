@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 傾
   codepoint: U+50BE
-revision: 69b146ff83acbc07d6017f55bc7c7224b7301d2a99210c6f618234a287c784c8
-localizedRevision: f8e60afb69406301f1f6b9e728a5b064ca257c489b3dc6ec5632573ccaf06725
+revision: e6cdccc286a77cbd795080210e6f2685b53dde9a4150f397758fc29c589fbba2
+localizedRevision: 6b16ee1a7e9c4eb4b34c92074ce9f563db99b989bb5bed5fea463648a3980171
 status: approved
-claimText: A person tilts the bowl to reach a shell at the bottom. The water runs along the rim and splashes onto
-  her sleeve.
+claimText: A person balances a spoon on the tip of her nose. As her head tilts to one side, the spoon slides into
+  her tea.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-50be
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:050be-g6; strokes=kvg:050be-s10,kvg:050be-s11,kvg:050be-s12,kvg:050be-s13,kvg:050be-s7,kvg:050be-s8,kvg:050be-s9
+  selector: kvg:050be-g3; strokes=kvg:050be-s3,kvg:050be-s4
+- reference: kanjivg-50be
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:050be-g4; strokes=kvg:050be-s10,kvg:050be-s11,kvg:050be-s12,kvg:050be-s13,kvg:050be-s5,kvg:050be-s6,kvg:050be-s7,kvg:050be-s8,kvg:050be-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 69b146ff83acbc07d6017f55bc7c7224b7301d2a99210c6f618234a287c784c8
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:056123878793cedaf5f7c3bac0d693a91962b84f4a61924afd94e11bfb64b5dd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:056123878793cedaf5f7c3bac0d693a91962b84f4a61924afd94e11bfb64b5dd
-  rationale: The shell at the bottom gives the person a reason to tilt the bowl and spill water.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: e6cdccc286a77cbd795080210e6f2685b53dde9a4150f397758fc29c589fbba2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:056123878793cedaf5f7c3bac0d693a91962b84f4a61924afd94e11bfb64b5dd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:056123878793cedaf5f7c3bac0d693a91962b84f4a61924afd94e11bfb64b5dd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:056123878793cedaf5f7c3bac0d693a91962b84f4a61924afd94e11bfb64b5dd
+  rationale: Playful spoon-balancing scene binds person, spoon, and full head cues causally, vividly retrieving
+    tilt while fixing the earlier shell misgrouping.
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 亻
     crosswalk: null
   - structure: kv-50be
-    occurrence: kvg:050be-g6
-    labelClaim: visual-u8c9d-shell
-    authoredForm: 貝
+    occurrence: kvg:050be-g3
+    labelClaim: visual-u5315-spoon
+    authoredForm: 匕
+    crosswalk: null
+  - structure: kv-50be
+    occurrence: kvg:050be-g4
+    labelClaim: visual-u9801-head
+    authoredForm: 頁
     crosswalk: null
   fiction: true
-  textRevision: f8e60afb69406301f1f6b9e728a5b064ca257c489b3dc6ec5632573ccaf06725
+  textRevision: 6b16ee1a7e9c4eb4b34c92074ce9f563db99b989bb5bed5fea463648a3980171

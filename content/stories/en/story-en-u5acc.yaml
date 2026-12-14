@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 嫌
   codepoint: U+5ACC
-revision: 743703b40869df7e1a35ffedb1d04b9cdc5cc472291b3c651f3310699c3dbfea
-localizedRevision: 66538ac142c0e4a6cbda119b791a6fa012a81b6804f85803bdfc9e41cb926aa4
+revision: 0558bf2a10666eadcbd006f0ac0be1efa72eb9caef0f872d8dd0983b525506b1
+localizedRevision: df6a05c6f8f713e5f4d946724d69cd616bc0488b07f693954c80fcf154fd2942
 status: approved
-claimText: A woman tries on a carnival mask shaped like a pig’s head. She frowns, takes it off and pushes
-  it to the bottom of the costume box where she won’t have to see it again.
+claimText: The woman holds two chopsticks straight upright like twin bars in front of her face and pushes the plate
+  away. One grimace makes it obvious how much she dislikes the dish.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root/history_joyo)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-5acc
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05acc-g7; strokes=kvg:05acc-s7,kvg:05acc-s8,kvg:05acc-s9
+  selector: kvg:05acc-g8; strokes=kvg:05acc-s10
+- reference: kanjivg-5acc
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05acc-g9; strokes=kvg:05acc-s11
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic reviewer (/root/random_sample)
-  reviewedAt: '2026-12-04'
-  claimRevision: 743703b40869df7e1a35ffedb1d04b9cdc5cc472291b3c651f3310699c3dbfea
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1a2f42ae10f3af84ec01964bf4b62e05ec283c73c3b6af78ec15b01ca44b2b0f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1a2f42ae10f3af84ec01964bf4b62e05ec283c73c3b6af78ec15b01ca44b2b0f
-  rationale: The exact woman and pig-head groups both act in the scene. Frowning and hiding the unwanted
-    mask show dislike without relying on a gloss.
+  reviewer: Antigravity independent editorial reviewer agent (second pass)
+  reviewedAt: '2026-12-14'
+  claimRevision: 0558bf2a10666eadcbd006f0ac0be1efa72eb9caef0f872d8dd0983b525506b1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1a2f42ae10f3af84ec01964bf4b62e05ec283c73c3b6af78ec15b01ca44b2b0f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1a2f42ae10f3af84ec01964bf4b62e05ec283c73c3b6af78ec15b01ca44b2b0f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1a2f42ae10f3af84ec01964bf4b62e05ec283c73c3b6af78ec15b01ca44b2b0f
+  rationale: Holding two chopsticks straight upright like twin bars while pushing the plate away with a grimace
+    is physically coherent, visually anchors 女 and both 丨 strokes, and causally retrieves 'dislike'.
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: 女
     crosswalk: null
   - structure: kv-5acc
-    occurrence: kvg:05acc-g7
-    authoredForm: ⺕
+    occurrence: kvg:05acc-g8
+    labelClaim: visual-u4e28-stroke-cue
+    authoredForm: 丨
     crosswalk: null
-    labelClaim: visual-u2e95-ka-radical
+  - structure: kv-5acc
+    occurrence: kvg:05acc-g9
+    labelClaim: visual-u4e28-stroke-cue
+    authoredForm: 丨
+    crosswalk: null
   fiction: true
-  textRevision: 66538ac142c0e4a6cbda119b791a6fa012a81b6804f85803bdfc9e41cb926aa4
+  textRevision: df6a05c6f8f713e5f4d946724d69cd616bc0488b07f693954c80fcf154fd2942

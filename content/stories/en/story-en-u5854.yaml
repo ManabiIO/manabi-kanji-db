@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 塔
   codepoint: U+5854
-revision: 188851af48aecea175e3a5a5e1eceb726122e09e0e73101aa0b3e3367cf319b9
-localizedRevision: 2bf796cc20e2eb275573e7c5262a488693bc2d2aa20395902cba6d79e92c1f17
+revision: 65a68ce6321885967f37bf3fb39e33f2dbc9900392a397393a8ed4c3284afce0
+localizedRevision: 156872632d98a7ca245328a05977a9408e840f2cec0e450b66de9c95e1552be3
 status: approved
-claimText: On my model tower the last piece is a cross that fits into a base. I press it home and the roof light
-  comes on.
+claimText: I fit blocks of dried soil together to make a tower. From the top, the tall grass below looks like a
+  lawn.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-5854
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05854-g3; strokes=kvg:05854-s4,kvg:05854-s5,kvg:05854-s6
+- reference: kanjivg-5854
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05854-g4; strokes=kvg:05854-s10,kvg:05854-s11,kvg:05854-s12,kvg:05854-s7,kvg:05854-s8,kvg:05854-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 188851af48aecea175e3a5a5e1eceb726122e09e0e73101aa0b3e3367cf319b9
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2142ac4f9f22783b29eb03aeb40fd7f25cb1d7fe76fe560efe0fc1b216f063ad|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2142ac4f9f22783b29eb03aeb40fd7f25cb1d7fe76fe560efe0fc1b216f063ad
-  rationale: The cross visibly fits into the base to finish the tower.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 65a68ce6321885967f37bf3fb39e33f2dbc9900392a397393a8ed4c3284afce0
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2142ac4f9f22783b29eb03aeb40fd7f25cb1d7fe76fe560efe0fc1b216f063ad|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2142ac4f9f22783b29eb03aeb40fd7f25cb1d7fe76fe560efe0fc1b216f063ad|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2142ac4f9f22783b29eb03aeb40fd7f25cb1d7fe76fe560efe0fc1b216f063ad
+  rationale: Effective height-perspective detail binds soil, fit, and grass naturally while replacing cross-on-a-base
+    and clearly retrieving tower.
 story:
   locale: en
   originality: original
@@ -45,8 +50,13 @@ story:
   occurrences:
   - structure: kv-5854
     occurrence: kvg:05854-g1
-    labelClaim: visual-u571f-stroke-cue
+    labelClaim: visual-u571f-soil
     authoredForm: 土
+    crosswalk: null
+  - structure: kv-5854
+    occurrence: kvg:05854-g3
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
     crosswalk: null
   - structure: kv-5854
     occurrence: kvg:05854-g4
@@ -54,4 +64,4 @@ story:
     authoredForm: 合
     crosswalk: null
   fiction: true
-  textRevision: 2bf796cc20e2eb275573e7c5262a488693bc2d2aa20395902cba6d79e92c1f17
+  textRevision: 156872632d98a7ca245328a05977a9408e840f2cec0e450b66de9c95e1552be3

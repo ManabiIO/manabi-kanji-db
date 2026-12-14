@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 鬨
   codepoint: U+9B28
-revision: 26fec3c02e6c3029bdb415182d8c2f21a48cadf01ea16f17fc82516197e8a862
-localizedRevision: 1fce3adeede6eaedb8cdfbc664e9fc873d8464e7bd35cd483341eb39e69a635c
+revision: 9852dda5746d8758b844f4439c24f10203dd4dc5e573d2cd8ba28720e0a9fbed
+localizedRevision: 225d352214362bcdb30d6b63edf21e91184d4d10ea46475d9056e0ef330bf2eb
 status: approved
-claimText: Eight toy soldiers take up the same war cry onstage. Their shouted call reaches the far side of the square
-  before they start marching.
+claimText: As the curtain rises, two armies of puppets rush into the fight. All the puppeteers shout the same war
+  cry together.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-9b28
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09b28-g8; strokes=kvg:09b28-s15,kvg:09b28-s16
+  selector: kvg:09b28-g1; strokes=kvg:09b28-s1,kvg:09b28-s10,kvg:09b28-s2,kvg:09b28-s3,kvg:09b28-s4,kvg:09b28-s5,kvg:09b28-s6,kvg:09b28-s7,kvg:09b28-s8,kvg:09b28-s9
+- reference: kanjivg-9b28
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09b28-g6; strokes=kvg:09b28-s11,kvg:09b28-s12,kvg:09b28-s13,kvg:09b28-s14,kvg:09b28-s15,kvg:09b28-s16
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 26fec3c02e6c3029bdb415182d8c2f21a48cadf01ea16f17fc82516197e8a862
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b2e45e69baa56981a94138109c9d02c201e6c6478eaec48f863e8fb92d9df3a7
-  rationale: Eight toy soldiers deliver the same war cry as an audible group.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 9852dda5746d8758b844f4439c24f10203dd4dc5e573d2cd8ba28720e0a9fbed
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b2e45e69baa56981a94138109c9d02c201e6c6478eaec48f863e8fb92d9df3a7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b2e45e69baa56981a94138109c9d02c201e6c6478eaec48f863e8fb92d9df3a7
+  rationale: Uses all sixteen strokes via puppets rushing into a fight while puppeteers shout together, cleanly
+    retrieving war cry.
 story:
   locale: en
   originality: original
@@ -40,9 +45,14 @@ story:
   targetSelector: character[literal='鬨']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-9b28
-    occurrence: kvg:09b28-g8
-    labelClaim: visual-u516b-eight
-    authoredForm: 八
+    occurrence: kvg:09b28-g1
+    labelClaim: visual-u9b25-fighting
+    authoredForm: 鬥
+    crosswalk: null
+  - structure: kv-9b28
+    occurrence: kvg:09b28-g6
+    labelClaim: visual-u5171-together
+    authoredForm: 共
     crosswalk: null
   fiction: true
-  textRevision: 1fce3adeede6eaedb8cdfbc664e9fc873d8464e7bd35cd483341eb39e69a635c
+  textRevision: 225d352214362bcdb30d6b63edf21e91184d4d10ea46475d9056e0ef330bf2eb

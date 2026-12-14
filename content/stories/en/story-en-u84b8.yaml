@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 蒸
   codepoint: U+84B8
-revision: 7532ba49b084c2ccd3a1bf0380da40befcba4b7877c9d508d4b27a65e05c056e
-localizedRevision: 5da4c9758107de2f384bdaf6f95670e9c2f73ca78b65961712bd39bca496f245
+revision: aa94e3c88ce1422c0af6a1ac074cc8b742e30294d9241add727fdda512377ee8
+localizedRevision: 9bc5ee285df79172cc49c3eb553ec1c98b764e01367cf2ec4169e0561c2d7159
 status: approved
-claimText: A fire heats the pot beneath the wet grass. Steam rises through the blades and beads on the lid.
+claimText: Water drips from fresh herbs and wild grass onto sizzling hot stones over a crackling fire. Thick white
+  clouds of steam billow straight up from the stones.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,19 @@ evidence:
 - reference: kanjivg-84b8
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:084b8-g7; strokes=kvg:084b8-s6,kvg:084b8-s7,kvg:084b8-s8
+- reference: kanjivg-84b8
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:084b8-g9; strokes=kvg:084b8-s10,kvg:084b8-s11,kvg:084b8-s12,kvg:084b8-s13
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 7532ba49b084c2ccd3a1bf0380da40befcba4b7877c9d508d4b27a65e05c056e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:472029b3e247626bb93193fe80237b0331e1859ccf3776188c1b5bb8f0dee774|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:472029b3e247626bb93193fe80237b0331e1859ccf3776188c1b5bb8f0dee774
-  rationale: Fire heats the wet contents, and steam appears among the grass and on the lid.
+  reviewer: Antigravity independent editorial reviewer agent (competitive audit)
+  reviewedAt: '2026-12-14'
+  claimRevision: aa94e3c88ce1422c0af6a1ac074cc8b742e30294d9241add727fdda512377ee8
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:472029b3e247626bb93193fe80237b0331e1859ccf3776188c1b5bb8f0dee774|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:472029b3e247626bb93193fe80237b0331e1859ccf3776188c1b5bb8f0dee774|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:472029b3e247626bb93193fe80237b0331e1859ccf3776188c1b5bb8f0dee774
+  rationale: Resolves the kettle continuity break cleanly, uniting water, wild grass, and fire over sizzling stones
+    to vividly retrieve steam and align with 蒸気.
 story:
   locale: en
   originality: original
@@ -48,9 +54,14 @@ story:
     authoredForm: 艹
     crosswalk: null
   - structure: kv-84b8
+    occurrence: kvg:084b8-g7
+    labelClaim: visual-u6c34-water
+    authoredForm: 水
+    crosswalk: null
+  - structure: kv-84b8
     occurrence: kvg:084b8-g9
     labelClaim: visual-u706c-fire
     authoredForm: 灬
     crosswalk: null
   fiction: true
-  textRevision: 5da4c9758107de2f384bdaf6f95670e9c2f73ca78b65961712bd39bca496f245
+  textRevision: 9bc5ee285df79172cc49c3eb553ec1c98b764e01367cf2ec4169e0561c2d7159

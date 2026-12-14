@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 顔
   codepoint: U+9854
-revision: da52149d02b405956c0316fd1d1cb4e5bd997ba0907e59bf3c7551cccd28d002
-localizedRevision: f428eefb2ec72b4406afd9d7e4456730247317f35d7c21fec3f95e3ca7949756
+revision: 76f1052e6b1d4d7bd20c3cb956746df19959e79c414f0517ec3985b7ecd6215a
+localizedRevision: a7694fb109dbb923fcc2e6cde3ee2823625b247016305748879504bd78217e9e
 status: approved
-claimText: A polished shell sits on a stand. As I lean closer, my face fills the shell, nose first and then both
-  cheeks.
+claimText: I stand behind the portrait painter. Three slanting strokes on a blank oval give the head eyebrows and
+  a nose. Suddenly I recognize my father’s face.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-11'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-9854
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09854-g7; strokes=kvg:09854-s12,kvg:09854-s13,kvg:09854-s14,kvg:09854-s15,kvg:09854-s16,kvg:09854-s17,kvg:09854-s18
+  selector: kvg:09854-g2; strokes=kvg:09854-s1,kvg:09854-s2,kvg:09854-s3,kvg:09854-s4,kvg:09854-s5
 - reference: kanjivg-9854
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09854-g2; strokes=kvg:09854-s1,kvg:09854-s2,kvg:09854-s3,kvg:09854-s4,kvg:09854-s5
+  selector: kvg:09854-g5; strokes=kvg:09854-s7,kvg:09854-s8,kvg:09854-s9
+- reference: kanjivg-9854
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09854-g6; strokes=kvg:09854-s10,kvg:09854-s11,kvg:09854-s12,kvg:09854-s13,kvg:09854-s14,kvg:09854-s15,kvg:09854-s16,kvg:09854-s17,kvg:09854-s18
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-11'
-  claimRevision: da52149d02b405956c0316fd1d1cb4e5bd997ba0907e59bf3c7551cccd28d002
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:27ec759e9f74be65e8a38d71103b718ec51e6d13ea9fffebf629eb45483b221b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:27ec759e9f74be65e8a38d71103b718ec51e6d13ea9fffebf629eb45483b221b
-  rationale: The shell and stand stay visible, and the reflected nose and cheeks recover an uncovered face.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 76f1052e6b1d4d7bd20c3cb956746df19959e79c414f0517ec3985b7ecd6215a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:27ec759e9f74be65e8a38d71103b718ec51e6d13ea9fffebf629eb45483b221b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:27ec759e9f74be65e8a38d71103b718ec51e6d13ea9fffebf629eb45483b221b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:27ec759e9f74be65e8a38d71103b718ec51e6d13ea9fffebf629eb45483b221b
+  rationale: Standing behind a painter adding three slanting strokes to a blank head vividly retrieves face while
+    binding seventeen strokes.
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='顔']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9854
-    occurrence: kvg:09854-g7
-    labelClaim: visual-u8c9d-shell
-    authoredForm: 貝
-    crosswalk: null
-  - structure: kv-9854
     occurrence: kvg:09854-g2
     labelClaim: visual-u7acb-ka-radical
     authoredForm: 立
     crosswalk: null
+  - structure: kv-9854
+    occurrence: kvg:09854-g5
+    labelClaim: visual-u5f61-stroke-cue
+    authoredForm: 彡
+    crosswalk: null
+  - structure: kv-9854
+    occurrence: kvg:09854-g6
+    labelClaim: visual-u9801-head
+    authoredForm: 頁
+    crosswalk: null
   fiction: true
-  textRevision: f428eefb2ec72b4406afd9d7e4456730247317f35d7c21fec3f95e3ca7949756
+  textRevision: a7694fb109dbb923fcc2e6cde3ee2823625b247016305748879504bd78217e9e

@@ -5,44 +5,63 @@ subject:
   type: character
   literal: 頂
   codepoint: U+9802
-revision: 60de9f8484da03aa7fed53fa2405149276114713bbd7af17d8f1fc96386a679d
-localizedRevision: acaa2077b55706df73fc5cae1265743be0f33ecd1ceef86a6baf4155860bfbbc
+revision: feb4fca1444e6c4252a8671dc3bfdab0f6c02284bc0f6fd80e728e3682a64fe6
+localizedRevision: be779fb29a0cd6f658263dcd69546d9eea56da8930ceb8bf0776a5fc0fc6f6dc
 status: approved
-claimText: The child balances a shell on the very top of her head. It only falls when she looks down to check whether
-  it is still there.
+claimText: A rope hangs from a flat ledge. I slip my boot into the hook at the bottom and ride straight up. My head
+  clears the ledge. I’ve reached the summit.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex reopened mnemonic author
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='頂']/reading_meaning/rmgroup[1]/meaning[3]
+  selector: character[literal='頂']/reading_meaning/rmgroup[1]/meaning[5]
 - reference: kanjivg-9802
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09802-g5; strokes=kvg:09802-s10,kvg:09802-s11,kvg:09802-s5,kvg:09802-s6,kvg:09802-s7,kvg:09802-s8,kvg:09802-s9
+  selector: kvg:09802-g2; strokes=kvg:09802-s1
+- reference: kanjivg-9802
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09802-g3; strokes=kvg:09802-s2
+- reference: kanjivg-9802
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09802-g4; strokes=kvg:09802-s10,kvg:09802-s11,kvg:09802-s3,kvg:09802-s4,kvg:09802-s5,kvg:09802-s6,kvg:09802-s7,kvg:09802-s8,kvg:09802-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root)
-  reviewedAt: '2026-12-03'
-  claimRevision: 60de9f8484da03aa7fed53fa2405149276114713bbd7af17d8f1fc96386a679d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2f8904af3de820a319ea7afeadfd665b744859b8948c921b69eb56dc3f52bc25
-  rationale: The balancing shell makes the top of the head a precise and necessary location.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: feb4fca1444e6c4252a8671dc3bfdab0f6c02284bc0f6fd80e728e3682a64fe6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2f8904af3de820a319ea7afeadfd665b744859b8948c921b69eb56dc3f52bc25|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2f8904af3de820a319ea7afeadfd665b744859b8948c921b69eb56dc3f52bc25|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2f8904af3de820a319ea7afeadfd665b744859b8948c921b69eb56dc3f52bc25
+  rationale: Cleverly maps horizontal ledge, hooked vertical rope, and head across all eleven strokes to retrieve
+    the accurate Japanese meaning summit.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='頂']/reading_meaning/rmgroup[1]/meaning[3]
+  targetSelector: character[literal='頂']/reading_meaning/rmgroup[1]/meaning[5]
   occurrences:
   - structure: kv-9802
-    occurrence: kvg:09802-g5
-    labelClaim: visual-u8c9d-shell
-    authoredForm: 貝
+    occurrence: kvg:09802-g2
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-9802
+    occurrence: kvg:09802-g3
+    labelClaim: visual-u4e85-ka-radical
+    authoredForm: 亅
+    crosswalk: null
+  - structure: kv-9802
+    occurrence: kvg:09802-g4
+    labelClaim: visual-u9801-head
+    authoredForm: 頁
     crosswalk: null
   fiction: true
-  textRevision: acaa2077b55706df73fc5cae1265743be0f33ecd1ceef86a6baf4155860bfbbc
+  textRevision: be779fb29a0cd6f658263dcd69546d9eea56da8930ceb8bf0776a5fc0fc6f6dc

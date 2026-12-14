@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 簀
   codepoint: U+7C00
-revision: 337417cd5b0e7f1dec238a9bd79cd9e30fe59a883174b196e4dd7d0278d3e174
-localizedRevision: 4110ea80a48d5b592caf37b16e5c5505b874c5d2240141a15bfcbe0204d3082a
+revision: 9a2c6e10e2266d888b3f98ee20d3437031334569daadc05993f0aaaa2d740523
+localizedRevision: 8b2aa748cefa9290c9157cc18e97f8e40d15b7a65fee99623831c6804946696a
 status: approved
-claimText: The three rails of the fence hold a rough reed mat while it dries. Every time the wind moves it, the
-  hard reeds scrape against the rails.
+claimText: I hang a rough reed mat across the three rails of a bamboo fence. A shell caught in the weave keeps tapping
+  the bottom rail.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,23 @@ evidence:
 - reference: kanjivg-7c00
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:07c00-g1; strokes=kvg:07c00-s1,kvg:07c00-s2,kvg:07c00-s3,kvg:07c00-s4,kvg:07c00-s5,kvg:07c00-s6
+- reference: kanjivg-7c00
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:07c00-g5; strokes=kvg:07c00-s10,kvg:07c00-s7,kvg:07c00-s8,kvg:07c00-s9
+- reference: kanjivg-7c00
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07c00-g6; strokes=kvg:07c00-s11,kvg:07c00-s12,kvg:07c00-s13,kvg:07c00-s14,kvg:07c00-s15,kvg:07c00-s16,kvg:07c00-s17
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 337417cd5b0e7f1dec238a9bd79cd9e30fe59a883174b196e4dd7d0278d3e174
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8667e8da992f90cf9beb6756bfca37502080a215fcd024ebf7eb47cc3eb91fa9
-  rationale: The three rails hold the mat’s stiff reeds and make their scrape audible.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 9a2c6e10e2266d888b3f98ee20d3437031334569daadc05993f0aaaa2d740523
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8667e8da992f90cf9beb6756bfca37502080a215fcd024ebf7eb47cc3eb91fa9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8667e8da992f90cf9beb6756bfca37502080a215fcd024ebf7eb47cc3eb91fa9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8667e8da992f90cf9beb6756bfca37502080a215fcd024ebf7eb47cc3eb91fa9
+  rationale: A reed mat with a tapping shell on a three-rail bamboo fence causally integrates all three cues and
+    retrieves rough mat.
 story:
   locale: en
   originality: original
@@ -40,9 +49,19 @@ story:
   targetSelector: character[literal='簀']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-7c00
+    occurrence: kvg:07c00-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
+  - structure: kv-7c00
     occurrence: kvg:07c00-g5
     labelClaim: visual-u9fb6-three-rail-fence
     authoredForm: 龶
     crosswalk: null
+  - structure: kv-7c00
+    occurrence: kvg:07c00-g6
+    labelClaim: visual-u8c9d-shell
+    authoredForm: 貝
+    crosswalk: null
   fiction: true
-  textRevision: 4110ea80a48d5b592caf37b16e5c5505b874c5d2240141a15bfcbe0204d3082a
+  textRevision: 8b2aa748cefa9290c9157cc18e97f8e40d15b7a65fee99623831c6804946696a

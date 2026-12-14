@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 耕
   codepoint: U+8015
-revision: 28924810513a2888958abaac63b8004527961c501f702ac39a80d4b432b6b902
-localizedRevision: 4427466340de69971de0c1c1942e883363dcd9d7a976882e5d20862c327675c3
+revision: e374f29002b40162c8cb28118ac09fd615e4969da85d2eabb6795f902dc52e19
+localizedRevision: 87b2815fcba9c16e4f0ee512a36f6121cb3eb6cf45d9a856edffdb27293704b9
 status: approved
-claimText: The farmer plows two long furrows across the plot. Viewed from the gate, the two new tracks run across
-  both of last season’s old rows like two uprights through two bars.
+claimText: I steer the plow down two long rows, then turn and plow across them twice. From the hill I see two uprights
+  crossed by two bars.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root/origins_b)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-8015
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:08015-g1; strokes=kvg:08015-s1,kvg:08015-s2,kvg:08015-s3,kvg:08015-s4,kvg:08015-s5,kvg:08015-s6
+- reference: kanjivg-8015
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:08015-g5; strokes=kvg:08015-s10,kvg:08015-s7,kvg:08015-s8,kvg:08015-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root)
-  reviewedAt: '2026-12-03'
-  claimRevision: 28924810513a2888958abaac63b8004527961c501f702ac39a80d4b432b6b902
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7c8350bb2ac42b4ed0b8b0998c76c5f5bcb0324cd4e45bec3c929685c74694a2
-  rationale: Exactly two new furrows intersect two old rows, making the plowing action reproduce the bound pattern.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: e374f29002b40162c8cb28118ac09fd615e4969da85d2eabb6795f902dc52e19
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7c8350bb2ac42b4ed0b8b0998c76c5f5bcb0324cd4e45bec3c929685c74694a2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7c8350bb2ac42b4ed0b8b0998c76c5f5bcb0324cd4e45bec3c929685c74694a2
+  rationale: Steering a plow down two rows and twice across them directly produces the two-by-two grid and binds
+    all ten strokes.
 story:
   locale: en
   originality: original
@@ -40,9 +45,14 @@ story:
   targetSelector: character[literal='耕']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-8015
+    occurrence: kvg:08015-g1
+    labelClaim: visual-u8012-plough
+    authoredForm: 耒
+    crosswalk: null
+  - structure: kv-8015
     occurrence: kvg:08015-g5
     labelClaim: visual-u4e95-stroke-cue
     authoredForm: 井
     crosswalk: null
   fiction: true
-  textRevision: 4427466340de69971de0c1c1942e883363dcd9d7a976882e5d20862c327675c3
+  textRevision: 87b2815fcba9c16e4f0ee512a36f6121cb3eb6cf45d9a856edffdb27293704b9

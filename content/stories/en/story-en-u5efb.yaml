@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 廻
   codepoint: U+5EFB
-revision: 899eabf60aa8762ef847cc46259cc2cdf77db0085005f1b7b081fa437c0ee882
-localizedRevision: 6db7399cce525229f9f31abc944b9a96751c279f2fa1d78ceb498efdb94ad92a
+revision: 4c9b6da0d0671f8eef43afda0f583eb3fc8d526dc0bcc36150feebd6008143dd
+localizedRevision: 969eff3647cd857f2bcce850a894ec278bc256b674fb67b0ff4f42684a335f81
 status: approved
-claimText: We go around the mouth of the cave instead of entering it. At the far side, its echo answers our footsteps
-  from behind.
+claimText: Following the walled garden’s outer enclosure from the arched mouth of the gate, I keep walking along
+  the ring path. Before long I go around the whole courtyard and arrive right back where I started.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,23 @@ evidence:
 - reference: kanjivg-5efb
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:05efb-g2; strokes=kvg:05efb-s1,kvg:05efb-s2
+- reference: kanjivg-5efb
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05efb-g4; strokes=kvg:05efb-s6
+- reference: kanjivg-5efb
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05efb-g3; strokes=kvg:05efb-s3,kvg:05efb-s4,kvg:05efb-s5
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 899eabf60aa8762ef847cc46259cc2cdf77db0085005f1b7b081fa437c0ee882
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:08329b5c7100f5625b472c68c2e225318331fdb4b11ea2689484128bffc3ab38
-  rationale: Going around the cave’s mouth instead of through it fixes the movement.
+  reviewer: Antigravity independent editorial reviewer agent (competitive audit)
+  reviewedAt: '2026-12-14'
+  claimRevision: 4c9b6da0d0671f8eef43afda0f583eb3fc8d526dc0bcc36150feebd6008143dd
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:08329b5c7100f5625b472c68c2e225318331fdb4b11ea2689484128bffc3ab38|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:08329b5c7100f5625b472c68c2e225318331fdb4b11ea2689484128bffc3ab38|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:08329b5c7100f5625b472c68c2e225318331fdb4b11ea2689484128bffc3ab38
+  rationale: Binds the paired outer enclosure as one garden wall with the gate's mouth in a clear circular walk
+    that retrieves go around.
 story:
   locale: en
   originality: original
@@ -40,9 +49,19 @@ story:
   targetSelector: character[literal='廻']/reading_meaning/rmgroup[1]/meaning[4]
   occurrences:
   - structure: kv-5efb
+    occurrence: kvg:05efb-g2
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
+    crosswalk: null
+  - structure: kv-5efb
+    occurrence: kvg:05efb-g4
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
+    crosswalk: null
+  - structure: kv-5efb
     occurrence: kvg:05efb-g3
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
   fiction: true
-  textRevision: 6db7399cce525229f9f31abc944b9a96751c279f2fa1d78ceb498efdb94ad92a
+  textRevision: 969eff3647cd857f2bcce850a894ec278bc256b674fb67b0ff4f42684a335f81

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 箸
   codepoint: U+7BB8
-revision: d2ed808fdb1055e9fcae0e4417939be454f297bc044e3e850b9c5af2c48c287d
-localizedRevision: 0d9275e57639452f4cdd97c422cb3a43fe85b47682d8e6e95520ebfff89b02b5
+revision: 7b15f62c2ec005cf0b051531edb7ddb1b07d9287e4fc8d411e2c0c6e778cfb8f
+localizedRevision: db3ee6c16f2be55cf20be367b3a6726bf55a387de099ae85c92f7f54d959cd83
 status: approved
-claimText: Sunlight shines between the two chopsticks until I pinch them together. The single bright line vanishes
-  just as I catch the last bean.
+claimText: The old man holds two bamboo sticks up to the sun. When the tips meet, the last ray disappears. His new
+  chopsticks can pick up a single grain of rice.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,23 @@ evidence:
 - reference: kanjivg-7bb8
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:07bb8-g1; strokes=kvg:07bb8-s1,kvg:07bb8-s2,kvg:07bb8-s3,kvg:07bb8-s4,kvg:07bb8-s5,kvg:07bb8-s6
+- reference: kanjivg-7bb8
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07bb8-g5; strokes=kvg:07bb8-s10,kvg:07bb8-s7,kvg:07bb8-s8,kvg:07bb8-s9
+- reference: kanjivg-7bb8
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:07bb8-g7; strokes=kvg:07bb8-s12,kvg:07bb8-s13,kvg:07bb8-s14,kvg:07bb8-s15
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: d2ed808fdb1055e9fcae0e4417939be454f297bc044e3e850b9c5af2c48c287d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24a710f9506810bb93a7f06077c65ef8001ee4eeec1cfa16fa090344bf46f650
-  rationale: The sunlight between the chopsticks disappears as the tips close together.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 7b15f62c2ec005cf0b051531edb7ddb1b07d9287e4fc8d411e2c0c6e778cfb8f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24a710f9506810bb93a7f06077c65ef8001ee4eeec1cfa16fa090344bf46f650|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24a710f9506810bb93a7f06077c65ef8001ee4eeec1cfa16fa090344bf46f650|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24a710f9506810bb93a7f06077c65ef8001ee4eeec1cfa16fa090344bf46f650
+  rationale: An old man aligning two bamboo sticks against the sun memorably retrieves chopsticks and binds all
+    fourteen strokes.
 story:
   locale: en
   originality: original
@@ -40,9 +49,19 @@ story:
   targetSelector: character[literal='箸']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-7bb8
+    occurrence: kvg:07bb8-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
+  - structure: kv-7bb8
+    occurrence: kvg:07bb8-g5
+    labelClaim: visual-u8001-old-man
+    authoredForm: 耂
+    crosswalk: null
+  - structure: kv-7bb8
     occurrence: kvg:07bb8-g7
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
   fiction: true
-  textRevision: 0d9275e57639452f4cdd97c422cb3a43fe85b47682d8e6e95520ebfff89b02b5
+  textRevision: db3ee6c16f2be55cf20be367b3a6726bf55a387de099ae85c92f7f54d959cd83

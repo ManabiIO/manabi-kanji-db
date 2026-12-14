@@ -1,0 +1,43 @@
+---
+id: visual-u9b3c-demon
+kind: visual-name
+subject:
+  type: component
+  id: cmp-u9b3c
+revision: bf141eb335060ee2aaf05c8cdeeb4a234a37418cfa086b8d414c60cbf9104f2f
+localizedRevision: bf141eb335060ee2aaf05c8cdeeb4a234a37418cfa086b8d414c60cbf9104f2f
+status: approved
+claimText: demon
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=295; Radical=⿁ (U+2FC1); columns=Meaning
+- reference: kanji-alive-radicals-ids-csv
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: CSV row 295; ID=294; Kangxi#=194; Codepoint=U+2FC1; Radical=⿁
+- reference: unicode-cjk-radicals-17.0.0
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: 194; 2FC1; 9B3C
+- reference: kanjivg-9b54
+  claimField: subject
+  supportType: visible-japanese-form
+  selector: kvg:09b54-g7; strokes=kvg:09b54-s12,kvg:09b54-s13,kvg:09b54-s14,kvg:09b54-s15,kvg:09b54-s16,kvg:09b54-s17,kvg:09b54-s18,kvg:09b54-s19,kvg:09b54-s20,kvg:09b54-s21
+review:
+  state: approved
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: bf141eb335060ee2aaf05c8cdeeb4a234a37418cfa086b8d414c60cbf9104f2f
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:ac1bf5273527e35fc15e1de34cc20c39af06416993d29d69432706a08848299b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c4ff6b85891eb4f2186020fab00cd1540650bb41d17870a8ccfb4805d45f04f5|unicode-cjk-radicals-17.0.0:CJKRadicals-17.0.0.txt;
+    2025-05-07:826f83be25cd18fb8a5015a514704504e1982e840ea14d058bf583e1cc620c83
+  rationale: 'Exact Kanji Alive radical #194 (⿁, おに) meaning (''demon''), vivid and culturally accurate (matching
+    WaniKani) for its bound story.'

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 𠮟
   codepoint: U+20B9F
-revision: 54e7d6d0652d3415e5e8651bd45784bfbab2b449d2019e06b4a20815ce109644
-localizedRevision: 275ec23e0a6287036d9de4d7d5b800f7d897d94fa8e2217da8d248898b728be5
+revision: 139f0db5d74aa25e0b2448665f79757077b9dd88e599d9b176a0e69a18f493f3
+localizedRevision: 08cd2c5c633f08d545866c4c722faf22cdc0e15a318efce54fe20b5f8f290f0c
 status: approved
-claimText: Seven runners track mud across my clean floor. I open my mouth to scold them. “You knew better than to
-  race through here in those shoes!” All seven turn back for mops.
+claimText: Seven parrots learn a rude word. I open my mouth to scold them. “Watch your language!” Seven voices scold
+  me right back.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-11'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:20b9f-g1; strokes=kvg:20b9f-s1,kvg:20b9f-s2,kvg:20b9f-s3
+- reference: kanjivg-20b9f
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:20b9f-g2; strokes=kvg:20b9f-s4,kvg:20b9f-s5
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-11'
-  claimRevision: 54e7d6d0652d3415e5e8651bd45784bfbab2b449d2019e06b4a20815ce109644
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5a2eb686a7d0c234ac1a62b82a217ddbfffa3ee2e79750cc35d05bf5be277594
-  rationale: The open mouth delivers a clear reprimand, and all seven runners turn back to clean up.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 139f0db5d74aa25e0b2448665f79757077b9dd88e599d9b176a0e69a18f493f3
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5a2eb686a7d0c234ac1a62b82a217ddbfffa3ee2e79750cc35d05bf5be277594|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5a2eb686a7d0c234ac1a62b82a217ddbfffa3ee2e79750cc35d05bf5be277594
+  rationale: Binds all five strokes via seven rude parrots and an open mouth with a funny twist that memorably retrieves
+    scold.
 story:
   locale: en
   originality: original
@@ -44,5 +49,10 @@ story:
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-20b9f
+    occurrence: kvg:20b9f-g2
+    labelClaim: visual-u4e03-seven
+    authoredForm: 七
+    crosswalk: null
   fiction: true
-  textRevision: 275ec23e0a6287036d9de4d7d5b800f7d897d94fa8e2217da8d248898b728be5
+  textRevision: 08cd2c5c633f08d545866c4c722faf22cdc0e15a318efce54fe20b5f8f290f0c

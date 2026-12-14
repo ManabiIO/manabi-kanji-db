@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 笑
   codepoint: U+7B11
-revision: 9afc9fc4c909fff7cd49b64d157f470462ecf841647657d09feb91891606efda
-localizedRevision: fe533adcc4ec6720ab1cdc15b5ba01ae61a7fa8c0fad38be2e2b571518211371
+revision: 04c4ef7e602c47f9c49140c88abcf55d8f918fbf87b3812a780cd454be2175d9
+localizedRevision: 233fcb70d335d242c49f15a64618e523389e7e6aba93f03507f6afe201e5e6b0
 status: approved
-claimText: A big hat falls over the little clown’s eyes. She laughs so hard the hat bounces up and down with her
-  cheeks.
+claimText: The clown bows so low that his big bamboo hat rolls into the audience. I laugh until I have to sit down.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +24,19 @@ evidence:
 - reference: kanjivg-7b11
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:07b11-g1; strokes=kvg:07b11-s1,kvg:07b11-s2,kvg:07b11-s3,kvg:07b11-s4,kvg:07b11-s5,kvg:07b11-s6
+- reference: kanjivg-7b11
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:07b11-g6; strokes=kvg:07b11-s10,kvg:07b11-s8,kvg:07b11-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 9afc9fc4c909fff7cd49b64d157f470462ecf841647657d09feb91891606efda
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:85ba0d14bc83542fc32a6b5205de4a377eb3e5419e0931b4526410853b883c37
-  rationale: The falling oversized hat sets off laughter that makes the hat bounce again.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 04c4ef7e602c47f9c49140c88abcf55d8f918fbf87b3812a780cd454be2175d9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:85ba0d14bc83542fc32a6b5205de4a377eb3e5419e0931b4526410853b883c37|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:85ba0d14bc83542fc32a6b5205de4a377eb3e5419e0931b4526410853b883c37
+  rationale: Slapstick clown gag binds bamboo and big into a rolling hat that delivers an unmistakable, vivid payoff
+    for laugh.
 story:
   locale: en
   originality: original
@@ -40,9 +44,14 @@ story:
   targetSelector: character[literal='笑']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-7b11
+    occurrence: kvg:07b11-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
+  - structure: kv-7b11
     occurrence: kvg:07b11-g6
     labelClaim: visual-u5927-big
     authoredForm: 大
     crosswalk: null
   fiction: true
-  textRevision: fe533adcc4ec6720ab1cdc15b5ba01ae61a7fa8c0fad38be2e2b571518211371
+  textRevision: 233fcb70d335d242c49f15a64618e523389e7e6aba93f03507f6afe201e5e6b0

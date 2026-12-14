@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 疚
   codepoint: U+759A
-revision: 870d2a5e15f95447b807db19a95c06d63029663d4f5a946eccbb7bcf44723bbc
-localizedRevision: b1711ce0ff8a7e63ab9d2728f3c512bd5de8684e2c8ea8df5c24fa5df4a18f6a
+revision: cd8f23c2e79c3c7ead1f1a5316a4e6bd77403287544422b6c300f2ef0bb6e1aa
+localizedRevision: 4b5ff920b7ff7abf37cccdbc20a0c62b34cba91f44937680e72903b5b9eeb86a
 status: approved
-claimText: The doctor can’t find any sign of sickness. The knot in my stomach is a guilty conscience, and it eases
-  as soon as I confess.
+claimText: No fever explains the hollow sickness sitting in my chest for such a long time. Only owning up to the
+  broken heirloom finally cures my guilty conscience.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,14 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:0759a-g1; strokes=kvg:0759a-s1,kvg:0759a-s2,kvg:0759a-s3,kvg:0759a-s4,kvg:0759a-s5
+- reference: kanjivg-759a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0759a-g2; strokes=kvg:0759a-s6,kvg:0759a-s7,kvg:0759a-s8
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
+  reviewer: Antigravity independent editorial reviewer agent (competitive audit)
   reviewedAt: '2026-12-14'
-  claimRevision: 870d2a5e15f95447b807db19a95c06d63029663d4f5a946eccbb7bcf44723bbc
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:474ad53ed9e7d83177e608f934ec2314a7a21c1177345f8bc27f604728322c55
-  rationale: A stomach knot with no physical sickness that eases upon confession cleverly uses sickness to retrieve
-    guilty conscience.
+  claimRevision: cd8f23c2e79c3c7ead1f1a5316a4e6bd77403287544422b6c300f2ef0bb6e1aa
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:474ad53ed9e7d83177e608f934ec2314a7a21c1177345f8bc27f604728322c55|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:474ad53ed9e7d83177e608f934ec2314a7a21c1177345f8bc27f604728322c55
+  rationale: Pairs the missing long-time cue with sickness in an emotionally resonant broken-heirloom confession
+    that unmistakably retrieves guilty conscience.
 story:
   locale: en
   originality: original
@@ -45,5 +49,10 @@ story:
     labelClaim: visual-u7592-ka-radical
     authoredForm: 疒
     crosswalk: null
+  - structure: kv-759a
+    occurrence: kvg:0759a-g2
+    labelClaim: visual-u4e45-long-time
+    authoredForm: 久
+    crosswalk: null
   fiction: true
-  textRevision: b1711ce0ff8a7e63ab9d2728f3c512bd5de8684e2c8ea8df5c24fa5df4a18f6a
+  textRevision: 4b5ff920b7ff7abf37cccdbc20a0c62b34cba91f44937680e72903b5b9eeb86a

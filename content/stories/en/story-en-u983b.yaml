@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 頻
   codepoint: U+983B
-revision: c348e50cc90ec86856c0ddb97f6552adec08aa4f1ea1fecaee02d7263a0ba0f4
-localizedRevision: d2b813ee4dc6f2e0d9eed70c644fe1365db019b3c73b3b4b0917d185fb93d9ff
+revision: b8ab9ab9d3cd88e40b2c5e58495ba92c3672fe1a76cf87ae4f026ce20ddcdaee
+localizedRevision: d67d6861d5cf433e7501393c436ebb305e75e3a8fe09b472fd072a08c29cfc67
 status: approved
-claimText: A few shells rattle in the washing machine. On every turn I hear that same clatter again, repeatedly,
-  until the drum stops.
+claimText: Every few steps the puppy stops and turns its head. It looks back so often that I start counting how
+  many times it does it in one block.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-983b
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0983b-g9; strokes=kvg:0983b-s11,kvg:0983b-s12,kvg:0983b-s13,kvg:0983b-s14,kvg:0983b-s15,kvg:0983b-s16,kvg:0983b-s17
+  selector: kvg:0983b-g2; strokes=kvg:0983b-s1,kvg:0983b-s2,kvg:0983b-s3,kvg:0983b-s4
 - reference: kanjivg-983b
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0983b-g4; strokes=kvg:0983b-s5,kvg:0983b-s6,kvg:0983b-s7,kvg:0983b-s8
+- reference: kanjivg-983b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0983b-g7; strokes=kvg:0983b-s10,kvg:0983b-s11,kvg:0983b-s12,kvg:0983b-s13,kvg:0983b-s14,kvg:0983b-s15,kvg:0983b-s16,kvg:0983b-s17,kvg:0983b-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: c348e50cc90ec86856c0ddb97f6552adec08aa4f1ea1fecaee02d7263a0ba0f4
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:238e70385dc6804618055eda5303088e931aa24a3a9c4307938a71db32090721|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:238e70385dc6804618055eda5303088e931aa24a3a9c4307938a71db32090721
-  rationale: A few shells make the same sound on every turn of the drum, turning repetition into an audible pattern.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: b8ab9ab9d3cd88e40b2c5e58495ba92c3672fe1a76cf87ae4f026ce20ddcdaee
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:238e70385dc6804618055eda5303088e931aa24a3a9c4307938a71db32090721|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:238e70385dc6804618055eda5303088e931aa24a3a9c4307938a71db32090721|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:238e70385dc6804618055eda5303088e931aa24a3a9c4307938a71db32090721
+  rationale: Binds all seventeen strokes via stop, few steps, and turning head in a charming scene that retrieves
+    frequent repetition.
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='頻']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-983b
-    occurrence: kvg:0983b-g9
-    labelClaim: visual-u8c9d-shell
-    authoredForm: 貝
+    occurrence: kvg:0983b-g2
+    labelClaim: visual-u6b62-radical-cue
+    authoredForm: 止
     crosswalk: null
   - structure: kv-983b
     occurrence: kvg:0983b-g4
     labelClaim: visual-u5c11-few
     authoredForm: 少
     crosswalk: null
+  - structure: kv-983b
+    occurrence: kvg:0983b-g7
+    labelClaim: visual-u9801-head
+    authoredForm: 頁
+    crosswalk: null
   fiction: true
-  textRevision: d2b813ee4dc6f2e0d9eed70c644fe1365db019b3c73b3b4b0917d185fb93d9ff
+  textRevision: d67d6861d5cf433e7501393c436ebb305e75e3a8fe09b472fd072a08c29cfc67

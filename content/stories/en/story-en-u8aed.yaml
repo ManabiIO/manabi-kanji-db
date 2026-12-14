@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 諭
   codepoint: U+8AED
-revision: 515d8d81486ee1cd23612716a9a9328ede83e846f9fe994718fdb427d9e715c3
-localizedRevision: 10eae5eb91bf00a2431a82cf418ccf08a6869653f8ee706d38312a04c064d9e3
+revision: 41d8e221bf292c05cf0e5c693c655b0ab20e2f777967531ed161bdc9eed04c43
+localizedRevision: 8c46c5bb377864d4c752a2176ee40bcd09d314dc6bed36379b39448a103b2e30
 status: approved
-claimText: The cook sets down her knife. In a few stern words she admonishes the child who keeps taking cakes before
-  supper.
+claimText: As soon as the apprentice enters the kitchen past moonrise holding a carelessly dull knife, the chef
+  speaks one firm, cutting word. She admonishes him calmly until he respects every blade.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-8aed
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:08aed-g4; strokes=kvg:08aed-s8,kvg:08aed-s9
+- reference: kanjivg-8aed
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08aed-g7; strokes=kvg:08aed-s11,kvg:08aed-s12,kvg:08aed-s13,kvg:08aed-s14
+- reference: kanjivg-8aed
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:08aed-g8; strokes=kvg:08aed-s15,kvg:08aed-s16
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 515d8d81486ee1cd23612716a9a9328ede83e846f9fe994718fdb427d9e715c3
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:87ebdcbaa08e9301e97304f9921146a4bc9ff676a3238465801d33e185e4a63f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:87ebdcbaa08e9301e97304f9921146a4bc9ff676a3238465801d33e185e4a63f
-  rationale: The cook sets down the knife before the firm words that admonish the child.
+  reviewer: Antigravity independent editorial reviewer agent (competitive audit)
+  reviewedAt: '2026-12-14'
+  claimRevision: 41d8e221bf292c05cf0e5c693c655b0ab20e2f777967531ed161bdc9eed04c43
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:87ebdcbaa08e9301e97304f9921146a4bc9ff676a3238465801d33e185e4a63f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:87ebdcbaa08e9301e97304f9921146a4bc9ff676a3238465801d33e185e4a63f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:87ebdcbaa08e9301e97304f9921146a4bc9ff676a3238465801d33e185e4a63f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:87ebdcbaa08e9301e97304f9921146a4bc9ff676a3238465801d33e185e4a63f
+  rationale: Cleanly incorporates enter and moon alongside word and knife in a crisp kitchen scene that accurately
+    retrieves admonish.
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 言
     crosswalk: null
   - structure: kv-8aed
+    occurrence: kvg:08aed-g4
+    labelClaim: visual-u5165-radical-cue
+    authoredForm: 入
+    crosswalk: null
+  - structure: kv-8aed
+    occurrence: kvg:08aed-g7
+    labelClaim: visual-u6708-moon
+    authoredForm: 月
+    crosswalk: null
+  - structure: kv-8aed
     occurrence: kvg:08aed-g8
     labelClaim: visual-u5202-knife
     authoredForm: 刂
     crosswalk: null
   fiction: true
-  textRevision: 10eae5eb91bf00a2431a82cf418ccf08a6869653f8ee706d38312a04c064d9e3
+  textRevision: 8c46c5bb377864d4c752a2176ee40bcd09d314dc6bed36379b39448a103b2e30

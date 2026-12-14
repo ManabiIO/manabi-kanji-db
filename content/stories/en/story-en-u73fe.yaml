@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 現
   codepoint: U+73FE
-revision: 493b1e522c98b1a0e18bc2179371ff795f2ae13a729f143e9b55ccb9b3239151
-localizedRevision: b341b3284c22575e04d880d1cc3791b4a32e2774ffc77377de5f8cb7d1a4cd25
+revision: 136a5d7be4f9bd3e63c7151d50a5cbfad4855ef734153b1628731dd5dc1a210b
+localizedRevision: 75eefec654efb0ad5912f915f51570778aebd9f4d0cc3abd0a4da984228d2668
 status: approved
-claimText: I can see two legs under the curtain. On the roll, I mark the missing actor present before she steps
-  out to wave.
+claimText: The curator says a dragon is present in the block of jade. I turn it to the light and see the carving
+  appear, scales first.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-73fe
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:073fe-g4; strokes=kvg:073fe-s10,kvg:073fe-s11
+  selector: kvg:073fe-g1; strokes=kvg:073fe-s1,kvg:073fe-s2,kvg:073fe-s3,kvg:073fe-s4
+- reference: kanjivg-73fe
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:073fe-g2; strokes=kvg:073fe-s10,kvg:073fe-s11,kvg:073fe-s5,kvg:073fe-s6,kvg:073fe-s7,kvg:073fe-s8,kvg:073fe-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 493b1e522c98b1a0e18bc2179371ff795f2ae13a729f143e9b55ccb9b3239151
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7515c7518d75ab6017339f9c4d6ee2e390e4b1b0a673d1bef028d996dd29bdb2
-  rationale: The legs under the curtain reveal that the actor is in fact present.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 136a5d7be4f9bd3e63c7151d50a5cbfad4855ef734153b1628731dd5dc1a210b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7515c7518d75ab6017339f9c4d6ee2e390e4b1b0a673d1bef028d996dd29bdb2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7515c7518d75ab6017339f9c4d6ee2e390e4b1b0a673d1bef028d996dd29bdb2
+  rationale: Revealing a dragon inside jade by turning it to see the carving binds all eleven strokes naturally
+    to retrieve present.
 story:
   locale: en
   originality: original
@@ -40,9 +45,14 @@ story:
   targetSelector: character[literal='現']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-73fe
-    occurrence: kvg:073fe-g4
-    labelClaim: visual-u513f-ka-radical
-    authoredForm: 儿
+    occurrence: kvg:073fe-g1
+    labelClaim: visual-u7389-jade
+    authoredForm: 王
+    crosswalk: null
+  - structure: kv-73fe
+    occurrence: kvg:073fe-g2
+    labelClaim: visual-u898b-radical-cue
+    authoredForm: 見
     crosswalk: null
   fiction: true
-  textRevision: b341b3284c22575e04d880d1cc3791b4a32e2774ffc77377de5f8cb7d1a4cd25
+  textRevision: 75eefec654efb0ad5912f915f51570778aebd9f4d0cc3abd0a4da984228d2668

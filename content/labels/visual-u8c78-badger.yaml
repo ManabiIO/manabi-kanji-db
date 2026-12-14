@@ -1,0 +1,47 @@
+---
+id: visual-u8c78-badger
+kind: visual-name
+subject:
+  type: component
+  id: cmp-u8c78
+revision: ff1b4a27562d8ffc821b4d7368818ad7c759cfc2068b7adf0d2712315d67359a
+localizedRevision: ff1b4a27562d8ffc821b4d7368818ad7c759cfc2068b7adf0d2712315d67359a
+status: approved
+claimText: badger
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=236; Radical=⾘ (U+2F98); columns=Meaning
+- reference: kanji-alive-radicals-ids-csv
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: CSV row 236; ID=235; Kangxi#=153; Codepoint=U+2F98; Radical=⾘
+- reference: unicode-cjk-radicals-17.0.0
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: 153; 2F98; 8C78
+- reference: kanjivg-58be
+  claimField: subject
+  supportType: visible-japanese-form
+  selector: kvg:058be-g2; strokes=kvg:058be-s1,kvg:058be-s2,kvg:058be-s3,kvg:058be-s4,kvg:058be-s5,kvg:058be-s6,kvg:058be-s7
+- reference: kanjivg-61c7
+  claimField: subject
+  supportType: visible-japanese-form
+  selector: kvg:061c7-g2; strokes=kvg:061c7-s1,kvg:061c7-s2,kvg:061c7-s3,kvg:061c7-s4,kvg:061c7-s5,kvg:061c7-s6,kvg:061c7-s7
+review:
+  state: approved
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: ff1b4a27562d8ffc821b4d7368818ad7c759cfc2068b7adf0d2712315d67359a
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:ac1bf5273527e35fc15e1de34cc20c39af06416993d29d69432706a08848299b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:978a8efc8cf931e081c97a8ef0825f93df4cab382ae344ea072fff476a85ac00|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f41aa8e081524a7ffca412196d522542c46b267276f7be0a9ab8ca69fdf4ab5a|unicode-cjk-radicals-17.0.0:CJKRadicals-17.0.0.txt;
+    2025-05-07:826f83be25cd18fb8a5015a514704504e1982e840ea14d058bf583e1cc620c83
+  rationale: 'Exact Kanji Alive radical #153 (⾘, むじなへん) meaning (''badger''), giving learners a vivid animal cue
+    across 2 forms that beats KANJIDIC2''s ''legless insect''.'

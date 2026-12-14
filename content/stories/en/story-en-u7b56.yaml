@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 策
   codepoint: U+7B56
-revision: f44d4f8bf146c2db5c3f63d291128bfbdbcd1d5d4e93862d1068a15ceb681f0d
-localizedRevision: 4aa907a35739fb6fea70a563845f614445b08359bad90042b9da793c539fee43
+revision: 273488ff952ade0a2617d89ec45100df428e1b84341ea4526ce6ba8da79b38fd
+localizedRevision: 4690e647007aaa5c55f91b8aff74dce3e5ee088e3f9fd345bfca554f9e7cddc7
 status: approved
-claimText: The architect leaves the bottom of the paper frame open. She slides a new floor plan in through the gap,
-  and suddenly there's room for a staircase.
+claimText: The goats keep escaping through the gap under the fence. My plan is to weave bamboo across the open bottom
+  of each fence frame.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-7b56
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:07b56-g1; strokes=kvg:07b56-s1,kvg:07b56-s2,kvg:07b56-s3,kvg:07b56-s4,kvg:07b56-s5,kvg:07b56-s6
+- reference: kanjivg-7b56
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:07b56-g6; strokes=kvg:07b56-s8,kvg:07b56-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: f44d4f8bf146c2db5c3f63d291128bfbdbcd1d5d4e93862d1068a15ceb681f0d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d58085f408bb5e14386838768194e9625792ad5a243ff918cb38fe1aae4d694f
-  rationale: The plan physically passes into the open-bottom frame and changes the stairs.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 273488ff952ade0a2617d89ec45100df428e1b84341ea4526ce6ba8da79b38fd
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d58085f408bb5e14386838768194e9625792ad5a243ff918cb38fe1aae4d694f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d58085f408bb5e14386838768194e9625792ad5a243ff918cb38fe1aae4d694f
+  rationale: Weaving bamboo across each open fence frame vividly retrieves a practical plan and expands stroke coverage
+    from two to eight.
 story:
   locale: en
   originality: original
@@ -40,9 +45,14 @@ story:
   targetSelector: character[literal='策']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-7b56
+    occurrence: kvg:07b56-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
+  - structure: kv-7b56
     occurrence: kvg:07b56-g6
     labelClaim: visual-u5182-stroke-cue
     authoredForm: 冂
     crosswalk: null
   fiction: true
-  textRevision: 4aa907a35739fb6fea70a563845f614445b08359bad90042b9da793c539fee43
+  textRevision: 4690e647007aaa5c55f91b8aff74dce3e5ee088e3f9fd345bfca554f9e7cddc7

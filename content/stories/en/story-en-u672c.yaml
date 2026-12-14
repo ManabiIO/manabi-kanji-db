@@ -5,40 +5,40 @@ subject:
   type: character
   literal: 本
   codepoint: U+672C
-revision: 08536a95a432a946c7bd07a3c0eabf5d3d181072a7e6754271c02973aad11dfa
-localizedRevision: 18ba2f19e51e6a1d684f0709c06131121da6df75421abf77820587999263804e
+revision: 94a2f9956b77485c42e8e49490a26c701a6705f070f8d18ba905d2233d8840bf
+localizedRevision: 1bf00f6d57729750e46e967bce58d1126f1bcd69a8023285fe78d4e040ce6350
 status: approved
-claimText: A librarian finds a short line cut across a tree trunk near the roots. She presses it and a secret shelf
-  slides out, holding a single book.
+claimText: A short line marks the base of the family tree. I trace every branch back to that one point to find our
+  family’s origin.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-11'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='本']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='本']/reading_meaning/rmgroup[1]/meaning[4]
 - reference: kanjivg-672c
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:0672c-g1; strokes=kvg:0672c-s1,kvg:0672c-s2,kvg:0672c-s3,kvg:0672c-s4
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-11'
-  claimRevision: 08536a95a432a946c7bd07a3c0eabf5d3d181072a7e6754271c02973aad11dfa
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 94a2f9956b77485c42e8e49490a26c701a6705f070f8d18ba905d2233d8840bf
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5b8f91858d37c8b97c9c81e8e1f60d039af2110492d65bc58af156e0a8215528
-  rationale: A short line near the tree’s roots opens a shelf holding a book, giving the distinguishing stroke a
-    role.
+  rationale: Marking the base of a family tree causally retrieves origin while distinguishing the lower stroke from
+    neighbors 木, 未, 乗, and 困.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='本']/reading_meaning/rmgroup[1]/meaning[1]
+  targetSelector: character[literal='本']/reading_meaning/rmgroup[1]/meaning[4]
   occurrences:
   - structure: kv-672c
     occurrence: kvg:0672c-g1
@@ -46,4 +46,4 @@ story:
     authoredForm: 木
     crosswalk: null
   fiction: true
-  textRevision: 18ba2f19e51e6a1d684f0709c06131121da6df75421abf77820587999263804e
+  textRevision: 1bf00f6d57729750e46e967bce58d1126f1bcd69a8023285fe78d4e040ce6350

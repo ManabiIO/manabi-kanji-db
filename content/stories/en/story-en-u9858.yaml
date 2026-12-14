@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 願
   codepoint: U+9858
-revision: 45cc9aa3af7ca0c013d483f754281c3b144262c61887f5b254d901c7f214b457
-localizedRevision: 77e361c2406c688aeb349c453167c5eea277f31aa0d3853b1fb70f6daa0e6d1d
+revision: 7298804ad27fe3f4e5d5455e03459221274fbd85aede7700d13ff82abfad3cdb
+localizedRevision: 0bfd832c11d94ebd238236193cb18a6280beb74039338812b6d7c80882a0d65e
 status: approved
-claimText: She whispers a wish into a shell and sets it in a crack in the cliff. Next summer a flower blooms in
-  that very spot.
+claimText: On the cliff I spot a small white streak overhead. I bow my head and make a wish before the shooting
+  star fades.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,27 @@ evidence:
 - reference: kanjivg-9858
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09858-g9; strokes=kvg:09858-s13,kvg:09858-s14,kvg:09858-s15,kvg:09858-s16,kvg:09858-s17,kvg:09858-s18,kvg:09858-s19
+  selector: kvg:09858-g2; strokes=kvg:09858-s1,kvg:09858-s2
 - reference: kanjivg-9858
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09858-g2; strokes=kvg:09858-s1,kvg:09858-s2
+  selector: kvg:09858-g5; strokes=kvg:09858-s3,kvg:09858-s4,kvg:09858-s5,kvg:09858-s6,kvg:09858-s7
+- reference: kanjivg-9858
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09858-g7; strokes=kvg:09858-s10,kvg:09858-s8,kvg:09858-s9
+- reference: kanjivg-9858
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:09858-g8; strokes=kvg:09858-s11,kvg:09858-s12,kvg:09858-s13,kvg:09858-s14,kvg:09858-s15,kvg:09858-s16,kvg:09858-s17,kvg:09858-s18,kvg:09858-s19
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 45cc9aa3af7ca0c013d483f754281c3b144262c61887f5b254d901c7f214b457
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6f02a07094183262b394827bdaa7227c842df17feace9fce4dfcd9d5976d5138|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6f02a07094183262b394827bdaa7227c842df17feace9fce4dfcd9d5976d5138
-  rationale: The shell carries the spoken wish into a specific cliff crack, and the later flower gives the wish
-    a visible answer.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 7298804ad27fe3f4e5d5455e03459221274fbd85aede7700d13ff82abfad3cdb
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6f02a07094183262b394827bdaa7227c842df17feace9fce4dfcd9d5976d5138|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6f02a07094183262b394827bdaa7227c842df17feace9fce4dfcd9d5976d5138|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6f02a07094183262b394827bdaa7227c842df17feace9fce4dfcd9d5976d5138|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6f02a07094183262b394827bdaa7227c842df17feace9fce4dfcd9d5976d5138
+  rationale: Poetically weaves cliff, small white shooting star, and bowed head across all nineteen strokes for
+    effortless retrieval of wish.
 story:
   locale: en
   originality: original
@@ -45,14 +53,24 @@ story:
   targetSelector: character[literal='願']/reading_meaning/rmgroup[1]/meaning[4]
   occurrences:
   - structure: kv-9858
-    occurrence: kvg:09858-g9
-    labelClaim: visual-u8c9d-shell
-    authoredForm: 貝
-    crosswalk: null
-  - structure: kv-9858
     occurrence: kvg:09858-g2
     labelClaim: visual-u5382-cliff
     authoredForm: 厂
     crosswalk: null
+  - structure: kv-9858
+    occurrence: kvg:09858-g5
+    labelClaim: visual-u767d-white
+    authoredForm: 白
+    crosswalk: null
+  - structure: kv-9858
+    occurrence: kvg:09858-g7
+    labelClaim: visual-u5c0f-radical-cue
+    authoredForm: 小
+    crosswalk: null
+  - structure: kv-9858
+    occurrence: kvg:09858-g8
+    labelClaim: visual-u9801-head
+    authoredForm: 頁
+    crosswalk: null
   fiction: true
-  textRevision: 77e361c2406c688aeb349c453167c5eea277f31aa0d3853b1fb70f6daa0e6d1d
+  textRevision: 0bfd832c11d94ebd238236193cb18a6280beb74039338812b6d7c80882a0d65e

@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 聯
   codepoint: U+806F
-revision: 14c0bc673b26da5f1c0c9eb27eeec8e4c3ff9c6d0a196d60483d20280c296e4b
-localizedRevision: ae598f80a46f589105940f4a916dc50bf256e3be2de912780edb9a780ba10747
+revision: ea77a33a57d489422e5c67df0206aaf2dda278418ccd071d50ce2101e2ebfb05
+localizedRevision: 935dd0024499b99b40a31d2b59c5d146061b84d4855426f33f5a48900c84e5b3
 status: approved
-claimText: A vertical line of pearls hangs from her ear. The jeweler joined them one by one into a chain.
+claimText: Two tiny silver coils, each shaped like two angled bends with a side tick, link together from my ear
+  in a shimmering chain. Adding a third link joins the pendants in a neat series.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjipedia-priority-0007314100-u806f
@@ -28,15 +29,19 @@ evidence:
 - reference: kanjivg-806f
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0806f-g10; strokes=kvg:0806f-s15
+  selector: kvg:0806f-g4; strokes=kvg:0806f-s7,kvg:0806f-s8,kvg:0806f-s9
+- reference: kanjivg-806f
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0806f-g5; strokes=kvg:0806f-s10,kvg:0806f-s11,kvg:0806f-s12
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
+  reviewer: Antigravity independent editorial reviewer agent (competitive audit)
   reviewedAt: '2026-12-14'
-  claimRevision: 14c0bc673b26da5f1c0c9eb27eeec8e4c3ff9c6d0a196d60483d20280c296e4b
-  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-13:d795695cf2b0df93c32594b1c147291e251f79a76365ce1694025ecc303ca553|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e17697a9f4fe98b5df323a544355665200375c77b6a74671e87c889966fa9350|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e17697a9f4fe98b5df323a544355665200375c77b6a74671e87c889966fa9350
-  rationale: Pearls joined one by one into a vertical line hanging from an ear accurately retrieve join in a series
-    via both cues.
+  claimRevision: ea77a33a57d489422e5c67df0206aaf2dda278418ccd071d50ce2101e2ebfb05
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-13:d795695cf2b0df93c32594b1c147291e251f79a76365ce1694025ecc303ca553|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e17697a9f4fe98b5df323a544355665200375c77b6a74671e87c889966fa9350|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e17697a9f4fe98b5df323a544355665200375c77b6a74671e87c889966fa9350|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e17697a9f4fe98b5df323a544355665200375c77b6a74671e87c889966fa9350
+  rationale: Binds ear and both unsplit shape cues as two linked earring coils in a clear, concrete image retrieving
+    join in a series.
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 耳
     crosswalk: null
   - structure: kv-806f
-    occurrence: kvg:0806f-g10
-    labelClaim: visual-u4e28-stroke-cue
-    authoredForm: 丨
+    occurrence: kvg:0806f-g4
+    labelClaim: visual-u5e7a-priority-drawing
+    authoredForm: 幺
+    crosswalk: null
+  - structure: kv-806f
+    occurrence: kvg:0806f-g5
+    labelClaim: visual-u5e7a-priority-drawing
+    authoredForm: 幺
     crosswalk: null
   fiction: true
-  textRevision: ae598f80a46f589105940f4a916dc50bf256e3be2de912780edb9a780ba10747
+  textRevision: 935dd0024499b99b40a31d2b59c5d146061b84d4855426f33f5a48900c84e5b3

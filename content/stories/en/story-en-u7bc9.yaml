@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 築
   codepoint: U+7BC9
-revision: 1c7b1a0f88278437672d46a4c34132508dd739c1aa80260ee8aa76a3eb30cdd0
-localizedRevision: 0de8e7f0318fcc2215fd408968fab3b7963d64b7a0b6ff86a70d0a37aa57f0d6
+revision: 436f62536d25a56c6faec832ffc0397d7e3d2160cb49c47f47fa4015102abacb
+localizedRevision: e5702a5a2d0f8e8ac108400bfced722c42a85ed17d85f2b1acccd27759f7ad72
 status: approved
-claimText: A carpenter builds a raft from a fallen tree. She fits the last crosspiece in place and pushes the raft
-  onto the water.
+claimText: Grandpa teaches me the craft of building a tree house. We lash bamboo poles to the tree, side by side,
+  until we have a floor.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-7bc9
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:07bc9-g11; strokes=kvg:07bc9-s13,kvg:07bc9-s14,kvg:07bc9-s15,kvg:07bc9-s16
+  selector: kvg:07bc9-g2; strokes=kvg:07bc9-s1,kvg:07bc9-s2,kvg:07bc9-s3,kvg:07bc9-s4,kvg:07bc9-s5,kvg:07bc9-s6
 - reference: kanjivg-7bc9
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:07bc9-g6; strokes=kvg:07bc9-s7,kvg:07bc9-s8,kvg:07bc9-s9
+- reference: kanjivg-7bc9
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07bc9-g11; strokes=kvg:07bc9-s13,kvg:07bc9-s14,kvg:07bc9-s15,kvg:07bc9-s16
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 1c7b1a0f88278437672d46a4c34132508dd739c1aa80260ee8aa76a3eb30cdd0
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55f5ec9a66767a506f4acd08c4f5ab527c1da870937c167928444f24d99117fa|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55f5ec9a66767a506f4acd08c4f5ab527c1da870937c167928444f24d99117fa
-  rationale: The craftsperson builds the fallen tree's wood into a raft that floats.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 436f62536d25a56c6faec832ffc0397d7e3d2160cb49c47f47fa4015102abacb
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55f5ec9a66767a506f4acd08c4f5ab527c1da870937c167928444f24d99117fa|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55f5ec9a66767a506f4acd08c4f5ab527c1da870937c167928444f24d99117fa|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55f5ec9a66767a506f4acd08c4f5ab527c1da870937c167928444f24d99117fa
+  rationale: Lashing bamboo poles to a tree to learn the craft of building cleanly integrates all three cues and
+    retrieves build.
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='築']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-7bc9
-    occurrence: kvg:07bc9-g11
-    labelClaim: visual-u6728-tree
-    authoredForm: 木
+    occurrence: kvg:07bc9-g2
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
     crosswalk: null
   - structure: kv-7bc9
     occurrence: kvg:07bc9-g6
     labelClaim: visual-u5de5-craft
     authoredForm: 工
     crosswalk: null
+  - structure: kv-7bc9
+    occurrence: kvg:07bc9-g11
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
   fiction: true
-  textRevision: 0de8e7f0318fcc2215fd408968fab3b7963d64b7a0b6ff86a70d0a37aa57f0d6
+  textRevision: e5702a5a2d0f8e8ac108400bfced722c42a85ed17d85f2b1acccd27759f7ad72

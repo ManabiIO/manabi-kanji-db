@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 醇
   codepoint: U+9187
-revision: 5aecde50013a711e4de67c4164ef9a0d5411705c020955f2656f1bdb9b707393
-localizedRevision: 82cce45147a60ded9529db80f9e615ce85e1b91aad754703b2dcd33f63a7b1aa
+revision: d03f5c959439942b824f5d9b36b96a4ceefd048852241864fa2b55bcbd7089dd
+localizedRevision: b68e70192b3d5bdc40a32e3b3cdd6a569f4bb8fa247a3936c53be3cfa230a561
 status: approved
-claimText: He lifts the cup to his mouth after setting it on the straight mark for the sake tasting. The pure sake
-  leaves a clean aroma.
+claimText: The judge lifts a cup to her mouth, then points to just one jar. Every other brewer has added fruit juice.
+  This jar holds pure sake.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-9187
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09187-g3; strokes=kvg:09187-s6
+  selector: kvg:09187-g1; strokes=kvg:09187-s1,kvg:09187-s2,kvg:09187-s3,kvg:09187-s4,kvg:09187-s5,kvg:09187-s6,kvg:09187-s7
 - reference: kanjivg-9187
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:09187-g8; strokes=kvg:09187-s10,kvg:09187-s11,kvg:09187-s12
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 5aecde50013a711e4de67c4164ef9a0d5411705c020955f2656f1bdb9b707393
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: d03f5c959439942b824f5d9b36b96a4ceefd048852241864fa2b55bcbd7089dd
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:29166690b46cd1c454719a94e25853992b37df97c751e158caac4c5b0e882589|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:29166690b46cd1c454719a94e25853992b37df97c751e158caac4c5b0e882589
-  rationale: The horizontal placement line and the taster’s mouth frame a recognizable sake tasting.
+  rationale: Clearly uses mouth and sake jar in a tasting contrast against fruit-juice brews, strongly retrieving
+    pure sake over the old story.
 story:
   locale: en
   originality: original
@@ -44,9 +45,9 @@ story:
   targetSelector: character[literal='醇']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9187
-    occurrence: kvg:09187-g3
-    labelClaim: visual-u4e00-stroke-cue
-    authoredForm: 一
+    occurrence: kvg:09187-g1
+    labelClaim: visual-u9149-sake-jar
+    authoredForm: 酉
     crosswalk: null
   - structure: kv-9187
     occurrence: kvg:09187-g8
@@ -54,4 +55,4 @@ story:
     authoredForm: 口
     crosswalk: null
   fiction: true
-  textRevision: 82cce45147a60ded9529db80f9e615ce85e1b91aad754703b2dcd33f63a7b1aa
+  textRevision: b68e70192b3d5bdc40a32e3b3cdd6a569f4bb8fa247a3936c53be3cfa230a561
