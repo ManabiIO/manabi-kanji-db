@@ -1,0 +1,57 @@
+---
+id: story-en-u839e
+kind: mnemonic
+subject:
+  type: character
+  literal: 莞
+  codepoint: U+839E
+revision: 5f0bd8729461d0db4501c3597ec3876c0cb1326d3e4b7c5f354fdf5c6ddea124
+localizedRevision: 076720b3b108089e34247e513fc27564742c5f9ede0acb92349bbbf8968030ca
+status: approved
+claimText: Two little legs stick out of the tall grass. I’m already smiling when my grandson pops up and shouts
+  “Surprise!”
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='莞']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-839e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0839e-g1; strokes=kvg:0839e-s1,kvg:0839e-s2,kvg:0839e-s3
+- reference: kanjivg-839e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0839e-g7; strokes=kvg:0839e-s10,kvg:0839e-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/reading_review)
+  reviewedAt: '2026-12-12'
+  claimRevision: 5f0bd8729461d0db4501c3597ec3876c0cb1326d3e4b7c5f354fdf5c6ddea124
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9d47650f5ca971bd4c98172a1caba6eddb4d59b2285c07f97393549f398ef364|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9d47650f5ca971bd4c98172a1caba6eddb4d59b2285c07f97393549f398ef364
+  rationale: The legs in the grass set up the surprise that makes the narrator smile.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='莞']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-839e
+    occurrence: kvg:0839e-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-839e
+    occurrence: kvg:0839e-g7
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
+    crosswalk: null
+  fiction: true
+  textRevision: 076720b3b108089e34247e513fc27564742c5f9ede0acb92349bbbf8968030ca

@@ -1,0 +1,56 @@
+---
+id: story-en-u91e7
+kind: mnemonic
+subject:
+  type: character
+  literal: 釧
+  codepoint: U+91E7
+revision: c8572c34af022cee6bd1545062367cd645a22f129a205e79221cb0f134a802f1
+localizedRevision: 43b73623ca25e5f10222f3936a5893c1672e58c17968a4824cd87ced97df1a22
+status: approved
+claimText: I plunge my arm into the river and feel a cold metal ring slide onto my wrist. I’ve found my lost bracelet.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='釧']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-91e7
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:091e7-g1; strokes=kvg:091e7-s1,kvg:091e7-s2,kvg:091e7-s3,kvg:091e7-s4,kvg:091e7-s5,kvg:091e7-s6,kvg:091e7-s7,kvg:091e7-s8
+- reference: kanjivg-91e7
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:091e7-g2; strokes=kvg:091e7-s10,kvg:091e7-s11,kvg:091e7-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/reading_review)
+  reviewedAt: '2026-12-12'
+  claimRevision: c8572c34af022cee6bd1545062367cd645a22f129a205e79221cb0f134a802f1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7409dc65a3a69c4dbb27631044757a7f1b163477752458a9868a0bb5c4e9d134|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7409dc65a3a69c4dbb27631044757a7f1b163477752458a9868a0bb5c4e9d134
+  rationale: The river conceals the metal ring until it slips onto the wrist, giving a clear bracelet reveal.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='釧']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-91e7
+    occurrence: kvg:091e7-g1
+    labelClaim: visual-u91d1-metal
+    authoredForm: 金
+    crosswalk: null
+  - structure: kv-91e7
+    occurrence: kvg:091e7-g2
+    labelClaim: visual-u5ddd-ka-radical
+    authoredForm: 川
+    crosswalk: null
+  fiction: true
+  textRevision: 43b73623ca25e5f10222f3936a5893c1672e58c17968a4824cd87ced97df1a22

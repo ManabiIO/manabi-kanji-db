@@ -1,0 +1,57 @@
+---
+id: story-en-u8881
+kind: mnemonic
+subject:
+  type: character
+  literal: 袁
+  codepoint: U+8881
+revision: 82eadf7726faab14e49e9deeea610ddc7879d22aba4a1ca49135661b7d4f5781
+localizedRevision: 940ab1b4cca111214a522ce19b795f169c6b331028988e516fd23704ef5818ea
+status: candidate
+claimText: The tailor pins a long kimono to a stand shaped like a cross on a base. I cover my mouth in surprise
+  as the hem rolls down the stairs.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='袁']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8881
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08881-g1; strokes=kvg:08881-s1,kvg:08881-s2,kvg:08881-s3
+- reference: kanjivg-8881
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08881-g5; strokes=kvg:08881-s4,kvg:08881-s5,kvg:08881-s6
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='袁']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8881
+    occurrence: kvg:08881-g1
+    labelClaim: visual-u571f-stroke-cue
+    authoredForm: 土
+    crosswalk: null
+  - structure: kv-8881
+    occurrence: kvg:08881-g5
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 940ab1b4cca111214a522ce19b795f169c6b331028988e516fd23704ef5818ea

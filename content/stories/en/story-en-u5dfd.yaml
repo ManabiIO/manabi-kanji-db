@@ -1,0 +1,57 @@
+---
+id: story-en-u5dfd
+kind: mnemonic
+subject:
+  type: character
+  literal: 巽
+  codepoint: U+5DFD
+revision: bd247392ed7ca43e687ae71803d37392bd0fec9f0f9da0f6b51ff1a805d0586f
+localizedRevision: b1f85752c1db331d701cc11d0d5ef7175735dcbf451c182ba531af230a5e4469
+status: candidate
+claimText: I turn the compass myself until the needle settles. Of the eight directions, the one halfway between
+  east and south is southeast.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='巽']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5dfd
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05dfd-g2; strokes=kvg:05dfd-s1,kvg:05dfd-s2,kvg:05dfd-s3
+- reference: kanjivg-5dfd
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05dfd-g6; strokes=kvg:05dfd-s11,kvg:05dfd-s12
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='巽']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5dfd
+    occurrence: kvg:05dfd-g2
+    labelClaim: visual-u5df1-self
+    authoredForm: 己
+    crosswalk: null
+  - structure: kv-5dfd
+    occurrence: kvg:05dfd-g6
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
+  fiction: true
+  textRevision: b1f85752c1db331d701cc11d0d5ef7175735dcbf451c182ba531af230a5e4469

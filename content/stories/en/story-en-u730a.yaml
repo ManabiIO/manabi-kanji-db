@@ -1,0 +1,57 @@
+---
+id: story-en-u730a
+kind: mnemonic
+subject:
+  type: character
+  literal: 猊
+  codepoint: U+730A
+revision: e9648680711f434d13a7910ffb6e472e98cd643b0250bf00c391df4d759b63a5
+localizedRevision: bfb84d555596f7ac2df74e4fc71e34f2ecb3ac9de2fa64b664e847874cd9cd18
+status: candidate
+claimText: A shaggy beast roars on stage. A pair of human legs beneath the mane gives away the dancer inside the
+  lion.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='猊']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-730a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0730a-g1; strokes=kvg:0730a-s1,kvg:0730a-s2,kvg:0730a-s3
+- reference: kanjivg-730a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0730a-g4; strokes=kvg:0730a-s10,kvg:0730a-s11
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='猊']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-730a
+    occurrence: kvg:0730a-g1
+    labelClaim: visual-u2ea8-ka-radical
+    authoredForm: ⺨
+    crosswalk: null
+  - structure: kv-730a
+    occurrence: kvg:0730a-g4
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
+    crosswalk: null
+  fiction: true
+  textRevision: bfb84d555596f7ac2df74e4fc71e34f2ecb3ac9de2fa64b664e847874cd9cd18

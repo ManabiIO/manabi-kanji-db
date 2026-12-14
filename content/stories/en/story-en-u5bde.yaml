@@ -1,0 +1,56 @@
+---
+id: story-en-u5bde
+kind: mnemonic
+subject:
+  type: character
+  literal: 寞
+  codepoint: U+5BDE
+revision: 22edfcda9735e3269fad8ead15931b1bca6c3d78924da3b10da9a4b9eb8c0acf
+localizedRevision: 9d47ef3cab695ab26b2f9c3eb304bead25005f79192db72141509de722551178
+status: candidate
+claimText: Grass grows through the roof of the old station. I’m the only passenger here and I’ve never felt so lonely.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='寞']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5bde
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05bde-g1; strokes=kvg:05bde-s1,kvg:05bde-s2,kvg:05bde-s3
+- reference: kanjivg-5bde
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05bde-g4; strokes=kvg:05bde-s4,kvg:05bde-s5,kvg:05bde-s6
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='寞']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5bde
+    occurrence: kvg:05bde-g1
+    labelClaim: visual-u5b80-roof
+    authoredForm: 宀
+    crosswalk: null
+  - structure: kv-5bde
+    occurrence: kvg:05bde-g4
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  fiction: true
+  textRevision: 9d47ef3cab695ab26b2f9c3eb304bead25005f79192db72141509de722551178

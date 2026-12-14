@@ -1,0 +1,57 @@
+---
+id: story-en-u86cb
+kind: mnemonic
+subject:
+  type: character
+  literal: 蛋
+  codepoint: U+86CB
+revision: 6d19c7bd6bd157e361dd2b7109b1b3a328c722fb1fc9ad6dde0e7b6d40a31769
+localizedRevision: b41ac129bdee633d574ba420b602e097f05526e9fc8817bb4883dd301e65d5de
+status: candidate
+claimText: The person beside me brushes a tiny insect off the nest. Beneath it a chick is beginning to peck its
+  way out of an egg.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蛋']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-86cb
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:086cb-g3; strokes=kvg:086cb-s4,kvg:086cb-s5
+- reference: kanjivg-86cb
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:086cb-g4; strokes=kvg:086cb-s10,kvg:086cb-s11,kvg:086cb-s6,kvg:086cb-s7,kvg:086cb-s8,kvg:086cb-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蛋']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-86cb
+    occurrence: kvg:086cb-g3
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  - structure: kv-86cb
+    occurrence: kvg:086cb-g4
+    labelClaim: visual-u866b-radical-cue
+    authoredForm: 虫
+    crosswalk: null
+  fiction: true
+  textRevision: b41ac129bdee633d574ba420b602e097f05526e9fc8817bb4883dd301e65d5de

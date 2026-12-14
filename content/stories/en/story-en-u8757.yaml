@@ -1,0 +1,56 @@
+---
+id: story-en-u8757
+kind: mnemonic
+subject:
+  type: character
+  literal: 蝗
+  codepoint: U+8757
+revision: 28469bbd86898c447214eb95ac9e38b7a1b5e5fb84092a53859e125979c14b91
+localizedRevision: 80f9bb096aefd9d4c9a6ccfe355af51b5b43f035efea89d084aad28fb9edb273
+status: candidate
+claimText: A single insect lands on a stalk of wheat. Then a whole swarm of locusts sweeps in and darkens the sun.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蝗']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8757
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08757-g1; strokes=kvg:08757-s1,kvg:08757-s2,kvg:08757-s3,kvg:08757-s4,kvg:08757-s5,kvg:08757-s6
+- reference: kanjivg-8757
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08757-g8; strokes=kvg:08757-s10,kvg:08757-s11,kvg:08757-s8,kvg:08757-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蝗']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8757
+    occurrence: kvg:08757-g1
+    labelClaim: visual-u866b-radical-cue
+    authoredForm: 虫
+    crosswalk: null
+  - structure: kv-8757
+    occurrence: kvg:08757-g8
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  fiction: true
+  textRevision: 80f9bb096aefd9d4c9a6ccfe355af51b5b43f035efea89d084aad28fb9edb273

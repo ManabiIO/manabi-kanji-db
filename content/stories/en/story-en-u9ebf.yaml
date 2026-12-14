@@ -1,0 +1,58 @@
+---
+id: story-en-u9ebf
+kind: mnemonic
+subject:
+  type: character
+  literal: 麿
+  codepoint: U+9EBF
+revision: 47363677ea075f89a84cae6c2e70e71a30469028b4d6773d65be56a682c27fc5
+localizedRevision: c1b3797a8ea99639649a0d02d2c0469f72546cf72e0dae0d99da1026dc4c68ca
+status: approved
+claimText: Two mouths speak at once when the lord asks who wrote the poem. Each courtier points to his own chest
+  and says, “I did.”
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='麿']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-9ebf
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09ebf-g8; strokes=kvg:09ebf-s12,kvg:09ebf-s13,kvg:09ebf-s14
+- reference: kanjivg-9ebf
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09ebf-g11; strokes=kvg:09ebf-s16,kvg:09ebf-s17,kvg:09ebf-s18
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: 47363677ea075f89a84cae6c2e70e71a30469028b4d6773d65be56a682c27fc5
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ce2915d4e255aa026e267bb53c73e7406b18da7f5b02a687ce568772373b665b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ce2915d4e255aa026e267bb53c73e7406b18da7f5b02a687ce568772373b665b
+  rationale: The two mouths are separate speakers, and each courtier’s gesture identifies the classical first-person
+    sense.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='麿']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-9ebf
+    occurrence: kvg:09ebf-g8
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-9ebf
+    occurrence: kvg:09ebf-g11
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: c1b3797a8ea99639649a0d02d2c0469f72546cf72e0dae0d99da1026dc4c68ca

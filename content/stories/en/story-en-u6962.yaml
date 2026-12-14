@@ -1,0 +1,56 @@
+---
+id: story-en-u6962
+kind: mnemonic
+subject:
+  type: character
+  literal: 楢
+  codepoint: U+6962
+revision: 6bb44fe8b1cd75e29eb7125079a913da839489f90f9409b83fb29ec90f142d53
+localizedRevision: 7e63e2f7d7f3c98c5ba6f4215a3bf9b83309ba47306333e8f797e8a499bb867b
+status: candidate
+claimText: Eight acorns bounce off my tent in a row. I look up to see a squirrel shaking a branch of the oak tree.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='楢']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6962
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06962-g1; strokes=kvg:06962-s1,kvg:06962-s2,kvg:06962-s3,kvg:06962-s4
+- reference: kanjivg-6962
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06962-g3; strokes=kvg:06962-s5,kvg:06962-s6
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='楢']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6962
+    occurrence: kvg:06962-g1
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  - structure: kv-6962
+    occurrence: kvg:06962-g3
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
+  fiction: true
+  textRevision: 7e63e2f7d7f3c98c5ba6f4215a3bf9b83309ba47306333e8f797e8a499bb867b

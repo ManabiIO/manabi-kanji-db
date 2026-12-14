@@ -1,0 +1,57 @@
+---
+id: story-en-u690b
+kind: mnemonic
+subject:
+  type: character
+  literal: 椋
+  codepoint: U+690B
+revision: 77399b977d597ab3c26ec65087964f9ff60cf663f05ff0e7938865ed98960bf1
+localizedRevision: 90003e00a8b130cefd89bcaa988c2850ec3018b7d71bcaab859662319d73d5a5
+status: approved
+claimText: A small grey starling hops down the tree, head first, to steal a berry from my basket.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='椋']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-690b
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0690b-g1; strokes=kvg:0690b-s1,kvg:0690b-s2,kvg:0690b-s3,kvg:0690b-s4
+- reference: kanjivg-690b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0690b-g6; strokes=kvg:0690b-s10,kvg:0690b-s11,kvg:0690b-s12
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/reading_review)
+  reviewedAt: '2026-12-12'
+  claimRevision: 77399b977d597ab3c26ec65087964f9ff60cf663f05ff0e7938865ed98960bf1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:113d991afc26edfdb9415bda9db22c26559dc5b4f605eb8a4deac29fd60078ad|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:113d991afc26edfdb9415bda9db22c26559dc5b4f605eb8a4deac29fd60078ad
+  rationale: The small bird and tree both feature in a specific feeding action, and the bird is identified as a
+    grey starling.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='椋']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-690b
+    occurrence: kvg:0690b-g1
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  - structure: kv-690b
+    occurrence: kvg:0690b-g6
+    labelClaim: visual-u5c0f-radical-cue
+    authoredForm: 小
+    crosswalk: null
+  fiction: true
+  textRevision: 90003e00a8b130cefd89bcaa988c2850ec3018b7d71bcaab859662319d73d5a5

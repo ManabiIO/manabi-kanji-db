@@ -1,0 +1,56 @@
+---
+id: story-en-u6aac
+kind: mnemonic
+subject:
+  type: character
+  literal: 檬
+  codepoint: U+6AAC
+revision: cb0ab45d91d98902b2315180f98658d0e7dfd6e46ac5b4b5db5ce746c3b94f23
+localizedRevision: 0f723ff976243a6c74a57cda5aa4e05357a1432961f5b53290cd249db4ab039f
+status: candidate
+claimText: A pig roots through the grass under a lemon tree. One bite of the fallen fruit sends it squealing away.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='檬']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-6aac
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:06aac-g3; strokes=kvg:06aac-s5,kvg:06aac-s6,kvg:06aac-s7
+- reference: kanjivg-6aac
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06aac-g6; strokes=kvg:06aac-s11,kvg:06aac-s12,kvg:06aac-s13,kvg:06aac-s14,kvg:06aac-s15,kvg:06aac-s16,kvg:06aac-s17
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='檬']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-6aac
+    occurrence: kvg:06aac-g3
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-6aac
+    occurrence: kvg:06aac-g6
+    labelClaim: visual-u8c55-pig
+    authoredForm: 豕
+    crosswalk: null
+  fiction: true
+  textRevision: 0f723ff976243a6c74a57cda5aa4e05357a1432961f5b53290cd249db4ab039f

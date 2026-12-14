@@ -1,0 +1,56 @@
+---
+id: story-en-u5a29
+kind: mnemonic
+subject:
+  type: character
+  literal: 娩
+  codepoint: U+5A29
+revision: 48de7a54557985b7357c8e9f6056fd5949d168e6e34d4802c17f503be3c32003
+localizedRevision: 9af848c89b830dede7c403d24bdc65627b039b6ab5e8b92d59629a9771660a12
+status: candidate
+claimText: The woman gave birth to twins this morning. Two pairs of little legs kick under the same blanket.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='娩']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5a29
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05a29-g1; strokes=kvg:05a29-s1,kvg:05a29-s2,kvg:05a29-s3
+- reference: kanjivg-5a29
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05a29-g5; strokes=kvg:05a29-s10,kvg:05a29-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='娩']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5a29
+    occurrence: kvg:05a29-g1
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  - structure: kv-5a29
+    occurrence: kvg:05a29-g5
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
+    crosswalk: null
+  fiction: true
+  textRevision: 9af848c89b830dede7c403d24bdc65627b039b6ab5e8b92d59629a9771660a12

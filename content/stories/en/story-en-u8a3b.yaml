@@ -1,0 +1,57 @@
+---
+id: story-en-u8a3b
+kind: mnemonic
+subject:
+  type: character
+  literal: 註
+  codepoint: U+8A3B
+revision: 3020dcaaa4d7dc164d53ad71310ad7d8cab542ed6438eb2dc7e934928047159e
+localizedRevision: f9447b64cbce773f21bab8284a179781744b06cf956a3c76d1addf0cdd9933dc
+status: approved
+claimText: I put a dot above each unfamiliar word. Then I annotate the page with a short definition beside every
+  dot.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='註']/reading_meaning/rmgroup[1]/meaning[3]
+- reference: kanjivg-8a3b
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08a3b-g1; strokes=kvg:08a3b-s1,kvg:08a3b-s2,kvg:08a3b-s3,kvg:08a3b-s4,kvg:08a3b-s5,kvg:08a3b-s6,kvg:08a3b-s7
+- reference: kanjivg-8a3b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08a3b-g4; strokes=kvg:08a3b-s8
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/reading_review)
+  reviewedAt: '2026-12-12'
+  claimRevision: 3020dcaaa4d7dc164d53ad71310ad7d8cab542ed6438eb2dc7e934928047159e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6ad200482350a78051a73bca7cd30ab372a1bcb3484c2eba2cc98fa14c0f850e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6ad200482350a78051a73bca7cd30ab372a1bcb3484c2eba2cc98fa14c0f850e
+  rationale: Each dot marks an unfamiliar word that receives a marginal definition, a direct example of annotation.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='註']/reading_meaning/rmgroup[1]/meaning[3]
+  occurrences:
+  - structure: kv-8a3b
+    occurrence: kvg:08a3b-g1
+    labelClaim: visual-u8a00-word
+    authoredForm: 言
+    crosswalk: null
+  - structure: kv-8a3b
+    occurrence: kvg:08a3b-g4
+    labelClaim: visual-u4e36-stroke-cue
+    authoredForm: 丶
+    crosswalk: null
+  fiction: true
+  textRevision: f9447b64cbce773f21bab8284a179781744b06cf956a3c76d1addf0cdd9933dc

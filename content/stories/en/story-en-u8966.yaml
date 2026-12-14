@@ -1,0 +1,57 @@
+---
+id: story-en-u8966
+kind: mnemonic
+subject:
+  type: character
+  literal: 襦
+  codepoint: U+8966
+revision: 459f203ecf351127bfd40b83fa5254e144ed41d0af3af04eccadabdc52356cad
+localizedRevision: 8c365a8d3ef5ae8a12d3903b23dec90f12c749e7be1b74e819d551afaf129bae
+status: approved
+claimText: Rain blows through the open bottom of the window frame. My kimono stays dry, but the underwear hanging
+  below it gets soaked.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='襦']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8966
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08966-g3; strokes=kvg:08966-s10,kvg:08966-s11,kvg:08966-s12,kvg:08966-s13,kvg:08966-s6,kvg:08966-s7,kvg:08966-s8,kvg:08966-s9
+- reference: kanjivg-8966
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08966-g7; strokes=kvg:08966-s16,kvg:08966-s17
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/reading_review)
+  reviewedAt: '2026-12-12'
+  claimRevision: 459f203ecf351127bfd40b83fa5254e144ed41d0af3af04eccadabdc52356cad
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c7e8fbae64a4bb62c87253024eac2ae64348064310e384152701f1f257c2ab94|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c7e8fbae64a4bb62c87253024eac2ae64348064310e384152701f1f257c2ab94
+  rationale: Rain and the bottom opening of the frame explain why only the hanging underclothes get wet.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='襦']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8966
+    occurrence: kvg:08966-g3
+    labelClaim: visual-u96e8-radical-cue
+    authoredForm: 雨
+    crosswalk: null
+  - structure: kv-8966
+    occurrence: kvg:08966-g7
+    labelClaim: visual-u5182-stroke-cue
+    authoredForm: 冂
+    crosswalk: null
+  fiction: true
+  textRevision: 8c365a8d3ef5ae8a12d3903b23dec90f12c749e7be1b74e819d551afaf129bae

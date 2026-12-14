@@ -1,0 +1,57 @@
+---
+id: story-en-u620c
+kind: mnemonic
+subject:
+  type: character
+  literal: 戌
+  codepoint: U+620C
+revision: 27213c25c29d8923ace808e6578718049afa26918281424aa10e46e4eaddb83c
+localizedRevision: cac2298ee2f3fa52254381b2bcbaeabc1e5d12ce91ab25ab54c8ab6acf58e67a
+status: candidate
+claimText: I draw a horizontal line below the dog on the zodiac chart. A red dot on that line marks my birth year,
+  the year of the dog.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='戌']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-620c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0620c-g6; strokes=kvg:0620c-s3
+- reference: kanjivg-620c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0620c-g12; strokes=kvg:0620c-s6
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='戌']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-620c
+    occurrence: kvg:0620c-g6
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-620c
+    occurrence: kvg:0620c-g12
+    labelClaim: visual-u4e36-stroke-cue
+    authoredForm: 丶
+    crosswalk: null
+  fiction: true
+  textRevision: cac2298ee2f3fa52254381b2bcbaeabc1e5d12ce91ab25ab54c8ab6acf58e67a

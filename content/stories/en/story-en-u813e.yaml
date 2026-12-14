@@ -1,0 +1,57 @@
+---
+id: story-en-u813e
+kind: mnemonic
+subject:
+  type: character
+  literal: 脾
+  codepoint: U+813E
+revision: 69a42ac80ea1cd19d2e29c639478ede63ebacb76d11b2e0580b8f13f521af0a8
+localizedRevision: e48eee8080ed5dcb3a871f5ea27715e1e83c00c745625a52d15bf049b7f33065
+status: candidate
+claimText: The anatomy teacher peels back a flap of model flesh near the tenth rib on the left. The purple organ
+  underneath is the spleen.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='脾']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-813e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0813e-g1; strokes=kvg:0813e-s1,kvg:0813e-s2,kvg:0813e-s3,kvg:0813e-s4
+- reference: kanjivg-813e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0813e-g10; strokes=kvg:0813e-s11,kvg:0813e-s12
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='脾']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-813e
+    occurrence: kvg:0813e-g1
+    labelClaim: visual-u6708-flesh
+    authoredForm: 月
+    crosswalk: null
+  - structure: kv-813e
+    occurrence: kvg:0813e-g10
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  fiction: true
+  textRevision: e48eee8080ed5dcb3a871f5ea27715e1e83c00c745625a52d15bf049b7f33065

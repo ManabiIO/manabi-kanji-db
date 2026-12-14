@@ -1,0 +1,47 @@
+---
+id: story-en-u4f60
+kind: mnemonic
+subject:
+  type: character
+  literal: 你
+  codepoint: U+4F60
+revision: 1303b69fb3c47b3a90c634161b49a6408d8731d773ebdf6ea0852ca6fedd415f
+localizedRevision: 61c7554fd993bf81fc6673c55ee143ee9fe93a304280045ec094d8472cd48c0a
+status: candidate
+claimText: In Mandarin class the teacher points at the person beside me and says “nǐ.” This time she means you.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='你']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-variant-4f60
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:04f60-g1; strokes=kvg:04f60-s1,kvg:04f60-s2
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='你']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-4f60
+    occurrence: kvg:04f60-g1
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
+  fiction: true
+  textRevision: 61c7554fd993bf81fc6673c55ee143ee9fe93a304280045ec094d8472cd48c0a

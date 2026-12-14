@@ -1,0 +1,58 @@
+---
+id: story-en-u5b8b
+kind: mnemonic
+subject:
+  type: character
+  literal: 宋
+  codepoint: U+5B8B
+revision: 73535c494f2ea2960f6897383fb420c6a4cabb5717fbe70dbf9c504e01bdce6f
+localizedRevision: 9f161bbb07e0a69c143e4916cbc7f0fd4f578cd3531aa829eac41d229ebf55d5
+status: approved
+claimText: Under the roof of a painted pavilion, a scholar sketches a pine tree. The museum label dates the scroll
+  to the Song dynasty.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='宋']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-5b8b
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05b8b-g1; strokes=kvg:05b8b-s1,kvg:05b8b-s2,kvg:05b8b-s3
+- reference: kanjivg-5b8b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05b8b-g3; strokes=kvg:05b8b-s4,kvg:05b8b-s5,kvg:05b8b-s6,kvg:05b8b-s7
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: 73535c494f2ea2960f6897383fb420c6a4cabb5717fbe70dbf9c504e01bdce6f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:39e62282a64d1e6d1d623d81e64b444ccf9ed0167f075015148b48181601a28c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:39e62282a64d1e6d1d623d81e64b444ccf9ed0167f075015148b48181601a28c
+  rationale: The pavilion roof and sketched pine identify the scroll, and its museum label provides a clearly Chinese
+    Song-dynasty context.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='宋']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-5b8b
+    occurrence: kvg:05b8b-g1
+    labelClaim: visual-u5b80-roof
+    authoredForm: 宀
+    crosswalk: null
+  - structure: kv-5b8b
+    occurrence: kvg:05b8b-g3
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
+  fiction: true
+  textRevision: 9f161bbb07e0a69c143e4916cbc7f0fd4f578cd3531aa829eac41d229ebf55d5

@@ -1,0 +1,56 @@
+---
+id: story-en-u84fc
+kind: mnemonic
+subject:
+  type: character
+  literal: 蓼
+  codepoint: U+84FC
+revision: 515d32486e5f84f8a2681f3a4ffc5c6160d26c0571a614fcaf0b28f5eca17b33
+localizedRevision: 8dedcd129eca8944879345a0ac71b6f3ee8599f46b71739ccbe31d1201f02d2d
+status: approved
+claimText: A pink spike sticks out of the grass like a feather. When I reach for it I find a flowering stem of smartweed.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蓼']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-84fc
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:084fc-g1; strokes=kvg:084fc-s1,kvg:084fc-s2,kvg:084fc-s3
+- reference: kanjivg-84fc
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:084fc-g3; strokes=kvg:084fc-s4,kvg:084fc-s5,kvg:084fc-s6,kvg:084fc-s7,kvg:084fc-s8,kvg:084fc-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/reading_review)
+  reviewedAt: '2026-12-12'
+  claimRevision: 515d32486e5f84f8a2681f3a4ffc5c6160d26c0571a614fcaf0b28f5eca17b33
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e8f2477ffe780867001bae96158cf04872a42e624892a8326b28bedfd893257a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e8f2477ffe780867001bae96158cf04872a42e624892a8326b28bedfd893257a
+  rationale: The feather-shaped spike in the grass is a recognizable way to introduce flowering smartweed.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蓼']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-84fc
+    occurrence: kvg:084fc-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-84fc
+    occurrence: kvg:084fc-g3
+    labelClaim: visual-u7fbd-ka-radical
+    authoredForm: 羽
+    crosswalk: null
+  fiction: true
+  textRevision: 8dedcd129eca8944879345a0ac71b6f3ee8599f46b71739ccbe31d1201f02d2d

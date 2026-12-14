@@ -1,0 +1,56 @@
+---
+id: story-en-u874e
+kind: mnemonic
+subject:
+  type: character
+  literal: 蝎
+  codepoint: U+874E
+revision: 9c7720403a8a41991fc0a3707904e927af22bb61ec36376e8bebc711afba54f5
+localizedRevision: 596ca2c1a46ef69ae24afb064130cbf10a2570d226700b5e61da6fc9d21e3a64
+status: candidate
+claimText: A scorpion basks in the sun. Its tail curls up over its back like a hook.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蝎']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-874e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0874e-g6; strokes=kvg:0874e-s10,kvg:0874e-s7,kvg:0874e-s8,kvg:0874e-s9
+- reference: kanjivg-874e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0874e-g8; strokes=kvg:0874e-s11,kvg:0874e-s12
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蝎']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-874e
+    occurrence: kvg:0874e-g6
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-874e
+    occurrence: kvg:0874e-g8
+    labelClaim: visual-u52f9-stroke-cue
+    authoredForm: 勹
+    crosswalk: null
+  fiction: true
+  textRevision: 596ca2c1a46ef69ae24afb064130cbf10a2570d226700b5e61da6fc9d21e3a64

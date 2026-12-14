@@ -1,0 +1,56 @@
+---
+id: story-en-u51cb
+kind: mnemonic
+subject:
+  type: character
+  literal: 凋
+  codepoint: U+51CB
+revision: 22657f234d59ce656bdb905a3a7f0b228360c3db852fdf11b3fa5a2a63d00a3e
+localizedRevision: d059fe63e573db05ac9107a5f6c37136effb7cc6296ae985b21c045b804f32e9
+status: candidate
+claimText: I draw two short slanting lines to show the stems drooping. Even my good-luck clover has begun to wither.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='凋']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-51cb
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:051cb-g1; strokes=kvg:051cb-s1,kvg:051cb-s2
+- reference: kanjivg-51cb
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:051cb-g6; strokes=kvg:051cb-s10,kvg:051cb-s5,kvg:051cb-s6,kvg:051cb-s7,kvg:051cb-s8,kvg:051cb-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='凋']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-51cb
+    occurrence: kvg:051cb-g1
+    labelClaim: visual-u51ab-stroke-cue
+    authoredForm: 冫
+    crosswalk: null
+  - structure: kv-51cb
+    occurrence: kvg:051cb-g6
+    labelClaim: visual-u5409-good-luck
+    authoredForm: 吉
+    crosswalk: null
+  fiction: true
+  textRevision: d059fe63e573db05ac9107a5f6c37136effb7cc6296ae985b21c045b804f32e9

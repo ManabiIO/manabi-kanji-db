@@ -1,0 +1,66 @@
+---
+id: story-en-u5b30
+kind: mnemonic
+subject:
+  type: character
+  literal: 嬰
+  codepoint: U+5B30
+revision: 5e1308c4fb2062f4b31d32c8870a9dec9b409896da6ba8f6b9dc1e00ab0837d9
+localizedRevision: b3f2f95d43114e6162d8f65cf5e0ac9c4711dcedb62822de3634bec47977050e
+status: candidate
+claimText: A woman clicks two shells together over the crib. The baby reaches up with both hands to take one in
+  each.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='嬰']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-5b30
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05b30-g2; strokes=kvg:05b30-s1,kvg:05b30-s2,kvg:05b30-s3,kvg:05b30-s4,kvg:05b30-s5,kvg:05b30-s6,kvg:05b30-s7
+- reference: kanjivg-5b30
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05b30-g5; strokes=kvg:05b30-s10,kvg:05b30-s11,kvg:05b30-s12,kvg:05b30-s13,kvg:05b30-s14,kvg:05b30-s8,kvg:05b30-s9
+- reference: kanjivg-5b30
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05b30-g8; strokes=kvg:05b30-s15,kvg:05b30-s16,kvg:05b30-s17
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='嬰']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-5b30
+    occurrence: kvg:05b30-g2
+    labelClaim: visual-u8c9d-shell
+    authoredForm: 貝
+    crosswalk: null
+  - structure: kv-5b30
+    occurrence: kvg:05b30-g5
+    labelClaim: visual-u8c9d-shell
+    authoredForm: 貝
+    crosswalk: null
+  - structure: kv-5b30
+    occurrence: kvg:05b30-g8
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  fiction: true
+  textRevision: b3f2f95d43114e6162d8f65cf5e0ac9c4711dcedb62822de3634bec47977050e

@@ -1,0 +1,56 @@
+---
+id: story-en-u558a
+kind: mnemonic
+subject:
+  type: character
+  literal: 喊
+  codepoint: U+558A
+revision: 7801a85c90160a09c922f8000a90462d13edb1074088a7a0b094129b4df958e1
+localizedRevision: d0b306c21dd36ed02c7c6e96cda85954c6654d66e05cedda279981a9b699167a
+status: candidate
+claimText: One mouth calls out a name at the station. Another mouth calls back from the window of a departing train.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='喊']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-558a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0558a-g1; strokes=kvg:0558a-s1,kvg:0558a-s2,kvg:0558a-s3
+- reference: kanjivg-558a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0558a-g9; strokes=kvg:0558a-s7,kvg:0558a-s8,kvg:0558a-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='喊']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-558a
+    occurrence: kvg:0558a-g1
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-558a
+    occurrence: kvg:0558a-g9
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: d0b306c21dd36ed02c7c6e96cda85954c6654d66e05cedda279981a9b699167a

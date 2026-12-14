@@ -1,0 +1,65 @@
+---
+id: story-en-u5323
+kind: mnemonic
+subject:
+  type: character
+  literal: 匣
+  codepoint: U+5323
+revision: 0602b0041da85350c7c91f55f9093797a539dbd681abc571cd07f67c38e381d9
+localizedRevision: fc2bf4bee5e0f8c74fd379bf101e5e9ad24ce678c3d5949cf3d5207e517a44d9
+status: candidate
+claimText: The box is open on the right. A miniature suit of armor slides out when I tip it sideways.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='匣']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5323
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05323-g1; strokes=kvg:05323-s1
+- reference: kanjivg-5323
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05323-g5; strokes=kvg:05323-s7
+- reference: kanjivg-5323
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05323-g2; strokes=kvg:05323-s2,kvg:05323-s3,kvg:05323-s4,kvg:05323-s5,kvg:05323-s6
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='匣']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5323
+    occurrence: kvg:05323-g1
+    labelClaim: visual-u531a-stroke-cue
+    authoredForm: 匚
+    crosswalk: null
+  - structure: kv-5323
+    occurrence: kvg:05323-g5
+    labelClaim: visual-u531a-stroke-cue
+    authoredForm: 匚
+    crosswalk: null
+  - structure: kv-5323
+    occurrence: kvg:05323-g2
+    labelClaim: visual-u7532-armor
+    authoredForm: 甲
+    crosswalk: null
+  fiction: true
+  textRevision: fc2bf4bee5e0f8c74fd379bf101e5e9ad24ce678c3d5949cf3d5207e517a44d9

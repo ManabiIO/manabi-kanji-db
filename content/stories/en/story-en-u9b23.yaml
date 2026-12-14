@@ -1,0 +1,57 @@
+---
+id: story-en-u9b23
+kind: mnemonic
+subject:
+  type: character
+  literal: 鬣
+  codepoint: U+9B23
+revision: e9368054ac69d5d9dca975a609d9a8667e56d781237703cf86beffa7bf98a4a4
+localizedRevision: 8edb708bb3dab0e433993e8873fca14ce6547a5478fe50cfda55bb2d685247eb
+status: approved
+claimText: The groom draws a long-backed comb with a split foot through the pony’s mane. Three slanting streaks
+  of silver show through the black hair.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='鬣']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-9b23
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09b23-g2; strokes=kvg:09b23-s1,kvg:09b23-s2,kvg:09b23-s3,kvg:09b23-s4,kvg:09b23-s5,kvg:09b23-s6,kvg:09b23-s7
+- reference: kanjivg-9b23
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09b23-g4; strokes=kvg:09b23-s10,kvg:09b23-s8,kvg:09b23-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/reading_review)
+  reviewedAt: '2026-12-12'
+  claimRevision: e9368054ac69d5d9dca975a609d9a8667e56d781237703cf86beffa7bf98a4a4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d656b2d8d46f0214619cd6386d00f3dfec5d7ff895692a2841e9c23e92c07b26|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d656b2d8d46f0214619cd6386d00f3dfec5d7ff895692a2841e9c23e92c07b26
+  rationale: The split-footed comb and three streaks provide two visible anchors for the pony's mane.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='鬣']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-9b23
+    occurrence: kvg:09b23-g2
+    labelClaim: visual-u9577-priority-drawing
+    authoredForm: 長
+    crosswalk: null
+  - structure: kv-9b23
+    occurrence: kvg:09b23-g4
+    labelClaim: visual-u5f61-stroke-cue
+    authoredForm: 彡
+    crosswalk: null
+  fiction: true
+  textRevision: 8edb708bb3dab0e433993e8873fca14ce6547a5478fe50cfda55bb2d685247eb

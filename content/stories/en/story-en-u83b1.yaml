@@ -1,0 +1,56 @@
+---
+id: story-en-u83b1
+kind: mnemonic
+subject:
+  type: character
+  literal: 莱
+  codepoint: U+83B1
+revision: 7a3159fff96dc607c4144d80b19eb62aa2f0006862a1dd3fb963d45e1acee647
+localizedRevision: 59d20c0fb166def6c6df02a8add7f159ba301c6c0ab1c45829813b7398ae5ae1
+status: candidate
+claimText: I pull a weed with broad leaves from the grass beside the rice paddy. The farmer calls it pigweed.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='莱']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-83b1
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:083b1-g1; strokes=kvg:083b1-s1,kvg:083b1-s2,kvg:083b1-s3
+- reference: kanjivg-83b1
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:083b1-g3; strokes=kvg:083b1-s10,kvg:083b1-s5,kvg:083b1-s6,kvg:083b1-s7,kvg:083b1-s8,kvg:083b1-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='莱']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-83b1
+    occurrence: kvg:083b1-g1
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-83b1
+    occurrence: kvg:083b1-g3
+    labelClaim: visual-u7c73-radical-cue
+    authoredForm: 米
+    crosswalk: null
+  fiction: true
+  textRevision: 59d20c0fb166def6c6df02a8add7f159ba301c6c0ab1c45829813b7398ae5ae1

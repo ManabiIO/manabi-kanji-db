@@ -1,0 +1,56 @@
+---
+id: story-en-u7119
+kind: mnemonic
+subject:
+  type: character
+  literal: 焙
+  codepoint: U+7119
+revision: 1511c55222998144164736f8dff77dfa87e3bcc92dd753885111d7c9e8ecdb5f
+localizedRevision: e28f24c3e197997ffde568c20297eb3bf6b93928bc50dfcf9cd51fbd2195d42d
+status: approved
+claimText: I roast coffee beans over a low fire. The smell makes my mouth water long before the beans turn brown.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='焙']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-7119
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07119-g1; strokes=kvg:07119-s1,kvg:07119-s2,kvg:07119-s3,kvg:07119-s4
+- reference: kanjivg-7119
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07119-g6; strokes=kvg:07119-s10,kvg:07119-s11,kvg:07119-s12
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: 1511c55222998144164736f8dff77dfa87e3bcc92dd753885111d7c9e8ecdb5f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7c9d108502ab016352dafb5974c86c4658d7c00abfc70b528d5b4ac2708021ab|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7c9d108502ab016352dafb5974c86c4658d7c00abfc70b528d5b4ac2708021ab
+  rationale: The fire roasts the coffee beans, and the developing aroma makes the narrator’s mouth water.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='焙']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-7119
+    occurrence: kvg:07119-g1
+    labelClaim: visual-u706b-fire
+    authoredForm: 火
+    crosswalk: null
+  - structure: kv-7119
+    occurrence: kvg:07119-g6
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: e28f24c3e197997ffde568c20297eb3bf6b93928bc50dfcf9cd51fbd2195d42d

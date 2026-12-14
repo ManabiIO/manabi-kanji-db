@@ -1,0 +1,57 @@
+---
+id: story-en-u937c
+kind: mnemonic
+subject:
+  type: character
+  literal: 鍼
+  codepoint: U+937C
+revision: 8f9201c0417363e88e9f9b343cb5722d7dfd9659021c76d09c36274cc03ceb81
+localizedRevision: 384cec26028ab0ecd78fbad40a33a927bd27b27ab9fe0d4dfdf14fbe21727802
+status: candidate
+claimText: A glint of metal catches my eye. The acupuncturist has laid a fine needle along a horizontal line on
+  a white tray.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='鍼']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-937c
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0937c-g1; strokes=kvg:0937c-s1,kvg:0937c-s2,kvg:0937c-s3,kvg:0937c-s4,kvg:0937c-s5,kvg:0937c-s6,kvg:0937c-s7,kvg:0937c-s8
+- reference: kanjivg-937c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0937c-g8; strokes=kvg:0937c-s11
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='鍼']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-937c
+    occurrence: kvg:0937c-g1
+    labelClaim: visual-u91d1-metal
+    authoredForm: 金
+    crosswalk: null
+  - structure: kv-937c
+    occurrence: kvg:0937c-g8
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  fiction: true
+  textRevision: 384cec26028ab0ecd78fbad40a33a927bd27b27ab9fe0d4dfdf14fbe21727802

@@ -1,0 +1,57 @@
+---
+id: story-en-u8205
+kind: mnemonic
+subject:
+  type: character
+  literal: 舅
+  codepoint: U+8205
+revision: 5018ab8e34345576fe0ecc9b46b95f863edf4ba1ee2176546bd99146ce78aa57
+localizedRevision: e4e3bdcdfac71373ff90bf5ccc3ea5453a4490f763bf013f280e9e47466567ca
+status: candidate
+claimText: My wife says I’ll need all my strength to lift the stone mortar. Her father, my father-in-law, carries
+  it out under one arm.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='舅']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8205
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08205-g1; strokes=kvg:08205-s1,kvg:08205-s2,kvg:08205-s3,kvg:08205-s4,kvg:08205-s5,kvg:08205-s6
+- reference: kanjivg-8205
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08205-g4; strokes=kvg:08205-s12,kvg:08205-s13
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='舅']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8205
+    occurrence: kvg:08205-g1
+    labelClaim: visual-u81fc-radical-cue
+    authoredForm: 臼
+    crosswalk: null
+  - structure: kv-8205
+    occurrence: kvg:08205-g4
+    labelClaim: visual-u529b-strength
+    authoredForm: 力
+    crosswalk: null
+  fiction: true
+  textRevision: e4e3bdcdfac71373ff90bf5ccc3ea5453a4490f763bf013f280e9e47466567ca

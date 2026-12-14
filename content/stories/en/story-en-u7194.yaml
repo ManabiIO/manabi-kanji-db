@@ -1,0 +1,57 @@
+---
+id: story-en-u7194
+kind: mnemonic
+subject:
+  type: character
+  literal: 熔
+  codepoint: U+7194
+revision: 5b94cea7f3087ce1fd7bd32e5a3e176ec85a8bb7b34372993972cef316c9812c
+localizedRevision: 5a336503db5cf74023f94684cf9cbfeaad846dee0850d97afa62f965c8473ab3
+status: approved
+claimText: The glassblower turns a broken bottle in the mouth of the fire. The jagged edges melt into a glowing
+  orange ball.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='熔']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-7194
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07194-g1; strokes=kvg:07194-s1,kvg:07194-s2,kvg:07194-s3,kvg:07194-s4
+- reference: kanjivg-7194
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07194-g8; strokes=kvg:07194-s12,kvg:07194-s13,kvg:07194-s14
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/reading_review)
+  reviewedAt: '2026-12-12'
+  claimRevision: 5b94cea7f3087ce1fd7bd32e5a3e176ec85a8bb7b34372993972cef316c9812c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5a3b34c16683d8e6be730489352ac19d4b7aba059c88a6d331c6176c49cbadf1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5a3b34c16683d8e6be730489352ac19d4b7aba059c88a6d331c6176c49cbadf1
+  rationale: The fire visibly melts the bottle even as its mouth frames the action.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='熔']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-7194
+    occurrence: kvg:07194-g1
+    labelClaim: visual-u706b-fire
+    authoredForm: 火
+    crosswalk: null
+  - structure: kv-7194
+    occurrence: kvg:07194-g8
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  fiction: true
+  textRevision: 5a336503db5cf74023f94684cf9cbfeaad846dee0850d97afa62f965c8473ab3

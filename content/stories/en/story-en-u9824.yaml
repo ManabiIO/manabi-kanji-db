@@ -1,0 +1,66 @@
+---
+id: story-en-u9824
+kind: mnemonic
+subject:
+  type: character
+  literal: 頤
+  codepoint: U+9824
+revision: 5a433e0b22d552e8914f65cc52d015a0e374eb310384961d20d16d041fb62443
+localizedRevision: 07b513493c511cf96451906d12ed70e380326adcb43cde3bd5531da1e101e08a
+status: candidate
+claimText: I open the right side of a box and a string of shells slides out. The necklace is so short that the biggest
+  shell tickles my chin.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='頤']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-9824
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09824-g2; strokes=kvg:09824-s1,kvg:09824-s2
+- reference: kanjivg-9824
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09824-g3; strokes=kvg:09824-s7
+- reference: kanjivg-9824
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09824-g6; strokes=kvg:09824-s10,kvg:09824-s11,kvg:09824-s12,kvg:09824-s13,kvg:09824-s14,kvg:09824-s15,kvg:09824-s16
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='頤']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-9824
+    occurrence: kvg:09824-g2
+    labelClaim: visual-u531a-stroke-cue
+    authoredForm: 匚
+    crosswalk: null
+  - structure: kv-9824
+    occurrence: kvg:09824-g3
+    labelClaim: visual-u531a-stroke-cue
+    authoredForm: 匚
+    crosswalk: null
+  - structure: kv-9824
+    occurrence: kvg:09824-g6
+    labelClaim: visual-u8c9d-shell
+    authoredForm: 貝
+    crosswalk: null
+  fiction: true
+  textRevision: 07b513493c511cf96451906d12ed70e380326adcb43cde3bd5531da1e101e08a

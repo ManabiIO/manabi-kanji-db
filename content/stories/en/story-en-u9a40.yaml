@@ -1,0 +1,57 @@
+---
+id: story-en-u9a40
+kind: mnemonic
+subject:
+  type: character
+  literal: 驀
+  codepoint: U+9A40
+revision: 219e33c9ba4433b9db35df2d8d92ad9799964ec88092970ea318b590ba7f53a8
+localizedRevision: e084a29e527bd738f6a098712411e3cb5a24561866254879ef71b4c4ec86ab6c
+status: candidate
+claimText: While the path winds across the meadow, the horse goes straight ahead. A perfectly straight trail of
+  flattened grass leads to the barn.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='驀']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-9a40
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09a40-g2; strokes=kvg:09a40-s1,kvg:09a40-s2,kvg:09a40-s3
+- reference: kanjivg-9a40
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09a40-g6; strokes=kvg:09a40-s11,kvg:09a40-s12,kvg:09a40-s13,kvg:09a40-s14,kvg:09a40-s15,kvg:09a40-s16,kvg:09a40-s17,kvg:09a40-s18,kvg:09a40-s19,kvg:09a40-s20
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='驀']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-9a40
+    occurrence: kvg:09a40-g2
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-9a40
+    occurrence: kvg:09a40-g6
+    labelClaim: visual-u99ac-horse
+    authoredForm: 馬
+    crosswalk: null
+  fiction: true
+  textRevision: e084a29e527bd738f6a098712411e3cb5a24561866254879ef71b4c4ec86ab6c

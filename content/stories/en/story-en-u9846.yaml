@@ -1,0 +1,58 @@
+---
+id: story-en-u9846
+kind: mnemonic
+subject:
+  type: character
+  literal: 顆
+  codepoint: U+9846
+revision: 9914da0b7d019d851f195239b72dee6886aa1c2235eb8e743e3555270de6bd30
+localizedRevision: 92ed340f809d41180e14b0ceac2ed6dfa73452774f7646dbfa175ed158578466
+status: approved
+claimText: A shell holds a single grain of rice. On the miniature banquet table beside it, a berry serves as an
+  entire bowl of fruit.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='顆']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-9846
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:09846-g1; strokes=kvg:09846-s1,kvg:09846-s2,kvg:09846-s3,kvg:09846-s4,kvg:09846-s5,kvg:09846-s6,kvg:09846-s7,kvg:09846-s8
+- reference: kanjivg-9846
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09846-g8; strokes=kvg:09846-s11,kvg:09846-s12,kvg:09846-s13,kvg:09846-s14,kvg:09846-s15,kvg:09846-s16,kvg:09846-s17
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/reading_review)
+  reviewedAt: '2026-12-12'
+  claimRevision: 9914da0b7d019d851f195239b72dee6886aa1c2235eb8e743e3555270de6bd30
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58ff7731b79850ad7d900de7c23236c4e43804f2903a779dd38af17e47ca234d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58ff7731b79850ad7d900de7c23236c4e43804f2903a779dd38af17e47ca234d
+  rationale: The shell presents a single grain at a miniature scale, and the berry makes the separate fruit cue
+    visible.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='顆']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-9846
+    occurrence: kvg:09846-g1
+    labelClaim: visual-u679c-fruit
+    authoredForm: 果
+    crosswalk: null
+  - structure: kv-9846
+    occurrence: kvg:09846-g8
+    labelClaim: visual-u8c9d-shell
+    authoredForm: 貝
+    crosswalk: null
+  fiction: true
+  textRevision: 92ed340f809d41180e14b0ceac2ed6dfa73452774f7646dbfa175ed158578466

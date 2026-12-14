@@ -1,0 +1,56 @@
+---
+id: story-en-u8edb
+kind: mnemonic
+subject:
+  type: character
+  literal: 軛
+  codepoint: U+8EDB
+revision: 00b02df108069096f5fa66f5816f8aca06090f0f5c6e7ed726d05b70284e8914
+localizedRevision: b56298b4e338538158a6f21382bfcc4ac5ff603e8a99847fc50ebcb249bc0825
+status: candidate
+claimText: My car breaks down below a cliff. A pair of oxen wearing a single wooden yoke pull it up the road.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='軛']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8edb
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08edb-g1; strokes=kvg:08edb-s1,kvg:08edb-s2,kvg:08edb-s3,kvg:08edb-s4,kvg:08edb-s5,kvg:08edb-s6,kvg:08edb-s7
+- reference: kanjivg-8edb
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08edb-g3; strokes=kvg:08edb-s8,kvg:08edb-s9
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='軛']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8edb
+    occurrence: kvg:08edb-g1
+    labelClaim: visual-u8eca-car
+    authoredForm: 車
+    crosswalk: null
+  - structure: kv-8edb
+    occurrence: kvg:08edb-g3
+    labelClaim: visual-u5382-cliff
+    authoredForm: 厂
+    crosswalk: null
+  fiction: true
+  textRevision: b56298b4e338538158a6f21382bfcc4ac5ff603e8a99847fc50ebcb249bc0825

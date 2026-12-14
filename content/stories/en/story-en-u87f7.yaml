@@ -1,0 +1,57 @@
+---
+id: story-en-u87f7
+kind: mnemonic
+subject:
+  type: character
+  literal: 蟷
+  codepoint: U+87F7
+revision: 1a6d783f7f1773eaec3215bea4b65d541f22085289abac9e4998b8d38c1e142d
+localizedRevision: 706a7a06293a88a4022be61aa04e41de0740c8f12d852e35ce564c6b82e0703f
+status: approved
+claimText: An insect in the rice field turns its triangular head to watch me. Only when the mantis moves can I tell
+  it from a green stalk.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蟷']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-87f7
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:087f7-g1; strokes=kvg:087f7-s1,kvg:087f7-s2,kvg:087f7-s3,kvg:087f7-s4,kvg:087f7-s5,kvg:087f7-s6
+- reference: kanjivg-87f7
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:087f7-g11; strokes=kvg:087f7-s15,kvg:087f7-s16,kvg:087f7-s17,kvg:087f7-s18,kvg:087f7-s19
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/reading_review)
+  reviewedAt: '2026-12-12'
+  claimRevision: 1a6d783f7f1773eaec3215bea4b65d541f22085289abac9e4998b8d38c1e142d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5d01ab562c5155ba91193db95edb4b95970340cd6a6bd90f641ed55bd7b07e98|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5d01ab562c5155ba91193db95edb4b95970340cd6a6bd90f641ed55bd7b07e98
+  rationale: The figure in the rice field resolves into a mantis through its head and movements.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蟷']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-87f7
+    occurrence: kvg:087f7-g1
+    labelClaim: visual-u866b-radical-cue
+    authoredForm: 虫
+    crosswalk: null
+  - structure: kv-87f7
+    occurrence: kvg:087f7-g11
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  fiction: true
+  textRevision: 706a7a06293a88a4022be61aa04e41de0740c8f12d852e35ce564c6b82e0703f

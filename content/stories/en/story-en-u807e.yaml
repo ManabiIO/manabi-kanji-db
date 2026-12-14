@@ -1,0 +1,57 @@
+---
+id: story-en-u807e
+kind: mnemonic
+subject:
+  type: character
+  literal: 聾
+  codepoint: U+807E
+revision: 7a0a896a6c471daeabebe575d42c7980da4a639645e9304c66a23efa672497ef
+localizedRevision: e2aca89ad1c8f9ad503491026aa516f9d3882704f4139821cfeaae8035c5ba68
+status: candidate
+claimText: At the hearing test I stand beside the speaker. The tones are clear in my right ear, but the test confirms
+  deafness in my left.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='聾']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-807e
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0807e-g3; strokes=kvg:0807e-s1,kvg:0807e-s2,kvg:0807e-s3,kvg:0807e-s4,kvg:0807e-s5
+- reference: kanjivg-807e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0807e-g8; strokes=kvg:0807e-s17,kvg:0807e-s18,kvg:0807e-s19,kvg:0807e-s20,kvg:0807e-s21,kvg:0807e-s22
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='聾']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-807e
+    occurrence: kvg:0807e-g3
+    labelClaim: visual-u7acb-ka-radical
+    authoredForm: 立
+    crosswalk: null
+  - structure: kv-807e
+    occurrence: kvg:0807e-g8
+    labelClaim: visual-u8033-ear
+    authoredForm: 耳
+    crosswalk: null
+  fiction: true
+  textRevision: e2aca89ad1c8f9ad503491026aa516f9d3882704f4139821cfeaae8035c5ba68

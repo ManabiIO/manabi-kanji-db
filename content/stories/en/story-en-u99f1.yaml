@@ -1,0 +1,57 @@
+---
+id: story-en-u99f1
+kind: mnemonic
+subject:
+  type: character
+  literal: 駱
+  codepoint: U+99F1
+revision: 8c6af476e3f7db264e9ddf5c65260aeb9cac3af149ed06d2e0660ef6965513fd
+localizedRevision: 52815d38153aa4451e026778af59ec6f1ea6770a14825e2e4fb4d0555cc1a1fd
+status: candidate
+claimText: Each horse in the parade wears a black blanket. A gust lifts one blanket to reveal a white horse with
+  a jet-black mane.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='駱']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-99f1
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:099f1-g1; strokes=kvg:099f1-s1,kvg:099f1-s10,kvg:099f1-s2,kvg:099f1-s3,kvg:099f1-s4,kvg:099f1-s5,kvg:099f1-s6,kvg:099f1-s7,kvg:099f1-s8,kvg:099f1-s9
+- reference: kanjivg-99f1
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:099f1-g3; strokes=kvg:099f1-s11,kvg:099f1-s12,kvg:099f1-s13,kvg:099f1-s14,kvg:099f1-s15,kvg:099f1-s16
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='駱']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-99f1
+    occurrence: kvg:099f1-g1
+    labelClaim: visual-u99ac-horse
+    authoredForm: 馬
+    crosswalk: null
+  - structure: kv-99f1
+    occurrence: kvg:099f1-g3
+    labelClaim: visual-u5404-each
+    authoredForm: 各
+    crosswalk: null
+  fiction: true
+  textRevision: 52815d38153aa4451e026778af59ec6f1ea6770a14825e2e4fb4d0555cc1a1fd

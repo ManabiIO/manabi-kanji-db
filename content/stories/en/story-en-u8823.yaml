@@ -1,0 +1,56 @@
+---
+id: story-en-u8823
+kind: mnemonic
+subject:
+  type: character
+  literal: 蠣
+  codepoint: U+8823
+revision: c9e7ec738b6825b69a6dfd1dd32b1b37e6c3819bfd51990c81733661a2a05859
+localizedRevision: 2fb061ee4f2eae34563d567e518090ca0b38879bac7868b6d1522a17eb83b7d5
+status: approved
+claimText: I find an oyster bar at the foot of the cliff. One salty mouthful tastes like the whole ocean.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='蠣']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-8823
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:08823-g3; strokes=kvg:08823-s1,kvg:08823-s2,kvg:08823-s3
+- reference: kanjivg-8823
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08823-g7; strokes=kvg:08823-s7,kvg:08823-s8
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: c9e7ec738b6825b69a6dfd1dd32b1b37e6c3819bfd51990c81733661a2a05859
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d1654a330dc46462a9b59b53dc275e999b2c80b13238d48ab276eae50a65610c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d1654a330dc46462a9b59b53dc275e999b2c80b13238d48ab276eae50a65610c
+  rationale: The cliffside oyster bar and the salty mouthful make the oyster recoverable as the thing being eaten.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蠣']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-8823
+    occurrence: kvg:08823-g3
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-8823
+    occurrence: kvg:08823-g7
+    labelClaim: visual-u5382-cliff
+    authoredForm: 厂
+    crosswalk: null
+  fiction: true
+  textRevision: 2fb061ee4f2eae34563d567e518090ca0b38879bac7868b6d1522a17eb83b7d5

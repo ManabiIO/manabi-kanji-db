@@ -1,0 +1,57 @@
+---
+id: story-en-u66d9
+kind: mnemonic
+subject:
+  type: character
+  literal: 曙
+  codepoint: U+66D9
+revision: cb15c92debc075ca899572b75d614bbd701fe06be90513492042dbde96ca6ce1
+localizedRevision: 7b35e67e1b3634ef8a391e2a83519de9dd1afde6c93932dbfcc197bb68b094c8
+status: approved
+claimText: At dawn the fisherman pulls up his net. For a moment the rising sun looks like a golden fish caught in
+  the mesh.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='曙']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-66d9
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:066d9-g1; strokes=kvg:066d9-s1,kvg:066d9-s2,kvg:066d9-s3,kvg:066d9-s4
+- reference: kanjivg-66d9
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:066d9-g3; strokes=kvg:066d9-s5,kvg:066d9-s6,kvg:066d9-s7,kvg:066d9-s8,kvg:066d9-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/editor)
+  reviewedAt: '2026-12-12'
+  claimRevision: cb15c92debc075ca899572b75d614bbd701fe06be90513492042dbde96ca6ce1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50a80179d2a9897918866004dd1067a73f49006bf32d1098adccf2d6dc5a3868|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50a80179d2a9897918866004dd1067a73f49006bf32d1098adccf2d6dc5a3868
+  rationale: The rising sun looks caught in the fishing net, making the time unmistakably dawn.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='曙']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-66d9
+    occurrence: kvg:066d9-g1
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-66d9
+    occurrence: kvg:066d9-g3
+    labelClaim: visual-u7f52-net
+    authoredForm: 罒
+    crosswalk: null
+  fiction: true
+  textRevision: 7b35e67e1b3634ef8a391e2a83519de9dd1afde6c93932dbfcc197bb68b094c8

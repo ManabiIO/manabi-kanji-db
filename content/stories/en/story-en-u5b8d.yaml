@@ -1,0 +1,56 @@
+---
+id: story-en-u5b8d
+kind: mnemonic
+subject:
+  type: character
+  literal: 宍
+  codepoint: U+5B8D
+revision: 7e4755d8b79cdbbd6750b8dc9cc8865a4dedee6b1f8dd550e0b7af1267948245
+localizedRevision: 0c7f85291be28260206fd9eccbbbd0cd25df6ef99baffe776f066fc682da3aa6
+status: candidate
+claimText: Eight strips of meat hang under the smokehouse roof. Every time the wind shifts I smell supper.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='宍']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-5b8d
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05b8d-g1; strokes=kvg:05b8d-s1,kvg:05b8d-s2,kvg:05b8d-s3
+- reference: kanjivg-5b8d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05b8d-g5; strokes=kvg:05b8d-s6,kvg:05b8d-s7
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='宍']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-5b8d
+    occurrence: kvg:05b8d-g1
+    labelClaim: visual-u5b80-roof
+    authoredForm: 宀
+    crosswalk: null
+  - structure: kv-5b8d
+    occurrence: kvg:05b8d-g5
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
+  fiction: true
+  textRevision: 0c7f85291be28260206fd9eccbbbd0cd25df6ef99baffe776f066fc682da3aa6

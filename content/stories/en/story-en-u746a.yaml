@@ -1,0 +1,57 @@
+---
+id: story-en-u746a
+kind: mnemonic
+subject:
+  type: character
+  literal: 瑪
+  codepoint: U+746A
+revision: 6dec6db0725ed2beadf811948901149eb23728a641c60e12d17c606a57aa7951
+localizedRevision: 5e707656fa4af7c7cbaf28418ab075e675d935b42b02c4637929c50339de6e8d
+status: approved
+claimText: The horse on my ring is carved from banded agate. Three pale bands cross its one upright leg.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='瑪']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-746a
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:0746a-g1; strokes=kvg:0746a-s1,kvg:0746a-s2,kvg:0746a-s3,kvg:0746a-s4
+- reference: kanjivg-746a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0746a-g2; strokes=kvg:0746a-s10,kvg:0746a-s11,kvg:0746a-s12,kvg:0746a-s13,kvg:0746a-s14,kvg:0746a-s5,kvg:0746a-s6,kvg:0746a-s7,kvg:0746a-s8,kvg:0746a-s9
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/reading_review)
+  reviewedAt: '2026-12-12'
+  claimRevision: 6dec6db0725ed2beadf811948901149eb23728a641c60e12d17c606a57aa7951
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6ae5ba634ddb2d96511259ac8be1810a6445e5693f2fc1ace4cfc378d6e656e1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6ae5ba634ddb2d96511259ac8be1810a6445e5693f2fc1ace4cfc378d6e656e1
+  rationale: The horse carving and three pale bands on its upright leg connect the two cues to recognizable banded
+    agate.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='瑪']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-746a
+    occurrence: kvg:0746a-g1
+    labelClaim: visual-u738b-priority-drawing
+    authoredForm: 王
+    crosswalk: null
+  - structure: kv-746a
+    occurrence: kvg:0746a-g2
+    labelClaim: visual-u99ac-horse
+    authoredForm: 馬
+    crosswalk: null
+  fiction: true
+  textRevision: 5e707656fa4af7c7cbaf28418ab075e675d935b42b02c4637929c50339de6e8d

@@ -1,0 +1,57 @@
+---
+id: story-en-u4ea5
+kind: mnemonic
+subject:
+  type: character
+  literal: 亥
+  codepoint: U+4EA5
+revision: 4cbaa65110a78e2ff104721e5d7dc01579666925c9b2efbd36f74dc73abafce2
+localizedRevision: ff4cdac522971c352f8902754e6458ebd796d0e194bdc9abc086569d62886da9
+status: candidate
+claimText: At the zodiac fair a person hangs a wooden pig with a curly tail from a short upright over a bar. It
+  marks the sign of the boar.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='亥']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-4ea5
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:04ea5-g1; strokes=kvg:04ea5-s1,kvg:04ea5-s2
+- reference: kanjivg-4ea5
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04ea5-g2; strokes=kvg:04ea5-s5,kvg:04ea5-s6
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='亥']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-4ea5
+    occurrence: kvg:04ea5-g1
+    labelClaim: visual-u4ea0-stroke-cue
+    authoredForm: 亠
+    crosswalk: null
+  - structure: kv-4ea5
+    occurrence: kvg:04ea5-g2
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  fiction: true
+  textRevision: ff4cdac522971c352f8902754e6458ebd796d0e194bdc9abc086569d62886da9

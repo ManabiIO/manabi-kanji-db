@@ -1,0 +1,56 @@
+---
+id: story-en-u99a8
+kind: mnemonic
+subject:
+  type: character
+  literal: 馨
+  codepoint: U+99A8
+revision: a96a9764175931decd57711c06d90e3b4cfb5ca601d2d7c8dc3c85ecc24453f0
+localizedRevision: 03da12565b9e786e98fadd1009c4669764016212993ca512c8f472e06b8358c5
+status: candidate
+claimText: A bowl of steaming grain sits on the table. The rice is so fragrant I can smell it from the stairs.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='馨']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-99a8
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:099a8-g6; strokes=kvg:099a8-s8,kvg:099a8-s9
+- reference: kanjivg-99a8
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:099a8-g10; strokes=kvg:099a8-s12,kvg:099a8-s13,kvg:099a8-s14,kvg:099a8-s15,kvg:099a8-s16
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='馨']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-99a8
+    occurrence: kvg:099a8-g6
+    labelClaim: visual-u51e0-ka-radical
+    authoredForm: 几
+    crosswalk: null
+  - structure: kv-99a8
+    occurrence: kvg:099a8-g10
+    labelClaim: visual-u79be-grain
+    authoredForm: 禾
+    crosswalk: null
+  fiction: true
+  textRevision: 03da12565b9e786e98fadd1009c4669764016212993ca512c8f472e06b8358c5

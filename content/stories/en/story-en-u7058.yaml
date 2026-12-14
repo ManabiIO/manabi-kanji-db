@@ -1,0 +1,57 @@
+---
+id: story-en-u7058
+kind: mnemonic
+subject:
+  type: character
+  literal: 灘
+  codepoint: U+7058
+revision: 106bab0014194e152003bd6a3adbba1c234d67ec526819a127c57aa91a80b844
+localizedRevision: 302d62aa40aa4f8ff8a43861652ba035c45cb06152d363980a0446b27aa58b59
+status: approved
+claimText: A small bird rides the mast until the last island disappears. Now there’s water in every direction. We’re
+  on the open sea.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='灘']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-7058
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07058-g1; strokes=kvg:07058-s1,kvg:07058-s2,kvg:07058-s3
+- reference: kanjivg-7058
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07058-g8; strokes=kvg:07058-s15,kvg:07058-s16,kvg:07058-s17,kvg:07058-s18,kvg:07058-s19,kvg:07058-s20,kvg:07058-s21,kvg:07058-s22
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/reading_review)
+  reviewedAt: '2026-12-12'
+  claimRevision: 106bab0014194e152003bd6a3adbba1c234d67ec526819a127c57aa91a80b844
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d041e010bf79d55586ac56413f250cb06e2067f9a12390745ed316147362eed2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d041e010bf79d55586ac56413f250cb06e2067f9a12390745ed316147362eed2
+  rationale: The mast bird and the surrounding water locate the scene on the open sea, the selected meaning.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='灘']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-7058
+    occurrence: kvg:07058-g1
+    labelClaim: visual-u6c35-water
+    authoredForm: 氵
+    crosswalk: null
+  - structure: kv-7058
+    occurrence: kvg:07058-g8
+    labelClaim: visual-u96b9-radical-cue
+    authoredForm: 隹
+    crosswalk: null
+  fiction: true
+  textRevision: 302d62aa40aa4f8ff8a43861652ba035c45cb06152d363980a0446b27aa58b59

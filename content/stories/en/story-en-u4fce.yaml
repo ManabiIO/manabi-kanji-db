@@ -1,0 +1,57 @@
+---
+id: story-en-u4fce
+kind: mnemonic
+subject:
+  type: character
+  literal: 俎
+  codepoint: U+4FCE
+revision: 5d2eea53fae1991f622d9266b196f85acb98dd973676a4b8700bec666ac031ef
+localizedRevision: fd7515d9d8f11ca029b5ea2c0fe03996aa11faf7365106a605f45f75291ff3da
+status: candidate
+claimText: One person chops herbs while another gathers them into a bowl. The chopping board between them is stained
+  green.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='俎']/reading_meaning/rmgroup[1]/meaning[2]
+- reference: kanjivg-4fce
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:04fce-g2; strokes=kvg:04fce-s1,kvg:04fce-s2
+- reference: kanjivg-4fce
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04fce-g3; strokes=kvg:04fce-s3,kvg:04fce-s4
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='俎']/reading_meaning/rmgroup[1]/meaning[2]
+  occurrences:
+  - structure: kv-4fce
+    occurrence: kvg:04fce-g2
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  - structure: kv-4fce
+    occurrence: kvg:04fce-g3
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  fiction: true
+  textRevision: fd7515d9d8f11ca029b5ea2c0fe03996aa11faf7365106a605f45f75291ff3da

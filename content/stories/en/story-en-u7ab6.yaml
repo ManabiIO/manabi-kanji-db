@@ -1,0 +1,57 @@
+---
+id: story-en-u7ab6
+kind: mnemonic
+subject:
+  type: character
+  literal: 窶
+  codepoint: U+7AB6
+revision: ff87698b4d54e393fb9adfc190bd8e0857dff6263d4d5537ac917c12eaf95fee
+localizedRevision: 1cd4972dc97a9c27162970bf35d6a5967803a49ecf1fe3a3bbeec0e2e2d67c5a
+status: candidate
+claimText: A woman looks through a hole in the fence and spots the missing pony. After weeks without enough food,
+  it’s emaciated.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='窶']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-7ab6
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:07ab6-g1; strokes=kvg:07ab6-s1,kvg:07ab6-s2,kvg:07ab6-s3,kvg:07ab6-s4,kvg:07ab6-s5
+- reference: kanjivg-7ab6
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07ab6-g14; strokes=kvg:07ab6-s14,kvg:07ab6-s15,kvg:07ab6-s16
+review:
+  state: pending
+  reviewer: null
+  reviewedAt: null
+  claimRevision: null
+  sourceRevision: null
+  rationale: null
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='窶']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-7ab6
+    occurrence: kvg:07ab6-g1
+    labelClaim: visual-u7a74-hole
+    authoredForm: 穴
+    crosswalk: null
+  - structure: kv-7ab6
+    occurrence: kvg:07ab6-g14
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  fiction: true
+  textRevision: 1cd4972dc97a9c27162970bf35d6a5967803a49ecf1fe3a3bbeec0e2e2d67c5a

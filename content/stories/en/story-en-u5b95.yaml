@@ -1,0 +1,56 @@
+---
+id: story-en-u5b95
+kind: mnemonic
+subject:
+  type: character
+  literal: 宕
+  codepoint: U+5B95
+revision: 20ea1f508e2dc3348cebe352636367c3cb32e3b4a36b5cb012cc599e81b3e4eb
+localizedRevision: d1f3b302e44a69f542ff47f51e803f786904e0fc4761afddc1dcf55a29d0b6e8
+status: approved
+claimText: The roof above us is solid stone. Our voices echo deep into the cave.
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex agent (/root)
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+  claimField: story.targetReference
+  supportType: exact-source-meaning-selector
+  selector: character[literal='宕']/reading_meaning/rmgroup[1]/meaning[1]
+- reference: kanjivg-5b95
+  claimField: story.occurrences[0]
+  supportType: exact-component-occurrence
+  selector: kvg:05b95-g1; strokes=kvg:05b95-s1,kvg:05b95-s2,kvg:05b95-s3
+- reference: kanjivg-5b95
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05b95-g3; strokes=kvg:05b95-s4,kvg:05b95-s5,kvg:05b95-s6,kvg:05b95-s7,kvg:05b95-s8
+review:
+  state: approved
+  reviewer: OpenAI Codex agent (/root/reading_review)
+  reviewedAt: '2026-12-12'
+  claimRevision: 20ea1f508e2dc3348cebe352636367c3cb32e3b4a36b5cb012cc599e81b3e4eb
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:667b6111d6f5b4ea7f52e839b253be3ce443e6ea743ee6ea32b28c776db72748|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:667b6111d6f5b4ea7f52e839b253be3ce443e6ea743ee6ea32b28c776db72748
+  rationale: The solid stone roof and deep echo make the cave identifiable by shape and sound.
+story:
+  locale: en
+  originality: original
+  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
+  targetSelector: character[literal='宕']/reading_meaning/rmgroup[1]/meaning[1]
+  occurrences:
+  - structure: kv-5b95
+    occurrence: kvg:05b95-g1
+    labelClaim: visual-u5b80-roof
+    authoredForm: 宀
+    crosswalk: null
+  - structure: kv-5b95
+    occurrence: kvg:05b95-g3
+    labelClaim: visual-u77f3-radical-cue
+    authoredForm: 石
+    crosswalk: null
+  fiction: true
+  textRevision: d1f3b302e44a69f542ff47f51e803f786904e0fc4761afddc1dcf55a29d0b6e8
