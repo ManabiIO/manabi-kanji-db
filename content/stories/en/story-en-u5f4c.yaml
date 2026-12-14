@@ -5,22 +5,23 @@ subject:
   type: character
   literal: 彌
   codepoint: U+5F4C
-revision: f250ad6cc953dbda4823587bbaaeab81d87c69eefeb8833128c0f5e876414831
-localizedRevision: 9dfe57bb41885aa6d9c28959522fbafa2081a9f7198c94dd7793fce77616e450
-status: candidate
-claimText: I mark the last two squares of my eight-week chart with stacked crosses. My training is finally complete.
+revision: b2c2b4701c961a159aabeb7260cd190a2de60c5fa8e4019b3b333019de476935
+localizedRevision: 32067e6e2d3b5ca00d276b2a018b26594308861e98074708490600c49b90f436
+status: approved
+claimText: Our survey map marks eight valleys with stacked crosses wherever the wild bamboo has spread. The network
+  of roots turns out to be far more extensive than anyone guessed.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='彌']/reading_meaning/rmgroup[1]/meaning[4]
+  selector: character[literal='彌']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-5f4c
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -30,17 +31,18 @@ evidence:
   supportType: exact-component-occurrence
   selector: kvg:05f4c-g7; strokes=kvg:05f4c-s10,kvg:05f4c-s11,kvg:05f4c-s12,kvg:05f4c-s13
 review:
-  state: pending
-  reviewer: null
-  reviewedAt: null
-  claimRevision: null
-  sourceRevision: null
-  rationale: null
+  state: approved
+  reviewer: Antigravity independent editorial reviewer agent (second pass)
+  reviewedAt: '2026-12-14'
+  claimRevision: b2c2b4701c961a159aabeb7260cd190a2de60c5fa8e4019b3b333019de476935
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f4da5ee329a165fe82e51f5ed39ec311732382b35c5c69a0f7935f9c6b1229d9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f4da5ee329a165fe82e51f5ed39ec311732382b35c5c69a0f7935f9c6b1229d9
+  rationale: Corrects the Japanese meaning to extensive, using eight valleys marked with stacked crosses to show
+    bamboo roots spreading far beyond expectation.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='彌']/reading_meaning/rmgroup[1]/meaning[4]
+  targetSelector: character[literal='彌']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5f4c
     occurrence: kvg:05f4c-g3
@@ -53,4 +55,4 @@ story:
     authoredForm: 爻
     crosswalk: null
   fiction: true
-  textRevision: 9dfe57bb41885aa6d9c28959522fbafa2081a9f7198c94dd7793fce77616e450
+  textRevision: 32067e6e2d3b5ca00d276b2a018b26594308861e98074708490600c49b90f436
