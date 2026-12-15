@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 藝
   codepoint: U+85DD
-revision: 1b1e48ff22f674658acc2f9852ed6284ab5ba41a62367c2108f6c4801fb5522f
-localizedRevision: f5d0b79e1e3754eddb191b8b29f839ea8eb6f985db682f004a2bb4aadea4d9a5
+revision: 351a1eb03a427d4b56b78aa735d61402bf2a22f98a182fe30afabb1df0a8f2ca
+localizedRevision: a99e5b3aa2507a0f4bd7db4820517d7cfbc23ec565cea1325770628dd37edd91
 status: approved
-claimText: From the hilltop I see a face in the grass. The artist made this enormous work of art with nothing but
-  the tracks of her own two legs.
+claimText: Arranging slender stems of autumn grass in a stoneware vase, the master makes every guest whisper and
+  say it is timeless art.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-85dd
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:085dd-g5; strokes=kvg:085dd-s7,kvg:085dd-s8
+  selector: kvg:085dd-g2; strokes=kvg:085dd-s10,kvg:085dd-s11,kvg:085dd-s12,kvg:085dd-s13,kvg:085dd-s14,kvg:085dd-s4,kvg:085dd-s5,kvg:085dd-s6,kvg:085dd-s7,kvg:085dd-s8,kvg:085dd-s9
+- reference: kanjivg-85dd
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:085dd-g13; strokes=kvg:085dd-s15,kvg:085dd-s16,kvg:085dd-s17,kvg:085dd-s18
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: 1b1e48ff22f674658acc2f9852ed6284ab5ba41a62367c2108f6c4801fb5522f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7170b24cb5221f63ff25311117bb5dc60452342cf8febdce42a3310cb904fa9a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7170b24cb5221f63ff25311117bb5dc60452342cf8febdce42a3310cb904fa9a
-  rationale: An artist trampling a giant face into grass using only her two legs creatively binds both cues to art
-    and contrasts with 莞.
+  reviewer: Antigravity independent editorial reviewer agent (aef0367f)
+  reviewedAt: '2026-12-15'
+  claimRevision: 351a1eb03a427d4b56b78aa735d61402bf2a22f98a182fe30afabb1df0a8f2ca
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7170b24cb5221f63ff25311117bb5dc60452342cf8febdce42a3310cb904fa9a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7170b24cb5221f63ff25311117bb5dc60452342cf8febdce42a3310cb904fa9a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7170b24cb5221f63ff25311117bb5dc60452342cf8febdce42a3310cb904fa9a
+  rationale: 'Independently reviewed and approved (pass 46): upgraded component cues (5/18 -> 18/18 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: 艹
     crosswalk: null
   - structure: kv-85dd
-    occurrence: kvg:085dd-g5
-    labelClaim: visual-u513f-ka-radical
-    authoredForm: 儿
+    occurrence: kvg:085dd-g2
+    labelClaim: visual-u57f6-art
+    authoredForm: 埶
+    crosswalk: null
+  - structure: kv-85dd
+    occurrence: kvg:085dd-g13
+    labelClaim: visual-u4e91-say
+    authoredForm: 云
     crosswalk: null
   fiction: true
-  textRevision: f5d0b79e1e3754eddb191b8b29f839ea8eb6f985db682f004a2bb4aadea4d9a5
+  textRevision: a99e5b3aa2507a0f4bd7db4820517d7cfbc23ec565cea1325770628dd37edd91

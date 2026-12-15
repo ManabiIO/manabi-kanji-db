@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 腹
   codepoint: U+8179
-revision: 043a8d3b6a926b8d01160a56a6cb2ab6b43d96168f7e83f960a3e596c6548693
-localizedRevision: 69f2a477b73c466bddb41d6d6f251dfedc181815272fe0df7bd63f5c70b13d92
+revision: 2b223043bb62077208bd1027a7c78993649bd614fb1d47c9e7ff71350ce784ee
+localizedRevision: b743628d3741796ac4b1e50a46e3746168c2a796bfd1961dd7083c0796f6ab7a
 status: approved
-claimText: The seal rolls over in the sun. A pink patch of flesh appears on its belly, the one spot that never sees
-  daylight.
+claimText: Lounging late in the warm sun under a slanted cap, the fisherman pats the soft flesh of his well-fed
+  belly.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-8179
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:08179-g3; strokes=kvg:08179-s5,kvg:08179-s6
+- reference: kanjivg-8179
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:08179-g4; strokes=kvg:08179-s10,kvg:08179-s7,kvg:08179-s8,kvg:08179-s9
+- reference: kanjivg-8179
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:08179-g5; strokes=kvg:08179-s11,kvg:08179-s12,kvg:08179-s13
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 043a8d3b6a926b8d01160a56a6cb2ab6b43d96168f7e83f960a3e596c6548693
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1612ed8132d2f5ca3b6e098892fadc75dce40a96ef825fd5b7103fceac04fa2b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1612ed8132d2f5ca3b6e098892fadc75dce40a96ef825fd5b7103fceac04fa2b
-  rationale: The flesh exposed when the seal rolls in the sun locates the belly on the underside of its body.
+  reviewer: Antigravity independent editorial reviewer agent (9bf1074f)
+  reviewedAt: '2026-12-15'
+  claimRevision: 2b223043bb62077208bd1027a7c78993649bd614fb1d47c9e7ff71350ce784ee
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1612ed8132d2f5ca3b6e098892fadc75dce40a96ef825fd5b7103fceac04fa2b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1612ed8132d2f5ca3b6e098892fadc75dce40a96ef825fd5b7103fceac04fa2b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1612ed8132d2f5ca3b6e098892fadc75dce40a96ef825fd5b7103fceac04fa2b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1612ed8132d2f5ca3b6e098892fadc75dce40a96ef825fd5b7103fceac04fa2b
+  rationale: 'Independently reviewed and approved (pass 43): upgraded component cues (8/13 -> 13/13 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 月
     crosswalk: null
   - structure: kv-8179
+    occurrence: kvg:08179-g3
+    labelClaim: visual-u20089-slanted-cap
+    authoredForm: 𠂉
+    crosswalk: null
+  - structure: kv-8179
     occurrence: kvg:08179-g4
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
+  - structure: kv-8179
+    occurrence: kvg:08179-g5
+    labelClaim: visual-u5902-late
+    authoredForm: 夂
+    crosswalk: null
   fiction: true
-  textRevision: 69f2a477b73c466bddb41d6d6f251dfedc181815272fe0df7bd63f5c70b13d92
+  textRevision: b743628d3741796ac4b1e50a46e3746168c2a796bfd1961dd7083c0796f6ab7a

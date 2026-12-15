@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 拠
   codepoint: U+62E0
-revision: fd2a345b4632295481d26cb94faf121df232a736764bc47423fd42817102df0c
-localizedRevision: 1e1b19e921b382ec2bf7ff1df84cb4e4e7a2934208aef8448e44def5b59afa72
+revision: 0a9a1fd748c31ed24a949c1b89b4834df32c106f4182654650c6dd905d8e3792
+localizedRevision: 7f3b52f9976089133cbadb14b29a626af84082864f9ee80dcba6f104c9add3a8
 status: approved
-claimText: He plants one boot on a sturdy table and pulls himself up by hand. The foothold is just high enough to
-  reach the window.
+claimText: Returning late to the locked loft, he steadies a heavy oak table with one hand and uses its rim as a
+  solid foothold to climb through the window.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-62e0
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:062e0-g3; strokes=kvg:062e0-s4,kvg:062e0-s5,kvg:062e0-s6
+- reference: kanjivg-62e0
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:062e0-g4; strokes=kvg:062e0-s7,kvg:062e0-s8
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: fd2a345b4632295481d26cb94faf121df232a736764bc47423fd42817102df0c
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7b87a1580a84bd07a06fd021790dee5db6d771e2f4ddeba69988d5f2fa6bcfb2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7b87a1580a84bd07a06fd021790dee5db6d771e2f4ddeba69988d5f2fa6bcfb2
-  rationale: The hand pulls while the table provides the foot a solid place to push from.
+  reviewer: Antigravity independent editorial reviewer agent (a1975e92)
+  reviewedAt: '2026-12-15'
+  claimRevision: 0a9a1fd748c31ed24a949c1b89b4834df32c106f4182654650c6dd905d8e3792
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7b87a1580a84bd07a06fd021790dee5db6d771e2f4ddeba69988d5f2fa6bcfb2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7b87a1580a84bd07a06fd021790dee5db6d771e2f4ddeba69988d5f2fa6bcfb2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7b87a1580a84bd07a06fd021790dee5db6d771e2f4ddeba69988d5f2fa6bcfb2
+  rationale: 'Independently reviewed and approved (pass 43): upgraded component cues (5/8 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 扌
     crosswalk: null
   - structure: kv-62e0
+    occurrence: kvg:062e0-g3
+    labelClaim: visual-u5902-late
+    authoredForm: 夂
+    crosswalk: null
+  - structure: kv-62e0
     occurrence: kvg:062e0-g4
     labelClaim: visual-u51e0-ka-radical
     authoredForm: 几
     crosswalk: null
   fiction: true
-  textRevision: 1e1b19e921b382ec2bf7ff1df84cb4e4e7a2934208aef8448e44def5b59afa72
+  textRevision: 7f3b52f9976089133cbadb14b29a626af84082864f9ee80dcba6f104c9add3a8

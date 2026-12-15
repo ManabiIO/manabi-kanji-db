@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 旗
   codepoint: U+65D7
-revision: 097c0437447fb2945ab6c5f4d49b865a0dc2f9ed290082af93aa7a378fe0a49b
-localizedRevision: d0fd9728623b2c7ae8e3d2105a93632907ff823f324f896fa74eac66535e3a77
+revision: adc3f681c1d3f32f3c2496d7c668cba5e8c0e0ce7a8e042c71c4741ab90ddb0f
+localizedRevision: 344c4b1aff3ab9efd1e7bdd8ee1d4c9772cf49e1db90cca198d85122a9cd0d2e
 status: approved
-claimText: Eight flags show which direction to go. At each crossing the next flag leans straight over the correct
-  path.
+claimText: A sailor in a slanted cap points out that bright scarlet banner snapping in the direction of the gale—the
+  ship’s signal flag.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-65d7
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:065d7-g12; strokes=kvg:065d7-s13,kvg:065d7-s14
+  selector: kvg:065d7-g5; strokes=kvg:065d7-s5,kvg:065d7-s6
+- reference: kanjivg-65d7
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:065d7-g6; strokes=kvg:065d7-s10,kvg:065d7-s11,kvg:065d7-s12,kvg:065d7-s13,kvg:065d7-s14,kvg:065d7-s7,kvg:065d7-s8,kvg:065d7-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 097c0437447fb2945ab6c5f4d49b865a0dc2f9ed290082af93aa7a378fe0a49b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:311ab25c127c285a9d4241a67dc80aab3b94ce1afd80791153f7733a24ffc74b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:311ab25c127c285a9d4241a67dc80aab3b94ce1afd80791153f7733a24ffc74b
-  rationale: The line of flags directs walkers from crossing to crossing.
+  reviewer: Antigravity independent editorial reviewer agent (29d9e3c0)
+  reviewedAt: '2026-12-15'
+  claimRevision: adc3f681c1d3f32f3c2496d7c668cba5e8c0e0ce7a8e042c71c4741ab90ddb0f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:311ab25c127c285a9d4241a67dc80aab3b94ce1afd80791153f7733a24ffc74b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:311ab25c127c285a9d4241a67dc80aab3b94ce1afd80791153f7733a24ffc74b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:311ab25c127c285a9d4241a67dc80aab3b94ce1afd80791153f7733a24ffc74b
+  rationale: 'Independently reviewed and approved (pass 44): upgraded component cues (6/14 -> 14/14 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 方
     crosswalk: null
   - structure: kv-65d7
-    occurrence: kvg:065d7-g12
-    labelClaim: visual-u516b-eight
-    authoredForm: 八
+    occurrence: kvg:065d7-g5
+    labelClaim: visual-u20089-slanted-cap
+    authoredForm: 𠂉
+    crosswalk: null
+  - structure: kv-65d7
+    occurrence: kvg:065d7-g6
+    labelClaim: visual-u5176-that
+    authoredForm: 其
     crosswalk: null
   fiction: true
-  textRevision: d0fd9728623b2c7ae8e3d2105a93632907ff823f324f896fa74eac66535e3a77
+  textRevision: 344c4b1aff3ab9efd1e7bdd8ee1d4c9772cf49e1db90cca198d85122a9cd0d2e

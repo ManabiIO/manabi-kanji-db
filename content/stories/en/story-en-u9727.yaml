@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 霧
   codepoint: U+9727
-revision: 5fecf47093e6a1da7162b51b7dc0c4f7f5f1189e44ea9b7cdcf92f05877cd274
-localizedRevision: 2808e53b34844a11ef3be84916572e4889a447db96ece4015d8fc3211bf1702f
+revision: 7a1dfac4a0bb7b1399d20bcc500a86585d79c93c04d9c7d039681d73fb0f2485
+localizedRevision: b20357ead2a900a237de3dda8500c89c2761df4f4eb308df69050acf8608a703
 status: approved
-claimText: The rain stops and fog covers the village. The guard’s halberd is visible only when its tip comes within
-  a step of the gate.
+claimText: After cold mountain rain soaked the pass, the sentry grips his halberd with all his strength, unable
+  to tell where an ambush might strike through the blinding white fog.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,22 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:09727-g3; strokes=kvg:09727-s10,kvg:09727-s11,kvg:09727-s12,kvg:09727-s13,kvg:09727-s9
+- reference: kanjivg-9727
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09727-g10; strokes=kvg:09727-s14,kvg:09727-s15,kvg:09727-s16,kvg:09727-s17
+- reference: kanjivg-9727
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:09727-g14; strokes=kvg:09727-s18,kvg:09727-s19
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 5fecf47093e6a1da7162b51b7dc0c4f7f5f1189e44ea9b7cdcf92f05877cd274
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f0d5279d85bbdfdb520c7b4ae6f1bc120d5cf45d536c474c13a69474e3ad3a3f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f0d5279d85bbdfdb520c7b4ae6f1bc120d5cf45d536c474c13a69474e3ad3a3f
-  rationale: After rain, fog conceals the halberd until its tip is nearly within arm's reach.
+  reviewer: Antigravity independent editorial reviewer agent (7f8c24d9)
+  reviewedAt: '2026-12-15'
+  claimRevision: 7a1dfac4a0bb7b1399d20bcc500a86585d79c93c04d9c7d039681d73fb0f2485
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f0d5279d85bbdfdb520c7b4ae6f1bc120d5cf45d536c474c13a69474e3ad3a3f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f0d5279d85bbdfdb520c7b4ae6f1bc120d5cf45d536c474c13a69474e3ad3a3f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f0d5279d85bbdfdb520c7b4ae6f1bc120d5cf45d536c474c13a69474e3ad3a3f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f0d5279d85bbdfdb520c7b4ae6f1bc120d5cf45d536c474c13a69474e3ad3a3f
+  rationale: 'Independently reviewed and approved (pass 48): upgraded component cues (13/19 -> 19/19 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +62,15 @@ story:
     labelClaim: visual-u77db-radical-cue
     authoredForm: 矛
     crosswalk: null
+  - structure: kv-9727
+    occurrence: kvg:09727-g10
+    labelClaim: visual-u6535-strike
+    authoredForm: 攵
+    crosswalk: null
+  - structure: kv-9727
+    occurrence: kvg:09727-g14
+    labelClaim: visual-u529b-strength
+    authoredForm: 力
+    crosswalk: null
   fiction: true
-  textRevision: 2808e53b34844a11ef3be84916572e4889a447db96ece4015d8fc3211bf1702f
+  textRevision: b20357ead2a900a237de3dda8500c89c2761df4f4eb308df69050acf8608a703

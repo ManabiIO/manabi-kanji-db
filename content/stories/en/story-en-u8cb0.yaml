@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 貰
   codepoint: U+8CB0
-revision: a9a03c02ac8ab3dd28e1ba15c02d3a8b31975fc0c4db673c05b01f983b9b7e5f
-localizedRevision: 8dbe6fd9c607cac902ddd90a39dc58137048a704c08e715a10cb749fd827943f
+revision: 7f6a3eab9add3f0e5954f81d4730c5f96081982ba5f7c9e5bd13243890c15ba5
+localizedRevision: 325cd69aa1391dd8e53f3730fd492fe5c694e5bc9227e43c8d3dc367320e95a1
 status: approved
-claimText: The child obtains ten shells from the beachkeeper by returning the bucket she found. She counts them
-  again on the walk home.
+claimText: Trading rare coastal shell coins gathered from ports across the world, the collector finally manages
+  to obtain the antique compass.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-8cb0
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08cb0-g5; strokes=kvg:08cb0-s10,kvg:08cb0-s11,kvg:08cb0-s12,kvg:08cb0-s6,kvg:08cb0-s7,kvg:08cb0-s8,kvg:08cb0-s9
+  selector: kvg:08cb0-g1; strokes=kvg:08cb0-s1,kvg:08cb0-s2,kvg:08cb0-s3,kvg:08cb0-s4,kvg:08cb0-s5
 - reference: kanjivg-8cb0
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:08cb0-g3; strokes=kvg:08cb0-s1,kvg:08cb0-s2
+  selector: kvg:08cb0-g5; strokes=kvg:08cb0-s10,kvg:08cb0-s11,kvg:08cb0-s12,kvg:08cb0-s6,kvg:08cb0-s7,kvg:08cb0-s8,kvg:08cb0-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: a9a03c02ac8ab3dd28e1ba15c02d3a8b31975fc0c4db673c05b01f983b9b7e5f
+  reviewer: Antigravity independent editorial reviewer agent (1df13a29)
+  reviewedAt: '2026-12-15'
+  claimRevision: 7f6a3eab9add3f0e5954f81d4730c5f96081982ba5f7c9e5bd13243890c15ba5
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:65a69513211428b913a83bd0ca654878b31cbfdbed8d802d1ccff83e84b98cdc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:65a69513211428b913a83bd0ca654878b31cbfdbed8d802d1ccff83e84b98cdc
-  rationale: The returned bucket gives the child a recognizable way to obtain the ten shells.
+  rationale: 'Independently reviewed and approved (pass 50): upgraded component cues (9/12 -> 12/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='貰']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-8cb0
+    occurrence: kvg:08cb0-g1
+    labelClaim: visual-u4e16-world
+    authoredForm: 世
+    crosswalk: null
+  - structure: kv-8cb0
     occurrence: kvg:08cb0-g5
     labelClaim: visual-u8c9d-shell
     authoredForm: 貝
     crosswalk: null
-  - structure: kv-8cb0
-    occurrence: kvg:08cb0-g3
-    labelClaim: visual-u5341-ten
-    authoredForm: 十
-    crosswalk: null
   fiction: true
-  textRevision: 8dbe6fd9c607cac902ddd90a39dc58137048a704c08e715a10cb749fd827943f
+  textRevision: 325cd69aa1391dd8e53f3730fd492fe5c694e5bc9227e43c8d3dc367320e95a1

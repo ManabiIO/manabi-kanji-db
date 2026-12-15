@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 蝎
   codepoint: U+874E
-revision: 9c7720403a8a41991fc0a3707904e927af22bb61ec36376e8bebc711afba54f5
-localizedRevision: 596ca2c1a46ef69ae24afb064130cbf10a2570d226700b5e61da6fc9d21e3a64
+revision: a92ebdbf130ef77f79b57419776fa2ceadef819ea6ed924459d896d3f0e9cb02
+localizedRevision: 8ef7febea624f5f33c2e6ce3e3276249f75f0d4c8be06cb7c2662779e149525e
 status: approved
-claimText: A scorpion basks in the sun. Its tail curls up over its back like a hook.
+claimText: Flipping a sunbaked canyon stone, the guide shows why no tiny desert insect dares cross the shadow of
+  that arched stinger—a black scorpion poised to strike.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,19 +25,19 @@ evidence:
 - reference: kanjivg-874e
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0874e-g6; strokes=kvg:0874e-s10,kvg:0874e-s7,kvg:0874e-s8,kvg:0874e-s9
+  selector: kvg:0874e-g1; strokes=kvg:0874e-s1,kvg:0874e-s2,kvg:0874e-s3,kvg:0874e-s4,kvg:0874e-s5,kvg:0874e-s6
 - reference: kanjivg-874e
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0874e-g8; strokes=kvg:0874e-s11,kvg:0874e-s12
+  selector: kvg:0874e-g5; strokes=kvg:0874e-s10,kvg:0874e-s11,kvg:0874e-s12,kvg:0874e-s13,kvg:0874e-s14,kvg:0874e-s15,kvg:0874e-s7,kvg:0874e-s8,kvg:0874e-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: 9c7720403a8a41991fc0a3707904e927af22bb61ec36376e8bebc711afba54f5
+  reviewer: Antigravity independent editorial reviewer agent (2c221e8c)
+  reviewedAt: '2026-12-15'
+  claimRevision: a92ebdbf130ef77f79b57419776fa2ceadef819ea6ed924459d896d3f0e9cb02
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e3306909c134f4d7ba633e86594ea93533b6dc0f23b22eb90f0b9f007530be39|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e3306909c134f4d7ba633e86594ea93533b6dc0f23b22eb90f0b9f007530be39
-  rationale: Basking in the sun with its tail curled over its back like a hook vividly binds sun and wrapping hook
-    to scorpion.
+  rationale: 'Independently reviewed and approved (pass 44): upgraded component cues (6/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='蝎']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-874e
-    occurrence: kvg:0874e-g6
-    labelClaim: visual-u65e5-sun
-    authoredForm: 日
+    occurrence: kvg:0874e-g1
+    labelClaim: visual-u866b-radical-cue
+    authoredForm: 虫
     crosswalk: null
   - structure: kv-874e
-    occurrence: kvg:0874e-g8
-    labelClaim: visual-u52f9-stroke-cue
-    authoredForm: 勹
+    occurrence: kvg:0874e-g5
+    labelClaim: visual-u66f7-why
+    authoredForm: 曷
     crosswalk: null
   fiction: true
-  textRevision: 596ca2c1a46ef69ae24afb064130cbf10a2570d226700b5e61da6fc9d21e3a64
+  textRevision: 8ef7febea624f5f33c2e6ce3e3276249f75f0d4c8be06cb7c2662779e149525e

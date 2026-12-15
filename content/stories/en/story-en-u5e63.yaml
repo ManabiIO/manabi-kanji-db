@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 幣
   codepoint: U+5E63
-revision: afcfd4aa8a6b6140c9257464b029c2a90b68aa1ba3997ffc84b285905ddb7957
-localizedRevision: 9dbff31bf20f16cc23980a31ede46e47d4d0bcbe708e988628d0e68176549256
+revision: bad2dc3311448b594d53de0f1cf34f60990da1a035f0fd81bb9d706517e12633
+localizedRevision: f227687f05cd62d4a25224162d3c2934a10b7b23a540ae3ae80e1040272c8e0e
 status: approved
-claimText: She wraps the day's cash in a cloth so the smallest coins won't roll through the hole in her basket.
+claimText: Passed from market stall to stall until the woven cloth bills are worn-out and soft at the creases, the
+  crumpled stack still counts as spendable cash.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,18 +25,19 @@ evidence:
 - reference: kanjivg-5e63
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05e63-g10; strokes=kvg:05e63-s13,kvg:05e63-s14,kvg:05e63-s15
+  selector: kvg:05e63-g1; strokes=kvg:05e63-s1,kvg:05e63-s10,kvg:05e63-s11,kvg:05e63-s12,kvg:05e63-s2,kvg:05e63-s3,kvg:05e63-s4,kvg:05e63-s5,kvg:05e63-s6,kvg:05e63-s7,kvg:05e63-s8,kvg:05e63-s9
 - reference: kanjivg-5e63
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05e63-g3; strokes=kvg:05e63-s1,kvg:05e63-s2,kvg:05e63-s3
+  selector: kvg:05e63-g10; strokes=kvg:05e63-s13,kvg:05e63-s14,kvg:05e63-s15
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: afcfd4aa8a6b6140c9257464b029c2a90b68aa1ba3997ffc84b285905ddb7957
+  reviewer: Antigravity independent editorial reviewer agent (2bbbc699)
+  reviewedAt: '2026-12-15'
+  claimRevision: bad2dc3311448b594d53de0f1cf34f60990da1a035f0fd81bb9d706517e12633
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e1536aca58c60e71192d1641c69a467f6fbe2670bf21cd7700465a79c4e0641c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e1536aca58c60e71192d1641c69a467f6fbe2670bf21cd7700465a79c4e0641c
-  rationale: The cloth holds the small coins that would otherwise escape from the cash container.
+  rationale: 'Independently reviewed and approved (pass 46): upgraded component cues (6/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -43,14 +45,14 @@ story:
   targetSelector: character[literal='幣']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5e63
+    occurrence: kvg:05e63-g1
+    labelClaim: visual-u655d-be-worn-out
+    authoredForm: 敝
+    crosswalk: null
+  - structure: kv-5e63
     occurrence: kvg:05e63-g10
     labelClaim: visual-u5dfe-radical-cue
     authoredForm: 巾
     crosswalk: null
-  - structure: kv-5e63
-    occurrence: kvg:05e63-g3
-    labelClaim: visual-u5c0f-radical-cue
-    authoredForm: 小
-    crosswalk: null
   fiction: true
-  textRevision: 9dbff31bf20f16cc23980a31ede46e47d4d0bcbe708e988628d0e68176549256
+  textRevision: f227687f05cd62d4a25224162d3c2934a10b7b23a540ae3ae80e1040272c8e0e

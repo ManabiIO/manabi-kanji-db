@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 熱
   codepoint: U+71B1
-revision: 71a5c6f422d2d8c092c542a63043c3ed4a5881ee4394a951e11edc700dbe254b
-localizedRevision: 123f9a5a4b4c9ce6b3d42508271863397fd13734b805ab80d547e429c070c39a
+revision: a1b347a344808f4fa92bed6cef3d84cf6286edf82e3b79104b7f32c4ea398639
+localizedRevision: dcd860fc169c43ae9aa64b10a27128eebc8f30a19e8bb12f1d2f7f089cd61ec3
 status: approved
-claimText: Nine ice cubes lie in a ring around the fire. Its heat turns the nearest ones into puddles before I can
-  finish counting.
+claimText: Mastering the potter’s art beside a roaring kiln fire, she holds her palm near the brick door to judge
+  the fierce, radiating heat.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-71b1
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:071b1-g12; strokes=kvg:071b1-s12,kvg:071b1-s13,kvg:071b1-s14,kvg:071b1-s15
+  selector: kvg:071b1-g1; strokes=kvg:071b1-s1,kvg:071b1-s10,kvg:071b1-s11,kvg:071b1-s2,kvg:071b1-s3,kvg:071b1-s4,kvg:071b1-s5,kvg:071b1-s6,kvg:071b1-s7,kvg:071b1-s8,kvg:071b1-s9
 - reference: kanjivg-71b1
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:071b1-g9; strokes=kvg:071b1-s10,kvg:071b1-s9
+  selector: kvg:071b1-g12; strokes=kvg:071b1-s12,kvg:071b1-s13,kvg:071b1-s14,kvg:071b1-s15
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 71a5c6f422d2d8c092c542a63043c3ed4a5881ee4394a951e11edc700dbe254b
+  reviewer: Antigravity independent editorial reviewer agent (aef0367f)
+  reviewedAt: '2026-12-15'
+  claimRevision: a1b347a344808f4fa92bed6cef3d84cf6286edf82e3b79104b7f32c4ea398639
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:639d39da815508718316ca597a64c6cd7de677b566cda258ee4b3e7dcc5f2827|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:639d39da815508718316ca597a64c6cd7de677b566cda258ee4b3e7dcc5f2827
-  rationale: Nine cubes give a visible comparison as the fire’s heat melts the closest ones first.
+  rationale: 'Independently reviewed and approved (pass 46): upgraded component cues (6/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='熱']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-71b1
+    occurrence: kvg:071b1-g1
+    labelClaim: visual-u57f6-art
+    authoredForm: 埶
+    crosswalk: null
+  - structure: kv-71b1
     occurrence: kvg:071b1-g12
     labelClaim: visual-u706c-fire
     authoredForm: 灬
     crosswalk: null
-  - structure: kv-71b1
-    occurrence: kvg:071b1-g9
-    labelClaim: visual-u4e5d-nine
-    authoredForm: 九
-    crosswalk: null
   fiction: true
-  textRevision: 123f9a5a4b4c9ce6b3d42508271863397fd13734b805ab80d547e429c070c39a
+  textRevision: dcd860fc169c43ae9aa64b10a27128eebc8f30a19e8bb12f1d2f7f089cd61ec3

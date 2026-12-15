@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 燗
   codepoint: U+71D7
-revision: 45335cc63ca577352188c02ce3acd63dbb196e7eaaf0cdd2e73080598458a3e0
-localizedRevision: fa423bab8748dd827b6521526903dbec53cbd54f5d379740cf00b2abe6419841
+revision: 7ecddd5cef4a68c86b89457c335481bdc6d7ca41189e6e38d904d962fef982a6
+localizedRevision: 6f16c6ae75799d6adc34086c8f0aaac5e5288d31fcbebafe407b37d5f85795dc
 status: approved
-claimText: The full moon has risen. I set a pot of water beside the fire to warm the sake for our moon-viewing party.
+claimText: Beneath a crisp winter moon framed by the tavern gate, the host sets a tin flask in hot water beside
+  the charcoal fire for gently warming sake.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,19 @@ evidence:
 - reference: kanjivg-71d7
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:071d7-g3; strokes=kvg:071d7-s10,kvg:071d7-s11,kvg:071d7-s12,kvg:071d7-s5,kvg:071d7-s6,kvg:071d7-s7,kvg:071d7-s8,kvg:071d7-s9
+- reference: kanjivg-71d7
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:071d7-g7; strokes=kvg:071d7-s13,kvg:071d7-s14,kvg:071d7-s15,kvg:071d7-s16
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 45335cc63ca577352188c02ce3acd63dbb196e7eaaf0cdd2e73080598458a3e0
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ff0b3d445c8dbf72bc9119bbb1aca27408ceb8d9f631172d14afeba6896c2fc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ff0b3d445c8dbf72bc9119bbb1aca27408ceb8d9f631172d14afeba6896c2fc
-  rationale: The moon-viewing gathering and fire explain why the sake is being warmed.
+  reviewer: Antigravity independent editorial reviewer agent (fc8ac977)
+  reviewedAt: '2026-12-15'
+  claimRevision: 7ecddd5cef4a68c86b89457c335481bdc6d7ca41189e6e38d904d962fef982a6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ff0b3d445c8dbf72bc9119bbb1aca27408ceb8d9f631172d14afeba6896c2fc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ff0b3d445c8dbf72bc9119bbb1aca27408ceb8d9f631172d14afeba6896c2fc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ff0b3d445c8dbf72bc9119bbb1aca27408ceb8d9f631172d14afeba6896c2fc
+  rationale: 'Independently reviewed and approved (pass 47): upgraded component cues (8/16 -> 16/16 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +54,14 @@ story:
     authoredForm: 火
     crosswalk: null
   - structure: kv-71d7
+    occurrence: kvg:071d7-g3
+    labelClaim: visual-u9580-gate
+    authoredForm: 門
+    crosswalk: null
+  - structure: kv-71d7
     occurrence: kvg:071d7-g7
     labelClaim: visual-u6708-moon
     authoredForm: 月
     crosswalk: null
   fiction: true
-  textRevision: fa423bab8748dd827b6521526903dbec53cbd54f5d379740cf00b2abe6419841
+  textRevision: 6f16c6ae75799d6adc34086c8f0aaac5e5288d31fcbebafe407b37d5f85795dc

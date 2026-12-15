@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 頰
   codepoint: U+9830
-revision: a8ec737337a6a82a21624fac56f5338d8444baec06c37bc84ef2db42d7556bc7
-localizedRevision: 7b8f05eb2804b507632fc2d3a4102b3be51ffcd2d35e39c836a103ff4e1be610
+revision: edafdd426c241715ccf103eac2dba5f305a99e3a8e8b37fa7f53bf3f9257a110
+localizedRevision: a5d528624f006860b85fbe4a68c6bee913333e3f3170b6b52bf92f0e16f7ba21
 status: approved
-claimText: Two people lean in to kiss the baby’s head at once. One leaves a lipstick mark on the left cheek, the
-  other on the right.
+claimText: Tilting his head against the winter wind, the traveler inserts a folded silk scarf between his wool hood
+  and his chapped cheeks.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic editor
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,23 +25,19 @@ evidence:
 - reference: kanjivg-9830
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09830-g4; strokes=kvg:09830-s2,kvg:09830-s3
+  selector: kvg:09830-g1; strokes=kvg:09830-s1,kvg:09830-s2,kvg:09830-s3,kvg:09830-s4,kvg:09830-s5,kvg:09830-s6,kvg:09830-s7
 - reference: kanjivg-9830
   claimField: story.occurrences[1]
-  supportType: exact-component-occurrence
-  selector: kvg:09830-g5; strokes=kvg:09830-s4,kvg:09830-s5
-- reference: kanjivg-9830
-  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:09830-g7; strokes=kvg:09830-s10,kvg:09830-s11,kvg:09830-s12,kvg:09830-s13,kvg:09830-s14,kvg:09830-s15,kvg:09830-s16,kvg:09830-s8,kvg:09830-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: a8ec737337a6a82a21624fac56f5338d8444baec06c37bc84ef2db42d7556bc7
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bafa6959c3e95dd99ff2bc53de236e4476ce682d5c131a0229cb4e79d63252ca|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bafa6959c3e95dd99ff2bc53de236e4476ce682d5c131a0229cb4e79d63252ca|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bafa6959c3e95dd99ff2bc53de236e4476ce682d5c131a0229cb4e79d63252ca
-  rationale: Distinctly uses both person cues kissing left and right sides of the baby’s head, warmly and accurately
-    retrieving cheeks.
+  reviewer: Antigravity independent editorial reviewer agent (1df13a29)
+  reviewedAt: '2026-12-15'
+  claimRevision: edafdd426c241715ccf103eac2dba5f305a99e3a8e8b37fa7f53bf3f9257a110
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bafa6959c3e95dd99ff2bc53de236e4476ce682d5c131a0229cb4e79d63252ca|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bafa6959c3e95dd99ff2bc53de236e4476ce682d5c131a0229cb4e79d63252ca
+  rationale: 'Independently reviewed and approved (pass 50): upgraded component cues (13/16 -> 16/16 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,14 +45,9 @@ story:
   targetSelector: character[literal='頰']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9830
-    occurrence: kvg:09830-g4
-    labelClaim: visual-u4eba-person
-    authoredForm: 人
-    crosswalk: null
-  - structure: kv-9830
-    occurrence: kvg:09830-g5
-    labelClaim: visual-u4eba-person
-    authoredForm: 人
+    occurrence: kvg:09830-g1
+    labelClaim: visual-u593e-insert-between
+    authoredForm: 夾
     crosswalk: null
   - structure: kv-9830
     occurrence: kvg:09830-g7
@@ -64,4 +55,4 @@ story:
     authoredForm: 頁
     crosswalk: null
   fiction: true
-  textRevision: 7b8f05eb2804b507632fc2d3a4102b3be51ffcd2d35e39c836a103ff4e1be610
+  textRevision: a5d528624f006860b85fbe4a68c6bee913333e3f3170b6b52bf92f0e16f7ba21

@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 剖
   codepoint: U+5256
-revision: 7dd0446a5b6894a7e0fa77fb847740a6f8070165cefa2d55ce2539d4e2ebb0ec
-localizedRevision: e25b102f98456e4411c272261862f23ac5bd78599f5ac3ba8e55c4f2870173f9
+revision: 36064a93d2073205c114292cde5c18f5f22c1068901cf200b08b03576d0628e1
+localizedRevision: f6cf692847ef887353b2c60c3bcc09e1142f681aeae687dbd0d25bd192279606
 status: approved
-claimText: A cook steadies a loaf on its stand and divides it with one cut of the knife. Each half stays upright.
+claimText: Pausing to spit out a stray melon seed before raising a sharp knife, the cook slices cleanly down the
+  center to divide the fruit into two equal halves.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,18 +25,19 @@ evidence:
 - reference: kanjivg-5256
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05256-g6; strokes=kvg:05256-s10,kvg:05256-s9
+  selector: kvg:05256-g1; strokes=kvg:05256-s1,kvg:05256-s2,kvg:05256-s3,kvg:05256-s4,kvg:05256-s5,kvg:05256-s6,kvg:05256-s7,kvg:05256-s8
 - reference: kanjivg-5256
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05256-g2; strokes=kvg:05256-s1,kvg:05256-s2,kvg:05256-s3,kvg:05256-s4,kvg:05256-s5
+  selector: kvg:05256-g6; strokes=kvg:05256-s10,kvg:05256-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 7dd0446a5b6894a7e0fa77fb847740a6f8070165cefa2d55ce2539d4e2ebb0ec
+  reviewer: Antigravity independent editorial reviewer agent (895426c8)
+  reviewedAt: '2026-12-15'
+  claimRevision: 36064a93d2073205c114292cde5c18f5f22c1068901cf200b08b03576d0628e1
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7c0750f120032a6c49b9b6a83b22ba011b55f61c9dc2d21d31f75988afef4430|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7c0750f120032a6c49b9b6a83b22ba011b55f61c9dc2d21d31f75988afef4430
-  rationale: The knife splits a loaf held on the stand into two visible halves.
+  rationale: 'Independently reviewed and approved (pass 45): upgraded component cues (7/10 -> 10/10 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -43,14 +45,14 @@ story:
   targetSelector: character[literal='剖']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5256
+    occurrence: kvg:05256-g1
+    labelClaim: visual-u5485-to-spit-out
+    authoredForm: 咅
+    crosswalk: null
+  - structure: kv-5256
     occurrence: kvg:05256-g6
     labelClaim: visual-u5202-knife
     authoredForm: 刂
     crosswalk: null
-  - structure: kv-5256
-    occurrence: kvg:05256-g2
-    labelClaim: visual-u7acb-ka-radical
-    authoredForm: 立
-    crosswalk: null
   fiction: true
-  textRevision: e25b102f98456e4411c272261862f23ac5bd78599f5ac3ba8e55c4f2870173f9
+  textRevision: f6cf692847ef887353b2c60c3bcc09e1142f681aeae687dbd0d25bd192279606

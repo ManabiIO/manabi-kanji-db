@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 喇
   codepoint: U+5587
-revision: 193e1067e2423df8e72a7d8b6c0db03addceddb4c611a1847a3969bc003a87ba
-localizedRevision: 83e8afb4e7427ce087272636dfccc99c4f316f5a2689f73fff78fa1cec1a7bf9
+revision: 4bf4ba72c63b5f908b86cd06684eefa630272efa27a25b192c661aab11106e84
+localizedRevision: 078c7ccc950763ba02ede694495493764f3d6722748891f6f914c33ec6748a04
 status: approved
-claimText: One mouth starts before the other mouth has finished. The twins chatter all the way home without a pause.
+claimText: Slicing open a heavy market bundle with a pocket knife, the eager fishmonger never closes his mouth,
+  filling the whole alley with rapid-fire chatter.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,15 +29,19 @@ evidence:
 - reference: kanjivg-5587
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05587-g5; strokes=kvg:05587-s5,kvg:05587-s6,kvg:05587-s7
+  selector: kvg:05587-g3; strokes=kvg:05587-s10,kvg:05587-s4,kvg:05587-s5,kvg:05587-s6,kvg:05587-s7,kvg:05587-s8,kvg:05587-s9
+- reference: kanjivg-5587
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05587-g7; strokes=kvg:05587-s11,kvg:05587-s12
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: 193e1067e2423df8e72a7d8b6c0db03addceddb4c611a1847a3969bc003a87ba
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:203a2c0a05e6e42d832d2e55d39031e674ebe54ca5fabc20abf6dd3199410283|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:203a2c0a05e6e42d832d2e55d39031e674ebe54ca5fabc20abf6dd3199410283
-  rationale: Two mouths talking over each other all the way home causally uses both mouth cues to retrieve 'chatter'
-    cleanly apart from neighbors.
+  reviewer: Antigravity independent editorial reviewer agent (fc8ac977)
+  reviewedAt: '2026-12-15'
+  claimRevision: 4bf4ba72c63b5f908b86cd06684eefa630272efa27a25b192c661aab11106e84
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:203a2c0a05e6e42d832d2e55d39031e674ebe54ca5fabc20abf6dd3199410283|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:203a2c0a05e6e42d832d2e55d39031e674ebe54ca5fabc20abf6dd3199410283|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:203a2c0a05e6e42d832d2e55d39031e674ebe54ca5fabc20abf6dd3199410283
+  rationale: 'Independently reviewed and approved (pass 47): upgraded component cues (6/12 -> 12/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 口
     crosswalk: null
   - structure: kv-5587
-    occurrence: kvg:05587-g5
-    labelClaim: visual-u53e3-mouth
-    authoredForm: 口
+    occurrence: kvg:05587-g3
+    labelClaim: visual-u675f-bundle
+    authoredForm: 束
+    crosswalk: null
+  - structure: kv-5587
+    occurrence: kvg:05587-g7
+    labelClaim: visual-u5202-knife
+    authoredForm: 刂
     crosswalk: null
   fiction: true
-  textRevision: 83e8afb4e7427ce087272636dfccc99c4f316f5a2689f73fff78fa1cec1a7bf9
+  textRevision: 078c7ccc950763ba02ede694495493764f3d6722748891f6f914c33ec6748a04

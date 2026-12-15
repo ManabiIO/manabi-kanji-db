@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 憂
   codepoint: U+6182
-revision: dc5d95ea81f335a26b58786b480896cda8c33f867db784e485b34fa840b95ea6
-localizedRevision: b7fad2f1c8819b6d4d0d2e386609a096bb454a1785d42224c9b1bdbf7c778378
+revision: 597f007f616205c6b010a26bd3443df4d30fb45d6d1375ab380e6d6e75601aa4
+localizedRevision: 9eb79ce561d806c948a0dc5e0e454f46ba7322a9e4c3ed201a2c8bdf2d3ced08
 status: approved
-claimText: The shallow cover on the nest rattles in the wind. My heart races as I peer under it, anxious about the
-  chicks.
+claimText: A hundred unanswered letters pile under a shallow cover as the boat runs late, making my heart pound
+  until I cannot help but be anxious.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,25 +25,38 @@ evidence:
 - reference: kanjivg-6182
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:06182-g7; strokes=kvg:06182-s7,kvg:06182-s8
+  selector: kvg:06182-g2; strokes=kvg:06182-s1,kvg:06182-s2,kvg:06182-s3,kvg:06182-s4,kvg:06182-s5,kvg:06182-s6
 - reference: kanjivg-6182
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06182-g7; strokes=kvg:06182-s7,kvg:06182-s8
+- reference: kanjivg-6182
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:06182-g9; strokes=kvg:06182-s10,kvg:06182-s11,kvg:06182-s12,kvg:06182-s9
+- reference: kanjivg-6182
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:06182-g10; strokes=kvg:06182-s13,kvg:06182-s14,kvg:06182-s15
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: dc5d95ea81f335a26b58786b480896cda8c33f867db784e485b34fa840b95ea6
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:78c96889983eee8bcdab9a6db2c3a67c2af02d128e25249dbf3f8a972c0a8ea7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:78c96889983eee8bcdab9a6db2c3a67c2af02d128e25249dbf3f8a972c0a8ea7
-  rationale: The rattling nest cover gives the narrator a specific reason to worry, and the racing heart cues the
-    anxiety sense of 憂い.
+  reviewer: Antigravity independent editorial reviewer agent (a1975e92)
+  reviewedAt: '2026-12-15'
+  claimRevision: 597f007f616205c6b010a26bd3443df4d30fb45d6d1375ab380e6d6e75601aa4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:78c96889983eee8bcdab9a6db2c3a67c2af02d128e25249dbf3f8a972c0a8ea7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:78c96889983eee8bcdab9a6db2c3a67c2af02d128e25249dbf3f8a972c0a8ea7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:78c96889983eee8bcdab9a6db2c3a67c2af02d128e25249dbf3f8a972c0a8ea7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:78c96889983eee8bcdab9a6db2c3a67c2af02d128e25249dbf3f8a972c0a8ea7
+  rationale: 'Independently reviewed and approved (pass 43): upgraded component cues (6/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='憂']/reading_meaning/rmgroup[1]/meaning[4]
   occurrences:
+  - structure: kv-6182
+    occurrence: kvg:06182-g2
+    labelClaim: visual-u767e-hundred
+    authoredForm: 百
+    crosswalk: null
   - structure: kv-6182
     occurrence: kvg:06182-g7
     labelClaim: visual-u5196-stroke-cue
@@ -54,5 +67,10 @@ story:
     labelClaim: visual-u5fc3-heart
     authoredForm: 心
     crosswalk: null
+  - structure: kv-6182
+    occurrence: kvg:06182-g10
+    labelClaim: visual-u5902-late
+    authoredForm: 夂
+    crosswalk: null
   fiction: true
-  textRevision: b7fad2f1c8819b6d4d0d2e386609a096bb454a1785d42224c9b1bdbf7c778378
+  textRevision: 9eb79ce561d806c948a0dc5e0e454f46ba7322a9e4c3ed201a2c8bdf2d3ced08

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 複
   codepoint: U+8907
-revision: a66177a1eea891cde03d6b9bc10d6eb7b52ee81b1c932d46d0aed09cb12e54d4
-localizedRevision: 1d0745a7847aa33f84c7e5174854627f3ee012a16aece4be9edf2e7638ef4c8c
+revision: d9d521e7e1ec127efce2bc04229e465462dcbfb72b35ddcf355786d5d59d9dd1
+localizedRevision: a77ac94c1217b9c883281ae28148be73dad58f6185cfa830692710604b4e1094
 status: approved
-claimText: The costume worker holds two coats out in the sun. The duplicate has the same tiny red patch as the original,
-  even on the inside.
+claimText: Working in the late afternoon sun with a slanted cap pulled low, the tailor lays out a second piece of
+  stage clothing that is an exact stitch-for-stitch duplicate of the star’s coat.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-8907
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:08907-g3; strokes=kvg:08907-s6,kvg:08907-s7
+- reference: kanjivg-8907
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:08907-g4; strokes=kvg:08907-s10,kvg:08907-s11,kvg:08907-s8,kvg:08907-s9
+- reference: kanjivg-8907
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:08907-g5; strokes=kvg:08907-s12,kvg:08907-s13,kvg:08907-s14
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: a66177a1eea891cde03d6b9bc10d6eb7b52ee81b1c932d46d0aed09cb12e54d4
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f25840cf5da2635ecd77705f1001e7a87a421b38bbfd9e1e2829899446e7354|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f25840cf5da2635ecd77705f1001e7a87a421b38bbfd9e1e2829899446e7354
-  rationale: The sun exposes the duplicate garment's identical hidden patch.
+  reviewer: Antigravity independent editorial reviewer agent (9bf1074f)
+  reviewedAt: '2026-12-15'
+  claimRevision: d9d521e7e1ec127efce2bc04229e465462dcbfb72b35ddcf355786d5d59d9dd1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f25840cf5da2635ecd77705f1001e7a87a421b38bbfd9e1e2829899446e7354|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f25840cf5da2635ecd77705f1001e7a87a421b38bbfd9e1e2829899446e7354|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f25840cf5da2635ecd77705f1001e7a87a421b38bbfd9e1e2829899446e7354|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f25840cf5da2635ecd77705f1001e7a87a421b38bbfd9e1e2829899446e7354
+  rationale: 'Independently reviewed and approved (pass 43): upgraded component cues (9/14 -> 14/14 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 衤
     crosswalk: null
   - structure: kv-8907
+    occurrence: kvg:08907-g3
+    labelClaim: visual-u20089-slanted-cap
+    authoredForm: 𠂉
+    crosswalk: null
+  - structure: kv-8907
     occurrence: kvg:08907-g4
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
+  - structure: kv-8907
+    occurrence: kvg:08907-g5
+    labelClaim: visual-u5902-late
+    authoredForm: 夂
+    crosswalk: null
   fiction: true
-  textRevision: 1d0745a7847aa33f84c7e5174854627f3ee012a16aece4be9edf2e7638ef4c8c
+  textRevision: a77ac94c1217b9c883281ae28148be73dad58f6185cfa830692710604b4e1094

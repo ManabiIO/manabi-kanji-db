@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 朽
   codepoint: U+673D
-revision: a2fef15d8af3a85e7bf4bee1a222eefbb8c064326b9805067871a6062d35823f
-localizedRevision: 9fe68e2144a554800dd00062f03e786af32e287e4c9c1c453e7c774919bc26ca
+revision: b9c532fad1c9da3dfd4531763c466a47003e65eeacaa988e8f4a1f5d822e4b95
+localizedRevision: 347d17066e3cf2be76a1b6666a77d67ddd6faa2ae273af094ed5ad6e1a44bda2
 status: approved
-claimText: The fallen tree still looks solid. When I sit on it the rot gives way and a cloud of red wood dust covers
-  my trousers.
+claimText: A rusted bent hook driven into a dead orchard tree pulls straight out of the crumbling trunk, exposing
+  spongy brown rot.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:0673d-g1; strokes=kvg:0673d-s1,kvg:0673d-s2,kvg:0673d-s3,kvg:0673d-s4
+- reference: kanjivg-673d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0673d-g2; strokes=kvg:0673d-s5,kvg:0673d-s6
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: a2fef15d8af3a85e7bf4bee1a222eefbb8c064326b9805067871a6062d35823f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b474e3372d4286fd93cf44ef7226b028e6dad068a1735035f85949460ef8e135
-  rationale: The collapsed seat makes the tree’s concealed rot obvious.
+  reviewer: Antigravity independent editorial reviewer agent (ce057990)
+  reviewedAt: '2026-12-15'
+  claimRevision: b9c532fad1c9da3dfd4531763c466a47003e65eeacaa988e8f4a1f5d822e4b95
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b474e3372d4286fd93cf44ef7226b028e6dad068a1735035f85949460ef8e135|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b474e3372d4286fd93cf44ef7226b028e6dad068a1735035f85949460ef8e135
+  rationale: 'Independently reviewed and approved (pass 47): upgraded component cues (4/6 -> 6/6 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,5 +49,10 @@ story:
     labelClaim: visual-u6728-tree
     authoredForm: 木
     crosswalk: null
+  - structure: kv-673d
+    occurrence: kvg:0673d-g2
+    labelClaim: visual-u4e02-bent-hook
+    authoredForm: 丂
+    crosswalk: null
   fiction: true
-  textRevision: 9fe68e2144a554800dd00062f03e786af32e287e4c9c1c453e7c774919bc26ca
+  textRevision: 347d17066e3cf2be76a1b6666a77d67ddd6faa2ae273af094ed5ad6e1a44bda2

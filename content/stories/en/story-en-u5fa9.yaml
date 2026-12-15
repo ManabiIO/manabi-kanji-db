@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 復
   codepoint: U+5FA9
-revision: ee0b18316460feb4e9f85a27b8c226f012721326576d5cd70a3556dbd8d23e3b
-localizedRevision: 88bc96baa626ab22e1261d09912bafcd4f9a8f02b6efdb2f779b80998966b18e
+revision: 8cae8f19b123395f756e3577f1fffc3a4b10f5bf1c5195d19bf4a38a6d726d11
+localizedRevision: 97a306799cc2c88ad0085352857d128535ac2b3e40d57f0f1ea99f2d52980500
 status: approved
-claimText: At sunrise the dancer puts her foot on yesterday's chalk mark. She resumes the interrupted step right
-  where she stopped.
+claimText: Tipping his slanted cap against the late afternoon sun, the mail carrier falls back into his brisk step
+  at the corner gate where he paused to resume his interrupted route.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-5fa9
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05fa9-g4; strokes=kvg:05fa9-s4,kvg:05fa9-s5
+- reference: kanjivg-5fa9
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05fa9-g5; strokes=kvg:05fa9-s6,kvg:05fa9-s7,kvg:05fa9-s8,kvg:05fa9-s9
+- reference: kanjivg-5fa9
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:05fa9-g6; strokes=kvg:05fa9-s10,kvg:05fa9-s11,kvg:05fa9-s12
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: ee0b18316460feb4e9f85a27b8c226f012721326576d5cd70a3556dbd8d23e3b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9f085d025940221d4604ac90939a8c41a1b84279010057d768e19f953fa80f7b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9f085d025940221d4604ac90939a8c41a1b84279010057d768e19f953fa80f7b
-  rationale: The step resumes at dawn from yesterday’s chalk mark, exactly where it was interrupted.
+  reviewer: Antigravity independent editorial reviewer agent (9bf1074f)
+  reviewedAt: '2026-12-15'
+  claimRevision: 8cae8f19b123395f756e3577f1fffc3a4b10f5bf1c5195d19bf4a38a6d726d11
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9f085d025940221d4604ac90939a8c41a1b84279010057d768e19f953fa80f7b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9f085d025940221d4604ac90939a8c41a1b84279010057d768e19f953fa80f7b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9f085d025940221d4604ac90939a8c41a1b84279010057d768e19f953fa80f7b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9f085d025940221d4604ac90939a8c41a1b84279010057d768e19f953fa80f7b
+  rationale: 'Independently reviewed and approved (pass 43): upgraded component cues (7/12 -> 12/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 彳
     crosswalk: null
   - structure: kv-5fa9
+    occurrence: kvg:05fa9-g4
+    labelClaim: visual-u20089-slanted-cap
+    authoredForm: 𠂉
+    crosswalk: null
+  - structure: kv-5fa9
     occurrence: kvg:05fa9-g5
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
+  - structure: kv-5fa9
+    occurrence: kvg:05fa9-g6
+    labelClaim: visual-u5902-late
+    authoredForm: 夂
+    crosswalk: null
   fiction: true
-  textRevision: 88bc96baa626ab22e1261d09912bafcd4f9a8f02b6efdb2f779b80998966b18e
+  textRevision: 97a306799cc2c88ad0085352857d128535ac2b3e40d57f0f1ea99f2d52980500

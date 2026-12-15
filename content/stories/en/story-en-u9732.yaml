@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 露
   codepoint: U+9732
-revision: 053131e302e93b79b2fac2b7b76abe0c2b6fff3b484d2b9f88fd7c8be0e9b519
-localizedRevision: 6161e4225be11e0b6365d284d1a2ffa49e124fa7ad51db2f229f1d45e4be804f
+revision: b4bc3523c94eeb8e6a5b5562e0873de992045c7f96f5e495546b87e06661ce5e
+localizedRevision: bff5c6bb1e359f85899d9692873a0362b83c3b4e307a748dd184629ad505cc07
 status: approved
-claimText: At dawn my foot leaves a dark print in the grass. The dew is still there even though no rain fell overnight.
+claimText: Though no rain fell overnight, each chilly step soaks my bare foot in beads of silver morning dew.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +29,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:09732-g3; strokes=kvg:09732-s10,kvg:09732-s11,kvg:09732-s12,kvg:09732-s13,kvg:09732-s14,kvg:09732-s15,kvg:09732-s9
+- reference: kanjivg-9732
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09732-g5; strokes=kvg:09732-s16,kvg:09732-s17,kvg:09732-s18,kvg:09732-s19,kvg:09732-s20,kvg:09732-s21
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 053131e302e93b79b2fac2b7b76abe0c2b6fff3b484d2b9f88fd7c8be0e9b519
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bf774e423d6b4dc8ca27f2c0b267a517c5b22e117d1a3d9254fe8affe9993289|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bf774e423d6b4dc8ca27f2c0b267a517c5b22e117d1a3d9254fe8affe9993289
-  rationale: A foot reveals moisture that formed without rain, making dew distinguishable from rainfall.
+  reviewer: Antigravity independent editorial reviewer agent (a1975e92)
+  reviewedAt: '2026-12-15'
+  claimRevision: b4bc3523c94eeb8e6a5b5562e0873de992045c7f96f5e495546b87e06661ce5e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bf774e423d6b4dc8ca27f2c0b267a517c5b22e117d1a3d9254fe8affe9993289|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bf774e423d6b4dc8ca27f2c0b267a517c5b22e117d1a3d9254fe8affe9993289|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bf774e423d6b4dc8ca27f2c0b267a517c5b22e117d1a3d9254fe8affe9993289
+  rationale: 'Independently reviewed and approved (pass 43): upgraded component cues (15/21 -> 21/21 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -52,5 +57,10 @@ story:
     labelClaim: visual-u8db3-radical-cue
     authoredForm: 足
     crosswalk: null
+  - structure: kv-9732
+    occurrence: kvg:09732-g5
+    labelClaim: visual-u5404-each
+    authoredForm: 各
+    crosswalk: null
   fiction: true
-  textRevision: 6161e4225be11e0b6365d284d1a2ffa49e124fa7ad51db2f229f1d45e4be804f
+  textRevision: bff5c6bb1e359f85899d9692873a0362b83c3b4e307a748dd184629ad505cc07

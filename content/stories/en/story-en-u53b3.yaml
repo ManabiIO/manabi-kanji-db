@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 厳
   codepoint: U+53B3
-revision: b8e2fafeb668f781b9c0cf19c08df07fbde1f50de28604ebdfdf16235226b00e
-localizedRevision: e3f9a4032d9cc5cd2178bdc534f4c24cdcbb694bd63a9a48810647b66d848aff
+revision: 97612af2f6a11f0d907ee450757485d5f5828cc0ed25d1ac40176aa99fdf0fbd
+localizedRevision: d3696e6056bdb0e455cf59a3494de13b2dc45ad357850f0c2d0bcbfb507a64cd
 status: approved
-claimText: 'At the cliff, the guide’s strict rule reaches every ear: one rope at a time. She makes the first climber
-  wait.'
+claimText: At the dojo perched on a high cliff and marked by a katakana ツ shape carved in stone, the drillmaster
+  demands every ear stay alert and will strike any slouched shoulder with a bamboo rod in unbending strictness.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,24 +25,38 @@ evidence:
 - reference: kanjivg-53b3
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:053b3-g3; strokes=kvg:053b3-s4,kvg:053b3-s5
+  selector: kvg:053b3-g1; strokes=kvg:053b3-s1,kvg:053b3-s2,kvg:053b3-s3
 - reference: kanjivg-53b3
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:053b3-g3; strokes=kvg:053b3-s4,kvg:053b3-s5
+- reference: kanjivg-53b3
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:053b3-g6; strokes=kvg:053b3-s10,kvg:053b3-s11,kvg:053b3-s12,kvg:053b3-s13,kvg:053b3-s8,kvg:053b3-s9
+- reference: kanjivg-53b3
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:053b3-g7; strokes=kvg:053b3-s14,kvg:053b3-s15,kvg:053b3-s16,kvg:053b3-s17
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: b8e2fafeb668f781b9c0cf19c08df07fbde1f50de28604ebdfdf16235226b00e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:25d6e3c15db0aa2271daaf61e14b03e4d580288e223e815fa6ca9400318ce1c7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:25d6e3c15db0aa2271daaf61e14b03e4d580288e223e815fa6ca9400318ce1c7
-  rationale: The cliff makes the rule consequential, and the guide ensures every climber hears it.
+  reviewer: Antigravity independent editorial reviewer agent (7f8c24d9)
+  reviewedAt: '2026-12-15'
+  claimRevision: 97612af2f6a11f0d907ee450757485d5f5828cc0ed25d1ac40176aa99fdf0fbd
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:25d6e3c15db0aa2271daaf61e14b03e4d580288e223e815fa6ca9400318ce1c7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:25d6e3c15db0aa2271daaf61e14b03e4d580288e223e815fa6ca9400318ce1c7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:25d6e3c15db0aa2271daaf61e14b03e4d580288e223e815fa6ca9400318ce1c7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:25d6e3c15db0aa2271daaf61e14b03e4d580288e223e815fa6ca9400318ce1c7
+  rationale: 'Independently reviewed and approved (pass 48): upgraded component cues (8/17 -> 15/17 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='厳']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
+  - structure: kv-53b3
+    occurrence: kvg:053b3-g1
+    labelClaim: visual-u2e8d-ka-radical
+    authoredForm: ⺍
+    crosswalk: null
   - structure: kv-53b3
     occurrence: kvg:053b3-g3
     labelClaim: visual-u5382-cliff
@@ -53,5 +67,10 @@ story:
     labelClaim: visual-u8033-ear
     authoredForm: 耳
     crosswalk: null
+  - structure: kv-53b3
+    occurrence: kvg:053b3-g7
+    labelClaim: visual-u6535-strike
+    authoredForm: 攵
+    crosswalk: null
   fiction: true
-  textRevision: e3f9a4032d9cc5cd2178bdc534f4c24cdcbb694bd63a9a48810647b66d848aff
+  textRevision: d3696e6056bdb0e455cf59a3494de13b2dc45ad357850f0c2d0bcbfb507a64cd
