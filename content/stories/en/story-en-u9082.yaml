@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 邂
   codepoint: U+9082
-revision: 66d549c46738b3241cca478cf5a5bb7f76c637420c317b678e22f647371a615a
-localizedRevision: 0bced412dfe4560b9edaec9f8519b0915e08c3714a58866d36ae57f44bc2d289
+revision: 36c805b98016c3b8ac3662747445a257c62f654b55bbf9e947e2863c509fe818
+localizedRevision: c81e5c9e8f7b251dec5accdcb6f0d79d03aff66e88790091a0136f77cc796cf3
 status: approved
-claimText: A familiar horn sounds in the middle of the market. She turns and unexpectedly meets the cousin she thought
-  had moved abroad.
+claimText: Hearing a familiar brass horn during her walk through the crowded market, she turns around and unexpectedly
+  meets the cousin she thought still lived abroad.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:09082-g2; strokes=kvg:09082-s1,kvg:09082-s2,kvg:09082-s3,kvg:09082-s4,kvg:09082-s5,kvg:09082-s6,kvg:09082-s7
+- reference: kanjivg-9082
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09082-g8; strokes=kvg:09082-s14,kvg:09082-s15,kvg:09082-s16,kvg:09082-s17
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 66d549c46738b3241cca478cf5a5bb7f76c637420c317b678e22f647371a615a
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2b900b17bbdaa9e35b67b63c55e8300b6b9938648ef29059f4c58fc80d5bf641
-  rationale: The recognizable horn brings about the unexpected meeting in the crowd.
+  reviewer: Antigravity independent editorial reviewer agent (pass 6)
+  reviewedAt: '2026-12-14'
+  claimRevision: 36c805b98016c3b8ac3662747445a257c62f654b55bbf9e947e2863c509fe818
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2b900b17bbdaa9e35b67b63c55e8300b6b9938648ef29059f4c58fc80d5bf641|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2b900b17bbdaa9e35b67b63c55e8300b6b9938648ef29059f4c58fc80d5bf641
+  rationale: Fixes both the awkward adverb placement and the false-purpose infinitive so the familiar horn during
+    her market walk naturally leads to meeting her cousin unexpectedly.
 story:
   locale: en
   originality: original
@@ -44,5 +49,10 @@ story:
     labelClaim: visual-u89d2-radical-cue
     authoredForm: 角
     crosswalk: null
+  - structure: kv-9082
+    occurrence: kvg:09082-g8
+    labelClaim: visual-u8fb6-walk
+    authoredForm: 辶
+    crosswalk: null
   fiction: true
-  textRevision: 0bced412dfe4560b9edaec9f8519b0915e08c3714a58866d36ae57f44bc2d289
+  textRevision: c81e5c9e8f7b251dec5accdcb6f0d79d03aff66e88790091a0136f77cc796cf3

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 逼
   codepoint: U+903C
-revision: 7ebac7548ad0258ea9a78ab85bb65cf5b3180e2eaeddb5c99bbc807d4a4f2f99
-localizedRevision: 3c6014aa3f53614623ba44a39cf3ca61eaf0a48abf2be90458e7e92f2246679b
+revision: 1ac9ca00e393db7708a6432c28981c76ef4d703f1c40ff6673b2280f863db274
+localizedRevision: 5747d97d927c2564b1bb291e7cca740ccfda5be8391e12ec2cca37078f480b19
 status: approved
-claimText: The tank fills right to the rim. The next drop hangs just above the bulge of water, making a spill look
-  imminent.
+claimText: Carrying a bucket full to the rim, she slows her walk to a careful shuffle as sloshing water threatens
+  an imminent spill with every step.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:0903c-g1; strokes=kvg:0903c-s1,kvg:0903c-s2,kvg:0903c-s3,kvg:0903c-s4,kvg:0903c-s5,kvg:0903c-s6,kvg:0903c-s7,kvg:0903c-s8,kvg:0903c-s9
+- reference: kanjivg-903c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0903c-g5; strokes=kvg:0903c-s10,kvg:0903c-s11,kvg:0903c-s12,kvg:0903c-s13
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 7ebac7548ad0258ea9a78ab85bb65cf5b3180e2eaeddb5c99bbc807d4a4f2f99
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e6e686fd3b2dae0e00668a578aa9feca08f1719d94ca134da913297f5f104137
-  rationale: The full tank makes the next drop an immediate cause of spilling.
+  reviewer: Antigravity independent editorial reviewer agent (pass 6)
+  reviewedAt: '2026-12-14'
+  claimRevision: 1ac9ca00e393db7708a6432c28981c76ef4d703f1c40ff6673b2280f863db274
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e6e686fd3b2dae0e00668a578aa9feca08f1719d94ca134da913297f5f104137|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e6e686fd3b2dae0e00668a578aa9feca08f1719d94ca134da913297f5f104137
+  rationale: Tightens the pleonastic rim phrasing and logical wobble so the full bucket and careful walk cleanly
+    threaten an imminent spill.
 story:
   locale: en
   originality: original
@@ -44,5 +49,10 @@ story:
     labelClaim: visual-u7550-full
     authoredForm: 畐
     crosswalk: null
+  - structure: kv-903c
+    occurrence: kvg:0903c-g5
+    labelClaim: visual-u8fb6-walk
+    authoredForm: 辶
+    crosswalk: null
   fiction: true
-  textRevision: 3c6014aa3f53614623ba44a39cf3ca61eaf0a48abf2be90458e7e92f2246679b
+  textRevision: 5747d97d927c2564b1bb291e7cca740ccfda5be8391e12ec2cca37078f480b19

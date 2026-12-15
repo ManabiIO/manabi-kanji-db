@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 襷
   codepoint: U+8977
-revision: 36a15bed8befa0a5359f8e92e869006d6558825ead81fa495ec99ebc596b389d
-localizedRevision: e077316c4b825362ac52817d1abe23d04ac3e0d48ceb6e2babea4d083d5f05cb
+revision: 7484f9a4610690dcc57f2bd7575dd7fd03001e26575c46688f5cc262bf504e01
+localizedRevision: 4f3a54857f8822b845948bbb9fb9829a7607dfe46083860e270ef6dc0f9b94ad
 status: approved
-claimText: I pass a cord from hand to hand behind my back. It makes a figure eight that holds my sleeves up while
-  I work.
+claimText: Passing a woven cotton cord from hand to hand behind her back in a neat figure eight, she knots it to
+  hold up the loose sleeves of her clothing while she cooks.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,25 +25,38 @@ evidence:
 - reference: kanjivg-8977
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08977-g6; strokes=kvg:08977-s17,kvg:08977-s18
+  selector: kvg:08977-g1; strokes=kvg:08977-s1,kvg:08977-s2,kvg:08977-s3,kvg:08977-s4,kvg:08977-s5
 - reference: kanjivg-8977
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08977-g6; strokes=kvg:08977-s17,kvg:08977-s18
+- reference: kanjivg-8977
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:08977-g9; strokes=kvg:08977-s19,kvg:08977-s20,kvg:08977-s21,kvg:08977-s22
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
   reviewedAt: '2026-12-14'
-  claimRevision: 36a15bed8befa0a5359f8e92e869006d6558825ead81fa495ec99ebc596b389d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:62ef5eb256bef699df4d231620bebec4f4adb515aaebce28c6a7d1c67a0a5f88|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:62ef5eb256bef699df4d231620bebec4f4adb515aaebce28c6a7d1c67a0a5f88
-  rationale: Passing a cord hand to hand behind one's back into a figure eight cleverly binds hand and eight to
-    cord to hold up sleeves.
+  claimRevision: 7484f9a4610690dcc57f2bd7575dd7fd03001e26575c46688f5cc262bf504e01
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:62ef5eb256bef699df4d231620bebec4f4adb515aaebce28c6a7d1c67a0a5f88|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:62ef5eb256bef699df4d231620bebec4f4adb515aaebce28c6a7d1c67a0a5f88|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:62ef5eb256bef699df4d231620bebec4f4adb515aaebce28c6a7d1c67a0a5f88
+  rationale: Removes the tautology and repeated words, uses a single woven cotton cord with all three cues playing
+    concrete causal roles, and cleanly retrieves 'cord to hold up sleeves'.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='襷']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-8977
+    occurrence: kvg:08977-g1
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衣
+    crosswalk:
+      fromCodepoint: U+8864
+      toCodepoint: U+8863
+      sourceAttribute: original
+      reference: kanjivg-8977
   - structure: kv-8977
     occurrence: kvg:08977-g6
     labelClaim: visual-u516b-eight
@@ -55,4 +68,4 @@ story:
     authoredForm: 手
     crosswalk: null
   fiction: true
-  textRevision: e077316c4b825362ac52817d1abe23d04ac3e0d48ceb6e2babea4d083d5f05cb
+  textRevision: 4f3a54857f8822b845948bbb9fb9829a7607dfe46083860e270ef6dc0f9b94ad

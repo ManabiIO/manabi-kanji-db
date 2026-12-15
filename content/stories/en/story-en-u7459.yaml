@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 瑙
   codepoint: U+7459
-revision: 9e2d801456a345a149d1eafe593a7ca548f953f5a7c07a31b9cc89382ed9ec6f
-localizedRevision: 26f49b38cdd9284ad8f0389d6e94ab00c8f34c361bc9d5c4ba67ad5f6136e101
+revision: 9c491c7ec9d0c259ca8719570415cfd2054b4f63d86f06046b74b44b849c4d20
+localizedRevision: 085d8ed835f8e848edde54b9bb3fd8c76a3ce820fc1ec1912fbcca8d8e87500a
 status: approved
-claimText: The jeweler marks a spot with two crossed strokes. Under the mark, three bent bands of color ripple through
-  the agate.
+claimText: Thinking he has found rough jade, the jeweler cuts along two crossed guide strokes—only to reveal three
+  bent bands of warm color rippling inside a prized agate.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,25 +25,38 @@ evidence:
 - reference: kanjivg-7459
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:07459-g3; strokes=kvg:07459-s5,kvg:07459-s6,kvg:07459-s7
+  selector: kvg:07459-g1; strokes=kvg:07459-s1,kvg:07459-s2,kvg:07459-s3,kvg:07459-s4
 - reference: kanjivg-7459
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07459-g3; strokes=kvg:07459-s5,kvg:07459-s6,kvg:07459-s7
+- reference: kanjivg-7459
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:07459-g5; strokes=kvg:07459-s11,kvg:07459-s12
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 9e2d801456a345a149d1eafe593a7ca548f953f5a7c07a31b9cc89382ed9ec6f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f668dacd41cdb2b0dd0e8c94108c59aab50d261208ad8e6b53a9de526dff50f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f668dacd41cdb2b0dd0e8c94108c59aab50d261208ad8e6b53a9de526dff50f
-  rationale: The crossed mark and three curved bands introduce the agate through visible details at the jeweler's
-    bench.
+  reviewer: Antigravity independent editorial reviewer agent (pass 4)
+  reviewedAt: '2026-12-14'
+  claimRevision: 9c491c7ec9d0c259ca8719570415cfd2054b4f63d86f06046b74b44b849c4d20
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f668dacd41cdb2b0dd0e8c94108c59aab50d261208ad8e6b53a9de526dff50f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f668dacd41cdb2b0dd0e8c94108c59aab50d261208ad8e6b53a9de526dff50f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f668dacd41cdb2b0dd0e8c94108c59aab50d261208ad8e6b53a9de526dff50f
+  rationale: Aligning 'Thinking he has found' with present-tense 'cuts' resolves the tense mismatch, and all three
+    cues drive a crisp, idiomatic reveal of 'agate.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='瑙']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-7459
+    occurrence: kvg:07459-g1
+    labelClaim: visual-u7389-jade
+    authoredForm: 玉
+    crosswalk:
+      fromCodepoint: U+738B
+      toCodepoint: U+7389
+      sourceAttribute: original
+      reference: kanjivg-7459
   - structure: kv-7459
     occurrence: kvg:07459-g3
     labelClaim: visual-u5ddb-stroke-cue
@@ -55,4 +68,4 @@ story:
     authoredForm: 乂
     crosswalk: null
   fiction: true
-  textRevision: 26f49b38cdd9284ad8f0389d6e94ab00c8f34c361bc9d5c4ba67ad5f6136e101
+  textRevision: 085d8ed835f8e848edde54b9bb3fd8c76a3ce820fc1ec1912fbcca8d8e87500a

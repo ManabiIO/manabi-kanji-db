@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 玲
   codepoint: U+73B2
-revision: 1a875e9fbf72fa5a50b509dcb0ef744d2825afcb08d3f0406a2a72f5fb021fa4
-localizedRevision: afc3db203110fa5aa63496af6611ca47a7406f02cfdfec56bbfdec382f03c132
+revision: 84c4a48c1f10f875bf2c011315bebdf24ade7dfe725928af21115a0b6c05c22f
+localizedRevision: ff07c521d383f95ec457edcdddf6639e342dbe76d7b05e7194058d65f66bce08
 status: approved
-claimText: On the conductor's command, two little jade pendants touch. The delicate sound of jewels ringing together
-  opens the quietest part of the piece.
+claimText: At the conductor’s quiet command, two carved jade pendants gently touch, sending the clear, ringing sound
+  of jewels across the silent hall.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-73b2
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:073b2-g1; strokes=kvg:073b2-s1,kvg:073b2-s2,kvg:073b2-s3,kvg:073b2-s4
+- reference: kanjivg-73b2
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:073b2-g2; strokes=kvg:073b2-s5,kvg:073b2-s6,kvg:073b2-s7,kvg:073b2-s8,kvg:073b2-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 1a875e9fbf72fa5a50b509dcb0ef744d2825afcb08d3f0406a2a72f5fb021fa4
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:74e1192aafbb7c1584ac912a5573a049825e6d3fd63587b2741313accae6f260
-  rationale: The command prompts the quiet sound made by the two jade pendants.
+  reviewer: Antigravity independent editorial reviewer agent (pass 4)
+  reviewedAt: '2026-12-14'
+  claimRevision: 84c4a48c1f10f875bf2c011315bebdf24ade7dfe725928af21115a0b6c05c22f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:74e1192aafbb7c1584ac912a5573a049825e6d3fd63587b2741313accae6f260|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:74e1192aafbb7c1584ac912a5573a049825e6d3fd63587b2741313accae6f260
+  rationale: Polished, musical upgrade to 9/9 coverage where the conductor's command causally brings the jade pendants
+    together to produce the sound of jewels.
 story:
   locale: en
   originality: original
@@ -40,9 +45,18 @@ story:
   targetSelector: character[literal='玲']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-73b2
+    occurrence: kvg:073b2-g1
+    labelClaim: visual-u7389-jade
+    authoredForm: 玉
+    crosswalk:
+      fromCodepoint: U+738B
+      toCodepoint: U+7389
+      sourceAttribute: original
+      reference: kanjivg-73b2
+  - structure: kv-73b2
     occurrence: kvg:073b2-g2
     labelClaim: visual-u4ee4-command
     authoredForm: 令
     crosswalk: null
   fiction: true
-  textRevision: afc3db203110fa5aa63496af6611ca47a7406f02cfdfec56bbfdec382f03c132
+  textRevision: ff07c521d383f95ec457edcdddf6639e342dbe76d7b05e7194058d65f66bce08

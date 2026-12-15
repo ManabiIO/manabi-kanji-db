@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 瑛
   codepoint: U+745B
-revision: 03d558750c703035ebc4454ef6ba6a4d442a207f38882f065d8c6488216d7e84
-localizedRevision: b51f268871fa5d11a2eab56da132cf599de60bd6a58e0c9525ca383c6249337f
+revision: 9d7359caa409112c54348b907b9c400293daff15f8e53c5cd65aba2e48f810e9
+localizedRevision: 31f0ed58475c6cb7a3f01e431d93554aa5980d89dd71a668d89bc9c686912624
 status: approved
-claimText: The ring sparkles brightest at the center stone. One turn under the lamp sends a tiny star of light all
-  the way across the wall.
+claimText: Dropped in tall sunlit grass, a gold brooch set with a polished jade cabochon at its center catches a
+  bright ray—giving away its hiding spot with the sudden sparkle of jewelry.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,23 @@ evidence:
 - reference: kanjivg-745b
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:0745b-g1; strokes=kvg:0745b-s1,kvg:0745b-s2,kvg:0745b-s3,kvg:0745b-s4
+- reference: kanjivg-745b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0745b-g3; strokes=kvg:0745b-s5,kvg:0745b-s6,kvg:0745b-s7
+- reference: kanjivg-745b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0745b-g4; strokes=kvg:0745b-s10,kvg:0745b-s11,kvg:0745b-s12,kvg:0745b-s8,kvg:0745b-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 03d558750c703035ebc4454ef6ba6a4d442a207f38882f065d8c6488216d7e84
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:94a4f7b86996d3e2e65a372bc48caafc3e6ad7b46589e61cc8b8a798e45338b6
-  rationale: The center of the ring is the one place whose sparkle travels to the wall.
+  reviewer: Antigravity independent editorial reviewer agent (pass 4)
+  reviewedAt: '2026-12-14'
+  claimRevision: 9d7359caa409112c54348b907b9c400293daff15f8e53c5cd65aba2e48f810e9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:94a4f7b86996d3e2e65a372bc48caafc3e6ad7b46589e61cc8b8a798e45338b6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:94a4f7b86996d3e2e65a372bc48caafc3e6ad7b46589e61cc8b8a798e45338b6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:94a4f7b86996d3e2e65a372bc48caafc3e6ad7b46589e61cc8b8a798e45338b6
+  rationale: Grounds the scene coherently outdoors with a polished jade cabochon at the center of a brooch dropped
+    in sunlit grass whose sparkle of jewelry gives it away.
 story:
   locale: en
   originality: original
@@ -40,9 +49,23 @@ story:
   targetSelector: character[literal='瑛']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-745b
+    occurrence: kvg:0745b-g1
+    labelClaim: visual-u7389-jade
+    authoredForm: 玉
+    crosswalk:
+      fromCodepoint: U+738B
+      toCodepoint: U+7389
+      sourceAttribute: original
+      reference: kanjivg-745b
+  - structure: kv-745b
+    occurrence: kvg:0745b-g3
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-745b
     occurrence: kvg:0745b-g4
     labelClaim: visual-u592e-center
     authoredForm: 央
     crosswalk: null
   fiction: true
-  textRevision: b51f268871fa5d11a2eab56da132cf599de60bd6a58e0c9525ca383c6249337f
+  textRevision: 31f0ed58475c6cb7a3f01e431d93554aa5980d89dd71a668d89bc9c686912624

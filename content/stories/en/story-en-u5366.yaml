@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 卦
   codepoint: U+5366
-revision: 3340b95c2bbdd7b14cb12e02d34f9230f75db2781af0c2cca00f798eb6144771
-localizedRevision: 861ba0c46a5639e1250ccb5895f147bbe77b79bc49c4d9da1204d13998d08807
+revision: 6e07e41e798ad6fcb485643dc6f96dc40ebe66297748ddfa139aa9e10d5b5089
+localizedRevision: 0231851a403f6694b56402fec5ae95e65eb82f08668e09f687469789263b3bee
 status: approved
-claimText: Two cross-shaped stands sit on their bases, one above the other. Between them the diviner strings a little
-  ladder of solid and broken lines, then reads the resulting sign.
+claimText: Laying two flat tablets of baked soil one above the other on his mat, the fortune-teller traces solid
+  and broken lines across the upper and lower clay faces to form a divination sign.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,15 +25,19 @@ evidence:
 - reference: kanjivg-5366
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05366-g1; strokes=kvg:05366-s1,kvg:05366-s2,kvg:05366-s3,kvg:05366-s4,kvg:05366-s5,kvg:05366-s6
+  selector: kvg:05366-g2; strokes=kvg:05366-s1,kvg:05366-s2,kvg:05366-s3
+- reference: kanjivg-5366
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05366-g3; strokes=kvg:05366-s4,kvg:05366-s5,kvg:05366-s6
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 3340b95c2bbdd7b14cb12e02d34f9230f75db2781af0c2cca00f798eb6144771
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:38592612b8cb40019d8f23587b004d5c796b097f450b339b7ab24a6fdeaf4e6d
-  rationale: Both stacked supports hold up the deliberately made divination sign, and the combination of solid and
-    broken lines identifies the kind of sign.
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
+  reviewedAt: '2026-12-14'
+  claimRevision: 6e07e41e798ad6fcb485643dc6f96dc40ebe66297748ddfa139aa9e10d5b5089
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:38592612b8cb40019d8f23587b004d5c796b097f450b339b7ab24a6fdeaf4e6d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:38592612b8cb40019d8f23587b004d5c796b097f450b339b7ab24a6fdeaf4e6d
+  rationale: Laying the two baked-soil tablets one above the other on the mat resolves the physical obstruction
+    and verb mismatch while cleanly retrieving 'a divination sign'.
 story:
   locale: en
   originality: original
@@ -41,9 +45,14 @@ story:
   targetSelector: character[literal='卦']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5366
-    occurrence: kvg:05366-g1
-    labelClaim: visual-u572d-stroke-cue
-    authoredForm: 圭
+    occurrence: kvg:05366-g2
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
+  - structure: kv-5366
+    occurrence: kvg:05366-g3
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
     crosswalk: null
   fiction: true
-  textRevision: 861ba0c46a5639e1250ccb5895f147bbe77b79bc49c4d9da1204d13998d08807
+  textRevision: 0231851a403f6694b56402fec5ae95e65eb82f08668e09f687469789263b3bee

@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 漱
   codepoint: U+6F31
-revision: c84782dbe42fdbe605bbea74823aa20a8b489e17b338f0192716f59fe464b636
-localizedRevision: 669d6a80b66af3dd6576caea78f54588645f9e69d6098483613a939bd9b3921d
+revision: ef6761f4b489965af6f6f3a8487e6c97d2964fdcf44f638eb9eb1da1fa00041d
+localizedRevision: 8b414b0ba51a8f7ee634784c564c40891dfd3aa80d8130d22ec4938bcdebb4b1
 status: approved
-claimText: I tilt my head back with a mouthful of water and gargle the first few notes of a song.
+claimText: After stifling a wide morning yawn, the singer steeps a fragrant bundle of sage leaves in a cup of warm
+  water, takes a long sip, and tilts his head back to gargle before rehearsal.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,19 @@ evidence:
 - reference: kanjivg-6f31
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:06f31-g5; strokes=kvg:06f31-s5,kvg:06f31-s6,kvg:06f31-s7
+  selector: kvg:06f31-g3; strokes=kvg:06f31-s10,kvg:06f31-s4,kvg:06f31-s5,kvg:06f31-s6,kvg:06f31-s7,kvg:06f31-s8,kvg:06f31-s9
+- reference: kanjivg-6f31
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06f31-g7; strokes=kvg:06f31-s11,kvg:06f31-s12,kvg:06f31-s13,kvg:06f31-s14
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: c84782dbe42fdbe605bbea74823aa20a8b489e17b338f0192716f59fe464b636
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5c596032df8d89531cae5c93dce5385f4743eef60b1e04762d050cd7fffe31c9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5c596032df8d89531cae5c93dce5385f4743eef60b1e04762d050cd7fffe31c9
-  rationale: Tilting the head back with water in the mouth and trying to sing makes the gargling action audible.
+  reviewer: Antigravity independent editorial reviewer agent (pass 4)
+  reviewedAt: '2026-12-14'
+  claimRevision: ef6761f4b489965af6f6f3a8487e6c97d2964fdcf44f638eb9eb1da1fa00041d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5c596032df8d89531cae5c93dce5385f4743eef60b1e04762d050cd7fffe31c9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5c596032df8d89531cae5c93dce5385f4743eef60b1e04762d050cd7fffe31c9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5c596032df8d89531cae5c93dce5385f4743eef60b1e04762d050cd7fffe31c9
+  rationale: Reversing the sequence so the singer takes a sip before tilting his head back resolves the physical
+    contradiction, and all three cues naturally support 'gargle' in spotless prose.
 story:
   locale: en
   originality: original
@@ -48,9 +54,14 @@ story:
     authoredForm: 氵
     crosswalk: null
   - structure: kv-6f31
-    occurrence: kvg:06f31-g5
-    labelClaim: visual-u53e3-mouth
-    authoredForm: 口
+    occurrence: kvg:06f31-g3
+    labelClaim: visual-u675f-bundle
+    authoredForm: 束
+    crosswalk: null
+  - structure: kv-6f31
+    occurrence: kvg:06f31-g7
+    labelClaim: visual-u6b20-ka-radical
+    authoredForm: 欠
     crosswalk: null
   fiction: true
-  textRevision: 669d6a80b66af3dd6576caea78f54588645f9e69d6098483613a939bd9b3921d
+  textRevision: 8b414b0ba51a8f7ee634784c564c40891dfd3aa80d8130d22ec4938bcdebb4b1

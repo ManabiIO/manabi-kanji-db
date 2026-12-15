@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 褸
   codepoint: U+8938
-revision: 0e9bab92c6f3e3b41f5a7e7203d7eaace1cffd47df331c29fd693a712aae6582
-localizedRevision: 653e0b668811904627b172510902742c0ffc6b18eae6734e79a26a8f836bdf46
+revision: b21d98d5631a1685fe5519ef5620bc2da46c28cce71873ce7ab552e205fd753a
+localizedRevision: 5a54fd445588098c2e0c56dae865b53caa245dbd75ef420b46947e8e824238e4
 status: approved
-claimText: A woman covers her mouth as dust flies from the old trunk. The fine dresses inside have fallen to rags.
+claimText: Opening the attic chest of heirloom clothing, the woman covers her mouth against the rising dust as she
+  sees moths have chewed the once-fine gowns into tattered rags.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,24 +25,38 @@ evidence:
 - reference: kanjivg-8938
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08938-g9; strokes=kvg:08938-s10,kvg:08938-s11,kvg:08938-s12
+  selector: kvg:08938-g1; strokes=kvg:08938-s1,kvg:08938-s2,kvg:08938-s3,kvg:08938-s4,kvg:08938-s5
 - reference: kanjivg-8938
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08938-g9; strokes=kvg:08938-s10,kvg:08938-s11,kvg:08938-s12
+- reference: kanjivg-8938
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:08938-g11; strokes=kvg:08938-s14,kvg:08938-s15,kvg:08938-s16
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 0e9bab92c6f3e3b41f5a7e7203d7eaace1cffd47df331c29fd693a712aae6582
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06089a8a963d71e7c624ff2b34139c6d430f9135d4392ad4ce258edf9e02eaa3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06089a8a963d71e7c624ff2b34139c6d430f9135d4392ad4ce258edf9e02eaa3
-  rationale: The woman covers her mouth at the dust from the clothes that have fallen to rags.
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
+  reviewedAt: '2026-12-14'
+  claimRevision: b21d98d5631a1685fe5519ef5620bc2da46c28cce71873ce7ab552e205fd753a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06089a8a963d71e7c624ff2b34139c6d430f9135d4392ad4ce258edf9e02eaa3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06089a8a963d71e7c624ff2b34139c6d430f9135d4392ad4ce258edf9e02eaa3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06089a8a963d71e7c624ff2b34139c6d430f9135d4392ad4ce258edf9e02eaa3
+  rationale: Crisp, natural English where heirloom clothing, the woman, and her covered mouth all play concrete
+    causal roles in revealing the moth-eaten rags.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='褸']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-8938
+    occurrence: kvg:08938-g1
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衣
+    crosswalk:
+      fromCodepoint: U+8864
+      toCodepoint: U+8863
+      sourceAttribute: original
+      reference: kanjivg-8938
   - structure: kv-8938
     occurrence: kvg:08938-g9
     labelClaim: visual-u53e3-mouth
@@ -53,4 +68,4 @@ story:
     authoredForm: 女
     crosswalk: null
   fiction: true
-  textRevision: 653e0b668811904627b172510902742c0ffc6b18eae6734e79a26a8f836bdf46
+  textRevision: 5a54fd445588098c2e0c56dae865b53caa245dbd75ef420b46947e8e824238e4

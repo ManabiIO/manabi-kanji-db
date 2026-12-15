@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 蛙
   codepoint: U+86D9
-revision: f1f16de80ca06ef55375b77190edd749abbe60d252c010ef038e4493f62eb8d0
-localizedRevision: faf4ed12da7adbbf2d2d46af2d4a6b2cd184f7c5978c2a63d6a318241778c139
+revision: 04498fbed5d350a436827e706bed8d4c5f8479e8d00fee5687f2e8f32fa253df
+localizedRevision: 291d33a54451622d123c82f3178fe8d03b2df60de6835ff71470436ec14964fd
 status: approved
-claimText: A frog crouches on the lower base of two stacked 土 shapes. An insect lands on the upper crossbar, and
-  one jump is enough for the frog to pluck it off.
+claimText: Crouched on the lower of two muddy banks of pond soil, a green frog waits motionless until an insect
+  lands on the upper soil ledge, then leaps up to snatch it.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-86d9
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:086d9-g5; strokes=kvg:086d9-s10,kvg:086d9-s11,kvg:086d9-s12,kvg:086d9-s7,kvg:086d9-s8,kvg:086d9-s9
+  selector: kvg:086d9-g6; strokes=kvg:086d9-s7,kvg:086d9-s8,kvg:086d9-s9
+- reference: kanjivg-86d9
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:086d9-g7; strokes=kvg:086d9-s10,kvg:086d9-s11,kvg:086d9-s12
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root)
-  reviewedAt: '2026-12-03'
-  claimRevision: f1f16de80ca06ef55375b77190edd749abbe60d252c010ef038e4493f62eb8d0
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:df7174abcb102318934abe72c557b498e88b64f1b246040ef8fcd918f245705d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:df7174abcb102318934abe72c557b498e88b64f1b246040ef8fcd918f245705d
-  rationale: The frog uses the lower perch to reach the insect on the upper crossbar, preserving the stacked arrangement.
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
+  reviewedAt: '2026-12-14'
+  claimRevision: 04498fbed5d350a436827e706bed8d4c5f8479e8d00fee5687f2e8f32fa253df
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:df7174abcb102318934abe72c557b498e88b64f1b246040ef8fcd918f245705d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:df7174abcb102318934abe72c557b498e88b64f1b246040ef8fcd918f245705d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:df7174abcb102318934abe72c557b498e88b64f1b246040ef8fcd918f245705d
+  rationale: Crisp, physically coherent scene that eliminates literal '土' while giving both the lower and upper
+    soil ledges plus the insect exact causal roles in the frog's leap.
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 虫
     crosswalk: null
   - structure: kv-86d9
-    occurrence: kvg:086d9-g5
-    labelClaim: visual-u572d-stroke-cue
-    authoredForm: 圭
+    occurrence: kvg:086d9-g6
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
+  - structure: kv-86d9
+    occurrence: kvg:086d9-g7
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
     crosswalk: null
   fiction: true
-  textRevision: faf4ed12da7adbbf2d2d46af2d4a6b2cd184f7c5978c2a63d6a318241778c139
+  textRevision: 291d33a54451622d123c82f3178fe8d03b2df60de6835ff71470436ec14964fd

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 襤
   codepoint: U+8964
-revision: 060e129e795a33ee0351e506bbda714543ba077842a28bcc337497829f4d8198
-localizedRevision: b48b956f7b569774ad0f7cb0702f78d156b9211bc9de4c6e66427a6d44a7b3cf
+revision: 0cd8a217878737cb07641de84e9aebfdaef2f72cfa5811376d30f3a3fb981c39
+localizedRevision: 39b749b522a1c8a102cb95ed4000c80c9dc1d515ab07ae5f86420566c41e4090
 status: approved
-claimText: The retainer polishes a silver plate with a handful of rags. One still bears the embroidered crest of
-  an old uniform.
+claimText: A loyal retainer polishes a silver plate using torn rags cut from worn-out palace clothing, one scrap
+  still showing a faded embroidered crest.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,24 +25,38 @@ evidence:
 - reference: kanjivg-8964
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08964-g4; strokes=kvg:08964-s10,kvg:08964-s11,kvg:08964-s12,kvg:08964-s6,kvg:08964-s7,kvg:08964-s8,kvg:08964-s9
+  selector: kvg:08964-g1; strokes=kvg:08964-s1,kvg:08964-s2,kvg:08964-s3,kvg:08964-s4,kvg:08964-s5
 - reference: kanjivg-8964
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08964-g4; strokes=kvg:08964-s10,kvg:08964-s11,kvg:08964-s12,kvg:08964-s6,kvg:08964-s7,kvg:08964-s8,kvg:08964-s9
+- reference: kanjivg-8964
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:08964-g7; strokes=kvg:08964-s16,kvg:08964-s17,kvg:08964-s18,kvg:08964-s19,kvg:08964-s20
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 060e129e795a33ee0351e506bbda714543ba077842a28bcc337497829f4d8198
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae2614f27f3c700ae4b99b7e6bc4a7ce3a58a22304857cc9586dd2b549068ab0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae2614f27f3c700ae4b99b7e6bc4a7ce3a58a22304857cc9586dd2b549068ab0
-  rationale: The retainer, plate, and rag with its old uniform crest make a coherent scene.
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
+  reviewedAt: '2026-12-14'
+  claimRevision: 0cd8a217878737cb07641de84e9aebfdaef2f72cfa5811376d30f3a3fb981c39
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae2614f27f3c700ae4b99b7e6bc4a7ce3a58a22304857cc9586dd2b549068ab0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae2614f27f3c700ae4b99b7e6bc4a7ce3a58a22304857cc9586dd2b549068ab0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae2614f27f3c700ae4b99b7e6bc4a7ce3a58a22304857cc9586dd2b549068ab0
+  rationale: Seamless improvement over the original that naturally anchors rags to worn-out palace clothing while
+    keeping retainer and plate active.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='襤']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-8964
+    occurrence: kvg:08964-g1
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衣
+    crosswalk:
+      fromCodepoint: U+8864
+      toCodepoint: U+8863
+      sourceAttribute: original
+      reference: kanjivg-8964
   - structure: kv-8964
     occurrence: kvg:08964-g4
     labelClaim: visual-u81e3-radical-cue
@@ -54,4 +68,4 @@ story:
     authoredForm: 皿
     crosswalk: null
   fiction: true
-  textRevision: b48b956f7b569774ad0f7cb0702f78d156b9211bc9de4c6e66427a6d44a7b3cf
+  textRevision: 39b749b522a1c8a102cb95ed4000c80c9dc1d515ab07ae5f86420566c41e4090

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 琶
   codepoint: U+7436
-revision: 2704c5bd9c8cd7fac7d7931ad6df333752eb3a2ee692fa35109988150a79fd81
-localizedRevision: 0fdab2e21616b2835347434d03cad271cc52f4efef05aa1e184933e45d3ce20d
+revision: d76e07c8fa1492b249e5b5a7bf1ec8a389274c094c4bbfcd4ac0a2d586ee954e
+localizedRevision: 2fb993eb6ccb93c2b1b0b8ba05aa25e8ff9df892c5ece3ae5a9c90a16c3d5826
 status: approved
-claimText: A musician pulls the curled strap on a divided case and lifts out a pear-shaped lute. She plucks
-  four strings with a broad pick and feels the wooden body hum against her lap.
+claimText: Unfastening the divided box with its curling clasp, the player lifts out a pear-shaped lute inlaid with
+  twin polished jade medallions and strums its four strings.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/history_joyo)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,15 +25,23 @@ evidence:
 - reference: kanjivg-7436
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:07436-g2; strokes=kvg:07436-s1,kvg:07436-s2,kvg:07436-s3,kvg:07436-s4
+- reference: kanjivg-7436
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07436-g3; strokes=kvg:07436-s5,kvg:07436-s6,kvg:07436-s7,kvg:07436-s8
+- reference: kanjivg-7436
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:07436-g4; strokes=kvg:07436-s10,kvg:07436-s11,kvg:07436-s12,kvg:07436-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent editorial reviewer (/root)
-  reviewedAt: '2026-12-04'
-  claimRevision: 2704c5bd9c8cd7fac7d7931ad6df333752eb3a2ee692fa35109988150a79fd81
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e1900a4a03a2c8c4b48fd6db8dda0747b6ec6d7a45b8327de3cd29aac112e8a
-  rationale: The divided case and curved strap follow the four-stroke group. A plucked pear-shaped string
-    instrument identifies a lute.
+  reviewer: Antigravity independent editorial reviewer agent (pass 4)
+  reviewedAt: '2026-12-14'
+  claimRevision: d76e07c8fa1492b249e5b5a7bf1ec8a389274c094c4bbfcd4ac0a2d586ee954e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e1900a4a03a2c8c4b48fd6db8dda0747b6ec6d7a45b8327de3cd29aac112e8a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e1900a4a03a2c8c4b48fd6db8dda0747b6ec6d7a45b8327de3cd29aac112e8a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e1900a4a03a2c8c4b48fd6db8dda0747b6ec6d7a45b8327de3cd29aac112e8a
+  rationale: Fluid, vivid upgrade to 12/12 coverage that cleanly integrates twin polished jade medallions into the
+    lute itself alongside the divided box with its curling clasp.
 story:
   locale: en
   originality: original
@@ -41,9 +49,27 @@ story:
   targetSelector: character[literal='琶']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-7436
+    occurrence: kvg:07436-g2
+    labelClaim: visual-u7389-jade
+    authoredForm: 玉
+    crosswalk:
+      fromCodepoint: U+738B
+      toCodepoint: U+7389
+      sourceAttribute: original
+      reference: kanjivg-7436
+  - structure: kv-7436
+    occurrence: kvg:07436-g3
+    labelClaim: visual-u7389-jade
+    authoredForm: 玉
+    crosswalk:
+      fromCodepoint: U+738B
+      toCodepoint: U+7389
+      sourceAttribute: original
+      reference: kanjivg-7436
+  - structure: kv-7436
     occurrence: kvg:07436-g4
     labelClaim: visual-u5df4-priority-drawing
     authoredForm: 巴
     crosswalk: null
   fiction: true
-  textRevision: 0fdab2e21616b2835347434d03cad271cc52f4efef05aa1e184933e45d3ce20d
+  textRevision: 2fb993eb6ccb93c2b1b0b8ba05aa25e8ff9df892c5ece3ae5a9c90a16c3d5826

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 掛
   codepoint: U+639B
-revision: f99361959e13cbe6351313bfbc63f859db996af6ffc5fc71990ffdd1b8632bcf
-localizedRevision: 2a616d888b4915854d8e641dae94456a94359704e6dbd65a71ab23748cc84552
+revision: acc0849b473d0dd6846b5c1a615092cf0e21f462222b69ee42961d36eeb88907
+localizedRevision: bba5eb14470c1cb39fe20a96a5f5915a8af878a4d7c5a9a6856f900727f616c8
 status: approved
-claimText: Two 土 shapes are stacked to make a wooden stand. One hand hangs the wet gloves over the upper crossbar
-  and a towel over the lower, leaving both bases visible.
+claimText: Reaching up with one hand along a stepped retaining wall built from two stacked blocks of packed soil,
+  the gardener hangs an oil lantern on an iron bracket driven into the upper block to light the steps.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,20 @@ evidence:
 - reference: kanjivg-639b
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0639b-g3; strokes=kvg:0639b-s4,kvg:0639b-s5,kvg:0639b-s6,kvg:0639b-s7,kvg:0639b-s8,kvg:0639b-s9
+  selector: kvg:0639b-g4; strokes=kvg:0639b-s4,kvg:0639b-s5,kvg:0639b-s6
+- reference: kanjivg-639b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0639b-g5; strokes=kvg:0639b-s7,kvg:0639b-s8,kvg:0639b-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: f99361959e13cbe6351313bfbc63f859db996af6ffc5fc71990ffdd1b8632bcf
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:11d18b20ca6bbfe58471820ec2b1b4eff66a49e61ccf17175a487abbc32c3aa7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:11d18b20ca6bbfe58471820ec2b1b4eff66a49e61ccf17175a487abbc32c3aa7
-  rationale: The hand hangs different items on the exposed bars of both stacked forms without inventing hooks.
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
+  reviewedAt: '2026-12-14'
+  claimRevision: acc0849b473d0dd6846b5c1a615092cf0e21f462222b69ee42961d36eeb88907
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:11d18b20ca6bbfe58471820ec2b1b4eff66a49e61ccf17175a487abbc32c3aa7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:11d18b20ca6bbfe58471820ec2b1b4eff66a49e61ccf17175a487abbc32c3aa7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:11d18b20ca6bbfe58471820ec2b1b4eff66a49e61ccf17175a487abbc32c3aa7
+  rationale: Replacing the nonsensical 'watering lantern' with an oil lantern hung on an iron bracket driven into
+    the upper packed-soil block makes the scene physically coherent, causally integrates all cues, and cleanly retrieves
+    'hang'.
 story:
   locale: en
   originality: original
@@ -49,9 +55,14 @@ story:
     authoredForm: 扌
     crosswalk: null
   - structure: kv-639b
-    occurrence: kvg:0639b-g3
-    labelClaim: visual-u572d-stroke-cue
-    authoredForm: 圭
+    occurrence: kvg:0639b-g4
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
+  - structure: kv-639b
+    occurrence: kvg:0639b-g5
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
     crosswalk: null
   fiction: true
-  textRevision: 2a616d888b4915854d8e641dae94456a94359704e6dbd65a71ab23748cc84552
+  textRevision: bba5eb14470c1cb39fe20a96a5f5915a8af878a4d7c5a9a6856f900727f616c8

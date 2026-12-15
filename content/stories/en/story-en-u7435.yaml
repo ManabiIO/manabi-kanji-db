@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 琵
   codepoint: U+7435
-revision: a81df314f7666dbdf6aae1bbf0884bbde285ab53db5cf7c7ffeb3355c59dc64f
-localizedRevision: 2c4055cf70ed682ced22d8db46f18f18898eda0611cc973ffa20e3fa4adca616
+revision: 3d71feaad87a4276f8374c05761ddaa07e1109c6403db10ebf17904ec07e96d2
+localizedRevision: 2355657dd9a3e63adc11c0e3b9031f96ab79394de0579739cc8af8dc1eb35f4a
 status: approved
-claimText: The music student compares two lute strings. Plucking the heavier one produces a note that vibrates all
-  the way through the wooden back.
+claimText: Turning two side-by-side jade tuning pegs on the neck of her wooden lute to compare the strings’ pitches,
+  the musician tunes them in harmony and strums a clear, resonant chord.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,23 @@ evidence:
 - reference: kanjivg-7435
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:07435-g2; strokes=kvg:07435-s1,kvg:07435-s2,kvg:07435-s3,kvg:07435-s4
+- reference: kanjivg-7435
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07435-g3; strokes=kvg:07435-s5,kvg:07435-s6,kvg:07435-s7,kvg:07435-s8
+- reference: kanjivg-7435
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:07435-g4; strokes=kvg:07435-s10,kvg:07435-s11,kvg:07435-s12,kvg:07435-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: a81df314f7666dbdf6aae1bbf0884bbde285ab53db5cf7c7ffeb3355c59dc64f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0011051648788c49292dbea49817183d62348ebd3b48fcef4ef866a188096986
-  rationale: Comparing different strings on the lute makes the contrast in notes audible.
+  reviewer: Antigravity independent editorial reviewer agent (pass 4)
+  reviewedAt: '2026-12-14'
+  claimRevision: 3d71feaad87a4276f8374c05761ddaa07e1109c6403db10ebf17904ec07e96d2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0011051648788c49292dbea49817183d62348ebd3b48fcef4ef866a188096986|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0011051648788c49292dbea49817183d62348ebd3b48fcef4ef866a188096986|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0011051648788c49292dbea49817183d62348ebd3b48fcef4ef866a188096986
+  rationale: Ties 'compare' causally to tuning the strings' pitches via the two side-by-side jade pegs before strumming
+    a resonant chord on the lute.
 story:
   locale: en
   originality: original
@@ -40,9 +49,27 @@ story:
   targetSelector: character[literal='琵']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-7435
+    occurrence: kvg:07435-g2
+    labelClaim: visual-u7389-jade
+    authoredForm: 玉
+    crosswalk:
+      fromCodepoint: U+738B
+      toCodepoint: U+7389
+      sourceAttribute: original
+      reference: kanjivg-7435
+  - structure: kv-7435
+    occurrence: kvg:07435-g3
+    labelClaim: visual-u7389-jade
+    authoredForm: 玉
+    crosswalk:
+      fromCodepoint: U+738B
+      toCodepoint: U+7389
+      sourceAttribute: original
+      reference: kanjivg-7435
+  - structure: kv-7435
     occurrence: kvg:07435-g4
     labelClaim: visual-u6bd4-radical-cue
     authoredForm: 比
     crosswalk: null
   fiction: true
-  textRevision: 2c4055cf70ed682ced22d8db46f18f18898eda0611cc973ffa20e3fa4adca616
+  textRevision: 2355657dd9a3e63adc11c0e3b9031f96ab79394de0579739cc8af8dc1eb35f4a

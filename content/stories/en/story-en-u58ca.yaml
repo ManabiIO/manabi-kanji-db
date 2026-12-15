@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 壊
   codepoint: U+58CA
-revision: 011ced5147d1fb8d4620a8ad32386856665209adb7296c16902907b3c658d720
-localizedRevision: af8614af404b09fe3f4d3e9821ced4c7032416bfc65dd7644a44cac82eedf266
+revision: 2716354103746f5c3af94925d96d0312cd461ec77384803c6d5290e31f6f5504
+localizedRevision: 61808d43bf577e8f61e164eeaefd6664b304e3e2fabf1ffe14bb9d0eb0144e1f
 status: approved
-claimText: The fishing net holds nine stone whales. When the tenth drops in, the knots break and all ten plummet.
+claimText: When a tenth heavy boulder drops into the hoisted rope net, the strained cords snap and send all ten
+  rocks crashing through the packed-soil courtyard wall—a sudden, total break.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,24 +25,34 @@ evidence:
 - reference: kanjivg-58ca
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:058ca-g3; strokes=kvg:058ca-s4,kvg:058ca-s5
+  selector: kvg:058ca-g1; strokes=kvg:058ca-s1,kvg:058ca-s2,kvg:058ca-s3
 - reference: kanjivg-58ca
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:058ca-g3; strokes=kvg:058ca-s4,kvg:058ca-s5
+- reference: kanjivg-58ca
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:058ca-g4; strokes=kvg:058ca-s10,kvg:058ca-s6,kvg:058ca-s7,kvg:058ca-s8,kvg:058ca-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 011ced5147d1fb8d4620a8ad32386856665209adb7296c16902907b3c658d720
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b8e689bde579ca16c607bead81f889788b58c4031ca1eb05e60af2122910547e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b8e689bde579ca16c607bead81f889788b58c4031ca1eb05e60af2122910547e
-  rationale: The tenth stone whale overloads the net, and the knots visibly break as a result.
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
+  reviewedAt: '2026-12-14'
+  claimRevision: 2716354103746f5c3af94925d96d0312cd461ec77384803c6d5290e31f6f5504
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b8e689bde579ca16c607bead81f889788b58c4031ca1eb05e60af2122910547e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b8e689bde579ca16c607bead81f889788b58c4031ca1eb05e60af2122910547e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b8e689bde579ca16c607bead81f889788b58c4031ca1eb05e60af2122910547e
+  rationale: Having the snapped rope net send all ten boulders crashing through a packed-soil courtyard wall resolves
+    both physical incoherencies and clearly depicts a sudden, total break.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='壊']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
+  - structure: kv-58ca
+    occurrence: kvg:058ca-g1
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
   - structure: kv-58ca
     occurrence: kvg:058ca-g3
     labelClaim: visual-u5341-ten
@@ -53,4 +64,4 @@ story:
     authoredForm: 罒
     crosswalk: null
   fiction: true
-  textRevision: af8614af404b09fe3f4d3e9821ced4c7032416bfc65dd7644a44cac82eedf266
+  textRevision: 61808d43bf577e8f61e164eeaefd6664b304e3e2fabf1ffe14bb9d0eb0144e1f

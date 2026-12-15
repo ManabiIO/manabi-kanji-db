@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 箔
   codepoint: U+7B94
-revision: f0c6a232af7efe1dcb12e2cc7e349da38a49e00a713c190bd671690f6f746b55
-localizedRevision: 61ae42951ae94907716a8998e89427ff6318973d72f86a0a05f82fe6a065305a
+revision: a92d742b07b2d0fd8e0de8b3376181a3b66910874bd75b87c990a6d9a04d310b
+localizedRevision: b5ba016b87bc62c5ba1202935c733967737491457858fddc8c6acc8396c4db37
 status: approved
-claimText: The white wrapper looks like paper until she folds it around the jar. Its thin foil keeps the crease
-  and flashes silver.
+claimText: With delicate bamboo tweezers, the gilder lifts a shimmering sheet of metal foil off dry white backing
+  paper and lays it onto a lacquer jar lightly brushed with water so it clings flat.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,23 @@ evidence:
 - reference: kanjivg-7b94
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:07b94-g1; strokes=kvg:07b94-s1,kvg:07b94-s2,kvg:07b94-s3,kvg:07b94-s4,kvg:07b94-s5,kvg:07b94-s6
+- reference: kanjivg-7b94
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07b94-g5; strokes=kvg:07b94-s7,kvg:07b94-s8,kvg:07b94-s9
+- reference: kanjivg-7b94
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:07b94-g6; strokes=kvg:07b94-s10,kvg:07b94-s11,kvg:07b94-s12,kvg:07b94-s13,kvg:07b94-s14
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: f0c6a232af7efe1dcb12e2cc7e349da38a49e00a713c190bd671690f6f746b55
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e230db88b8c3761b6e39a4058340b959fb76c3bdca3cc2a69ac86d43a2280239
-  rationale: The white foil’s retained crease differentiates it from the wrapper it resembles.
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
+  reviewedAt: '2026-12-14'
+  claimRevision: a92d742b07b2d0fd8e0de8b3376181a3b66910874bd75b87c990a6d9a04d310b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e230db88b8c3761b6e39a4058340b959fb76c3bdca3cc2a69ac86d43a2280239|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e230db88b8c3761b6e39a4058340b959fb76c3bdca3cc2a69ac86d43a2280239|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e230db88b8c3761b6e39a4058340b959fb76c3bdca3cc2a69ac86d43a2280239
+  rationale: Lifting metal foil off dry white backing paper with bamboo tweezers onto a water-brushed lacquer jar
+    is physically accurate, spotless English, and cleanly retrieves the meaning.
 story:
   locale: en
   originality: original
@@ -40,9 +49,19 @@ story:
   targetSelector: character[literal='箔']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-7b94
+    occurrence: kvg:07b94-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
+  - structure: kv-7b94
+    occurrence: kvg:07b94-g5
+    labelClaim: visual-u6c35-water
+    authoredForm: 氵
+    crosswalk: null
+  - structure: kv-7b94
     occurrence: kvg:07b94-g6
     labelClaim: visual-u767d-white
     authoredForm: 白
     crosswalk: null
   fiction: true
-  textRevision: 61ae42951ae94907716a8998e89427ff6318973d72f86a0a05f82fe6a065305a
+  textRevision: b5ba016b87bc62c5ba1202935c733967737491457858fddc8c6acc8396c4db37

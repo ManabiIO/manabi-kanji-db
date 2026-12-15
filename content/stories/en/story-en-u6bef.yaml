@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 毯
   codepoint: U+6BEF
-revision: 0852a5818df34ff607e3c39b81051aba67d1b66899f5395bc1641f8b86dfa278
-localizedRevision: 63a05d5bf6a86331733a290648ab065adae40b271c76e7c7337731ece663d24b
+revision: 2d24aaaf0fc3b8b5174fb4d605de064ecd804e466f3315ff1600e2ce57a720c0
+localizedRevision: 88ba9ebd1a42b09edc8422ccccc64c7c93532aa050fc07832ef69d5fd3b6eb05
 status: approved
-claimText: A stray ember pops from the fire. She shakes it off the wool rug before it can singe the long hairs.
+claimText: Two crackling fires—one in the hearth and one in the brass brazier—warm the drafty hall, so she spreads
+  a thick, soft-haired wool rug between them to keep her feet cozy.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06bef-g3; strokes=kvg:06bef-s5,kvg:06bef-s6,kvg:06bef-s7,kvg:06bef-s8
+- reference: kanjivg-6bef
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06bef-g4; strokes=kvg:06bef-s10,kvg:06bef-s11,kvg:06bef-s12,kvg:06bef-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 0852a5818df34ff607e3c39b81051aba67d1b66899f5395bc1641f8b86dfa278
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:56658d94d6336cf64935db28e83433b4669d8a70ae36bbadf86232540c8c31d5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:56658d94d6336cf64935db28e83433b4669d8a70ae36bbadf86232540c8c31d5
-  rationale: Hairs on the wool rug nearly singe from the flying ember, highlighting its material.
+  reviewer: Antigravity independent editorial reviewer agent (pass 4)
+  reviewedAt: '2026-12-14'
+  claimRevision: 2d24aaaf0fc3b8b5174fb4d605de064ecd804e466f3315ff1600e2ce57a720c0
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:56658d94d6336cf64935db28e83433b4669d8a70ae36bbadf86232540c8c31d5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:56658d94d6336cf64935db28e83433b4669d8a70ae36bbadf86232540c8c31d5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:56658d94d6336cf64935db28e83433b4669d8a70ae36bbadf86232540c8c31d5
+  rationale: Upgrades cleanly to 12/12 coverage with two distinct, causal fires (hearth and brazier) motivating
+    the cozy, thick-haired wool rug spread between them.
 story:
   locale: en
   originality: original
@@ -52,5 +58,10 @@ story:
     labelClaim: visual-u706b-fire
     authoredForm: 火
     crosswalk: null
+  - structure: kv-6bef
+    occurrence: kvg:06bef-g4
+    labelClaim: visual-u706b-fire
+    authoredForm: 火
+    crosswalk: null
   fiction: true
-  textRevision: 63a05d5bf6a86331733a290648ab065adae40b271c76e7c7337731ece663d24b
+  textRevision: 88ba9ebd1a42b09edc8422ccccc64c7c93532aa050fc07832ef69d5fd3b6eb05

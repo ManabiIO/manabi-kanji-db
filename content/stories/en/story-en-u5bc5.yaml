@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 寅
   codepoint: U+5BC5
-revision: 204c4669aeef25be439020db3d922e4b147dd42474fdf6ee9a5a20a1a5780208
-localizedRevision: a2f632e9dd7f7404c42261dda407a1bdf820092a9cea75502bd525e9705c5297
+revision: 6f832832c2b86bd62f6e8b6329b98206234c2e6e059637622bcbb6e8a0faef96
+localizedRevision: 2609c91af18dcd2b6a04974c44087f91b1fd198a6f7abb4357d1c60fd0c9fb1e
 status: approved
-claimText: Turn the handle eight times to lift the shallow cover on the zodiac toy. A striped tiger pops up at number
-  three, the tiger’s place in the cycle.
+claimText: 'Eight striped lanterns hang from the painted shrine roof around the third zodiac plaque, and the priest
+  explains the reason: they guard all eight compass directions in honor of the fierce sign of the tiger.'
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,24 @@ evidence:
 - reference: kanjivg-5bc5
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05bc5-g8; strokes=kvg:05bc5-s10,kvg:05bc5-s11
+  selector: kvg:05bc5-g1; strokes=kvg:05bc5-s1,kvg:05bc5-s2,kvg:05bc5-s3
 - reference: kanjivg-5bc5
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05bc5-g2; strokes=kvg:05bc5-s2,kvg:05bc5-s3
+  selector: kvg:05bc5-g4; strokes=kvg:05bc5-s5,kvg:05bc5-s6,kvg:05bc5-s7,kvg:05bc5-s8,kvg:05bc5-s9
+- reference: kanjivg-5bc5
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05bc5-g8; strokes=kvg:05bc5-s10,kvg:05bc5-s11
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root)
-  reviewedAt: '2026-12-03'
-  claimRevision: 204c4669aeef25be439020db3d922e4b147dd42474fdf6ee9a5a20a1a5780208
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7f54d7a13e2fd7ebbf479038b7786da8bd6c95c4970607f3a457e8a3ce11efce|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7f54d7a13e2fd7ebbf479038b7786da8bd6c95c4970607f3a457e8a3ce11efce
-  rationale: The eight turns operate the cover, and the tiger emerges in third place, also attested among this character's
-    pinned KANJIDIC2 meanings.
+  reviewer: Antigravity independent editorial reviewer agent (pass 4)
+  reviewedAt: '2026-12-14'
+  claimRevision: 6f832832c2b86bd62f6e8b6329b98206234c2e6e059637622bcbb6e8a0faef96
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7f54d7a13e2fd7ebbf479038b7786da8bd6c95c4970607f3a457e8a3ce11efce|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7f54d7a13e2fd7ebbf479038b7786da8bd6c95c4970607f3a457e8a3ce11efce|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7f54d7a13e2fd7ebbf479038b7786da8bd6c95c4970607f3a457e8a3ce11efce
+  rationale: Hanging the eight striped lanterns directly from the shrine roof to guard all eight compass directions
+    gives roof, eight, and reason concrete causal roles while cleanly retrieving 'sign of the tiger' in idiomatic
+    English.
 story:
   locale: en
   originality: original
@@ -45,14 +50,19 @@ story:
   targetSelector: character[literal='寅']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5bc5
+    occurrence: kvg:05bc5-g1
+    labelClaim: visual-u5b80-roof
+    authoredForm: 宀
+    crosswalk: null
+  - structure: kv-5bc5
+    occurrence: kvg:05bc5-g4
+    labelClaim: visual-u7531-reason
+    authoredForm: 由
+    crosswalk: null
+  - structure: kv-5bc5
     occurrence: kvg:05bc5-g8
     labelClaim: visual-u516b-eight
     authoredForm: 八
     crosswalk: null
-  - structure: kv-5bc5
-    occurrence: kvg:05bc5-g2
-    labelClaim: visual-u5196-stroke-cue
-    authoredForm: 冖
-    crosswalk: null
   fiction: true
-  textRevision: a2f632e9dd7f7404c42261dda407a1bdf820092a9cea75502bd525e9705c5297
+  textRevision: 2609c91af18dcd2b6a04974c44087f91b1fd198a6f7abb4357d1c60fd0c9fb1e

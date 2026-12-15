@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 埒
   codepoint: U+57D2
-revision: 7bad3624cde8f9bea310b16238b714b8b7f0cbbffa381aa0d643b18e775954df
-localizedRevision: 3a28608dd646d93cdf03ccb6b0ecec65e5d5502af189493e947f1f12099b82ee
+revision: 5038acb465e055b65427e3d81302261231869a7af3f6fe646c732d8e36917954
+localizedRevision: d9dfff046675385b89a012e2f0ac950a08b95a9522b84d8a2015084a9fcb8c3d
 status: approved
-claimText: A hermit crab scratches a line one inch beyond its shell with its claw. Any pebble crossing that limit
-  gets pushed back.
+claimText: Dragging its claw through the damp mudflat soil exactly one inch outside its burrow, the crab draws a
+  strict boundary and shoves back any pebble crossing its limits.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-57d2
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:057d2-g4; strokes=kvg:057d2-s10,kvg:057d2-s8,kvg:057d2-s9
+  selector: kvg:057d2-g1; strokes=kvg:057d2-s1,kvg:057d2-s2,kvg:057d2-s3
 - reference: kanjivg-57d2
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:057d2-g3; strokes=kvg:057d2-s4,kvg:057d2-s5,kvg:057d2-s6,kvg:057d2-s7
+- reference: kanjivg-57d2
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:057d2-g4; strokes=kvg:057d2-s10,kvg:057d2-s8,kvg:057d2-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer D
-  reviewedAt: '2026-12-03'
-  claimRevision: 7bad3624cde8f9bea310b16238b714b8b7f0cbbffa381aa0d643b18e775954df
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:160d75d594bf1fef6110a735cac749253f8c39435b96cb6d9d8c3e894c38d3b7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:160d75d594bf1fef6110a735cac749253f8c39435b96cb6d9d8c3e894c38d3b7
-  rationale: The claw draws an exact inch-wide boundary, and it pushes away anything crossing it.
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
+  reviewedAt: '2026-12-14'
+  claimRevision: 5038acb465e055b65427e3d81302261231869a7af3f6fe646c732d8e36917954
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:160d75d594bf1fef6110a735cac749253f8c39435b96cb6d9d8c3e894c38d3b7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:160d75d594bf1fef6110a735cac749253f8c39435b96cb6d9d8c3e894c38d3b7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:160d75d594bf1fef6110a735cac749253f8c39435b96cb6d9d8c3e894c38d3b7
+  rationale: Moving the burrow to damp mudflat soil fixes the sand/soil inaccuracy while keeping the crab's claw
+    and exact one-inch line tightly tied to setting limits.
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='埒']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-57d2
-    occurrence: kvg:057d2-g4
-    labelClaim: visual-u5bf8-inch
-    authoredForm: 寸
+    occurrence: kvg:057d2-g1
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
     crosswalk: null
   - structure: kv-57d2
     occurrence: kvg:057d2-g3
     labelClaim: visual-u2ea4-ka-radical
     authoredForm: ⺤
     crosswalk: null
+  - structure: kv-57d2
+    occurrence: kvg:057d2-g4
+    labelClaim: visual-u5bf8-inch
+    authoredForm: 寸
+    crosswalk: null
   fiction: true
-  textRevision: 3a28608dd646d93cdf03ccb6b0ecec65e5d5502af189493e947f1f12099b82ee
+  textRevision: d9dfff046675385b89a012e2f0ac950a08b95a9522b84d8a2015084a9fcb8c3d

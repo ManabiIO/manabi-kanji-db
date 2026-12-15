@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 邊
   codepoint: U+908A
-revision: a030113a108a3245ab9ced2b17aa62cba8db674073d0890a269aa597907b00b2
-localizedRevision: a3ce9f59ebc0e0bc4e58711223e857e2377662cec5f4a4d5e4e4d864e67e2664
+revision: 7b66344fb7070a216e8b2dd87c515a425db45c3d0ae7687a42abcd02027b8e2a
+localizedRevision: 45f73082da222f8a67cc7dd38c6c8d954ba19934a155b7112699ca256b565793
 status: approved
-claimText: A hole in the fence lets rabbits cross the border in either direction. The rest of us need passports.
+claimText: On a patrol walk along the frontier fence, the guard spots a rabbit hole letting small creatures slip
+  in either direction right across the outer border.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0908a-g9; strokes=kvg:0908a-s12,kvg:0908a-s13,kvg:0908a-s14,kvg:0908a-s15
+- reference: kanjivg-908a
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0908a-g12; strokes=kvg:0908a-s16,kvg:0908a-s17,kvg:0908a-s18,kvg:0908a-s19
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: a030113a108a3245ab9ced2b17aa62cba8db674073d0890a269aa597907b00b2
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f48297bbbfc113d33c5efbdffa313589b73fe50bf0c88bc97517f337bbfd3e33|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f48297bbbfc113d33c5efbdffa313589b73fe50bf0c88bc97517f337bbfd3e33
-  rationale: The hole allows movement in both directions through an otherwise official border.
+  reviewer: Antigravity independent editorial reviewer agent (pass 6)
+  reviewedAt: '2026-12-14'
+  claimRevision: 7b66344fb7070a216e8b2dd87c515a425db45c3d0ae7687a42abcd02027b8e2a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f48297bbbfc113d33c5efbdffa313589b73fe50bf0c88bc97517f337bbfd3e33|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f48297bbbfc113d33c5efbdffa313589b73fe50bf0c88bc97517f337bbfd3e33|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f48297bbbfc113d33c5efbdffa313589b73fe50bf0c88bc97517f337bbfd3e33
+  rationale: Natural and cohesive, using the guard's patrol walk along the frontier fence to causally uncover the
+    rabbit hole allowing crossings in either direction across the outer border.
 story:
   locale: en
   originality: original
@@ -52,5 +58,10 @@ story:
     labelClaim: visual-u65b9-direction
     authoredForm: 方
     crosswalk: null
+  - structure: kv-908a
+    occurrence: kvg:0908a-g12
+    labelClaim: visual-u8fb6-walk
+    authoredForm: 辶
+    crosswalk: null
   fiction: true
-  textRevision: a3ce9f59ebc0e0bc4e58711223e857e2377662cec5f4a4d5e4e4d864e67e2664
+  textRevision: 45f73082da222f8a67cc7dd38c6c8d954ba19934a155b7112699ca256b565793

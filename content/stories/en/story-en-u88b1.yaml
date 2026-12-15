@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 袱
   codepoint: U+88B1
-revision: 8840ff935099690b3fe8e3d16175bc40783f1fca868adc12af31e390c18bf8b1
-localizedRevision: 0515b504863ae907d34292163da3b59cbfdc3cd11016e4e02df939fb25490f15
+revision: 322bfe74a870dc35629034682f4412f768ba0440c1f464abc4e5ece82ca1a7a3
+localizedRevision: bc0ed046ed15953f0f296343fc93ae3c37a8204375a8e7bbd7a659441c649241
 status: approved
-claimText: The person ahead of me carries a bundle tied in a cloth wrapper. A little dog pokes its nose out between
-  the knots.
+claimText: A person carrying folded spare clothing bundled inside a square cloth wrapper pauses when a curious little
+  dog pokes its nose between the tied corners.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,25 +25,38 @@ evidence:
 - reference: kanjivg-88b1
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:088b1-g3; strokes=kvg:088b1-s6,kvg:088b1-s7
+  selector: kvg:088b1-g1; strokes=kvg:088b1-s1,kvg:088b1-s2,kvg:088b1-s3,kvg:088b1-s4,kvg:088b1-s5
 - reference: kanjivg-88b1
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:088b1-g3; strokes=kvg:088b1-s6,kvg:088b1-s7
+- reference: kanjivg-88b1
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:088b1-g4; strokes=kvg:088b1-s10,kvg:088b1-s11,kvg:088b1-s8,kvg:088b1-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
   reviewedAt: '2026-12-14'
-  claimRevision: 8840ff935099690b3fe8e3d16175bc40783f1fca868adc12af31e390c18bf8b1
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3bff0a4650c64faae8ac7e39cfd61ff2b2839d0a7c91e9ce7743f93cc123d52c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3bff0a4650c64faae8ac7e39cfd61ff2b2839d0a7c91e9ce7743f93cc123d52c
-  rationale: A person carrying a knotted bundle with a dog peeking out cleanly binds both cues to cloth wrapper
-    and contrasts with 伏.
+  claimRevision: 322bfe74a870dc35629034682f4412f768ba0440c1f464abc4e5ece82ca1a7a3
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3bff0a4650c64faae8ac7e39cfd61ff2b2839d0a7c91e9ce7743f93cc123d52c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3bff0a4650c64faae8ac7e39cfd61ff2b2839d0a7c91e9ce7743f93cc123d52c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3bff0a4650c64faae8ac7e39cfd61ff2b2839d0a7c91e9ce7743f93cc123d52c
+  rationale: Natural and physically far more coherent than the original, with person, clothing, and dog all concretely
+    grounded around the tied cloth wrapper.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='袱']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-88b1
+    occurrence: kvg:088b1-g1
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衣
+    crosswalk:
+      fromCodepoint: U+8864
+      toCodepoint: U+8863
+      sourceAttribute: original
+      reference: kanjivg-88b1
   - structure: kv-88b1
     occurrence: kvg:088b1-g3
     labelClaim: visual-u4ebb-person
@@ -55,4 +68,4 @@ story:
     authoredForm: 犬
     crosswalk: null
   fiction: true
-  textRevision: 0515b504863ae907d34292163da3b59cbfdc3cd11016e4e02df939fb25490f15
+  textRevision: bc0ed046ed15953f0f296343fc93ae3c37a8204375a8e7bbd7a659441c649241

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 掬
   codepoint: U+63AC
-revision: 9415677e83cead88582ede8409bdaaa8ba0ec2cdaab42ef7e501a861793fb5d3
-localizedRevision: 6391ced63e276e8a76b2786e29946534dd0f61362c58720759873518520ee475
+revision: 31f4e33ecbba2d6c2edd0409ab65e0878eaa83fb58ee28fba61f791e344c5ea6
+localizedRevision: 9deecbe5e17f8ef19f0f6821a8ca50168d9b8677d4861fc6a4f70e265714a23a
 status: approved
-claimText: A few grains of rice stay on his fingers. He scoops up water with his cupped hand and rinses them back
-  into the bowl.
+claimText: After rinsing rice in the wooden bowl, he sees a few stubborn grains still clinging to his left palm;
+  curving his right hand into a hooked cup, he dips it into the cool stream to scoop up water and wash them away.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-63ac
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:063ac-g3; strokes=kvg:063ac-s4,kvg:063ac-s5
+- reference: kanjivg-63ac
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:063ac-g5; strokes=kvg:063ac-s10,kvg:063ac-s11,kvg:063ac-s6,kvg:063ac-s7,kvg:063ac-s8,kvg:063ac-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 9415677e83cead88582ede8409bdaaa8ba0ec2cdaab42ef7e501a861793fb5d3
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:968c7b7cf41a43ec60f7b9fd62141834f0c6feb7f47b7c650cc4a5206375234f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:968c7b7cf41a43ec60f7b9fd62141834f0c6feb7f47b7c650cc4a5206375234f
-  rationale: The cupped hand scoops water specifically to rinse rice from the fingers.
+  reviewer: Antigravity independent editorial reviewer agent (pass 4)
+  reviewedAt: '2026-12-14'
+  claimRevision: 31f4e33ecbba2d6c2edd0409ab65e0878eaa83fb58ee28fba61f791e344c5ea6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:968c7b7cf41a43ec60f7b9fd62141834f0c6feb7f47b7c650cc4a5206375234f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:968c7b7cf41a43ec60f7b9fd62141834f0c6feb7f47b7c650cc4a5206375234f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:968c7b7cf41a43ec60f7b9fd62141834f0c6feb7f47b7c650cc4a5206375234f
+  rationale: Changing to 'a hooked cup' and adding 'it' in 'dips it into the cool stream' removes both the repetition
+    and the missing-object snag, leaving a spotless, physically coherent scene for 'scoop up water with the hand.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 扌
     crosswalk: null
   - structure: kv-63ac
+    occurrence: kvg:063ac-g3
+    labelClaim: visual-u52f9-stroke-cue
+    authoredForm: 勹
+    crosswalk: null
+  - structure: kv-63ac
     occurrence: kvg:063ac-g5
     labelClaim: visual-u7c73-radical-cue
     authoredForm: 米
     crosswalk: null
   fiction: true
-  textRevision: 6391ced63e276e8a76b2786e29946534dd0f61362c58720759873518520ee475
+  textRevision: 9deecbe5e17f8ef19f0f6821a8ca50168d9b8677d4861fc6a4f70e265714a23a

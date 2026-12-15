@@ -5,11 +5,11 @@ subject:
   type: character
   literal: 衿
   codepoint: U+887F
-revision: f191b0ede49fe742af4a4080b551e06d97cfff743ad0b886bbf12c8050e213c3
-localizedRevision: 2a885c489d1c347477aa725646de66b3c64acc736925de97cf15ede956604483
+revision: e2f806ddfc731a7ec6c8318b055a6949bb8850d132624918f852c377c593e7ae
+localizedRevision: c26de2cf4e52507f63fe562bfce0fe47bf583c27c01fcd2768c23932e6e8732c
 status: approved
-claimText: Before stepping onstage, the person irons one sharp horizontal crease across his shirt collar. A crisp
-  white collar line shows cleanly above his dark jacket.
+claimText: Before stepping onstage, the person presses one crisp horizontal crease along the white collar of his
+  formal clothing so it sits straight above his dark jacket.
 targetLanguage: ja
 locale: en
 author:
@@ -25,25 +25,38 @@ evidence:
 - reference: kanjivg-887f
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0887f-g3; strokes=kvg:0887f-s6,kvg:0887f-s7
+  selector: kvg:0887f-g1; strokes=kvg:0887f-s1,kvg:0887f-s2,kvg:0887f-s3,kvg:0887f-s4,kvg:0887f-s5
 - reference: kanjivg-887f
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0887f-g3; strokes=kvg:0887f-s6,kvg:0887f-s7
+- reference: kanjivg-887f
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:0887f-g5; strokes=kvg:0887f-s8
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (second pass)
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
   reviewedAt: '2026-12-14'
-  claimRevision: f191b0ede49fe742af4a4080b551e06d97cfff743ad0b886bbf12c8050e213c3
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e411375d0c5f11a6991d3064b33cbe8c072d664d7752539d1a70b766309b3df7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e411375d0c5f11a6991d3064b33cbe8c072d664d7752539d1a70b766309b3df7
-  rationale: Replaces line-drawing overlap with 丙 and 今 by having a person iron one sharp horizontal crease cleanly
-    across a shirt collar.
+  claimRevision: e2f806ddfc731a7ec6c8318b055a6949bb8850d132624918f852c377c593e7ae
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e411375d0c5f11a6991d3064b33cbe8c072d664d7752539d1a70b766309b3df7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e411375d0c5f11a6991d3064b33cbe8c072d664d7752539d1a70b766309b3df7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e411375d0c5f11a6991d3064b33cbe8c072d664d7752539d1a70b766309b3df7
+  rationale: Pressing one crisp horizontal crease directly along the white collar of his formal clothing makes the
+    action physically accurate and integrates person, clothing, and horizontal stroke cleanly.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='衿']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
+  - structure: kv-887f
+    occurrence: kvg:0887f-g1
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衣
+    crosswalk:
+      fromCodepoint: U+8864
+      toCodepoint: U+8863
+      sourceAttribute: original
+      reference: kanjivg-887f
   - structure: kv-887f
     occurrence: kvg:0887f-g3
     labelClaim: visual-u4eba-person
@@ -55,4 +68,4 @@ story:
     authoredForm: 一
     crosswalk: null
   fiction: true
-  textRevision: 2a885c489d1c347477aa725646de66b3c64acc736925de97cf15ede956604483
+  textRevision: c26de2cf4e52507f63fe562bfce0fe47bf583c27c01fcd2768c23932e6e8732c

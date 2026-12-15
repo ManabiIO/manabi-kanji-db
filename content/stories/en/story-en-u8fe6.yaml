@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 迦
   codepoint: U+8FE6
-revision: 4f76c53ce39bb6903689e6521dabb0edd75dd7870c95a535a315004f57642395
-localizedRevision: d363e66928cd79bb955e961855373936c933f30e1ae7d581e7dd580290c29d81
+revision: f4f31d575a72933be280d2befa45fd96658739d67507a6c93aec4d7dd4b5285b
+localizedRevision: 9122761625ea495c5e54a99c6ce719dd905823142a5d2dfe6bff056b325fd822
 status: approved
-claimText: At the puppet theater, the painter adds a second character to a sign already marked 釈. She reads the
-  finished sign aloud, Shaka. The character she just added supplies the last sound.
+claimText: As pilgrims walk up the temple path and pause to read the gateway signboard, the calligrapher adds this
+  final phonetic character to complete the Sanskrit name Shaka.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/full_structure)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjipedia-priority-0000671400-u8fe6
@@ -26,14 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:08fe6-g1; strokes=kvg:08fe6-s1,kvg:08fe6-s2,kvg:08fe6-s3,kvg:08fe6-s4,kvg:08fe6-s5
+- reference: kanjivg-8fe6
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08fe6-g4; strokes=kvg:08fe6-s6,kvg:08fe6-s7,kvg:08fe6-s8,kvg:08fe6-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root)
-  reviewedAt: '2026-12-03'
-  claimRevision: 4f76c53ce39bb6903689e6521dabb0edd75dd7870c95a535a315004f57642395
-  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:7e3f94efc6ab617ac70ede3065761ba68a39a2f6c8d4efe50dd7adae621295d8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7b73a8219db989eefb82b98d51489309708a07ab7a3c3980a0894828c7b752f6
-  rationale: The second written character supplies the final sound of Shaka. The museum sign demonstrates phonetic
-    use without implying a separate meaning.
+  reviewer: Antigravity independent editorial reviewer agent (pass 6)
+  reviewedAt: '2026-12-14'
+  claimRevision: f4f31d575a72933be280d2befa45fd96658739d67507a6c93aec4d7dd4b5285b
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:7e3f94efc6ab617ac70ede3065761ba68a39a2f6c8d4efe50dd7adae621295d8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7b73a8219db989eefb82b98d51489309708a07ab7a3c3980a0894828c7b752f6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7b73a8219db989eefb82b98d51489309708a07ab7a3c3980a0894828c7b752f6
+  rationale: Connects pilgrims walking up the temple path and pausing at the gateway signboard to the calligrapher
+    adding the phonetic character for Shaka.
 story:
   locale: en
   originality: original
@@ -45,5 +49,10 @@ story:
     labelClaim: visual-u52a0-add
     authoredForm: 加
     crosswalk: null
+  - structure: kv-8fe6
+    occurrence: kvg:08fe6-g4
+    labelClaim: visual-u8fb6-walk
+    authoredForm: 辶
+    crosswalk: null
   fiction: true
-  textRevision: d363e66928cd79bb955e961855373936c933f30e1ae7d581e7dd580290c29d81
+  textRevision: 9122761625ea495c5e54a99c6ce719dd905823142a5d2dfe6bff056b325fd822
