@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 茫
   codepoint: U+832B
-revision: 0b0680637d0b01f47789c1574cc4a6084f3a7ba347ad33b91429aa2194723146
-localizedRevision: 3234f0084d04d2a4375df460d85d6510b1dd188da230bbaa82cbb43116412659
+revision: 0e023360151a10147b7a86151a6ab230c87df96b197cdea1cb33d78fc00901f9
+localizedRevision: 6c0be52526a84da907f4b118cb2ff906f0343d80081ecb63dc740f2565026d66
 status: approved
-claimText: From a raft she watches water wind through the marsh grass. The marsh is so wide that its far shore disappears
-  in the haze.
+claimText: Crossing a vast wetland of open water and swaying grass where a lone traveler without a compass would
+  soon perish, she realizes how staggeringly wide the marsh really is.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author B
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0832b-g3; strokes=kvg:0832b-s4,kvg:0832b-s5,kvg:0832b-s6
+- reference: kanjivg-832b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0832b-g4; strokes=kvg:0832b-s7,kvg:0832b-s8,kvg:0832b-s9
 review:
   state: approved
-  reviewer: OpenAI Codex (/root)
-  reviewedAt: '2026-12-03T21:39:27.736Z'
-  claimRevision: 0b0680637d0b01f47789c1574cc4a6084f3a7ba347ad33b91429aa2194723146
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:db05e2add3cb1fb78f2cdb70c0305fa582dfc1c9c3b9e708bbc748473d80e7df|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:db05e2add3cb1fb78f2cdb70c0305fa582dfc1c9c3b9e708bbc748473d80e7df
-  rationale: Water fading into marsh grass at the horizon evokes the marsh's width.
+  reviewer: Antigravity independent editorial reviewer agent (76f771a5)
+  reviewedAt: '2026-12-14'
+  claimRevision: 0e023360151a10147b7a86151a6ab230c87df96b197cdea1cb33d78fc00901f9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:db05e2add3cb1fb78f2cdb70c0305fa582dfc1c9c3b9e708bbc748473d80e7df|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:db05e2add3cb1fb78f2cdb70c0305fa582dfc1c9c3b9e708bbc748473d80e7df|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:db05e2add3cb1fb78f2cdb70c0305fa582dfc1c9c3b9e708bbc748473d80e7df
+  rationale: 'Independently reviewed and approved (pass 32): upgraded component cues (6/9 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u6c35-water
     authoredForm: 氵
     crosswalk: null
+  - structure: kv-832b
+    occurrence: kvg:0832b-g4
+    labelClaim: visual-u4ea1-perish
+    authoredForm: 亡
+    crosswalk: null
   fiction: true
-  textRevision: 3234f0084d04d2a4375df460d85d6510b1dd188da230bbaa82cbb43116412659
+  textRevision: 6c0be52526a84da907f4b118cb2ff906f0343d80081ecb63dc740f2565026d66

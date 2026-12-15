@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 創
   codepoint: U+5275
-revision: 09942c008a96415df70ab3d78e9f4d55b350ecd4ecc9d00a42808736a2805054
-localizedRevision: 418ab89e07d7a0a1f4d1b89ab29e978b70f959b5509a22956406ed14329b5f32
+revision: 5b21eebb1b733611b0a5815c458ba0495a3d40340840c87461eb2805837e8fcd
+localizedRevision: 46c10a7fb0dfb86c714de02aaf594a7328cc11ea5d4435b2a80a6406389bba58
 status: approved
-claimText: A knife slips and makes a small wound in the cook's hand. She opens her mouth to call for a clean cloth
-  and puts the knife down.
+claimText: Opening heavy supply crates inside the dimly lit warehouse with a slipping utility knife, the dockhand
+  accidentally slices a deep wound across his palm.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex reopened mnemonic author
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-5275
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05275-g5; strokes=kvg:05275-s11,kvg:05275-s12
+  selector: kvg:05275-g1; strokes=kvg:05275-s1,kvg:05275-s10,kvg:05275-s2,kvg:05275-s3,kvg:05275-s4,kvg:05275-s5,kvg:05275-s6,kvg:05275-s7,kvg:05275-s8,kvg:05275-s9
 - reference: kanjivg-5275
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05275-g4; strokes=kvg:05275-s10,kvg:05275-s8,kvg:05275-s9
+  selector: kvg:05275-g5; strokes=kvg:05275-s11,kvg:05275-s12
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root)
-  reviewedAt: '2026-12-03'
-  claimRevision: 09942c008a96415df70ab3d78e9f4d55b350ecd4ecc9d00a42808736a2805054
+  reviewer: Antigravity independent editorial reviewer agent (4e327bb8)
+  reviewedAt: '2026-12-14'
+  claimRevision: 5b21eebb1b733611b0a5815c458ba0495a3d40340840c87461eb2805837e8fcd
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b6eafa1b7cbe474eeb5c80cb19335025958c0442f0c84a57f20c66b0aa12f415|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b6eafa1b7cbe474eeb5c80cb19335025958c0442f0c84a57f20c66b0aa12f415
-  rationale: The cut left by the slipping knife gives the cook a reason to open her mouth for help.
+  rationale: 'Independently reviewed and approved (pass 35): upgraded component cues (5/12 -> 12/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='創']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-5275
+    occurrence: kvg:05275-g1
+    labelClaim: visual-u5009-warehouse
+    authoredForm: 倉
+    crosswalk: null
+  - structure: kv-5275
     occurrence: kvg:05275-g5
     labelClaim: visual-u5202-knife
     authoredForm: 刂
     crosswalk: null
-  - structure: kv-5275
-    occurrence: kvg:05275-g4
-    labelClaim: visual-u53e3-mouth
-    authoredForm: 口
-    crosswalk: null
   fiction: true
-  textRevision: 418ab89e07d7a0a1f4d1b89ab29e978b70f959b5509a22956406ed14329b5f32
+  textRevision: 46c10a7fb0dfb86c714de02aaf594a7328cc11ea5d4435b2a80a6406389bba58

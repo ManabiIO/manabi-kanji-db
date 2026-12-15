@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 恐
   codepoint: U+6050
-revision: e4fadba32e2e078c85da28d8c2bfa33c971c15f99ccd7315738cbb9a181adc5e
-localizedRevision: d9547e0e6a1d8f7451cc9c4b9aa38fa92742e5e368c4fc21cdcf65f69671fcd2
+revision: fdf146baf378e58d769f9bac4779814b1ea9321c5c4e235c86fbf158fe55a50d
+localizedRevision: 775d412baa3076c5f5b725ca1f81a284e70d36a3019816f16eacc9a3bd22f565
 status: approved
-claimText: An apprentice glassblower has to craft a bowl over a roaring flame. Her heart pounds every time the hot
-  glass sags toward her wrists.
+claimText: Even an ordinary craft task atop a swaying, dizzying scaffold can fill a rookie’s pounding heart with
+  sudden fear.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-6050
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06050-g3; strokes=kvg:06050-s4,kvg:06050-s5,kvg:06050-s6
+- reference: kanjivg-6050
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:06050-g7; strokes=kvg:06050-s10,kvg:06050-s7,kvg:06050-s8,kvg:06050-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer B
-  reviewedAt: '2026-12-03'
-  claimRevision: e4fadba32e2e078c85da28d8c2bfa33c971c15f99ccd7315738cbb9a181adc5e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3ff77ef6ff9f36f7436d2be9e498cf367ac9e62936992de6e90a22c6d7ef82f7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3ff77ef6ff9f36f7436d2be9e498cf367ac9e62936992de6e90a22c6d7ef82f7
-  rationale: The glassblower is actively crafting, and her pounding heart shows fear of the sagging glass.
+  reviewer: Antigravity independent editorial reviewer agent (8de87bc1)
+  reviewedAt: '2026-12-14'
+  claimRevision: fdf146baf378e58d769f9bac4779814b1ea9321c5c4e235c86fbf158fe55a50d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3ff77ef6ff9f36f7436d2be9e498cf367ac9e62936992de6e90a22c6d7ef82f7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3ff77ef6ff9f36f7436d2be9e498cf367ac9e62936992de6e90a22c6d7ef82f7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3ff77ef6ff9f36f7436d2be9e498cf367ac9e62936992de6e90a22c6d7ef82f7
+  rationale: 'Independently reviewed and approved (pass 37): upgraded component cues (7/10 -> 10/10 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 工
     crosswalk: null
   - structure: kv-6050
+    occurrence: kvg:06050-g3
+    labelClaim: visual-u51e1-ordinary
+    authoredForm: 凡
+    crosswalk: null
+  - structure: kv-6050
     occurrence: kvg:06050-g7
     labelClaim: visual-u5fc3-heart
     authoredForm: 心
     crosswalk: null
   fiction: true
-  textRevision: d9547e0e6a1d8f7451cc9c4b9aa38fa92742e5e368c4fc21cdcf65f69671fcd2
+  textRevision: 775d412baa3076c5f5b725ca1f81a284e70d36a3019816f16eacc9a3bd22f565

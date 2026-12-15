@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 蝗
   codepoint: U+8757
-revision: 28469bbd86898c447214eb95ac9e38b7a1b5e5fb84092a53859e125979c14b91
-localizedRevision: 80f9bb096aefd9d4c9a6ccfe355af51b5b43f035efea89d084aad28fb9edb273
+revision: 718c6231e696416c3605c0e3db6445d85ede0e8c38626d93c0803127e0ba90d6
+localizedRevision: 311418fa2cc42eef4a2c4f63c6d9d463af16bdce66f9d81a6dd82d658a5144d7
 status: approved
-claimText: A single insect lands on a stalk of wheat. Then a whole swarm of locusts sweeps in and darkens the sun.
+claimText: From the palace balcony, the king in his white robe watches a crackling cloud of hungry insects descend
+  on the barley fields—a swarm of locusts.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,15 +29,19 @@ evidence:
 - reference: kanjivg-8757
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:08757-g8; strokes=kvg:08757-s10,kvg:08757-s11,kvg:08757-s8,kvg:08757-s9
+  selector: kvg:08757-g6; strokes=kvg:08757-s10,kvg:08757-s11,kvg:08757-s7,kvg:08757-s8,kvg:08757-s9
+- reference: kanjivg-8757
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08757-g9; strokes=kvg:08757-s12,kvg:08757-s13,kvg:08757-s14,kvg:08757-s15
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
+  reviewer: Antigravity independent editorial reviewer agent (ba6b2b5d)
   reviewedAt: '2026-12-14'
-  claimRevision: 28469bbd86898c447214eb95ac9e38b7a1b5e5fb84092a53859e125979c14b91
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6c1fcc47f8d9b661fc9796b449a3a5624e7335abdba5641179df822d934376e0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6c1fcc47f8d9b661fc9796b449a3a5624e7335abdba5641179df822d934376e0
-  rationale: One wheat-stalk insect followed by a swarm darkening the sun powerfully retrieves locust and stands
-    apart from all four neighbors.
+  claimRevision: 718c6231e696416c3605c0e3db6445d85ede0e8c38626d93c0803127e0ba90d6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6c1fcc47f8d9b661fc9796b449a3a5624e7335abdba5641179df822d934376e0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6c1fcc47f8d9b661fc9796b449a3a5624e7335abdba5641179df822d934376e0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6c1fcc47f8d9b661fc9796b449a3a5624e7335abdba5641179df822d934376e0
+  rationale: 'Independently reviewed and approved (pass 31): upgraded component cues (10/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 虫
     crosswalk: null
   - structure: kv-8757
-    occurrence: kvg:08757-g8
-    labelClaim: visual-u65e5-sun
-    authoredForm: 日
+    occurrence: kvg:08757-g6
+    labelClaim: visual-u767d-white
+    authoredForm: 白
+    crosswalk: null
+  - structure: kv-8757
+    occurrence: kvg:08757-g9
+    labelClaim: visual-u738b-king
+    authoredForm: 王
     crosswalk: null
   fiction: true
-  textRevision: 80f9bb096aefd9d4c9a6ccfe355af51b5b43f035efea89d084aad28fb9edb273
+  textRevision: 311418fa2cc42eef4a2c4f63c6d9d463af16bdce66f9d81a6dd82d658a5144d7

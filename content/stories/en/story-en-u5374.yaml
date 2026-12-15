@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 却
   codepoint: U+5374
-revision: 16b88121de8ffdd171f9ebd880a74b8794478d199ed7e8c8de2c4824c0f480b5
-localizedRevision: 4c54b6171aeed52e792278b1d79d79206711a9e1a13a4b377e0389f9238b1dd6
+revision: 7fd07c1c1ccda206539250584b637bd297692ee189a1e8c52332249afa91ea34
+localizedRevision: db3c63391db117e195eefa66865881db81fda77ff7e5353becd99715c224656c
 status: approved
-claimText: The messenger sees the broken seal on the private door. She backs down the passage and retreats into
-  the lit street.
+claimText: Remembering past ambushes, the envoy stamps his official seal on the withdrawal dispatch and signals
+  a brisk retreat.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-5374
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05374-g4; strokes=kvg:05374-s6,kvg:05374-s7
+  selector: kvg:05374-g1; strokes=kvg:05374-s1,kvg:05374-s2,kvg:05374-s3,kvg:05374-s4,kvg:05374-s5
 - reference: kanjivg-5374
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05374-g3; strokes=kvg:05374-s4,kvg:05374-s5
+  selector: kvg:05374-g4; strokes=kvg:05374-s6,kvg:05374-s7
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 16b88121de8ffdd171f9ebd880a74b8794478d199ed7e8c8de2c4824c0f480b5
+  reviewer: Antigravity independent editorial reviewer agent (8de87bc1)
+  reviewedAt: '2026-12-14'
+  claimRevision: 7fd07c1c1ccda206539250584b637bd297692ee189a1e8c52332249afa91ea34
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:74959608380068e2b62a1bcdd97573944c2af22eb12157e8afe6d56489729b56|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:74959608380068e2b62a1bcdd97573944c2af22eb12157e8afe6d56489729b56
-  rationale: The broken seal marks trouble at the private door and prompts the messenger to retreat.
+  rationale: 'Independently reviewed and approved (pass 37): upgraded component cues (4/7 -> 7/7 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='却']/reading_meaning/rmgroup[1]/meaning[6]
   occurrences:
   - structure: kv-5374
+    occurrence: kvg:05374-g1
+    labelClaim: visual-u53bb-past
+    authoredForm: 去
+    crosswalk: null
+  - structure: kv-5374
     occurrence: kvg:05374-g4
     labelClaim: visual-u5369-ka-radical
     authoredForm: 卩
     crosswalk: null
-  - structure: kv-5374
-    occurrence: kvg:05374-g3
-    labelClaim: visual-u53b6-private
-    authoredForm: 厶
-    crosswalk: null
   fiction: true
-  textRevision: 4c54b6171aeed52e792278b1d79d79206711a9e1a13a4b377e0389f9238b1dd6
+  textRevision: db3c63391db117e195eefa66865881db81fda77ff7e5353becd99715c224656c

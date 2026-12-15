@@ -91,6 +91,7 @@ class CorpusScreenTests(unittest.TestCase):
             "visual-u5e7a-priority-drawing": None,
             "visual-u5ddb-stroke-cue": None,
             "visual-u5df4-priority-drawing": "巴",
+            "visual-u66f0-priority-drawing": "曰",
         }
         seen = {}
         count = 0

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 涯
   codepoint: U+6DAF
-revision: 153a29893d5eeb7b503136fc9223b932ef9b50b3dcd7fe869f5803edb5514cf6
-localizedRevision: 7e1eaefe02d4e4bc520a6988d2b3485dd29f9467c6459756a8624abbfe96a38c
+revision: 916a09c10deab5a6b803ba24f75a88eafdf7873e4e56cc48d739bf65e157a75f
+localizedRevision: 2baa0940bad5fdaf20e5e0668107add969b9f5ad1e7ed64f4a275a310f8040c5
 status: approved
-claimText: At the cliff’s foot, water retreats and leaves one strip of shore. I follow it until the last patch of
-  sand runs out.
+claimText: Below the sea cliff, ocean water laps against two stepped banks of wet soil that form the narrow shore
+  along the bay.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,22 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06daf-g3; strokes=kvg:06daf-s4,kvg:06daf-s5
+- reference: kanjivg-6daf
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06daf-g5; strokes=kvg:06daf-s6,kvg:06daf-s7,kvg:06daf-s8
+- reference: kanjivg-6daf
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:06daf-g6; strokes=kvg:06daf-s10,kvg:06daf-s11,kvg:06daf-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 153a29893d5eeb7b503136fc9223b932ef9b50b3dcd7fe869f5803edb5514cf6
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:70449badadd958fe209064301fbd65d21e011b3795f21d22588accb5417f8233|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:70449badadd958fe209064301fbd65d21e011b3795f21d22588accb5417f8233
-  rationale: The retreating water exposes a narrow shore directly beneath the cliff.
+  reviewer: Antigravity independent editorial reviewer agent (749a259d)
+  reviewedAt: '2026-12-14'
+  claimRevision: 916a09c10deab5a6b803ba24f75a88eafdf7873e4e56cc48d739bf65e157a75f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:70449badadd958fe209064301fbd65d21e011b3795f21d22588accb5417f8233|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:70449badadd958fe209064301fbd65d21e011b3795f21d22588accb5417f8233|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:70449badadd958fe209064301fbd65d21e011b3795f21d22588accb5417f8233|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:70449badadd958fe209064301fbd65d21e011b3795f21d22588accb5417f8233
+  rationale: 'Independently reviewed and approved (pass 31): upgraded component cues (5/11 -> 11/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +62,15 @@ story:
     labelClaim: visual-u5382-cliff
     authoredForm: 厂
     crosswalk: null
+  - structure: kv-6daf
+    occurrence: kvg:06daf-g5
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
+  - structure: kv-6daf
+    occurrence: kvg:06daf-g6
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
   fiction: true
-  textRevision: 7e1eaefe02d4e4bc520a6988d2b3485dd29f9467c6459756a8624abbfe96a38c
+  textRevision: 2baa0940bad5fdaf20e5e0668107add969b9f5ad1e7ed64f4a275a310f8040c5

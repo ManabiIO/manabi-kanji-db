@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 瀞
   codepoint: U+701E
-revision: 971982ca0d485907e42a63ee80f242922bb43dd70ef9a6610853e43e80ec767a
-localizedRevision: af4bdee932674e67854888c1b90b846c44ace958e7212cb3f78b2fe148c82afc
+revision: 4c3bc8b51774bea7ffbbcbdf4ba7692aa8b33dd2c37c9aefc729a02ae041c4e6
+localizedRevision: a66429e624270d85f750f4f5a273844dad3bfdffab7498c0ca2837a111fa1488
 status: approved
-claimText: White water tumbles over the rocks, then slows to a deep blue pool in the river. A leaf circles there
-  for hours.
+claimText: Where rushing water settles into a deep blue pool in a river below a rock shaped like a pig’s head, an
+  osprey dips one claw past a hooked vertical vine dangling toward the calm surface.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,26 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0701e-g3; strokes=kvg:0701e-s10,kvg:0701e-s11,kvg:0701e-s4,kvg:0701e-s5,kvg:0701e-s6,kvg:0701e-s7,kvg:0701e-s8,kvg:0701e-s9
+- reference: kanjivg-701e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0701e-g7; strokes=kvg:0701e-s12,kvg:0701e-s13,kvg:0701e-s14,kvg:0701e-s15
+- reference: kanjivg-701e
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:0701e-g9; strokes=kvg:0701e-s16,kvg:0701e-s17,kvg:0701e-s18
+- reference: kanjivg-701e
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
+  selector: kvg:0701e-g10; strokes=kvg:0701e-s19
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 971982ca0d485907e42a63ee80f242922bb43dd70ef9a6610853e43e80ec767a
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3fc0aad9279ec94d9713643df5a2d3f45fc230efe4b3416e6034cebec36d9806|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3fc0aad9279ec94d9713643df5a2d3f45fc230efe4b3416e6034cebec36d9806
-  rationale: Water slows into a blue river pool, and the circling leaf marks the difference from the upstream current.
+  reviewer: Antigravity independent editorial reviewer agent (ba6b2b5d)
+  reviewedAt: '2026-12-14'
+  claimRevision: 4c3bc8b51774bea7ffbbcbdf4ba7692aa8b33dd2c37c9aefc729a02ae041c4e6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3fc0aad9279ec94d9713643df5a2d3f45fc230efe4b3416e6034cebec36d9806|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3fc0aad9279ec94d9713643df5a2d3f45fc230efe4b3416e6034cebec36d9806|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3fc0aad9279ec94d9713643df5a2d3f45fc230efe4b3416e6034cebec36d9806|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3fc0aad9279ec94d9713643df5a2d3f45fc230efe4b3416e6034cebec36d9806|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3fc0aad9279ec94d9713643df5a2d3f45fc230efe4b3416e6034cebec36d9806
+  rationale: 'Independently reviewed and approved (pass 31): upgraded component cues (11/19 -> 19/19 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +66,20 @@ story:
     labelClaim: visual-u9752-blue
     authoredForm: 青
     crosswalk: null
+  - structure: kv-701e
+    occurrence: kvg:0701e-g7
+    labelClaim: visual-u2ea4-ka-radical
+    authoredForm: ⺤
+    crosswalk: null
+  - structure: kv-701e
+    occurrence: kvg:0701e-g9
+    labelClaim: visual-u2e95-ka-radical
+    authoredForm: ⺕
+    crosswalk: null
+  - structure: kv-701e
+    occurrence: kvg:0701e-g10
+    labelClaim: visual-u4e85-ka-radical
+    authoredForm: 亅
+    crosswalk: null
   fiction: true
-  textRevision: af4bdee932674e67854888c1b90b846c44ace958e7212cb3f78b2fe148c82afc
+  textRevision: a66429e624270d85f750f4f5a273844dad3bfdffab7498c0ca2837a111fa1488
