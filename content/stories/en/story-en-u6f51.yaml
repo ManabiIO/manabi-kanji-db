@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 潑
   codepoint: U+6F51
-revision: 16403a917bf74787865149269ea9c9439aaf53420866d8fa6ece7d25837affdb
-localizedRevision: 08424f0cd52394d48c492bb65f35606c1f9734144475fb6201ed3a29c920de9a
+revision: bd93916ef339002a3c6846b861808338cc589843994c45668966c727e0ff7ab5
+localizedRevision: 6112632c2b0339120d07b9e7c52e40e19bcb5df37947e9b6ab5fd91472f52f6e
 status: approved
-claimText: A glass tips over on the table. Water splashes all the way to the far end of the tablecloth.
+claimText: Balancing with outspread legs on the wet riverbank, an archery bow slung across his back as he lunges
+  with a wooden spear, the hunter slips into the cold water with a giant splash.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,23 @@ evidence:
 - reference: kanjivg-variant-6f51
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:06f51-g9; strokes=kvg:06f51-s12,kvg:06f51-s13
+  selector: kvg:06f51-g3; strokes=kvg:06f51-s4,kvg:06f51-s5,kvg:06f51-s6,kvg:06f51-s7,kvg:06f51-s8
+- reference: kanjivg-variant-6f51
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06f51-g7; strokes=kvg:06f51-s10,kvg:06f51-s11,kvg:06f51-s9
+- reference: kanjivg-variant-6f51
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:06f51-g8; strokes=kvg:06f51-s12,kvg:06f51-s13,kvg:06f51-s14,kvg:06f51-s15
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 16403a917bf74787865149269ea9c9439aaf53420866d8fa6ece7d25837affdb
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-priority-70a0b7ae:70a0b7ae0c18ceb5cb358274b029cce0234a43bc:f0424a09eb7c844e24e84c3fb9d0e499217e2c8a0dce70d37ddf014be4ac6f15|kanjivg-priority-70a0b7ae:70a0b7ae0c18ceb5cb358274b029cce0234a43bc:f0424a09eb7c844e24e84c3fb9d0e499217e2c8a0dce70d37ddf014be4ac6f15
-  rationale: Water splashes across the table when the glass tips, making the surface and splash support each other.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-52 Reviewer Batch 1 (ceb81994))
+  reviewedAt: '2026-12-15'
+  claimRevision: bd93916ef339002a3c6846b861808338cc589843994c45668966c727e0ff7ab5
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-priority-70a0b7ae:70a0b7ae0c18ceb5cb358274b029cce0234a43bc:f0424a09eb7c844e24e84c3fb9d0e499217e2c8a0dce70d37ddf014be4ac6f15|kanjivg-priority-70a0b7ae:70a0b7ae0c18ceb5cb358274b029cce0234a43bc:f0424a09eb7c844e24e84c3fb9d0e499217e2c8a0dce70d37ddf014be4ac6f15|kanjivg-priority-70a0b7ae:70a0b7ae0c18ceb5cb358274b029cce0234a43bc:f0424a09eb7c844e24e84c3fb9d0e499217e2c8a0dce70d37ddf014be4ac6f15|kanjivg-priority-70a0b7ae:70a0b7ae0c18ceb5cb358274b029cce0234a43bc:f0424a09eb7c844e24e84c3fb9d0e499217e2c8a0dce70d37ddf014be4ac6f15
+  rationale: 'Independently reviewed and approved (pass 52): upgraded component cues (5/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +58,19 @@ story:
     authoredForm: 氵
     crosswalk: null
   - structure: kv-6f51
-    occurrence: kvg:06f51-g9
-    labelClaim: visual-u51e0-ka-radical
-    authoredForm: 几
+    occurrence: kvg:06f51-g3
+    labelClaim: visual-u7676-ka-radical
+    authoredForm: 癶
+    crosswalk: null
+  - structure: kv-6f51
+    occurrence: kvg:06f51-g7
+    labelClaim: visual-u5f13-radical-cue
+    authoredForm: 弓
+    crosswalk: null
+  - structure: kv-6f51
+    occurrence: kvg:06f51-g8
+    labelClaim: visual-u6bb3-spear
+    authoredForm: 殳
     crosswalk: null
   fiction: true
-  textRevision: 08424f0cd52394d48c492bb65f35606c1f9734144475fb6201ed3a29c920de9a
+  textRevision: 6112632c2b0339120d07b9e7c52e40e19bcb5df37947e9b6ab5fd91472f52f6e

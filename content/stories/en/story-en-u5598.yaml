@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 喘
   codepoint: U+5598
-revision: c17b841316cbcbd206379931f57de770b8d22d597f503e677c290d87013553b1
-localizedRevision: 2c800219e7f7505b49813deb7a41ba0193fcd3fefdc8e910e015da8222c54e29
+revision: 608a12e6ae7dd5b465e38787fdcfd628e8f36a1a5739c9af6efde48a63d9903a
+localizedRevision: b37d87d000bc99077a1cc63448b5feb902aed16ae46b7605be25e2246ee3f5a0
 status: approved
-claimText: At the top of the mountain her mouth is open as she pants. The greeting she planned comes out one breath
-  at a time.
+claimText: He has almost reached the steep mountain pass, and yet his open mouth can only draw ragged breaths as
+  he stops to pant.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05598-g3; strokes=kvg:05598-s4,kvg:05598-s5,kvg:05598-s6
+- reference: kanjivg-5598
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05598-g4; strokes=kvg:05598-s10,kvg:05598-s11,kvg:05598-s12,kvg:05598-s7,kvg:05598-s8,kvg:05598-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: c17b841316cbcbd206379931f57de770b8d22d597f503e677c290d87013553b1
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb715e6f61039c5285684cac21d088a6a43365244ac76e8353adfa508848cf92|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb715e6f61039c5285684cac21d088a6a43365244ac76e8353adfa508848cf92
-  rationale: The mountain climb leaves the mouth open and the greeting broken into breaths.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-53 Reviewer Batch 1 (d06c75e8))
+  reviewedAt: '2026-12-15'
+  claimRevision: 608a12e6ae7dd5b465e38787fdcfd628e8f36a1a5739c9af6efde48a63d9903a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb715e6f61039c5285684cac21d088a6a43365244ac76e8353adfa508848cf92|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb715e6f61039c5285684cac21d088a6a43365244ac76e8353adfa508848cf92|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb715e6f61039c5285684cac21d088a6a43365244ac76e8353adfa508848cf92
+  rationale: 'Independently reviewed and approved (pass 53): upgraded component cues (6/12 -> 12/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u5c71-radical-cue
     authoredForm: 山
     crosswalk: null
+  - structure: kv-5598
+    occurrence: kvg:05598-g4
+    labelClaim: visual-u800c-and-yet
+    authoredForm: 而
+    crosswalk: null
   fiction: true
-  textRevision: 2c800219e7f7505b49813deb7a41ba0193fcd3fefdc8e910e015da8222c54e29
+  textRevision: b37d87d000bc99077a1cc63448b5feb902aed16ae46b7605be25e2246ee3f5a0

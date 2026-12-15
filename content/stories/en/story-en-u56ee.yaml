@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 囮
   codepoint: U+56EE
-revision: 67d8ffeb5f1e44ad5c6799b57a9cf1fe512fcce0fe60183184b250c6d3e67f26
-localizedRevision: 8403454828c2157763b03e0aa6a583adb0015da00241f04c681dde3d42bdefc8
+revision: d272b4103166c0cd3a362091ca3a09bebadfeefe8a21c49f73b5f47b02db0a27
+localizedRevision: 341d2efefafd6fd1cac17e8f6b18920bd39df17c14a83259fd784aebda46e35d
 status: approved
-claimText: A quick change of costume turns a straw dummy into a decoy. The stage dragon chases it while the real
-  actor slips out the other door.
+claimText: Inside a latticed outer enclosure along the marsh, the fowler binds real wing feathers to a carved wooden
+  block to change it into a lifelike bird decoy.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,23 @@ evidence:
 - reference: kanjivg-56ee
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:056ee-g1; strokes=kvg:056ee-s1,kvg:056ee-s2
+- reference: kanjivg-56ee
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:056ee-g2; strokes=kvg:056ee-s3,kvg:056ee-s4,kvg:056ee-s5,kvg:056ee-s6
+- reference: kanjivg-56ee
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:056ee-g5; strokes=kvg:056ee-s7
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 67d8ffeb5f1e44ad5c6799b57a9cf1fe512fcce0fe60183184b250c6d3e67f26
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e23548e57f258aa2b73c8c5588b2bce9a23de6bf6b61f90f0b22f83f56443f21
-  rationale: The costume change introduces a decoy that actually distracts the pursuer.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-51 Reviewer Batch 1 (645521b2))
+  reviewedAt: '2026-12-15'
+  claimRevision: d272b4103166c0cd3a362091ca3a09bebadfeefe8a21c49f73b5f47b02db0a27
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e23548e57f258aa2b73c8c5588b2bce9a23de6bf6b61f90f0b22f83f56443f21|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e23548e57f258aa2b73c8c5588b2bce9a23de6bf6b61f90f0b22f83f56443f21|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e23548e57f258aa2b73c8c5588b2bce9a23de6bf6b61f90f0b22f83f56443f21
+  rationale: 'Independently reviewed and approved (pass 51): upgraded component cues (4/7 -> 7/7 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -40,9 +49,19 @@ story:
   targetSelector: character[literal='囮']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-56ee
+    occurrence: kvg:056ee-g1
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
+    crosswalk: null
+  - structure: kv-56ee
     occurrence: kvg:056ee-g2
     labelClaim: visual-u5316-change
     authoredForm: 化
     crosswalk: null
+  - structure: kv-56ee
+    occurrence: kvg:056ee-g5
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
+    crosswalk: null
   fiction: true
-  textRevision: 8403454828c2157763b03e0aa6a583adb0015da00241f04c681dde3d42bdefc8
+  textRevision: 341d2efefafd6fd1cac17e8f6b18920bd39df17c14a83259fd784aebda46e35d

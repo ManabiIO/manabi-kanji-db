@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 饗
   codepoint: U+9957
-revision: 3fb1cdd5e128b1d667540a336a581b706fd03e1635216d5451e6a0cacc3cbef8
-localizedRevision: 2718c19e79e12a9193185278fc607f6b79a17ea9e8717e268fb8adf83fe64bfe
+revision: 30b760b392d9b271b7d56f5a6060d718d0a9cdac81a0c441c1cf2b302d566ba9
+localizedRevision: 7d85c423cb4b88e7753c72729c32631bad437fe2450cc636b0ec7e30365726be
 status: approved
-claimText: The whole village brings food to one long banquet table. By dark the dishes reach from the well all the
-  way to the gate.
+claimText: String lanterns hang in a bright zigzag from the stone boundary gate—marked by a crimson slash on its
+  welcome banner—into the village square, where long tables heaped with festive food open the autumn banquet.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,27 @@ evidence:
 - reference: kanjivg-9957
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09957-g6; strokes=kvg:09957-s14,kvg:09957-s15,kvg:09957-s16,kvg:09957-s17,kvg:09957-s18,kvg:09957-s19,kvg:09957-s20,kvg:09957-s21,kvg:09957-s22
+  selector: kvg:09957-g3; strokes=kvg:09957-s1,kvg:09957-s2,kvg:09957-s3
 - reference: kanjivg-9957
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:09957-g4; strokes=kvg:09957-s10,kvg:09957-s4,kvg:09957-s5,kvg:09957-s6,kvg:09957-s7,kvg:09957-s8,kvg:09957-s9
+- reference: kanjivg-9957
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:09957-g5; strokes=kvg:09957-s11,kvg:09957-s12,kvg:09957-s13
+- reference: kanjivg-9957
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:09957-g6; strokes=kvg:09957-s14,kvg:09957-s15,kvg:09957-s16,kvg:09957-s17,kvg:09957-s18,kvg:09957-s19,kvg:09957-s20,kvg:09957-s21,kvg:09957-s22
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 3fb1cdd5e128b1d667540a336a581b706fd03e1635216d5451e6a0cacc3cbef8
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a7a3b7242dd57e2c504dfa95c8bf1d1e1ace02c1cb8cac3a6e98da177f9914db|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a7a3b7242dd57e2c504dfa95c8bf1d1e1ace02c1cb8cac3a6e98da177f9914db
-  rationale: The village contributes enough food to turn one very long table into a communal banquet.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-54 Reviewer Batch 2 (cbb7e0d1))
+  reviewedAt: '2026-12-15'
+  claimRevision: 30b760b392d9b271b7d56f5a6060d718d0a9cdac81a0c441c1cf2b302d566ba9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a7a3b7242dd57e2c504dfa95c8bf1d1e1ace02c1cb8cac3a6e98da177f9914db|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a7a3b7242dd57e2c504dfa95c8bf1d1e1ace02c1cb8cac3a6e98da177f9914db|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a7a3b7242dd57e2c504dfa95c8bf1d1e1ace02c1cb8cac3a6e98da177f9914db|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a7a3b7242dd57e2c504dfa95c8bf1d1e1ace02c1cb8cac3a6e98da177f9914db
+  rationale: 'Independently reviewed and approved (pass 54): upgraded component cues (12/22 -> 22/22 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +53,24 @@ story:
   targetSelector: character[literal='饗']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9957
-    occurrence: kvg:09957-g6
-    labelClaim: visual-u98df-radical-cue
-    authoredForm: 食
+    occurrence: kvg:09957-g3
+    labelClaim: visual-u4e61-zigzag-with-slash
+    authoredForm: 乡
+    crosswalk: null
+  - structure: kv-9957
+    occurrence: kvg:09957-g4
+    labelClaim: visual-u826e-boundary
+    authoredForm: 艮
     crosswalk: null
   - structure: kv-9957
     occurrence: kvg:09957-g5
     labelClaim: visual-u2ecf-ka-radical
     authoredForm: ⻏
     crosswalk: null
+  - structure: kv-9957
+    occurrence: kvg:09957-g6
+    labelClaim: visual-u98df-radical-cue
+    authoredForm: 食
+    crosswalk: null
   fiction: true
-  textRevision: 2718c19e79e12a9193185278fc607f6b79a17ea9e8717e268fb8adf83fe64bfe
+  textRevision: 7d85c423cb4b88e7753c72729c32631bad437fe2450cc636b0ec7e30365726be

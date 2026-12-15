@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 瑞
   codepoint: U+745E
-revision: 1e754700eef5f6579f43f33d5a7c21914249e1ee3616d4875e6101c1edb55b49
-localizedRevision: 1b95a7c0f0de3f8d5ed9eb56a041e3d7d0d15c82161fa6e1f1c543b0e6d20bb3
+revision: af97588813f96222d5cc0d6a5cc063c7ed8b91d47d2b837f4c90b22532b9742c
+localizedRevision: 7fec52befaf199261586d5e9f1658b6572088d4280d60784b3f77a66c82589ac
 status: approved
-claimText: A cloud the color of jade settles on the mountain. The villagers take it as a good omen and bring out
-  the wedding lanterns.
+claimText: Winter clouds still hang cold over the mountain, and yet a radiant rainbow arches above the king’s pavilion—an
+  unmistakable auspicious sign.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic editor
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjipedia-priority-0003772800-u745e
@@ -30,14 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0745e-g3; strokes=kvg:0745e-s5,kvg:0745e-s6,kvg:0745e-s7
+- reference: kanjivg-745e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0745e-g4; strokes=kvg:0745e-s10,kvg:0745e-s11,kvg:0745e-s12,kvg:0745e-s13,kvg:0745e-s8,kvg:0745e-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: 1e754700eef5f6579f43f33d5a7c21914249e1ee3616d4875e6101c1edb55b49
-  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:c49e808fb7c93c806848bd52cd7fae5eaa8c3c72c3976085bdd32ecb59e8cbaf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a64d2076dc2ede34aae47b9e35907974895a6ea7f607a9401b5b3e26afee08a2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a64d2076dc2ede34aae47b9e35907974895a6ea7f607a9401b5b3e26afee08a2
-  rationale: Jade-colored cloud settling over a mountain binds both cues smoothly, retrieving auspicious sign while
-    directly evoking the cited example 瑞雲.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-53 Reviewer Batch 1 (d06c75e8))
+  reviewedAt: '2026-12-15'
+  claimRevision: af97588813f96222d5cc0d6a5cc063c7ed8b91d47d2b837f4c90b22532b9742c
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:c49e808fb7c93c806848bd52cd7fae5eaa8c3c72c3976085bdd32ecb59e8cbaf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a64d2076dc2ede34aae47b9e35907974895a6ea7f607a9401b5b3e26afee08a2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a64d2076dc2ede34aae47b9e35907974895a6ea7f607a9401b5b3e26afee08a2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a64d2076dc2ede34aae47b9e35907974895a6ea7f607a9401b5b3e26afee08a2
+  rationale: 'Independently reviewed and approved (pass 53): upgraded component cues (7/13 -> 13/13 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -46,7 +50,7 @@ story:
   occurrences:
   - structure: kv-745e
     occurrence: kvg:0745e-g1
-    labelClaim: visual-u7389-jade
+    labelClaim: visual-u738b-king
     authoredForm: 王
     crosswalk: null
   - structure: kv-745e
@@ -54,5 +58,10 @@ story:
     labelClaim: visual-u5c71-radical-cue
     authoredForm: 山
     crosswalk: null
+  - structure: kv-745e
+    occurrence: kvg:0745e-g4
+    labelClaim: visual-u800c-and-yet
+    authoredForm: 而
+    crosswalk: null
   fiction: true
-  textRevision: 1b95a7c0f0de3f8d5ed9eb56a041e3d7d0d15c82161fa6e1f1c543b0e6d20bb3
+  textRevision: 7fec52befaf199261586d5e9f1658b6572088d4280d60784b3f77a66c82589ac

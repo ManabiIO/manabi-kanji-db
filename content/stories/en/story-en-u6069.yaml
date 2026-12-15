@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 恩
   codepoint: U+6069
-revision: e29b79114843b333d288a6d6e0fe589754f7a8f929c57b53fc08dbb9c7c08799
-localizedRevision: 53f350d544130d0742e39f4623bfd17db466e67902feebe573c198f55ddc5a6d
+revision: 093b335d207048a839679aa68836173c6e7f04ab786c8a5b607ebd6f565d7f5c
+localizedRevision: ace3e644601ae90b8f63edabde9ab54de306791f24e8e408dfe1ec26ed6239f7
 status: approved
-claimText: The child draws a big heart on the bag of food her neighbor left. She puts it by the door to thank him
-  for his kindness.
+claimText: Sheltered from the freezing gale behind the big stone outer enclosure of a warm mountain inn, the traveler
+  warms his hands over a hot meal and remembers his host’s kindness in his heart for life.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,27 @@ evidence:
 - reference: kanjivg-6069
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:06069-g5; strokes=kvg:06069-s10,kvg:06069-s7,kvg:06069-s8,kvg:06069-s9
+  selector: kvg:06069-g2; strokes=kvg:06069-s1,kvg:06069-s2
 - reference: kanjivg-6069
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06069-g3; strokes=kvg:06069-s3,kvg:06069-s4,kvg:06069-s5
+- reference: kanjivg-6069
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06069-g4; strokes=kvg:06069-s6
+- reference: kanjivg-6069
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:06069-g5; strokes=kvg:06069-s10,kvg:06069-s7,kvg:06069-s8,kvg:06069-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: e29b79114843b333d288a6d6e0fe589754f7a8f929c57b53fc08dbb9c7c08799
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0892eff7e1c0f3813fdc48b90c5197b59bf4f1635c9e0d00421476890e2064e8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0892eff7e1c0f3813fdc48b90c5197b59bf4f1635c9e0d00421476890e2064e8
-  rationale: The big heart thanks the neighbor for feeding the child, making the kindness reciprocal and visible.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-52 Reviewer Batch 2 (7f998849))
+  reviewedAt: '2026-12-15'
+  claimRevision: 093b335d207048a839679aa68836173c6e7f04ab786c8a5b607ebd6f565d7f5c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0892eff7e1c0f3813fdc48b90c5197b59bf4f1635c9e0d00421476890e2064e8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0892eff7e1c0f3813fdc48b90c5197b59bf4f1635c9e0d00421476890e2064e8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0892eff7e1c0f3813fdc48b90c5197b59bf4f1635c9e0d00421476890e2064e8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0892eff7e1c0f3813fdc48b90c5197b59bf4f1635c9e0d00421476890e2064e8
+  rationale: 'Independently reviewed and approved (pass 52): upgraded component cues (7/10 -> 10/10 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +53,24 @@ story:
   targetSelector: character[literal='恩']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-6069
-    occurrence: kvg:06069-g5
-    labelClaim: visual-u5fc3-heart
-    authoredForm: 心
+    occurrence: kvg:06069-g2
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
     crosswalk: null
   - structure: kv-6069
     occurrence: kvg:06069-g3
     labelClaim: visual-u5927-big
     authoredForm: 大
     crosswalk: null
+  - structure: kv-6069
+    occurrence: kvg:06069-g4
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
+    crosswalk: null
+  - structure: kv-6069
+    occurrence: kvg:06069-g5
+    labelClaim: visual-u5fc3-heart
+    authoredForm: 心
+    crosswalk: null
   fiction: true
-  textRevision: 53f350d544130d0742e39f4623bfd17db466e67902feebe573c198f55ddc5a6d
+  textRevision: ace3e644601ae90b8f63edabde9ab54de306791f24e8e408dfe1ec26ed6239f7
