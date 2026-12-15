@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 機
   codepoint: U+6A5F
-revision: 6d5a16ed0490e99bc16d4099a5e77b81fb1109b5393ab21b4fff380156987cc3
-localizedRevision: ab92677155087997d5b3b5ea3777680f336cc8355b85e3ca9c8143f494c7f474
+revision: fe6da0355ee9a0e5b655ad336ac934634aef8ce3bbb3a8c421f401b3bd9ddf72
+localizedRevision: ec3831a60f27067e3b6675304bf7210991c64c7b9ce0f45cb119d0493210eb35
 status: approved
-claimText: A person turns a crank inside a hollow tree. The hidden machine drops exactly one apple into each passing
-  basket.
+claimText: Seated at a frame carved from a tall cedar tree, a skilled person feeds two short threads past a spear-shaped
+  shuttle to run the clattering weaving machine.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,31 @@ evidence:
 - reference: kanjivg-6a5f
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06a5f-g3; strokes=kvg:06a5f-s5,kvg:06a5f-s6,kvg:06a5f-s7
+- reference: kanjivg-6a5f
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06a5f-g4; strokes=kvg:06a5f-s10,kvg:06a5f-s8,kvg:06a5f-s9
+- reference: kanjivg-6a5f
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:06a5f-g6; strokes=kvg:06a5f-s11
+- reference: kanjivg-6a5f
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
   selector: kvg:06a5f-g9; strokes=kvg:06a5f-s12,kvg:06a5f-s13
+- reference: kanjivg-6a5f
+  claimField: story.occurrences[5]
+  supportType: exact-component-occurrence
+  selector: kvg:06a5f-g12; strokes=kvg:06a5f-s14,kvg:06a5f-s15,kvg:06a5f-s16
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 6d5a16ed0490e99bc16d4099a5e77b81fb1109b5393ab21b4fff380156987cc3
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8288eb3a8bf02dbd85a14258b54890aa94f0165d20fa5cdfff1661feca7fd3b7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8288eb3a8bf02dbd85a14258b54890aa94f0165d20fa5cdfff1661feca7fd3b7
-  rationale: The person’s crank operates a hidden machine in the tree, and its delivery of one apple per basket
-    demonstrates a repeatable function.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-19 Story Reviewer (29f0ef0f))
+  reviewedAt: '2026-12-14'
+  claimRevision: fe6da0355ee9a0e5b655ad336ac934634aef8ce3bbb3a8c421f401b3bd9ddf72
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8288eb3a8bf02dbd85a14258b54890aa94f0165d20fa5cdfff1661feca7fd3b7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8288eb3a8bf02dbd85a14258b54890aa94f0165d20fa5cdfff1661feca7fd3b7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8288eb3a8bf02dbd85a14258b54890aa94f0165d20fa5cdfff1661feca7fd3b7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8288eb3a8bf02dbd85a14258b54890aa94f0165d20fa5cdfff1661feca7fd3b7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8288eb3a8bf02dbd85a14258b54890aa94f0165d20fa5cdfff1661feca7fd3b7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8288eb3a8bf02dbd85a14258b54890aa94f0165d20fa5cdfff1661feca7fd3b7
+  rationale: 'Independently reviewed and approved (pass 19): upgraded component cues (6/16 -> 16/16 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +66,29 @@ story:
     authoredForm: 木
     crosswalk: null
   - structure: kv-6a5f
+    occurrence: kvg:06a5f-g3
+    labelClaim: visual-u5e7a-short-thread
+    authoredForm: 幺
+    crosswalk: null
+  - structure: kv-6a5f
+    occurrence: kvg:06a5f-g4
+    labelClaim: visual-u5e7a-short-thread
+    authoredForm: 幺
+    crosswalk: null
+  - structure: kv-6a5f
+    occurrence: kvg:06a5f-g6
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
+  - structure: kv-6a5f
     occurrence: kvg:06a5f-g9
     labelClaim: visual-u4eba-person
     authoredForm: 人
     crosswalk: null
+  - structure: kv-6a5f
+    occurrence: kvg:06a5f-g12
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
   fiction: true
-  textRevision: ab92677155087997d5b3b5ea3777680f336cc8355b85e3ca9c8143f494c7f474
+  textRevision: ec3831a60f27067e3b6675304bf7210991c64c7b9ce0f45cb119d0493210eb35

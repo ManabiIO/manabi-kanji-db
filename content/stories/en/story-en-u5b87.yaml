@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 宇
   codepoint: U+5B87
-revision: 9a987e3a563a9d154008cd2f6203d438e289a7ec303db294e00867d37b3fd970
-localizedRevision: bb2bbf2191d79a63eba3749176b09701221cb5874e0c015e84bfd0e188657fb8
+revision: ad3417caa09839f70ea737a44d2a2bedb2ff4592f8e1958a0f159f9e831dffda
+localizedRevision: d7976587ad4b40368681680f8863fe36b9dee799d3e76ca93a0e9ae2d402807a
 status: approved
-claimText: Under the roof, two horizontal bars run side by side along the eaves. Sparrows hop from one bar to the
-  other, looking for a nesting place.
+claimText: Beneath the temple’s wide overhanging roof, two iron bells dangle from a hooked vertical bracket right
+  under the sheltered eaves.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05b87-g4; strokes=kvg:05b87-s4,kvg:05b87-s5
+- reference: kanjivg-5b87
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05b87-g7; strokes=kvg:05b87-s6
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 9a987e3a563a9d154008cd2f6203d438e289a7ec303db294e00867d37b3fd970
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:507dfb6f6ee283afcf059ae0ece9184acd726b5508f25027e5c7dc92b6813bbb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:507dfb6f6ee283afcf059ae0ece9184acd726b5508f25027e5c7dc92b6813bbb
-  rationale: The paired bars give the birds a visible nesting area at the edge beneath the roof.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-10 Story Reviewer Batch 2 (3a6ba70c))
+  reviewedAt: '2026-12-14'
+  claimRevision: ad3417caa09839f70ea737a44d2a2bedb2ff4592f8e1958a0f159f9e831dffda
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:507dfb6f6ee283afcf059ae0ece9184acd726b5508f25027e5c7dc92b6813bbb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:507dfb6f6ee283afcf059ae0ece9184acd726b5508f25027e5c7dc92b6813bbb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:507dfb6f6ee283afcf059ae0ece9184acd726b5508f25027e5c7dc92b6813bbb
+  rationale: 'Independently reviewed and approved (pass 10): upgraded component cues (5/6 -> 6/6 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,8 +55,13 @@ story:
     crosswalk: null
   - structure: kv-5b87
     occurrence: kvg:05b87-g4
-    labelClaim: visual-u4e8c-stroke-cue
+    labelClaim: visual-u4e8c-two
     authoredForm: 二
     crosswalk: null
+  - structure: kv-5b87
+    occurrence: kvg:05b87-g7
+    labelClaim: visual-u4e85-ka-radical
+    authoredForm: 亅
+    crosswalk: null
   fiction: true
-  textRevision: bb2bbf2191d79a63eba3749176b09701221cb5874e0c015e84bfd0e188657fb8
+  textRevision: d7976587ad4b40368681680f8863fe36b9dee799d3e76ca93a0e9ae2d402807a

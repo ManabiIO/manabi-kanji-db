@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 緋
   codepoint: U+7DCB
-revision: d78e8840d9e8104dbf0ef3e376be7312f8389b2f33512ab94b5bbc567d243d83
-localizedRevision: 60edd26522bc2b3966694be261f88f6212768d0d45e7330de6b1b3aa0861e026
+revision: e785cab712a658f6cc3bb20bcc4db00ae1428373d3c7c744c7b34efe8e69d6da
+localizedRevision: 2c3aa9788375b235446a0d23d07bfaed095431deab8d19773b675a501cd48cac
 status: approved
-claimText: One scarlet thread runs through the white embroidery. From across the room it is the only line bright
-  enough to follow with your eyes.
+claimText: Although the dyer dropped a bundle of white thread into the crimson vat by mistake, the resulting blazing
+  scarlet yarn steals the show in every tapestry.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:07dcb-g1; strokes=kvg:07dcb-s1,kvg:07dcb-s2,kvg:07dcb-s3,kvg:07dcb-s4,kvg:07dcb-s5,kvg:07dcb-s6
+- reference: kanjivg-7dcb
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07dcb-g2; strokes=kvg:07dcb-s10,kvg:07dcb-s11,kvg:07dcb-s12,kvg:07dcb-s13,kvg:07dcb-s14,kvg:07dcb-s7,kvg:07dcb-s8,kvg:07dcb-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: d78e8840d9e8104dbf0ef3e376be7312f8389b2f33512ab94b5bbc567d243d83
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a98ee1dd02fadec1a46f1609e1c6c940626f23e8f6854077e81e03fa3b1f2b13
-  rationale: The scarlet thread is identifiable across a room against white embroidery.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-9 Story Reviewer Batch 2 (5f651dd8))
+  reviewedAt: '2026-12-14'
+  claimRevision: e785cab712a658f6cc3bb20bcc4db00ae1428373d3c7c744c7b34efe8e69d6da
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a98ee1dd02fadec1a46f1609e1c6c940626f23e8f6854077e81e03fa3b1f2b13|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a98ee1dd02fadec1a46f1609e1c6c940626f23e8f6854077e81e03fa3b1f2b13
+  rationale: 'Independently reviewed and approved (pass 9): upgraded component cues (6/14 -> 14/14 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,5 +49,10 @@ story:
     labelClaim: visual-u7cf8-thread
     authoredForm: 糸
     crosswalk: null
+  - structure: kv-7dcb
+    occurrence: kvg:07dcb-g2
+    labelClaim: visual-u975e-mistake
+    authoredForm: 非
+    crosswalk: null
   fiction: true
-  textRevision: 60edd26522bc2b3966694be261f88f6212768d0d45e7330de6b1b3aa0861e026
+  textRevision: 2c3aa9788375b235446a0d23d07bfaed095431deab8d19773b675a501cd48cac

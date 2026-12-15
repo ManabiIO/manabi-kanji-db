@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 黙
   codepoint: U+9ED9
-revision: 68e05cda64bf71900797cc87fdcecf0a10c4ec34c7df474c14a78ecf9bff39fe
-localizedRevision: a8068a7f817853dfd5f90193f8d53d17bccd5fdd17602f8f30b8a6c8dcdefb77
+revision: 87337eee810e312e6ff136c00c45f396d89a8dd2db93a1d33c87984f4a3b42ca
+localizedRevision: 69e4a7f55316f886f413892235520f2be3c5c986304d5c77ee3e8111ce1766c5
 status: approved
-claimText: The dog is halfway through a bark when it hears the baby breathing. It becomes silent and lies down beside
-  the crib.
+claimText: Halfway through a bark, the black dog hears the baby’s quiet breathing and instantly becomes silent,
+  curling up softly by the crib.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,23 @@ evidence:
 - reference: kanjivg-9ed9
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:09ed9-g2; strokes=kvg:09ed9-s1,kvg:09ed9-s2,kvg:09ed9-s3,kvg:09ed9-s4,kvg:09ed9-s5,kvg:09ed9-s6,kvg:09ed9-s7
+- reference: kanjivg-9ed9
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:09ed9-g5; strokes=kvg:09ed9-s10,kvg:09ed9-s11,kvg:09ed9-s8,kvg:09ed9-s9
+- reference: kanjivg-9ed9
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09ed9-g8; strokes=kvg:09ed9-s12,kvg:09ed9-s13,kvg:09ed9-s14,kvg:09ed9-s15
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 68e05cda64bf71900797cc87fdcecf0a10c4ec34c7df474c14a78ecf9bff39fe
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6db0567d6636bd225e317505b1c34b4381aa56abe2e4a86f7eacf8618ef1551f
-  rationale: The dog cuts off a bark and lies still when it hears the baby.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-14 Story Reviewer (2c9bacbd))
+  reviewedAt: '2026-12-14'
+  claimRevision: 87337eee810e312e6ff136c00c45f396d89a8dd2db93a1d33c87984f4a3b42ca
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6db0567d6636bd225e317505b1c34b4381aa56abe2e4a86f7eacf8618ef1551f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6db0567d6636bd225e317505b1c34b4381aa56abe2e4a86f7eacf8618ef1551f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6db0567d6636bd225e317505b1c34b4381aa56abe2e4a86f7eacf8618ef1551f
+  rationale: 'Independently reviewed and approved (pass 14): upgraded component cues (4/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -40,9 +49,19 @@ story:
   targetSelector: character[literal='黙']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-9ed9
+    occurrence: kvg:09ed9-g2
+    labelClaim: visual-u9ed2-ka-radical
+    authoredForm: 黒
+    crosswalk: null
+  - structure: kv-9ed9
     occurrence: kvg:09ed9-g5
     labelClaim: visual-u72ac-radical-cue
     authoredForm: 犬
     crosswalk: null
+  - structure: kv-9ed9
+    occurrence: kvg:09ed9-g8
+    labelClaim: visual-u9ed2-ka-radical
+    authoredForm: 黒
+    crosswalk: null
   fiction: true
-  textRevision: a8068a7f817853dfd5f90193f8d53d17bccd5fdd17602f8f30b8a6c8dcdefb77
+  textRevision: 69e4a7f55316f886f413892235520f2be3c5c986304d5c77ee3e8111ce1766c5

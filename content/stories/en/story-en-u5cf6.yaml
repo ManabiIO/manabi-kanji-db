@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 島
   codepoint: U+5CF6
-revision: fcbd5e790b6c4ead1824fc79bbbc2406dc994d9dddce80345a8206c2e1d65ce2
-localizedRevision: 86adfc6b88c60442ec773f2c4faac3d890592d6be4ad86c8401cbd2dff9c6fed
+revision: c3916ea44baf5638e97c2680b1188569b3e31b94cc28197e96f41652a04c4c25
+localizedRevision: fa70713391b81ada47724b003269246863c224090fc96347cf6b544005c5e798
 status: approved
-claimText: A mountain rises so steeply out of the sea that the whole island fits around its feet.
+claimText: Spotting a lone white seabird circling a steep green mountain rising out of the open sea, the sailors
+  cheer at the sight of an island.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,14 +25,19 @@ evidence:
 - reference: kanjivg-5cf6
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:05cf6-g1; strokes=kvg:05cf6-s1,kvg:05cf6-s2,kvg:05cf6-s3,kvg:05cf6-s4,kvg:05cf6-s5,kvg:05cf6-s6,kvg:05cf6-s7
+- reference: kanjivg-5cf6
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:05cf6-g3; strokes=kvg:05cf6-s10,kvg:05cf6-s8,kvg:05cf6-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: fcbd5e790b6c4ead1824fc79bbbc2406dc994d9dddce80345a8206c2e1d65ce2
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f9e9aeb8d901e3296081a07b00bdee3f9ace6c13aae4ff33c49ccaf113a160d2
-  rationale: The mountain gives the landmass height and water around its base establishes the island.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-15 Story Reviewer (97e9d7e2))
+  reviewedAt: '2026-12-14'
+  claimRevision: c3916ea44baf5638e97c2680b1188569b3e31b94cc28197e96f41652a04c4c25
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f9e9aeb8d901e3296081a07b00bdee3f9ace6c13aae4ff33c49ccaf113a160d2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f9e9aeb8d901e3296081a07b00bdee3f9ace6c13aae4ff33c49ccaf113a160d2
+  rationale: 'Independently reviewed and approved (pass 15): upgraded component cues (3/10 -> 10/10 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -39,9 +45,14 @@ story:
   targetSelector: character[literal='島']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5cf6
+    occurrence: kvg:05cf6-g1
+    labelClaim: visual-u9ce5-bird
+    authoredForm: 鳥
+    crosswalk: null
+  - structure: kv-5cf6
     occurrence: kvg:05cf6-g3
     labelClaim: visual-u5c71-radical-cue
     authoredForm: 山
     crosswalk: null
   fiction: true
-  textRevision: 86adfc6b88c60442ec773f2c4faac3d890592d6be4ad86c8401cbd2dff9c6fed
+  textRevision: fa70713391b81ada47724b003269246863c224090fc96347cf6b544005c5e798

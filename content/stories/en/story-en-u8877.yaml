@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 衷
   codepoint: U+8877
-revision: 76ade398aed72ac0afb10e8dcd3bd8d2d0fe9c085c9c06f6e46fbaa1d2f4db4e
-localizedRevision: 3ea0b8f4a56f431ba16e11594f127114ea2cfa5da51a030b192874ebe7f8c896
+revision: d45e9d69fa031568f51dee3c4ab316d9f0252bbce6fc32da07a50aaaee0640de
+localizedRevision: 64fe771863780647ce43026c9bd21a9298fe7c802b97b76857a833bf6cec519b
 status: approved
-claimText: Her hand draws a vertical line down the middle of the page. She opens her mouth to tell the listener
-  what her inmost fears are.
+claimText: Tracing the straight vertical seam stitched inside her winter clothing, she pauses, steadies her breath,
+  and opens her mouth to speak her inmost thoughts.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,24 +25,38 @@ evidence:
 - reference: kanjivg-8877
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08877-g5; strokes=kvg:08877-s2,kvg:08877-s3,kvg:08877-s4
+  selector: kvg:08877-g2; strokes=kvg:08877-s1
 - reference: kanjivg-8877
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:08877-g5; strokes=kvg:08877-s2,kvg:08877-s3,kvg:08877-s4
+- reference: kanjivg-8877
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:08877-g6; strokes=kvg:08877-s5
+- reference: kanjivg-8877
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:08877-g7; strokes=kvg:08877-s6,kvg:08877-s7,kvg:08877-s8,kvg:08877-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 76ade398aed72ac0afb10e8dcd3bd8d2d0fe9c085c9c06f6e46fbaa1d2f4db4e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f6b2ea20d68600e32092a28691ca430280b0e2d825ecc4cf06765c7d941dcaf2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f6b2ea20d68600e32092a28691ca430280b0e2d825ecc4cf06765c7d941dcaf2
-  rationale: The middle line and spoken fears connect an inward feeling to the visible upright and mouth.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-11 Re-Reviewer (35d5574d))
+  reviewedAt: '2026-12-14'
+  claimRevision: d45e9d69fa031568f51dee3c4ab316d9f0252bbce6fc32da07a50aaaee0640de
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f6b2ea20d68600e32092a28691ca430280b0e2d825ecc4cf06765c7d941dcaf2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f6b2ea20d68600e32092a28691ca430280b0e2d825ecc4cf06765c7d941dcaf2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f6b2ea20d68600e32092a28691ca430280b0e2d825ecc4cf06765c7d941dcaf2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f6b2ea20d68600e32092a28691ca430280b0e2d825ecc4cf06765c7d941dcaf2
+  rationale: 'Independently reviewed and approved (pass 11): upgraded component cues (4/9 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='衷']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-8877
+    occurrence: kvg:08877-g2
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衣
+    crosswalk: null
   - structure: kv-8877
     occurrence: kvg:08877-g5
     labelClaim: visual-u53e3-mouth
@@ -53,5 +67,10 @@ story:
     labelClaim: visual-u4e28-stroke-cue
     authoredForm: 丨
     crosswalk: null
+  - structure: kv-8877
+    occurrence: kvg:08877-g7
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衣
+    crosswalk: null
   fiction: true
-  textRevision: 3ea0b8f4a56f431ba16e11594f127114ea2cfa5da51a030b192874ebe7f8c896
+  textRevision: 64fe771863780647ce43026c9bd21a9298fe7c802b97b76857a833bf6cec519b

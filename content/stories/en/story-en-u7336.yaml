@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 猶
   codepoint: U+7336
-revision: 1838a82a566121be53d30848d80b34cbc7b6c3d05d733036186eead585da00ea
-localizedRevision: a325784dbb46f78155302571d0c6dbfb5eb63b0279b7c31444bb16ba871b4057
+revision: c0f89d17336a6e3f240ea1c3f9b865ad4e4acd621b52cb66314433338fef59f4
+localizedRevision: ce67c0600c5bd6f05aa5d56002e63c04128eced41de70f23900b61049cb53817
 status: approved
-claimText: The garden shed has been locked all winter. A fox still leaves a pawprint beside the door every
-  night, in the same spot where we used to put a bowl.
+claimText: Eight winters after the mountain brewery closed, a wild beast still leaves fresh pawprints beside the
+  dusty sake jar left under the open porch.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root/history_joyo)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,14 +26,22 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:07336-g1; strokes=kvg:07336-s1,kvg:07336-s2,kvg:07336-s3
+- reference: kanjivg-7336
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07336-g3; strokes=kvg:07336-s4,kvg:07336-s5
+- reference: kanjivg-7336
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07336-g6; strokes=kvg:07336-s10,kvg:07336-s11,kvg:07336-s12,kvg:07336-s6,kvg:07336-s7,kvg:07336-s8,kvg:07336-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic reviewer (/root/random_sample)
-  reviewedAt: '2026-12-04'
-  claimRevision: 1838a82a566121be53d30848d80b34cbc7b6c3d05d733036186eead585da00ea
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ba9fbea948fc58dfb95d7d84cf0cebc52d2c2ff880c28afc31fb26b251316a0
-  rationale: The fox is a natural cue for the left beast form. Tracks continuing after the bowl and access
-    disappeared make the meaning still recoverable.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-14 Story Reviewer (2c9bacbd))
+  reviewedAt: '2026-12-14'
+  claimRevision: c0f89d17336a6e3f240ea1c3f9b865ad4e4acd621b52cb66314433338fef59f4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ba9fbea948fc58dfb95d7d84cf0cebc52d2c2ff880c28afc31fb26b251316a0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ba9fbea948fc58dfb95d7d84cf0cebc52d2c2ff880c28afc31fb26b251316a0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ba9fbea948fc58dfb95d7d84cf0cebc52d2c2ff880c28afc31fb26b251316a0
+  rationale: 'Independently reviewed and approved (pass 14): upgraded component cues (3/12 -> 12/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -45,5 +53,15 @@ story:
     labelClaim: visual-u2ea8-ka-radical
     authoredForm: ⺨
     crosswalk: null
+  - structure: kv-7336
+    occurrence: kvg:07336-g3
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
+  - structure: kv-7336
+    occurrence: kvg:07336-g6
+    labelClaim: visual-u9149-sake-jar
+    authoredForm: 酉
+    crosswalk: null
   fiction: true
-  textRevision: a325784dbb46f78155302571d0c6dbfb5eb63b0279b7c31444bb16ba871b4057
+  textRevision: ce67c0600c5bd6f05aa5d56002e63c04128eced41de70f23900b61049cb53817

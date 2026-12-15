@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 誠
   codepoint: U+8AA0
-revision: 530bc4ce5483222aba2c77d31b82fe5f4bd75bf5641619552bd95ebd3bf0bba8
-localizedRevision: 55ada6f94b9c282b52742dc7c13312924ff36aaef8a4f74e8f93188ef846cce5
+revision: ccf7578ecc05d2905b443b7d8721c403597134f16469de86368d00db35ba7ca7
+localizedRevision: 09b3a0bb38a36dc746c6e421d13c9f12a98044a2d71f73d90d29ef3c6fde5a3b
 status: approved
-claimText: The note has only one word. You can hear the apology's sincerity because it is the same quiet “sorry”
-  she said in the doorway.
+claimText: When a promise spoken in one plain word actually becomes reality without a single excuse, everyone recognizes
+  true sincerity.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:08aa0-g1; strokes=kvg:08aa0-s1,kvg:08aa0-s2,kvg:08aa0-s3,kvg:08aa0-s4,kvg:08aa0-s5,kvg:08aa0-s6,kvg:08aa0-s7
+- reference: kanjivg-8aa0
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08aa0-g3; strokes=kvg:08aa0-s10,kvg:08aa0-s11,kvg:08aa0-s12,kvg:08aa0-s13,kvg:08aa0-s8,kvg:08aa0-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 530bc4ce5483222aba2c77d31b82fe5f4bd75bf5641619552bd95ebd3bf0bba8
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9694a13aca870ecbf6c046e0c010873b831fac738c1a1706c04848ffb1d1436b
-  rationale: The note repeats the same private apology the reader heard and makes sincerity a quality of one word.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-9 Story Reviewer Batch 2 (5f651dd8))
+  reviewedAt: '2026-12-14'
+  claimRevision: ccf7578ecc05d2905b443b7d8721c403597134f16469de86368d00db35ba7ca7
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9694a13aca870ecbf6c046e0c010873b831fac738c1a1706c04848ffb1d1436b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9694a13aca870ecbf6c046e0c010873b831fac738c1a1706c04848ffb1d1436b
+  rationale: 'Independently reviewed and approved (pass 9): upgraded component cues (7/13 -> 13/13 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,5 +49,10 @@ story:
     labelClaim: visual-u8a00-word
     authoredForm: 言
     crosswalk: null
+  - structure: kv-8aa0
+    occurrence: kvg:08aa0-g3
+    labelClaim: visual-u6210-become
+    authoredForm: 成
+    crosswalk: null
   fiction: true
-  textRevision: 55ada6f94b9c282b52742dc7c13312924ff36aaef8a4f74e8f93188ef846cce5
+  textRevision: 09b3a0bb38a36dc746c6e421d13c9f12a98044a2d71f73d90d29ef3c6fde5a3b

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 國
   codepoint: U+570B
-revision: 31142d3ebd0d38462800e7442a94118267859004e5e069124ba1087b1a8ecf26
-localizedRevision: 3501be35681bae14f25acf1a39206ba0acfaf08769d2b276a35d5e893768b49e
+revision: 15a1157f4a4e4172ad51ea87224e3baf2fe721426f8cf3b4cecab48488ddc906
+localizedRevision: 4100df4f5ff42408a9d5aa5202c4a17cd1827df3814237b7d7a921fc2075337f
 status: approved
-claimText: The traveler opens her mouth to say the country's name at the border. The guard points out its full outline
-  on a faded map.
+claimText: At the country’s stone outer enclosure, each traveler opens his mouth to speak his homeland’s name. Beside
+  the single horizontal border line, a sentry stands watch with one iron spear.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,35 @@ evidence:
 - reference: kanjivg-570b
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:0570b-g1; strokes=kvg:0570b-s1,kvg:0570b-s2
+- reference: kanjivg-570b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0570b-g3; strokes=kvg:0570b-s3
+- reference: kanjivg-570b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0570b-g5; strokes=kvg:0570b-s4,kvg:0570b-s5,kvg:0570b-s6
+- reference: kanjivg-570b
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:0570b-g6; strokes=kvg:0570b-s7
+- reference: kanjivg-570b
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
+  selector: kvg:0570b-g7; strokes=kvg:0570b-s10,kvg:0570b-s8,kvg:0570b-s9
+- reference: kanjivg-570b
+  claimField: story.occurrences[5]
+  supportType: exact-component-occurrence
+  selector: kvg:0570b-g12; strokes=kvg:0570b-s11
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 31142d3ebd0d38462800e7442a94118267859004e5e069124ba1087b1a8ecf26
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:07c952dd23251b4a59608dcb3abac51422b4a90dc55cef3bb584733c89a6aa62
-  rationale: Saying the country’s name at its border ties the mouth to a recognizable division on the map.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-14 Story Reviewer (2c9bacbd))
+  reviewedAt: '2026-12-14'
+  claimRevision: 15a1157f4a4e4172ad51ea87224e3baf2fe721426f8cf3b4cecab48488ddc906
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:07c952dd23251b4a59608dcb3abac51422b4a90dc55cef3bb584733c89a6aa62|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:07c952dd23251b4a59608dcb3abac51422b4a90dc55cef3bb584733c89a6aa62|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:07c952dd23251b4a59608dcb3abac51422b4a90dc55cef3bb584733c89a6aa62|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:07c952dd23251b4a59608dcb3abac51422b4a90dc55cef3bb584733c89a6aa62|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:07c952dd23251b4a59608dcb3abac51422b4a90dc55cef3bb584733c89a6aa62|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:07c952dd23251b4a59608dcb3abac51422b4a90dc55cef3bb584733c89a6aa62
+  rationale: 'Independently reviewed and approved (pass 14): upgraded component cues (3/11 -> 11/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -40,9 +61,34 @@ story:
   targetSelector: character[literal='國']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-570b
+    occurrence: kvg:0570b-g1
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
+    crosswalk: null
+  - structure: kv-570b
+    occurrence: kvg:0570b-g3
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
+  - structure: kv-570b
     occurrence: kvg:0570b-g5
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-570b
+    occurrence: kvg:0570b-g6
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-570b
+    occurrence: kvg:0570b-g7
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
+  - structure: kv-570b
+    occurrence: kvg:0570b-g12
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
+    crosswalk: null
   fiction: true
-  textRevision: 3501be35681bae14f25acf1a39206ba0acfaf08769d2b276a35d5e893768b49e
+  textRevision: 4100df4f5ff42408a9d5aa5202c4a17cd1827df3814237b7d7a921fc2075337f

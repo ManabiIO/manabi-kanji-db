@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 彗
   codepoint: U+5F57
-revision: b3ca7fc6732af8169933a3de519ff0a737c93f816c2fcbcc351d745ecc4ed979
-localizedRevision: 15eabf6b7efceb79e5016caeed9565de6dfd756c8f2305d66663c64344f27ec6
+revision: 624074e2c75a7961bc12d39c017ab3b04b83600ff7ddd3b720e04e302bc857d1
+localizedRevision: 500bb487c5e7a9464bec342a1ea38e3921ebc985108c818eb627c27d93f6bb93
 status: approved
-claimText: A brass pig’s head keeps the star chart from curling. The astronomer plots a bright point against
-  three horizontal lines. It moves a little from night to night, and its pale tail stays visible.
+claimText: Using a brass pig’s head paperweight to pin down the star chart, the astronomer tracks a blazing comet
+  sweeping across two clusters of three bright stars.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root/history_joyo)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,16 +29,19 @@ evidence:
 - reference: kanjivg-5f57
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05f57-g10; strokes=kvg:05f57-s5,kvg:05f57-s6,kvg:05f57-s7
+- reference: kanjivg-5f57
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05f57-g16; strokes=kvg:05f57-s10,kvg:05f57-s11,kvg:05f57-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic reviewer (/root/random_sample)
-  reviewedAt: '2026-12-04'
-  claimRevision: b3ca7fc6732af8169933a3de519ff0a737c93f816c2fcbcc351d745ecc4ed979
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a961f0f4af9c3cd73c6e5b5dcf3148ff697fd869a88775532dd143c2a32bb35d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a961f0f4af9c3cd73c6e5b5dcf3148ff697fd869a88775532dd143c2a32bb35d
-  rationale: The offset trajectory across several nights and visible tail identify a comet. The chart’s
-    three lines and brass pig-head weight supply the exact selected drawing cues. The pig’s head is a
-    visual mnemonic for ⺕.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-10 Story Reviewer Batch 2 (3a6ba70c))
+  reviewedAt: '2026-12-14'
+  claimRevision: 624074e2c75a7961bc12d39c017ab3b04b83600ff7ddd3b720e04e302bc857d1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a961f0f4af9c3cd73c6e5b5dcf3148ff697fd869a88775532dd143c2a32bb35d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a961f0f4af9c3cd73c6e5b5dcf3148ff697fd869a88775532dd143c2a32bb35d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a961f0f4af9c3cd73c6e5b5dcf3148ff697fd869a88775532dd143c2a32bb35d
+  rationale: 'Independently reviewed and approved (pass 10): upgraded component cues (6/11 -> 9/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -47,7 +50,12 @@ story:
   occurrences:
   - structure: kv-5f57
     occurrence: kvg:05f57-g3
-    labelClaim: visual-u4e09-stroke-cue
+    labelClaim: visual-u4e09-three
+    authoredForm: 三
+    crosswalk: null
+  - structure: kv-5f57
+    occurrence: kvg:05f57-g10
+    labelClaim: visual-u4e09-three
     authoredForm: 三
     crosswalk: null
   - structure: kv-5f57
@@ -56,4 +64,4 @@ story:
     authoredForm: ⺕
     crosswalk: null
   fiction: true
-  textRevision: 15eabf6b7efceb79e5016caeed9565de6dfd756c8f2305d66663c64344f27ec6
+  textRevision: 500bb487c5e7a9464bec342a1ea38e3921ebc985108c818eb627c27d93f6bb93

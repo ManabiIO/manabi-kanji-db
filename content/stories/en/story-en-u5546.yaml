@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 商
   codepoint: U+5546
-revision: 376ecea57da30343ce75790236a33811baa712f254b3ce44f2957555b413ef7e
-localizedRevision: 65cb9fb2898a87915d820917aa8f70a4c5cc3997c1af930055151d575a8b9ca9
+revision: f8051ffa448689fc57657aab2634f56234420f77b836c9848fcf49a412942b91
+localizedRevision: 509bbb502a9eeb78b3b525338fedc8efeae7dc35c85049d8145b5cfdf2d49061
 status: approved
-claimText: A merchant calls out from the stall until his mouth goes dry. The first time he stops for water, a customer
-  finally asks the price.
+claimText: Standing beneath a wooden frame open at the bottom, the market merchant shifts on tired legs all morning.
+  He calls out prices until his mouth goes dry.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,27 @@ evidence:
 - reference: kanjivg-5546
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:05546-g1; strokes=kvg:05546-s1,kvg:05546-s2,kvg:05546-s3,kvg:05546-s4
+- reference: kanjivg-5546
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05546-g4; strokes=kvg:05546-s5,kvg:05546-s6
+- reference: kanjivg-5546
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05546-g5; strokes=kvg:05546-s7,kvg:05546-s8
+- reference: kanjivg-5546
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:05546-g7; strokes=kvg:05546-s10,kvg:05546-s11,kvg:05546-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 376ecea57da30343ce75790236a33811baa712f254b3ce44f2957555b413ef7e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ce5a26d585822ace5c615be8fdc2402c16add83af59fdb8a02970a239197ac98
-  rationale: The merchant's shouted pitch and the customer's price question establish the commercial role.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-14 Story Reviewer (2c9bacbd))
+  reviewedAt: '2026-12-14'
+  claimRevision: f8051ffa448689fc57657aab2634f56234420f77b836c9848fcf49a412942b91
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ce5a26d585822ace5c615be8fdc2402c16add83af59fdb8a02970a239197ac98|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ce5a26d585822ace5c615be8fdc2402c16add83af59fdb8a02970a239197ac98|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ce5a26d585822ace5c615be8fdc2402c16add83af59fdb8a02970a239197ac98|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ce5a26d585822ace5c615be8fdc2402c16add83af59fdb8a02970a239197ac98
+  rationale: 'Independently reviewed and approved (pass 14): upgraded component cues (3/11 -> 11/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -40,9 +53,24 @@ story:
   targetSelector: character[literal='商']/reading_meaning/rmgroup[1]/meaning[4]
   occurrences:
   - structure: kv-5546
+    occurrence: kvg:05546-g1
+    labelClaim: visual-u7acb-ka-radical
+    authoredForm: 立
+    crosswalk: null
+  - structure: kv-5546
+    occurrence: kvg:05546-g4
+    labelClaim: visual-u5182-stroke-cue
+    authoredForm: 冂
+    crosswalk: null
+  - structure: kv-5546
+    occurrence: kvg:05546-g5
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
+    crosswalk: null
+  - structure: kv-5546
     occurrence: kvg:05546-g7
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
   fiction: true
-  textRevision: 65cb9fb2898a87915d820917aa8f70a4c5cc3997c1af930055151d575a8b9ca9
+  textRevision: 509bbb502a9eeb78b3b525338fedc8efeae7dc35c85049d8145b5cfdf2d49061

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 艱
   codepoint: U+8271
-revision: d9eb8aeb279051f07016630fa87ce2e919f42e170f86d7f27bb913480c1faa31
-localizedRevision: a79fc7d56808802c702e631d020a42570512a019e8143b95b2844908b48f1cab
+revision: 10f697ae33071867779ec405c09684ec6398e708bc45b6d71963656bebb3265f
+localizedRevision: 60b5e39e471913bef4a62d7fef61c70489170fb374f1eab54fce0ae0ca872a04
 status: approved
-claimText: A blade of grass sticks out of the corner of my mouth. It’s surprisingly difficult to whistle around
-  it.
+claimText: Panting with a dry mouth as he hacks through waist-high grass toward the ridge boundary, her husband
+  pushes through the difficult mountain crossing.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,22 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08271-g5; strokes=kvg:08271-s5,kvg:08271-s6,kvg:08271-s7
+- reference: kanjivg-8271
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08271-g6; strokes=kvg:08271-s10,kvg:08271-s11,kvg:08271-s8,kvg:08271-s9
+- reference: kanjivg-8271
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:08271-g8; strokes=kvg:08271-s12,kvg:08271-s13,kvg:08271-s14,kvg:08271-s15,kvg:08271-s16,kvg:08271-s17
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: d9eb8aeb279051f07016630fa87ce2e919f42e170f86d7f27bb913480c1faa31
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7c2ab1c736e7ff57dda4b802073442bb81a7ccd68e4d294b6a7ae982e320a19f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7c2ab1c736e7ff57dda4b802073442bb81a7ccd68e4d294b6a7ae982e320a19f
-  rationale: Grass in the mouth creates a concrete difficulty when the narrator tries to whistle.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-12 Re-Reviewer (dfdbbe86))
+  reviewedAt: '2026-12-14'
+  claimRevision: 10f697ae33071867779ec405c09684ec6398e708bc45b6d71963656bebb3265f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7c2ab1c736e7ff57dda4b802073442bb81a7ccd68e4d294b6a7ae982e320a19f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7c2ab1c736e7ff57dda4b802073442bb81a7ccd68e4d294b6a7ae982e320a19f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7c2ab1c736e7ff57dda4b802073442bb81a7ccd68e4d294b6a7ae982e320a19f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7c2ab1c736e7ff57dda4b802073442bb81a7ccd68e4d294b6a7ae982e320a19f
+  rationale: 'Independently reviewed and approved (pass 12): upgraded component cues (6/17 -> 16/17 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +62,15 @@ story:
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-8271
+    occurrence: kvg:08271-g6
+    labelClaim: visual-u592b-husband
+    authoredForm: 夫
+    crosswalk: null
+  - structure: kv-8271
+    occurrence: kvg:08271-g8
+    labelClaim: visual-u826e-boundary
+    authoredForm: 艮
+    crosswalk: null
   fiction: true
-  textRevision: a79fc7d56808802c702e631d020a42570512a019e8143b95b2844908b48f1cab
+  textRevision: 60b5e39e471913bef4a62d7fef61c70489170fb374f1eab54fce0ae0ca872a04

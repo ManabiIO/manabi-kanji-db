@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 困
   codepoint: U+56F0
-revision: 83ea12244e67b95a8e9674b50f31232961b37378beba38af5bb92daa6bdcedef
-localizedRevision: 1cac7c60f8f54965c061122a53e8468c76131611ce49eb9852bf48cfbed76cf9
+revision: 4567969d6eb357b4701c6924fd0bd64d9bb14254b82012f4d2b6cbec33966d5e
+localizedRevision: aa444a3f46d3ebe83fa14015ddaf4b247fdf7a64caf3aa532b90489ec5c4aa23
 status: approved
-claimText: 'A fallen tree wedges itself across the only exit. You have a quandary: get out through the branches
-  or stay inside until help comes.'
+claimText: Facing a real quandary as the growing oak presses against the garden’s brick outer enclosure, the caretaker
+  must decide whether to cut the tree down or tear down the wall.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,23 @@ evidence:
 - reference: kanjivg-56f0
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:056f0-g1; strokes=kvg:056f0-s1,kvg:056f0-s2
+- reference: kanjivg-56f0
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:056f0-g2; strokes=kvg:056f0-s3,kvg:056f0-s4,kvg:056f0-s5,kvg:056f0-s6
+- reference: kanjivg-56f0
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:056f0-g3; strokes=kvg:056f0-s7
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 83ea12244e67b95a8e9674b50f31232961b37378beba38af5bb92daa6bdcedef
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2b856e4b19147535b9302b47571de769d0d7969854ddc2d52d308be74482e29b
-  rationale: The fallen tree traps the narrator between two unattractive choices.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-12 Re-Reviewer (dfdbbe86))
+  reviewedAt: '2026-12-14'
+  claimRevision: 4567969d6eb357b4701c6924fd0bd64d9bb14254b82012f4d2b6cbec33966d5e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2b856e4b19147535b9302b47571de769d0d7969854ddc2d52d308be74482e29b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2b856e4b19147535b9302b47571de769d0d7969854ddc2d52d308be74482e29b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2b856e4b19147535b9302b47571de769d0d7969854ddc2d52d308be74482e29b
+  rationale: 'Independently reviewed and approved (pass 12): upgraded component cues (4/7 -> 7/7 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -40,9 +49,19 @@ story:
   targetSelector: character[literal='困']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-56f0
+    occurrence: kvg:056f0-g1
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
+    crosswalk: null
+  - structure: kv-56f0
     occurrence: kvg:056f0-g2
     labelClaim: visual-u6728-tree
     authoredForm: 木
     crosswalk: null
+  - structure: kv-56f0
+    occurrence: kvg:056f0-g3
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
+    crosswalk: null
   fiction: true
-  textRevision: 1cac7c60f8f54965c061122a53e8468c76131611ce49eb9852bf48cfbed76cf9
+  textRevision: aa444a3f46d3ebe83fa14015ddaf4b247fdf7a64caf3aa532b90489ec5c4aa23

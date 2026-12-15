@@ -5,38 +5,43 @@ subject:
   type: character
   literal: 亜
   codepoint: U+4E9C
-revision: 95c586d399a85e6c063a7f4376951c81b42845d17c01204f2f405a75e4c21dd9
-localizedRevision: 76c68b3816bb3cbed0dc620330c522e1312a1f2b33ed1a45d72faae1665770cb
+revision: 783e503286c4b5958aa43385a237c985377789f975072760b0354dc91c097121
+localizedRevision: e3b7be34392aaf0e5f4e1bb8e5d29d4b22763cc0e1c436c8828a47fa80846c29
 status: approved
-claimText: A sorting machine opens its square mouth for postcards from Tokyo, Mumbai and Bangkok. They land together
-  on the map of Asia. My postcard from Paris gets spat back out.
+claimText: Where two busy sea lanes converge at the harbor mouth, crews load tea and silk bound for every port across
+  Asia.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-11'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
   selector: character[literal='亜']/reading_meaning/rmgroup[1]/meaning[1]
-- reference: kanjipedia-priority-0000000500-u4e9c
-  claimField: claimText
-  supportType: japanese-lexical-context
-  selector: Meaning ③, abbreviation of 亜細亜, example 東亜
 - reference: kanjivg-4e9c
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:04e9c-g1; strokes=kvg:04e9c-s1
+- reference: kanjivg-4e9c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:04e9c-g3; strokes=kvg:04e9c-s2,kvg:04e9c-s3,kvg:04e9c-s4
+- reference: kanjivg-4e9c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:04e9c-g4; strokes=kvg:04e9c-s7
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-11'
-  claimRevision: 95c586d399a85e6c063a7f4376951c81b42845d17c01204f2f405a75e4c21dd9
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:99309e4e148418c5c34a0804467b625e84279b218ad417665660b648de44a43f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a0605a7482487fc07bd49f867f449a1652bf714d37fbb43fa52da5ddd31953a
-  rationale: The square mouth sorts postcards from across Asia and rejects the Paris card.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-16 Story Reviewer (1eff4d3c))
+  reviewedAt: '2026-12-14'
+  claimRevision: 783e503286c4b5958aa43385a237c985377789f975072760b0354dc91c097121
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a0605a7482487fc07bd49f867f449a1652bf714d37fbb43fa52da5ddd31953a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a0605a7482487fc07bd49f867f449a1652bf714d37fbb43fa52da5ddd31953a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a0605a7482487fc07bd49f867f449a1652bf714d37fbb43fa52da5ddd31953a
+  rationale: 'Independently reviewed and approved (pass 16): upgraded component cues (3/7 -> 5/7 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,9 +49,19 @@ story:
   targetSelector: character[literal='亜']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-4e9c
+    occurrence: kvg:04e9c-g1
+    labelClaim: visual-u4e8c-two
+    authoredForm: 二
+    crosswalk: null
+  - structure: kv-4e9c
     occurrence: kvg:04e9c-g3
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-4e9c
+    occurrence: kvg:04e9c-g4
+    labelClaim: visual-u4e8c-two
+    authoredForm: 二
+    crosswalk: null
   fiction: true
-  textRevision: 76c68b3816bb3cbed0dc620330c522e1312a1f2b33ed1a45d72faae1665770cb
+  textRevision: e3b7be34392aaf0e5f4e1bb8e5d29d4b22763cc0e1c436c8828a47fa80846c29

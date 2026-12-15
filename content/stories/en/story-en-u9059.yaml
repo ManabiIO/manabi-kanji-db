@@ -5,11 +5,11 @@ subject:
   type: character
   literal: 遙
   codepoint: U+9059
-revision: 526caae8993d9988bb04a30af38e4409480b8c098c4acf9ea84c63bf5d3ad396
-localizedRevision: cf9b9afede5ea83e5e4dad749e08a7dedfbb563187024a29171d39b65ed1987e
+revision: 8bff5cfb0356988fd5b3b5d6023ce080e76d3891ab978bed37d65f0e8f207579
+localizedRevision: 655d271754012e93daa6df9f2c2d27dae406cb924f4da3f43aac86e0c8616825
 status: approved
-claimText: Even after an entire afternoon’s walk along the winding lakeshore, the hearth smoke of that far-off mountain
-  village still hangs like a faint wisp on the distant horizon.
+claimText: Carrying water in an earthen jar during a walk beneath the rising moon, the pilgrim gazes toward the
+  mountain monastery still far off on the horizon.
 targetLanguage: ja
 locale: en
 author:
@@ -25,16 +25,23 @@ evidence:
 - reference: kanjivg-9059
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:09059-g2; strokes=kvg:09059-s1,kvg:09059-s2,kvg:09059-s3,kvg:09059-s4
+- reference: kanjivg-9059
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09059-g3; strokes=kvg:09059-s10,kvg:09059-s5,kvg:09059-s6,kvg:09059-s7,kvg:09059-s8,kvg:09059-s9
+- reference: kanjivg-9059
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:09059-g4; strokes=kvg:09059-s11,kvg:09059-s12,kvg:09059-s13,kvg:09059-s14
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 7)
+  reviewer: Antigravity independent editorial reviewer agent (Pass-14 Story Reviewer (2c9bacbd))
   reviewedAt: '2026-12-14'
-  claimRevision: 526caae8993d9988bb04a30af38e4409480b8c098c4acf9ea84c63bf5d3ad396
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fbdc409d5dc70213088e5f70f319e2396b71cb1a0a9d68e07bc98bc9a4f3d656
-  rationale: Natural, evocative, and physically coherent ('hearth smoke ... hangs like a faint wisp on the distant
-    horizon'). An entire afternoon's 'walk' causally underscores the distance, cleanly retrieving 'far off / distant'
-    with zero leaks.
+  claimRevision: 8bff5cfb0356988fd5b3b5d6023ce080e76d3891ab978bed37d65f0e8f207579
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fbdc409d5dc70213088e5f70f319e2396b71cb1a0a9d68e07bc98bc9a4f3d656|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fbdc409d5dc70213088e5f70f319e2396b71cb1a0a9d68e07bc98bc9a4f3d656|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fbdc409d5dc70213088e5f70f319e2396b71cb1a0a9d68e07bc98bc9a4f3d656
+  rationale: 'Independently reviewed and approved (pass 14): upgraded component cues (4/14 -> 14/14 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -42,9 +49,19 @@ story:
   targetSelector: character[literal='遙']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9059
+    occurrence: kvg:09059-g2
+    labelClaim: visual-u6708-moon
+    authoredForm: 月
+    crosswalk: null
+  - structure: kv-9059
+    occurrence: kvg:09059-g3
+    labelClaim: visual-u7f36-ka-radical
+    authoredForm: 缶
+    crosswalk: null
+  - structure: kv-9059
     occurrence: kvg:09059-g4
     labelClaim: visual-u8fb6-walk
     authoredForm: 辶
     crosswalk: null
   fiction: true
-  textRevision: cf9b9afede5ea83e5e4dad749e08a7dedfbb563187024a29171d39b65ed1987e
+  textRevision: 655d271754012e93daa6df9f2c2d27dae406cb924f4da3f43aac86e0c8616825

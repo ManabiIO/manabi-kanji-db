@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 諾
   codepoint: U+8AFE
-revision: 4e611f027b3c8a6d4c305da60e6546b0c73ae24a91991abf04c078a64f5d332a
-localizedRevision: 42dedc70203046d376f358f86825e1a7dd5f34c8586bd999170e1e5219ab2d94
+revision: e8d637d85dc3ffc9bb2a966825b248be035f35823c9f4c4e6e84d89628db05d3
+localizedRevision: c3a1ce82f1d731d1fc15824c938925fc0f01c6145bcb9cfe33412d0abb149090
 status: approved
-claimText: I read the consent words aloud before anyone opens the gate. The farmer opens her mouth and answers yes
-  where everyone can hear.
+claimText: When her neighbor asks to graze two goats on her meadow grass, a warm smile lifts the corners of her
+  mouth and she speaks one clear word of consent.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-8afe
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:08afe-g4; strokes=kvg:08afe-s10,kvg:08afe-s8,kvg:08afe-s9
+- reference: kanjivg-8afe
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:08afe-g6; strokes=kvg:08afe-s13,kvg:08afe-s14,kvg:08afe-s15
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 4e611f027b3c8a6d4c305da60e6546b0c73ae24a91991abf04c078a64f5d332a
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:32a3e5b6914063c549ef0cfec04d03af17453f684c24582a9eb28fb43cc9e4ad|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:32a3e5b6914063c549ef0cfec04d03af17453f684c24582a9eb28fb43cc9e4ad
-  rationale: The spoken terms and the other mouth's public yes make consent explicit.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-20 Story Reviewer (feab1ae9))
+  reviewedAt: '2026-12-14'
+  claimRevision: e8d637d85dc3ffc9bb2a966825b248be035f35823c9f4c4e6e84d89628db05d3
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:32a3e5b6914063c549ef0cfec04d03af17453f684c24582a9eb28fb43cc9e4ad|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:32a3e5b6914063c549ef0cfec04d03af17453f684c24582a9eb28fb43cc9e4ad|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:32a3e5b6914063c549ef0cfec04d03af17453f684c24582a9eb28fb43cc9e4ad
+  rationale: 'Independently reviewed and approved (pass 20): upgraded component cues (10/15 -> 13/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 言
     crosswalk: null
   - structure: kv-8afe
+    occurrence: kvg:08afe-g4
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-8afe
     occurrence: kvg:08afe-g6
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
   fiction: true
-  textRevision: 42dedc70203046d376f358f86825e1a7dd5f34c8586bd999170e1e5219ab2d94
+  textRevision: c3a1ce82f1d731d1fc15824c938925fc0f01c6145bcb9cfe33412d0abb149090

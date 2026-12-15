@@ -5,38 +5,43 @@ subject:
   type: character
   literal: 挨
   codepoint: U+6328
-revision: 2b975b78f58cdf3ef3ab1951d04dfc44bdc38df3a3a5212a97ee6d666b96f8b6
-localizedRevision: 07fa1c722d27792bd3afa6cce750aec70bae133254a9467bb93921463ae9819f
+revision: 97e4a8b66f86864c81dee2614339fb1d7a36261a8826d7a014d9b7ee48d050dc
+localizedRevision: ad03bc807cbc14905a78a1a808f2141e77e3fd3d41a9a880d7e414d5079f16aa
 status: approved
-claimText: The usher raises her hand to beckon the last visitor. As he approaches the doorway, she bows and gives
-  him the same greeting as the first.
+claimText: Lowering his drawn arrow at the private gate, the watchman beckons with an open hand for the messenger
+  to approach.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/full_structure)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
   selector: character[literal='挨']/reading_meaning/rmgroup[1]/meaning[1]
-- reference: kanjipedia-priority-0000019000
-  claimField: claimText
-  supportType: japanese-lexical-context
-  selector: 挨, character sense 2
 - reference: kanjivg-6328
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:06328-g1; strokes=kvg:06328-s1,kvg:06328-s2,kvg:06328-s3
+- reference: kanjivg-6328
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06328-g3; strokes=kvg:06328-s4,kvg:06328-s5
+- reference: kanjivg-6328
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06328-g4; strokes=kvg:06328-s10,kvg:06328-s6,kvg:06328-s7,kvg:06328-s8,kvg:06328-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root)
-  reviewedAt: '2026-12-03'
-  claimRevision: 2b975b78f58cdf3ef3ab1951d04dfc44bdc38df3a3a5212a97ee6d666b96f8b6
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:995fa54827e6722686b7d1e082ef12d22a5b08e992c35551b02e008a574e1a81|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d9199410eb6cb802fdefe789292597d8b4f977a16578f9b354bf715a0ec52f17
-  rationale: The beckoning hand makes the visitor physically approach before the greeting begins.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-16 Story Reviewer (1eff4d3c))
+  reviewedAt: '2026-12-14'
+  claimRevision: 97e4a8b66f86864c81dee2614339fb1d7a36261a8826d7a014d9b7ee48d050dc
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d9199410eb6cb802fdefe789292597d8b4f977a16578f9b354bf715a0ec52f17|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d9199410eb6cb802fdefe789292597d8b4f977a16578f9b354bf715a0ec52f17|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d9199410eb6cb802fdefe789292597d8b4f977a16578f9b354bf715a0ec52f17
+  rationale: 'Independently reviewed and approved (pass 16): upgraded component cues (3/10 -> 10/10 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -48,5 +53,15 @@ story:
     labelClaim: visual-u624c-hand
     authoredForm: 扌
     crosswalk: null
+  - structure: kv-6328
+    occurrence: kvg:06328-g3
+    labelClaim: visual-u53b6-private
+    authoredForm: 厶
+    crosswalk: null
+  - structure: kv-6328
+    occurrence: kvg:06328-g4
+    labelClaim: visual-u77e2-radical-cue
+    authoredForm: 矢
+    crosswalk: null
   fiction: true
-  textRevision: 07fa1c722d27792bd3afa6cce750aec70bae133254a9467bb93921463ae9819f
+  textRevision: ad03bc807cbc14905a78a1a808f2141e77e3fd3d41a9a880d7e414d5079f16aa

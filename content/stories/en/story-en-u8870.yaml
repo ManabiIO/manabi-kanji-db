@@ -5,11 +5,11 @@ subject:
   type: character
   literal: 衰
   codepoint: U+8870
-revision: d74476b9c13f3730220615fc63fb1fe7c2140ae140778f099d2ae842f274e5f6
-localizedRevision: e704be4d62f8070f248d7a9584f1b23930b0a262da9701f2ff0ba073be2601a9
+revision: 2851473a0008e7401a161828c009047d6ab01c7b4142af061d243c10c8990aff
+localizedRevision: 17b367c26dce04d13fb36d78574bacb7eafd62292dfc7e9b51493ea85cf3a0a6
 status: approved
-claimText: Lifting the dusty lid off his empty cashbox, the shopkeeper sees his once-thriving business has fallen
-  into a steep, unmistakable decline.
+claimText: As the silk merchant’s fine clothing frays into rags, his once-booming mouth grows quiet—showing how
+  sharply the proud house has begun to decline.
 targetLanguage: ja
 locale: en
 author:
@@ -25,15 +25,27 @@ evidence:
 - reference: kanjivg-8870
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08870-g2; strokes=kvg:08870-s1,kvg:08870-s2
+  selector: kvg:08870-g1; strokes=kvg:08870-s1,kvg:08870-s2
+- reference: kanjivg-8870
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08870-g4; strokes=kvg:08870-s3,kvg:08870-s4
+- reference: kanjivg-8870
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08870-g5; strokes=kvg:08870-s6
+- reference: kanjivg-8870
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:08870-g6; strokes=kvg:08870-s10,kvg:08870-s7,kvg:08870-s8,kvg:08870-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 8)
+  reviewer: Antigravity independent editorial reviewer agent (Pass-14 Story Reviewer (2c9bacbd))
   reviewedAt: '2026-12-14'
-  claimRevision: d74476b9c13f3730220615fc63fb1fe7c2140ae140778f099d2ae842f274e5f6
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0b51603095a532353d72df77101033e54ac76d12510aa26dacc40b9c89b762df
-  rationale: Natural, concise English where the dusty cashbox lid itself causally signals disuse and exposes the
-    empty interior, cleanly retrieving 'decline' and aligning with 衰える.
+  claimRevision: 2851473a0008e7401a161828c009047d6ab01c7b4142af061d243c10c8990aff
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0b51603095a532353d72df77101033e54ac76d12510aa26dacc40b9c89b762df|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0b51603095a532353d72df77101033e54ac76d12510aa26dacc40b9c89b762df|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0b51603095a532353d72df77101033e54ac76d12510aa26dacc40b9c89b762df|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0b51603095a532353d72df77101033e54ac76d12510aa26dacc40b9c89b762df
+  rationale: 'Independently reviewed and approved (pass 14): upgraded component cues (2/10 -> 9/10 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -41,9 +53,24 @@ story:
   targetSelector: character[literal='衰']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-8870
-    occurrence: kvg:08870-g2
-    labelClaim: visual-u4ea0-lid
-    authoredForm: 亠
+    occurrence: kvg:08870-g1
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衣
+    crosswalk: null
+  - structure: kv-8870
+    occurrence: kvg:08870-g4
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-8870
+    occurrence: kvg:08870-g5
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-8870
+    occurrence: kvg:08870-g6
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衣
     crosswalk: null
   fiction: true
-  textRevision: e704be4d62f8070f248d7a9584f1b23930b0a262da9701f2ff0ba073be2601a9
+  textRevision: 17b367c26dce04d13fb36d78574bacb7eafd62292dfc7e9b51493ea85cf3a0a6

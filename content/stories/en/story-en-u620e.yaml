@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 戎
   codepoint: U+620E
-revision: 90892b868546b537be882957bee8f14ed69df5528caf47ce91d017ce1757732c
-localizedRevision: 17535b934ad5d2c5af5a2e403cd84651c12deed5de1be3ed4275f1ea94f45a04
+revision: ba7e42186932054f760965da9f9f1b0a945fc7d594018dc02c36b274607a4c1b
+localizedRevision: ee44d920deabbbebba68e34b809af4c1c69597f3808e52dfd14b9c4e6bcf75a1
 status: approved
-claimText: Ten dots mark ten dancers on the stage plan. The dot out in front is mine. I play the warrior who leads
-  the procession.
+claimText: Standing alone against ten raiders at the pass, the seasoned warrior lowers his bronze spear and holds
+  the narrow trail.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,23 @@ evidence:
 - reference: kanjivg-620e
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0620e-g3; strokes=kvg:0620e-s2,kvg:0620e-s3
+  selector: kvg:0620e-g1; strokes=kvg:0620e-s1
 - reference: kanjivg-620e
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0620e-g8; strokes=kvg:0620e-s6
+  selector: kvg:0620e-g3; strokes=kvg:0620e-s2,kvg:0620e-s3
+- reference: kanjivg-620e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0620e-g4; strokes=kvg:0620e-s4,kvg:0620e-s5,kvg:0620e-s6
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 90892b868546b537be882957bee8f14ed69df5528caf47ce91d017ce1757732c
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ca0266fe19e92d81b9f10592c1ff26223c29048fcf6e527dea27e442aea51b87|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ca0266fe19e92d81b9f10592c1ff26223c29048fcf6e527dea27e442aea51b87
-  rationale: The ten-person group cues the number, and the singled-out leading dot identifies the warrior's place
-    on the plan.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-11 Re-Reviewer (35d5574d))
+  reviewedAt: '2026-12-14'
+  claimRevision: ba7e42186932054f760965da9f9f1b0a945fc7d594018dc02c36b274607a4c1b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ca0266fe19e92d81b9f10592c1ff26223c29048fcf6e527dea27e442aea51b87|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ca0266fe19e92d81b9f10592c1ff26223c29048fcf6e527dea27e442aea51b87|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ca0266fe19e92d81b9f10592c1ff26223c29048fcf6e527dea27e442aea51b87
+  rationale: 'Independently reviewed and approved (pass 11): upgraded component cues (3/6 -> 6/6 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -45,14 +49,19 @@ story:
   targetSelector: character[literal='戎']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-620e
+    occurrence: kvg:0620e-g1
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
+  - structure: kv-620e
     occurrence: kvg:0620e-g3
     labelClaim: visual-u5341-ten
     authoredForm: 十
     crosswalk: null
   - structure: kv-620e
-    occurrence: kvg:0620e-g8
-    labelClaim: visual-u4e36-stroke-cue
-    authoredForm: 丶
+    occurrence: kvg:0620e-g4
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
     crosswalk: null
   fiction: true
-  textRevision: 17535b934ad5d2c5af5a2e403cd84651c12deed5de1be3ed4275f1ea94f45a04
+  textRevision: ee44d920deabbbebba68e34b809af4c1c69597f3808e52dfd14b9c4e6bcf75a1

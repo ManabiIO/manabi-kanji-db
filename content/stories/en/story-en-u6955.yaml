@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 楕
   codepoint: U+6955
-revision: 39db187a3a0414e060781102d603cb074ece73a3bea53c5117ed32b80ffac1da
-localizedRevision: 328fa74480e453b540b6bc2e64de9bf2bdb6087ff8716fa89323936b22d405bf
+revision: 56509fa6ea1389752e762c21bf7e468f00dc01d0430dff2dcc7fb972014138cd
+localizedRevision: 70f39dee9f3dc27cf65203a0a04f26ea702ac842f022458e2cd16fadf552a7db
 status: approved
-claimText: She cuts a slanted slice from a tree trunk and paints it as the moon. The diagonal cut makes her moon
-  an ellipse.
+claimText: Slanting his saw to the left across a round cedar tree trunk, the stagehand cuts a smooth oval slice—an
+  ellipse he paints pale silver to hang as the play’s moon.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-6955
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06955-g3; strokes=kvg:06955-s5,kvg:06955-s6,kvg:06955-s7,kvg:06955-s8,kvg:06955-s9
+- reference: kanjivg-6955
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:06955-g6; strokes=kvg:06955-s10,kvg:06955-s11,kvg:06955-s12,kvg:06955-s13
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer D
-  reviewedAt: '2026-12-03'
-  claimRevision: 39db187a3a0414e060781102d603cb074ece73a3bea53c5117ed32b80ffac1da
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e807fc6aa3a1d4ea234b845668796c93ad7e4472e54bd459f1c9965a40887480|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e807fc6aa3a1d4ea234b845668796c93ad7e4472e54bd459f1c9965a40887480
-  rationale: The diagonal section through the tree becomes a moon shaped as an ellipse, making the geometry easy
-    to picture.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-13 Re-Reviewer (61db69f1))
+  reviewedAt: '2026-12-14'
+  claimRevision: 56509fa6ea1389752e762c21bf7e468f00dc01d0430dff2dcc7fb972014138cd
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e807fc6aa3a1d4ea234b845668796c93ad7e4472e54bd459f1c9965a40887480|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e807fc6aa3a1d4ea234b845668796c93ad7e4472e54bd459f1c9965a40887480|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e807fc6aa3a1d4ea234b845668796c93ad7e4472e54bd459f1c9965a40887480
+  rationale: 'Independently reviewed and approved (pass 13): upgraded component cues (8/13 -> 13/13 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: 木
     crosswalk: null
   - structure: kv-6955
+    occurrence: kvg:06955-g3
+    labelClaim: visual-u5de6-left
+    authoredForm: 左
+    crosswalk: null
+  - structure: kv-6955
     occurrence: kvg:06955-g6
     labelClaim: visual-u6708-moon
     authoredForm: 月
     crosswalk: null
   fiction: true
-  textRevision: 328fa74480e453b540b6bc2e64de9bf2bdb6087ff8716fa89323936b22d405bf
+  textRevision: 70f39dee9f3dc27cf65203a0a04f26ea702ac842f022458e2cd16fadf552a7db

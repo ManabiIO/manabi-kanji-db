@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 栽
   codepoint: U+683D
-revision: bbe9a2b3c89a91113e557f72e264fab80d684b6cf7d76b7b355c71486a820787
-localizedRevision: 84043ba1bb09dda9d959a84ca3af37b981c7d205468c277d6e2cf89245ffcac6
+revision: c1e03007412b69952a5d245a16b6492b6747f859c45853ebb1dc8f6e704d757a
+localizedRevision: 5dbb13329e984d9ab9b4d4f4d8c273806fdece88ed55849c3f10def8232ac5aa
 status: approved
-claimText: The family finishes the planting as their last young tree goes into the ground. Everyone leaves one handprint
-  in the damp circle around it.
+claimText: After using an iron spear to mark ten even spots along the straight nursery row, the gardener begins
+  planting young cherry trees in the loamy bed.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,27 @@ evidence:
 - reference: kanjivg-683d
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:0683d-g3; strokes=kvg:0683d-s1,kvg:0683d-s2
+- reference: kanjivg-683d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0683d-g4; strokes=kvg:0683d-s3
+- reference: kanjivg-683d
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0683d-g6; strokes=kvg:0683d-s4,kvg:0683d-s5,kvg:0683d-s6,kvg:0683d-s7
+- reference: kanjivg-683d
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:0683d-g8; strokes=kvg:0683d-s10,kvg:0683d-s8,kvg:0683d-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: bbe9a2b3c89a91113e557f72e264fab80d684b6cf7d76b7b355c71486a820787
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:257874ba50672a4bb88b9063aa8540958daf32e97d268dd8c3e5eed7697fe4d7
-  rationale: The last tree and the family’s muddy handprints make planting observable.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-15 Story Reviewer (97e9d7e2))
+  reviewedAt: '2026-12-14'
+  claimRevision: c1e03007412b69952a5d245a16b6492b6747f859c45853ebb1dc8f6e704d757a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:257874ba50672a4bb88b9063aa8540958daf32e97d268dd8c3e5eed7697fe4d7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:257874ba50672a4bb88b9063aa8540958daf32e97d268dd8c3e5eed7697fe4d7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:257874ba50672a4bb88b9063aa8540958daf32e97d268dd8c3e5eed7697fe4d7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:257874ba50672a4bb88b9063aa8540958daf32e97d268dd8c3e5eed7697fe4d7
+  rationale: 'Independently reviewed and approved (pass 15): upgraded component cues (4/10 -> 10/10 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -40,9 +53,24 @@ story:
   targetSelector: character[literal='栽']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-683d
+    occurrence: kvg:0683d-g3
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  - structure: kv-683d
+    occurrence: kvg:0683d-g4
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
+  - structure: kv-683d
     occurrence: kvg:0683d-g6
     labelClaim: visual-u6728-tree
     authoredForm: 木
     crosswalk: null
+  - structure: kv-683d
+    occurrence: kvg:0683d-g8
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
   fiction: true
-  textRevision: 84043ba1bb09dda9d959a84ca3af37b981c7d205468c277d6e2cf89245ffcac6
+  textRevision: 5dbb13329e984d9ab9b4d4f4d8c273806fdece88ed55849c3f10def8232ac5aa

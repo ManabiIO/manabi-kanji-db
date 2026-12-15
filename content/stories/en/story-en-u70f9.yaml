@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 烹
   codepoint: U+70F9
-revision: 8a2379c3827d24b7657d1febdbe755b55356b8c8b814753942e3eed1922c4263
-localizedRevision: 2d5ad6cf862a316ac33d38259466ad33cedfe0c5a5105a15d016080438e249f1
+revision: edd195547aff06bad11ef9930df0e11aa55ecaf643295bfcaa3a6b35d441ba57
+localizedRevision: 8ade80726904821390eab469f073361aa52a9c0dc0584e57488642622e190b97
 status: approved
-claimText: I cook soup over the fire until the beans are soft enough to melt in my mouth.
+claimText: Setting a clay lid over the pot’s wide mouth above a crackling hearth fire, the chef cooks the rich stew
+  until the evening meal is complete.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,19 +25,27 @@ evidence:
 - reference: kanjivg-70f9
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:070f9-g7; strokes=kvg:070f9-s10,kvg:070f9-s11,kvg:070f9-s8,kvg:070f9-s9
+  selector: kvg:070f9-g2; strokes=kvg:070f9-s1,kvg:070f9-s2
 - reference: kanjivg-70f9
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:070f9-g4; strokes=kvg:070f9-s3,kvg:070f9-s4,kvg:070f9-s5
+- reference: kanjivg-70f9
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:070f9-g5; strokes=kvg:070f9-s6,kvg:070f9-s7
+- reference: kanjivg-70f9
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:070f9-g7; strokes=kvg:070f9-s10,kvg:070f9-s11,kvg:070f9-s8,kvg:070f9-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 8a2379c3827d24b7657d1febdbe755b55356b8c8b814753942e3eed1922c4263
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bea1f5a04d8fc4b26c2b17c0655b47c4b7d47c870169349ab5e3a07f3c796f5e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bea1f5a04d8fc4b26c2b17c0655b47c4b7d47c870169349ab5e3a07f3c796f5e
-  rationale: Cooking over the fire changes the beans until they melt in the narrator’s mouth, linking both cues
-    to a visible result.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-13 Re-Reviewer (61db69f1))
+  reviewedAt: '2026-12-14'
+  claimRevision: edd195547aff06bad11ef9930df0e11aa55ecaf643295bfcaa3a6b35d441ba57
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bea1f5a04d8fc4b26c2b17c0655b47c4b7d47c870169349ab5e3a07f3c796f5e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bea1f5a04d8fc4b26c2b17c0655b47c4b7d47c870169349ab5e3a07f3c796f5e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bea1f5a04d8fc4b26c2b17c0655b47c4b7d47c870169349ab5e3a07f3c796f5e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bea1f5a04d8fc4b26c2b17c0655b47c4b7d47c870169349ab5e3a07f3c796f5e
+  rationale: 'Independently reviewed and approved (pass 13): upgraded component cues (7/11 -> 11/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +53,24 @@ story:
   targetSelector: character[literal='烹']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-70f9
-    occurrence: kvg:070f9-g7
-    labelClaim: visual-u706c-fire
-    authoredForm: 灬
+    occurrence: kvg:070f9-g2
+    labelClaim: visual-u4ea0-lid
+    authoredForm: 亠
     crosswalk: null
   - structure: kv-70f9
     occurrence: kvg:070f9-g4
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-70f9
+    occurrence: kvg:070f9-g5
+    labelClaim: visual-u4e86-complete
+    authoredForm: 了
+    crosswalk: null
+  - structure: kv-70f9
+    occurrence: kvg:070f9-g7
+    labelClaim: visual-u706c-fire
+    authoredForm: 灬
+    crosswalk: null
   fiction: true
-  textRevision: 2d5ad6cf862a316ac33d38259466ad33cedfe0c5a5105a15d016080438e249f1
+  textRevision: 8ade80726904821390eab469f073361aa52a9c0dc0584e57488642622e190b97

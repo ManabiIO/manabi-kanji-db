@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 換
   codepoint: U+63DB
-revision: 954c74485082b7820500a144c57aecb5cf0f33a3270668e8525159cc64dad0a6
-localizedRevision: 4e3b6bc15c538f97a1506e41ce7d2399071c637f1cbd9b29c42294ffb8dcf24d
+revision: 0e6f853a47ad43b4db3f2eab244cf6abd198d7ca383a8794f2fdf9014729f787
+localizedRevision: 5bff4d11e8a6a77b126ece56ac23e41c18c1f7a024505829de4f88d0d9f1726f
 status: approved
-claimText: A gloved hand replaces the big bulb over the stage. When the new bulb comes on, the ushers roll up their
-  flashlights.
+claimText: Planting his legs firmly beneath the shop window, the glazier lifts a big pane by hand to replace the
+  cracked glass.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-63db
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:063db-g6; strokes=kvg:063db-s8,kvg:063db-s9
+- reference: kanjivg-63db
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:063db-g9; strokes=kvg:063db-s10,kvg:063db-s11,kvg:063db-s12
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 954c74485082b7820500a144c57aecb5cf0f33a3270668e8525159cc64dad0a6
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dba4db7f0aca64d4ea9b914e797d0c691da9c793e77c182f57a76132dc1a7840|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dba4db7f0aca64d4ea9b914e797d0c691da9c793e77c182f57a76132dc1a7840
-  rationale: The hand swaps out the big bulb and the new light makes the replacement evident.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-20 Story Reviewer (feab1ae9))
+  reviewedAt: '2026-12-14'
+  claimRevision: 0e6f853a47ad43b4db3f2eab244cf6abd198d7ca383a8794f2fdf9014729f787
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dba4db7f0aca64d4ea9b914e797d0c691da9c793e77c182f57a76132dc1a7840|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dba4db7f0aca64d4ea9b914e797d0c691da9c793e77c182f57a76132dc1a7840|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dba4db7f0aca64d4ea9b914e797d0c691da9c793e77c182f57a76132dc1a7840
+  rationale: 'Independently reviewed and approved (pass 20): upgraded component cues (6/12 -> 8/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 扌
     crosswalk: null
   - structure: kv-63db
+    occurrence: kvg:063db-g6
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
+    crosswalk: null
+  - structure: kv-63db
     occurrence: kvg:063db-g9
     labelClaim: visual-u5927-big
     authoredForm: 大
     crosswalk: null
   fiction: true
-  textRevision: 4e3b6bc15c538f97a1506e41ce7d2399071c637f1cbd9b29c42294ffb8dcf24d
+  textRevision: 5bff4d11e8a6a77b126ece56ac23e41c18c1f7a024505829de4f88d0d9f1726f

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 固
   codepoint: U+56FA
-revision: 11c0b51c31790b2b250574eb612e6632e4d631d995c75f61d54a4393bb80e517
-localizedRevision: 410814f15d358fb1dd09163b62e70bd12abce6373e01f5719684909db908d9d6
+revision: b2a042b9b276ece8e118da38a6f8aaa210323c1a0163aa3e6d988709cf56d85a
+localizedRevision: 025d8e84c49b8e6dbcf3b3c78787e760095758f81845de194ea63a769840b05b
 status: approved
-claimText: I pour syrup into a square mold and count to ten. By the time I pop the candy in my mouth, it’s hardened
-  into a solid block.
+claimText: Chilling a tray of melted chocolate inside the pastry shop’s cold outer enclosure for ten minutes lets
+  each square harden crisp enough to snap straight into your mouth.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic editor
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,25 +25,38 @@ evidence:
 - reference: kanjivg-56fa
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:056fa-g3; strokes=kvg:056fa-s3,kvg:056fa-s4
+  selector: kvg:056fa-g1; strokes=kvg:056fa-s1,kvg:056fa-s2
 - reference: kanjivg-56fa
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:056fa-g3; strokes=kvg:056fa-s3,kvg:056fa-s4
+- reference: kanjivg-56fa
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:056fa-g4; strokes=kvg:056fa-s5,kvg:056fa-s6,kvg:056fa-s7
+- reference: kanjivg-56fa
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:056fa-g5; strokes=kvg:056fa-s8
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
+  reviewer: Antigravity independent editorial reviewer agent (Pass-12 Re-Reviewer (dfdbbe86))
   reviewedAt: '2026-12-14'
-  claimRevision: 11c0b51c31790b2b250574eb612e6632e4d631d995c75f61d54a4393bb80e517
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b5c3a45469684edd73b6b07a11cb524f3f69c6f7a0d0dc641eb426e378518656|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b5c3a45469684edd73b6b07a11cb524f3f69c6f7a0d0dc641eb426e378518656
-  rationale: Square candy-mold image binds ten and mouth while visually cueing the outer enclosure, retrieving harden
-    distinctly from 古, 叶, 喪, and 怙.
+  claimRevision: b2a042b9b276ece8e118da38a6f8aaa210323c1a0163aa3e6d988709cf56d85a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b5c3a45469684edd73b6b07a11cb524f3f69c6f7a0d0dc641eb426e378518656|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b5c3a45469684edd73b6b07a11cb524f3f69c6f7a0d0dc641eb426e378518656|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b5c3a45469684edd73b6b07a11cb524f3f69c6f7a0d0dc641eb426e378518656|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b5c3a45469684edd73b6b07a11cb524f3f69c6f7a0d0dc641eb426e378518656
+  rationale: 'Independently reviewed and approved (pass 12): upgraded component cues (5/8 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='固']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-56fa
+    occurrence: kvg:056fa-g1
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
+    crosswalk: null
   - structure: kv-56fa
     occurrence: kvg:056fa-g3
     labelClaim: visual-u5341-ten
@@ -54,5 +67,10 @@ story:
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-56fa
+    occurrence: kvg:056fa-g5
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
+    crosswalk: null
   fiction: true
-  textRevision: 410814f15d358fb1dd09163b62e70bd12abce6373e01f5719684909db908d9d6
+  textRevision: 025d8e84c49b8e6dbcf3b3c78787e760095758f81845de194ea63a769840b05b

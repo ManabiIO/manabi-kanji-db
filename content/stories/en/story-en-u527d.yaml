@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 剽
   codepoint: U+527D
-revision: 17f4fbac5a487908b8f453ea482e388cca683e0dd8ea2968a5f6135a5be35da1
-localizedRevision: ed0453e72a95686dd9fec514f0b5c2c43ebcf57841e55f1ed358c272991e34a5
+revision: fceb5dc2c419fbe6633ebbbeede8f0e0311c3dc76c011278f6a5a6a44855df82
+localizedRevision: 8c7567397f6cf05007494c46033655affd715dc47ca11030c3c37306c96b03a6
 status: approved
-claimText: The message left on the altar is a threat. Unless we return the idol by sunset, the whole village will
-  be cursed.
+claimText: A bandit pins a ransom note to the shrine altar with a gleaming knife—a brazen threat warning the village
+  to pay before sunset.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,14 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:0527d-g3; strokes=kvg:0527d-s10,kvg:0527d-s11,kvg:0527d-s7,kvg:0527d-s8,kvg:0527d-s9
+- reference: kanjivg-527d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0527d-g6; strokes=kvg:0527d-s12,kvg:0527d-s13
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
+  reviewer: Antigravity independent editorial reviewer agent (Pass-11 Story Reviewer Batch 1 (dc9dfd90))
   reviewedAt: '2026-12-14'
-  claimRevision: 17f4fbac5a487908b8f453ea482e388cca683e0dd8ea2968a5f6135a5be35da1
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2493cf90c7564a246ebcae077691f31ef4c2cabb36bc3300852539e800e8b016
-  rationale: A curse warning left on an altar cleanly retrieves 'threat' (matching Japanese 剽) and contrasts starkly
-    with other altar-based neighbors.
+  claimRevision: fceb5dc2c419fbe6633ebbbeede8f0e0311c3dc76c011278f6a5a6a44855df82
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2493cf90c7564a246ebcae077691f31ef4c2cabb36bc3300852539e800e8b016|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2493cf90c7564a246ebcae077691f31ef4c2cabb36bc3300852539e800e8b016
+  rationale: 'Independently reviewed and approved (pass 11): upgraded component cues (5/13 -> 7/13 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -45,5 +49,10 @@ story:
     labelClaim: visual-u793a-ka-radical
     authoredForm: 示
     crosswalk: null
+  - structure: kv-527d
+    occurrence: kvg:0527d-g6
+    labelClaim: visual-u5202-knife
+    authoredForm: 刂
+    crosswalk: null
   fiction: true
-  textRevision: ed0453e72a95686dd9fec514f0b5c2c43ebcf57841e55f1ed358c272991e34a5
+  textRevision: 8c7567397f6cf05007494c46033655affd715dc47ca11030c3c37306c96b03a6

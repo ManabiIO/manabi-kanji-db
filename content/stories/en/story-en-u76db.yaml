@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 盛
   codepoint: U+76DB
-revision: 2de05d3a91eb082db2f8d90f8e1d52e2c95c647fcd394390da2e76362cb55ad7
-localizedRevision: 34bbb53dbb78436c9f1b58b308c3a47665497e738867a25235f8bb21b96d8560
+revision: 4a17d6c817391fcf7d30dd0ec396011b0926d2a4216ed6ebe22ae4880340b224
+localizedRevision: 5a5b287fd9bf48924cd1c40c71345bee51846e6229ab915b99ae33d2ac344bcb
 status: approved
-claimText: The baker starts a shop with one plate of cookies. Soon the shop prospers and the plates barely cool
-  before someone buys the next batch.
+claimText: After the chef’s humble corner stall becomes famous for plates heaped with sweet autumn chestnuts, the
+  whole market street begins to prosper.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-76db
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:076db-g1; strokes=kvg:076db-s1,kvg:076db-s2,kvg:076db-s3,kvg:076db-s4,kvg:076db-s5,kvg:076db-s6
+- reference: kanjivg-76db
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:076db-g11; strokes=kvg:076db-s10,kvg:076db-s11,kvg:076db-s7,kvg:076db-s8,kvg:076db-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 2de05d3a91eb082db2f8d90f8e1d52e2c95c647fcd394390da2e76362cb55ad7
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d1c10adee24e49bf5f9bf54c87c2e21377c29fc33a353d54c474be83b4e2cb2d
-  rationale: The growing demand that keeps plates moving shows the baker's shop prospering over time.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-15 Story Reviewer (97e9d7e2))
+  reviewedAt: '2026-12-14'
+  claimRevision: 4a17d6c817391fcf7d30dd0ec396011b0926d2a4216ed6ebe22ae4880340b224
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d1c10adee24e49bf5f9bf54c87c2e21377c29fc33a353d54c474be83b4e2cb2d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d1c10adee24e49bf5f9bf54c87c2e21377c29fc33a353d54c474be83b4e2cb2d
+  rationale: 'Independently reviewed and approved (pass 15): upgraded component cues (5/11 -> 11/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -40,9 +45,14 @@ story:
   targetSelector: character[literal='盛']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-76db
+    occurrence: kvg:076db-g1
+    labelClaim: visual-u6210-become
+    authoredForm: 成
+    crosswalk: null
+  - structure: kv-76db
     occurrence: kvg:076db-g11
     labelClaim: visual-u76bf-radical-cue
     authoredForm: 皿
     crosswalk: null
   fiction: true
-  textRevision: 34bbb53dbb78436c9f1b58b308c3a47665497e738867a25235f8bb21b96d8560
+  textRevision: 5a5b287fd9bf48924cd1c40c71345bee51846e6229ab915b99ae33d2ac344bcb

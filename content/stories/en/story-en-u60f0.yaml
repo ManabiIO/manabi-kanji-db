@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 惰
   codepoint: U+60F0
-revision: 46ee33f9258a8d9d6a0d9687fed84e75ed5aabea37bfa8b6bd7ad391d6af5f5f
-localizedRevision: d232b3424d89ff60b4c9d5270bae8368ca80e7931c8c3d85c6d7586510c2a134
+revision: 407724bd28e620ef22f3741a7db55b3f0d1fce60f715831c1f44989138217061
+localizedRevision: 4c741bc7d3c2f152650f1afca3817094ffd226aab15b8766744809560ea0db7e
 status: approved
-claimText: By moonlight I can see the unfinished heart on my scarf. One stitch would close it, but laziness wins
-  and I tuck the needle away.
+claimText: Although the bright moon has climbed past his left window, his heart stays too idle to lift a finger
+  toward the unfinished chore beside him—a textbook evening of laziness.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agents (/root/origins_b; revisions by /root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,23 @@ evidence:
 - reference: kanjivg-60f0
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:060f0-g6; strokes=kvg:060f0-s10,kvg:060f0-s11,kvg:060f0-s12,kvg:060f0-s9
+  selector: kvg:060f0-g1; strokes=kvg:060f0-s1,kvg:060f0-s2,kvg:060f0-s3
 - reference: kanjivg-60f0
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:060f0-g1; strokes=kvg:060f0-s1,kvg:060f0-s2,kvg:060f0-s3
+  selector: kvg:060f0-g3; strokes=kvg:060f0-s4,kvg:060f0-s5,kvg:060f0-s6,kvg:060f0-s7,kvg:060f0-s8
+- reference: kanjivg-60f0
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:060f0-g6; strokes=kvg:060f0-s10,kvg:060f0-s11,kvg:060f0-s12,kvg:060f0-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 46ee33f9258a8d9d6a0d9687fed84e75ed5aabea37bfa8b6bd7ad391d6af5f5f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:045542a6c284b33510ae135395535e9022dca1a932e74fb39c4da74adcc46f22|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:045542a6c284b33510ae135395535e9022dca1a932e74fb39c4da74adcc46f22
-  rationale: The moon reveals an unfinished heart that would take almost no work to finish; putting it away makes
-    the laziness visible.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-14 Story Reviewer (2c9bacbd))
+  reviewedAt: '2026-12-14'
+  claimRevision: 407724bd28e620ef22f3741a7db55b3f0d1fce60f715831c1f44989138217061
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:045542a6c284b33510ae135395535e9022dca1a932e74fb39c4da74adcc46f22|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:045542a6c284b33510ae135395535e9022dca1a932e74fb39c4da74adcc46f22|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:045542a6c284b33510ae135395535e9022dca1a932e74fb39c4da74adcc46f22
+  rationale: 'Independently reviewed and approved (pass 14): upgraded component cues (7/12 -> 12/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -45,14 +49,19 @@ story:
   targetSelector: character[literal='惰']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-60f0
-    occurrence: kvg:060f0-g6
-    labelClaim: visual-u6708-moon
-    authoredForm: 月
-    crosswalk: null
-  - structure: kv-60f0
     occurrence: kvg:060f0-g1
     labelClaim: visual-u5fc3-heart
     authoredForm: 忄
     crosswalk: null
+  - structure: kv-60f0
+    occurrence: kvg:060f0-g3
+    labelClaim: visual-u5de6-left
+    authoredForm: 左
+    crosswalk: null
+  - structure: kv-60f0
+    occurrence: kvg:060f0-g6
+    labelClaim: visual-u6708-moon
+    authoredForm: 月
+    crosswalk: null
   fiction: true
-  textRevision: d232b3424d89ff60b4c9d5270bae8368ca80e7931c8c3d85c6d7586510c2a134
+  textRevision: 4c741bc7d3c2f152650f1afca3817094ffd226aab15b8766744809560ea0db7e

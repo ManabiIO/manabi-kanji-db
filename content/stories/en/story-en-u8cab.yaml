@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 貫
   codepoint: U+8CAB
-revision: 6f0563648ffb24b25189b15cc8cfb46d37a60a721e15671d978502c5a25b1d01
-localizedRevision: aef0fe81ed9a30cc182332033c84c4bb537ed46a042d6e401872d6d4bac9e74a
+revision: a5892fe37c2a5140fda1e7da3e3618b633493e127c8b9126bb75923aa4d16ad5
+localizedRevision: 59897f2a42eef77dd776299d54d9ef6f22578968445347688b07084012870741
 status: approved
-claimText: A thin awl pierces the shell. Hold it up to the light and a dot of sky shows through the new hole.
+claimText: Using a bone awl to pierce a tiny hole through a gleaming cowrie shell, my mother threads it onto a linen
+  cord for a necklace.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,14 +25,19 @@ evidence:
 - reference: kanjivg-8cab
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:08cab-g1; strokes=kvg:08cab-s1,kvg:08cab-s2,kvg:08cab-s3,kvg:08cab-s4
+- reference: kanjivg-8cab
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:08cab-g2; strokes=kvg:08cab-s10,kvg:08cab-s11,kvg:08cab-s5,kvg:08cab-s6,kvg:08cab-s7,kvg:08cab-s8,kvg:08cab-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 6f0563648ffb24b25189b15cc8cfb46d37a60a721e15671d978502c5a25b1d01
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e929fbbbbc272bf0271c826d6bf0d1dffdec99db4715049c3bb7f205ee6d8991
-  rationale: Light through the shell proves the piercing went all the way through.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-14 Story Reviewer (2c9bacbd))
+  reviewedAt: '2026-12-14'
+  claimRevision: a5892fe37c2a5140fda1e7da3e3618b633493e127c8b9126bb75923aa4d16ad5
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e929fbbbbc272bf0271c826d6bf0d1dffdec99db4715049c3bb7f205ee6d8991|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e929fbbbbc272bf0271c826d6bf0d1dffdec99db4715049c3bb7f205ee6d8991
+  rationale: 'Independently reviewed and approved (pass 14): upgraded component cues (7/11 -> 11/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -39,9 +45,18 @@ story:
   targetSelector: character[literal='貫']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-8cab
+    occurrence: kvg:08cab-g1
+    labelClaim: visual-u6bcd-mother
+    authoredForm: 母
+    crosswalk:
+      fromCodepoint: U+6BCB
+      toCodepoint: U+6BCD
+      sourceAttribute: original
+      reference: kanjivg-8cab
+  - structure: kv-8cab
     occurrence: kvg:08cab-g2
     labelClaim: visual-u8c9d-shell
     authoredForm: 貝
     crosswalk: null
   fiction: true
-  textRevision: aef0fe81ed9a30cc182332033c84c4bb537ed46a042d6e401872d6d4bac9e74a
+  textRevision: 59897f2a42eef77dd776299d54d9ef6f22578968445347688b07084012870741

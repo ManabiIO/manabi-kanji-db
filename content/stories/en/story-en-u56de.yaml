@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 回
   codepoint: U+56DE
-revision: 7ce48da2912ca9c56f20636e8c64276a827a599d30b68b9277237fd8c2631f3c
-localizedRevision: 9cb2b9160a21955e2e6f4a0d8e70c0a820c695c54e96e86a7d9ab92426f5649f
+revision: e247cef16471c3d6ee8afbf26ad9f92d645e04faf136104cb6687402a0c64a58
+localizedRevision: 14c4f77cae80804510a4bc44ace40ef32107c1ad8336cbb856195884eec8ea16
 status: approved
-claimText: The toy train emerges from the square mouth of the tunnel, circles the whole table and returns to that
-  same opening. The child rings her little bell at the end of each round.
+claimText: Emerging from the tunnel’s square mouth inside the train table’s wooden outer enclosure, the miniature
+  locomotive loops around to complete another round.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,15 +25,23 @@ evidence:
 - reference: kanjivg-56de
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:056de-g1; strokes=kvg:056de-s1,kvg:056de-s2
+- reference: kanjivg-56de
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:056de-g2; strokes=kvg:056de-s3,kvg:056de-s4,kvg:056de-s5
+- reference: kanjivg-56de
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:056de-g3; strokes=kvg:056de-s6
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 7ce48da2912ca9c56f20636e8c64276a827a599d30b68b9277237fd8c2631f3c
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:442feb162d1a4acd30947e7b5912e10c59419115602722fb62ff737fc5bb0007
-  rationale: The toy train reaches the same square mouth after a whole circuit, giving the bell a precise round
-    to mark.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-12 Re-Reviewer (dfdbbe86))
+  reviewedAt: '2026-12-14'
+  claimRevision: e247cef16471c3d6ee8afbf26ad9f92d645e04faf136104cb6687402a0c64a58
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:442feb162d1a4acd30947e7b5912e10c59419115602722fb62ff737fc5bb0007|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:442feb162d1a4acd30947e7b5912e10c59419115602722fb62ff737fc5bb0007|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:442feb162d1a4acd30947e7b5912e10c59419115602722fb62ff737fc5bb0007
+  rationale: 'Independently reviewed and approved (pass 12): upgraded component cues (3/6 -> 6/6 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -41,9 +49,19 @@ story:
   targetSelector: character[literal='回']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-56de
+    occurrence: kvg:056de-g1
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
+    crosswalk: null
+  - structure: kv-56de
     occurrence: kvg:056de-g2
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-56de
+    occurrence: kvg:056de-g3
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
+    crosswalk: null
   fiction: true
-  textRevision: 9cb2b9160a21955e2e6f4a0d8e70c0a820c695c54e96e86a7d9ab92426f5649f
+  textRevision: 14c4f77cae80804510a4bc44ace40ef32107c1ad8336cbb856195884eec8ea16

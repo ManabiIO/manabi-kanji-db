@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 誤
   codepoint: U+8AA4
-revision: aa1eef1ee7587fe3a1584a14588713aa9f60f240c13f0266ed48e7179dfbbaab
-localizedRevision: 3b9dabc5a2b9473b7abf65880fe37d90eee406b58a1fd47c44cb28c908b6080f
+revision: ba06c15046595b97a8df6d4b41c5b9a8fca70222f12925447bc21ff46e46d783
+localizedRevision: 3f013b4faa4973aae5500c81a3ae363e9f2ed97142069d8d0158a93c680c7647
 status: approved
-claimText: The announcer mouths the wrong word and sees everyone turn the wrong way. He catches the mistake and
-  calls the correct exit.
+claimText: Saying eight instead of eighteen while reading the invoice aloud, the clerk freezes with an open mouth
+  as soon as that single word exposes his mistake.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08aa4-g5; strokes=kvg:08aa4-s10,kvg:08aa4-s8,kvg:08aa4-s9
+- reference: kanjivg-8aa4
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08aa4-g7; strokes=kvg:08aa4-s13,kvg:08aa4-s14
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: aa1eef1ee7587fe3a1584a14588713aa9f60f240c13f0266ed48e7179dfbbaab
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b1672c2e85b436513e70d88fabca953563718222fe6a459eb2c98e8169b0d0ee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b1672c2e85b436513e70d88fabca953563718222fe6a459eb2c98e8169b0d0ee
-  rationale: The mouth announces the wrong word and everyone turning reveals the mistake.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-20 Story Reviewer (feab1ae9))
+  reviewedAt: '2026-12-14'
+  claimRevision: ba06c15046595b97a8df6d4b41c5b9a8fca70222f12925447bc21ff46e46d783
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b1672c2e85b436513e70d88fabca953563718222fe6a459eb2c98e8169b0d0ee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b1672c2e85b436513e70d88fabca953563718222fe6a459eb2c98e8169b0d0ee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b1672c2e85b436513e70d88fabca953563718222fe6a459eb2c98e8169b0d0ee
+  rationale: 'Independently reviewed and approved (pass 20): upgraded component cues (10/14 -> 12/14 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-8aa4
+    occurrence: kvg:08aa4-g7
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
   fiction: true
-  textRevision: 3b9dabc5a2b9473b7abf65880fe37d90eee406b58a1fd47c44cb28c908b6080f
+  textRevision: 3f013b4faa4973aae5500c81a3ae363e9f2ed97142069d8d0158a93c680c7647

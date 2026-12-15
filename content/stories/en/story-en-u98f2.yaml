@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 飲
   codepoint: U+98F2
-revision: 0eed157c41d663e4f4e1464e908eb2ddda710f622b3cbdfa51580c446101b9a4
-localizedRevision: cbb610d073461d368c91b8e8970905fe5d16193c4f78ee5510d2363713265740
+revision: d2558cc91883310a5acf98d7442d5eb808121b92f7694b046dda0c05ad4fca34
+localizedRevision: ad54d9e232b5b4c929ed8b2709f590af45d25a04bcc0baa551667dcf83a984b2
 status: approved
-claimText: After a long yawn, the child takes a drink of water. She puts the cup down before the next yawn opens
-  her mouth.
+claimText: Sitting beside a steaming tray of breakfast food, she stifles a sleepy yawn and lifts her teacup for
+  a warm morning drink.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-98f2
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:098f2-g1; strokes=kvg:098f2-s1,kvg:098f2-s2,kvg:098f2-s3,kvg:098f2-s4,kvg:098f2-s5,kvg:098f2-s6,kvg:098f2-s7,kvg:098f2-s8
+- reference: kanjivg-98f2
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:098f2-g2; strokes=kvg:098f2-s10,kvg:098f2-s11,kvg:098f2-s12,kvg:098f2-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 0eed157c41d663e4f4e1464e908eb2ddda710f622b3cbdfa51580c446101b9a4
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4dbcf59b66110fd64acd3ed596e261885f3d008ee93714d62b390da38e6c5e11
-  rationale: The child pauses the yawn to take a drink, reusing the concrete open-mouth action.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-15 Story Reviewer (97e9d7e2))
+  reviewedAt: '2026-12-14'
+  claimRevision: d2558cc91883310a5acf98d7442d5eb808121b92f7694b046dda0c05ad4fca34
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4dbcf59b66110fd64acd3ed596e261885f3d008ee93714d62b390da38e6c5e11|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4dbcf59b66110fd64acd3ed596e261885f3d008ee93714d62b390da38e6c5e11
+  rationale: 'Independently reviewed and approved (pass 15): upgraded component cues (4/12 -> 12/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -40,9 +45,18 @@ story:
   targetSelector: character[literal='飲']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-98f2
+    occurrence: kvg:098f2-g1
+    labelClaim: visual-u98df-radical-cue
+    authoredForm: 食
+    crosswalk:
+      fromCodepoint: U+98E0
+      toCodepoint: U+98DF
+      sourceAttribute: original
+      reference: kanjivg-98f2
+  - structure: kv-98f2
     occurrence: kvg:098f2-g2
     labelClaim: visual-u6b20-ka-radical
     authoredForm: 欠
     crosswalk: null
   fiction: true
-  textRevision: cbb610d073461d368c91b8e8970905fe5d16193c4f78ee5510d2363713265740
+  textRevision: ad54d9e232b5b4c929ed8b2709f590af45d25a04bcc0baa551667dcf83a984b2

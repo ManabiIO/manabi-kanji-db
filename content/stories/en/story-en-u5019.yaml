@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 候
   codepoint: U+5019
-revision: 142c49374cbc14a9dcd497b288db1950b5934f6da5dde59c14804338a27f3d69
-localizedRevision: 35f2a8616588a811075a8be6696a9a21792b6278c4c5708fda2624f8c725cd1b
+revision: ed56411cf6421329990748512c6ed0d7e18c195e398f8ba4e28ed1aec64df35e
+localizedRevision: a3b101d4e6b3505c0c593c487cf280c9d73832395ef7e7a7285aa372162e8c6d
 status: approved
-claimText: A weather vane has an arrow balanced on a vertical rod. Before the storm, the arrow swings around and
-  points straight into the wind.
+claimText: Standing on the pier, a person watches the brass arrow spin atop its vertical post to judge the coming
+  weather.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,24 +25,34 @@ evidence:
 - reference: kanjivg-5019
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05019-g3; strokes=kvg:05019-s3
+  selector: kvg:05019-g1; strokes=kvg:05019-s1,kvg:05019-s2
 - reference: kanjivg-5019
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05019-g3; strokes=kvg:05019-s3
+- reference: kanjivg-5019
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:05019-g4; strokes=kvg:05019-s10,kvg:05019-s6,kvg:05019-s7,kvg:05019-s8,kvg:05019-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 142c49374cbc14a9dcd497b288db1950b5934f6da5dde59c14804338a27f3d69
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:17d77e59f73104a6bb1500ede4797c67af361fc9c89dd6b51c3d148693ce02ab|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:17d77e59f73104a6bb1500ede4797c67af361fc9c89dd6b51c3d148693ce02ab
-  rationale: The vertical rod carries the arrow as it swings ahead of the storm, making the weather cue legible.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-11 Re-Reviewer (35d5574d))
+  reviewedAt: '2026-12-14'
+  claimRevision: ed56411cf6421329990748512c6ed0d7e18c195e398f8ba4e28ed1aec64df35e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:17d77e59f73104a6bb1500ede4797c67af361fc9c89dd6b51c3d148693ce02ab|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:17d77e59f73104a6bb1500ede4797c67af361fc9c89dd6b51c3d148693ce02ab|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:17d77e59f73104a6bb1500ede4797c67af361fc9c89dd6b51c3d148693ce02ab
+  rationale: 'Independently reviewed and approved (pass 11): upgraded component cues (6/10 -> 8/10 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='候']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
+  - structure: kv-5019
+    occurrence: kvg:05019-g1
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
   - structure: kv-5019
     occurrence: kvg:05019-g3
     labelClaim: visual-u4e28-stroke-cue
@@ -54,4 +64,4 @@ story:
     authoredForm: 矢
     crosswalk: null
   fiction: true
-  textRevision: 35f2a8616588a811075a8be6696a9a21792b6278c4c5708fda2624f8c725cd1b
+  textRevision: a3b101d4e6b3505c0c593c487cf280c9d73832395ef7e7a7285aa372162e8c6d

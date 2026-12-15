@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 訃
   codepoint: U+8A03
-revision: eeca0cd112fb552598c80254e3c94748f9f6e6be944ed718424134e6b68db038
-localizedRevision: 8740b07130da29bd7e35239892a86f512b47ca8e4a20dea0ba3649f87de9268f
+revision: 9c2ab22b9b8e6470a40ebe259e70070768d2a1c708cdaa9222b684b90b88ad20
+localizedRevision: 86cd4d87fe6ce80ad0936bd1e325fef6f48ef42070ce83223cbdcb709c644a16
 status: approved
-claimText: The editor reads every word of the obituary aloud. The final line names the friends who will gather to
-  remember the woman who died.
+claimText: When the oracle’s somber prophecy comes true, mourners dispatch solemn word to every friend—an obituary
+  announcement honoring the departed scholar.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:08a03-g1; strokes=kvg:08a03-s1,kvg:08a03-s2,kvg:08a03-s3,kvg:08a03-s4,kvg:08a03-s5,kvg:08a03-s6,kvg:08a03-s7
+- reference: kanjivg-8a03
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08a03-g3; strokes=kvg:08a03-s8,kvg:08a03-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: eeca0cd112fb552598c80254e3c94748f9f6e6be944ed718424134e6b68db038
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9739d6f49c6096a6bf9d1ecc68a4ec86541a9f9f1fbfc796ac953bb324042e64
-  rationale: Reading the final words aloud makes them a recognizable written announcement of a death.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-9 Final Reviewer (6afc6e17))
+  reviewedAt: '2026-12-14'
+  claimRevision: 9c2ab22b9b8e6470a40ebe259e70070768d2a1c708cdaa9222b684b90b88ad20
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9739d6f49c6096a6bf9d1ecc68a4ec86541a9f9f1fbfc796ac953bb324042e64|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9739d6f49c6096a6bf9d1ecc68a4ec86541a9f9f1fbfc796ac953bb324042e64
+  rationale: 'Independently reviewed and approved (pass 9): upgraded component cues (7/9 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,5 +49,10 @@ story:
     labelClaim: visual-u8a00-word
     authoredForm: 言
     crosswalk: null
+  - structure: kv-8a03
+    occurrence: kvg:08a03-g3
+    labelClaim: visual-u535c-ka-radical
+    authoredForm: 卜
+    crosswalk: null
   fiction: true
-  textRevision: 8740b07130da29bd7e35239892a86f512b47ca8e4a20dea0ba3649f87de9268f
+  textRevision: 86cd4d87fe6ce80ad0936bd1e325fef6f48ef42070ce83223cbdcb709c644a16

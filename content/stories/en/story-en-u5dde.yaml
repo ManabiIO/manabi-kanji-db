@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 州
   codepoint: U+5DDE
-revision: 73834eb2d379d6d92bc134393c3adc22100234e9cc34019969994f80ea8190d2
-localizedRevision: 5cef30eed7a204e330419fdd65940e385590cbe6f03b66f187efec163519386c
+revision: 1c527ca01d9c23ae154e6d55933b4821609f4709e608810e25da4ed9c4ced7ed
+localizedRevision: aae8b9113bdc4814ad59f612f81531e1544ac968b82ad63fcecd25c5a51eec9a
 status: approved
-claimText: Three rivers run down the map. I put a dot beside each one to mark a capital, then color each province
-  a different shade.
+claimText: Where a single broad river winds around three tiny sandbar dots on the chart, those fertile banks anchor
+  the heart of the coastal province.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-11'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,18 +29,31 @@ evidence:
 - reference: kanjivg-5dde
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05dde-g3; strokes=kvg:05dde-s3
+  selector: kvg:05dde-g2; strokes=kvg:05dde-s2
 - reference: kanjivg-5dde
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
+  selector: kvg:05dde-g3; strokes=kvg:05dde-s3
+- reference: kanjivg-5dde
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:05dde-g4; strokes=kvg:05dde-s4
+- reference: kanjivg-5dde
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
   selector: kvg:05dde-g5; strokes=kvg:05dde-s5
+- reference: kanjivg-5dde
+  claimField: story.occurrences[5]
+  supportType: exact-component-occurrence
+  selector: kvg:05dde-g6; strokes=kvg:05dde-s6
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-11'
-  claimRevision: 73834eb2d379d6d92bc134393c3adc22100234e9cc34019969994f80ea8190d2
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2abe6792bf6f3e22dd8ff801eaa388634aff099845de58ce3c69993a00f2c8c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2abe6792bf6f3e22dd8ff801eaa388634aff099845de58ce3c69993a00f2c8c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2abe6792bf6f3e22dd8ff801eaa388634aff099845de58ce3c69993a00f2c8c
-  rationale: Each of the three dots identifies a provincial capital and has a visible position beside a river.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-13 Re-Reviewer (61db69f1))
+  reviewedAt: '2026-12-14'
+  claimRevision: 1c527ca01d9c23ae154e6d55933b4821609f4709e608810e25da4ed9c4ced7ed
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2abe6792bf6f3e22dd8ff801eaa388634aff099845de58ce3c69993a00f2c8c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2abe6792bf6f3e22dd8ff801eaa388634aff099845de58ce3c69993a00f2c8c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2abe6792bf6f3e22dd8ff801eaa388634aff099845de58ce3c69993a00f2c8c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2abe6792bf6f3e22dd8ff801eaa388634aff099845de58ce3c69993a00f2c8c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2abe6792bf6f3e22dd8ff801eaa388634aff099845de58ce3c69993a00f2c8c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2abe6792bf6f3e22dd8ff801eaa388634aff099845de58ce3c69993a00f2c8c
+  rationale: 'Independently reviewed and approved (pass 13): upgraded component cues (3/6 -> 6/6 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,14 +66,29 @@ story:
     authoredForm: 丶
     crosswalk: null
   - structure: kv-5dde
+    occurrence: kvg:05dde-g2
+    labelClaim: visual-u5ddd-ka-radical
+    authoredForm: 川
+    crosswalk: null
+  - structure: kv-5dde
     occurrence: kvg:05dde-g3
     labelClaim: visual-u4e36-stroke-cue
     authoredForm: 丶
+    crosswalk: null
+  - structure: kv-5dde
+    occurrence: kvg:05dde-g4
+    labelClaim: visual-u5ddd-ka-radical
+    authoredForm: 川
     crosswalk: null
   - structure: kv-5dde
     occurrence: kvg:05dde-g5
     labelClaim: visual-u4e36-stroke-cue
     authoredForm: 丶
     crosswalk: null
+  - structure: kv-5dde
+    occurrence: kvg:05dde-g6
+    labelClaim: visual-u5ddd-ka-radical
+    authoredForm: 川
+    crosswalk: null
   fiction: true
-  textRevision: 5cef30eed7a204e330419fdd65940e385590cbe6f03b66f187efec163519386c
+  textRevision: aae8b9113bdc4814ad59f612f81531e1544ac968b82ad63fcecd25c5a51eec9a

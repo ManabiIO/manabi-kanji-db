@@ -43,6 +43,16 @@ class CorpusScreenTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "wrong or split"):
             check_scene(half_card, self.record, set())
 
+    def test_cross_parent_split_component_requires_all_matching_parts(self):
+        self.record["groups"][0]["parent"] = "branch-a"
+        self.record["groups"][1]["parent"] = "branch-b"
+        self.record["groups"][0]["attributes"] = {"element": "木", "part": "1", "number": "1"}
+        self.record["groups"][1]["attributes"] = {"element": "木", "part": "2", "number": "1"}
+        check_scene(self.card, self.record, set())
+        half_card = describe_card(self.record, [("l", "木", "")], [("tree", "tree")])
+        with self.assertRaisesRegex(ValueError, "wrong or split"):
+            check_scene(half_card, self.record, set())
+
     def test_approved_english_stories_have_no_leaks_duplicates_or_stroke_overlaps(self):
         import hashlib
         import re
@@ -51,6 +61,7 @@ class CorpusScreenTests(unittest.TestCase):
 
         root = Path(__file__).resolve().parents[1]
         cjk_ideograph = re.compile(r"[\u4e00-\u9fff]")
+        meta_talk = re.compile(r"\b(?:this kanji|mnemonic)\b", re.IGNORECASE)
         retired_compound_labels = {
             "visual-u571f-stroke-cue": "土",
             "visual-u7af9-priority-drawing": "竹",
@@ -61,6 +72,24 @@ class CorpusScreenTests(unittest.TestCase):
             "visual-u9577-priority-drawing": "長",
             "visual-u572d-stroke-cue": None,
             "visual-u4ea0-stroke-cue": "亠",
+            "visual-u975e-priority-drawing": "非",
+            "visual-u4e95-stroke-cue": "井",
+            "visual-u5de8-priority-drawing": "巨",
+            "visual-u6bcd-priority-drawing": "母",
+            "visual-u897f-priority-drawing": "西",
+            "visual-u826f-priority-drawing": "良",
+            "visual-u535c-priority-drawing": "卜",
+            "visual-u5f61-stroke-cue": None,
+            "visual-u51ab-stroke-cue": None,
+            "visual-u4e8c-stroke-cue": "二",
+            "visual-u4e09-stroke-cue": None,
+            "visual-u8eab-priority-drawing": "身",
+            "visual-u54c1-stroke-cue": None,
+            "visual-u7f36-priority-drawing": "缶",
+            "visual-u4e59-priority-drawing": "乙",
+            "visual-u76ee-stroke-cue": "目",
+            "visual-u5e7a-priority-drawing": None,
+            "visual-u5ddb-stroke-cue": None,
         }
         seen = {}
         count = 0
@@ -71,6 +100,9 @@ class CorpusScreenTests(unittest.TestCase):
             count += 1
             literal = claim["subject"]["literal"]
             text = claim["claimText"]
+            self.assertEqual(text, text.strip(), f"outer whitespace in {literal}")
+            self.assertNotIn("  ", text, f"double space in {literal}")
+            self.assertIsNone(meta_talk.search(text), f"meta-talk in story for {literal}: {text}")
             self.assertNotIn(literal, text, f"answer-revealing story for {literal}")
             self.assertIsNone(cjk_ideograph.search(text), f"untranslated kanji in English story for {literal}: {text}")
             digest = hashlib.sha256(text.encode("utf-8")).hexdigest()
