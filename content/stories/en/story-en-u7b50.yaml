@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 筐
   codepoint: U+7B50
-revision: 00cf4c4fcfb8221f9dc54a05fcb22588261167a6301ec2c6c67955f729f3e66c
-localizedRevision: 6e9b6823958955b9ac5ba13ce40ced68cf69d3c6016b1428ff20e7e44c50ac5b
+revision: 1b1c145298f1538676b0c97156660b8b5a1c2061630b55e214ba1962390b167f
+localizedRevision: de73255db00f2f28f18d2eb726466e6b3d84fb6600da8c5755c66448e66b4599
 status: approved
-claimText: Even the king carries fresh plums home in a lightweight woven bamboo basket. The tight bamboo weave keeps
-  every fruit from bruising.
+claimText: Splitting supple strips of bamboo to weave a tidy box open on the right for the king’s scrolls, the craftsperson
+  finishes a square bamboo basket.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,23 @@ evidence:
 - reference: kanjivg-7b50
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:07b50-g5; strokes=kvg:07b50-s7
+- reference: kanjivg-7b50
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:07b50-g6; strokes=kvg:07b50-s10,kvg:07b50-s11,kvg:07b50-s8,kvg:07b50-s9
+- reference: kanjivg-7b50
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:07b50-g7; strokes=kvg:07b50-s12
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 2)
-  reviewedAt: '2026-12-14'
-  claimRevision: 00cf4c4fcfb8221f9dc54a05fcb22588261167a6301ec2c6c67955f729f3e66c
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b1994d3c97473d6a90fcbc1e48fa37b89af58f1daf6d859209bda1b91f9184bd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b1994d3c97473d6a90fcbc1e48fa37b89af58f1daf6d859209bda1b91f9184bd
-  rationale: Adding the king carrying plums in a tightly woven bamboo basket improves stroke coverage and cleanly
-    retrieves bamboo basket.
+  reviewer: Antigravity independent editorial reviewer agent (0c056083)
+  reviewedAt: '2026-12-15'
+  claimRevision: 1b1c145298f1538676b0c97156660b8b5a1c2061630b55e214ba1962390b167f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b1994d3c97473d6a90fcbc1e48fa37b89af58f1daf6d859209bda1b91f9184bd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b1994d3c97473d6a90fcbc1e48fa37b89af58f1daf6d859209bda1b91f9184bd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b1994d3c97473d6a90fcbc1e48fa37b89af58f1daf6d859209bda1b91f9184bd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b1994d3c97473d6a90fcbc1e48fa37b89af58f1daf6d859209bda1b91f9184bd
+  rationale: 'Independently reviewed and approved (pass 69): upgraded component cues (10 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +58,19 @@ story:
     authoredForm: 竹
     crosswalk: null
   - structure: kv-7b50
+    occurrence: kvg:07b50-g5
+    labelClaim: visual-u531a-stroke-cue
+    authoredForm: 匚
+    crosswalk: null
+  - structure: kv-7b50
     occurrence: kvg:07b50-g6
     labelClaim: visual-u738b-king
     authoredForm: 王
     crosswalk: null
+  - structure: kv-7b50
+    occurrence: kvg:07b50-g7
+    labelClaim: visual-u531a-stroke-cue
+    authoredForm: 匚
+    crosswalk: null
   fiction: true
-  textRevision: 6e9b6823958955b9ac5ba13ce40ced68cf69d3c6016b1428ff20e7e44c50ac5b
+  textRevision: de73255db00f2f28f18d2eb726466e6b3d84fb6600da8c5755c66448e66b4599

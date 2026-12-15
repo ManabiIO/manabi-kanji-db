@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 奔
   codepoint: U+5954
-revision: 6ca85a0e26fed2835bd798d39071e1597e18433014f9e72ea447f1456930fbca
-localizedRevision: 96e25d9c25127f0ca34e1ba1be6c9f667273a271189896ad9a3ab74a27d1906f
+revision: ccc67c653ecb98ac00b0f6f73cbe784ccc28ff512393f0ffa5561f6f5c1e5ea2
+localizedRevision: e62e0e62e38c6269d2d5b7091f325b7a052bbb0ce81349e0b98c2658d8af5340
 status: approved
-claimText: Ten runners sprint to ring the big bell. The first reaches it before the rest of us are halfway up the
-  hill.
+claimText: Taking big strides past ten tense spectators with folded hands, the relay sprinter surges down the lane
+  to run at full speed.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05954-g3; strokes=kvg:05954-s4,kvg:05954-s5
+- reference: kanjivg-5954
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05954-g4; strokes=kvg:05954-s6,kvg:05954-s7,kvg:05954-s8
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 6ca85a0e26fed2835bd798d39071e1597e18433014f9e72ea447f1456930fbca
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:af8c0a10766cb19f05130eefaf91e92ff8959edf4744b0d8004c9a43a667ebd3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:af8c0a10766cb19f05130eefaf91e92ff8959edf4744b0d8004c9a43a667ebd3
-  rationale: The ten runners head toward a visible, oversized finish target at very different speeds.
+  reviewer: Antigravity independent editorial reviewer agent (76db727f)
+  reviewedAt: '2026-12-15'
+  claimRevision: ccc67c653ecb98ac00b0f6f73cbe784ccc28ff512393f0ffa5561f6f5c1e5ea2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:af8c0a10766cb19f05130eefaf91e92ff8959edf4744b0d8004c9a43a667ebd3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:af8c0a10766cb19f05130eefaf91e92ff8959edf4744b0d8004c9a43a667ebd3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:af8c0a10766cb19f05130eefaf91e92ff8959edf4744b0d8004c9a43a667ebd3
+  rationale: 'Independently reviewed and approved (pass 74): upgraded component cues (5 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u5341-ten
     authoredForm: 十
     crosswalk: null
+  - structure: kv-5954
+    occurrence: kvg:05954-g4
+    labelClaim: visual-u5efe-ka-radical
+    authoredForm: 廾
+    crosswalk: null
   fiction: true
-  textRevision: 96e25d9c25127f0ca34e1ba1be6c9f667273a271189896ad9a3ab74a27d1906f
+  textRevision: e62e0e62e38c6269d2d5b7091f325b7a052bbb0ce81349e0b98c2658d8af5340

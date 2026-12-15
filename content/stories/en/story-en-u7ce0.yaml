@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 糠
   codepoint: U+7CE0
-revision: b202ecd742dc0a4a1287b8ca480db038e33efd571f5e91556ece39398e55201b
-localizedRevision: 542d4f4771f3c373b607577c8fbc9184e8e61c29a4f4b11aa3d28bc1dc40c595
+revision: 6c581f2e72fbbccd1d65f911daedeb8e6918944b3736867109066848bb855b6a
+localizedRevision: 7dbfd06a3b0ca3f9a2dac234847b513ed8e0cdc91c860bdaf930f20b5c1f0523
 status: approved
-claimText: As we polish the rice, a fine brown powder collects below the mill. Grandma mixes the rice bran with
-  water and salt for her pickles.
+claimText: Beneath the mill shelter fitted with fine sieves to capture the powdery outer coat polished off brown
+  rice, the miller fills casks with fragrant rice bran.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-7ce0
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:07ce0-g7; strokes=kvg:07ce0-s13,kvg:07ce0-s14,kvg:07ce0-s15,kvg:07ce0-s16,kvg:07ce0-s17
+  selector: kvg:07ce0-g3; strokes=kvg:07ce0-s7,kvg:07ce0-s8,kvg:07ce0-s9
+- reference: kanjivg-7ce0
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07ce0-g5; strokes=kvg:07ce0-s10,kvg:07ce0-s11,kvg:07ce0-s12,kvg:07ce0-s13,kvg:07ce0-s14,kvg:07ce0-s15,kvg:07ce0-s16,kvg:07ce0-s17
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: b202ecd742dc0a4a1287b8ca480db038e33efd571f5e91556ece39398e55201b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:54a137fda5b805027a38cbeca0e61b03cfd785014d38eadb78c4f43b9854a318|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:54a137fda5b805027a38cbeca0e61b03cfd785014d38eadb78c4f43b9854a318
-  rationale: Fine powder from polishing rice mixed with water and salt for Grandma's pickles authentically and causally
-    retrieves rice bran.
+  reviewer: Antigravity independent editorial reviewer agent (0737d3c1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 6c581f2e72fbbccd1d65f911daedeb8e6918944b3736867109066848bb855b6a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:54a137fda5b805027a38cbeca0e61b03cfd785014d38eadb78c4f43b9854a318|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:54a137fda5b805027a38cbeca0e61b03cfd785014d38eadb78c4f43b9854a318|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:54a137fda5b805027a38cbeca0e61b03cfd785014d38eadb78c4f43b9854a318
+  rationale: 'Independently reviewed and approved (pass 75): upgraded component cues (11 -> 17/17 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: 米
     crosswalk: null
   - structure: kv-7ce0
-    occurrence: kvg:07ce0-g7
-    labelClaim: visual-u6c3a-ka-radical
-    authoredForm: 氺
+    occurrence: kvg:07ce0-g3
+    labelClaim: visual-u5e7f-shelter
+    authoredForm: 广
+    crosswalk: null
+  - structure: kv-7ce0
+    occurrence: kvg:07ce0-g5
+    labelClaim: visual-u96b6-ka-radical
+    authoredForm: 隶
     crosswalk: null
   fiction: true
-  textRevision: 542d4f4771f3c373b607577c8fbc9184e8e61c29a4f4b11aa3d28bc1dc40c595
+  textRevision: 7dbfd06a3b0ca3f9a2dac234847b513ed8e0cdc91c860bdaf930f20b5c1f0523

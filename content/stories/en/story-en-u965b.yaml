@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 陛
   codepoint: U+965B
-revision: d86a3fa2b9a1efe5fbb25ed34b6f3a841faa1b333e7c68785e15372b7d176bc2
-localizedRevision: b57057228f756682be20b9e9fbc60ccb3ed3ac1e60890b8560b51ed82a1a9b28
+revision: 9d73a3aa15548e2e681ec62acf84b648a89c4ed0e5c1ca490f137c6c69b14899
+localizedRevision: 765c59373c0b5a5ad5b48d83a2fb1f234ba49fd74d07a07585f5491bef44c8d6
 status: approved
-claimText: Broad terraces of packed soil climb the steep palace hill, supporting the grand marble stairs that rise
-  directly to the emperor’s throne—the ceremonial steps only high envoys may ascend.
+claimText: Envoys climb the terraced imperial hill to compare tribute gifts set on lacquered trays above the courtyard
+  soil before bowing at the grand steps of the throne.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,23 @@ evidence:
 - reference: kanjivg-965b
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0965b-g6; strokes=kvg:0965b-s10,kvg:0965b-s8,kvg:0965b-s9
+  selector: kvg:0965b-g1; strokes=kvg:0965b-s1,kvg:0965b-s2,kvg:0965b-s3
 - reference: kanjivg-965b
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0965b-g1; strokes=kvg:0965b-s1,kvg:0965b-s2,kvg:0965b-s3
+  selector: kvg:0965b-g3; strokes=kvg:0965b-s4,kvg:0965b-s5,kvg:0965b-s6,kvg:0965b-s7
+- reference: kanjivg-965b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0965b-g6; strokes=kvg:0965b-s10,kvg:0965b-s8,kvg:0965b-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 3)
-  reviewedAt: '2026-12-14'
-  claimRevision: d86a3fa2b9a1efe5fbb25ed34b6f3a841faa1b333e7c68785e15372b7d176bc2
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b2925069f7915f982f9dcfef5494e201e00541a96653061222438378b56584a3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b2925069f7915f982f9dcfef5494e201e00541a96653061222438378b56584a3
-  rationale: Resolves the redundant wording and awkward gloss-stuffing cleanly, with packed-soil terraces climbing
-    the palace hill to support the ceremonial steps to the emperor's throne.
+  reviewer: Antigravity independent editorial reviewer agent (f2a6593d)
+  reviewedAt: '2026-12-15'
+  claimRevision: 9d73a3aa15548e2e681ec62acf84b648a89c4ed0e5c1ca490f137c6c69b14899
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b2925069f7915f982f9dcfef5494e201e00541a96653061222438378b56584a3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b2925069f7915f982f9dcfef5494e201e00541a96653061222438378b56584a3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b2925069f7915f982f9dcfef5494e201e00541a96653061222438378b56584a3
+  rationale: 'Independently reviewed and approved (pass 70): upgraded component cues (6 -> 10/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -45,14 +49,19 @@ story:
   targetSelector: character[literal='陛']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-965b
-    occurrence: kvg:0965b-g6
-    labelClaim: visual-u571f-soil
-    authoredForm: 土
-    crosswalk: null
-  - structure: kv-965b
     occurrence: kvg:0965b-g1
     labelClaim: visual-u2ed6-ka-radical
     authoredForm: ⻖
     crosswalk: null
+  - structure: kv-965b
+    occurrence: kvg:0965b-g3
+    labelClaim: visual-u6bd4-radical-cue
+    authoredForm: 比
+    crosswalk: null
+  - structure: kv-965b
+    occurrence: kvg:0965b-g6
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
   fiction: true
-  textRevision: b57057228f756682be20b9e9fbc60ccb3ed3ac1e60890b8560b51ed82a1a9b28
+  textRevision: 765c59373c0b5a5ad5b48d83a2fb1f234ba49fd74d07a07585f5491bef44c8d6

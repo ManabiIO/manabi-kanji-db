@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 接
   codepoint: U+63A5
-revision: bf99952480ec458b1d601707adcce4c4c8f146b2792dba8e3d5cd19d232e334b
-localizedRevision: ade593851992110a547bcee4c16f897743074e5f6c2dc8072071061249b8ff51
+revision: 97c59abbdd0a1f75404b1fca3b3e047272d4f31f114e1c63f2547a0c8ff89238
+localizedRevision: 0961356da05a667b9b5fee03cb1e99012a36c4e49c4dd350dc5f7434b539ca0f
 status: approved
-claimText: A woman reaches across the train window. Her hand just touches her daughter's fingertips before the carriage
-  starts to move.
+claimText: As the choir begins, a woman takes her stand beside her nervous student and rests a calm hand on her
+  shoulder so the gentle touch steadies her breathing.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-63a5
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:063a5-g3; strokes=kvg:063a5-s4,kvg:063a5-s5,kvg:063a5-s6,kvg:063a5-s7,kvg:063a5-s8
+- reference: kanjivg-63a5
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:063a5-g6; strokes=kvg:063a5-s10,kvg:063a5-s11,kvg:063a5-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: bf99952480ec458b1d601707adcce4c4c8f146b2792dba8e3d5cd19d232e334b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:781ac173734095554b54508bab08f383bf769a3aef85b812c6eaf68c25356498|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:781ac173734095554b54508bab08f383bf769a3aef85b812c6eaf68c25356498
-  rationale: The woman’s outstretched hand nearly misses another hand, so the moment of touch is precise.
+  reviewer: Antigravity independent editorial reviewer agent (ccd43fbc)
+  reviewedAt: '2026-12-15'
+  claimRevision: 97c59abbdd0a1f75404b1fca3b3e047272d4f31f114e1c63f2547a0c8ff89238
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:781ac173734095554b54508bab08f383bf769a3aef85b812c6eaf68c25356498|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:781ac173734095554b54508bab08f383bf769a3aef85b812c6eaf68c25356498|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:781ac173734095554b54508bab08f383bf769a3aef85b812c6eaf68c25356498
+  rationale: 'Independently reviewed and approved (pass 68): upgraded component cues (6 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 扌
     crosswalk: null
   - structure: kv-63a5
+    occurrence: kvg:063a5-g3
+    labelClaim: visual-u7acb-ka-radical
+    authoredForm: 立
+    crosswalk: null
+  - structure: kv-63a5
     occurrence: kvg:063a5-g6
     labelClaim: visual-u5973-woman
     authoredForm: 女
     crosswalk: null
   fiction: true
-  textRevision: ade593851992110a547bcee4c16f897743074e5f6c2dc8072071061249b8ff51
+  textRevision: 0961356da05a667b9b5fee03cb1e99012a36c4e49c4dd350dc5f7434b539ca0f

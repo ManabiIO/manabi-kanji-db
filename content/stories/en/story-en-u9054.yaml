@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 達
   codepoint: U+9054
-revision: 3bda6a583a08e2c7d3f3feccc5bd2017109410fc104a1d312b03ae83424e07de
-localizedRevision: d0db5643e99daaf63df13bab388311b156a0a11777d5ca26803f3a2c9b41f12f
+revision: 4e7b193c24f21e54abd1bc10002235ecb73e1c094df2b00ef64b0e76a86e9368
+localizedRevision: 4c21889cb623eeb1b8dab706929ac8b8be086e7c9178a4a6027424718469f233
 status: approved
-claimText: A sheep walks along the bottom rail of the fence. At last she can reach the apple that hangs over it.
+claimText: Guiding a flock of woolly sheep on a steady walk across rich upland soil, the shepherd pushes ahead to
+  reach the upper pasture before dusk.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,24 +25,34 @@ evidence:
 - reference: kanjivg-9054
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09054-g3; strokes=kvg:09054-s4,kvg:09054-s5,kvg:09054-s6,kvg:09054-s7,kvg:09054-s8,kvg:09054-s9
+  selector: kvg:09054-g2; strokes=kvg:09054-s1,kvg:09054-s2,kvg:09054-s3
 - reference: kanjivg-9054
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09054-g3; strokes=kvg:09054-s4,kvg:09054-s5,kvg:09054-s6,kvg:09054-s7,kvg:09054-s8,kvg:09054-s9
+- reference: kanjivg-9054
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:09054-g5; strokes=kvg:09054-s10,kvg:09054-s11,kvg:09054-s12
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 3bda6a583a08e2c7d3f3feccc5bd2017109410fc104a1d312b03ae83424e07de
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4136a80fba52802eb64650813f886fc48ca672311c8ea36d12c2803b5a8b719e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4136a80fba52802eb64650813f886fc48ca672311c8ea36d12c2803b5a8b719e
-  rationale: The sheep walks the fence rail to get within reach of an apple that was previously too high.
+  reviewer: Antigravity independent editorial reviewer agent (9bd9d584)
+  reviewedAt: '2026-12-15'
+  claimRevision: 4e7b193c24f21e54abd1bc10002235ecb73e1c094df2b00ef64b0e76a86e9368
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4136a80fba52802eb64650813f886fc48ca672311c8ea36d12c2803b5a8b719e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4136a80fba52802eb64650813f886fc48ca672311c8ea36d12c2803b5a8b719e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4136a80fba52802eb64650813f886fc48ca672311c8ea36d12c2803b5a8b719e
+  rationale: 'Independently reviewed and approved (pass 74): upgraded component cues (9 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='達']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
+  - structure: kv-9054
+    occurrence: kvg:09054-g2
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
   - structure: kv-9054
     occurrence: kvg:09054-g3
     labelClaim: visual-u7f8a-sheep
@@ -53,4 +64,4 @@ story:
     authoredForm: ⻌
     crosswalk: null
   fiction: true
-  textRevision: d0db5643e99daaf63df13bab388311b156a0a11777d5ca26803f3a2c9b41f12f
+  textRevision: 4c21889cb623eeb1b8dab706929ac8b8be086e7c9178a4a6027424718469f233

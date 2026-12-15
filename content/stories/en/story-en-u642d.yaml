@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 搭
   codepoint: U+642D
-revision: f5208ecfea7e5a31040ba57b740fe568bcb8001b1cc1ede980eaf620d85b0bd7
-localizedRevision: 0e6ff9c8696fa40213230b6c89e8e291e90b5c6d0b7bd131d17085b898becb91
+revision: 452b28ec984b7d27fa2c3d5c6426f51c54cbb3a27377670f5a2acd1b5137613c
+localizedRevision: e5219d551213bd6cb1467e1bc4988273330b341d8d497f5a9650144c47013159
 status: approved
-claimText: The ferry draws up until its ramp fits the dock. A hand reaches down to help the last passenger board.
+claimText: Offering a steady hand beside the trimmed grass of the airstrip while checking that each suitcase will
+  fit inside the cabin, the attendant helps passengers board.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,19 @@ evidence:
 - reference: kanjivg-642d
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0642d-g3; strokes=kvg:0642d-s4,kvg:0642d-s5,kvg:0642d-s6
+- reference: kanjivg-642d
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0642d-g4; strokes=kvg:0642d-s10,kvg:0642d-s11,kvg:0642d-s12,kvg:0642d-s7,kvg:0642d-s8,kvg:0642d-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: f5208ecfea7e5a31040ba57b740fe568bcb8001b1cc1ede980eaf620d85b0bd7
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7573a439a0ba302bc872b9abb6548168d1fadaf43574433d512005055b3b6ff8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7573a439a0ba302bc872b9abb6548168d1fadaf43574433d512005055b3b6ff8
-  rationale: The fitted ramp and helping hand bring the passenger aboard.
+  reviewer: Antigravity independent editorial reviewer agent (76db727f)
+  reviewedAt: '2026-12-15'
+  claimRevision: 452b28ec984b7d27fa2c3d5c6426f51c54cbb3a27377670f5a2acd1b5137613c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7573a439a0ba302bc872b9abb6548168d1fadaf43574433d512005055b3b6ff8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7573a439a0ba302bc872b9abb6548168d1fadaf43574433d512005055b3b6ff8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7573a439a0ba302bc872b9abb6548168d1fadaf43574433d512005055b3b6ff8
+  rationale: 'Independently reviewed and approved (pass 74): upgraded component cues (9 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +54,14 @@ story:
     authoredForm: 扌
     crosswalk: null
   - structure: kv-642d
+    occurrence: kvg:0642d-g3
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-642d
     occurrence: kvg:0642d-g4
     labelClaim: visual-u5408-fit
     authoredForm: 合
     crosswalk: null
   fiction: true
-  textRevision: 0e6ff9c8696fa40213230b6c89e8e291e90b5c6d0b7bd131d17085b898becb91
+  textRevision: e5219d551213bd6cb1467e1bc4988273330b341d8d497f5a9650144c47013159

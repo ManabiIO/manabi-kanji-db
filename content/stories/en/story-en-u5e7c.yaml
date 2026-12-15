@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 幼
   codepoint: U+5E7C
-revision: 2b6251ea4ab458c0d661b375d8d45251a2d84d0951fab33045e91aa630230c72
-localizedRevision: 1c787ced9596fdb19ec9494ebe27c461ef8572308ee8a23fa65cd22835b50d83
+revision: 0977fc6e1be68ccc7bbe1d46d511d08eb6d62b617eabe9b13631e6b875c7f1bc
+localizedRevision: eb341b899c0764639a210de32a24c35f33bfef2471f29571c7276fb53401b9b3
 status: approved
-claimText: In childhood, it took all her strength to lift the flour sack. Years later she can lift it onto the counter
-  with one arm.
+claimText: Remembering how tying a delicate short thread took all her gentle strength when she was tiny, the tailor
+  smiles at the tender focus of early childhood.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-5e7c
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:05e7c-g1; strokes=kvg:05e7c-s1,kvg:05e7c-s2,kvg:05e7c-s3
+- reference: kanjivg-5e7c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:05e7c-g2; strokes=kvg:05e7c-s4,kvg:05e7c-s5
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 2b6251ea4ab458c0d661b375d8d45251a2d84d0951fab33045e91aa630230c72
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0da1b9e1c7266aaeaafa9e695275ed7ff850e654abef677d06ba88181ac07f65
-  rationale: The same heavy object contrasts a child's effort with the adult's later ability.
+  reviewer: Antigravity independent editorial reviewer agent (76db727f)
+  reviewedAt: '2026-12-15'
+  claimRevision: 0977fc6e1be68ccc7bbe1d46d511d08eb6d62b617eabe9b13631e6b875c7f1bc
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0da1b9e1c7266aaeaafa9e695275ed7ff850e654abef677d06ba88181ac07f65|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0da1b9e1c7266aaeaafa9e695275ed7ff850e654abef677d06ba88181ac07f65
+  rationale: 'Independently reviewed and approved (pass 74): upgraded component cues (2 -> 5/5 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -40,9 +45,14 @@ story:
   targetSelector: character[literal='幼']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-5e7c
+    occurrence: kvg:05e7c-g1
+    labelClaim: visual-u5e7a-short-thread
+    authoredForm: 幺
+    crosswalk: null
+  - structure: kv-5e7c
     occurrence: kvg:05e7c-g2
     labelClaim: visual-u529b-strength
     authoredForm: 力
     crosswalk: null
   fiction: true
-  textRevision: 1c787ced9596fdb19ec9494ebe27c461ef8572308ee8a23fa65cd22835b50d83
+  textRevision: eb341b899c0764639a210de32a24c35f33bfef2471f29571c7276fb53401b9b3

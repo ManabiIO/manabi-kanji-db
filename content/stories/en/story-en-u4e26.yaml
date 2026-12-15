@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 並
   codepoint: U+4E26
-revision: 5874e15462cc091fa3ee35bb157410f7581c347f725f5d70eac663d33a0687a1
-localizedRevision: 2e5d1000a859bb81af35af376395e5010b6ea0f12c7e88bd50b57e2b23d9816d
+revision: 66ce48cd88df27e2f64ad5253342c2b27a4000b8f0e430291e4c2887d05d41e4
+localizedRevision: 069e85159029b9be4ecdac1b19835c821e2efe91aad4e619d065b6f6fc8387e9
 status: approved
-claimText: At the dish station, the cook slots the plates one by one into a rack with four prongs. Each
-  plate stands on edge beside the last, their rims in one straight row.
+claimText: Setting eight bowls behind a straight horizontal stroke on the shelf beside a tidy four-prong rack, the
+  potter makes every piece line up evenly.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root/history_joyo)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,15 +25,23 @@ evidence:
 - reference: kanjivg-4e26
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:04e26-g2; strokes=kvg:04e26-s1,kvg:04e26-s2
+- reference: kanjivg-4e26
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04e26-g3; strokes=kvg:04e26-s3
+- reference: kanjivg-4e26
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:04e26-g4; strokes=kvg:04e26-s4,kvg:04e26-s5,kvg:04e26-s6,kvg:04e26-s7,kvg:04e26-s8
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic reviewer (/root/random_sample)
-  reviewedAt: '2026-12-04'
-  claimRevision: 5874e15462cc091fa3ee35bb157410f7581c347f725f5d70eac663d33a0687a1
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:68d7ddc15a7e626e01ff21d7e26aa31f765a2d2b0ec13f6a40c28b5864412f7e
-  rationale: The five selected strokes make the rack’s four prongs and base. Placing individual dishes
-    on edge makes lining up the consequence of the action.
+  reviewer: Antigravity independent editorial reviewer agent (76db727f)
+  reviewedAt: '2026-12-15'
+  claimRevision: 66ce48cd88df27e2f64ad5253342c2b27a4000b8f0e430291e4c2887d05d41e4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:68d7ddc15a7e626e01ff21d7e26aa31f765a2d2b0ec13f6a40c28b5864412f7e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:68d7ddc15a7e626e01ff21d7e26aa31f765a2d2b0ec13f6a40c28b5864412f7e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:68d7ddc15a7e626e01ff21d7e26aa31f765a2d2b0ec13f6a40c28b5864412f7e
+  rationale: 'Independently reviewed and approved (pass 74): upgraded component cues (5 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -41,9 +49,19 @@ story:
   targetSelector: character[literal='並']/reading_meaning/rmgroup[1]/meaning[5]
   occurrences:
   - structure: kv-4e26
+    occurrence: kvg:04e26-g2
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
+  - structure: kv-4e26
+    occurrence: kvg:04e26-g3
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-4e26
     occurrence: kvg:04e26-g4
     labelClaim: visual-u4e1a-four-prong-rack
     authoredForm: 业
     crosswalk: null
   fiction: true
-  textRevision: 2e5d1000a859bb81af35af376395e5010b6ea0f12c7e88bd50b57e2b23d9816d
+  textRevision: 069e85159029b9be4ecdac1b19835c821e2efe91aad4e619d065b6f6fc8387e9

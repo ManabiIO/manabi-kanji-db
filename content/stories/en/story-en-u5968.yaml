@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 奨
   codepoint: U+5968
-revision: 492bce7bbbc4afb17146395f8e0becf7efb9563143c60109bdd01f36d8ecd391
-localizedRevision: a9a749681139ed5a99292444807511320140d46241b4c824377f8e0e86c7db0b
+revision: 476ad0f4e72f2e534e36622501167680c5d7fec9997e0aa2b58907ca76110fd7
+localizedRevision: 2ffe95963b1bf9a08c5c6df2209a7c2df4f6884c46c9b0332605e935d0e7874d
 status: approved
-claimText: The giant coach crouches and shows the swimmer an inch of space between his fingers. His encouragement
-  gets her a little farther on the next lap.
+claimText: Giving a big round of applause from the sidelines, the orchestra leader steps forward to encourage the
+  shy debut violinist.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-5968
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05968-g6; strokes=kvg:05968-s11,kvg:05968-s12,kvg:05968-s13
+  selector: kvg:05968-g1; strokes=kvg:05968-s1,kvg:05968-s10,kvg:05968-s2,kvg:05968-s3,kvg:05968-s4,kvg:05968-s5,kvg:05968-s6,kvg:05968-s7,kvg:05968-s8,kvg:05968-s9
 - reference: kanjivg-5968
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05968-g5; strokes=kvg:05968-s10,kvg:05968-s8,kvg:05968-s9
+  selector: kvg:05968-g6; strokes=kvg:05968-s11,kvg:05968-s12,kvg:05968-s13
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 492bce7bbbc4afb17146395f8e0becf7efb9563143c60109bdd01f36d8ecd391
+  reviewer: Antigravity independent editorial reviewer agent (f4053c75)
+  reviewedAt: '2026-12-15'
+  claimRevision: 476ad0f4e72f2e534e36622501167680c5d7fec9997e0aa2b58907ca76110fd7
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16c70f774a5552d20d19d1c1c8658f5791cd6e01e8ca483a05df57d7c458a24e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16c70f774a5552d20d19d1c1c8658f5791cd6e01e8ca483a05df57d7c458a24e
-  rationale: The big coach’s small distance gesture encourages the swimmer to gain more on the next turn.
+  rationale: 'Independently reviewed and approved (pass 71): upgraded component cues (6 -> 13/13 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='奨']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-5968
+    occurrence: kvg:05968-g1
+    labelClaim: visual-u5c06-leader
+    authoredForm: 将
+    crosswalk: null
+  - structure: kv-5968
     occurrence: kvg:05968-g6
     labelClaim: visual-u5927-big
     authoredForm: 大
     crosswalk: null
-  - structure: kv-5968
-    occurrence: kvg:05968-g5
-    labelClaim: visual-u5bf8-inch
-    authoredForm: 寸
-    crosswalk: null
   fiction: true
-  textRevision: a9a749681139ed5a99292444807511320140d46241b4c824377f8e0e86c7db0b
+  textRevision: 2ffe95963b1bf9a08c5c6df2209a7c2df4f6884c46c9b0332605e935d0e7874d

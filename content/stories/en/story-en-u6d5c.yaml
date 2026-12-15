@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 浜
   codepoint: U+6D5C
-revision: ed029628a38c426b448960fe5e53cfcc30c57ccb9d8181f4e7d1850fee0d7880
-localizedRevision: 4a0aa6153ce81796991bede9fe518e0b38170ca16f4fafbb678cd8bebcc78e33
+revision: 587342ded1a93c84f96c91b6d847c882e2fd2d3d9da4d9362352a5012e26f3cb
+localizedRevision: 6596cabdd3e2c4db2c3dd6cc20a73cb96cf51bc6df1011365c01696690c3a0cd
 status: approved
-claimText: Eight footprints lead from the dunes to the water. On the beach, every second wave erases another heel
-  mark.
+claimText: Trimming eight salvaged tent stakes with an ax above a neat horizontal stroke drawn in damp sand beside
+  the lapping water, the campers stake out their stretch of beach.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-6d5c
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06d5c-g4; strokes=kvg:06d5c-s4,kvg:06d5c-s5,kvg:06d5c-s6,kvg:06d5c-s7
+- reference: kanjivg-6d5c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06d5c-g5; strokes=kvg:06d5c-s8
+- reference: kanjivg-6d5c
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:06d5c-g6; strokes=kvg:06d5c-s10,kvg:06d5c-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: ed029628a38c426b448960fe5e53cfcc30c57ccb9d8181f4e7d1850fee0d7880
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c3cade60369c1f630510dc91944326e05e7d89b0db76b7c09d2ce13d8b9026f9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c3cade60369c1f630510dc91944326e05e7d89b0db76b7c09d2ce13d8b9026f9
-  rationale: The footprints lead toward the water and disappear progressively on the beach.
+  reviewer: Antigravity independent editorial reviewer agent (9bd9d584)
+  reviewedAt: '2026-12-15'
+  claimRevision: 587342ded1a93c84f96c91b6d847c882e2fd2d3d9da4d9362352a5012e26f3cb
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c3cade60369c1f630510dc91944326e05e7d89b0db76b7c09d2ce13d8b9026f9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c3cade60369c1f630510dc91944326e05e7d89b0db76b7c09d2ce13d8b9026f9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c3cade60369c1f630510dc91944326e05e7d89b0db76b7c09d2ce13d8b9026f9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c3cade60369c1f630510dc91944326e05e7d89b0db76b7c09d2ce13d8b9026f9
+  rationale: 'Independently reviewed and approved (pass 74): upgraded component cues (5 -> 10/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 氵
     crosswalk: null
   - structure: kv-6d5c
+    occurrence: kvg:06d5c-g4
+    labelClaim: visual-u65a4-ax
+    authoredForm: 斤
+    crosswalk: null
+  - structure: kv-6d5c
+    occurrence: kvg:06d5c-g5
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-6d5c
     occurrence: kvg:06d5c-g6
     labelClaim: visual-u516b-eight
     authoredForm: 八
     crosswalk: null
   fiction: true
-  textRevision: 4a0aa6153ce81796991bede9fe518e0b38170ca16f4fafbb678cd8bebcc78e33
+  textRevision: 6596cabdd3e2c4db2c3dd6cc20a73cb96cf51bc6df1011365c01696690c3a0cd

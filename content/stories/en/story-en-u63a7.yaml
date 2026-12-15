@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 控
   codepoint: U+63A7
-revision: 70e60cbf0f793cf583c081ae34a147d2b719f2e7d3455b219c40d167f5dd1e28
-localizedRevision: e0672e6787ee8877b54a450559679af3c741efeb6ad589e8790a399ad8c29850
+revision: a088e550b2394c64aea20541f14831a38b4505859e6154e3c60bb6c7a2bc91fa
+localizedRevision: 2969b8590816761d6d956f4634b815fed5b14c7ee5675addc55f8b9f7b674c8f
 status: approved
-claimText: A hand holds back the curious puppy before it tumbles into a hole. Even then its nose hangs over the
-  edge.
+claimText: Pausing with a cautious hand above the drilled peg hole to check his joinery craft carefully before tapping
+  it in, the apprentice learns to hold back.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:063a7-g3; strokes=kvg:063a7-s4,kvg:063a7-s5,kvg:063a7-s6,kvg:063a7-s7,kvg:063a7-s8
+- reference: kanjivg-63a7
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:063a7-g7; strokes=kvg:063a7-s10,kvg:063a7-s11,kvg:063a7-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 70e60cbf0f793cf583c081ae34a147d2b719f2e7d3455b219c40d167f5dd1e28
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:070ef52a9de2315e35ea38194a07ee2a81d96d8100eb4c41976a58e4aba54652|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:070ef52a9de2315e35ea38194a07ee2a81d96d8100eb4c41976a58e4aba54652
-  rationale: A hand restrains the puppy at the hole while its nose still crosses the edge.
+  reviewer: Antigravity independent editorial reviewer agent (76db727f)
+  reviewedAt: '2026-12-15'
+  claimRevision: a088e550b2394c64aea20541f14831a38b4505859e6154e3c60bb6c7a2bc91fa
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:070ef52a9de2315e35ea38194a07ee2a81d96d8100eb4c41976a58e4aba54652|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:070ef52a9de2315e35ea38194a07ee2a81d96d8100eb4c41976a58e4aba54652|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:070ef52a9de2315e35ea38194a07ee2a81d96d8100eb4c41976a58e4aba54652
+  rationale: 'Independently reviewed and approved (pass 74): upgraded component cues (8 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u7a74-hole
     authoredForm: 穴
     crosswalk: null
+  - structure: kv-63a7
+    occurrence: kvg:063a7-g7
+    labelClaim: visual-u5de5-craft
+    authoredForm: 工
+    crosswalk: null
   fiction: true
-  textRevision: e0672e6787ee8877b54a450559679af3c741efeb6ad589e8790a399ad8c29850
+  textRevision: 2969b8590816761d6d956f4634b815fed5b14c7ee5675addc55f8b9f7b674c8f

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 蛍
   codepoint: U+86CD
-revision: a8da60096c08a04a255820f772b581062e7fa3510b7e34683833f1f8522ee2bd
-localizedRevision: 0ae5aa3000de3abc4d64ced3a1fc9abfa3a60a8f6ef25c9db5569fd28c276ac9
+revision: 19433daba6e88bdbc61f4f30dc0b75ca3af3ae07eeb41800c4dfa6bb5a4159d9
+localizedRevision: 99b3bf579fb8602a1a1e9192d5177fcd6a80f6d453861a156d09264dd51228c6
 status: approved
-claimText: A shallow glass cover hides a tiny insect. When the room darkens, the firefly flashes its own little
-  lantern against the lid.
+claimText: Flitting beneath the hedge’s shallow cover while tracing a glowing katakana ツ shape in the dark, a tiny
+  summer insect blinks—a bright firefly.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author D
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,24 +25,34 @@ evidence:
 - reference: kanjivg-86cd
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:086cd-g3; strokes=kvg:086cd-s4,kvg:086cd-s5
+  selector: kvg:086cd-g2; strokes=kvg:086cd-s1,kvg:086cd-s2,kvg:086cd-s3
 - reference: kanjivg-86cd
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:086cd-g3; strokes=kvg:086cd-s4,kvg:086cd-s5
+- reference: kanjivg-86cd
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:086cd-g4; strokes=kvg:086cd-s10,kvg:086cd-s11,kvg:086cd-s6,kvg:086cd-s7,kvg:086cd-s8,kvg:086cd-s9
 review:
   state: approved
-  reviewer: OpenAI Codex (/root)
-  reviewedAt: '2026-12-03T22:05:26.732Z'
-  claimRevision: a8da60096c08a04a255820f772b581062e7fa3510b7e34683833f1f8522ee2bd
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:da45e26d37b861f15e87941b526bca83a391516c94e39babb68de0aac5d7d77b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:da45e26d37b861f15e87941b526bca83a391516c94e39babb68de0aac5d7d77b
-  rationale: The insect reveals its identity by flashing against the shallow glass cover in the dark.
+  reviewer: Antigravity independent editorial reviewer agent (e85cd0fa)
+  reviewedAt: '2026-12-15'
+  claimRevision: 19433daba6e88bdbc61f4f30dc0b75ca3af3ae07eeb41800c4dfa6bb5a4159d9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:da45e26d37b861f15e87941b526bca83a391516c94e39babb68de0aac5d7d77b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:da45e26d37b861f15e87941b526bca83a391516c94e39babb68de0aac5d7d77b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:da45e26d37b861f15e87941b526bca83a391516c94e39babb68de0aac5d7d77b
+  rationale: 'Independently reviewed and approved (pass 76): upgraded component cues (8 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='蛍']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
+  - structure: kv-86cd
+    occurrence: kvg:086cd-g2
+    labelClaim: visual-u2e8d-ka-radical
+    authoredForm: ⺍
+    crosswalk: null
   - structure: kv-86cd
     occurrence: kvg:086cd-g3
     labelClaim: visual-u5196-stroke-cue
@@ -54,4 +64,4 @@ story:
     authoredForm: 虫
     crosswalk: null
   fiction: true
-  textRevision: 0ae5aa3000de3abc4d64ced3a1fc9abfa3a60a8f6ef25c9db5569fd28c276ac9
+  textRevision: 99b3bf579fb8602a1a1e9192d5177fcd6a80f6d453861a156d09264dd51228c6

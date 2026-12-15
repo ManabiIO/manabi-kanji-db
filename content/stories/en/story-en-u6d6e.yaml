@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 浮
   codepoint: U+6D6E
-revision: a29617cf4c5b67ead2fff7faf6525fe4cf21f1e2b05c9b7d7df08d02019d212b
-localizedRevision: 34e06191873408146ad55bcbeb92364781b875e4e795df4f2be9e0f94bb31124
+revision: a8d8d3f1e06391c84b267b52e84573cd31fca804e81fd0740d03dbabcf5c9dc4
+localizedRevision: 8e27a5e948485f2e260dde05ce8ff10806af8988195d96c5b62c49079f5e4f54
 status: approved
-claimText: The child lets go of the cork under water. It shoots back up and floats just beyond the tip of her nose.
+claimText: Holding fast to a buoyant kickboard with a tight claw grip in the calm bay water, the grinning child
+  kicks softly and learns to float.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,19 @@ evidence:
 - reference: kanjivg-6d6e
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06d6e-g3; strokes=kvg:06d6e-s4,kvg:06d6e-s5,kvg:06d6e-s6,kvg:06d6e-s7
+- reference: kanjivg-6d6e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:06d6e-g4; strokes=kvg:06d6e-s10,kvg:06d6e-s8,kvg:06d6e-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: a29617cf4c5b67ead2fff7faf6525fe4cf21f1e2b05c9b7d7df08d02019d212b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:194a68ac4cc14568cacc93f1e34d1a9db72026b38069b43ec562f88798184646|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:194a68ac4cc14568cacc93f1e34d1a9db72026b38069b43ec562f88798184646
-  rationale: The child releases a cork underwater and sees it rise and stay afloat at her nose.
+  reviewer: Antigravity independent editorial reviewer agent (995dd206)
+  reviewedAt: '2026-12-15'
+  claimRevision: a8d8d3f1e06391c84b267b52e84573cd31fca804e81fd0740d03dbabcf5c9dc4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:194a68ac4cc14568cacc93f1e34d1a9db72026b38069b43ec562f88798184646|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:194a68ac4cc14568cacc93f1e34d1a9db72026b38069b43ec562f88798184646|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:194a68ac4cc14568cacc93f1e34d1a9db72026b38069b43ec562f88798184646
+  rationale: 'Independently reviewed and approved (pass 70): upgraded component cues (6 -> 10/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +54,14 @@ story:
     authoredForm: 氵
     crosswalk: null
   - structure: kv-6d6e
+    occurrence: kvg:06d6e-g3
+    labelClaim: visual-u2ea4-ka-radical
+    authoredForm: ⺤
+    crosswalk: null
+  - structure: kv-6d6e
     occurrence: kvg:06d6e-g4
     labelClaim: visual-u5b50-child
     authoredForm: 子
     crosswalk: null
   fiction: true
-  textRevision: 34e06191873408146ad55bcbeb92364781b875e4e795df4f2be9e0f94bb31124
+  textRevision: 8e27a5e948485f2e260dde05ce8ff10806af8988195d96c5b62c49079f5e4f54

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 廠
   codepoint: U+5EE0
-revision: 6040775509731cba7840fad188e3f726b66982e1ca18ac845f62a5ec475f5a76
-localizedRevision: 3c88d7f90931915bc19f2736cb68a62b0f3047855946499bd791fe9cb42ea53e
+revision: 37895def3006556a3869c661957a176410f942451d768ce659dee889f98c3968
+localizedRevision: f5bbbae9c2b0491f1a8138665c06d7b8877d8a0ccf25e9e7c0269b0d875b42db
 status: approved
-claimText: A tiny crown hangs outside the shelter. Inside is the royal workshop, where a silversmith is making a
-  matching pair of earrings.
+claimText: Beneath a spacious shelter held in deep esteem by local guilds, artisans strike heated rivets on anvils
+  throughout the bustling workshop.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-5ee0
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05ee0-g5; strokes=kvg:05ee0-s4,kvg:05ee0-s5,kvg:05ee0-s6
+  selector: kvg:05ee0-g4; strokes=kvg:05ee0-s10,kvg:05ee0-s11,kvg:05ee0-s4,kvg:05ee0-s5,kvg:05ee0-s6,kvg:05ee0-s7,kvg:05ee0-s8,kvg:05ee0-s9
+- reference: kanjivg-5ee0
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05ee0-g9; strokes=kvg:05ee0-s12,kvg:05ee0-s13,kvg:05ee0-s14,kvg:05ee0-s15
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: 6040775509731cba7840fad188e3f726b66982e1ca18ac845f62a5ec475f5a76
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7aeacdeb705e1d05d3e91bcabd50604a8a96909e0cd5d8a9995f6eddc056b8ea|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7aeacdeb705e1d05d3e91bcabd50604a8a96909e0cd5d8a9995f6eddc056b8ea
-  rationale: A small crown sign hanging outside a shelter housing a royal silversmith cleanly binds both cues to
-    retrieve 'workshop'.
+  reviewer: Antigravity independent editorial reviewer agent (bfcf171e)
+  reviewedAt: '2026-12-15'
+  claimRevision: 37895def3006556a3869c661957a176410f942451d768ce659dee889f98c3968
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7aeacdeb705e1d05d3e91bcabd50604a8a96909e0cd5d8a9995f6eddc056b8ea|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7aeacdeb705e1d05d3e91bcabd50604a8a96909e0cd5d8a9995f6eddc056b8ea|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7aeacdeb705e1d05d3e91bcabd50604a8a96909e0cd5d8a9995f6eddc056b8ea
+  rationale: 'Independently reviewed and approved (pass 72): upgraded component cues (6 -> 15/15 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: 广
     crosswalk: null
   - structure: kv-5ee0
-    occurrence: kvg:05ee0-g5
-    labelClaim: visual-u2e8c-ka-radical
-    authoredForm: ⺌
+    occurrence: kvg:05ee0-g4
+    labelClaim: visual-u5c1a-esteem
+    authoredForm: 尚
+    crosswalk: null
+  - structure: kv-5ee0
+    occurrence: kvg:05ee0-g9
+    labelClaim: visual-u6535-strike
+    authoredForm: 攵
     crosswalk: null
   fiction: true
-  textRevision: 3c88d7f90931915bc19f2736cb68a62b0f3047855946499bd791fe9cb42ea53e
+  textRevision: f5bbbae9c2b0491f1a8138665c06d7b8877d8a0ccf25e9e7c0269b0d875b42db

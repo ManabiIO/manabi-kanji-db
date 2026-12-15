@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 嘔
   codepoint: U+5614
-revision: 010bdb250cbee6b2dcafecaff4198af38723684bb2e69c6980e409720a17584b
-localizedRevision: 5df33496829ef4f6ac90360326a25a7c9f35a3e5210c13e560a5fd27d0d7588e
+revision: 2e5ca8d1b984cc999f50fe9cebdb7e8d8342065cdb14f37292b44672a5e1d3d3
+localizedRevision: b3b7176fcd244670e398ba7872277c3aadb5e7bee3381db8447dd2ebb676622c
 status: approved
-claimText: Lifting the lid on a crate of spoiled goods at the fish wharf, the buyer covers her mouth as the sour
-  stench leaves her instantly nauseated.
+claimText: Catching the sour whiff of spoiled goods stacked inside a crate shaped like a box open on the right,
+  the deckhand pulls his collar over his mouth, suddenly nauseated.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,23 @@ evidence:
 - reference: kanjivg-5614
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05614-g3; strokes=kvg:05614-s4
+- reference: kanjivg-5614
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05614-g4; strokes=kvg:05614-s10,kvg:05614-s11,kvg:05614-s12,kvg:05614-s13,kvg:05614-s5,kvg:05614-s6,kvg:05614-s7,kvg:05614-s8,kvg:05614-s9
+- reference: kanjivg-5614
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:05614-g9; strokes=kvg:05614-s14
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (Pass-18 Story Reviewer (e8380559))
-  reviewedAt: '2026-12-14'
-  claimRevision: 010bdb250cbee6b2dcafecaff4198af38723684bb2e69c6980e409720a17584b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b6cf2bf2a7fdaae56531a091e2beede6fe412016a312a950c89f03823d69fee9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b6cf2bf2a7fdaae56531a091e2beede6fe412016a312a950c89f03823d69fee9
-  rationale: 'Independently reviewed and approved (pass 18): upgraded component cues (6/14 -> 12/14 strokes) and
-    prose clarity.'
+  reviewer: Antigravity independent editorial reviewer agent (33d601a5)
+  reviewedAt: '2026-12-15'
+  claimRevision: 2e5ca8d1b984cc999f50fe9cebdb7e8d8342065cdb14f37292b44672a5e1d3d3
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b6cf2bf2a7fdaae56531a091e2beede6fe412016a312a950c89f03823d69fee9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b6cf2bf2a7fdaae56531a091e2beede6fe412016a312a950c89f03823d69fee9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b6cf2bf2a7fdaae56531a091e2beede6fe412016a312a950c89f03823d69fee9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b6cf2bf2a7fdaae56531a091e2beede6fe412016a312a950c89f03823d69fee9
+  rationale: 'Independently reviewed and approved (pass 69): upgraded component cues (12 -> 14/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +58,19 @@ story:
     authoredForm: 口
     crosswalk: null
   - structure: kv-5614
+    occurrence: kvg:05614-g3
+    labelClaim: visual-u531a-stroke-cue
+    authoredForm: 匚
+    crosswalk: null
+  - structure: kv-5614
     occurrence: kvg:05614-g4
     labelClaim: visual-u54c1-goods
     authoredForm: 品
     crosswalk: null
+  - structure: kv-5614
+    occurrence: kvg:05614-g9
+    labelClaim: visual-u531a-stroke-cue
+    authoredForm: 匚
+    crosswalk: null
   fiction: true
-  textRevision: 5df33496829ef4f6ac90360326a25a7c9f35a3e5210c13e560a5fd27d0d7588e
+  textRevision: b3b7176fcd244670e398ba7872277c3aadb5e7bee3381db8447dd2ebb676622c

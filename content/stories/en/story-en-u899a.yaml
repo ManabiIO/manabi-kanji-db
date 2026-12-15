@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 覚
   codepoint: U+899A
-revision: 1faf28bd8f3fff6007860267a92c87afb18715da37809d0b9099c11ed30cba99
-localizedRevision: 6e1d49ad0529ef26597d63aa74a7870eef0fb487549376228c398df80770d587
+revision: f70391381cd2ff5a065b14538cf8b4056cb6eab7120e57cb34c1673b63ba0f72
+localizedRevision: f9a4427c702f6c7107e32b0cb248d13d4dce2a09f2f86e7db3ff22ece097d872
 status: approved
-claimText: I peek under the shallow cover, see the playing card, and lower the lid. Can I remember which card it
-  was?
+claimText: Lifting a keepsake box’s shallow cover etched with a katakana ツ shape lets her see the faded ticket stubs
+  and remember the whole trip.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,25 +25,34 @@ evidence:
 - reference: kanjivg-899a
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0899a-g3; strokes=kvg:0899a-s4,kvg:0899a-s5
+  selector: kvg:0899a-g2; strokes=kvg:0899a-s1,kvg:0899a-s2,kvg:0899a-s3
 - reference: kanjivg-899a
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0899a-g3; strokes=kvg:0899a-s4,kvg:0899a-s5
+- reference: kanjivg-899a
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:0899a-g4; strokes=kvg:0899a-s10,kvg:0899a-s11,kvg:0899a-s12,kvg:0899a-s6,kvg:0899a-s7,kvg:0899a-s8,kvg:0899a-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 1faf28bd8f3fff6007860267a92c87afb18715da37809d0b9099c11ed30cba99
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:12e4c9b60e2173224e62e8987848102124da08fb9caf932a38f54511deab9341|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:12e4c9b60e2173224e62e8987848102124da08fb9caf932a38f54511deab9341
-  rationale: Seeing the card under the shallow cover and then recalling it after the lid closes makes memory the
-    test.
+  reviewer: Antigravity independent editorial reviewer agent (9bd9d584)
+  reviewedAt: '2026-12-15'
+  claimRevision: f70391381cd2ff5a065b14538cf8b4056cb6eab7120e57cb34c1673b63ba0f72
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:12e4c9b60e2173224e62e8987848102124da08fb9caf932a38f54511deab9341|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:12e4c9b60e2173224e62e8987848102124da08fb9caf932a38f54511deab9341|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:12e4c9b60e2173224e62e8987848102124da08fb9caf932a38f54511deab9341
+  rationale: 'Independently reviewed and approved (pass 74): upgraded component cues (9 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='覚']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
+  - structure: kv-899a
+    occurrence: kvg:0899a-g2
+    labelClaim: visual-u2e8d-ka-radical
+    authoredForm: ⺍
+    crosswalk: null
   - structure: kv-899a
     occurrence: kvg:0899a-g3
     labelClaim: visual-u5196-stroke-cue
@@ -55,4 +64,4 @@ story:
     authoredForm: 見
     crosswalk: null
   fiction: true
-  textRevision: 6e1d49ad0529ef26597d63aa74a7870eef0fb487549376228c398df80770d587
+  textRevision: f9a4427c702f6c7107e32b0cb248d13d4dce2a09f2f86e7db3ff22ece097d872

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 賃
   codepoint: U+8CC3
-revision: b42e210ed227281c11329cdb12090df4fa3325d330d2499672251d91e11a8cb4
-localizedRevision: 43dce1c6d4c8ab6cef15563dbaf69baff872c94b76dc2e6d31e79818ccc152d9
+revision: 0f48fa8e3a4883207c08d103f414dac34a7b7828c1a1a4008f864849c40334f4
+localizedRevision: a025387681f37367085efee50572ea67a22a56ca18c8046227b5b37a3da200b8
 status: approved
-claimText: A person counts shells into the ferryman’s hand for the fare. The boat cannot leave until the last passenger
-  has paid.
+claimText: Taking a shell payment from the traveling samurai and marking the ledger with a brisk leftward sweep,
+  the ferry person logs the exact fare.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,27 @@ evidence:
 - reference: kanjivg-8cc3
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08cc3-g6; strokes=kvg:08cc3-s10,kvg:08cc3-s11,kvg:08cc3-s12,kvg:08cc3-s13,kvg:08cc3-s7,kvg:08cc3-s8,kvg:08cc3-s9
+  selector: kvg:08cc3-g2; strokes=kvg:08cc3-s1,kvg:08cc3-s2
 - reference: kanjivg-8cc3
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:08cc3-g2; strokes=kvg:08cc3-s1,kvg:08cc3-s2
+  selector: kvg:08cc3-g4; strokes=kvg:08cc3-s3
+- reference: kanjivg-8cc3
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08cc3-g5; strokes=kvg:08cc3-s4,kvg:08cc3-s5,kvg:08cc3-s6
+- reference: kanjivg-8cc3
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:08cc3-g6; strokes=kvg:08cc3-s10,kvg:08cc3-s11,kvg:08cc3-s12,kvg:08cc3-s13,kvg:08cc3-s7,kvg:08cc3-s8,kvg:08cc3-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: b42e210ed227281c11329cdb12090df4fa3325d330d2499672251d91e11a8cb4
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66c0d748f6bd152be6f8284e45d751fcd886bdb9e1999a0d551822baf9c8f02b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66c0d748f6bd152be6f8284e45d751fcd886bdb9e1999a0d551822baf9c8f02b
-  rationale: The ferryman collects shells person by person as the required fare for the ride.
+  reviewer: Antigravity independent editorial reviewer agent (9bd9d584)
+  reviewedAt: '2026-12-15'
+  claimRevision: 0f48fa8e3a4883207c08d103f414dac34a7b7828c1a1a4008f864849c40334f4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66c0d748f6bd152be6f8284e45d751fcd886bdb9e1999a0d551822baf9c8f02b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66c0d748f6bd152be6f8284e45d751fcd886bdb9e1999a0d551822baf9c8f02b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66c0d748f6bd152be6f8284e45d751fcd886bdb9e1999a0d551822baf9c8f02b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66c0d748f6bd152be6f8284e45d751fcd886bdb9e1999a0d551822baf9c8f02b
+  rationale: 'Independently reviewed and approved (pass 74): upgraded component cues (9 -> 13/13 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +53,24 @@ story:
   targetSelector: character[literal='賃']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-8cc3
-    occurrence: kvg:08cc3-g6
-    labelClaim: visual-u8c9d-shell
-    authoredForm: 貝
-    crosswalk: null
-  - structure: kv-8cc3
     occurrence: kvg:08cc3-g2
     labelClaim: visual-u4ebb-person
     authoredForm: 亻
     crosswalk: null
+  - structure: kv-8cc3
+    occurrence: kvg:08cc3-g4
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  - structure: kv-8cc3
+    occurrence: kvg:08cc3-g5
+    labelClaim: visual-u58eb-samurai
+    authoredForm: 士
+    crosswalk: null
+  - structure: kv-8cc3
+    occurrence: kvg:08cc3-g6
+    labelClaim: visual-u8c9d-shell
+    authoredForm: 貝
+    crosswalk: null
   fiction: true
-  textRevision: 43dce1c6d4c8ab6cef15563dbaf69baff872c94b76dc2e6d31e79818ccc152d9
+  textRevision: a025387681f37367085efee50572ea67a22a56ca18c8046227b5b37a3da200b8

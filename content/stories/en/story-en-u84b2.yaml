@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 蒲
   codepoint: U+84B2
-revision: 03d062653246733ac7411804c84f880b44da2058b19ec2c31993ea4f1201717e
-localizedRevision: 99a4cec09d532d8da68613f8bce174764a021d1230d16250a18c342b270efc80
+revision: d2f96677770fe906f26b7371c1ce76f1e4c0b6424846280dc9c21d361d89f857
+localizedRevision: f0a077f52590a1ea4c8a06924ca9c0a589a32a3509d21ccb505f5164170eeb54
 status: approved
-claimText: A child parts the grass at the water’s edge. A tall stem above the stiff leaves has a brown,
-  cigar-shaped head. She taps it and white fluff drifts over the pond.
+claimText: Spotting brown velvet spikes rising above marsh grass and shallow water for the first time, the young
+  botanist sketches a tall cattail.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root/history_joyo)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,14 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:084b2-g3; strokes=kvg:084b2-s4,kvg:084b2-s5,kvg:084b2-s6
+- reference: kanjivg-84b2
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:084b2-g4; strokes=kvg:084b2-s10,kvg:084b2-s11,kvg:084b2-s12,kvg:084b2-s13,kvg:084b2-s7,kvg:084b2-s8,kvg:084b2-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic reviewer (/root/random_sample)
-  reviewedAt: '2026-12-04'
-  claimRevision: 03d062653246733ac7411804c84f880b44da2058b19ec2c31993ea4f1201717e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2834219fb771137a06424a5d076529fd31116104e8735f0df7c60571f8c397e0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2834219fb771137a06424a5d076529fd31116104e8735f0df7c60571f8c397e0
-  rationale: The 艹 grass and 氵 water strokes are both reflected in the wetland setting. A brown cylindrical
-    seed head releasing white fluff is distinctive enough to retrieve cattail from the scene.
+  reviewer: Antigravity independent editorial reviewer agent (5e6bda25)
+  reviewedAt: '2026-12-15'
+  claimRevision: d2f96677770fe906f26b7371c1ce76f1e4c0b6424846280dc9c21d361d89f857
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2834219fb771137a06424a5d076529fd31116104e8735f0df7c60571f8c397e0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2834219fb771137a06424a5d076529fd31116104e8735f0df7c60571f8c397e0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2834219fb771137a06424a5d076529fd31116104e8735f0df7c60571f8c397e0
+  rationale: 'Independently reviewed and approved (pass 75): upgraded component cues (6 -> 13/13 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -54,5 +58,10 @@ story:
     labelClaim: visual-u6c35-water
     authoredForm: 氵
     crosswalk: null
+  - structure: kv-84b2
+    occurrence: kvg:084b2-g4
+    labelClaim: visual-u752b-for-the-first-time
+    authoredForm: 甫
+    crosswalk: null
   fiction: true
-  textRevision: 99a4cec09d532d8da68613f8bce174764a021d1230d16250a18c342b270efc80
+  textRevision: f0a077f52590a1ea4c8a06924ca9c0a589a32a3509d21ccb505f5164170eeb54

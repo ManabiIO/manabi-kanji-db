@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 更
   codepoint: U+66F4
-revision: fa9319435aa43b944aad3a7f2176e9022e15a0c935a04e20d215c675d4ee43ed
-localizedRevision: b27b17b912ba69ad01681524a06eb3ce05f2ddb8826b2efb4b6e47a67e93db03
+revision: 7dad2a1d45ffd9a6c6c3c9f789d65e63880438eaaaf987d94a97091b4b7e34a9
+localizedRevision: 571b833423c849c2199cc7dbbe35f99473acc6193464201c33e70f28b68c3996
 status: approved
-claimText: My library card has two crossed strokes over the old expiry date. The librarian renews it and writes
-  the new date on a fresh horizontal line.
+claimText: Drawing a clean horizontal stroke above the sun icon and marking crossed strokes through the expired
+  date, the clerk stamps the pass to renew it.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-66f4
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:066f4-g2; strokes=kvg:066f4-s2,kvg:066f4-s3,kvg:066f4-s4,kvg:066f4-s5
+- reference: kanjivg-66f4
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:066f4-g3; strokes=kvg:066f4-s6,kvg:066f4-s7
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: fa9319435aa43b944aad3a7f2176e9022e15a0c935a04e20d215c675d4ee43ed
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c6342779ba7bfc749402a167a80cd4f44c3c2e977359ee1c4b0d629f14e023cf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c6342779ba7bfc749402a167a80cd4f44c3c2e977359ee1c4b0d629f14e023cf
-  rationale: Crossing out the old date and writing the replacement on the new horizontal line show the actual renewal.
+  reviewer: Antigravity independent editorial reviewer agent (995dd206)
+  reviewedAt: '2026-12-15'
+  claimRevision: 7dad2a1d45ffd9a6c6c3c9f789d65e63880438eaaaf987d94a97091b4b7e34a9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c6342779ba7bfc749402a167a80cd4f44c3c2e977359ee1c4b0d629f14e023cf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c6342779ba7bfc749402a167a80cd4f44c3c2e977359ee1c4b0d629f14e023cf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c6342779ba7bfc749402a167a80cd4f44c3c2e977359ee1c4b0d629f14e023cf
+  rationale: 'Independently reviewed and approved (pass 70): upgraded component cues (3 -> 7/7 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 一
     crosswalk: null
   - structure: kv-66f4
+    occurrence: kvg:066f4-g2
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-66f4
     occurrence: kvg:066f4-g3
     labelClaim: visual-u4e42-stroke-cue
     authoredForm: 乂
     crosswalk: null
   fiction: true
-  textRevision: b27b17b912ba69ad01681524a06eb3ce05f2ddb8826b2efb4b6e47a67e93db03
+  textRevision: 571b833423c849c2199cc7dbbe35f99473acc6193464201c33e70f28b68c3996

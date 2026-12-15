@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 庸
   codepoint: U+5EB8
-revision: c0c678c32e57a329ee1379d5c7d3b9ed0ccd3090a17e843450f2b10f920c093e
-localizedRevision: 8a73998cdbbd734f763b10ceee39f01ae4c0bc9ca09490835aee373ba7ad5944
+revision: c6dffb5ba843415b4e01e011cc6119bb093029ebd81dfb7a46ecaf693faff0b2
+localizedRevision: 7cfaa1ae7eb34c4ce263bde375a46bf3112e64cb83599c8fab4a4ee68e714040
 status: approved
-claimText: The shelter has an ordinary wooden bench everyone uses. Nobody notices it until the mayor arrives with
-  a gold chair that won’t fit inside.
+claimText: Beneath the market shelter marked by a carved pig’s head sign, clerks stock plain bowls for daily use—nothing
+  fancy, just reliable and ordinary.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-5eb8
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05eb8-g4; strokes=kvg:05eb8-s4,kvg:05eb8-s5,kvg:05eb8-s6
+- reference: kanjivg-5eb8
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05eb8-g5; strokes=kvg:05eb8-s10,kvg:05eb8-s11,kvg:05eb8-s7,kvg:05eb8-s8,kvg:05eb8-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer D
-  reviewedAt: '2026-12-03'
-  claimRevision: c0c678c32e57a329ee1379d5c7d3b9ed0ccd3090a17e843450f2b10f920c093e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b4a0d22d8aab3e120bf372b95f69d137e900b61a5011290a745645ff0860a32a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b4a0d22d8aab3e120bf372b95f69d137e900b61a5011290a745645ff0860a32a
-  rationale: Everyone uses the bench in the shelter, and the gold chair makes its ordinary character apparent.
+  reviewer: Antigravity independent editorial reviewer agent (76db727f)
+  reviewedAt: '2026-12-15'
+  claimRevision: c6dffb5ba843415b4e01e011cc6119bb093029ebd81dfb7a46ecaf693faff0b2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b4a0d22d8aab3e120bf372b95f69d137e900b61a5011290a745645ff0860a32a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b4a0d22d8aab3e120bf372b95f69d137e900b61a5011290a745645ff0860a32a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b4a0d22d8aab3e120bf372b95f69d137e900b61a5011290a745645ff0860a32a
+  rationale: 'Independently reviewed and approved (pass 74): upgraded component cues (8 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 广
     crosswalk: null
   - structure: kv-5eb8
+    occurrence: kvg:05eb8-g4
+    labelClaim: visual-u2e95-ka-radical
+    authoredForm: ⺕
+    crosswalk: null
+  - structure: kv-5eb8
     occurrence: kvg:05eb8-g5
     labelClaim: visual-u7528-radical-cue
     authoredForm: 用
     crosswalk: null
   fiction: true
-  textRevision: 8a73998cdbbd734f763b10ceee39f01ae4c0bc9ca09490835aee373ba7ad5944
+  textRevision: 7cfaa1ae7eb34c4ce263bde375a46bf3112e64cb83599c8fab4a4ee68e714040

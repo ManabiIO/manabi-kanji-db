@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 薮
   codepoint: U+85AE
-revision: 248e9d7848c0a26db7319ee1cb3190f6fb462df4b1235d7489c2eef5a2747467
-localizedRevision: 9a0b621a860c1b61bc036557b66ca8ec7c0f5fcfcf646381013e42c7394e8ae4
+revision: ee368a8d8a177fd7e1955d899b735d6179fbd8f6593accda0a8e2622b4baac4b
+localizedRevision: 4ab56256c8b0f0e57341ed4286fa117b604acd5c8d7a3db46f8aad6dc3cceb80
 status: approved
-claimText: My cap sits at a slant after I crawl through the thicket. There are twigs in my hair and grass in my
-  ears.
+claimText: Searching for spilled rice sacks behind the dense grass, the resolute woman swings a sturdy staff to
+  strike back brambles clogging the overgrown thicket.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,23 @@ evidence:
 - reference: kanjivg-85ae
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:085ae-g7; strokes=kvg:085ae-s13,kvg:085ae-s14
+  selector: kvg:085ae-g4; strokes=kvg:085ae-s4,kvg:085ae-s5,kvg:085ae-s6,kvg:085ae-s7,kvg:085ae-s8,kvg:085ae-s9
+- reference: kanjivg-85ae
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:085ae-g5; strokes=kvg:085ae-s10,kvg:085ae-s11,kvg:085ae-s12
+- reference: kanjivg-85ae
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:085ae-g6; strokes=kvg:085ae-s13,kvg:085ae-s14,kvg:085ae-s15,kvg:085ae-s16
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: 248e9d7848c0a26db7319ee1cb3190f6fb462df4b1235d7489c2eef5a2747467
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d51f0aeea2c141a39998b6313440da92451ff367c208945456354ff581f8f1da|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d51f0aeea2c141a39998b6313440da92451ff367c208945456354ff581f8f1da
-  rationale: Emerging with a cap knocked to a slant and grass in one's ears causally anchors both cues to crawling
-    through a thicket.
+  reviewer: Antigravity independent editorial reviewer agent (bfcf171e)
+  reviewedAt: '2026-12-15'
+  claimRevision: ee368a8d8a177fd7e1955d899b735d6179fbd8f6593accda0a8e2622b4baac4b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d51f0aeea2c141a39998b6313440da92451ff367c208945456354ff581f8f1da|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d51f0aeea2c141a39998b6313440da92451ff367c208945456354ff581f8f1da|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d51f0aeea2c141a39998b6313440da92451ff367c208945456354ff581f8f1da|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d51f0aeea2c141a39998b6313440da92451ff367c208945456354ff581f8f1da
+  rationale: 'Independently reviewed and approved (pass 72): upgraded component cues (5 -> 16/16 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +58,19 @@ story:
     authoredForm: 艹
     crosswalk: null
   - structure: kv-85ae
-    occurrence: kvg:085ae-g7
-    labelClaim: visual-u20089-slanted-cap
-    authoredForm: 𠂉
+    occurrence: kvg:085ae-g4
+    labelClaim: visual-u7c73-radical-cue
+    authoredForm: 米
+    crosswalk: null
+  - structure: kv-85ae
+    occurrence: kvg:085ae-g5
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  - structure: kv-85ae
+    occurrence: kvg:085ae-g6
+    labelClaim: visual-u6535-strike
+    authoredForm: 攵
     crosswalk: null
   fiction: true
-  textRevision: 9a0b621a860c1b61bc036557b66ca8ec7c0f5fcfcf646381013e42c7394e8ae4
+  textRevision: 4ab56256c8b0f0e57341ed4286fa117b604acd5c8d7a3db46f8aad6dc3cceb80

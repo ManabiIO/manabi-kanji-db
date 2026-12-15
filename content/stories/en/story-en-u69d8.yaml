@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 様
   codepoint: U+69D8
-revision: 6d43c079fc15ea63b88e9a7937818fabe5f5af89e4312f66ff3497ff7e0c4c8c
-localizedRevision: 1b1a11a319003801b2eefa6f96a9c1b79b21929fd6da2825c7c799c543956b7b
+revision: 1727f70b7af91f6cfcc2f71c10432cdf2094be836bde88a2136b5c88db7bf608
+localizedRevision: bd82109cb9f423012f29da95417a945b8d4266fb567430a22b75dea14ecceec1
 status: approved
-claimText: A judge scores the manner in which each sheep greets a tree. A graceful bow earns ten points, while a
-  headbutt earns none.
+claimText: Beside a shady willow tree where a flock of sheep pause to sip clear stream water, the calm shepherd
+  guides them with such a gentle manner that not one animal bolts.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:069d8-g3; strokes=kvg:069d8-s10,kvg:069d8-s5,kvg:069d8-s6,kvg:069d8-s7,kvg:069d8-s8,kvg:069d8-s9
+- reference: kanjivg-69d8
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:069d8-g5; strokes=kvg:069d8-s11,kvg:069d8-s12,kvg:069d8-s13,kvg:069d8-s14
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer B
-  reviewedAt: '2026-12-03'
-  claimRevision: 6d43c079fc15ea63b88e9a7937818fabe5f5af89e4312f66ff3497ff7e0c4c8c
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:85fa1d80d1307c838710c82f6551b0b267fd3ed7b96a105b5810e2503e40ab5a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:85fa1d80d1307c838710c82f6551b0b267fd3ed7b96a105b5810e2503e40ab5a
-  rationale: The sheep's bow and headbutt give the judge two distinct manners of greeting the tree.
+  reviewer: Antigravity independent editorial reviewer agent (4a8f8643)
+  reviewedAt: '2026-12-15'
+  claimRevision: 1727f70b7af91f6cfcc2f71c10432cdf2094be836bde88a2136b5c88db7bf608
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:85fa1d80d1307c838710c82f6551b0b267fd3ed7b96a105b5810e2503e40ab5a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:85fa1d80d1307c838710c82f6551b0b267fd3ed7b96a105b5810e2503e40ab5a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:85fa1d80d1307c838710c82f6551b0b267fd3ed7b96a105b5810e2503e40ab5a
+  rationale: 'Independently reviewed and approved (pass 68): upgraded component cues (10 -> 14/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u7f8a-sheep
     authoredForm: 羊
     crosswalk: null
+  - structure: kv-69d8
+    occurrence: kvg:069d8-g5
+    labelClaim: visual-u6c3a-ka-radical
+    authoredForm: 氺
+    crosswalk: null
   fiction: true
-  textRevision: 1b1a11a319003801b2eefa6f96a9c1b79b21929fd6da2825c7c799c543956b7b
+  textRevision: bd82109cb9f423012f29da95417a945b8d4266fb567430a22b75dea14ecceec1

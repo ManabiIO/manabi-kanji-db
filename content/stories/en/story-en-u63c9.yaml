@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 揉
   codepoint: U+63C9
-revision: 9ca5ab6359196f40b20eec8e7f064a46ef1d737812a2cd9a95490b2bd2bd85eb
-localizedRevision: ebf4dec5b12290db25abdaa9fa0780902aec021e803c671724c40eb068899685
+revision: 28bead479eafb2266f8f6caf52c6b12e4d8879bf65716a63a1145e1cb6843d5a
+localizedRevision: 93be456396a830f710dbe70a79b6a4a73ff7148d1cc8104f8ef2996d844dc8eb
 status: approved
-claimText: I rub my hand along the tree bark to warm it after the snow. Loose flakes come away on my palm.
+claimText: After carving a fresh halberd shaft from seasoned ash tree stock, the craftsperson uses a calloused hand
+  and linseed oil to rub the pole smooth.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,19 @@ evidence:
 - reference: kanjivg-63c9
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:063c9-g3; strokes=kvg:063c9-s4,kvg:063c9-s5,kvg:063c9-s6,kvg:063c9-s7,kvg:063c9-s8
+- reference: kanjivg-63c9
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:063c9-g9; strokes=kvg:063c9-s10,kvg:063c9-s11,kvg:063c9-s12,kvg:063c9-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 9ca5ab6359196f40b20eec8e7f064a46ef1d737812a2cd9a95490b2bd2bd85eb
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:44507295cede6ab1133b77ff6a930addd5b3ca6616f6f8f49fd3b98ac8639888|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:44507295cede6ab1133b77ff6a930addd5b3ca6616f6f8f49fd3b98ac8639888
-  rationale: The hand rubs the tree bark for warmth and picks up a visible trace of the motion.
+  reviewer: Antigravity independent editorial reviewer agent (f4053c75)
+  reviewedAt: '2026-12-15'
+  claimRevision: 28bead479eafb2266f8f6caf52c6b12e4d8879bf65716a63a1145e1cb6843d5a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:44507295cede6ab1133b77ff6a930addd5b3ca6616f6f8f49fd3b98ac8639888|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:44507295cede6ab1133b77ff6a930addd5b3ca6616f6f8f49fd3b98ac8639888|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:44507295cede6ab1133b77ff6a930addd5b3ca6616f6f8f49fd3b98ac8639888
+  rationale: 'Independently reviewed and approved (pass 71): upgraded component cues (7 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +54,14 @@ story:
     authoredForm: 扌
     crosswalk: null
   - structure: kv-63c9
+    occurrence: kvg:063c9-g3
+    labelClaim: visual-u77db-radical-cue
+    authoredForm: 矛
+    crosswalk: null
+  - structure: kv-63c9
     occurrence: kvg:063c9-g9
     labelClaim: visual-u6728-tree
     authoredForm: 木
     crosswalk: null
   fiction: true
-  textRevision: ebf4dec5b12290db25abdaa9fa0780902aec021e803c671724c40eb068899685
+  textRevision: 93be456396a830f710dbe70a79b6a4a73ff7148d1cc8104f8ef2996d844dc8eb

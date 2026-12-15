@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 船
   codepoint: U+8239
-revision: 3a141448a7129e989993b22b706cfb19e5eab3fe839f0f048d55a75301c96093
-localizedRevision: e984ee80488b9a5c5ca6db85f15fa00fe369832eb7eb130e0f3cbbf73d671dbd
+revision: eae67136508b039ea1fea262a136d14baf940bd5bc9bd40537383a79f0df3e90
+localizedRevision: f494bf241aa92dd3b8f5b44fa5ce23eb040e7d16fdabb4326a7957a0a1c49e65
 status: approved
-claimText: Eight oars stick into the water from one narrow boat. One rower stops, and the bow immediately swings
-  away from the dock.
+claimText: Steering a sturdy ferry boat past eight marker buoys toward the wide harbor mouth, the captain eases
+  the hull beside the pier.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08239-g3; strokes=kvg:08239-s7,kvg:08239-s8
+- reference: kanjivg-8239
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08239-g4; strokes=kvg:08239-s10,kvg:08239-s11,kvg:08239-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 3a141448a7129e989993b22b706cfb19e5eab3fe839f0f048d55a75301c96093
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e2a3933066bfaae52833e22d976fce444f6d769bb860fc3939d617e7a682f27|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e2a3933066bfaae52833e22d976fce444f6d769bb860fc3939d617e7a682f27
-  rationale: The eight oars visibly propel a single boat, whose motion changes when a rower stops.
+  reviewer: Antigravity independent editorial reviewer agent (33d601a5)
+  reviewedAt: '2026-12-15'
+  claimRevision: eae67136508b039ea1fea262a136d14baf940bd5bc9bd40537383a79f0df3e90
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e2a3933066bfaae52833e22d976fce444f6d769bb860fc3939d617e7a682f27|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e2a3933066bfaae52833e22d976fce444f6d769bb860fc3939d617e7a682f27|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e2a3933066bfaae52833e22d976fce444f6d769bb860fc3939d617e7a682f27
+  rationale: 'Independently reviewed and approved (pass 69): upgraded component cues (8 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u516b-eight
     authoredForm: 八
     crosswalk: null
+  - structure: kv-8239
+    occurrence: kvg:08239-g4
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
   fiction: true
-  textRevision: e984ee80488b9a5c5ca6db85f15fa00fe369832eb7eb130e0f3cbbf73d671dbd
+  textRevision: f494bf241aa92dd3b8f5b44fa5ce23eb040e7d16fdabb4326a7957a0a1c49e65

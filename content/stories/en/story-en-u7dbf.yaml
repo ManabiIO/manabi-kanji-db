@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 綿
   codepoint: U+7DBF
-revision: 60d9d2f8210226ef0a39afa80208b827434d13f5a8cbe17193e38f80092c6a50
-localizedRevision: 96124cb03991c4cea2dea8c4fe42599396f8f6f12ea0af39095fde75b40287b1
+revision: 0de71d6ad7e85f0673f45d5dc600a210ce61128bde13d618678d256b499cf272
+localizedRevision: 43cd6fd35238c3b97d7d75ced41cdea887ee421d12a87f8a8e7d35763aac8e40
 status: approved
-claimText: A spinner twists white cotton into thread. Its little soft tufts vanish one by one as the spool fills.
+claimText: Spinning fluffy white bolls into smooth thread and weaving it into soft summer cloth, the mill turns
+  raw harvest into breathable cotton.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:07dbf-g3; strokes=kvg:07dbf-s10,kvg:07dbf-s11,kvg:07dbf-s7,kvg:07dbf-s8,kvg:07dbf-s9
+- reference: kanjivg-7dbf
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07dbf-g6; strokes=kvg:07dbf-s12,kvg:07dbf-s13,kvg:07dbf-s14
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 60d9d2f8210226ef0a39afa80208b827434d13f5a8cbe17193e38f80092c6a50
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f5cfc8b7a8d3adf3faad6695934e647164574ca9fc63ca1514b16d5afcd9f176|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f5cfc8b7a8d3adf3faad6695934e647164574ca9fc63ca1514b16d5afcd9f176
-  rationale: A spinner's white cotton tufts visibly become thread on the spool.
+  reviewer: Antigravity independent editorial reviewer agent (76db727f)
+  reviewedAt: '2026-12-15'
+  claimRevision: 0de71d6ad7e85f0673f45d5dc600a210ce61128bde13d618678d256b499cf272
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f5cfc8b7a8d3adf3faad6695934e647164574ca9fc63ca1514b16d5afcd9f176|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f5cfc8b7a8d3adf3faad6695934e647164574ca9fc63ca1514b16d5afcd9f176|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f5cfc8b7a8d3adf3faad6695934e647164574ca9fc63ca1514b16d5afcd9f176
+  rationale: 'Independently reviewed and approved (pass 74): upgraded component cues (11 -> 14/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -52,5 +58,10 @@ story:
     labelClaim: visual-u767d-white
     authoredForm: 白
     crosswalk: null
+  - structure: kv-7dbf
+    occurrence: kvg:07dbf-g6
+    labelClaim: visual-u5dfe-radical-cue
+    authoredForm: 巾
+    crosswalk: null
   fiction: true
-  textRevision: 96124cb03991c4cea2dea8c4fe42599396f8f6f12ea0af39095fde75b40287b1
+  textRevision: 43cd6fd35238c3b97d7d75ced41cdea887ee421d12a87f8a8e7d35763aac8e40

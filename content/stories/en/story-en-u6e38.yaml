@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 游
   codepoint: U+6E38
-revision: 37f7561b59be3a96439af0a4602322b1b9c745ece34c229bf1c793d3b7c4daa4
-localizedRevision: 26f66712ae2b628bfb99632e132344c0e2b80f20d496c0cdcac5d9944ce16bc3
+revision: ccfff8dc6b52f79066af22656e08f3b488aab339418bebd88f35ff7009d85193
+localizedRevision: b90896d3e836c090be949647e2bc19007664a40b04a27c3ebe4ce94509a9b664
 status: approved
-claimText: A child slips into the water and begins to swim. I follow the little trail of bubbles to the other side.
+claimText: Wearing a bright slanted cap beside the pool water, the coach points out the lane direction as the grinning
+  child kicks off to swim.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,23 @@ evidence:
 - reference: kanjivg-6e38
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06e38-g3; strokes=kvg:06e38-s4,kvg:06e38-s5,kvg:06e38-s6,kvg:06e38-s7
+- reference: kanjivg-6e38
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06e38-g7; strokes=kvg:06e38-s8,kvg:06e38-s9
+- reference: kanjivg-6e38
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:06e38-g8; strokes=kvg:06e38-s10,kvg:06e38-s11,kvg:06e38-s12
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 37f7561b59be3a96439af0a4602322b1b9c745ece34c229bf1c793d3b7c4daa4
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f14ed24b9be8282bf3e0047270b763b89f39ca2839e1a0f1bc9d4c6374b026c8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f14ed24b9be8282bf3e0047270b763b89f39ca2839e1a0f1bc9d4c6374b026c8
-  rationale: The child entering the water leaves a distinct trail of swimming bubbles.
+  reviewer: Antigravity independent editorial reviewer agent (0737d3c1)
+  reviewedAt: '2026-12-15'
+  claimRevision: ccfff8dc6b52f79066af22656e08f3b488aab339418bebd88f35ff7009d85193
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f14ed24b9be8282bf3e0047270b763b89f39ca2839e1a0f1bc9d4c6374b026c8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f14ed24b9be8282bf3e0047270b763b89f39ca2839e1a0f1bc9d4c6374b026c8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f14ed24b9be8282bf3e0047270b763b89f39ca2839e1a0f1bc9d4c6374b026c8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f14ed24b9be8282bf3e0047270b763b89f39ca2839e1a0f1bc9d4c6374b026c8
+  rationale: 'Independently reviewed and approved (pass 75): upgraded component cues (6 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +58,19 @@ story:
     authoredForm: 氵
     crosswalk: null
   - structure: kv-6e38
+    occurrence: kvg:06e38-g3
+    labelClaim: visual-u65b9-direction
+    authoredForm: 方
+    crosswalk: null
+  - structure: kv-6e38
+    occurrence: kvg:06e38-g7
+    labelClaim: visual-u20089-slanted-cap
+    authoredForm: 𠂉
+    crosswalk: null
+  - structure: kv-6e38
     occurrence: kvg:06e38-g8
     labelClaim: visual-u5b50-child
     authoredForm: 子
     crosswalk: null
   fiction: true
-  textRevision: 26f66712ae2b628bfb99632e132344c0e2b80f20d496c0cdcac5d9944ce16bc3
+  textRevision: b90896d3e836c090be949647e2bc19007664a40b04a27c3ebe4ce94509a9b664

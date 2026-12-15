@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 踏
   codepoint: U+8E0F
-revision: ce95a654138c02183c6363495140cf69f31b8987fc8079935bdf60c0cd4dfa25
-localizedRevision: 090d29ca163bc8c25c722fda78b64e7b9d5ec8ce9976f722b8c5582092fb8647
+revision: 4c8431d24dc4c1c02986e54592881723ae4110e2c8306baa2fad7ab92d3eaa85
+localizedRevision: 24bb6882f59aeb88944bf4c78c78e023d4a61e0f6e0b4595b5ed366b2cdcfb6e
 status: approved
-claimText: My bare foot hovers over the stepping stone. I miss it by an inch and step straight into the cold water.
+claimText: Testing the sun-warmed puddles of shallow water with a careful bare foot, the gardener takes a firm step
+  across the mossy pavers.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08e0f-g4; strokes=kvg:08e0f-s10,kvg:08e0f-s11,kvg:08e0f-s8,kvg:08e0f-s9
+- reference: kanjivg-8e0f
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08e0f-g5; strokes=kvg:08e0f-s12,kvg:08e0f-s13,kvg:08e0f-s14,kvg:08e0f-s15
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: ce95a654138c02183c6363495140cf69f31b8987fc8079935bdf60c0cd4dfa25
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c55350a95daf6ca6f7f5737eaf71117eab21a65fac380354803f7b89e798bd09|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c55350a95daf6ca6f7f5737eaf71117eab21a65fac380354803f7b89e798bd09
-  rationale: The bare foot misses the stone and steps straight into water, showing an actual misplaced step.
+  reviewer: Antigravity independent editorial reviewer agent (995dd206)
+  reviewedAt: '2026-12-15'
+  claimRevision: 4c8431d24dc4c1c02986e54592881723ae4110e2c8306baa2fad7ab92d3eaa85
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c55350a95daf6ca6f7f5737eaf71117eab21a65fac380354803f7b89e798bd09|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c55350a95daf6ca6f7f5737eaf71117eab21a65fac380354803f7b89e798bd09|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c55350a95daf6ca6f7f5737eaf71117eab21a65fac380354803f7b89e798bd09
+  rationale: 'Independently reviewed and approved (pass 70): upgraded component cues (11 -> 15/15 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -52,5 +58,10 @@ story:
     labelClaim: visual-u6c34-water
     authoredForm: 水
     crosswalk: null
+  - structure: kv-8e0f
+    occurrence: kvg:08e0f-g5
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
   fiction: true
-  textRevision: 090d29ca163bc8c25c722fda78b64e7b9d5ec8ce9976f722b8c5582092fb8647
+  textRevision: 24bb6882f59aeb88944bf4c78c78e023d4a61e0f6e0b4595b5ed366b2cdcfb6e

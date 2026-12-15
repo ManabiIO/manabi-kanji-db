@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 遅
   codepoint: U+9045
-revision: 8a9d39541ebc9660df2486ca8bba7b57618fd388415e0b8d19c8bbb43f8b7ba6
-localizedRevision: 2a0593deaf755e7b64a35ae2cf01f4b55ef455289917f2978d9d31bc970658d0
+revision: 0b20bf8c3ce6a2ff959210c6d0e1261c17544d43c9c17bf5ac7738c94457a713
+localizedRevision: 3aefeed7be25a0c6b52b0f4a39850c4024ae024c1740b10ea0ed42c402e64331
 status: approved
-claimText: A sheep walks so slowly across the bridge that a snail overtakes it, stops for lunch, and still gets
-  to the far bank first.
+claimText: Herding a stubborn sheep that pauses beneath every roadside awning makes the courier’s afternoon walk
+  painfully slow.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,24 +25,34 @@ evidence:
 - reference: kanjivg-9045
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09045-g3; strokes=kvg:09045-s4,kvg:09045-s5,kvg:09045-s6,kvg:09045-s7,kvg:09045-s8,kvg:09045-s9
+  selector: kvg:09045-g2; strokes=kvg:09045-s1,kvg:09045-s2,kvg:09045-s3
 - reference: kanjivg-9045
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09045-g3; strokes=kvg:09045-s4,kvg:09045-s5,kvg:09045-s6,kvg:09045-s7,kvg:09045-s8,kvg:09045-s9
+- reference: kanjivg-9045
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:09045-g5; strokes=kvg:09045-s10,kvg:09045-s11,kvg:09045-s12
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer B
-  reviewedAt: '2026-12-03'
-  claimRevision: 8a9d39541ebc9660df2486ca8bba7b57618fd388415e0b8d19c8bbb43f8b7ba6
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1cdd6a100f2415de7e4b9311db234529fd7774a1bf5f36cc509492484acebf04|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1cdd6a100f2415de7e4b9311db234529fd7774a1bf5f36cc509492484acebf04
-  rationale: The sheep's walking pace is visibly slow compared with even the snail.
+  reviewer: Antigravity independent editorial reviewer agent (e85cd0fa)
+  reviewedAt: '2026-12-15'
+  claimRevision: 0b20bf8c3ce6a2ff959210c6d0e1261c17544d43c9c17bf5ac7738c94457a713
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1cdd6a100f2415de7e4b9311db234529fd7774a1bf5f36cc509492484acebf04|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1cdd6a100f2415de7e4b9311db234529fd7774a1bf5f36cc509492484acebf04|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1cdd6a100f2415de7e4b9311db234529fd7774a1bf5f36cc509492484acebf04
+  rationale: 'Independently reviewed and approved (pass 76): upgraded component cues (9 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='遅']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-9045
+    occurrence: kvg:09045-g2
+    labelClaim: visual-u5c38-ka-radical
+    authoredForm: 尸
+    crosswalk: null
   - structure: kv-9045
     occurrence: kvg:09045-g3
     labelClaim: visual-u7f8a-sheep
@@ -54,4 +64,4 @@ story:
     authoredForm: ⻌
     crosswalk: null
   fiction: true
-  textRevision: 2a0593deaf755e7b64a35ae2cf01f4b55ef455289917f2978d9d31bc970658d0
+  textRevision: 3aefeed7be25a0c6b52b0f4a39850c4024ae024c1740b10ea0ed42c402e64331

@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 可
   codepoint: U+53EF
-revision: a68b9d5a8fd78a738934d3851776a456c46c17ff45de79b282e17cb1637cb99f
-localizedRevision: cefeda7b540f512b21fb7d77e2d268cf108bce585c8da1befb82904cc375f04a
+revision: be486f66c1bfd143cf557f44521c77c72863b2960f8fff1be834785448a1ae51
+localizedRevision: 287097179270c8209f3448568ef88494f2e779c5ca5287052bf4fea5e05d2e0b
 status: approved
-claimText: I open my mouth to ask for approval. The jeweler turns the design once more, then says I can begin.
+claimText: Touring the quiet city block before clearing his throat and opening his mouth, the inspector voices full
+  approval for the new plaza.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,14 +25,23 @@ evidence:
 - reference: kanjivg-53ef
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:053ef-g1; strokes=kvg:053ef-s1
+- reference: kanjivg-53ef
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:053ef-g3; strokes=kvg:053ef-s2,kvg:053ef-s3,kvg:053ef-s4
+- reference: kanjivg-53ef
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:053ef-g4; strokes=kvg:053ef-s5
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: a68b9d5a8fd78a738934d3851776a456c46c17ff45de79b282e17cb1637cb99f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:39e1a3c15525fae4a59c57848d3dff539aeb5298d3ff9ac266587d708a639326
-  rationale: A spoken request made with the mouth leads to a clear grant of approval.
+  reviewer: Antigravity independent editorial reviewer agent (103f9ac6)
+  reviewedAt: '2026-12-15'
+  claimRevision: be486f66c1bfd143cf557f44521c77c72863b2960f8fff1be834785448a1ae51
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:39e1a3c15525fae4a59c57848d3dff539aeb5298d3ff9ac266587d708a639326|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:39e1a3c15525fae4a59c57848d3dff539aeb5298d3ff9ac266587d708a639326|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:39e1a3c15525fae4a59c57848d3dff539aeb5298d3ff9ac266587d708a639326
+  rationale: 'Independently reviewed and approved (pass 73): upgraded component cues (3 -> 5/5 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -39,9 +49,19 @@ story:
   targetSelector: character[literal='可']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-53ef
+    occurrence: kvg:053ef-g1
+    labelClaim: visual-u4e01-city-block
+    authoredForm: 丁
+    crosswalk: null
+  - structure: kv-53ef
     occurrence: kvg:053ef-g3
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-53ef
+    occurrence: kvg:053ef-g4
+    labelClaim: visual-u4e01-city-block
+    authoredForm: 丁
+    crosswalk: null
   fiction: true
-  textRevision: cefeda7b540f512b21fb7d77e2d268cf108bce585c8da1befb82904cc375f04a
+  textRevision: 287097179270c8209f3448568ef88494f2e779c5ca5287052bf4fea5e05d2e0b

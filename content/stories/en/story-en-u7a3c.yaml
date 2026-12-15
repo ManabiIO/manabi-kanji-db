@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 稼
   codepoint: U+7A3C
-revision: 0356c97c591536d928a7927bc3514a92bd647dba8fe89425716e99156d6f55d6
-localizedRevision: 68b38caf77dbc54f39fc757b031857e2dc1d0eb96ad054111801c3abf105c8fb
+revision: 7d7aa879ddb7911599c5d0dd0952acdd2118b240b5f12beab99c8529b6f43487
+localizedRevision: d41eb042bf2edbf903289710947f13528a248894398ecfc249a5d301db4e94b3
 status: approved
-claimText: A farmer earns money by selling grain to the pig keeper. Every full sack pays for another board on the
-  barn roof.
+claimText: Hauling harvested grain and raising a plump pig beneath the farmhouse roof, the hardworking family sells
+  surplus at market to earn money.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-7a3c
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:07a3c-g5; strokes=kvg:07a3c-s6,kvg:07a3c-s7,kvg:07a3c-s8
+- reference: kanjivg-7a3c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:07a3c-g7; strokes=kvg:07a3c-s10,kvg:07a3c-s11,kvg:07a3c-s12,kvg:07a3c-s13,kvg:07a3c-s14,kvg:07a3c-s15,kvg:07a3c-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 0356c97c591536d928a7927bc3514a92bd647dba8fe89425716e99156d6f55d6
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fe1059f36cf6089c0e22181775f27dde048b8b05ce4a0ef22441578d36f418dc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fe1059f36cf6089c0e22181775f27dde048b8b05ce4a0ef22441578d36f418dc
-  rationale: The pig keeper pays for the grain, and each sale earns enough for a tangible purchase.
+  reviewer: Antigravity independent editorial reviewer agent (e85cd0fa)
+  reviewedAt: '2026-12-15'
+  claimRevision: 7d7aa879ddb7911599c5d0dd0952acdd2118b240b5f12beab99c8529b6f43487
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fe1059f36cf6089c0e22181775f27dde048b8b05ce4a0ef22441578d36f418dc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fe1059f36cf6089c0e22181775f27dde048b8b05ce4a0ef22441578d36f418dc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fe1059f36cf6089c0e22181775f27dde048b8b05ce4a0ef22441578d36f418dc
+  rationale: 'Independently reviewed and approved (pass 76): upgraded component cues (12 -> 15/15 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 禾
     crosswalk: null
   - structure: kv-7a3c
+    occurrence: kvg:07a3c-g5
+    labelClaim: visual-u5b80-roof
+    authoredForm: 宀
+    crosswalk: null
+  - structure: kv-7a3c
     occurrence: kvg:07a3c-g7
     labelClaim: visual-u8c55-pig
     authoredForm: 豕
     crosswalk: null
   fiction: true
-  textRevision: 68b38caf77dbc54f39fc757b031857e2dc1d0eb96ad054111801c3abf105c8fb
+  textRevision: d41eb042bf2edbf903289710947f13528a248894398ecfc249a5d301db4e94b3

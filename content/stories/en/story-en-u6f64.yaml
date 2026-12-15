@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 潤
   codepoint: U+6F64
-revision: 6df2c7ac4fa0837df8f65f25764866e6a2c3e2e2fb6384ca8fe3651cfcf2a88b
-localizedRevision: e5f9f8f4e755bf3b30c8a19f6d2c2af8c74c2c4d86955f7133e0977525484221
+revision: c0aa12b489ea5c6b3e6c3d2d93d0fe10f2a362696396ac20e3eb9cfcb04cbacd
+localizedRevision: 2c54f454f2e9674c27e6caf587bd7362b005c9f46563862681ae90af537d79b6
 status: approved
-claimText: Water splashes through the open gate and wets the bottom step. The dry footprints above it show how far
-  the surge reached.
+claimText: As clear canal water spills through the royal gate where the king inspects his garden sluice, cool spray
+  leaves the mossy courtyard floor richly wet.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06f64-g3; strokes=kvg:06f64-s10,kvg:06f64-s11,kvg:06f64-s4,kvg:06f64-s5,kvg:06f64-s6,kvg:06f64-s7,kvg:06f64-s8,kvg:06f64-s9
+- reference: kanjivg-6f64
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06f64-g6; strokes=kvg:06f64-s12,kvg:06f64-s13,kvg:06f64-s14,kvg:06f64-s15
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 6df2c7ac4fa0837df8f65f25764866e6a2c3e2e2fb6384ca8fe3651cfcf2a88b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c8911e941879146da0997d75402cb807b92730886ca0e7ba85cf541d9ca52a73|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c8911e941879146da0997d75402cb807b92730886ca0e7ba85cf541d9ca52a73
-  rationale: The water comes through the gate and a distinct wet step shows its reach.
+  reviewer: Antigravity independent editorial reviewer agent (995dd206)
+  reviewedAt: '2026-12-15'
+  claimRevision: c0aa12b489ea5c6b3e6c3d2d93d0fe10f2a362696396ac20e3eb9cfcb04cbacd
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c8911e941879146da0997d75402cb807b92730886ca0e7ba85cf541d9ca52a73|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c8911e941879146da0997d75402cb807b92730886ca0e7ba85cf541d9ca52a73|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c8911e941879146da0997d75402cb807b92730886ca0e7ba85cf541d9ca52a73
+  rationale: 'Independently reviewed and approved (pass 70): upgraded component cues (11 -> 15/15 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u9580-gate
     authoredForm: 門
     crosswalk: null
+  - structure: kv-6f64
+    occurrence: kvg:06f64-g6
+    labelClaim: visual-u738b-king
+    authoredForm: 王
+    crosswalk: null
   fiction: true
-  textRevision: e5f9f8f4e755bf3b30c8a19f6d2c2af8c74c2c4d86955f7133e0977525484221
+  textRevision: 2c54f454f2e9674c27e6caf587bd7362b005c9f46563862681ae90af537d79b6

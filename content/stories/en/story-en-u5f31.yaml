@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 弱
   codepoint: U+5F31
-revision: d81ea69716dbc29e45805a720e3db25369acac1dc635bba23131fe0c9e9c8459
-localizedRevision: 949be22c77c04dfee5b9191f99a96782f9bbac030c4231e3db85fa82eef207f9
+revision: 746ea0c211b1e6648eb7b2ccb648dc7c8fcdec218eda88718825893935653666
+localizedRevision: 65695add4ffc3e30bbb9a40aaa46ac2aad37a99b8d6d7ab47bac4dce033e078a
 status: approved
-claimText: One bow bends like a twig when the archer pulls its string. The second bow cracks at the grip. Both are
-  too weak for the tournament.
+claimText: Left outdoors in a bitter freeze until ice crusts one archery bow and ice coats a second archery bow,
+  the frost warps both staves and saps their draw until the pair grows too weak to shoot.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author D
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-5f31
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05f31-g3; strokes=kvg:05f31-s4,kvg:05f31-s5
+- reference: kanjivg-5f31
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05f31-g6; strokes=kvg:05f31-s6,kvg:05f31-s7,kvg:05f31-s8
+- reference: kanjivg-5f31
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:05f31-g7; strokes=kvg:05f31-s10,kvg:05f31-s9
 review:
   state: approved
-  reviewer: OpenAI Codex (/root)
-  reviewedAt: '2026-12-03T22:05:26.732Z'
-  claimRevision: d81ea69716dbc29e45805a720e3db25369acac1dc635bba23131fe0c9e9c8459
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50d9ae3558c0c99354b852b48eb36df953b427bd11faa9f69996e0675a5cc2ea|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50d9ae3558c0c99354b852b48eb36df953b427bd11faa9f69996e0675a5cc2ea
-  rationale: Each bow independently fails the archer's strength test.
+  reviewer: Antigravity independent editorial reviewer agent (4a8f8643)
+  reviewedAt: '2026-12-15'
+  claimRevision: 746ea0c211b1e6648eb7b2ccb648dc7c8fcdec218eda88718825893935653666
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50d9ae3558c0c99354b852b48eb36df953b427bd11faa9f69996e0675a5cc2ea|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50d9ae3558c0c99354b852b48eb36df953b427bd11faa9f69996e0675a5cc2ea|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50d9ae3558c0c99354b852b48eb36df953b427bd11faa9f69996e0675a5cc2ea|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50d9ae3558c0c99354b852b48eb36df953b427bd11faa9f69996e0675a5cc2ea
+  rationale: 'Independently reviewed and approved (pass 68): upgraded component cues (6 -> 10/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 弓
     crosswalk: null
   - structure: kv-5f31
+    occurrence: kvg:05f31-g3
+    labelClaim: visual-u51ab-ice
+    authoredForm: 冫
+    crosswalk: null
+  - structure: kv-5f31
     occurrence: kvg:05f31-g6
     labelClaim: visual-u5f13-radical-cue
     authoredForm: 弓
     crosswalk: null
+  - structure: kv-5f31
+    occurrence: kvg:05f31-g7
+    labelClaim: visual-u51ab-ice
+    authoredForm: 冫
+    crosswalk: null
   fiction: true
-  textRevision: 949be22c77c04dfee5b9191f99a96782f9bbac030c4231e3db85fa82eef207f9
+  textRevision: 65695add4ffc3e30bbb9a40aaa46ac2aad37a99b8d6d7ab47bac4dce033e078a

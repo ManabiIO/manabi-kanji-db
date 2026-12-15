@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 鋳
   codepoint: U+92F3
-revision: 291aa845684deab3b0150ac1d16f84b7a0e9ea061a85badf93322ea20664f5e1
-localizedRevision: f029c2f71234b1c0976451de13d9c4348cfa547f8a653586d0561d95b9c481e1
+revision: 6e61d58c0d37ff1b91d02b0f83fb5bf7e363ee76a19ed2272ea01e0c4780b03d
+localizedRevision: 7c034c16833cae7124932e7d0667b65da30716327caa92da9436bb0ca839a3f2
 status: approved
-claimText: Molten metal fills a mold an inch deep. When it cools, the casting comes out as a small solid medal.
+claimText: Skimming slag off molten metal with a quick leftward sweep before pouring three molds to the exact inch,
+  the foundry artisan completes the casting.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,23 @@ evidence:
 - reference: kanjivg-92f3
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:092f3-g3; strokes=kvg:092f3-s10,kvg:092f3-s11,kvg:092f3-s9
+- reference: kanjivg-92f3
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:092f3-g8; strokes=kvg:092f3-s12
+- reference: kanjivg-92f3
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:092f3-g9; strokes=kvg:092f3-s13,kvg:092f3-s14,kvg:092f3-s15
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 291aa845684deab3b0150ac1d16f84b7a0e9ea061a85badf93322ea20664f5e1
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:308fb8fd569fd7b58ad83ba5600bbfd26ba7a6448928f4f5ea7e2cef89ff4ecd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:308fb8fd569fd7b58ad83ba5600bbfd26ba7a6448928f4f5ea7e2cef89ff4ecd
-  rationale: The one-inch mold turns liquid metal into a visibly solid medal.
+  reviewer: Antigravity independent editorial reviewer agent (9bd9d584)
+  reviewedAt: '2026-12-15'
+  claimRevision: 6e61d58c0d37ff1b91d02b0f83fb5bf7e363ee76a19ed2272ea01e0c4780b03d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:308fb8fd569fd7b58ad83ba5600bbfd26ba7a6448928f4f5ea7e2cef89ff4ecd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:308fb8fd569fd7b58ad83ba5600bbfd26ba7a6448928f4f5ea7e2cef89ff4ecd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:308fb8fd569fd7b58ad83ba5600bbfd26ba7a6448928f4f5ea7e2cef89ff4ecd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:308fb8fd569fd7b58ad83ba5600bbfd26ba7a6448928f4f5ea7e2cef89ff4ecd
+  rationale: 'Independently reviewed and approved (pass 74): upgraded component cues (11 -> 15/15 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +58,19 @@ story:
     authoredForm: 金
     crosswalk: null
   - structure: kv-92f3
+    occurrence: kvg:092f3-g3
+    labelClaim: visual-u4e09-three
+    authoredForm: 三
+    crosswalk: null
+  - structure: kv-92f3
+    occurrence: kvg:092f3-g8
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  - structure: kv-92f3
     occurrence: kvg:092f3-g9
     labelClaim: visual-u5bf8-inch
     authoredForm: 寸
     crosswalk: null
   fiction: true
-  textRevision: f029c2f71234b1c0976451de13d9c4348cfa547f8a653586d0561d95b9c481e1
+  textRevision: 7c034c16833cae7124932e7d0667b65da30716327caa92da9436bb0ca839a3f2

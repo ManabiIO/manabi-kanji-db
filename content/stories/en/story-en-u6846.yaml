@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 框
   codepoint: U+6846
-revision: bb8b67f23a93503a510aacee037e7bf43a3e0094178f113716f2dc92a1d4226b
-localizedRevision: cc46878260568a9527fb45fb01d523e253f1d823fa5d86d2339605ef43581477
+revision: e3ad636e568e137031337a330db631458e6ecdb376bd0abb8c56fdd57fd79beb
+localizedRevision: b51490e8438f9228e0c68249f7d976d2b6a982b91df105d9b96de4c2af25f622
 status: approved
-claimText: The king orders cedar from a single tall tree cut into matching beams for his hall. Bolted together,
-  those clean rails form the palace’s sturdy window framework.
+claimText: Milling cedar beams from a stately tree for the king’s gallery, the joiner fits a sturdy box open on
+  the right around the hall doorway as its outer framework.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,23 @@ evidence:
 - reference: kanjivg-6846
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06846-g3; strokes=kvg:06846-s5
+- reference: kanjivg-6846
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:06846-g4; strokes=kvg:06846-s6,kvg:06846-s7,kvg:06846-s8,kvg:06846-s9
+- reference: kanjivg-6846
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:06846-g5; strokes=kvg:06846-s10
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 2)
-  reviewedAt: '2026-12-14'
-  claimRevision: bb8b67f23a93503a510aacee037e7bf43a3e0094178f113716f2dc92a1d4226b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:10a5cb73f080e08ff0a59e3d9302b3cec8de4dc83e335ecaa251f2d97dc1621d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:10a5cb73f080e08ff0a59e3d9302b3cec8de4dc83e335ecaa251f2d97dc1621d
-  rationale: Replaces the abstract stroke cue with king alongside tree in a concrete palace-building scene that
-    cleanly retrieves window framework.
+  reviewer: Antigravity independent editorial reviewer agent (0c056083)
+  reviewedAt: '2026-12-15'
+  claimRevision: e3ad636e568e137031337a330db631458e6ecdb376bd0abb8c56fdd57fd79beb
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:10a5cb73f080e08ff0a59e3d9302b3cec8de4dc83e335ecaa251f2d97dc1621d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:10a5cb73f080e08ff0a59e3d9302b3cec8de4dc83e335ecaa251f2d97dc1621d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:10a5cb73f080e08ff0a59e3d9302b3cec8de4dc83e335ecaa251f2d97dc1621d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:10a5cb73f080e08ff0a59e3d9302b3cec8de4dc83e335ecaa251f2d97dc1621d
+  rationale: 'Independently reviewed and approved (pass 69): upgraded component cues (8 -> 10/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +58,19 @@ story:
     authoredForm: 木
     crosswalk: null
   - structure: kv-6846
+    occurrence: kvg:06846-g3
+    labelClaim: visual-u531a-stroke-cue
+    authoredForm: 匚
+    crosswalk: null
+  - structure: kv-6846
     occurrence: kvg:06846-g4
     labelClaim: visual-u738b-king
     authoredForm: 王
     crosswalk: null
+  - structure: kv-6846
+    occurrence: kvg:06846-g5
+    labelClaim: visual-u531a-stroke-cue
+    authoredForm: 匚
+    crosswalk: null
   fiction: true
-  textRevision: cc46878260568a9527fb45fb01d523e253f1d823fa5d86d2339605ef43581477
+  textRevision: b51490e8438f9228e0c68249f7d976d2b6a982b91df105d9b96de4c2af25f622

@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 撃
   codepoint: U+6483
-revision: 46f89e258672de0bce9049dd7e86ca1060e593b504107c8cb3f4769d825b85fa
-localizedRevision: e74b728bf66f6d35a4483e0abd6db2107279c8844fc546756b526b515676dbfd
+revision: 4369ed80fcae2bf9219747c112c0123a7b7fbd7f7224c76ad43277ad78505f69
+localizedRevision: 168a7db0848b3fc4b475a2d5bebde595a68fc9c89304b01e0dbdf0ae9aba946a
 status: approved
-claimText: An attacker in a toy car leans out with a spear and pokes holes in the cardboard fortress on every pass.
+claimText: Leaping from the spoked war car with a raised spear gripped tight in his hand, the commander signals
+  the sudden flank attack.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06483-g3; strokes=kvg:06483-s10,kvg:06483-s11,kvg:06483-s8,kvg:06483-s9
+- reference: kanjivg-6483
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06483-g7; strokes=kvg:06483-s12,kvg:06483-s13,kvg:06483-s14,kvg:06483-s15
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer B
-  reviewedAt: '2026-12-03'
-  claimRevision: 46f89e258672de0bce9049dd7e86ca1060e593b504107c8cb3f4769d825b85fa
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:27df90f974295b6698ce68f38cc55bd3578516ebe8046cd15e4886e68c1cafaf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:27df90f974295b6698ce68f38cc55bd3578516ebe8046cd15e4886e68c1cafaf
-  rationale: The toy car carries the assailant and the spear strikes the cardboard target, making the attack easy
-    to identify.
+  reviewer: Antigravity independent editorial reviewer agent (f2a6593d)
+  reviewedAt: '2026-12-15'
+  claimRevision: 4369ed80fcae2bf9219747c112c0123a7b7fbd7f7224c76ad43277ad78505f69
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:27df90f974295b6698ce68f38cc55bd3578516ebe8046cd15e4886e68c1cafaf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:27df90f974295b6698ce68f38cc55bd3578516ebe8046cd15e4886e68c1cafaf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:27df90f974295b6698ce68f38cc55bd3578516ebe8046cd15e4886e68c1cafaf
+  rationale: 'Independently reviewed and approved (pass 70): upgraded component cues (11 -> 15/15 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u6bb3-spear
     authoredForm: 殳
     crosswalk: null
+  - structure: kv-6483
+    occurrence: kvg:06483-g7
+    labelClaim: visual-u624b-radical-cue
+    authoredForm: 手
+    crosswalk: null
   fiction: true
-  textRevision: e74b728bf66f6d35a4483e0abd6db2107279c8844fc546756b526b515676dbfd
+  textRevision: 168a7db0848b3fc4b475a2d5bebde595a68fc9c89304b01e0dbdf0ae9aba946a

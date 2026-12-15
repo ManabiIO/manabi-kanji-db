@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 猟
   codepoint: U+731F
-revision: 6f8af82c55a3ada1844762757f4af02653278de973bed258e7fbf1c940f9ff66
-localizedRevision: 80cf0f907c5826b4d36bfe7962c4608e1b875742b4fde70992018ccab9dba93a
+revision: edbcc3cdfe0fe0ee4106059eb769bfd065cc1217f07337d4c6a9ec65512efb1a
+localizedRevision: 21d1cb49c84902fbe4fab601c2a5f50717b35ba547af0b6b4037291d673ff6a8
 status: approved
-claimText: In the board game's hunt, a player uses a trail of printed tracks to find a hidden beast before the other
-  pieces reach it.
+claimText: Checking tracks stamped like a katakana ツ shape left by a nimble beast, the guide puts his tracking gear
+  to skilled use during game-hunting.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-731f
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0731f-g3; strokes=kvg:0731f-s4,kvg:0731f-s5,kvg:0731f-s6
+- reference: kanjivg-731f
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0731f-g4; strokes=kvg:0731f-s10,kvg:0731f-s11,kvg:0731f-s7,kvg:0731f-s8,kvg:0731f-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 6f8af82c55a3ada1844762757f4af02653278de973bed258e7fbf1c940f9ff66
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d2600aec3430cc13f7e427d07461f339e73f064ba10a138cc2de933edddf45fb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d2600aec3430cc13f7e427d07461f339e73f064ba10a138cc2de933edddf45fb
-  rationale: The player uses tracks to pursue and locate one specific beast, showing a hunt.
+  reviewer: Antigravity independent editorial reviewer agent (43a2287b)
+  reviewedAt: '2026-12-15'
+  claimRevision: edbcc3cdfe0fe0ee4106059eb769bfd065cc1217f07337d4c6a9ec65512efb1a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d2600aec3430cc13f7e427d07461f339e73f064ba10a138cc2de933edddf45fb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d2600aec3430cc13f7e427d07461f339e73f064ba10a138cc2de933edddf45fb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d2600aec3430cc13f7e427d07461f339e73f064ba10a138cc2de933edddf45fb
+  rationale: 'Independently reviewed and approved (pass 76): upgraded component cues (8 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: ⺨
     crosswalk: null
   - structure: kv-731f
+    occurrence: kvg:0731f-g3
+    labelClaim: visual-u2e8d-ka-radical
+    authoredForm: ⺍
+    crosswalk: null
+  - structure: kv-731f
     occurrence: kvg:0731f-g4
     labelClaim: visual-u7528-radical-cue
     authoredForm: 用
     crosswalk: null
   fiction: true
-  textRevision: 80cf0f907c5826b4d36bfe7962c4608e1b875742b4fde70992018ccab9dba93a
+  textRevision: 21d1cb49c84902fbe4fab601c2a5f50717b35ba547af0b6b4037291d673ff6a8

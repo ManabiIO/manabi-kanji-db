@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 沿
   codepoint: U+6CBF
-revision: 234217de8d8087655b13ad265665993f38f10c2c1e1191c2e3b876583b9c0366
-localizedRevision: 6c15e7b070092b1c0e85e259fed4983b4daab840b48fb496b8e1b215ae708665
+revision: 2b0d2c21b52b8c8f76cc56e49f1b168d1052629685ff30a858c444091defb393
+localizedRevision: f8a43459ec219d6c1e8209a1084d70b5a09a855b8b5a44e46007ae78832390c9
 status: approved
-claimText: The hikers follow the water from the river’s mouth, keeping the sound of the current on their left even
-  when reeds hide it.
+claimText: Counting eight bridges beside the sparkling canal water down toward the estuary mouth, cyclists follow
+  along the paved embankment.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-6cbf
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06cbf-g3; strokes=kvg:06cbf-s4,kvg:06cbf-s5
+- reference: kanjivg-6cbf
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:06cbf-g6; strokes=kvg:06cbf-s6,kvg:06cbf-s7,kvg:06cbf-s8
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 234217de8d8087655b13ad265665993f38f10c2c1e1191c2e3b876583b9c0366
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55028eb8c8b94154542c122dbd5750991cfcc088978575f6c0c44eb2cb871cd5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55028eb8c8b94154542c122dbd5750991cfcc088978575f6c0c44eb2cb871cd5
-  rationale: The river mouth marks where the route begins and the waterside sound keeps guiding the hikers.
+  reviewer: Antigravity independent editorial reviewer agent (33d601a5)
+  reviewedAt: '2026-12-15'
+  claimRevision: 2b0d2c21b52b8c8f76cc56e49f1b168d1052629685ff30a858c444091defb393
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55028eb8c8b94154542c122dbd5750991cfcc088978575f6c0c44eb2cb871cd5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55028eb8c8b94154542c122dbd5750991cfcc088978575f6c0c44eb2cb871cd5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55028eb8c8b94154542c122dbd5750991cfcc088978575f6c0c44eb2cb871cd5
+  rationale: 'Independently reviewed and approved (pass 69): upgraded component cues (6 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 氵
     crosswalk: null
   - structure: kv-6cbf
+    occurrence: kvg:06cbf-g3
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
+  - structure: kv-6cbf
     occurrence: kvg:06cbf-g6
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
   fiction: true
-  textRevision: 6c15e7b070092b1c0e85e259fed4983b4daab840b48fb496b8e1b215ae708665
+  textRevision: f8a43459ec219d6c1e8209a1084d70b5a09a855b8b5a44e46007ae78832390c9

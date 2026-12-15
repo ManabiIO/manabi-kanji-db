@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 誓
   codepoint: U+8A93
-revision: 2af1a93add58dda6474d15bb384ac57ebed20675ef653eed7de65ad9687d25a4
-localizedRevision: 57362f5d31ecbd8eece6d118308f1a770250e218c2e2d06936eaaa9b9db9aff2
+revision: 925cdc6696869ee1d7b2acea5e7d16d3fbf26eb6eeca229382ed925602299ccf
+localizedRevision: 3363a86335b861b2201ab6b8ff5d0142e68f493cf824d03d9d0e88458a45de02
 status: approved
-claimText: 'A woodcutter leaves his ax on the doorstep and speaks his vow aloud: he’ll plant two trees for every
-  one he takes.'
+claimText: Resting a steady hand upon a ceremonial ax while speaking each solemn word aloud, the knight seals an
+  unbreakable vow.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-8a93
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08a93-g4; strokes=kvg:08a93-s10,kvg:08a93-s11,kvg:08a93-s12,kvg:08a93-s13,kvg:08a93-s14,kvg:08a93-s8,kvg:08a93-s9
+  selector: kvg:08a93-g2; strokes=kvg:08a93-s1,kvg:08a93-s2,kvg:08a93-s3
 - reference: kanjivg-8a93
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08a93-g3; strokes=kvg:08a93-s4,kvg:08a93-s5,kvg:08a93-s6,kvg:08a93-s7
+- reference: kanjivg-8a93
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08a93-g4; strokes=kvg:08a93-s10,kvg:08a93-s11,kvg:08a93-s12,kvg:08a93-s13,kvg:08a93-s14,kvg:08a93-s8,kvg:08a93-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 2af1a93add58dda6474d15bb384ac57ebed20675ef653eed7de65ad9687d25a4
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3902a78e5119a094ed1d23ded90573f2586f3e0a613b550f5d77b9590b5a8008|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3902a78e5119a094ed1d23ded90573f2586f3e0a613b550f5d77b9590b5a8008
-  rationale: The woodcutter's spoken vow gives the ax and the promise to replant a concrete relationship.
+  reviewer: Antigravity independent editorial reviewer agent (e85cd0fa)
+  reviewedAt: '2026-12-15'
+  claimRevision: 925cdc6696869ee1d7b2acea5e7d16d3fbf26eb6eeca229382ed925602299ccf
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3902a78e5119a094ed1d23ded90573f2586f3e0a613b550f5d77b9590b5a8008|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3902a78e5119a094ed1d23ded90573f2586f3e0a613b550f5d77b9590b5a8008|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3902a78e5119a094ed1d23ded90573f2586f3e0a613b550f5d77b9590b5a8008
+  rationale: 'Independently reviewed and approved (pass 76): upgraded component cues (11 -> 14/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='誓']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-8a93
-    occurrence: kvg:08a93-g4
-    labelClaim: visual-u8a00-word
-    authoredForm: 言
+    occurrence: kvg:08a93-g2
+    labelClaim: visual-u624c-hand
+    authoredForm: 扌
     crosswalk: null
   - structure: kv-8a93
     occurrence: kvg:08a93-g3
     labelClaim: visual-u65a4-ax
     authoredForm: 斤
     crosswalk: null
+  - structure: kv-8a93
+    occurrence: kvg:08a93-g4
+    labelClaim: visual-u8a00-word
+    authoredForm: 言
+    crosswalk: null
   fiction: true
-  textRevision: 57362f5d31ecbd8eece6d118308f1a770250e218c2e2d06936eaaa9b9db9aff2
+  textRevision: 3363a86335b861b2201ab6b8ff5d0142e68f493cf824d03d9d0e88458a45de02

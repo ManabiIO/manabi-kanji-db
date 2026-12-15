@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 吧
   codepoint: U+5427
-revision: f2b55b1eec8bee8f0acb89228331239a33fd92ccc9b2f5a0bd2b111b25c87915
-localizedRevision: e7109ba5cba35787be93f0af05f0a00ef578c2b4fc17cc1cebd3cdb6d9d17033
+revision: c3f77da20b24e2c49e1105d034b87f337894de97c576f5309e96807906933c68
+localizedRevision: feb747f7fa7235a3779cc6b56dc9a3ccf17887a3fd4b92037c814106875f1f0a
 status: approved
-claimText: A mouth has finished speaking, but one last syllable slips out. At the end of a Chinese suggestion, the
-  final particle gives it a gentle nudge.
+claimText: Rounding her mouth as if curling a bold comma-design at the end of the phrase, the actor adds a crisp
+  emphatic final particle.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,14 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:05427-g1; strokes=kvg:05427-s1,kvg:05427-s2,kvg:05427-s3
+- reference: kanjivg-variant-5427
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05427-g2; strokes=kvg:05427-s4,kvg:05427-s5,kvg:05427-s6,kvg:05427-s7
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: f2b55b1eec8bee8f0acb89228331239a33fd92ccc9b2f5a0bd2b111b25c87915
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-manabi-adaptations:2026-12-12:57fd6c8fb8a7c4e90124ef8452c28c4f3e80686389292dab4e3c7e9ad8166c92
-  rationale: The final spoken syllable changes the force of a Chinese suggestion, keeping the particle’s language
-    and sentence position explicit.
+  reviewer: Antigravity independent editorial reviewer agent (103f9ac6)
+  reviewedAt: '2026-12-15'
+  claimRevision: c3f77da20b24e2c49e1105d034b87f337894de97c576f5309e96807906933c68
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-manabi-adaptations:2026-12-12:57fd6c8fb8a7c4e90124ef8452c28c4f3e80686389292dab4e3c7e9ad8166c92|kanjivg-manabi-adaptations:2026-12-12:57fd6c8fb8a7c4e90124ef8452c28c4f3e80686389292dab4e3c7e9ad8166c92
+  rationale: 'Independently reviewed and approved (pass 73): upgraded component cues (3 -> 7/7 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -45,5 +49,10 @@ story:
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-5427
+    occurrence: kvg:05427-g2
+    labelClaim: visual-u5df4-comma-design
+    authoredForm: 巴
+    crosswalk: null
   fiction: true
-  textRevision: e7109ba5cba35787be93f0af05f0a00ef578c2b4fc17cc1cebd3cdb6d9d17033
+  textRevision: feb747f7fa7235a3779cc6b56dc9a3ccf17887a3fd4b92037c814106875f1f0a
