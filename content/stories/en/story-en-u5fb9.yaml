@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 徹
   codepoint: U+5FB9
-revision: 5d80a0d2878da76662d9e9eee61be23f66c622adcfe1b582d4a5f3d4300a1b14
-localizedRevision: ea5aa29631b2020ad5dc50e452b3b0a1dfa1798073326f3569989d83c5c75c52
+revision: 42bc52e86cf0067b663d8277111605cd4a00c8e8137d17eaeac673d22a818129
+localizedRevision: 6dbdc09260980a247cc33084f4d2fc2b8604ada640de6b11ea7e39e2f782c611
 status: approved
-claimText: I sit up all night to wait for the last train. With each step I pace, the moon slips behind another roof.
+claimText: Pacing restless steps to raise the flickering lamp wick as distant bells strike, the anxious scholar
+  vows to sit up all night finishing her thesis.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,19 @@ evidence:
 - reference: kanjivg-5fb9
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05fb9-g8; strokes=kvg:05fb9-s10,kvg:05fb9-s11,kvg:05fb9-s8,kvg:05fb9-s9
+  selector: kvg:05fb9-g4; strokes=kvg:05fb9-s10,kvg:05fb9-s11,kvg:05fb9-s4,kvg:05fb9-s5,kvg:05fb9-s6,kvg:05fb9-s7,kvg:05fb9-s8,kvg:05fb9-s9
+- reference: kanjivg-5fb9
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05fb9-g9; strokes=kvg:05fb9-s12,kvg:05fb9-s13,kvg:05fb9-s14,kvg:05fb9-s15
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 5d80a0d2878da76662d9e9eee61be23f66c622adcfe1b582d4a5f3d4300a1b14
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:39959549f7dbc07ceedf997192fd984db321252fc3d7053ed7364708d0912467|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:39959549f7dbc07ceedf997192fd984db321252fc3d7053ed7364708d0912467
-  rationale: Paced steps and the moving moon mark the duration of staying awake all night.
+  reviewer: Antigravity independent editorial reviewer agent (751f8d77)
+  reviewedAt: '2026-12-14'
+  claimRevision: 42bc52e86cf0067b663d8277111605cd4a00c8e8137d17eaeac673d22a818129
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:39959549f7dbc07ceedf997192fd984db321252fc3d7053ed7364708d0912467|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:39959549f7dbc07ceedf997192fd984db321252fc3d7053ed7364708d0912467|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:39959549f7dbc07ceedf997192fd984db321252fc3d7053ed7364708d0912467
+  rationale: 'Independently reviewed and approved (pass 40): upgraded component cues (7/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +54,14 @@ story:
     authoredForm: 彳
     crosswalk: null
   - structure: kv-5fb9
-    occurrence: kvg:05fb9-g8
-    labelClaim: visual-u6708-moon
-    authoredForm: 月
+    occurrence: kvg:05fb9-g4
+    labelClaim: visual-u80b2-raise
+    authoredForm: 育
+    crosswalk: null
+  - structure: kv-5fb9
+    occurrence: kvg:05fb9-g9
+    labelClaim: visual-u6535-strike
+    authoredForm: 攵
     crosswalk: null
   fiction: true
-  textRevision: ea5aa29631b2020ad5dc50e452b3b0a1dfa1798073326f3569989d83c5c75c52
+  textRevision: 6dbdc09260980a247cc33084f4d2fc2b8604ada640de6b11ea7e39e2f782c611

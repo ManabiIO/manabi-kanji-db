@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 務
   codepoint: U+52D9
-revision: d5f0d8559bde2e40d873103b51d31dd96aec39c866f41b0e832bc4c339e5f6b6
-localizedRevision: 17b299ff596c98d66eacc50de5a24c8c636951c100b5516808bb4bf7286ee315
+revision: 89602657306810ac2d00d958b8dbefdbc3415ae0344124901a79fa6472b8c8db
+localizedRevision: 5ef710e51ec338e905a47b7db60dbcec5a8abdef6b496326325250887510c66b
 status: approved
-claimText: The guard’s task is to lift a heavy halberd onto its rack. He needs all his strength to keep it above
-  his head.
+claimText: Practicing a disciplined halberd strike with steady strength until dusk is the young guard’s sworn daily
+  task.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-52d9
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:052d9-g12; strokes=kvg:052d9-s10,kvg:052d9-s11
+  selector: kvg:052d9-g1; strokes=kvg:052d9-s1,kvg:052d9-s2,kvg:052d9-s3,kvg:052d9-s4,kvg:052d9-s5
 - reference: kanjivg-52d9
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:052d9-g1; strokes=kvg:052d9-s1,kvg:052d9-s2,kvg:052d9-s3,kvg:052d9-s4,kvg:052d9-s5
+  selector: kvg:052d9-g8; strokes=kvg:052d9-s6,kvg:052d9-s7,kvg:052d9-s8,kvg:052d9-s9
+- reference: kanjivg-52d9
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:052d9-g12; strokes=kvg:052d9-s10,kvg:052d9-s11
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer D
-  reviewedAt: '2026-12-03'
-  claimRevision: d5f0d8559bde2e40d873103b51d31dd96aec39c866f41b0e832bc4c339e5f6b6
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1648328ff8dc1d4edf5a4dc836b4686f51b1b8db743c40436c74feb729478d1b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1648328ff8dc1d4edf5a4dc836b4686f51b1b8db743c40436c74feb729478d1b
-  rationale: The halberd is the object of the assigned task, with its weight requiring the guard's strength.
+  reviewer: Antigravity independent editorial reviewer agent (df371a84)
+  reviewedAt: '2026-12-14'
+  claimRevision: 89602657306810ac2d00d958b8dbefdbc3415ae0344124901a79fa6472b8c8db
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1648328ff8dc1d4edf5a4dc836b4686f51b1b8db743c40436c74feb729478d1b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1648328ff8dc1d4edf5a4dc836b4686f51b1b8db743c40436c74feb729478d1b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1648328ff8dc1d4edf5a4dc836b4686f51b1b8db743c40436c74feb729478d1b
+  rationale: 'Independently reviewed and approved (pass 39): upgraded component cues (7/11 -> 11/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='務']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-52d9
-    occurrence: kvg:052d9-g12
-    labelClaim: visual-u529b-strength
-    authoredForm: 力
-    crosswalk: null
-  - structure: kv-52d9
     occurrence: kvg:052d9-g1
     labelClaim: visual-u77db-radical-cue
     authoredForm: 矛
     crosswalk: null
+  - structure: kv-52d9
+    occurrence: kvg:052d9-g8
+    labelClaim: visual-u6535-strike
+    authoredForm: 攵
+    crosswalk: null
+  - structure: kv-52d9
+    occurrence: kvg:052d9-g12
+    labelClaim: visual-u529b-strength
+    authoredForm: 力
+    crosswalk: null
   fiction: true
-  textRevision: 17b299ff596c98d66eacc50de5a24c8c636951c100b5516808bb4bf7286ee315
+  textRevision: 5ef710e51ec338e905a47b7db60dbcec5a8abdef6b496326325250887510c66b

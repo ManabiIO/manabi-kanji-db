@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 峠
   codepoint: U+5CE0
-revision: cdc8e53e3aaa9f7eaf6d733a59170c262e552271a91ffe4b6429176cee3c335f
-localizedRevision: 5d0898fac9a8420ad8952d93d33d2d16ec085b1b58a4b6cbfeae64ffb3db34fe
+revision: 679991286eeb477210359dc0f3d54ded07259ae35221552de0521b9d7ddef732
+localizedRevision: 7c982c3c32c32b04f48fa41a5c2bf80fc47f4a9bdf88b2bf068d05d3ff28bd30
 status: approved
-claimText: A horizontal line on the map crosses the saddle between the mountain's peaks. In person the pass is so
-  narrow that both slopes almost touch.
+claimText: Where the steep climb up the mountain tops the narrow crest above and drops away below into a misty basin,
+  travelers pause at the breezy mountain pass.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-5ce0
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05ce0-g5; strokes=kvg:05ce0-s6
+  selector: kvg:05ce0-g3; strokes=kvg:05ce0-s4,kvg:05ce0-s5,kvg:05ce0-s6
+- reference: kanjivg-5ce0
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05ce0-g6; strokes=kvg:05ce0-s7,kvg:05ce0-s8,kvg:05ce0-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: cdc8e53e3aaa9f7eaf6d733a59170c262e552271a91ffe4b6429176cee3c335f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:acd98469bfd1b27c1bb1e62075f9cb58e89eda4148490b1ea78bb5c9492aabf5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:acd98469bfd1b27c1bb1e62075f9cb58e89eda4148490b1ea78bb5c9492aabf5
-  rationale: The horizontal line crosses the low passage between the mountain’s peaks.
+  reviewer: Antigravity independent editorial reviewer agent (1b2a7715)
+  reviewedAt: '2026-12-14'
+  claimRevision: 679991286eeb477210359dc0f3d54ded07259ae35221552de0521b9d7ddef732
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:acd98469bfd1b27c1bb1e62075f9cb58e89eda4148490b1ea78bb5c9492aabf5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:acd98469bfd1b27c1bb1e62075f9cb58e89eda4148490b1ea78bb5c9492aabf5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:acd98469bfd1b27c1bb1e62075f9cb58e89eda4148490b1ea78bb5c9492aabf5
+  rationale: 'Independently reviewed and approved (pass 38): upgraded component cues (4/9 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 山
     crosswalk: null
   - structure: kv-5ce0
-    occurrence: kvg:05ce0-g5
-    labelClaim: visual-u4e00-stroke-cue
-    authoredForm: 一
+    occurrence: kvg:05ce0-g3
+    labelClaim: visual-u4e0a-above
+    authoredForm: 上
+    crosswalk: null
+  - structure: kv-5ce0
+    occurrence: kvg:05ce0-g6
+    labelClaim: visual-u4e0b-below
+    authoredForm: 下
     crosswalk: null
   fiction: true
-  textRevision: 5d0898fac9a8420ad8952d93d33d2d16ec085b1b58a4b6cbfeae64ffb3db34fe
+  textRevision: 7c982c3c32c32b04f48fa41a5c2bf80fc47f4a9bdf88b2bf068d05d3ff28bd30

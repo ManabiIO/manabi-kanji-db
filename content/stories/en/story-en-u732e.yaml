@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 献
   codepoint: U+732E
-revision: f2237539ce2d7fedfa499b697f4ebf3683e9b297386d37fbb8e9d16279309d03
-localizedRevision: d279622a0c2b4d97cb6983654c83815a110e374213fee264d0c10cba8b97caf5
+revision: 3b934b807b4e4f1c9af247cabc70d4ad3a1b6bd9a9d2802331bd5f15b757b029
+localizedRevision: be2fc44f517ea9d6eff02695cc8b27b327ab4ca28f46356c4db4da6b8d095907
 status: approved
-claimText: A dog offers the traveler a dry stick. It lays the stick beside the campfire and waits for her to pick
-  it up.
+claimText: Traveling from the distant south with a sleek hunting dog on a braided leash, the emissary kneels to
+  formally offer it as royal tribute.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-732e
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0732e-g7; strokes=kvg:0732e-s10,kvg:0732e-s11,kvg:0732e-s12,kvg:0732e-s13
+  selector: kvg:0732e-g1; strokes=kvg:0732e-s1,kvg:0732e-s2,kvg:0732e-s3,kvg:0732e-s4,kvg:0732e-s5,kvg:0732e-s6,kvg:0732e-s7,kvg:0732e-s8,kvg:0732e-s9
 - reference: kanjivg-732e
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0732e-g5; strokes=kvg:0732e-s7,kvg:0732e-s8,kvg:0732e-s9
+  selector: kvg:0732e-g7; strokes=kvg:0732e-s10,kvg:0732e-s11,kvg:0732e-s12,kvg:0732e-s13
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: f2237539ce2d7fedfa499b697f4ebf3683e9b297386d37fbb8e9d16279309d03
+  reviewer: Antigravity independent editorial reviewer agent (1b2a7715)
+  reviewedAt: '2026-12-14'
+  claimRevision: 3b934b807b4e4f1c9af247cabc70d4ad3a1b6bd9a9d2802331bd5f15b757b029
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ffdf2e1a1ea076d1701a2d7706f9ca4233d60009f6e6c733c99071ec540d1133|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ffdf2e1a1ea076d1701a2d7706f9ca4233d60009f6e6c733c99071ec540d1133
-  rationale: The dog deliberately offers a dry stick and waits for the traveler to accept it.
+  rationale: 'Independently reviewed and approved (pass 38): upgraded component cues (7/13 -> 13/13 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='献']/reading_meaning/rmgroup[1]/meaning[4]
   occurrences:
   - structure: kv-732e
+    occurrence: kvg:0732e-g1
+    labelClaim: visual-u5357-south
+    authoredForm: 南
+    crosswalk: null
+  - structure: kv-732e
     occurrence: kvg:0732e-g7
     labelClaim: visual-u72ac-radical-cue
     authoredForm: 犬
     crosswalk: null
-  - structure: kv-732e
-    occurrence: kvg:0732e-g5
-    labelClaim: visual-u5e72-dry
-    authoredForm: 干
-    crosswalk: null
   fiction: true
-  textRevision: d279622a0c2b4d97cb6983654c83815a110e374213fee264d0c10cba8b97caf5
+  textRevision: be2fc44f517ea9d6eff02695cc8b27b327ab4ca28f46356c4db4da6b8d095907

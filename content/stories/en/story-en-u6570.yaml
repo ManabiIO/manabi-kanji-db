@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 数
   codepoint: U+6570
-revision: 81b60a5d7d433502ee8ab8df36e547b12e81fb898c3a3ff564084b9be3616df3
-localizedRevision: ff4c5fbf0e9fb96acd3ec01373d3b72a7ea5571b502c2fe671f3619c728b59c3
+revision: 54e0ae78aaf28f501242ffc9a7e31c91602d2a212e828d944204a981c6edb853
+localizedRevision: 3765c5cfe59fc9eda836b6ac3d48f04c2a7454bab0fec19817527fe505eea1bc
 status: approved
-claimText: The cook arranges grains of rice into crossed pairs. I find the total number by counting each pair as
-  two.
+claimText: Letting her fingers strike the abacus beads as she counts sacks of milled rice, the granary woman records
+  the exact number.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-6570
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:06570-g6; strokes=kvg:06570-s12,kvg:06570-s13
+  selector: kvg:06570-g3; strokes=kvg:06570-s7,kvg:06570-s8,kvg:06570-s9
+- reference: kanjivg-6570
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06570-g4; strokes=kvg:06570-s10,kvg:06570-s11,kvg:06570-s12,kvg:06570-s13
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 81b60a5d7d433502ee8ab8df36e547b12e81fb898c3a3ff564084b9be3616df3
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a0ac9731f2f39130de7eddfa3e7a94af09fc39510c2446d3b059cf0197c423f2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a0ac9731f2f39130de7eddfa3e7a94af09fc39510c2446d3b059cf0197c423f2
-  rationale: Counting crossed pairs of rice grains makes the total number retrievable from both cues.
+  reviewer: Antigravity independent editorial reviewer agent (df371a84)
+  reviewedAt: '2026-12-14'
+  claimRevision: 54e0ae78aaf28f501242ffc9a7e31c91602d2a212e828d944204a981c6edb853
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a0ac9731f2f39130de7eddfa3e7a94af09fc39510c2446d3b059cf0197c423f2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a0ac9731f2f39130de7eddfa3e7a94af09fc39510c2446d3b059cf0197c423f2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a0ac9731f2f39130de7eddfa3e7a94af09fc39510c2446d3b059cf0197c423f2
+  rationale: 'Independently reviewed and approved (pass 39): upgraded component cues (8/13 -> 13/13 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 米
     crosswalk: null
   - structure: kv-6570
-    occurrence: kvg:06570-g6
-    labelClaim: visual-u4e42-stroke-cue
-    authoredForm: 乂
+    occurrence: kvg:06570-g3
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
+  - structure: kv-6570
+    occurrence: kvg:06570-g4
+    labelClaim: visual-u6535-strike
+    authoredForm: 攵
     crosswalk: null
   fiction: true
-  textRevision: ff4c5fbf0e9fb96acd3ec01373d3b72a7ea5571b502c2fe671f3619c728b59c3
+  textRevision: 3765c5cfe59fc9eda836b6ac3d48f04c2a7454bab0fec19817527fe505eea1bc
