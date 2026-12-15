@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 狂
   codepoint: U+72C2
-revision: 2d34fa043707ca8e93693a372df391deae89cd31663b1762e8e54bfe159fa319
-localizedRevision: 4f2a0c875d77f2705ac8e394cf29f3d0029fb479dff0307178cbdcef5b872658
+revision: 238d014c24bd3d7bc5f2b6f0da66526d6941406967f1f9b93f2940b0e4e543e0
+localizedRevision: 612d74a83e0f56fdf17a52412fe0da3563266912ea9c2c5fce50bbbaae9cc75d
 status: approved
-claimText: A painted beast seems to leap off its board when the lights go out. The crowd goes crazy and the front
-  row jumps out of its seats.
+claimText: Placing a paper diadem on a snarling stray beast and kneeling before it as though it were his king, the
+  jester stages a wildly crazy spectacle.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:072c2-g1; strokes=kvg:072c2-s1,kvg:072c2-s2,kvg:072c2-s3
+- reference: kanjivg-72c2
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:072c2-g2; strokes=kvg:072c2-s4,kvg:072c2-s5,kvg:072c2-s6,kvg:072c2-s7
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 2d34fa043707ca8e93693a372df391deae89cd31663b1762e8e54bfe159fa319
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7ae5b3a45675a0dcb4a5674317a7e766e9dcc4f389432f0e77ebc7e1fc5bca32
-  rationale: The illuminated beast makes the crowd react wildly in a clearly theatrical scene.
+  reviewer: Antigravity independent editorial reviewer agent (995dd206)
+  reviewedAt: '2026-12-15'
+  claimRevision: 238d014c24bd3d7bc5f2b6f0da66526d6941406967f1f9b93f2940b0e4e543e0
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7ae5b3a45675a0dcb4a5674317a7e766e9dcc4f389432f0e77ebc7e1fc5bca32|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7ae5b3a45675a0dcb4a5674317a7e766e9dcc4f389432f0e77ebc7e1fc5bca32
+  rationale: 'Independently reviewed and approved (pass 70): upgraded component cues (3 -> 7/7 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,5 +49,10 @@ story:
     labelClaim: visual-u2ea8-ka-radical
     authoredForm: ⺨
     crosswalk: null
+  - structure: kv-72c2
+    occurrence: kvg:072c2-g2
+    labelClaim: visual-u738b-king
+    authoredForm: 王
+    crosswalk: null
   fiction: true
-  textRevision: 4f2a0c875d77f2705ac8e394cf29f3d0029fb479dff0307178cbdcef5b872658
+  textRevision: 612d74a83e0f56fdf17a52412fe0da3563266912ea9c2c5fce50bbbaae9cc75d

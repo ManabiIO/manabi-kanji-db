@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 歪
   codepoint: U+6B6A
-revision: aff1f1a81f1435943eca1a49dab3eca1b9d4d7c37e796ed6c62ff839850062dc
-localizedRevision: c9fb53cf9727032b7380ffb2983a7f6bbbfbae0b0c62d35855f578fa040a8a37
+revision: ccf0bdc72821e3d08094499f6f5e0df1ab734b2dc67ab9c39678c41c7a123637
+localizedRevision: 930a17d95594e6100a4e50ab796352d1f40a497dd09d8c724a4c58d0065a0850
 status: approved
-claimText: 'The carpenter stops when a straightedge rocks on the board. Against the horizontal line she sees daylight
-  in the middle: the wet wood has started to warp.'
+claimText: When a damp shelf board draws a negative mark instead of lying straight and correct against the level,
+  the joiner sees how badly the plank has begun to warp.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-6b6a
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:06b6a-g3; strokes=kvg:06b6a-s1
+  selector: kvg:06b6a-g2; strokes=kvg:06b6a-s1,kvg:06b6a-s2,kvg:06b6a-s3,kvg:06b6a-s4
 - reference: kanjivg-6b6a
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:06b6a-g9; strokes=kvg:06b6a-s6,kvg:06b6a-s7,kvg:06b6a-s8,kvg:06b6a-s9
+  selector: kvg:06b6a-g6; strokes=kvg:06b6a-s5
+- reference: kanjivg-6b6a
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06b6a-g8; strokes=kvg:06b6a-s6,kvg:06b6a-s7,kvg:06b6a-s8,kvg:06b6a-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: aff1f1a81f1435943eca1a49dab3eca1b9d4d7c37e796ed6c62ff839850062dc
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:986ebd3861b5b7f6941ca3f4db65f3ab9c25d68cfb3a340c5bd008aece3603b3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:986ebd3861b5b7f6941ca3f4db65f3ab9c25d68cfb3a340c5bd008aece3603b3
-  rationale: The carpenter stops when the board rocks and its gap from a horizontal line reveals warping.
+  reviewer: Antigravity independent editorial reviewer agent (33d601a5)
+  reviewedAt: '2026-12-15'
+  claimRevision: ccf0bdc72821e3d08094499f6f5e0df1ab734b2dc67ab9c39678c41c7a123637
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:986ebd3861b5b7f6941ca3f4db65f3ab9c25d68cfb3a340c5bd008aece3603b3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:986ebd3861b5b7f6941ca3f4db65f3ab9c25d68cfb3a340c5bd008aece3603b3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:986ebd3861b5b7f6941ca3f4db65f3ab9c25d68cfb3a340c5bd008aece3603b3
+  rationale: 'Independently reviewed and approved (pass 69): upgraded component cues (5 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='歪']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-6b6a
-    occurrence: kvg:06b6a-g3
-    labelClaim: visual-u4e00-stroke-cue
-    authoredForm: 一
+    occurrence: kvg:06b6a-g2
+    labelClaim: visual-u4e0d-negative
+    authoredForm: 不
     crosswalk: null
   - structure: kv-6b6a
-    occurrence: kvg:06b6a-g9
-    labelClaim: visual-u6b62-radical-cue
-    authoredForm: 止
+    occurrence: kvg:06b6a-g6
+    labelClaim: visual-u6b63-correct
+    authoredForm: 正
+    crosswalk: null
+  - structure: kv-6b6a
+    occurrence: kvg:06b6a-g8
+    labelClaim: visual-u6b63-correct
+    authoredForm: 正
     crosswalk: null
   fiction: true
-  textRevision: c9fb53cf9727032b7380ffb2983a7f6bbbfbae0b0c62d35855f578fa040a8a37
+  textRevision: 930a17d95594e6100a4e50ab796352d1f40a497dd09d8c724a4c58d0065a0850

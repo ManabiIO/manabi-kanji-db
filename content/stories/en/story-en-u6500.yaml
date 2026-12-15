@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 攀
   codepoint: U+6500
-revision: aa8ff280fa7b83904e1a28582dc3d7d23f46bca09ef0643484371474b56e4481
-localizedRevision: 56c1cb40271f853d24c88b1a922eade508a87f5ee809d06b885c6e562208f272
+revision: b6bdfdbae512735478d5b214ec84dad5d339e35a21e002ec7392281270a4b174
+localizedRevision: 37fbcf83f22ff8f607dbed413180f040faa3d447882dac3aa4ece541854ec909
 status: approved
-claimText: The two trees grow so close together I can reach a hand from one trunk to the other. I climb them like
-  a ladder.
+claimText: Bracing a big hand on latticework shaped like stacked crosses lashed between one stout tree and a second
+  tree, the arborist begins to climb.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,28 +25,42 @@ evidence:
 - reference: kanjivg-6500
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:06500-g6; strokes=kvg:06500-s5,kvg:06500-s6,kvg:06500-s7,kvg:06500-s8
+  selector: kvg:06500-g3; strokes=kvg:06500-s1,kvg:06500-s2,kvg:06500-s3,kvg:06500-s4
 - reference: kanjivg-6500
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:06500-g7; strokes=kvg:06500-s10,kvg:06500-s11,kvg:06500-s12,kvg:06500-s9
+  selector: kvg:06500-g6; strokes=kvg:06500-s5,kvg:06500-s6,kvg:06500-s7,kvg:06500-s8
 - reference: kanjivg-6500
   claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06500-g7; strokes=kvg:06500-s10,kvg:06500-s11,kvg:06500-s12,kvg:06500-s9
+- reference: kanjivg-6500
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:06500-g8; strokes=kvg:06500-s13,kvg:06500-s14,kvg:06500-s15
+- reference: kanjivg-6500
+  claimField: story.occurrences[4]
   supportType: exact-component-occurrence
   selector: kvg:06500-g9; strokes=kvg:06500-s16,kvg:06500-s17,kvg:06500-s18,kvg:06500-s19
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: aa8ff280fa7b83904e1a28582dc3d7d23f46bca09ef0643484371474b56e4481
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eb7ebca7e0c9f02aac1cff5769a70eb1aefbda50b26b801515dbdc394d8ddaeb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eb7ebca7e0c9f02aac1cff5769a70eb1aefbda50b26b801515dbdc394d8ddaeb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eb7ebca7e0c9f02aac1cff5769a70eb1aefbda50b26b801515dbdc394d8ddaeb
-  rationale: Reaching by hand between two close tree trunks like a ladder vividly and causally retrieves climb.
+  reviewer: Antigravity independent editorial reviewer agent (5e6bda25)
+  reviewedAt: '2026-12-15'
+  claimRevision: b6bdfdbae512735478d5b214ec84dad5d339e35a21e002ec7392281270a4b174
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eb7ebca7e0c9f02aac1cff5769a70eb1aefbda50b26b801515dbdc394d8ddaeb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eb7ebca7e0c9f02aac1cff5769a70eb1aefbda50b26b801515dbdc394d8ddaeb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eb7ebca7e0c9f02aac1cff5769a70eb1aefbda50b26b801515dbdc394d8ddaeb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eb7ebca7e0c9f02aac1cff5769a70eb1aefbda50b26b801515dbdc394d8ddaeb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eb7ebca7e0c9f02aac1cff5769a70eb1aefbda50b26b801515dbdc394d8ddaeb
+  rationale: 'Independently reviewed and approved (pass 75): upgraded component cues (12 -> 19/19 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='攀']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-6500
+    occurrence: kvg:06500-g3
+    labelClaim: visual-u723b-stroke-cue
+    authoredForm: 爻
+    crosswalk: null
   - structure: kv-6500
     occurrence: kvg:06500-g6
     labelClaim: visual-u6728-tree
@@ -58,9 +72,14 @@ story:
     authoredForm: 木
     crosswalk: null
   - structure: kv-6500
+    occurrence: kvg:06500-g8
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
+  - structure: kv-6500
     occurrence: kvg:06500-g9
     labelClaim: visual-u624b-radical-cue
     authoredForm: 手
     crosswalk: null
   fiction: true
-  textRevision: 56c1cb40271f853d24c88b1a922eade508a87f5ee809d06b885c6e562208f272
+  textRevision: 37fbcf83f22ff8f607dbed413180f040faa3d447882dac3aa4ece541854ec909

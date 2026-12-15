@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 膣
   codepoint: U+81A3
-revision: 800463197563af2960c46bd086ddf7ecb25ce31b542e1319a310792a3e1a24e7
-localizedRevision: d063f26e2fa9694a4c64642c45ec3d5eb18855d8d7227cd904c3fd4f2034c5f7
+revision: 245d24ea59066fbeaa4cbfaab5ac515c9f567e4eebcd6a9ea9b0be7d922875c4
+localizedRevision: cdb3dd4282e72d9d835bb6f12ccad47640b628001c5e5812246d0738d65bc033
 status: approved
-claimText: The anatomy model has a fleshy passage behind its external opening. On the cutaway, a teacher points
-  out the vagina and where it leads.
+claimText: In the obstetrics diagram, students trace how the muscular canal of flesh opens as the birth hole through
+  which a newborn will arrive—the vagina.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:081a3-g3; strokes=kvg:081a3-s5,kvg:081a3-s6,kvg:081a3-s7,kvg:081a3-s8,kvg:081a3-s9
+- reference: kanjivg-81a3
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:081a3-g7; strokes=kvg:081a3-s10,kvg:081a3-s11,kvg:081a3-s12,kvg:081a3-s13,kvg:081a3-s14,kvg:081a3-s15
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 800463197563af2960c46bd086ddf7ecb25ce31b542e1319a310792a3e1a24e7
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dca1b40bffd6b95b0ada81e19083590ba1fd6a61196434d9e8c4054d700e3d3a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dca1b40bffd6b95b0ada81e19083590ba1fd6a61196434d9e8c4054d700e3d3a
-  rationale: The model distinguishes the external opening from the internal fleshy passage in an anatomical context.
+  reviewer: Antigravity independent editorial reviewer agent (103f9ac6)
+  reviewedAt: '2026-12-15'
+  claimRevision: 245d24ea59066fbeaa4cbfaab5ac515c9f567e4eebcd6a9ea9b0be7d922875c4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dca1b40bffd6b95b0ada81e19083590ba1fd6a61196434d9e8c4054d700e3d3a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dca1b40bffd6b95b0ada81e19083590ba1fd6a61196434d9e8c4054d700e3d3a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dca1b40bffd6b95b0ada81e19083590ba1fd6a61196434d9e8c4054d700e3d3a
+  rationale: 'Independently reviewed and approved (pass 73): upgraded component cues (9 -> 15/15 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u7a74-hole
     authoredForm: 穴
     crosswalk: null
+  - structure: kv-81a3
+    occurrence: kvg:081a3-g7
+    labelClaim: visual-u81f3-arrive
+    authoredForm: 至
+    crosswalk: null
   fiction: true
-  textRevision: d063f26e2fa9694a4c64642c45ec3d5eb18855d8d7227cd904c3fd4f2034c5f7
+  textRevision: cdb3dd4282e72d9d835bb6f12ccad47640b628001c5e5812246d0738d65bc033

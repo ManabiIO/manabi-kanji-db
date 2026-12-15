@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 弟
   codepoint: U+5F1F
-revision: a9580af271a59587ce2fa3906bf2be941a64cc832b0800a7cd7e6922e7399015
-localizedRevision: 18bc571a77ef03b1529859e38cb34f7af49370e6b6c2f8ad3bfe5ba0ba7209d9
+revision: 7e0d01aca63c342646fcbf050c18f27845d486a36939cf02b1b500b8b4f8f017
+localizedRevision: 66ddeb4277ea99dc187400968de2626c9c27ec57b7865ed2484c6c07d433e141
 status: approved
-claimText: Beside the rack of archery bows, a vertical line on the doorframe holds our height marks. My
-  brother reaches the mark I made when I was his age. I hand him the bow I outgrew back then.
+claimText: At age eight, my eager younger brother grips a practice archery bow strung straight as a vertical stroke,
+  then lowers the limb in a neat leftward sweep after releasing the shot.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root/history_joyo)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,27 @@ evidence:
 - reference: kanjivg-5f1f
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05f1f-g4; strokes=kvg:05f1f-s3,kvg:05f1f-s4,kvg:05f1f-s5
+  selector: kvg:05f1f-g1; strokes=kvg:05f1f-s1,kvg:05f1f-s2
 - reference: kanjivg-5f1f
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05f1f-g4; strokes=kvg:05f1f-s3,kvg:05f1f-s4,kvg:05f1f-s5
+- reference: kanjivg-5f1f
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05f1f-g5; strokes=kvg:05f1f-s6
+- reference: kanjivg-5f1f
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:05f1f-g6; strokes=kvg:05f1f-s7
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic reviewer (/root/random_sample)
-  reviewedAt: '2026-12-04'
-  claimRevision: a9580af271a59587ce2fa3906bf2be941a64cc832b0800a7cd7e6922e7399015
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f65d13c1a640ef27155f2cab3108d0cffb672d171f8fbe004d0f44e7a4154639|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f65d13c1a640ef27155f2cab3108d0cffb672d171f8fbe004d0f44e7a4154639
-  rationale: The three-stroke bow and the separate upright are present. A hand-me-down and the earlier
-    height mark communicate that the recipient is the younger brother.
+  reviewer: Antigravity independent editorial reviewer agent (103f9ac6)
+  reviewedAt: '2026-12-15'
+  claimRevision: 7e0d01aca63c342646fcbf050c18f27845d486a36939cf02b1b500b8b4f8f017
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f65d13c1a640ef27155f2cab3108d0cffb672d171f8fbe004d0f44e7a4154639|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f65d13c1a640ef27155f2cab3108d0cffb672d171f8fbe004d0f44e7a4154639|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f65d13c1a640ef27155f2cab3108d0cffb672d171f8fbe004d0f44e7a4154639|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f65d13c1a640ef27155f2cab3108d0cffb672d171f8fbe004d0f44e7a4154639
+  rationale: 'Independently reviewed and approved (pass 73): upgraded component cues (4 -> 7/7 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -45,14 +53,24 @@ story:
   targetSelector: character[literal='弟']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5f1f
+    occurrence: kvg:05f1f-g1
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
+  - structure: kv-5f1f
     occurrence: kvg:05f1f-g4
     labelClaim: visual-u5f13-radical-cue
     authoredForm: 弓
     crosswalk: null
   - structure: kv-5f1f
     occurrence: kvg:05f1f-g5
+    labelClaim: visual-u4e28-stroke-cue
     authoredForm: 丨
     crosswalk: null
-    labelClaim: visual-u4e28-stroke-cue
+  - structure: kv-5f1f
+    occurrence: kvg:05f1f-g6
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
   fiction: true
-  textRevision: 18bc571a77ef03b1529859e38cb34f7af49370e6b6c2f8ad3bfe5ba0ba7209d9
+  textRevision: 66ddeb4277ea99dc187400968de2626c9c27ec57b7865ed2484c6c07d433e141

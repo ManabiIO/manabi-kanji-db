@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 宴
   codepoint: U+5BB4
-revision: 72d92bd01f738aa3eb6b348d08c1abe5ab5828163f1e42bed0839a0acb27d338
-localizedRevision: b82ef3dac750912a0743c14622b835469b7b4167db62ba04c32dc26b46bfdbb5
+revision: 9c4000cff9884b05d31bc3e55fc3f009a3592e17c5959e27e87574f6ff0353d3
+localizedRevision: 906f21d749d8cb5dfecca81aedb2cb33ebd730ee65c5a750f016d88399c50477
 status: approved
-claimText: The woman welcomes the guests under the long roof. The banquet takes up so many tables that she serves
-  the last dishes from the doorstep.
+claimText: As the afternoon sun slants under the broad pavilion roof, the woman hosting the feast arranges platters
+  of seasonal delicacies for the grand banquet.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-5bb4
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05bb4-g4; strokes=kvg:05bb4-s4,kvg:05bb4-s5,kvg:05bb4-s6,kvg:05bb4-s7
+- reference: kanjivg-5bb4
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05bb4-g5; strokes=kvg:05bb4-s10,kvg:05bb4-s8,kvg:05bb4-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 72d92bd01f738aa3eb6b348d08c1abe5ab5828163f1e42bed0839a0acb27d338
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ecf97753e47421f187a5e3b0b30ea87df5320860c7a7cbc9deb42377e5bfe1aa|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ecf97753e47421f187a5e3b0b30ea87df5320860c7a7cbc9deb42377e5bfe1aa
-  rationale: The woman serves numerous guests under the roof, and the diners overflow its available tables.
+  reviewer: Antigravity independent editorial reviewer agent (f2a6593d)
+  reviewedAt: '2026-12-15'
+  claimRevision: 9c4000cff9884b05d31bc3e55fc3f009a3592e17c5959e27e87574f6ff0353d3
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ecf97753e47421f187a5e3b0b30ea87df5320860c7a7cbc9deb42377e5bfe1aa|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ecf97753e47421f187a5e3b0b30ea87df5320860c7a7cbc9deb42377e5bfe1aa|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ecf97753e47421f187a5e3b0b30ea87df5320860c7a7cbc9deb42377e5bfe1aa
+  rationale: 'Independently reviewed and approved (pass 70): upgraded component cues (6 -> 10/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 宀
     crosswalk: null
   - structure: kv-5bb4
+    occurrence: kvg:05bb4-g4
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-5bb4
     occurrence: kvg:05bb4-g5
     labelClaim: visual-u5973-woman
     authoredForm: 女
     crosswalk: null
   fiction: true
-  textRevision: b82ef3dac750912a0743c14622b835469b7b4167db62ba04c32dc26b46bfdbb5
+  textRevision: 906f21d749d8cb5dfecca81aedb2cb33ebd730ee65c5a750f016d88399c50477

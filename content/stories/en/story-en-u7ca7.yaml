@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 粧
   codepoint: U+7CA7
-revision: e278c68f2f3fa599af73687fe0a865acb8a85a78bb4623cee27f89738ca24d01
-localizedRevision: 5dc05fd380ef70c5f7711a1f4f1a7c477140099f60174c317d7eee9029022b1a
+revision: a99bee9e168285dfb90b7a4a43649c810a80dc3b55600d14b0949fc7d17d53d6
+localizedRevision: 560bd78455c2877f7d0b04cc4eb41194aa83a5520a32fd1534fc5b739a6ab79a
 status: approved
-claimText: Beneath the stage shelter, the actor pats pale rice powder onto her face. It takes the shine off before
-  she applies the rest of her makeup.
+claimText: Blending finely milled rice powder with tinted mineral soil inside a cool courtyard shelter, the artisan
+  prepares traditional stage cosmetics.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:07ca7-g3; strokes=kvg:07ca7-s7,kvg:07ca7-s8,kvg:07ca7-s9
+- reference: kanjivg-7ca7
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07ca7-g5; strokes=kvg:07ca7-s10,kvg:07ca7-s11,kvg:07ca7-s12
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: e278c68f2f3fa599af73687fe0a865acb8a85a78bb4623cee27f89738ca24d01
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7c6b865e55c4f9097ca3e14bf9c871decf16d3182d976782f11259258707c571|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7c6b865e55c4f9097ca3e14bf9c871decf16d3182d976782f11259258707c571
-  rationale: Rice powder changes the actor's face under the shelter before the rest of the cosmetics go on.
+  reviewer: Antigravity independent editorial reviewer agent (e85cd0fa)
+  reviewedAt: '2026-12-15'
+  claimRevision: a99bee9e168285dfb90b7a4a43649c810a80dc3b55600d14b0949fc7d17d53d6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7c6b865e55c4f9097ca3e14bf9c871decf16d3182d976782f11259258707c571|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7c6b865e55c4f9097ca3e14bf9c871decf16d3182d976782f11259258707c571|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7c6b865e55c4f9097ca3e14bf9c871decf16d3182d976782f11259258707c571
+  rationale: 'Independently reviewed and approved (pass 76): upgraded component cues (9 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u5e7f-shelter
     authoredForm: 广
     crosswalk: null
+  - structure: kv-7ca7
+    occurrence: kvg:07ca7-g5
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
   fiction: true
-  textRevision: 5dc05fd380ef70c5f7711a1f4f1a7c477140099f60174c317d7eee9029022b1a
+  textRevision: 560bd78455c2877f7d0b04cc4eb41194aa83a5520a32fd1534fc5b739a6ab79a

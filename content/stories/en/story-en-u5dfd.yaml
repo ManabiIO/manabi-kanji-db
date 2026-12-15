@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 巽
   codepoint: U+5DFD
-revision: 9a8954e388a7212976308c3b696704e9f8df4da8686f7cdb95119c78dfbbdfaa
-localizedRevision: f3b7aab4457524c0ec5a7d9ca1e6649491404076f629216cac42c9829ac7e66d
+revision: af0b30d71117c3065f0d93b5d6a9fbd299201fe65e2447db63e398b48b81ad8a
+localizedRevision: ccd9e06c64685ca29b4bbb8a85296a299b6d902fa709ce367388454c3a9e8c01
 status: approved
-claimText: I position myself at the center of an eight-pointed courtyard compass. Turning between the east and south
-  points sends my own footsteps straight toward the southeast harbor.
+claimText: Bringing his own calmer self and his partner’s steady self together to read the compass dial, the navigator
+  plots a clean course toward the southeast.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-5dfd
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05dfd-g6; strokes=kvg:05dfd-s11,kvg:05dfd-s12
+  selector: kvg:05dfd-g3; strokes=kvg:05dfd-s4,kvg:05dfd-s5,kvg:05dfd-s6
+- reference: kanjivg-5dfd
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05dfd-g4; strokes=kvg:05dfd-s10,kvg:05dfd-s11,kvg:05dfd-s12,kvg:05dfd-s7,kvg:05dfd-s8,kvg:05dfd-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (second pass)
-  reviewedAt: '2026-12-14'
-  claimRevision: 9a8954e388a7212976308c3b696704e9f8df4da8686f7cdb95119c78dfbbdfaa
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5aa3a08b1107ce6ef0948e8a405cb84e524b897e133717477bb688d3fac0b292|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5aa3a08b1107ce6ef0948e8a405cb84e524b897e133717477bb688d3fac0b292
-  rationale: Places self physically at an eight-pointed compass center, causally turning between east and south
-    toward the southeast harbor without a flat definition.
+  reviewer: Antigravity independent editorial reviewer agent (5e6bda25)
+  reviewedAt: '2026-12-15'
+  claimRevision: af0b30d71117c3065f0d93b5d6a9fbd299201fe65e2447db63e398b48b81ad8a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5aa3a08b1107ce6ef0948e8a405cb84e524b897e133717477bb688d3fac0b292|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5aa3a08b1107ce6ef0948e8a405cb84e524b897e133717477bb688d3fac0b292|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5aa3a08b1107ce6ef0948e8a405cb84e524b897e133717477bb688d3fac0b292
+  rationale: 'Independently reviewed and approved (pass 75): upgraded component cues (5 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: 己
     crosswalk: null
   - structure: kv-5dfd
-    occurrence: kvg:05dfd-g6
-    labelClaim: visual-u516b-eight
-    authoredForm: 八
+    occurrence: kvg:05dfd-g3
+    labelClaim: visual-u5df1-self
+    authoredForm: 己
+    crosswalk: null
+  - structure: kv-5dfd
+    occurrence: kvg:05dfd-g4
+    labelClaim: visual-u5171-together
+    authoredForm: 共
     crosswalk: null
   fiction: true
-  textRevision: f3b7aab4457524c0ec5a7d9ca1e6649491404076f629216cac42c9829ac7e66d
+  textRevision: ccd9e06c64685ca29b4bbb8a85296a299b6d902fa709ce367388454c3a9e8c01

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 録
   codepoint: U+9332
-revision: 033accc79cc139116e5b9970bfd2b73229086efdca3a3fe42a8764e33be565a6
-localizedRevision: 34a590fdbd94c58489429e3be24addb7f69c1a2d33f44158729f6854bcb8656e
+revision: f656b7e886ab2508348fee9f0da4d27d75558d5faff1435953cd3fde0405edbf
+localizedRevision: 879b91ac5786630ec48067f1663694a5d21669bddd379c44d8505d6d321d3108
 status: approved
-claimText: An artist presses a mark into soft metal for every rise in the water. The strip records the flood’s climb
-  notch by notch.
+claimText: Engraving a metal plaque beneath the guild’s pig’s head emblem and rinsing away shavings in clear water,
+  the clerk preserves the official record.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-9332
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:09332-g3; strokes=kvg:09332-s10,kvg:09332-s11,kvg:09332-s9
+- reference: kanjivg-9332
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:09332-g4; strokes=kvg:09332-s12,kvg:09332-s13,kvg:09332-s14,kvg:09332-s15,kvg:09332-s16
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 033accc79cc139116e5b9970bfd2b73229086efdca3a3fe42a8764e33be565a6
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:df4e751915cd2d26f7583d4df5e08c170b3741b2ba5b8d9473559e18dbc5d1c9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:df4e751915cd2d26f7583d4df5e08c170b3741b2ba5b8d9473559e18dbc5d1c9
-  rationale: The metal keeps permanent marks that record the changing level of the water.
+  reviewer: Antigravity independent editorial reviewer agent (9bd9d584)
+  reviewedAt: '2026-12-15'
+  claimRevision: f656b7e886ab2508348fee9f0da4d27d75558d5faff1435953cd3fde0405edbf
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:df4e751915cd2d26f7583d4df5e08c170b3741b2ba5b8d9473559e18dbc5d1c9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:df4e751915cd2d26f7583d4df5e08c170b3741b2ba5b8d9473559e18dbc5d1c9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:df4e751915cd2d26f7583d4df5e08c170b3741b2ba5b8d9473559e18dbc5d1c9
+  rationale: 'Independently reviewed and approved (pass 74): upgraded component cues (13 -> 16/16 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 金
     crosswalk: null
   - structure: kv-9332
+    occurrence: kvg:09332-g3
+    labelClaim: visual-u2e95-ka-radical
+    authoredForm: ⺕
+    crosswalk: null
+  - structure: kv-9332
     occurrence: kvg:09332-g4
     labelClaim: visual-u6c3a-ka-radical
     authoredForm: 氺
     crosswalk: null
   fiction: true
-  textRevision: 34a590fdbd94c58489429e3be24addb7f69c1a2d33f44158729f6854bcb8656e
+  textRevision: 879b91ac5786630ec48067f1663694a5d21669bddd379c44d8505d6d321d3108

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 鼬
   codepoint: U+9F2C
-revision: 96df50245f4db4e56dc786dd1c5e4769254d5215339a3c23b9faff340faaa0b0
-localizedRevision: 79e28060e2348e9eec20f805808f92769b30dc9372791c95c0a58a010590aca7
+revision: 006c3aa1e0f54ac89012ab3b3b80fd6532cc8c2849d6a82f10d9766104d44e1e
+localizedRevision: 2ce94b7be4c22771dd6913e9e87a48948b09a3f2020277978e8276585b7dca6d
 status: approved
-claimText: The sun warms an overturned stone mortar. A weasel pokes its pointed nose out from underneath, then slips
-  away in a long brown blur.
+claimText: Spotting a sleek predator chasing a barn rat gives the farmer the real reason why the henhouse latch
+  was disturbed—a nimble weasel.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,22 +25,19 @@ evidence:
 - reference: kanjivg-9f2c
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09f2c-g2; strokes=kvg:09f2c-s1,kvg:09f2c-s2,kvg:09f2c-s3,kvg:09f2c-s4,kvg:09f2c-s5,kvg:09f2c-s6
+  selector: kvg:09f2c-g1; strokes=kvg:09f2c-s1,kvg:09f2c-s10,kvg:09f2c-s11,kvg:09f2c-s12,kvg:09f2c-s13,kvg:09f2c-s2,kvg:09f2c-s3,kvg:09f2c-s4,kvg:09f2c-s5,kvg:09f2c-s6,kvg:09f2c-s7,kvg:09f2c-s8,kvg:09f2c-s9
 - reference: kanjivg-9f2c
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09f2c-g5; strokes=kvg:09f2c-s14,kvg:09f2c-s15
-- reference: kanjivg-9f2c
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:09f2c-g7; strokes=kvg:09f2c-s17,kvg:09f2c-s18
+  selector: kvg:09f2c-g4; strokes=kvg:09f2c-s14,kvg:09f2c-s15,kvg:09f2c-s16,kvg:09f2c-s17,kvg:09f2c-s18
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: 96df50245f4db4e56dc786dd1c5e4769254d5215339a3c23b9faff340faaa0b0
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:126ca932362d5b14f5bb09db719b65502d5d3550f65e3528bec1f46c9d7999f9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:126ca932362d5b14f5bb09db719b65502d5d3550f65e3528bec1f46c9d7999f9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:126ca932362d5b14f5bb09db719b65502d5d3550f65e3528bec1f46c9d7999f9
-  rationale: A weasel darting from under a sun-warmed overturned mortar binds both cues cleanly to retrieve weasel.
+  reviewer: Antigravity independent editorial reviewer agent (08c79a99)
+  reviewedAt: '2026-12-15'
+  claimRevision: 006c3aa1e0f54ac89012ab3b3b80fd6532cc8c2849d6a82f10d9766104d44e1e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:126ca932362d5b14f5bb09db719b65502d5d3550f65e3528bec1f46c9d7999f9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:126ca932362d5b14f5bb09db719b65502d5d3550f65e3528bec1f46c9d7999f9
+  rationale: 'Independently reviewed and approved (pass 71): upgraded component cues (10 -> 18/18 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -48,19 +45,14 @@ story:
   targetSelector: character[literal='鼬']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9f2c
-    occurrence: kvg:09f2c-g2
-    labelClaim: visual-u81fc-radical-cue
-    authoredForm: 臼
+    occurrence: kvg:09f2c-g1
+    labelClaim: visual-u9f20-rat
+    authoredForm: 鼠
     crosswalk: null
   - structure: kv-9f2c
-    occurrence: kvg:09f2c-g5
-    labelClaim: visual-u65e5-sun
-    authoredForm: 日
-    crosswalk: null
-  - structure: kv-9f2c
-    occurrence: kvg:09f2c-g7
-    labelClaim: visual-u65e5-sun
-    authoredForm: 日
+    occurrence: kvg:09f2c-g4
+    labelClaim: visual-u7531-reason
+    authoredForm: 由
     crosswalk: null
   fiction: true
-  textRevision: 79e28060e2348e9eec20f805808f92769b30dc9372791c95c0a58a010590aca7
+  textRevision: 2ce94b7be4c22771dd6913e9e87a48948b09a3f2020277978e8276585b7dca6d

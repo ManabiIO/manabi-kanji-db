@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 猊
   codepoint: U+730A
-revision: e9648680711f434d13a7910ffb6e472e98cd643b0250bf00c391df4d759b63a5
-localizedRevision: bfb84d555596f7ac2df74e4fc71e34f2ecb3ac9de2fa64b664e847874cd9cd18
+revision: 52f77eb60d021639a85a3ae9d2dd29327e58411489c1347e233a2b5eb63ccc0c
+localizedRevision: bc604ca99eee5d35d7243b3bedd824483f35305bac1e3d1a4101cf57b8ff0be8
 status: approved
-claimText: A shaggy beast roars on stage. A pair of human legs beneath the mane gives away the dancer inside the
-  lion.
+claimText: Carved beside a courtyard mortar with proud paws planted like sturdy human legs, the regal guardian beast
+  depicts a mythical lion.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-730a
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0730a-g3; strokes=kvg:0730a-s4,kvg:0730a-s5,kvg:0730a-s6,kvg:0730a-s7,kvg:0730a-s8,kvg:0730a-s9
+- reference: kanjivg-730a
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0730a-g4; strokes=kvg:0730a-s10,kvg:0730a-s11
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: e9648680711f434d13a7910ffb6e472e98cd643b0250bf00c391df4d759b63a5
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:03ca16bcc2512c42b6e4f37ac909158b7b66fc22eb0de412cf112d6538486fca|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:03ca16bcc2512c42b6e4f37ac909158b7b66fc22eb0de412cf112d6538486fca
-  rationale: A roaring shaggy stage beast with human legs visible beneath its mane memorably links beast and human
-    legs to lion.
+  reviewer: Antigravity independent editorial reviewer agent (0737d3c1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 52f77eb60d021639a85a3ae9d2dd29327e58411489c1347e233a2b5eb63ccc0c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:03ca16bcc2512c42b6e4f37ac909158b7b66fc22eb0de412cf112d6538486fca|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:03ca16bcc2512c42b6e4f37ac909158b7b66fc22eb0de412cf112d6538486fca|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:03ca16bcc2512c42b6e4f37ac909158b7b66fc22eb0de412cf112d6538486fca
+  rationale: 'Independently reviewed and approved (pass 75): upgraded component cues (5 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: ⺨
     crosswalk: null
   - structure: kv-730a
+    occurrence: kvg:0730a-g3
+    labelClaim: visual-u81fc-radical-cue
+    authoredForm: 臼
+    crosswalk: null
+  - structure: kv-730a
     occurrence: kvg:0730a-g4
     labelClaim: visual-u513f-ka-radical
     authoredForm: 儿
     crosswalk: null
   fiction: true
-  textRevision: bfb84d555596f7ac2df74e4fc71e34f2ecb3ac9de2fa64b664e847874cd9cd18
+  textRevision: bc604ca99eee5d35d7243b3bedd824483f35305bac1e3d1a4101cf57b8ff0be8

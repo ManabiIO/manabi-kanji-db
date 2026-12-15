@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 婆
   codepoint: U+5A46
-revision: 2cdbb0f503addf5a5ba11a2a092d4eef4cc2dbc2db277201bd26075885acd6b2
-localizedRevision: d76404c3d6a02fc37a694952a66c4a3ef5945b4214640029856eae87dfb9339c
+revision: 8ac6861800e4a52ba1b667c9e7556fcdae5702e8cd41d9dcfa7523e71f8bd799
+localizedRevision: 3c4e10c229511daddfb9ba5953831a5e6fa2a085640a4688ad165fdc08885697
 status: approved
-claimText: The old woman scoops water from the stream for the tea. I hold the cup steady while Grandma tells me
-  where she once crossed.
+claimText: Rinsing pickled plums in cool well water with hands whose weathered skin shows decades of kitchen work,
+  the kind older woman is everyone’s beloved neighborhood grandma.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-5a46
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05a46-g4; strokes=kvg:05a46-s10,kvg:05a46-s11,kvg:05a46-s9
+  selector: kvg:05a46-g2; strokes=kvg:05a46-s1,kvg:05a46-s2,kvg:05a46-s3
 - reference: kanjivg-5a46
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05a46-g2; strokes=kvg:05a46-s1,kvg:05a46-s2,kvg:05a46-s3
+  selector: kvg:05a46-g3; strokes=kvg:05a46-s4,kvg:05a46-s5,kvg:05a46-s6,kvg:05a46-s7,kvg:05a46-s8
+- reference: kanjivg-5a46
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05a46-g4; strokes=kvg:05a46-s10,kvg:05a46-s11,kvg:05a46-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 2cdbb0f503addf5a5ba11a2a092d4eef4cc2dbc2db277201bd26075885acd6b2
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6adabf8fcc48d7d9a61ccb26099efd042e43caca3b6f5cd27bf832832b51336b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6adabf8fcc48d7d9a61ccb26099efd042e43caca3b6f5cd27bf832832b51336b
-  rationale: The woman collects water for tea, and the narrator's familiar way of addressing her identifies Grandma.
+  reviewer: Antigravity independent editorial reviewer agent (ccd43fbc)
+  reviewedAt: '2026-12-15'
+  claimRevision: 8ac6861800e4a52ba1b667c9e7556fcdae5702e8cd41d9dcfa7523e71f8bd799
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6adabf8fcc48d7d9a61ccb26099efd042e43caca3b6f5cd27bf832832b51336b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6adabf8fcc48d7d9a61ccb26099efd042e43caca3b6f5cd27bf832832b51336b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6adabf8fcc48d7d9a61ccb26099efd042e43caca3b6f5cd27bf832832b51336b
+  rationale: 'Independently reviewed and approved (pass 68): upgraded component cues (6 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='婆']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-5a46
-    occurrence: kvg:05a46-g4
-    labelClaim: visual-u5973-woman
-    authoredForm: 女
-    crosswalk: null
-  - structure: kv-5a46
     occurrence: kvg:05a46-g2
     labelClaim: visual-u6c35-water
     authoredForm: 氵
     crosswalk: null
+  - structure: kv-5a46
+    occurrence: kvg:05a46-g3
+    labelClaim: visual-u76ae-skin
+    authoredForm: 皮
+    crosswalk: null
+  - structure: kv-5a46
+    occurrence: kvg:05a46-g4
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
   fiction: true
-  textRevision: d76404c3d6a02fc37a694952a66c4a3ef5945b4214640029856eae87dfb9339c
+  textRevision: 3c4e10c229511daddfb9ba5953831a5e6fa2a085640a4688ad165fdc08885697

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 銘
   codepoint: U+9298
-revision: 4511c785c1fdce1b85d8d00368dbc354a8fb7d73254441eadeeaac86d247a4f2
-localizedRevision: 7c0ede9f5655a0ea8d613d7f5e350fa567ca4842f521aefee4b617c6e329de9a
+revision: cb159bc6e7582b390d84ea479d94d38a71fc6bcdf40351c2d984df11250618a6
+localizedRevision: e928f9e688408f6143222d037102f445ed689c19c4442e4d6cd4d8bc0a6ce828
 status: approved
-claimText: At evening the metal plaque catches the last light. The inscription becomes readable as each cut letter
-  throws a tiny shadow.
+claimText: Working during the quiet evening to chisel a motto spoken from the master’s mouth into forged metal,
+  the smith carves a lasting inscription.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:09298-g3; strokes=kvg:09298-s10,kvg:09298-s11,kvg:09298-s9
+- reference: kanjivg-9298
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09298-g4; strokes=kvg:09298-s12,kvg:09298-s13,kvg:09298-s14
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 4511c785c1fdce1b85d8d00368dbc354a8fb7d73254441eadeeaac86d247a4f2
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ff3e72cc06d069afb33fda23476a4c628d411450f6af82a802415bfe1c1363d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ff3e72cc06d069afb33fda23476a4c628d411450f6af82a802415bfe1c1363d
-  rationale: Low evening light casts shadows in the incisions that make the lettering on the metal readable.
+  reviewer: Antigravity independent editorial reviewer agent (e85cd0fa)
+  reviewedAt: '2026-12-15'
+  claimRevision: cb159bc6e7582b390d84ea479d94d38a71fc6bcdf40351c2d984df11250618a6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ff3e72cc06d069afb33fda23476a4c628d411450f6af82a802415bfe1c1363d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ff3e72cc06d069afb33fda23476a4c628d411450f6af82a802415bfe1c1363d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ff3e72cc06d069afb33fda23476a4c628d411450f6af82a802415bfe1c1363d
+  rationale: 'Independently reviewed and approved (pass 76): upgraded component cues (11 -> 14/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u5915-evening
     authoredForm: 夕
     crosswalk: null
+  - structure: kv-9298
+    occurrence: kvg:09298-g4
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
   fiction: true
-  textRevision: 7c0ede9f5655a0ea8d613d7f5e350fa567ca4842f521aefee4b617c6e329de9a
+  textRevision: e928f9e688408f6143222d037102f445ed689c19c4442e4d6cd4d8bc0a6ce828

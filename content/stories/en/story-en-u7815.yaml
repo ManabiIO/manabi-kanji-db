@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 砕
   codepoint: U+7815
-revision: f7a0ce9d07e81ced7ad979191066e9b19644c96f1ac17e02f02a5ac12263b1ef
-localizedRevision: e699cfbe7b2bf3bea41d2448a8da0df084eaa9906a493db8716f10ac4b9d77c2
+revision: e8575876d59d46a65e343ac39c2d8406d5ab9c7cdc75a0ab70e477e6e7bb75a9
+localizedRevision: fb7831ba4f383400e33516e30b3d7660dfa5219996c7a7e36c44400cc879f7b9
 status: approved
-claimText: Nine walnuts sit on the paving stone. A falling hammer smashes them into flakes, leaving the marks of
-  nine shells behind.
+claimText: Delivering nine heavy mallet blows to a cracked quarry stone, the mason swings strike number ten to smash
+  the block into gravel.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:07815-g4; strokes=kvg:07815-s6,kvg:07815-s7
+- reference: kanjivg-7815
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07815-g6; strokes=kvg:07815-s8,kvg:07815-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: f7a0ce9d07e81ced7ad979191066e9b19644c96f1ac17e02f02a5ac12263b1ef
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:228a8cdc0f9de4b508f8e1f93fdc2453b02f5ce12e98442b94dcc04b82c4a32c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:228a8cdc0f9de4b508f8e1f93fdc2453b02f5ce12e98442b94dcc04b82c4a32c
-  rationale: The stone supports the nine walnuts, and the impact reduces them to fragments.
+  reviewer: Antigravity independent editorial reviewer agent (0c056083)
+  reviewedAt: '2026-12-15'
+  claimRevision: e8575876d59d46a65e343ac39c2d8406d5ab9c7cdc75a0ab70e477e6e7bb75a9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:228a8cdc0f9de4b508f8e1f93fdc2453b02f5ce12e98442b94dcc04b82c4a32c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:228a8cdc0f9de4b508f8e1f93fdc2453b02f5ce12e98442b94dcc04b82c4a32c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:228a8cdc0f9de4b508f8e1f93fdc2453b02f5ce12e98442b94dcc04b82c4a32c
+  rationale: 'Independently reviewed and approved (pass 69): upgraded component cues (7 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u4e5d-nine
     authoredForm: 九
     crosswalk: null
+  - structure: kv-7815
+    occurrence: kvg:07815-g6
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
   fiction: true
-  textRevision: e699cfbe7b2bf3bea41d2448a8da0df084eaa9906a493db8716f10ac4b9d77c2
+  textRevision: fb7831ba4f383400e33516e30b3d7660dfa5219996c7a7e36c44400cc879f7b9

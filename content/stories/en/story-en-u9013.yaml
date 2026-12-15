@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 逓
   codepoint: U+9013
-revision: 9321c5423005546b0908edfdbe50c67b2b998d303885cf197ce33a7d6eff809c
-localizedRevision: b33225b42ce2bd97477f9261ab457aed7b6fe24de9f5d4a7f429a394b692f3d9
+revision: 3a199166015685dc668432a130d9edb80b95fe562286d63dd6a69bc7ef4f1c97
+localizedRevision: 72712abe32cb1e81ebb10dd67193fa7c92a6988c92e2b9709731a956389f9956
 status: approved
-claimText: The first messenger walks as far as the cliff path. Another takes the parcel there and carries the next
-  leg of the relay.
+claimText: Climbing the narrow walk along the coastal cliff, two couriers pass a cloth-wrapped dispatch satchel
+  from hand to hand in a brisk relay.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,27 @@ evidence:
 - reference: kanjivg-9013
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09013-g8; strokes=kvg:09013-s10,kvg:09013-s8,kvg:09013-s9
+  selector: kvg:09013-g2; strokes=kvg:09013-s1,kvg:09013-s2
 - reference: kanjivg-9013
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09013-g2; strokes=kvg:09013-s1,kvg:09013-s2
+  selector: kvg:09013-g4; strokes=kvg:09013-s3,kvg:09013-s4
+- reference: kanjivg-9013
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09013-g7; strokes=kvg:09013-s5,kvg:09013-s6,kvg:09013-s7
+- reference: kanjivg-9013
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:09013-g8; strokes=kvg:09013-s10,kvg:09013-s8,kvg:09013-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 9321c5423005546b0908edfdbe50c67b2b998d303885cf197ce33a7d6eff809c
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:253545e37e6580b03b9f39ce252a9d50c294759308d1442f1c0b10e6f425afa8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:253545e37e6580b03b9f39ce252a9d50c294759308d1442f1c0b10e6f425afa8
-  rationale: Walking to the cliff path ends one carrier’s leg and starts the next carrier’s relay.
+  reviewer: Antigravity independent editorial reviewer agent (ccd43fbc)
+  reviewedAt: '2026-12-15'
+  claimRevision: 3a199166015685dc668432a130d9edb80b95fe562286d63dd6a69bc7ef4f1c97
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:253545e37e6580b03b9f39ce252a9d50c294759308d1442f1c0b10e6f425afa8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:253545e37e6580b03b9f39ce252a9d50c294759308d1442f1c0b10e6f425afa8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:253545e37e6580b03b9f39ce252a9d50c294759308d1442f1c0b10e6f425afa8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:253545e37e6580b03b9f39ce252a9d50c294759308d1442f1c0b10e6f425afa8
+  rationale: 'Independently reviewed and approved (pass 68): upgraded component cues (5 -> 10/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +53,24 @@ story:
   targetSelector: character[literal='逓']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9013
-    occurrence: kvg:09013-g8
-    labelClaim: visual-u2ecc-walk
-    authoredForm: ⻌
-    crosswalk: null
-  - structure: kv-9013
     occurrence: kvg:09013-g2
     labelClaim: visual-u5382-cliff
     authoredForm: 厂
     crosswalk: null
+  - structure: kv-9013
+    occurrence: kvg:09013-g4
+    labelClaim: visual-u4e8c-two
+    authoredForm: 二
+    crosswalk: null
+  - structure: kv-9013
+    occurrence: kvg:09013-g7
+    labelClaim: visual-u5dfe-radical-cue
+    authoredForm: 巾
+    crosswalk: null
+  - structure: kv-9013
+    occurrence: kvg:09013-g8
+    labelClaim: visual-u2ecc-walk
+    authoredForm: ⻌
+    crosswalk: null
   fiction: true
-  textRevision: b33225b42ce2bd97477f9261ab457aed7b6fe24de9f5d4a7f429a394b692f3d9
+  textRevision: 72712abe32cb1e81ebb10dd67193fa7c92a6988c92e2b9709731a956389f9956

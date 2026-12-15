@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 七
   codepoint: U+4E03
-revision: c79ce91c556b4f82817a33582d806de259d374d4e2c7ab790efd13a62ff3eb63
-localizedRevision: c73b4cc82c7ed0e2ccab3ecd92731ce5e6619b618dd73631d8d460d367533da9
+revision: 08d7daaa73e4d443fc1a7e13903ad323e7d00bd48638e9455827dfee9742f373
+localizedRevision: 118cd78cfe62efc1523383e0e8f7b5ea1bb25cee6e1940f14645f288e4883b6c
 status: approved
-claimText: The scoreboard has lost its number seven. The coach lays the horizontal crosspiece across the bent upright
-  and seven runners file through the makeshift number.
+claimText: Crossing a sleek fishhook with a clean horizontal stroke on his tally slate, the angler counts a catch
+  of seven.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:04e03-g1; strokes=kvg:04e03-s1
+- reference: kanjivg-4e03
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04e03-g2; strokes=kvg:04e03-s2
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: c79ce91c556b4f82817a33582d806de259d374d4e2c7ab790efd13a62ff3eb63
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:244906b59477278c19d376a10eab20c3b0894b3c990717dee0016a0efc22e30c
-  rationale: The horizontal crosspiece and bent upright make the missing numeral visible.
+  reviewer: Antigravity independent editorial reviewer agent (103f9ac6)
+  reviewedAt: '2026-12-15'
+  claimRevision: 08d7daaa73e4d443fc1a7e13903ad323e7d00bd48638e9455827dfee9742f373
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:244906b59477278c19d376a10eab20c3b0894b3c990717dee0016a0efc22e30c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:244906b59477278c19d376a10eab20c3b0894b3c990717dee0016a0efc22e30c
+  rationale: 'Independently reviewed and approved (pass 73): upgraded component cues (1 -> 2/2 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,5 +49,10 @@ story:
     labelClaim: visual-u4e00-stroke-cue
     authoredForm: 一
     crosswalk: null
+  - structure: kv-4e03
+    occurrence: kvg:04e03-g2
+    labelClaim: visual-u4e59-fishhook
+    authoredForm: 乙
+    crosswalk: null
   fiction: true
-  textRevision: c73b4cc82c7ed0e2ccab3ecd92731ce5e6619b618dd73631d8d460d367533da9
+  textRevision: 118cd78cfe62efc1523383e0e8f7b5ea1bb25cee6e1940f14645f288e4883b6c

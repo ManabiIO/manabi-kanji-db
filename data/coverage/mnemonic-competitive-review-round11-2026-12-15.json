@@ -1,0 +1,289 @@
+{
+  "auditDate": "2026-12-15",
+  "round": 11,
+  "seed": 2026121511,
+  "database": "learner-pr76.sqlite",
+  "databaseSha256": "217544c715b98f8512965acabb859d1b60a12bbc40a3036e0d3e47e5eda67aec",
+  "excludedPriorRoundsCount": 264,
+  "sampleSize": 24,
+  "methodology": "Disjoint 24-character stratified random draw (10 joyo [2 joyo-g1-g3, 4 joyo-g4-g6, 4 joyo-g8], 14 frequent non-joyo [10 freq-1-1000, 4 freq-1001-1500]; 15 recentPass=true) excluding all 264 Round 1-10 characters. Each entry was audited against its full KanjiVG structure in data/structures.yaml, approved visual-name claims and cue collisions across all 3,636 approved stories in learner-pr76.sqlite, KANJIDIC2/Kanjipedia senses, and public WaniKani, KanjiDamage, Kanshudo, and Kanji Koohii pedagogical standards (zero competitor text, setups, or signature hooks copied).",
+  "summary": {
+    "retained": 16,
+    "refined": 8,
+    "polished": 4,
+    "rewritten": 4,
+    "joyoRetained": 7,
+    "joyoTotal": 10,
+    "nonJoyoRetained": 9,
+    "nonJoyoTotal": 14,
+    "recentPassRetained": 12,
+    "recentPassTotal": 15,
+    "keyPatterns": [
+      "Overall retention climbs to 16/24 (66.7%), up from 41.7% in Round 9 and 58.3% in Round 10: Jōyō 7/10 (70.0%, including 6/6 = 100.0% on recentPass=true Jōyō), frequent non-Jōyō 9/14 (64.3%), and recent editorial pass (recentPass=true) 12/15 (80.0%) with 0/15 rewrites. Among full-coverage (100% stroke-bound) recentPass=true stories, 12/13 (92.3%) were retained with only 1 editorial polish (暢), while 0/2 partial-coverage recentPass=true stories (卦 75%, 框 80%) were retained.",
+      "Stroke coverage remains a 100% gating predictor: 0/5 (0.0%) partial-coverage stories (<100%) were retained (3 rewrites: 号 80%, 唸 45%, 伜 67%; 2 polishes: 卦 75%, 框 80%), whereas 16/19 (84.2%) full-coverage stories were retained.",
+      "Four of the five partial-coverage entries directly caused exact cue-signature collisions with other approved stories: 号 ('一','口') collides with Jōyō 司 (4/5) and Jōyō 否 (4/7); 卦 ('土','土') collides with 圭 itself by omitting approved 卜 ('oracle'); 唸 ('人','口') collides with 倉, 合, and 咎 by omitting 6/11 strokes (rest of 今 + all of 心); and 伜 ('九','亻') collides with 仇 itself by omitting approved 十 ('ten').",
+      "Four of the five partial-coverage entries omit components that already have approved visual labels in learner-pr76.sqlite (卦 omits 卜; 唸 omits 今 and 心; 伜 omits 十; 框 omits split 匚 already bound in 匡/柩/匣/頤), while 号's unbound bent-hook stroke s5 sits inside an anonymous KanjiVG group (kvg:053f7-g2) even though identical 丂 (cmp-u4e02, 'bent hook') is already approved and bound in 考/巧/朽/拷.",
+      "The three full-coverage refinements highlight distinct editorial failure modes: 課 (15/15, recentPass=false) replaces its bound cue 果 ('fruit') with 'pear' (梨, a different kanji) inside an arbitrary chalkboard non-sequitur; 返 (7/7, recentPass=false) crowds five Grade-1/2 kanji distractors ('red' 赤, 'snow' 雪, 'child' 子, 'one' 一, 'hand' 手) into a simple two-cue story; and 暢 (14/14, recentPass=true) unnecessarily splits approved 申 (bound directly in 6/9 siblings) into visually detached 日+丨 while introducing false-言 distractors ('speech', 'words')."
+    ],
+    "systemicSweepTargets": [
+      "Approved 卜 (cmp-u535c, visual-u535c-ka-radical 'oracle'): 17/116 non-self approved-story kanji leave 卜 uncovered — including both 卦 (6/8, colliding with 圭) and its Jōyō derivative 掛 (9/11), plus Jōyō 上, 下, 外, 叔, 歴, 渉, 卸, 御 and non-Jōyō 叡, 幀, 敲, 燦, 站, 綽, 蹙.",
+      "Approved split 匚 (cmp-u531a, visual-u531a-stroke-cue 'box open on the right') & unlabeled 匡 (cmp-u5321): 11/32 non-self 匚 kanji omit 匚's two split strokes — including 2/2 匡 derivatives (框 8/10, 筐 10/12), Jōyō 匠 (4/6) and 甚 (7/9), plus 偃, 嘔, 堰, 櫃, 箍, 謳, 軀 — even though 匡, 匣, 柩, and 頤 already demonstrate 100%-bound split-pair 匚 bindings.",
+      "Unlabeled 卆 (cmp-u5346) & approved 十 (cmp-u5341) / 九 (cmp-u4e5d): 4/5 (80%) non-self 卆 derivatives omit half of 卆 — 伜 (4/6, colliding with 仇) plus three Grade-8 Jōyō kanji (枠 6/8 and 砕 7/9 omit 十; 粋 8/10 omits 九), whereas Jōyō 酔 (11/11) binds both 九+十; binding 九+十 immediately resolves all 4 with zero new labels.",
+      "Unlabeled Grade-4 Jōyō 念 (cmp-u5ff5) & approved 今 (cmp-u4eca) / 心 (cmp-u5fc3): 3/3 (100%) non-self 念 derivatives are uncovered (唸 5/11 colliding with 倉/合/咎, 稔 9/13, 捻 9/11); more broadly, 6/14 今 kanji (唸, 捻, 稔, 蔭, 陰, 頷) and 9/95 心 kanji (8 Jōyō: 億, 慮, 憶, 窓, 総, 聡, 臆, 誌, plus 唸) omit approved 今/心 strokes; adding an approved visual label for 念 unlocks 唸/稔/捻 cleanly.",
+      "Unlabeled Grade-4 Jōyō 不 (cmp-u4e0d) surfaced by 号/否 collision: 5/5 (100%) non-self 不 derivatives omit 3/4 strokes of 不 (Jōyō 否 4/7, 杯 5/8, 胚 5/9, plus 歪 5/9, 盃 6/9); adding an approved visual label for 不 immediately unlocks all 5 and clears the 否/号/司 collision.",
+      "Anonymous 丂-hook group in 号 (kvg:053f7-g2) & derivative 號 (9/13): 考/巧/朽/拷 all achieve 100% via approved cmp-u4e02 (丂 'bent hook'), whereas 号 leaves s5 unbound under anonymous cmp-kanjivg-53f7-053f7-g2 (also leaving 司 4/5 colliding on ('一','口') and 號 omitting 2 strokes of 号).",
+      "Approved 申 (cmp-u7533, visual-u7533-sign-of-the-monkey) inconsistent splits: 6/9 non-self 申 derivatives bind top-level 申 directly (神, 紳, 坤, 呻, 榊, 痩), whereas 3/9 split 申 into 日+丨 (暢, plus Jōyō 伸 and 捜); evaluate unifying or keeping tight visual-piercing alignment.",
+      "Incidental sibling omissions surfaced by full-coverage audit items: 㕣 (cmp-u3563) leaves 2/3 Jōyō derivatives uncovered (Grade-2 船 8/11 omits 口; Grade-6 沿 6/8 omits 八, whereas 鉛 is 13/13), and 析 (cmp-u6790) leaves 1/3 uncovered (蜥 10/14 omits 斤, whereas 晰/皙 are 100%)."
+    ]
+  },
+  "entries": [
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g1-g3",
+      "character": "号",
+      "verdict": "rewrite",
+      "strokeCoverage": "4/5 (80%)",
+      "targetMeaning": "number",
+      "recentPass": false,
+      "rationale": "Binds only 口 (mouth, g1) + 一 (horizontal stroke, g3), omitting the defining bottom bent-hook stroke (kvg:053f7-s5 inside anonymous group kvg:053f7-g2, functionally identical to approved 丂 cmp-u4e02 'bent hook' used in 考/巧/朽/拷) in both bindings and prose, and colliding identically on ('一','口') with Jōyō 司 (4/5) and Jōyō 否 (4/7).",
+      "fixGuidance": "Add an occurrence-specific/anonymous-group label (or map kvg:053f7-g2 to the 'bent hook' 丂 shape) so 号 binds 口 + bottom 丂 for 5/5 (100%) and breaks the 司/否 collision; rewrite around a vivid scene pairing 口 (mouth) above the bent hook (e.g., an auctioneer's/raffle announcer's mouth calling out a winning number hanging from a bent hook)."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g1-g3",
+      "character": "返",
+      "verdict": "polish",
+      "strokeCoverage": "7/7 (100%)",
+      "targetMeaning": "return",
+      "recentPass": false,
+      "rationale": "Full 7/7 coverage binding exact top-level 反 (reverse) + ⻌ (walk) with a warm, concrete retracing-bootprints scene, but crowds five Grade-1/2 kanji distractors into two short sentences: 'red' (赤), 'snow' (雪), 'child' (子), 'one' (一), and especially 'bare hand' (手/扌, a high-frequency action-verb radical absent from 返).",
+      "fixGuidance": "Keep the exact 7/7 bindings (反 + ⻌) and retracing-footprints return hook, and strip 'red', 'snow', 'child', 'one', and 'hand' (e.g., spotting a dropped scarf along the trail, reversing course, and walking back to return it to its owner)."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g4-g6",
+      "character": "延",
+      "verdict": "retain",
+      "strokeCoverage": "8/8 (100%)",
+      "targetMeaning": "prolong",
+      "recentPass": true,
+      "rationale": "Full 8/8 coverage binding exact top-level 正 (correct, variant=true in KanjiVG) + 廴 (to stretch) in a sensory, distractor-free violin-soloist scene that cleanly connects keeping the pacing correct while stretching a note to prolong the hush."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g4-g6",
+      "character": "痛",
+      "verdict": "retain",
+      "strokeCoverage": "12/12 (100%)",
+      "targetMeaning": "pain",
+      "recentPass": true,
+      "rationale": "Full 12/12 coverage binding exact top-level 疒 (sickness) + 甬 (road with walls on both sides), smoothly absorbing the long structural cue into a visceral, grounded scene that lands pain directly with zero false-radical distractors."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g4-g6",
+      "character": "約",
+      "verdict": "retain",
+      "strokeCoverage": "9/9 (100%)",
+      "targetMeaning": "promise",
+      "recentPass": true,
+      "rationale": "Full 9/9 coverage binding exact top-level 糸 (thread) + 勺 (ladle) in a memorable, tactile keepsake scene ('scarlet' deftly avoids the 赤 red distractor) that cleanly earns binding promise."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g4-g6",
+      "character": "課",
+      "verdict": "rewrite",
+      "strokeCoverage": "15/15 (100%)",
+      "targetMeaning": "lesson",
+      "recentPass": false,
+      "rationale": "Despite 15/15 bindings (言 word + 果 fruit), the 13-word story never names 'fruit'—substituting 'pear' (which collides semantically with a completely different kanji, 梨)—and relies on an arbitrary surreal non-sequitur ('made a pear fall out of the chalkboard') with zero causal link to lesson.",
+      "fixGuidance": "Keep exact 15/15 bindings (言 word + 果 fruit) and write a fresh, grounded classroom/study scene explicitly using 'word' and 'fruit' (e.g., studying each word of the daily lesson until your effort bears real fruit, or a tutor reviewing spoken words while setting out fresh fruit for the lesson)."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g8",
+      "character": "烈",
+      "verdict": "retain",
+      "strokeCoverage": "10/10 (100%)",
+      "targetMeaning": "furious",
+      "recentPass": false,
+      "rationale": "Full 10/10 coverage binding exact top-level 列 (line) + 灬 (fire) in a vivid, physically accurate stove-burner scene ('line of tiny fires') that echoes the top/bottom layout and directly motivates furious."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g8",
+      "character": "緻",
+      "verdict": "retain",
+      "strokeCoverage": "16/16 (100%)",
+      "targetMeaning": "fine (i.e. not coarse)",
+      "recentPass": true,
+      "rationale": "Full 16/16 coverage binding 糸 (thread) + 至 (arrive) + 攵 (strike) (since 致 cmp-u81f4 is unlabeled) in a technically authentic loom-weaving scene—the reed striking arriving silk threads tight to make brocade extraordinarily fine—with zero distractors."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g8",
+      "character": "診",
+      "verdict": "retain",
+      "strokeCoverage": "12/12 (100%)",
+      "targetMeaning": "checkup",
+      "recentPass": true,
+      "rationale": "Full 12/12 coverage binding 言 (word) + 人 (person) + 彡 (short hair) (since 㐱 kvg:08a3a-g3 is unlabeled) in a realistic, concrete clinic scene that genuinely earns the 'short hair' cue while landing both examine and checkup."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g8",
+      "character": "鉛",
+      "verdict": "retain",
+      "strokeCoverage": "13/13 (100%)",
+      "targetMeaning": "lead",
+      "recentPass": true,
+      "rationale": "Full 13/13 coverage binding 金 (metal) + 八 (eight) + 口 (mouth) (since 㕣 cmp-u3563 is unlabeled) in a scientifically accurate, tactile angling scene (dense, dull gray, soft metal sinkers at a river's mouth) that vividly anchors lead."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "剪",
+      "verdict": "retain",
+      "strokeCoverage": "11/11 (100%)",
+      "targetMeaning": "snip",
+      "recentPass": true,
+      "rationale": "Full 11/11 coverage binding exact top-level 前 (before) + 刀 (knife) in a crisp, concrete florist scene that integrates the temporal cue 'before' seamlessly and directly lands snip."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "卦",
+      "verdict": "polish",
+      "strokeCoverage": "6/8 (75%)",
+      "targetMeaning": "a divination sign",
+      "recentPass": true,
+      "rationale": "Culturally apt fortune-teller and stacked clay-tablet scene, but omits the entire right-hand 2-stroke component 卜 (kvg:05366-g4, already approved as visual-u535c-ka-radical 'oracle') in both bindings and prose, causing an exact ('土','土') cue-signature collision with 圭 itself despite 卜 being the literal divination cue.",
+      "fixGuidance": "Keep the stacked soil-tablet fortune-teller scene and bind kvg:05366-g4 (卜 oracle, visual-u535c-ka-radical) alongside 土 (g2) + 土 (g3) for 8/8 (100%), weaving 'oracle' naturally into the diviner's reading to eliminate the collision with 圭 (no new label needed; also sweep Jōyō derivative 掛)."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "唸",
+      "verdict": "rewrite",
+      "strokeCoverage": "5/11 (45%)",
+      "targetMeaning": "groan",
+      "recentPass": false,
+      "rationale": "Severe 55% stroke omission: binds only 口 (mouth, 3s) + 人 (person, 2s) deep inside 念, omitting 6/11 strokes—the rest of already-approved 今 (kvg:05538-g3, visual-u4eca-now 'now') and all 4 strokes of already-approved 心 (kvg:05538-g7, 'heart')—and colliding identically on ('人','口') with three other kanji (倉, 合, 咎) while adding 'again' (又) and 'third' (三) filler.",
+      "fixGuidance": "Bind kvg:05538-g1 (口 mouth) + kvg:05538-g3 (今 now) + kvg:05538-g7 (心 heart) for 11/11 (100%) immediately—or add an approved visual label for Grade-4 Jōyō 念 (cmp-u5ff5, unlocking 3/3 derivatives 唸/稔/捻)—and rewrite around a visceral scene of a heavy heart letting out a groan right now from the mouth."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "扮",
+      "verdict": "retain",
+      "strokeCoverage": "7/7 (100%)",
+      "targetMeaning": "impersonate",
+      "recentPass": false,
+      "rationale": "Full 7/7 coverage binding exact top-level 扌 (hand) + 分 (divide) in a lively, concrete comedy-sketch scene (dividing her hair with her hands to mimic a conductor's severe part) that memorably earns impersonate."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "晰",
+      "verdict": "retain",
+      "strokeCoverage": "12/12 (100%)",
+      "targetMeaning": "clear",
+      "recentPass": true,
+      "rationale": "Full 12/12 coverage binding 日 (sun) + 木 (tree) + 斤 (ax) (since 析 cmp-u6790 is unlabeled) in a sharp, sunlit woodcutting scene where fresh timber rings vividly motivate clear."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "暢",
+      "verdict": "polish",
+      "strokeCoverage": "14/14 (100%)",
+      "targetMeaning": "Kanjipedia Meaning ③, flowing without obstruction (流暢)",
+      "recentPass": true,
+      "rationale": "Full 14/14 coverage and strong Kanjipedia target selection (流暢 'flowing without obstruction' over bare KANJIDIC2 'stretch'), but (1) unnecessarily splits already-approved top-level 申 (kvg:066a2-g1, visual-u7533-sign-of-the-monkey, bound directly in 6/9 siblings including 神/紳/坤/呻/榊/痩) into visually detached 日 ('morning sun') + 丨 ('vertical stroke down her speech column') without showing 丨 piercing 日, and (2) injects strong false-言 radical distractors ('speech', 'words').",
+      "fixGuidance": "Prefer binding top-level kvg:066a2-g1 (申 sign of the monkey) + kvg:066a2-g4 (昜 open) for cleaner 2-cue 14/14 consistency with 6/9 申 siblings—or if retaining 日+丨, visually pierce the sun with the vertical stroke—and replace 'speech'/'words' with an unobstructed flow image (e.g., music, breeze, or movement flowing freely) to eliminate the false-言 distractor."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "楊",
+      "verdict": "retain",
+      "strokeCoverage": "13/13 (100%)",
+      "targetMeaning": "willow",
+      "recentPass": true,
+      "rationale": "Full 13/13 coverage binding exact top-level 木 (tree) + 昜 (open) in an atmospheric, botanically accurate riverside scene that cleanly motivates weeping willow."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "膏",
+      "verdict": "retain",
+      "strokeCoverage": "14/14 (100%)",
+      "targetMeaning": "ointment",
+      "recentPass": false,
+      "rationale": "Full 14/14 coverage binding exact top-level 高 (high) + 月 (flesh) in a concise, grounded clinic scene with zero false-radical distractors that directly lands ointment."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "苺",
+      "verdict": "retain",
+      "strokeCoverage": "8/8 (100%)",
+      "targetMeaning": "strawberry",
+      "recentPass": true,
+      "rationale": "Full 8/8 coverage binding exact top-level 艹 (grass) + 母 (mother) in a warm, botanically accurate ('leafy runner') garden scene with clear vertical anchoring for strawberry."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "鯖",
+      "verdict": "retain",
+      "strokeCoverage": "19/19 (100%)",
+      "targetMeaning": "mackerel",
+      "recentPass": false,
+      "rationale": "Full 19/19 coverage binding exact top-level 魚 (fish) + 青 (blue) with a zoologically spot-on visual anchor (dark wavy stripes across the blue-green back of a real saba mackerel) and zero distractors."
+    },
+    {
+      "stratum": "freq-1001-1500",
+      "subStratum": "freq-1001-1500",
+      "character": "伜",
+      "verdict": "rewrite",
+      "strokeCoverage": "4/6 (67%)",
+      "targetMeaning": "my son",
+      "recentPass": false,
+      "rationale": "Binds only 亻 (person, g1) + 九 (nine, g3), omitting all 2 strokes (s5, s6) of already-approved bottom-right component 十 (kvg:04f1c-g5, visual-u5341-ten 'ten') inside 卆 (cmp-u5346), colliding identically on ('九','亻') with 仇 itself; the 9-finger birthday gag cannot cleanly absorb 'ten' without a fresh hook.",
+      "fixGuidance": "Bind kvg:04f1c-g1 (亻 person) + kvg:04f1c-g3 (九 nine) + kvg:04f1c-g5 (十 ten) for 6/6 (100%)—matching Jōyō sibling 酔—in a crisp, warm scene (e.g., the young person turning from nine to ten who beams proudly as my son); also sweep uncovered Jōyō 卆 siblings 枠, 砕, and 粋."
+    },
+    {
+      "stratum": "freq-1001-1500",
+      "subStratum": "freq-1001-1500",
+      "character": "凋",
+      "verdict": "retain",
+      "strokeCoverage": "10/10 (100%)",
+      "targetMeaning": "wither",
+      "recentPass": true,
+      "rationale": "Full 10/10 coverage binding exact top-level 冫 (ice) + 周 (circuit) in an evocative orchard cold-snap scene that naturally earns the 'circuit' cue and directly lands wither."
+    },
+    {
+      "stratum": "freq-1001-1500",
+      "subStratum": "freq-1001-1500",
+      "character": "框",
+      "verdict": "polish",
+      "strokeCoverage": "8/10 (80%)",
+      "targetMeaning": "framework",
+      "recentPass": true,
+      "rationale": "Vivid palace-carpentry scene with 木 (tree) + 王 (king), but omits both split parts (kvg:06846-g3 part=1 and kvg:06846-g5 part=2, strokes s5 and s10) of already-approved 匚 (cmp-u531a, visual-u531a-stroke-cue 'box open on the right') inside 匡—the literal outer frame strokes of 'framework'—even though 匡 itself (plus 匣, 柩, 頤) already binds both split parts of 匚.",
+      "fixGuidance": "Keep the king-and-cedar-tree palace carpentry scene and bind both split 匚 occurrences (kvg:06846-g3 and kvg:06846-g5, visual-u531a-stroke-cue 'box open on the right') alongside 木 (g1) + 王 (g4) for 10/10 (100%), anchoring the three-sided open box casing directly to the window framework (also sweep sibling 筐 and the other 9 uncovered 匚 kanji)."
+    },
+    {
+      "stratum": "freq-1001-1500",
+      "subStratum": "freq-1001-1500",
+      "character": "禰",
+      "verdict": "retain",
+      "strokeCoverage": "19/19 (100%)",
+      "targetMeaning": "ancestral shrine",
+      "recentPass": true,
+      "rationale": "Full 19/19 coverage binding exact top-level 示 (altar) + 爾 (you) in a culturally authentic ancestral-tablet shrine scene that gracefully integrates the second-person cue ('your family's... you bow') to directly anchor ancestral shrine."
+    }
+  ]
+}

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 桜
   codepoint: U+685C
-revision: 03a44d2fc249347c9b39762102e3ccd369b229f93bcb8dfc6c115b7f22c8f286
-localizedRevision: 6a358eb7ce305cfd14bd8da57ba07bc4fe8634bea65f403c1644e233760deea5
+revision: a8cea01edf215df13460689ec4a9c1d173fddef15418833cc701da478cdc8c9c
+localizedRevision: 76a1f067323683a37fb9af7fb571928a48c9a137d64dd3a84623124be57c56e3
 status: approved
-claimText: A woman shakes a cherry tree in blossom. Pink petals drift down and collect in the folds of her open
-  umbrella.
+claimText: Watching drifting pink petals trace a katakana ツ shape beside the blooming tree, the smiling woman spreads
+  her picnic mat beneath the cherry blossoms.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-685c
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0685c-g3; strokes=kvg:0685c-s5,kvg:0685c-s6,kvg:0685c-s7
+- reference: kanjivg-685c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0685c-g4; strokes=kvg:0685c-s10,kvg:0685c-s8,kvg:0685c-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer B
-  reviewedAt: '2026-12-03'
-  claimRevision: 03a44d2fc249347c9b39762102e3ccd369b229f93bcb8dfc6c115b7f22c8f286
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3d36872fc8aa9c03ab55cc90cc1ea048e7c42c1e0fbd5b50bec65f17c2c409dd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3d36872fc8aa9c03ab55cc90cc1ea048e7c42c1e0fbd5b50bec65f17c2c409dd
-  rationale: The woman shakes the tree and catches its recognizable cherry blossoms.
+  reviewer: Antigravity independent editorial reviewer agent (76db727f)
+  reviewedAt: '2026-12-15'
+  claimRevision: a8cea01edf215df13460689ec4a9c1d173fddef15418833cc701da478cdc8c9c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3d36872fc8aa9c03ab55cc90cc1ea048e7c42c1e0fbd5b50bec65f17c2c409dd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3d36872fc8aa9c03ab55cc90cc1ea048e7c42c1e0fbd5b50bec65f17c2c409dd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3d36872fc8aa9c03ab55cc90cc1ea048e7c42c1e0fbd5b50bec65f17c2c409dd
+  rationale: 'Independently reviewed and approved (pass 74): upgraded component cues (7 -> 10/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 木
     crosswalk: null
   - structure: kv-685c
+    occurrence: kvg:0685c-g3
+    labelClaim: visual-u2e8d-ka-radical
+    authoredForm: ⺍
+    crosswalk: null
+  - structure: kv-685c
     occurrence: kvg:0685c-g4
     labelClaim: visual-u5973-woman
     authoredForm: 女
     crosswalk: null
   fiction: true
-  textRevision: 6a358eb7ce305cfd14bd8da57ba07bc4fe8634bea65f403c1644e233760deea5
+  textRevision: 76a1f067323683a37fb9af7fb571928a48c9a137d64dd3a84623124be57c56e3

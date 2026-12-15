@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 鼻
   codepoint: U+9F3B
-revision: 18b7026a255a8f41ba8ae67beef06edab4f1e80805cbbf3ab159fd863936aa62
-localizedRevision: 9df00e0ca75e2def326409498933517a3d50c432b2692f0d172305c125989da8
+revision: 7fb59b17a7f3463b18b76491eeb961c727d4c619dcdfb0cddb7558fd2cb5cc1c
+localizedRevision: caea499fc74dc85bad54e91076cfbc2e753c47f8cbf3b6708066b3eca3e897c8
 status: approved
-claimText: I recognize myself in the class mask when I see the painted nose. It still has the pale mark from falling
-  in the rice field.
+claimText: Not feeling quite her usual self beside the dusty rice field, the farmer raises folded hands to muffle
+  a sneeze and rubs her ticklish nose.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:09f3b-g4; strokes=kvg:09f3b-s10,kvg:09f3b-s11,kvg:09f3b-s7,kvg:09f3b-s8,kvg:09f3b-s9
+- reference: kanjivg-9f3b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09f3b-g5; strokes=kvg:09f3b-s12,kvg:09f3b-s13,kvg:09f3b-s14
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 18b7026a255a8f41ba8ae67beef06edab4f1e80805cbbf3ab159fd863936aa62
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae492e798b5b6e03708b609b13cd05cb62ca020f27db6a544673109601e4b25e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae492e798b5b6e03708b609b13cd05cb62ca020f27db6a544673109601e4b25e
-  rationale: The detail from the rice-field fall lets the narrator recognize their own nose.
+  reviewer: Antigravity independent editorial reviewer agent (9bd9d584)
+  reviewedAt: '2026-12-15'
+  claimRevision: 7fb59b17a7f3463b18b76491eeb961c727d4c619dcdfb0cddb7558fd2cb5cc1c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae492e798b5b6e03708b609b13cd05cb62ca020f27db6a544673109601e4b25e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae492e798b5b6e03708b609b13cd05cb62ca020f27db6a544673109601e4b25e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae492e798b5b6e03708b609b13cd05cb62ca020f27db6a544673109601e4b25e
+  rationale: 'Independently reviewed and approved (pass 74): upgraded component cues (11 -> 14/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u7530-rice-field
     authoredForm: 田
     crosswalk: null
+  - structure: kv-9f3b
+    occurrence: kvg:09f3b-g5
+    labelClaim: visual-u5efe-ka-radical
+    authoredForm: 廾
+    crosswalk: null
   fiction: true
-  textRevision: 9df00e0ca75e2def326409498933517a3d50c432b2692f0d172305c125989da8
+  textRevision: caea499fc74dc85bad54e91076cfbc2e753c47f8cbf3b6708066b3eca3e897c8

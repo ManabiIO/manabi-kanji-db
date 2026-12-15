@@ -201,6 +201,53 @@ class CorpusScreenTests(unittest.TestCase):
             f"unexpected root self-binding on stories outside frozen primitives: {unexpected_root_bindings}",
         )
 
+    def test_approved_claims_enforce_independent_review_and_disjoint_story_strokes(self):
+        import re
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        root = Path(__file__).resolve().parents[1]
+        self_reviewed = []
+        overlapping_strokes = []
+        empty_stroke_bindings = []
+
+        for folder in ("content/labels", "content/stories/en"):
+            for path in sorted((root / folder).glob("*.yaml")):
+                claim = load(path)
+                if claim["status"] != "approved":
+                    continue
+                author = (claim.get("author") or {}).get("name")
+                reviewer = (claim.get("review") or {}).get("reviewer")
+                if not author or not reviewer or author == reviewer:
+                    self_reviewed.append(claim["id"])
+                if claim.get("kind") != "mnemonic" or claim.get("locale") != "en":
+                    continue
+                literal = claim["subject"]["literal"]
+                seen_strokes = {}
+                occ_ev = [
+                    ev for ev in claim.get("evidence", [])
+                    if ev.get("claimField", "").startswith("story.occurrences[")
+                ]
+                self.assertEqual(
+                    len(occ_ev),
+                    len(claim["story"]["occurrences"]),
+                    f"occurrence evidence count mismatch on {literal}",
+                )
+                for ev in occ_ev:
+                    sel = ev.get("selector", "")
+                    m = re.search(r"strokes=([^\s;]+)", sel)
+                    strokes = [s for s in (m.group(1).split(",") if m else []) if s]
+                    if not strokes:
+                        empty_stroke_bindings.append((literal, ev["claimField"]))
+                    for stroke_id in strokes:
+                        if stroke_id in seen_strokes:
+                            overlapping_strokes.append((literal, seen_strokes[stroke_id], ev["claimField"], stroke_id))
+                        seen_strokes[stroke_id] = ev["claimField"]
+
+        self.assertEqual(self_reviewed, [], f"approved claims missing independent reviewer: {self_reviewed}")
+        self.assertEqual(empty_stroke_bindings, [], f"empty stroke bindings in approved stories: {empty_stroke_bindings}")
+        self.assertEqual(overlapping_strokes, [], f"overlapping stroke bindings in approved stories: {overlapping_strokes}")
+
     def test_compare_visible_cues_only_to_the_same_groups_meaning(self):
         left, right = self.card["cues"]
         self.assertEqual((left["label"], left["meaningLabel"]), ("tree", "wood"))

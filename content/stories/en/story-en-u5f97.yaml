@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 得
   codepoint: U+5F97
-revision: 990f26f3893b5609210ec265f98f6e6f4443570261425ccb6bea3ceb40d2b58b
-localizedRevision: 4a312c3134d6c699e95b518786781554c8e49fe2e2f914d35931a11bf124eac0
+revision: e92e5ba3d7f65a02ce5f93be4694ba370cac62378084ca4e9d7b5b97c4d03955
+localizedRevision: f5756cd3eceb723236ee129158c18ddb622435c67a56f0058d84b16f2a756b4d
 status: approved
-claimText: At dawn the baker counts the delivery boy's muddy steps. Each step brought a loaf to a neighbor and helped
-  him earn his breakfast.
+claimText: Setting out at dawn with a brisk step to measure every woven bolt down to the exact inch, the tailor
+  works steadily to earn her keep.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05f97-g4; strokes=kvg:05f97-s4,kvg:05f97-s5,kvg:05f97-s6,kvg:05f97-s7,kvg:05f97-s8
+- reference: kanjivg-5f97
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05f97-g7; strokes=kvg:05f97-s10,kvg:05f97-s11,kvg:05f97-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 990f26f3893b5609210ec265f98f6e6f4443570261425ccb6bea3ceb40d2b58b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4a2982d1d0caaf53e6fa1421401b9b8d55839af23a01e166223f3b28f1771a82|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4a2982d1d0caaf53e6fa1421401b9b8d55839af23a01e166223f3b28f1771a82
-  rationale: Steps through dawn deliveries give the boy a concrete task that earns breakfast.
+  reviewer: Antigravity independent editorial reviewer agent (9bd9d584)
+  reviewedAt: '2026-12-15'
+  claimRevision: e92e5ba3d7f65a02ce5f93be4694ba370cac62378084ca4e9d7b5b97c4d03955
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4a2982d1d0caaf53e6fa1421401b9b8d55839af23a01e166223f3b28f1771a82|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4a2982d1d0caaf53e6fa1421401b9b8d55839af23a01e166223f3b28f1771a82|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4a2982d1d0caaf53e6fa1421401b9b8d55839af23a01e166223f3b28f1771a82
+  rationale: 'Independently reviewed and approved (pass 74): upgraded component cues (8 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u65e6-dawn
     authoredForm: 旦
     crosswalk: null
+  - structure: kv-5f97
+    occurrence: kvg:05f97-g7
+    labelClaim: visual-u5bf8-inch
+    authoredForm: 寸
+    crosswalk: null
   fiction: true
-  textRevision: 4a312c3134d6c699e95b518786781554c8e49fe2e2f914d35931a11bf124eac0
+  textRevision: f5756cd3eceb723236ee129158c18ddb622435c67a56f0058d84b16f2a756b4d

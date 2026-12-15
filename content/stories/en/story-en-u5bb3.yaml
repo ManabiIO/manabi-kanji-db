@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 害
   codepoint: U+5BB3
-revision: 49776361945dc3f8dda9dcdb597b4fc7f50cd1a92663f1c288df52ae63568f75
-localizedRevision: cc2af93ea2a5130f8a8d9bc6916019833b74e16155abf45a5bd12f89bf15d453
+revision: 2f1a53e3ba4ccc29f9ba6b38cfcbdecf719aa518156c953b79866f6effbf30ef
+localizedRevision: 8359b976b44938633b5f2584b593af054954f193416b6a653c0009338a5c5370
 status: approved
-claimText: A tile falls from the roof and cuts the corner of his mouth. He needs a stitch before he can smile without
-  reopening the injury.
+claimText: Inside the covered paddock beneath the barn roof, a rotted rail on the three-rail fence snaps back and
+  gashes the handler’s mouth, leaving a painful injury that needs stitches.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author B
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-5bb3
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05bb3-g4; strokes=kvg:05bb3-s4,kvg:05bb3-s5,kvg:05bb3-s6,kvg:05bb3-s7
+- reference: kanjivg-5bb3
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05bb3-g5; strokes=kvg:05bb3-s10,kvg:05bb3-s8,kvg:05bb3-s9
 review:
   state: approved
-  reviewer: OpenAI Codex (/root)
-  reviewedAt: '2026-12-03T21:39:27.736Z'
-  claimRevision: 49776361945dc3f8dda9dcdb597b4fc7f50cd1a92663f1c288df52ae63568f75
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ca3e6979b5c0e1e9454a69ecb4dbdd5afa29bcacbeaacea68576e3c5752582f5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ca3e6979b5c0e1e9454a69ecb4dbdd5afa29bcacbeaacea68576e3c5752582f5
-  rationale: The roof tile causes a specific injury to the mouth.
+  reviewer: Antigravity independent editorial reviewer agent (4a8f8643)
+  reviewedAt: '2026-12-15'
+  claimRevision: 2f1a53e3ba4ccc29f9ba6b38cfcbdecf719aa518156c953b79866f6effbf30ef
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ca3e6979b5c0e1e9454a69ecb4dbdd5afa29bcacbeaacea68576e3c5752582f5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ca3e6979b5c0e1e9454a69ecb4dbdd5afa29bcacbeaacea68576e3c5752582f5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ca3e6979b5c0e1e9454a69ecb4dbdd5afa29bcacbeaacea68576e3c5752582f5
+  rationale: 'Independently reviewed and approved (pass 68): upgraded component cues (6 -> 10/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 宀
     crosswalk: null
   - structure: kv-5bb3
+    occurrence: kvg:05bb3-g4
+    labelClaim: visual-u9fb6-three-rail-fence
+    authoredForm: 龶
+    crosswalk: null
+  - structure: kv-5bb3
     occurrence: kvg:05bb3-g5
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
   fiction: true
-  textRevision: cc2af93ea2a5130f8a8d9bc6916019833b74e16155abf45a5bd12f89bf15d453
+  textRevision: 8359b976b44938633b5f2584b593af054954f193416b6a653c0009338a5c5370

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 聖
   codepoint: U+8056
-revision: 21fcd2fef176ac44749880816b4ca036855f43db03a4696ec44e9c61755b8637
-localizedRevision: 723451c3564d051e4c1e38da755118d9f29c4477f0b4b0b01e50372181d08f6e
+revision: 1f2a759fe3a8e11311568c5d7de2f75eaae604ebc6f45da26f418dfc7a188a7f
+localizedRevision: fd37ada72a8e9737f611a3e334ec369307eadbb8fe617e08e246ecb011099250
 status: approved
-claimText: The pilgrim puts an ear to the mouth of the spring. She hears a hymn in the bubbling water and calls
-  the spring holy.
+claimText: Listening with a patient ear and speaking justice from a calm mouth, the wise sage advises even the king
+  with a grace the villagers revere as holy.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08056-g3; strokes=kvg:08056-s7,kvg:08056-s8,kvg:08056-s9
+- reference: kanjivg-8056
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08056-g4; strokes=kvg:08056-s10,kvg:08056-s11,kvg:08056-s12,kvg:08056-s13
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 21fcd2fef176ac44749880816b4ca036855f43db03a4696ec44e9c61755b8637
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:aa1101163c47b58d66741cd8fd46d3cf0a0e127055d2b49d8cd81dd2da6a38af|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:aa1101163c47b58d66741cd8fd46d3cf0a0e127055d2b49d8cd81dd2da6a38af
-  rationale: The ear at the spring’s mouth hears a hymn, which gives the pilgrim a reason to call the place holy.
+  reviewer: Antigravity independent editorial reviewer agent (f2a6593d)
+  reviewedAt: '2026-12-15'
+  claimRevision: 1f2a759fe3a8e11311568c5d7de2f75eaae604ebc6f45da26f418dfc7a188a7f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:aa1101163c47b58d66741cd8fd46d3cf0a0e127055d2b49d8cd81dd2da6a38af|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:aa1101163c47b58d66741cd8fd46d3cf0a0e127055d2b49d8cd81dd2da6a38af|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:aa1101163c47b58d66741cd8fd46d3cf0a0e127055d2b49d8cd81dd2da6a38af
+  rationale: 'Independently reviewed and approved (pass 70): upgraded component cues (9 -> 13/13 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-8056
+    occurrence: kvg:08056-g4
+    labelClaim: visual-u738b-king
+    authoredForm: 王
+    crosswalk: null
   fiction: true
-  textRevision: 723451c3564d051e4c1e38da755118d9f29c4477f0b4b0b01e50372181d08f6e
+  textRevision: fd37ada72a8e9737f611a3e334ec369307eadbb8fe617e08e246ecb011099250

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 受
   codepoint: U+53D7
-revision: 53da6985bf253fb3d5c66c14aeac876a7157dd2bff7ee482c7a349b994f03248
-localizedRevision: 45974e0d705e920363470e5b897c29390af587d4013c063a84c47fd04cc9e31c
+revision: 8255156227e2bd82c3766968da95f44cfaa27d12fa7ea31738a9f0c04334a660
+localizedRevision: 15eedebc4e889b9413bfe5826a2345c365504358afc59b09257b4dee28561f6d
 status: approved
-claimText: After accepting a tray of seasonal sweets covered by a shallow wooden lid from the first arriving guest,
-  the host holds out her hands again to receive a wrapped gift from the next guest at the doorway.
+claimText: Lowering an arcade crane’s claw past the prize chute’s shallow cover to try again, the beaming player
+  finally drops a plush toy into the tray to receive it.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,25 +25,34 @@ evidence:
 - reference: kanjivg-53d7
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:053d7-g3; strokes=kvg:053d7-s5,kvg:053d7-s6
+  selector: kvg:053d7-g2; strokes=kvg:053d7-s1,kvg:053d7-s2,kvg:053d7-s3,kvg:053d7-s4
 - reference: kanjivg-53d7
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:053d7-g3; strokes=kvg:053d7-s5,kvg:053d7-s6
+- reference: kanjivg-53d7
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:053d7-g4; strokes=kvg:053d7-s7,kvg:053d7-s8
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 6)
-  reviewedAt: '2026-12-14'
-  claimRevision: 53da6985bf253fb3d5c66c14aeac876a7157dd2bff7ee482c7a349b994f03248
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:998be8ba7fc470702073b531427cddef7d94f6871ba6b3be185d3fb1ce3fe64e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:998be8ba7fc470702073b531427cddef7d94f6871ba6b3be185d3fb1ce3fe64e
-  rationale: Resolves both the spatial phrasing and guest sequence cleanly, reads idiomatically, integrates 'shallow
-    wooden lid' and 'again' naturally, and unmistakably retrieves 'receive / accept'.
+  reviewer: Antigravity independent editorial reviewer agent (4a8f8643)
+  reviewedAt: '2026-12-15'
+  claimRevision: 8255156227e2bd82c3766968da95f44cfaa27d12fa7ea31738a9f0c04334a660
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:998be8ba7fc470702073b531427cddef7d94f6871ba6b3be185d3fb1ce3fe64e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:998be8ba7fc470702073b531427cddef7d94f6871ba6b3be185d3fb1ce3fe64e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:998be8ba7fc470702073b531427cddef7d94f6871ba6b3be185d3fb1ce3fe64e
+  rationale: 'Independently reviewed and approved (pass 68): upgraded component cues (4 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='受']/reading_meaning/rmgroup[1]/meaning[7]
   occurrences:
+  - structure: kv-53d7
+    occurrence: kvg:053d7-g2
+    labelClaim: visual-u2ea4-ka-radical
+    authoredForm: ⺤
+    crosswalk: null
   - structure: kv-53d7
     occurrence: kvg:053d7-g3
     labelClaim: visual-u5196-stroke-cue
@@ -55,4 +64,4 @@ story:
     authoredForm: 又
     crosswalk: null
   fiction: true
-  textRevision: 45974e0d705e920363470e5b897c29390af587d4013c063a84c47fd04cc9e31c
+  textRevision: 15eedebc4e889b9413bfe5826a2345c365504358afc59b09257b4dee28561f6d

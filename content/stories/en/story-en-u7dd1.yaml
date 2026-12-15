@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 緑
   codepoint: U+7DD1
-revision: 4be08a8084d50f806598603de3f956a27e525a3be9735bceb14f80689944f477
-localizedRevision: d30ad79f221d2975dfee291426fac0819ceec4f8d052dd9d425e823eaf4a6d69
+revision: a4b5de079bbb73530062fc4eb0d70c9978c4f750ce48dcb5fb31e1b5a7de8823
+localizedRevision: 49c8ec759fea90aab18e82bc8a78f1a03a2a721d4289e194a758a8b703f20a2f
 status: approved
-claimText: A thread goes into the water white and comes out leaf green. I hold it over the bowl until the last colored
-  drip falls.
+claimText: Rinsing freshly dyed thread in a vat of clear water under the dyer’s pig’s head crest, the weaver lifts
+  out skeins of bright moss green.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-7dd1
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:07dd1-g3; strokes=kvg:07dd1-s7,kvg:07dd1-s8,kvg:07dd1-s9
+- reference: kanjivg-7dd1
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:07dd1-g4; strokes=kvg:07dd1-s10,kvg:07dd1-s11,kvg:07dd1-s12,kvg:07dd1-s13,kvg:07dd1-s14
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 4be08a8084d50f806598603de3f956a27e525a3be9735bceb14f80689944f477
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66209de2503dfcc737bbf6a484e4ca8ab2ea8b45c6268bbb04ab7afd128ff24a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66209de2503dfcc737bbf6a484e4ca8ab2ea8b45c6268bbb04ab7afd128ff24a
-  rationale: The wet thread's change from white to leaf green demonstrates the color change clearly.
+  reviewer: Antigravity independent editorial reviewer agent (9bd9d584)
+  reviewedAt: '2026-12-15'
+  claimRevision: a4b5de079bbb73530062fc4eb0d70c9978c4f750ce48dcb5fb31e1b5a7de8823
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66209de2503dfcc737bbf6a484e4ca8ab2ea8b45c6268bbb04ab7afd128ff24a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66209de2503dfcc737bbf6a484e4ca8ab2ea8b45c6268bbb04ab7afd128ff24a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66209de2503dfcc737bbf6a484e4ca8ab2ea8b45c6268bbb04ab7afd128ff24a
+  rationale: 'Independently reviewed and approved (pass 74): upgraded component cues (11 -> 14/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 糸
     crosswalk: null
   - structure: kv-7dd1
+    occurrence: kvg:07dd1-g3
+    labelClaim: visual-u2e95-ka-radical
+    authoredForm: ⺕
+    crosswalk: null
+  - structure: kv-7dd1
     occurrence: kvg:07dd1-g4
     labelClaim: visual-u6c3a-ka-radical
     authoredForm: 氺
     crosswalk: null
   fiction: true
-  textRevision: d30ad79f221d2975dfee291426fac0819ceec4f8d052dd9d425e823eaf4a6d69
+  textRevision: 49c8ec759fea90aab18e82bc8a78f1a03a2a721d4289e194a758a8b703f20a2f

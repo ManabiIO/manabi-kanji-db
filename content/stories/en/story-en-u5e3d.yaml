@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 帽
   codepoint: U+5E3D
-revision: 72484fd06ab19c7b4049a54ab83d24972ca15633aa4fbbe3928983e33c73eaf6
-localizedRevision: 77deadd223e6d00e9e09fb1be0b6affbf1f8c66745b5485d97373719685b4855
+revision: d529256d8dd5f9f446ba1df3641a023d8d512df0f4bab74605fc5e0cd91a3f9b
+localizedRevision: 6ba287c461e90e6f1fc623089196fa7522275dae7433d2525a41267d8d0238e4
 status: approved
-claimText: A cloth cap keeps the sun off the painter’s face. Its brim leaves a sharp line across both cheeks.
+claimText: Stitched from sturdy cotton cloth with a stiff brim that shields each eye from the midday sun, the cyclist’s
+  favorite cap never leaves her brow.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05e3d-g3; strokes=kvg:05e3d-s4,kvg:05e3d-s5,kvg:05e3d-s6,kvg:05e3d-s7
+- reference: kanjivg-5e3d
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05e3d-g4; strokes=kvg:05e3d-s10,kvg:05e3d-s11,kvg:05e3d-s12,kvg:05e3d-s8,kvg:05e3d-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 72484fd06ab19c7b4049a54ab83d24972ca15633aa4fbbe3928983e33c73eaf6
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:17da49995d6f9addf4a525c636856acc3b689819f413bcd63e9f325d6288ebd6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:17da49995d6f9addf4a525c636856acc3b689819f413bcd63e9f325d6288ebd6
-  rationale: The cloth cap shields the painter's face, and the sun draws a visible line where the brim ends.
+  reviewer: Antigravity independent editorial reviewer agent (ccd43fbc)
+  reviewedAt: '2026-12-15'
+  claimRevision: d529256d8dd5f9f446ba1df3641a023d8d512df0f4bab74605fc5e0cd91a3f9b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:17da49995d6f9addf4a525c636856acc3b689819f413bcd63e9f325d6288ebd6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:17da49995d6f9addf4a525c636856acc3b689819f413bcd63e9f325d6288ebd6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:17da49995d6f9addf4a525c636856acc3b689819f413bcd63e9f325d6288ebd6
+  rationale: 'Independently reviewed and approved (pass 68): upgraded component cues (7 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -52,5 +58,10 @@ story:
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
+  - structure: kv-5e3d
+    occurrence: kvg:05e3d-g4
+    labelClaim: visual-u76ee-eye
+    authoredForm: 目
+    crosswalk: null
   fiction: true
-  textRevision: 77deadd223e6d00e9e09fb1be0b6affbf1f8c66745b5485d97373719685b4855
+  textRevision: 6ba287c461e90e6f1fc623089196fa7522275dae7433d2525a41267d8d0238e4

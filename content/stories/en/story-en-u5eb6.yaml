@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 庶
   codepoint: U+5EB6
-revision: 1fa40fc28b654bcaff40ba98a4044085eca6e79e32a4650d8e036d77691e8be2
-localizedRevision: f2ae0324a0b902a118f8fa6fa734988776b223cd056b306cfb898e2627467ecb
+revision: 0d786fcda98373f8860d1e254f7695405db097849c3d0a30568fff73571a4873
+localizedRevision: 9d112f4e0b2b63a46aa6869486ad0ad73dbb4b4aee7cf8c9826c7dbff34d3c93
 status: approved
-claimText: A commoner warms her callused hands over a fire beneath the market shelter while the royal coach passes
-  in the snow.
+claimText: Beneath the market shelter where twenty neighbors warm broth over a shared hearth fire, every hardworking
+  commoner swaps news after dusk.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-5eb6
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05eb6-g4; strokes=kvg:05eb6-s4,kvg:05eb6-s5,kvg:05eb6-s6,kvg:05eb6-s7
+- reference: kanjivg-5eb6
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05eb6-g6; strokes=kvg:05eb6-s10,kvg:05eb6-s11,kvg:05eb6-s8,kvg:05eb6-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer B
-  reviewedAt: '2026-12-03'
-  claimRevision: 1fa40fc28b654bcaff40ba98a4044085eca6e79e32a4650d8e036d77691e8be2
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:04b4c319482ab9fd86628c8186221274f32fa5a73e5722e6f978e11d4caf58d6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:04b4c319482ab9fd86628c8186221274f32fa5a73e5722e6f978e11d4caf58d6
-  rationale: The woman shares a public shelter and fire while the royal coach passes, making her social position
-    legible.
+  reviewer: Antigravity independent editorial reviewer agent (f2a6593d)
+  reviewedAt: '2026-12-15'
+  claimRevision: 0d786fcda98373f8860d1e254f7695405db097849c3d0a30568fff73571a4873
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:04b4c319482ab9fd86628c8186221274f32fa5a73e5722e6f978e11d4caf58d6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:04b4c319482ab9fd86628c8186221274f32fa5a73e5722e6f978e11d4caf58d6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:04b4c319482ab9fd86628c8186221274f32fa5a73e5722e6f978e11d4caf58d6
+  rationale: 'Independently reviewed and approved (pass 70): upgraded component cues (7 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: 广
     crosswalk: null
   - structure: kv-5eb6
+    occurrence: kvg:05eb6-g4
+    labelClaim: visual-u5eff-twenty
+    authoredForm: 廿
+    crosswalk: null
+  - structure: kv-5eb6
     occurrence: kvg:05eb6-g6
     labelClaim: visual-u706c-fire
     authoredForm: 灬
     crosswalk: null
   fiction: true
-  textRevision: f2ae0324a0b902a118f8fa6fa734988776b223cd056b306cfb898e2627467ecb
+  textRevision: 9d112f4e0b2b63a46aa6869486ad0ad73dbb4b4aee7cf8c9826c7dbff34d3c93

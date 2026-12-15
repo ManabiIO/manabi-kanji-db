@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 撻
   codepoint: U+64BB
-revision: 4044d7fc35752943605a5ce7fa1843968f50da88555208b9a3f935e8bd9819c3
-localizedRevision: 0ed750ba0b395ef707b2206c1d9e0ee80b7ea90e73900c9e9f097ee9c632e778
+revision: fe562777a72a8a6bc2dc282d1d4c6625dfaad20720ef1ee7d9cddafa5a5513f3
+localizedRevision: 2236999babe8537920ae58d4ec2d495e394507d85cc4b7c5c20e8ab0968a6760
 status: approved
-claimText: The shepherd strikes the dinner gong with the palm of his hand. All the sheep lift their heads at once.
+claimText: Along the dusty walk where stubborn sheep lag behind over packed soil, the herder waves a switch in his
+  hand to strike the fence post and urge them on.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,23 @@ evidence:
 - reference: kanjivg-64bb
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:064bb-g4; strokes=kvg:064bb-s4,kvg:064bb-s5,kvg:064bb-s6
+- reference: kanjivg-64bb
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:064bb-g5; strokes=kvg:064bb-s10,kvg:064bb-s11,kvg:064bb-s12,kvg:064bb-s7,kvg:064bb-s8,kvg:064bb-s9
+- reference: kanjivg-64bb
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:064bb-g7; strokes=kvg:064bb-s13,kvg:064bb-s14,kvg:064bb-s15,kvg:064bb-s16
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 4044d7fc35752943605a5ce7fa1843968f50da88555208b9a3f935e8bd9819c3
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0388dd63b3cad9cdcec863bbd2011373db9d98bbcc64d9155b3d582f9e5db584|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0388dd63b3cad9cdcec863bbd2011373db9d98bbcc64d9155b3d582f9e5db584
-  rationale: The hand striking a gong gives an unambiguous strike action, with the sheep reacting to it.
+  reviewer: Antigravity independent editorial reviewer agent (5e6bda25)
+  reviewedAt: '2026-12-15'
+  claimRevision: fe562777a72a8a6bc2dc282d1d4c6625dfaad20720ef1ee7d9cddafa5a5513f3
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0388dd63b3cad9cdcec863bbd2011373db9d98bbcc64d9155b3d582f9e5db584|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0388dd63b3cad9cdcec863bbd2011373db9d98bbcc64d9155b3d582f9e5db584|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0388dd63b3cad9cdcec863bbd2011373db9d98bbcc64d9155b3d582f9e5db584|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0388dd63b3cad9cdcec863bbd2011373db9d98bbcc64d9155b3d582f9e5db584
+  rationale: 'Independently reviewed and approved (pass 75): upgraded component cues (9 -> 16/16 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +58,19 @@ story:
     authoredForm: 扌
     crosswalk: null
   - structure: kv-64bb
+    occurrence: kvg:064bb-g4
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
+  - structure: kv-64bb
     occurrence: kvg:064bb-g5
     labelClaim: visual-u7f8a-sheep
     authoredForm: 羊
     crosswalk: null
+  - structure: kv-64bb
+    occurrence: kvg:064bb-g7
+    labelClaim: visual-u8fb6-walk
+    authoredForm: 辶
+    crosswalk: null
   fiction: true
-  textRevision: 0ed750ba0b395ef707b2206c1d9e0ee80b7ea90e73900c9e9f097ee9c632e778
+  textRevision: 2236999babe8537920ae58d4ec2d495e394507d85cc4b7c5c20e8ab0968a6760

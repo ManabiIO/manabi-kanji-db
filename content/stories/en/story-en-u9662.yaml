@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 院
   codepoint: U+9662
-revision: 23101301331055c017845910749e11acd3b028aeb9f56e2d10933ca2d4cd7c41
-localizedRevision: aef1783bad59f62b52b1f12f76e2f40893473206320549ba4e21bbaf4539ae4f
+revision: 7a2228aabe212b48e515cb27dfebad8ed85a3bdaaafd750647cd17fffb41e3aa
+localizedRevision: 2b843471cf5551bc5bc6da9ad7579af4fa76574d1356208b84385da327744267
 status: approved
-claimText: On the hill, the children’s ward, surgery and the emergency room all sit under one roof. The whole hospital
-  is a single medical institution.
+claimText: Built atop a breezy hill under one wide tiled roof, the historic medical school traces its origin back
+  a century as a respected public institution.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,14 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:09662-g3; strokes=kvg:09662-s4,kvg:09662-s5,kvg:09662-s6
+- reference: kanjivg-9662
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09662-g5; strokes=kvg:09662-s10,kvg:09662-s7,kvg:09662-s8,kvg:09662-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 23101301331055c017845910749e11acd3b028aeb9f56e2d10933ca2d4cd7c41
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:018631e4f64246b5e40fc764762d0b67b4a5f8927e597faff449184dd68a5361|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:018631e4f64246b5e40fc764762d0b67b4a5f8927e597faff449184dd68a5361
-  rationale: The wards and emergency room belong to one hospital under one roof on the hill. The departments make
-    the institution sense concrete and connect it directly to 病院.
+  reviewer: Antigravity independent editorial reviewer agent (4a8f8643)
+  reviewedAt: '2026-12-15'
+  claimRevision: 7a2228aabe212b48e515cb27dfebad8ed85a3bdaaafd750647cd17fffb41e3aa
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:018631e4f64246b5e40fc764762d0b67b4a5f8927e597faff449184dd68a5361|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:018631e4f64246b5e40fc764762d0b67b4a5f8927e597faff449184dd68a5361|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:018631e4f64246b5e40fc764762d0b67b4a5f8927e597faff449184dd68a5361
+  rationale: 'Independently reviewed and approved (pass 68): upgraded component cues (6 -> 10/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -54,5 +58,10 @@ story:
     labelClaim: visual-u5b80-roof
     authoredForm: 宀
     crosswalk: null
+  - structure: kv-9662
+    occurrence: kvg:09662-g5
+    labelClaim: visual-u5143-origin
+    authoredForm: 元
+    crosswalk: null
   fiction: true
-  textRevision: aef1783bad59f62b52b1f12f76e2f40893473206320549ba4e21bbaf4539ae4f
+  textRevision: 2b843471cf5551bc5bc6da9ad7579af4fa76574d1356208b84385da327744267

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 淆
   codepoint: U+6DC6
-revision: 3233eb9dfb5352c729fb83c2297b069153bc6641d714ea42cca087e549a628ee
-localizedRevision: 946bc0d62fbaeb8a0a7cea509438869fa92dbd06696e07bc1a6dfde2722b6fdb
+revision: ec92799d62cb082debc5fd26d9bceea594b42f34101d668024da75e1fad995ff
+localizedRevision: ecd520dad81994577a282e0f07544e9ae7c7132b37a4876545d702f65af2a6ce
 status: approved
-claimText: Two crossed strokes on the map mark the mixing of two rivers. Brown water and green water swirl together
-  below the bridge.
+claimText: Splashing muddy rinse water into the indigo vat and stirring in brisk crossed strokes until the dye liquids
+  have a cloudy tint, the apprentice ruins the batch through careless mixing.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06dc6-g3; strokes=kvg:06dc6-s4,kvg:06dc6-s5
+- reference: kanjivg-6dc6
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06dc6-g5; strokes=kvg:06dc6-s10,kvg:06dc6-s11,kvg:06dc6-s6,kvg:06dc6-s7,kvg:06dc6-s8,kvg:06dc6-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 3233eb9dfb5352c729fb83c2297b069153bc6641d714ea42cca087e549a628ee
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fe64ea0b976e9ec6ab985c15106e7a52ed4eddf5c3310289dcdf03d349126072|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fe64ea0b976e9ec6ab985c15106e7a52ed4eddf5c3310289dcdf03d349126072
-  rationale: The crossed map marks anticipate the visible mixing of the two differently colored waters.
+  reviewer: Antigravity independent editorial reviewer agent (0737d3c1)
+  reviewedAt: '2026-12-15'
+  claimRevision: ec92799d62cb082debc5fd26d9bceea594b42f34101d668024da75e1fad995ff
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fe64ea0b976e9ec6ab985c15106e7a52ed4eddf5c3310289dcdf03d349126072|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fe64ea0b976e9ec6ab985c15106e7a52ed4eddf5c3310289dcdf03d349126072|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fe64ea0b976e9ec6ab985c15106e7a52ed4eddf5c3310289dcdf03d349126072
+  rationale: 'Independently reviewed and approved (pass 75): upgraded component cues (5 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u4e42-stroke-cue
     authoredForm: 乂
     crosswalk: null
+  - structure: kv-6dc6
+    occurrence: kvg:06dc6-g5
+    labelClaim: visual-u6709-have
+    authoredForm: 有
+    crosswalk: null
   fiction: true
-  textRevision: 946bc0d62fbaeb8a0a7cea509438869fa92dbd06696e07bc1a6dfde2722b6fdb
+  textRevision: ecd520dad81994577a282e0f07544e9ae7c7132b37a4876545d702f65af2a6ce

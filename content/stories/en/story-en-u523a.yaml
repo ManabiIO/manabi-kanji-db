@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 刺
   codepoint: U+523A
-revision: 32cf5794e4bdd458fa434222cc585445c4ccd797f83566c2cf5e878c8e831346
-localizedRevision: 292ee582e65ce7164a671c38911b392395ba1faf821b554a4a6314236c80d944
+revision: 6ba46738d2c8cf60b3f0f0633df05070be2caede81958a44e2d82907c99f338f
+localizedRevision: 895d2dd30c67c262d84addf80d91c31c1c8626099a2bee5336ac6c32e14d004f
 status: approved
-claimText: A seamstress reaches up under a frame open at the bottom. A knife hidden across the top gives her finger
-  a tiny prick.
+claimText: Trimming a thorny briar shaped like a framed stem with splayed legs using a sharp pruning knife, the
+  gardener still feels a hidden spine prick his thumb.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-523a
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0523a-g3; strokes=kvg:0523a-s2,kvg:0523a-s3
+  selector: kvg:0523a-g1; strokes=kvg:0523a-s1,kvg:0523a-s2,kvg:0523a-s3,kvg:0523a-s4,kvg:0523a-s5,kvg:0523a-s6
 - reference: kanjivg-523a
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0523a-g5; strokes=kvg:0523a-s7,kvg:0523a-s8
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 32cf5794e4bdd458fa434222cc585445c4ccd797f83566c2cf5e878c8e831346
+  reviewer: Antigravity independent editorial reviewer agent (f2a6593d)
+  reviewedAt: '2026-12-15'
+  claimRevision: 6ba46738d2c8cf60b3f0f0633df05070be2caede81958a44e2d82907c99f338f
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f35464d4d812982042942ee0a2f335449f3d80cdb6a93c9d946024e1f6b27267|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f35464d4d812982042942ee0a2f335449f3d80cdb6a93c9d946024e1f6b27267
-  rationale: The hidden knife produces the small sensation of a prick as the finger reaches into the frame.
+  rationale: 'Independently reviewed and approved (pass 70): upgraded component cues (4 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,9 +45,9 @@ story:
   targetSelector: character[literal='刺']/reading_meaning/rmgroup[1]/meaning[4]
   occurrences:
   - structure: kv-523a
-    occurrence: kvg:0523a-g3
-    labelClaim: visual-u5182-stroke-cue
-    authoredForm: 冂
+    occurrence: kvg:0523a-g1
+    labelClaim: visual-u673f-priority-drawing
+    authoredForm: 朿
     crosswalk: null
   - structure: kv-523a
     occurrence: kvg:0523a-g5
@@ -54,4 +55,4 @@ story:
     authoredForm: 刂
     crosswalk: null
   fiction: true
-  textRevision: 292ee582e65ce7164a671c38911b392395ba1faf821b554a4a6314236c80d944
+  textRevision: 895d2dd30c67c262d84addf80d91c31c1c8626099a2bee5336ac6c32e14d004f

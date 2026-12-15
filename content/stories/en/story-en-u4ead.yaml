@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 亭
   codepoint: U+4EAD
-revision: c03b175a1922d5224d42a5dd9d803ed43907bfbf813e07b30aebc4592353133e
-localizedRevision: 87539909fddc1fea7c67fbb35386a45e15b3e1d9ae96641a3c24434c897a74d6
+revision: a8c4bff70e6d53095d675642c7612565ebe74e9a2ff313d4eea3bf053febce39
+localizedRevision: 5b0f8283a89ba5e7b99771f848b68631b2719157b46e192b4699007d9de533ba
 status: approved
-claimText: At the center of the city block, people gather beneath a shallow open roof. The pavilion keeps off rain
-  while its sides stay open to the square.
+claimText: Crowned by a peaked tiled lid above a bright window mouth and a shallow cover of eaves, the open garden
+  pavilion anchors the corner of the quiet city block.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex reopened mnemonic author
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,27 @@ evidence:
 - reference: kanjivg-4ead
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:04ead-g5; strokes=kvg:04ead-s8,kvg:04ead-s9
+  selector: kvg:04ead-g1; strokes=kvg:04ead-s1,kvg:04ead-s2
 - reference: kanjivg-4ead
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:04ead-g3; strokes=kvg:04ead-s3,kvg:04ead-s4,kvg:04ead-s5
+- reference: kanjivg-4ead
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:04ead-g4; strokes=kvg:04ead-s6,kvg:04ead-s7
+- reference: kanjivg-4ead
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:04ead-g5; strokes=kvg:04ead-s8,kvg:04ead-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root)
-  reviewedAt: '2026-12-03'
-  claimRevision: c03b175a1922d5224d42a5dd9d803ed43907bfbf813e07b30aebc4592353133e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:43b5cb4ef3b22382153eeecd42764fc9b9684329ea7017d18b562400b82a073e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:43b5cb4ef3b22382153eeecd42764fc9b9684329ea7017d18b562400b82a073e
-  rationale: The shallow open shelter in the square gives the city block an identifiable pavilion.
+  reviewer: Antigravity independent editorial reviewer agent (ccd43fbc)
+  reviewedAt: '2026-12-15'
+  claimRevision: a8c4bff70e6d53095d675642c7612565ebe74e9a2ff313d4eea3bf053febce39
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:43b5cb4ef3b22382153eeecd42764fc9b9684329ea7017d18b562400b82a073e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:43b5cb4ef3b22382153eeecd42764fc9b9684329ea7017d18b562400b82a073e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:43b5cb4ef3b22382153eeecd42764fc9b9684329ea7017d18b562400b82a073e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:43b5cb4ef3b22382153eeecd42764fc9b9684329ea7017d18b562400b82a073e
+  rationale: 'Independently reviewed and approved (pass 68): upgraded component cues (4 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +53,24 @@ story:
   targetSelector: character[literal='亭']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-4ead
-    occurrence: kvg:04ead-g5
-    labelClaim: visual-u4e01-city-block
-    authoredForm: 丁
+    occurrence: kvg:04ead-g1
+    labelClaim: visual-u4ea0-lid
+    authoredForm: 亠
+    crosswalk: null
+  - structure: kv-4ead
+    occurrence: kvg:04ead-g3
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
     crosswalk: null
   - structure: kv-4ead
     occurrence: kvg:04ead-g4
     labelClaim: visual-u5196-stroke-cue
     authoredForm: 冖
     crosswalk: null
+  - structure: kv-4ead
+    occurrence: kvg:04ead-g5
+    labelClaim: visual-u4e01-city-block
+    authoredForm: 丁
+    crosswalk: null
   fiction: true
-  textRevision: 87539909fddc1fea7c67fbb35386a45e15b3e1d9ae96641a3c24434c897a74d6
+  textRevision: 5b0f8283a89ba5e7b99771f848b68631b2719157b46e192b4699007d9de533ba

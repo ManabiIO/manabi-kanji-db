@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 燦
   codepoint: U+71E6
-revision: 61c2b69fa17084d930da69e02624652456b1a11a17a02b2d486735c235a6ca4f
-localizedRevision: 050e45ccaae30318f32b57e62698678aa477d0c3c2fe893b2b967e7ff3a157fc
+revision: 352f299bb3d91eec326c4d43cda0d17a02f7ab60c0fd3878ad191bfa7d262c11
+localizedRevision: e8ebbdb26a45c5ad1b6fe16ac8e64964a846d58f9815e4e25e674130bbff996e
 status: approved
-claimText: The fire looks dull in daylight. By evening it casts brilliant tongues of orange across the dark stones.
+claimText: When evening falls and the shrine oracle tosses parched rice husks again into the sacred fire, bright
+  sparks burst upward in a brilliant glow.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,27 @@ evidence:
 - reference: kanjivg-71e6
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:071e6-g5; strokes=kvg:071e6-s5,kvg:071e6-s6
+- reference: kanjivg-71e6
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:071e6-g6; strokes=kvg:071e6-s7,kvg:071e6-s8,kvg:071e6-s9
+- reference: kanjivg-71e6
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:071e6-g7; strokes=kvg:071e6-s10,kvg:071e6-s11
+- reference: kanjivg-71e6
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
+  selector: kvg:071e6-g8; strokes=kvg:071e6-s12,kvg:071e6-s13,kvg:071e6-s14,kvg:071e6-s15,kvg:071e6-s16,kvg:071e6-s17
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 61c2b69fa17084d930da69e02624652456b1a11a17a02b2d486735c235a6ca4f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:36f107d951921947e1d90b9e71213524111416a95eb068c665695cafc50517e8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:36f107d951921947e1d90b9e71213524111416a95eb068c665695cafc50517e8
-  rationale: Dusk reveals the fire’s brilliant orange tongues against dark stones.
+  reviewer: Antigravity independent editorial reviewer agent (bfcf171e)
+  reviewedAt: '2026-12-15'
+  claimRevision: 352f299bb3d91eec326c4d43cda0d17a02f7ab60c0fd3878ad191bfa7d262c11
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:36f107d951921947e1d90b9e71213524111416a95eb068c665695cafc50517e8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:36f107d951921947e1d90b9e71213524111416a95eb068c665695cafc50517e8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:36f107d951921947e1d90b9e71213524111416a95eb068c665695cafc50517e8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:36f107d951921947e1d90b9e71213524111416a95eb068c665695cafc50517e8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:36f107d951921947e1d90b9e71213524111416a95eb068c665695cafc50517e8
+  rationale: 'Independently reviewed and approved (pass 72): upgraded component cues (7 -> 17/17 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +62,24 @@ story:
     authoredForm: 火
     crosswalk: null
   - structure: kv-71e6
+    occurrence: kvg:071e6-g5
+    labelClaim: visual-u535c-ka-radical
+    authoredForm: 卜
+    crosswalk: null
+  - structure: kv-71e6
     occurrence: kvg:071e6-g6
     labelClaim: visual-u5915-evening
     authoredForm: 夕
     crosswalk: null
+  - structure: kv-71e6
+    occurrence: kvg:071e6-g7
+    labelClaim: visual-u53c8-again
+    authoredForm: 又
+    crosswalk: null
+  - structure: kv-71e6
+    occurrence: kvg:071e6-g8
+    labelClaim: visual-u7c73-radical-cue
+    authoredForm: 米
+    crosswalk: null
   fiction: true
-  textRevision: 050e45ccaae30318f32b57e62698678aa477d0c3c2fe893b2b967e7ff3a157fc
+  textRevision: e8ebbdb26a45c5ad1b6fe16ac8e64964a846d58f9815e4e25e674130bbff996e

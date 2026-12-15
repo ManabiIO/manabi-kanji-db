@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 上
   codepoint: U+4E0A
-revision: d2e314a5bad38b4da43959a16e17844daa5269ecbd602fbecec2c70712765df7
-localizedRevision: e12e87af4524562f67e846636b008df200c008088b77fc2c4c6f1aa6887952c0
+revision: 2ad5cd2d6787636477ceb78c7e85bf11df12916090c5eab3bb5cc2dcabe3460d
+localizedRevision: 5f0404b57c9b92b069c5256b520ac721cc30ca4eb849c9f019bb6b6d605c7969
 status: approved
-claimText: A flood covers the long line of the road. Only the post and its short arm stick up above the water.
+claimText: Setting his tallies atop a flat horizontal stroke drawn on the shrine floor, the oracle points straight
+  above.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-11'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,14 +25,19 @@ evidence:
 - reference: kanjivg-4e0a
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:04e0a-g1; strokes=kvg:04e0a-s1,kvg:04e0a-s2
+- reference: kanjivg-4e0a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:04e0a-g2; strokes=kvg:04e0a-s3
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-11'
-  claimRevision: d2e314a5bad38b4da43959a16e17844daa5269ecbd602fbecec2c70712765df7
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cb85f5459cc82cbc900c3fee78a1a419b4b910cbd9816da2d1424419de3cabd2
-  rationale: The flooded road supplies the long horizontal reference and the short arm remains above it.
+  reviewer: Antigravity independent editorial reviewer agent (103f9ac6)
+  reviewedAt: '2026-12-15'
+  claimRevision: 2ad5cd2d6787636477ceb78c7e85bf11df12916090c5eab3bb5cc2dcabe3460d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cb85f5459cc82cbc900c3fee78a1a419b4b910cbd9816da2d1424419de3cabd2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cb85f5459cc82cbc900c3fee78a1a419b4b910cbd9816da2d1424419de3cabd2
+  rationale: 'Independently reviewed and approved (pass 73): upgraded component cues (1 -> 3/3 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -39,9 +45,14 @@ story:
   targetSelector: character[literal='上']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-4e0a
+    occurrence: kvg:04e0a-g1
+    labelClaim: visual-u535c-ka-radical
+    authoredForm: 卜
+    crosswalk: null
+  - structure: kv-4e0a
     occurrence: kvg:04e0a-g2
     labelClaim: visual-u4e00-stroke-cue
     authoredForm: 一
     crosswalk: null
   fiction: true
-  textRevision: e12e87af4524562f67e846636b008df200c008088b77fc2c4c6f1aa6887952c0
+  textRevision: 5f0404b57c9b92b069c5256b520ac721cc30ca4eb849c9f019bb6b6d605c7969

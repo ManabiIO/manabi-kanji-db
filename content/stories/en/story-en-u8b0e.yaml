@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 謎
   codepoint: U+8B0E
-revision: 9c421bfb9a87269f845b8f04bf03370b0f66f7fea9402d6651b29b6c84133881
-localizedRevision: 60bdaee73ca36a073b232bbb3788fe8e1c5d550d6b1cc9de2394af4dbe2e24e3
+revision: ece2d76b1e102cd26624dd3a8adde92df7162183f6e76e3fe697f2f119083ff3
+localizedRevision: 96b6f1e81c68f898b3dd0069dc52d4c7fc9037b2815596117780d4a93c9cb786
 status: approved
-claimText: One word is hidden under each bowl of rice. Read them in order and they form a riddle about the missing
-  cook.
+claimText: Leaving a pinch of rice and a cryptic word at every fork along the winding walk, the storyteller dares
+  her neighbors to solve her riddle.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08b0e-g4; strokes=kvg:08b0e-s10,kvg:08b0e-s11,kvg:08b0e-s12,kvg:08b0e-s13,kvg:08b0e-s8,kvg:08b0e-s9
+- reference: kanjivg-8b0e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08b0e-g5; strokes=kvg:08b0e-s14,kvg:08b0e-s15,kvg:08b0e-s16,kvg:08b0e-s17
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 9c421bfb9a87269f845b8f04bf03370b0f66f7fea9402d6651b29b6c84133881
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c073e0e7701e81aef4fa0bd3be085653efe7aef81d8c8369875e47137a63cd42|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c073e0e7701e81aef4fa0bd3be085653efe7aef81d8c8369875e47137a63cd42
-  rationale: The bowls of rice conceal individual words that assemble into a specific riddle.
+  reviewer: Antigravity independent editorial reviewer agent (995dd206)
+  reviewedAt: '2026-12-15'
+  claimRevision: ece2d76b1e102cd26624dd3a8adde92df7162183f6e76e3fe697f2f119083ff3
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c073e0e7701e81aef4fa0bd3be085653efe7aef81d8c8369875e47137a63cd42|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c073e0e7701e81aef4fa0bd3be085653efe7aef81d8c8369875e47137a63cd42|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c073e0e7701e81aef4fa0bd3be085653efe7aef81d8c8369875e47137a63cd42
+  rationale: 'Independently reviewed and approved (pass 70): upgraded component cues (13 -> 17/17 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u7c73-radical-cue
     authoredForm: 米
     crosswalk: null
+  - structure: kv-8b0e
+    occurrence: kvg:08b0e-g5
+    labelClaim: visual-u8fb6-walk
+    authoredForm: 辶
+    crosswalk: null
   fiction: true
-  textRevision: 60bdaee73ca36a073b232bbb3788fe8e1c5d550d6b1cc9de2394af4dbe2e24e3
+  textRevision: 96b6f1e81c68f898b3dd0069dc52d4c7fc9037b2815596117780d4a93c9cb786

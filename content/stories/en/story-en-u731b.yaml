@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 猛
   codepoint: U+731B
-revision: 4747c5f8406a8dee41e47169879a162e9c98703557d88334a0aab80d227f7692
-localizedRevision: a2d1e97126b34fba5cca541712ac77f8d7c1101e3f675dad07cc52342c6901e8
+revision: 1ed00d7c6ac45edb4afb1e52a2795f11fbc025dcf0108b9129ea4aa5b80f7068
+localizedRevision: 301e031daee90d9c7c1c6ceebcf75729a015314615faa0208c1df86111abd3ed
 status: approved
-claimText: The fierce beast bares its teeth when the child approaches. It only backs up when she rolls the ball
-  away from its den.
+claimText: When a curious child steps too close to the heavy feeding plate, the snarling caged beast lunges against
+  the bars in a fierce warning.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0731b-g3; strokes=kvg:0731b-s4,kvg:0731b-s5,kvg:0731b-s6
+- reference: kanjivg-731b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0731b-g4; strokes=kvg:0731b-s10,kvg:0731b-s11,kvg:0731b-s7,kvg:0731b-s8,kvg:0731b-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 4747c5f8406a8dee41e47169879a162e9c98703557d88334a0aab80d227f7692
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5782abdb8c38e7bccd8dadebc2820bc96ee36097c32c7c9c8833e5b930d3a17c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5782abdb8c38e7bccd8dadebc2820bc96ee36097c32c7c9c8833e5b930d3a17c
-  rationale: The beast's behavior toward the child makes its fierceness distinct.
+  reviewer: Antigravity independent editorial reviewer agent (ccd43fbc)
+  reviewedAt: '2026-12-15'
+  claimRevision: 1ed00d7c6ac45edb4afb1e52a2795f11fbc025dcf0108b9129ea4aa5b80f7068
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5782abdb8c38e7bccd8dadebc2820bc96ee36097c32c7c9c8833e5b930d3a17c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5782abdb8c38e7bccd8dadebc2820bc96ee36097c32c7c9c8833e5b930d3a17c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5782abdb8c38e7bccd8dadebc2820bc96ee36097c32c7c9c8833e5b930d3a17c
+  rationale: 'Independently reviewed and approved (pass 68): upgraded component cues (6 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u5b50-child
     authoredForm: 子
     crosswalk: null
+  - structure: kv-731b
+    occurrence: kvg:0731b-g4
+    labelClaim: visual-u76bf-radical-cue
+    authoredForm: 皿
+    crosswalk: null
   fiction: true
-  textRevision: a2d1e97126b34fba5cca541712ac77f8d7c1101e3f675dad07cc52342c6901e8
+  textRevision: 301e031daee90d9c7c1c6ceebcf75729a015314615faa0208c1df86111abd3ed

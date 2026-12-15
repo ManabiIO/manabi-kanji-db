@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 狩
   codepoint: U+72E9
-revision: 5a0c23f34f1fd0ab7a3617ecd8055d9675d3852c0f05b18ffd93595998c7ec19
-localizedRevision: 51a1effba8550ace301f5cccc1d92dd0a7ca30d6f18ccf00e19fba9dd17d75db
+revision: ceedcf0f281eaa4c4d7f1aa7916a81bcb8d973437f8151f6e27a94f59e2df4e4
+localizedRevision: 27324da61f6fa2f98fdfe3ee41d5d6e1bb7397e402e7ce52dcc701550658e588
 status: approved
-claimText: At dusk, the beast comes out to hunt. The mice see its paws pass beneath the roof of their shelter and
-  freeze.
+claimText: Crouching beneath a lookout roof as a wary beast creeps an inch closer across the clearing, the trackers
+  signal the start of the seasonal hunt.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:072e9-g3; strokes=kvg:072e9-s4,kvg:072e9-s5,kvg:072e9-s6
+- reference: kanjivg-72e9
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:072e9-g5; strokes=kvg:072e9-s7,kvg:072e9-s8,kvg:072e9-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 5a0c23f34f1fd0ab7a3617ecd8055d9675d3852c0f05b18ffd93595998c7ec19
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0d2b42fadc41e5d42843ec0407537dc783b533fa3aa3cb746ce255f555871032|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0d2b42fadc41e5d42843ec0407537dc783b533fa3aa3cb746ce255f555871032
-  rationale: The sheltered mice freeze when the hunting beast's paws pass over their roof.
+  reviewer: Antigravity independent editorial reviewer agent (43a2287b)
+  reviewedAt: '2026-12-15'
+  claimRevision: ceedcf0f281eaa4c4d7f1aa7916a81bcb8d973437f8151f6e27a94f59e2df4e4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0d2b42fadc41e5d42843ec0407537dc783b533fa3aa3cb746ce255f555871032|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0d2b42fadc41e5d42843ec0407537dc783b533fa3aa3cb746ce255f555871032|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0d2b42fadc41e5d42843ec0407537dc783b533fa3aa3cb746ce255f555871032
+  rationale: 'Independently reviewed and approved (pass 76): upgraded component cues (6 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u5b80-roof
     authoredForm: 宀
     crosswalk: null
+  - structure: kv-72e9
+    occurrence: kvg:072e9-g5
+    labelClaim: visual-u5bf8-inch
+    authoredForm: 寸
+    crosswalk: null
   fiction: true
-  textRevision: 51a1effba8550ace301f5cccc1d92dd0a7ca30d6f18ccf00e19fba9dd17d75db
+  textRevision: 27324da61f6fa2f98fdfe3ee41d5d6e1bb7397e402e7ce52dcc701550658e588

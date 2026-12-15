@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 融
   codepoint: U+878D
-revision: 206a5f0126da967bc5382bed5502690e2e37b691a3d2b12f6e475c4892d85e87
-localizedRevision: f48b8f3a14607b5ca1aa5fa1b80ec62d955dc11ea42f86979c3730079cb4dc18
+revision: 58e59b2a6ace90b84501c5eba161cda8cdb403b74ffc3d1c1d8ed185100aee6b
+localizedRevision: dad552feaa7e78a5abfd9e763326401a1f0fb8dd78b43edd9a926689aa1e8db4
 status: approved
-claimText: An insect made of ice melts in the child’s mouth. First the wings vanish, then the little cold legs.
+claimText: Warming a beeswax figure of a tiny insect inside a ceramic tripod cauldron, the artisan watches the wax
+  slowly melt into warm liquid.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,18 +25,19 @@ evidence:
 - reference: kanjivg-878d
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0878d-g9; strokes=kvg:0878d-s11,kvg:0878d-s12,kvg:0878d-s13,kvg:0878d-s14,kvg:0878d-s15,kvg:0878d-s16
+  selector: kvg:0878d-g1; strokes=kvg:0878d-s1,kvg:0878d-s10,kvg:0878d-s2,kvg:0878d-s3,kvg:0878d-s4,kvg:0878d-s5,kvg:0878d-s6,kvg:0878d-s7,kvg:0878d-s8,kvg:0878d-s9
 - reference: kanjivg-878d
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0878d-g4; strokes=kvg:0878d-s2,kvg:0878d-s3,kvg:0878d-s4
+  selector: kvg:0878d-g9; strokes=kvg:0878d-s11,kvg:0878d-s12,kvg:0878d-s13,kvg:0878d-s14,kvg:0878d-s15,kvg:0878d-s16
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 206a5f0126da967bc5382bed5502690e2e37b691a3d2b12f6e475c4892d85e87
+  reviewer: Antigravity independent editorial reviewer agent (08c79a99)
+  reviewedAt: '2026-12-15'
+  claimRevision: 58e59b2a6ace90b84501c5eba161cda8cdb403b74ffc3d1c1d8ed185100aee6b
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa207be6a2e37899eceec258bc20b1043f027d026bfaf16fbd1c18d80dfdf8a0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa207be6a2e37899eceec258bc20b1043f027d026bfaf16fbd1c18d80dfdf8a0
-  rationale: The mouth progressively melts the whole ice insect, starting with visible small details.
+  rationale: 'Independently reviewed and approved (pass 71): upgraded component cues (9 -> 16/16 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -43,14 +45,14 @@ story:
   targetSelector: character[literal='融']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-878d
+    occurrence: kvg:0878d-g1
+    labelClaim: visual-u9b32-tripod
+    authoredForm: 鬲
+    crosswalk: null
+  - structure: kv-878d
     occurrence: kvg:0878d-g9
     labelClaim: visual-u866b-radical-cue
     authoredForm: 虫
     crosswalk: null
-  - structure: kv-878d
-    occurrence: kvg:0878d-g4
-    labelClaim: visual-u53e3-mouth
-    authoredForm: 口
-    crosswalk: null
   fiction: true
-  textRevision: f48b8f3a14607b5ca1aa5fa1b80ec62d955dc11ea42f86979c3730079cb4dc18
+  textRevision: dad552feaa7e78a5abfd9e763326401a1f0fb8dd78b43edd9a926689aa1e8db4

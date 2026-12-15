@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 巌
   codepoint: U+5DCC
-revision: 168f22d86021bec8b552554556a7ae4ecbcbc14d970b0a9ae91fd41fa561e688
-localizedRevision: 60aa216c55f0fde6c5c309c01b3af58e375e1be7cc6a50d74263b9af25e2e4ea
+revision: b2e26670423c138053c27a72a9cefa398aad1f822751f7eaf35fd755af1999a9
+localizedRevision: b5a672d57e7ee432872a7acb17361707afa65e76283addfd3c161faa50404969
 status: approved
-claimText: At the mountain crag she presses an ear to the rock. The wind hums through a crack just beside her head.
+claimText: High on the mountain above a sheer cliff etched with a katakana ツ shape fissure, only a daring climber
+  scales the jagged crag.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,23 @@ evidence:
 - reference: kanjivg-5dcc
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05dcc-g7; strokes=kvg:05dcc-s11,kvg:05dcc-s12,kvg:05dcc-s13,kvg:05dcc-s14,kvg:05dcc-s15,kvg:05dcc-s16
+  selector: kvg:05dcc-g3; strokes=kvg:05dcc-s4,kvg:05dcc-s5,kvg:05dcc-s6
+- reference: kanjivg-5dcc
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05dcc-g4; strokes=kvg:05dcc-s7,kvg:05dcc-s8
+- reference: kanjivg-5dcc
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:05dcc-g5; strokes=kvg:05dcc-s10,kvg:05dcc-s11,kvg:05dcc-s12,kvg:05dcc-s13,kvg:05dcc-s14,kvg:05dcc-s15,kvg:05dcc-s16,kvg:05dcc-s17,kvg:05dcc-s18,kvg:05dcc-s19,kvg:05dcc-s20,kvg:05dcc-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 168f22d86021bec8b552554556a7ae4ecbcbc14d970b0a9ae91fd41fa561e688
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2378eca43787f0dc7d8580335607fcc17317ef079862d8c7a7e2d7bfe3047ab|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2378eca43787f0dc7d8580335607fcc17317ef079862d8c7a7e2d7bfe3047ab
-  rationale: The ear hears wind through a crack in the exposed mountain crag.
+  reviewer: Antigravity independent editorial reviewer agent (f4053c75)
+  reviewedAt: '2026-12-15'
+  claimRevision: b2e26670423c138053c27a72a9cefa398aad1f822751f7eaf35fd755af1999a9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2378eca43787f0dc7d8580335607fcc17317ef079862d8c7a7e2d7bfe3047ab|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2378eca43787f0dc7d8580335607fcc17317ef079862d8c7a7e2d7bfe3047ab|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2378eca43787f0dc7d8580335607fcc17317ef079862d8c7a7e2d7bfe3047ab|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2378eca43787f0dc7d8580335607fcc17317ef079862d8c7a7e2d7bfe3047ab
+  rationale: 'Independently reviewed and approved (pass 71): upgraded component cues (9 -> 20/20 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +58,19 @@ story:
     authoredForm: 山
     crosswalk: null
   - structure: kv-5dcc
-    occurrence: kvg:05dcc-g7
-    labelClaim: visual-u8033-ear
-    authoredForm: 耳
+    occurrence: kvg:05dcc-g3
+    labelClaim: visual-u2e8d-ka-radical
+    authoredForm: ⺍
+    crosswalk: null
+  - structure: kv-5dcc
+    occurrence: kvg:05dcc-g4
+    labelClaim: visual-u5382-cliff
+    authoredForm: 厂
+    crosswalk: null
+  - structure: kv-5dcc
+    occurrence: kvg:05dcc-g5
+    labelClaim: visual-u6562-daring
+    authoredForm: 敢
     crosswalk: null
   fiction: true
-  textRevision: 60aa216c55f0fde6c5c309c01b3af58e375e1be7cc6a50d74263b9af25e2e4ea
+  textRevision: b5a672d57e7ee432872a7acb17361707afa65e76283addfd3c161faa50404969

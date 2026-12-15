@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 原
   codepoint: U+539F
-revision: b047bef6861f31ef626bd98d9adb2b511c41f9b57f0d46da85e0e5e4b6f24091
-localizedRevision: 4d06cbec4eb9055911ae78d3af2e32ee06dee11a7420c69d5b5aa92b239dbf8b
+revision: 7737dba6b59ef3e9f4cc307d07f5753aa1b6a362019631ab0931e7e7b8afcf93
+localizedRevision: 797209c5a995b710568097f7a8de7c61dc99c58c00941eb7856ad09714c17862
 status: approved
-claimText: From the white cliff I can see a plain stretching to the horizon. The cliff is the last high place for
-  miles.
+claimText: From a steep cliff where small white clover tufts dot the broad meadow below, travelers gaze out across
+  the open plain.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0539f-g3; strokes=kvg:0539f-s3,kvg:0539f-s4,kvg:0539f-s5,kvg:0539f-s6,kvg:0539f-s7
+- reference: kanjivg-539f
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0539f-g5; strokes=kvg:0539f-s10,kvg:0539f-s8,kvg:0539f-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: b047bef6861f31ef626bd98d9adb2b511c41f9b57f0d46da85e0e5e4b6f24091
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4848b9730eada0dd0446d393ed14c347d4ba6d01b89353a4b609d5edc43b39d5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4848b9730eada0dd0446d393ed14c347d4ba6d01b89353a4b609d5edc43b39d5
-  rationale: The white cliff provides a high viewpoint from which an uninterrupted low plain is visible.
+  reviewer: Antigravity independent editorial reviewer agent (9bd9d584)
+  reviewedAt: '2026-12-15'
+  claimRevision: 7737dba6b59ef3e9f4cc307d07f5753aa1b6a362019631ab0931e7e7b8afcf93
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4848b9730eada0dd0446d393ed14c347d4ba6d01b89353a4b609d5edc43b39d5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4848b9730eada0dd0446d393ed14c347d4ba6d01b89353a4b609d5edc43b39d5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4848b9730eada0dd0446d393ed14c347d4ba6d01b89353a4b609d5edc43b39d5
+  rationale: 'Independently reviewed and approved (pass 74): upgraded component cues (7 -> 10/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u767d-white
     authoredForm: 白
     crosswalk: null
+  - structure: kv-539f
+    occurrence: kvg:0539f-g5
+    labelClaim: visual-u5c0f-radical-cue
+    authoredForm: 小
+    crosswalk: null
   fiction: true
-  textRevision: 4d06cbec4eb9055911ae78d3af2e32ee06dee11a7420c69d5b5aa92b239dbf8b
+  textRevision: 797209c5a995b710568097f7a8de7c61dc99c58c00941eb7856ad09714c17862

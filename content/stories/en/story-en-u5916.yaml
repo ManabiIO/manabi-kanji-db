@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 外
   codepoint: U+5916
-revision: 709fef10a28742dbea7417e53e5dac36d5260e69dc2afa614d93e541fe5ab9ff
-localizedRevision: 3ec2a5cad17eb973e7cd2ca0d770f327c08038cd07b0dcab435eb233ea98df60
+revision: 40cbdd118bf01925e542e7b1b06646832bc783fc4bbab74e7c0d4682c2c798a2
+localizedRevision: c8a860b912220830c84a5cc9d63a57b04fbba830d41e2862206eda4fc9dc9262
 status: approved
-claimText: In the evening every shop is shut. A lantern stays outside the bakery, where it lights the step after
-  the door closes.
+claimText: As cool evening settles over the alley, the street oracle sets up a folding lantern stall outside the
+  shuttered shops.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:05916-g1; strokes=kvg:05916-s1,kvg:05916-s2,kvg:05916-s3
+- reference: kanjivg-5916
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05916-g2; strokes=kvg:05916-s4,kvg:05916-s5
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 709fef10a28742dbea7417e53e5dac36d5260e69dc2afa614d93e541fe5ab9ff
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e0c7247af84ffa5198c97258a63fdec6c097530ea7698525452eee8c9bad5bc2
-  rationale: When the bakery closes for the evening, the light stays visibly outside the door.
+  reviewer: Antigravity independent editorial reviewer agent (0c056083)
+  reviewedAt: '2026-12-15'
+  claimRevision: 40cbdd118bf01925e542e7b1b06646832bc783fc4bbab74e7c0d4682c2c798a2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e0c7247af84ffa5198c97258a63fdec6c097530ea7698525452eee8c9bad5bc2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e0c7247af84ffa5198c97258a63fdec6c097530ea7698525452eee8c9bad5bc2
+  rationale: 'Independently reviewed and approved (pass 69): upgraded component cues (3 -> 5/5 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,5 +49,10 @@ story:
     labelClaim: visual-u5915-evening
     authoredForm: 夕
     crosswalk: null
+  - structure: kv-5916
+    occurrence: kvg:05916-g2
+    labelClaim: visual-u535c-ka-radical
+    authoredForm: 卜
+    crosswalk: null
   fiction: true
-  textRevision: 3ec2a5cad17eb973e7cd2ca0d770f327c08038cd07b0dcab435eb233ea98df60
+  textRevision: c8a860b912220830c84a5cc9d63a57b04fbba830d41e2862206eda4fc9dc9262

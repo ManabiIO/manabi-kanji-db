@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 掘
   codepoint: U+6398
-revision: c75803268c44df005dc10e8cc77ec5234d9cf651143835c44032484965517653
-localizedRevision: 961d7551a65da0bf8d720e6e704ff845df7b6e58580ec30320a8e17eed4ecf9d
+revision: d72f8178595173a0b46f286bc880b2d1ed14186566e9f9856ed9b5189d4df53e
+localizedRevision: 1bf2eb8b1031196fd65d97dcf9609b56d5e114e4edd80567866a799cfea7319c
 status: approved
-claimText: On the mountain I dig a hole by hand for the trail sign. It finally stands once I press the loose soil
-  around its base.
+claimText: Working beneath a canvas awning to block the midday glare, the archaeologist uses a gloved hand and trowel
+  to dig through clay until an ancient buried exit tunnel emerges.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-6398
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:06398-g5; strokes=kvg:06398-s7,kvg:06398-s8,kvg:06398-s9
+  selector: kvg:06398-g3; strokes=kvg:06398-s4,kvg:06398-s5,kvg:06398-s6
+- reference: kanjivg-6398
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06398-g4; strokes=kvg:06398-s10,kvg:06398-s11,kvg:06398-s7,kvg:06398-s8,kvg:06398-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: c75803268c44df005dc10e8cc77ec5234d9cf651143835c44032484965517653
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1a0b97cfeeebca088b30135c6748d946fd7b299c59e7fce9c99a95da3e4be73f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1a0b97cfeeebca088b30135c6748d946fd7b299c59e7fce9c99a95da3e4be73f
-  rationale: The hand digs into the mountain soil for a practical, visible purpose.
+  reviewer: Antigravity independent editorial reviewer agent (ccd43fbc)
+  reviewedAt: '2026-12-15'
+  claimRevision: d72f8178595173a0b46f286bc880b2d1ed14186566e9f9856ed9b5189d4df53e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1a0b97cfeeebca088b30135c6748d946fd7b299c59e7fce9c99a95da3e4be73f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1a0b97cfeeebca088b30135c6748d946fd7b299c59e7fce9c99a95da3e4be73f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1a0b97cfeeebca088b30135c6748d946fd7b299c59e7fce9c99a95da3e4be73f
+  rationale: 'Independently reviewed and approved (pass 68): upgraded component cues (6 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 扌
     crosswalk: null
   - structure: kv-6398
-    occurrence: kvg:06398-g5
-    labelClaim: visual-u5c71-radical-cue
-    authoredForm: 山
+    occurrence: kvg:06398-g3
+    labelClaim: visual-u5c38-ka-radical
+    authoredForm: 尸
+    crosswalk: null
+  - structure: kv-6398
+    occurrence: kvg:06398-g4
+    labelClaim: visual-u51fa-exit
+    authoredForm: 出
     crosswalk: null
   fiction: true
-  textRevision: 961d7551a65da0bf8d720e6e704ff845df7b6e58580ec30320a8e17eed4ecf9d
+  textRevision: 1bf2eb8b1031196fd65d97dcf9609b56d5e114e4edd80567866a799cfea7319c

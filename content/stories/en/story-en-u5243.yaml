@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 剃
   codepoint: U+5243
-revision: 79ca1efcc0fd3cdc8f9c136b60d11655b0848b9b067a48f402b331ab86080734
-localizedRevision: c5153127846cc102de5a42587822a0f28690fc225284e2e1c86b692bb778f482
+revision: 34701e9b3b6cb2b8a38e4773e65c02b5f3bd6afa8cb8d49d47f414d0b133613c
+localizedRevision: 30e73b256ff267d99234f87c81c78dfcf1cef36907e28b7f6e9f20473417b6d4
 status: approved
-claimText: The barber sets down the bow he was repairing and takes up a shaving knife. By the time he finishes,
-  one cheek is smooth.
+claimText: Lathering his chin carefully as he steadies a barber’s straight razor knife, my teenage younger brother
+  gets ready for his very first shave.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-5243
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05243-g8; strokes=kvg:05243-s8,kvg:05243-s9
+  selector: kvg:05243-g1; strokes=kvg:05243-s1,kvg:05243-s2,kvg:05243-s3,kvg:05243-s4,kvg:05243-s5,kvg:05243-s6,kvg:05243-s7
 - reference: kanjivg-5243
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05243-g5; strokes=kvg:05243-s3,kvg:05243-s4,kvg:05243-s5
+  selector: kvg:05243-g8; strokes=kvg:05243-s8,kvg:05243-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 79ca1efcc0fd3cdc8f9c136b60d11655b0848b9b067a48f402b331ab86080734
+  reviewer: Antigravity independent editorial reviewer agent (f4053c75)
+  reviewedAt: '2026-12-15'
+  claimRevision: 34701e9b3b6cb2b8a38e4773e65c02b5f3bd6afa8cb8d49d47f414d0b133613c
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:70613330f2b4938f52baa99d9f20d8730f151bd9a63171e5fd50be79929f1507|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:70613330f2b4938f52baa99d9f20d8730f151bd9a63171e5fd50be79929f1507
-  rationale: The shaving knife makes one cheek visibly smooth after the bow is set aside.
+  rationale: 'Independently reviewed and approved (pass 71): upgraded component cues (5 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='剃']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5243
+    occurrence: kvg:05243-g1
+    labelClaim: visual-u5f1f-younger-brother
+    authoredForm: 弟
+    crosswalk: null
+  - structure: kv-5243
     occurrence: kvg:05243-g8
     labelClaim: visual-u5202-knife
     authoredForm: 刂
     crosswalk: null
-  - structure: kv-5243
-    occurrence: kvg:05243-g5
-    labelClaim: visual-u5f13-radical-cue
-    authoredForm: 弓
-    crosswalk: null
   fiction: true
-  textRevision: c5153127846cc102de5a42587822a0f28690fc225284e2e1c86b692bb778f482
+  textRevision: 30e73b256ff267d99234f87c81c78dfcf1cef36907e28b7f6e9f20473417b6d4

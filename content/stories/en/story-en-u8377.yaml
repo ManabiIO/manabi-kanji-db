@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 荷
   codepoint: U+8377
-revision: 6c5e6b654dabf4d6e564e641649bb4dac4c51b1db5f2e9fddcf5fb920460f6f0
-localizedRevision: ff0febd291a488670c2904299ffa1e2e58aeed9af58ce732baa41da0b19f87da
+revision: ea24bc2af52287b9f376c01b6331b56960d8a701f4a8db1f6173e452b42db50c
+localizedRevision: 743ee34619b28b7bd4e7a7135f7beda73b06d4308758d8d356aecccd8954de02
 status: approved
-claimText: A person drops her heavy baggage on the grass at the station. When the train pulls in, the suitcase leaves
-  a flat patch.
+claimText: After getting permission from the station porter, a weary person sets his woven reed-grass bundles and
+  heavy baggage down on the platform.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08377-g3; strokes=kvg:08377-s4,kvg:08377-s5
+- reference: kanjivg-8377
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08377-g4; strokes=kvg:08377-s10,kvg:08377-s6,kvg:08377-s7,kvg:08377-s8,kvg:08377-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 6c5e6b654dabf4d6e564e641649bb4dac4c51b1db5f2e9fddcf5fb920460f6f0
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:258b975a7c0a4574794033b92a70bf2ae9c245145bf6198c25ec6761801ec200|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:258b975a7c0a4574794033b92a70bf2ae9c245145bf6198c25ec6761801ec200
-  rationale: A person unloads heavy baggage, whose weight flattens the grass beneath it.
+  reviewer: Antigravity independent editorial reviewer agent (ccd43fbc)
+  reviewedAt: '2026-12-15'
+  claimRevision: ea24bc2af52287b9f376c01b6331b56960d8a701f4a8db1f6173e452b42db50c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:258b975a7c0a4574794033b92a70bf2ae9c245145bf6198c25ec6761801ec200|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:258b975a7c0a4574794033b92a70bf2ae9c245145bf6198c25ec6761801ec200|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:258b975a7c0a4574794033b92a70bf2ae9c245145bf6198c25ec6761801ec200
+  rationale: 'Independently reviewed and approved (pass 68): upgraded component cues (5 -> 10/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u4ebb-person
     authoredForm: 亻
     crosswalk: null
+  - structure: kv-8377
+    occurrence: kvg:08377-g4
+    labelClaim: visual-u53ef-permission
+    authoredForm: 可
+    crosswalk: null
   fiction: true
-  textRevision: ff0febd291a488670c2904299ffa1e2e58aeed9af58ce732baa41da0b19f87da
+  textRevision: 743ee34619b28b7bd4e7a7135f7beda73b06d4308758d8d356aecccd8954de02

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 胚
   codepoint: U+80DA
-revision: 12d3d94fa8f84145dcb5273e9320f19d6d60a07d3018bd76c24246fc06aebc38
-localizedRevision: 3f2098818ff4477e9e684ed3bfd430a6140978ea45d1a8a080f4815a5b608444
+revision: d339a94d1eaf5658a29ef187b052fff344898cd2d776b40586eff1376cfd6cf8
+localizedRevision: 3be7bdaba8a817905656258f95935c21f9e33f7802ba85cd8e1a239d20fcea14
 status: approved
-claimText: A horizontal line on the chart separates two stages of development. Above it the embryo is a tiny curved
-  form with buds of flesh where limbs will grow.
+claimText: Beside a lab chart stamped negative over a crisp horizontal stroke, the biologist studies a tiny cluster
+  of living flesh—still an early developing embryo.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-80da
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:080da-g4; strokes=kvg:080da-s5
+  selector: kvg:080da-g3; strokes=kvg:080da-s5,kvg:080da-s6,kvg:080da-s7,kvg:080da-s8
+- reference: kanjivg-80da
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:080da-g7; strokes=kvg:080da-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: 12d3d94fa8f84145dcb5273e9320f19d6d60a07d3018bd76c24246fc06aebc38
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:297faefc7cc9c587fa2f249f89f89f4fff36899bb05ece7f35dd2703f9da3345|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:297faefc7cc9c587fa2f249f89f89f4fff36899bb05ece7f35dd2703f9da3345
-  rationale: A horizontal chart line highlighting a tiny form with buds of flesh cleanly retrieves embryo and contrasts
-    sharply with 且.
+  reviewer: Antigravity independent editorial reviewer agent (33d601a5)
+  reviewedAt: '2026-12-15'
+  claimRevision: d339a94d1eaf5658a29ef187b052fff344898cd2d776b40586eff1376cfd6cf8
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:297faefc7cc9c587fa2f249f89f89f4fff36899bb05ece7f35dd2703f9da3345|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:297faefc7cc9c587fa2f249f89f89f4fff36899bb05ece7f35dd2703f9da3345|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:297faefc7cc9c587fa2f249f89f89f4fff36899bb05ece7f35dd2703f9da3345
+  rationale: 'Independently reviewed and approved (pass 69): upgraded component cues (5 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: 月
     crosswalk: null
   - structure: kv-80da
-    occurrence: kvg:080da-g4
+    occurrence: kvg:080da-g3
+    labelClaim: visual-u4e0d-negative
+    authoredForm: 不
+    crosswalk: null
+  - structure: kv-80da
+    occurrence: kvg:080da-g7
     labelClaim: visual-u4e00-stroke-cue
     authoredForm: 一
     crosswalk: null
   fiction: true
-  textRevision: 3f2098818ff4477e9e684ed3bfd430a6140978ea45d1a8a080f4815a5b608444
+  textRevision: 3be7bdaba8a817905656258f95935c21f9e33f7802ba85cd8e1a239d20fcea14

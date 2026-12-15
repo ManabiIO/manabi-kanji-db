@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 歴
   codepoint: U+6B74
-revision: 49315e6b113033373cf2c1ea5bf11fc3aa8a37bc35b7ff5098b19fe57f4f48ed
-localizedRevision: b5e7b001b6f398f124698ad0d4c46f0b013ed6d7fe29885a3a926d6acb9bd2f4
+revision: c1f3c1803caaa8e491689eb3910c1fcaf24772b5e3e5e7b133e1b9b2aae9b5c4
+localizedRevision: d0efa944f8e5af5de3f3912559c370a078e047968069e83bd7b5d89c42ce7c23
 status: approved
-claimText: One groove cuts deeper into the cliff every spring. Below it, a grove grows from saplings to a cluster
-  of towering trees.
+claimText: Pausing at a trail stop beneath an eroded cliff where a dense pine grove has overgrown an old footpath,
+  the hiker feels the quiet passage of time.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06b74-g3; strokes=kvg:06b74-s10,kvg:06b74-s3,kvg:06b74-s4,kvg:06b74-s5,kvg:06b74-s6,kvg:06b74-s7,kvg:06b74-s8,kvg:06b74-s9
+- reference: kanjivg-6b74
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06b74-g6; strokes=kvg:06b74-s11,kvg:06b74-s12,kvg:06b74-s13,kvg:06b74-s14
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer B
-  reviewedAt: '2026-12-03'
-  claimRevision: 49315e6b113033373cf2c1ea5bf11fc3aa8a37bc35b7ff5098b19fe57f4f48ed
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2bfa32438d7a1f355dcbfaec2cafbab5ccb1dc9f704d720f4e6996c33c448dda|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2bfa32438d7a1f355dcbfaec2cafbab5ccb1dc9f704d720f4e6996c33c448dda
-  rationale: The cliff's deepening groove and the grove's maturation independently show the passage of time.
+  reviewer: Antigravity independent editorial reviewer agent (4a8f8643)
+  reviewedAt: '2026-12-15'
+  claimRevision: c1f3c1803caaa8e491689eb3910c1fcaf24772b5e3e5e7b133e1b9b2aae9b5c4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2bfa32438d7a1f355dcbfaec2cafbab5ccb1dc9f704d720f4e6996c33c448dda|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2bfa32438d7a1f355dcbfaec2cafbab5ccb1dc9f704d720f4e6996c33c448dda|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2bfa32438d7a1f355dcbfaec2cafbab5ccb1dc9f704d720f4e6996c33c448dda
+  rationale: 'Independently reviewed and approved (pass 68): upgraded component cues (10 -> 14/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u6797-grove
     authoredForm: 林
     crosswalk: null
+  - structure: kv-6b74
+    occurrence: kvg:06b74-g6
+    labelClaim: visual-u6b62-radical-cue
+    authoredForm: 止
+    crosswalk: null
   fiction: true
-  textRevision: b5e7b001b6f398f124698ad0d4c46f0b013ed6d7fe29885a3a926d6acb9bd2f4
+  textRevision: d0efa944f8e5af5de3f3912559c370a078e047968069e83bd7b5d89c42ce7c23

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 蒸
   codepoint: U+84B8
-revision: aa94e3c88ce1422c0af6a1ac074cc8b742e30294d9241add727fdda512377ee8
-localizedRevision: 9bc5ee285df79172cc49c3eb553ec1c98b764e01367cf2ec4169e0561c2d7159
+revision: 38defdef262ae67a9d5e75d71a52af6ca247437f2515a8639340f69f5d8e236e
+localizedRevision: 32f08af9a2f30bc75c426fa2d8cf73c52d84b3e704e4a30f0757e786bceb9601
 status: approved
-claimText: Water drips from fresh herbs and wild grass onto sizzling hot stones over a crackling fire. Thick white
-  clouds of steam billow straight up from the stones.
+claimText: Setting a horizontal stroke of slatted grating over a pot of boiling water heated by a fire, the herbalist
+  watches plumes of fragrant steam rise through fresh lemon grass to complete the batch.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,19 +29,27 @@ evidence:
 - reference: kanjivg-84b8
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:084b8-g7; strokes=kvg:084b8-s6,kvg:084b8-s7,kvg:084b8-s8
+  selector: kvg:084b8-g5; strokes=kvg:084b8-s4,kvg:084b8-s5
 - reference: kanjivg-84b8
   claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:084b8-g7; strokes=kvg:084b8-s6,kvg:084b8-s7,kvg:084b8-s8
+- reference: kanjivg-84b8
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:084b8-g8; strokes=kvg:084b8-s9
+- reference: kanjivg-84b8
+  claimField: story.occurrences[4]
   supportType: exact-component-occurrence
   selector: kvg:084b8-g9; strokes=kvg:084b8-s10,kvg:084b8-s11,kvg:084b8-s12,kvg:084b8-s13
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (competitive audit)
-  reviewedAt: '2026-12-14'
-  claimRevision: aa94e3c88ce1422c0af6a1ac074cc8b742e30294d9241add727fdda512377ee8
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:472029b3e247626bb93193fe80237b0331e1859ccf3776188c1b5bb8f0dee774|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:472029b3e247626bb93193fe80237b0331e1859ccf3776188c1b5bb8f0dee774|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:472029b3e247626bb93193fe80237b0331e1859ccf3776188c1b5bb8f0dee774
-  rationale: Resolves the kettle continuity break cleanly, uniting water, wild grass, and fire over sizzling stones
-    to vividly retrieve steam and align with 蒸気.
+  reviewer: Antigravity independent editorial reviewer agent (43a2287b)
+  reviewedAt: '2026-12-15'
+  claimRevision: 38defdef262ae67a9d5e75d71a52af6ca247437f2515a8639340f69f5d8e236e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:472029b3e247626bb93193fe80237b0331e1859ccf3776188c1b5bb8f0dee774|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:472029b3e247626bb93193fe80237b0331e1859ccf3776188c1b5bb8f0dee774|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:472029b3e247626bb93193fe80237b0331e1859ccf3776188c1b5bb8f0dee774|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:472029b3e247626bb93193fe80237b0331e1859ccf3776188c1b5bb8f0dee774|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:472029b3e247626bb93193fe80237b0331e1859ccf3776188c1b5bb8f0dee774
+  rationale: 'Independently reviewed and approved (pass 76): upgraded component cues (10 -> 13/13 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -54,9 +62,19 @@ story:
     authoredForm: 艹
     crosswalk: null
   - structure: kv-84b8
+    occurrence: kvg:084b8-g5
+    labelClaim: visual-u4e86-complete
+    authoredForm: 了
+    crosswalk: null
+  - structure: kv-84b8
     occurrence: kvg:084b8-g7
     labelClaim: visual-u6c34-water
     authoredForm: 水
+    crosswalk: null
+  - structure: kv-84b8
+    occurrence: kvg:084b8-g8
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
     crosswalk: null
   - structure: kv-84b8
     occurrence: kvg:084b8-g9
@@ -64,4 +82,4 @@ story:
     authoredForm: 灬
     crosswalk: null
   fiction: true
-  textRevision: 9bc5ee285df79172cc49c3eb553ec1c98b764e01367cf2ec4169e0561c2d7159
+  textRevision: 32f08af9a2f30bc75c426fa2d8cf73c52d84b3e704e4a30f0757e786bceb9601
