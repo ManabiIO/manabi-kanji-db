@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 剰
   codepoint: U+5270
-revision: cee264fb113fdbf7dd432e9773db38137422ca04edccf142867148b638e8a523
-localizedRevision: 07a4ca7d64bbb2cb2be0fa2d3b735b90294d56fb4413e91cc68f129ee31cc32b
+revision: 1215b6977d75ea3ce59f6babc5fe19de5dae90a09149ecc35ffe48e4be99eebf
+localizedRevision: fc681a92e8d9a1d0bfc5647031cd633d2337d2ce660e65867d64a5097182d989
 status: approved
-claimText: After everyone eats, a knife cuts the surplus fruit into pieces. The tree bore enough to fill one more
-  jar than we needed.
+claimText: Using a sharp knife to slice loose the extra bundles lashed onto an overloaded supply ride leaves a generous
+  surplus stacked in the depot.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-5270
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05270-g8; strokes=kvg:05270-s10,kvg:05270-s11
+  selector: kvg:05270-g1; strokes=kvg:05270-s1,kvg:05270-s2,kvg:05270-s3,kvg:05270-s4,kvg:05270-s5,kvg:05270-s6,kvg:05270-s7,kvg:05270-s8,kvg:05270-s9
 - reference: kanjivg-5270
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05270-g5; strokes=kvg:05270-s6,kvg:05270-s7,kvg:05270-s8,kvg:05270-s9
+  selector: kvg:05270-g8; strokes=kvg:05270-s10,kvg:05270-s11
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: cee264fb113fdbf7dd432e9773db38137422ca04edccf142867148b638e8a523
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-91 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 1215b6977d75ea3ce59f6babc5fe19de5dae90a09149ecc35ffe48e4be99eebf
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f4ceeed7d030403d1fae485978b27fd31bea68a7b3dbaac2bd2f89eb2fddb852|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f4ceeed7d030403d1fae485978b27fd31bea68a7b3dbaac2bd2f89eb2fddb852
-  rationale: The tree bears more fruit than the diners need, so the knife prepares the explicit remainder.
+  rationale: 'Independently reviewed and approved (pass 91): upgraded component cues (6 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='剰']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5270
+    occurrence: kvg:05270-g1
+    labelClaim: visual-u4e57-ride
+    authoredForm: 乗
+    crosswalk: null
+  - structure: kv-5270
     occurrence: kvg:05270-g8
     labelClaim: visual-u5202-knife
     authoredForm: 刂
     crosswalk: null
-  - structure: kv-5270
-    occurrence: kvg:05270-g5
-    labelClaim: visual-u6728-tree
-    authoredForm: 木
-    crosswalk: null
   fiction: true
-  textRevision: 07a4ca7d64bbb2cb2be0fa2d3b735b90294d56fb4413e91cc68f129ee31cc32b
+  textRevision: fc681a92e8d9a1d0bfc5647031cd633d2337d2ce660e65867d64a5097182d989

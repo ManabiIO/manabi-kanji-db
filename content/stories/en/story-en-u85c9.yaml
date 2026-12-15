@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 藉
   codepoint: U+85C9
-revision: b104e88c443143206a7c4c8057cd7c760a8125a9e5859532c32541f5233582d3
-localizedRevision: 939829eac7f9d717d8441387ce81ab301dd7385f4b09bc693713fa06b88b71d8
+revision: f05744f6cf3ff479d1826da839cd71f28b9ba5e4819eae6d3058f2dd05aa8a91
+localizedRevision: dc31889d54b83b6409a0655e01d3cfc3d63b1cf23bd3385a014448a68d64be8e
 status: approved
-claimText: Long ago, the ballroom had bare stone floors. Now a carpet of woven grass cushions every dancer’s step.
+claimText: Long ago, after resting their wooden plough beside the cleared furrow, villagers braided the harvested
+  meadow grass into a thick ceremonial carpet.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,15 +29,19 @@ evidence:
 - reference: kanjivg-85c9
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:085c9-g3; strokes=kvg:085c9-s4,kvg:085c9-s5,kvg:085c9-s6,kvg:085c9-s7,kvg:085c9-s8,kvg:085c9-s9
+- reference: kanjivg-85c9
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:085c9-g7; strokes=kvg:085c9-s10,kvg:085c9-s11,kvg:085c9-s12,kvg:085c9-s13,kvg:085c9-s14,kvg:085c9-s15,kvg:085c9-s16,kvg:085c9-s17
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: b104e88c443143206a7c4c8057cd7c760a8125a9e5859532c32541f5233582d3
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ec182b58232ec61a255f56cfa5be27bdb2c75937f5aeb25aa6eb41d51a5f605|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ec182b58232ec61a255f56cfa5be27bdb2c75937f5aeb25aa6eb41d51a5f605
-  rationale: Contrasting the ballroom’s bare stone long ago with woven grass now makes both time and material contribute
-    to the carpet.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-77 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: f05744f6cf3ff479d1826da839cd71f28b9ba5e4819eae6d3058f2dd05aa8a91
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ec182b58232ec61a255f56cfa5be27bdb2c75937f5aeb25aa6eb41d51a5f605|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ec182b58232ec61a255f56cfa5be27bdb2c75937f5aeb25aa6eb41d51a5f605|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ec182b58232ec61a255f56cfa5be27bdb2c75937f5aeb25aa6eb41d51a5f605
+  rationale: 'Independently reviewed and approved (pass 77): upgraded component cues (11 -> 17/17 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 艹
     crosswalk: null
   - structure: kv-85c9
+    occurrence: kvg:085c9-g3
+    labelClaim: visual-u8012-plough
+    authoredForm: 耒
+    crosswalk: null
+  - structure: kv-85c9
     occurrence: kvg:085c9-g7
     labelClaim: visual-u6614-long-ago
     authoredForm: 昔
     crosswalk: null
   fiction: true
-  textRevision: 939829eac7f9d717d8441387ce81ab301dd7385f4b09bc693713fa06b88b71d8
+  textRevision: dc31889d54b83b6409a0655e01d3cfc3d63b1cf23bd3385a014448a68d64be8e

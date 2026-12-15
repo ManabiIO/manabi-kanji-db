@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 桿
   codepoint: U+687F
-revision: 34de35ad0bf15f40fc723b9c91d78d91ed80c4ca543d54f0df13f303dbbea9b9
-localizedRevision: 70bf25ee2019d615a2d0c1e3033b980b1b51d5475bd1ce0113b01c554fffdc73
+revision: 4803c37943fc2b83dc9b2e0668b1332a4ea76464e77d9d14fd6d7531a60b7b2b
+localizedRevision: 9202b10b19776c3292fda7b1b707e280c01b23a62fb89d6306171e86a32006c5
 status: approved
-claimText: I lash a long pole between two trees. My wet sheets hang from the pole until they’re dry.
+claimText: Propped out in the bright sun until the peeled tree trunk seasons thoroughly dry, the straight shaft
+  becomes a sturdy pole.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,19 @@ evidence:
 - reference: kanjivg-687f
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0687f-g3; strokes=kvg:0687f-s5,kvg:0687f-s6,kvg:0687f-s7,kvg:0687f-s8
+- reference: kanjivg-687f
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0687f-g4; strokes=kvg:0687f-s10,kvg:0687f-s11,kvg:0687f-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 34de35ad0bf15f40fc723b9c91d78d91ed80c4ca543d54f0df13f303dbbea9b9
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e059447ed858e7265f57f3bf30c4c3c43e796d5b6496d0f69ca5f82b8e00af01|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e059447ed858e7265f57f3bf30c4c3c43e796d5b6496d0f69ca5f82b8e00af01
-  rationale: The pole spans the two trees and holds the wet sheets up until they are dry.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-79 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 4803c37943fc2b83dc9b2e0668b1332a4ea76464e77d9d14fd6d7531a60b7b2b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e059447ed858e7265f57f3bf30c4c3c43e796d5b6496d0f69ca5f82b8e00af01|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e059447ed858e7265f57f3bf30c4c3c43e796d5b6496d0f69ca5f82b8e00af01|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e059447ed858e7265f57f3bf30c4c3c43e796d5b6496d0f69ca5f82b8e00af01
+  rationale: 'Independently reviewed and approved (pass 79): upgraded component cues (7 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +54,14 @@ story:
     authoredForm: 木
     crosswalk: null
   - structure: kv-687f
+    occurrence: kvg:0687f-g3
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-687f
     occurrence: kvg:0687f-g4
     labelClaim: visual-u5e72-dry
     authoredForm: 干
     crosswalk: null
   fiction: true
-  textRevision: 70bf25ee2019d615a2d0c1e3033b980b1b51d5475bd1ce0113b01c554fffdc73
+  textRevision: 9202b10b19776c3292fda7b1b707e280c01b23a62fb89d6306171e86a32006c5

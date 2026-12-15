@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 孔
   codepoint: U+5B54
-revision: 4dd4131986bd68354aa942678531ea8a377e7458d7eca4c4657bf9dc746b77b3
-localizedRevision: c2c4bf8b03067f8b4dacac4ca1ae0786a622554cab100143da01b257d8c3c752
+revision: 6d6153db963e40c4dbe67e300fefec95f47cd78aade994e605eb404073edb7d4
+localizedRevision: 3d161ae4d0846bd345e369d7d43e5607b5584252ed3a7302dff9c92b9c0fc3d2
 status: approved
-claimText: The child pokes a finger through a hole in the paper screen. From the next room it looks like the wall
-  has grown a little nose.
+claimText: Dropping a shiny fishhook into a tiny hollow in the garden wall, the curious child peeks through the
+  narrow hole.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:05b54-g1; strokes=kvg:05b54-s1,kvg:05b54-s2,kvg:05b54-s3
+- reference: kanjivg-5b54
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05b54-g2; strokes=kvg:05b54-s4
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 4dd4131986bd68354aa942678531ea8a377e7458d7eca4c4657bf9dc746b77b3
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1f39a7d679fa512e2717e81151caa382c1f23f7abf0c03641101bb607372ce81
-  rationale: The child’s protruding fingertip makes a small hole in the paper obvious.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-82 Reviewer)
+  reviewedAt: '2026-12-15'
+  claimRevision: 6d6153db963e40c4dbe67e300fefec95f47cd78aade994e605eb404073edb7d4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1f39a7d679fa512e2717e81151caa382c1f23f7abf0c03641101bb607372ce81|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1f39a7d679fa512e2717e81151caa382c1f23f7abf0c03641101bb607372ce81
+  rationale: 'Independently reviewed and approved (pass 82): upgraded component cues (3 -> 4/4 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,5 +49,10 @@ story:
     labelClaim: visual-u5b50-child
     authoredForm: 子
     crosswalk: null
+  - structure: kv-5b54
+    occurrence: kvg:05b54-g2
+    labelClaim: visual-u4e59-fishhook
+    authoredForm: 乙
+    crosswalk: null
   fiction: true
-  textRevision: c2c4bf8b03067f8b4dacac4ca1ae0786a622554cab100143da01b257d8c3c752
+  textRevision: 3d161ae4d0846bd345e369d7d43e5607b5584252ed3a7302dff9c92b9c0fc3d2

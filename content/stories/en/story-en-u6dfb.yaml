@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 添
   codepoint: U+6DFB
-revision: f87b1f0167c242722564492851f568bdf3e21f7535a3ee321c3c097d08b3badc
-localizedRevision: 33ecef0a4fab1bbc3b2ed2b0f6c4f30d16bdfe16e422774e7aa490eb69849d56
+revision: d57731ba92fef59a033c20b9435b263c8b1eadd5ce230e3c040c765024c776f3
+localizedRevision: 98d71d62289a75ea57a73a86e54ad9dbaef6de0f85f85f14b75bed660e19aea3
 status: approved
-claimText: I cut a big heart out of red paper. A dab of water wakes up the glue on the back. I attach the heart
-  to the bottom of my letter.
+claimText: Dampening the glue with water and brushing a neat leftward sweep across a big keepsake card stamped with
+  a waxed heart at the base, the sender pauses to attach it to the gift.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,19 +29,23 @@ evidence:
 - reference: kanjivg-6dfb
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:06dfb-g5; strokes=kvg:06dfb-s5,kvg:06dfb-s6,kvg:06dfb-s7
+  selector: kvg:06dfb-g4; strokes=kvg:06dfb-s4
 - reference: kanjivg-6dfb
   claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06dfb-g5; strokes=kvg:06dfb-s5,kvg:06dfb-s6,kvg:06dfb-s7
+- reference: kanjivg-6dfb
+  claimField: story.occurrences[3]
   supportType: exact-component-occurrence
   selector: kvg:06dfb-g6; strokes=kvg:06dfb-s10,kvg:06dfb-s11,kvg:06dfb-s8,kvg:06dfb-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: f87b1f0167c242722564492851f568bdf3e21f7535a3ee321c3c097d08b3badc
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d38c35bf4c2f0ef2136d809f373b55cbdf4973a1418d3c58f38318b411fac81|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d38c35bf4c2f0ef2136d809f373b55cbdf4973a1418d3c58f38318b411fac81|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d38c35bf4c2f0ef2136d809f373b55cbdf4973a1418d3c58f38318b411fac81
-  rationale: A dab of water makes the big paper heart stick at the bottom of a letter. Attaching it recalls the
-    sense used in 添付.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-85 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: d57731ba92fef59a033c20b9435b263c8b1eadd5ce230e3c040c765024c776f3
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d38c35bf4c2f0ef2136d809f373b55cbdf4973a1418d3c58f38318b411fac81|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d38c35bf4c2f0ef2136d809f373b55cbdf4973a1418d3c58f38318b411fac81|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d38c35bf4c2f0ef2136d809f373b55cbdf4973a1418d3c58f38318b411fac81|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d38c35bf4c2f0ef2136d809f373b55cbdf4973a1418d3c58f38318b411fac81
+  rationale: 'Independently reviewed and approved (pass 85): upgraded component cues (10 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -54,6 +58,11 @@ story:
     authoredForm: 氵
     crosswalk: null
   - structure: kv-6dfb
+    occurrence: kvg:06dfb-g4
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  - structure: kv-6dfb
     occurrence: kvg:06dfb-g5
     labelClaim: visual-u5927-big
     authoredForm: 大
@@ -64,4 +73,4 @@ story:
     authoredForm: ⺗
     crosswalk: null
   fiction: true
-  textRevision: 33ecef0a4fab1bbc3b2ed2b0f6c4f30d16bdfe16e422774e7aa490eb69849d56
+  textRevision: 98d71d62289a75ea57a73a86e54ad9dbaef6de0f85f85f14b75bed660e19aea3

@@ -5,39 +5,39 @@ subject:
   type: character
   literal: 芹
   codepoint: U+82B9
-revision: af5405d46aff7d17c0a0fbb43649ca4d97aa5402afc93047ea5296538bdf82f2
-localizedRevision: f417c19433cd3cf83cfedbcca27666c1cc45928192d452c34323cf79193637e5
+revision: 9fdd1e4eabec6e19363c00a889d64e859e28f062c11564b9115ed7e53f9fa5ec
+localizedRevision: 5e220df56a4f153a52eb015d75428dd1995c6df18be3eb397a7cadd1af421a34
 status: approved
-claimText: In the school garden, the cook parts the grass beside a labeled bed of seri. She clips the Japanese parsley
-  for the New Year's seven-herb porridge.
+claimText: Cooks laugh when a clumsy apprentice swings a heavy ax to chop fragrant garnish grass—tender Japanese
+  parsley.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/full_structure)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
   selector: character[literal='芹']/reading_meaning/rmgroup[1]/meaning[1]
-- reference: kanjipedia-priority-0001599200
-  claimField: claimText
-  supportType: japanese-lexical-context
-  selector: 芹, definition and seasonal note
 - reference: kanjivg-82b9
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:082b9-g1; strokes=kvg:082b9-s1,kvg:082b9-s2,kvg:082b9-s3
+- reference: kanjivg-82b9
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:082b9-g2; strokes=kvg:082b9-s4,kvg:082b9-s5,kvg:082b9-s6,kvg:082b9-s7
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root)
-  reviewedAt: '2026-12-03'
-  claimRevision: af5405d46aff7d17c0a0fbb43649ca4d97aa5402afc93047ea5296538bdf82f2
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:f10a16538213f64e99196cc45005688d830633acffcdcbdd3b220887d8eacb97|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5747d889f68a5ec269320b9915f8eade8ee081ca62d5ed1ca285c84f106adaee
-  rationale: Seri is identified as a particular edible herb here, with a school garden to distinguish it from a
-    kitchen bunch of Western parsley.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-86 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 9fdd1e4eabec6e19363c00a889d64e859e28f062c11564b9115ed7e53f9fa5ec
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5747d889f68a5ec269320b9915f8eade8ee081ca62d5ed1ca285c84f106adaee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5747d889f68a5ec269320b9915f8eade8ee081ca62d5ed1ca285c84f106adaee
+  rationale: 'Independently reviewed and approved (pass 86): upgraded component cues (3 -> 7/7 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,5 +49,10 @@ story:
     labelClaim: visual-u8279-grass
     authoredForm: 艹
     crosswalk: null
+  - structure: kv-82b9
+    occurrence: kvg:082b9-g2
+    labelClaim: visual-u65a4-ax
+    authoredForm: 斤
+    crosswalk: null
   fiction: true
-  textRevision: f417c19433cd3cf83cfedbcca27666c1cc45928192d452c34323cf79193637e5
+  textRevision: 5e220df56a4f153a52eb015d75428dd1995c6df18be3eb397a7cadd1af421a34

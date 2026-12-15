@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 徽
   codepoint: U+5FBD
-revision: 879b217eb22f44b6f711fcc84f46cd2de703ad919a2f0255d2a381e16ab7f84b
-localizedRevision: b20164c93f6bb043cdaca3285ad4cfa06c442826e348d3b4e6eb9fa7fb51a699
+revision: 65754edbea0f61919576112d8c05639940b58d5f9330163118879d5215744575
+localizedRevision: 59dc319bbbce3cb9f6adbfcf73941422358a9bb3bc4e218b6ee9fe37fd64ad40
 status: approved
-claimText: I sew a badge onto my pack with silver thread. It shows the mountain I climbed last summer.
+claimText: Taking a brisk step across the mountain outpost as chimes strike noon, the ranger straightens the stitched
+  thread of his official badge.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,24 +25,38 @@ evidence:
 - reference: kanjivg-5fbd
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05fbd-g5; strokes=kvg:05fbd-s4,kvg:05fbd-s5,kvg:05fbd-s6
+  selector: kvg:05fbd-g1; strokes=kvg:05fbd-s1,kvg:05fbd-s2,kvg:05fbd-s3
 - reference: kanjivg-5fbd
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05fbd-g5; strokes=kvg:05fbd-s4,kvg:05fbd-s5,kvg:05fbd-s6
+- reference: kanjivg-5fbd
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05fbd-g7; strokes=kvg:05fbd-s10,kvg:05fbd-s11,kvg:05fbd-s12,kvg:05fbd-s13,kvg:05fbd-s8,kvg:05fbd-s9
+- reference: kanjivg-5fbd
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:05fbd-g8; strokes=kvg:05fbd-s14,kvg:05fbd-s15,kvg:05fbd-s16,kvg:05fbd-s17
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 879b217eb22f44b6f711fcc84f46cd2de703ad919a2f0255d2a381e16ab7f84b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24bd694ba952898deb03510e22680419d18496a6b871a0a67bb4e647a7de2fd5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24bd694ba952898deb03510e22680419d18496a6b871a0a67bb4e647a7de2fd5
-  rationale: The thread attaches a badge whose image is the narrator's own mountain climb.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-94 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 65754edbea0f61919576112d8c05639940b58d5f9330163118879d5215744575
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24bd694ba952898deb03510e22680419d18496a6b871a0a67bb4e647a7de2fd5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24bd694ba952898deb03510e22680419d18496a6b871a0a67bb4e647a7de2fd5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24bd694ba952898deb03510e22680419d18496a6b871a0a67bb4e647a7de2fd5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24bd694ba952898deb03510e22680419d18496a6b871a0a67bb4e647a7de2fd5
+  rationale: 'Independently reviewed and approved (pass 94): upgraded component cues (9 -> 16/17 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='徽']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
+  - structure: kv-5fbd
+    occurrence: kvg:05fbd-g1
+    labelClaim: visual-u5f73-ka-radical
+    authoredForm: 彳
+    crosswalk: null
   - structure: kv-5fbd
     occurrence: kvg:05fbd-g5
     labelClaim: visual-u5c71-radical-cue
@@ -52,5 +67,10 @@ story:
     labelClaim: visual-u7cf8-thread
     authoredForm: 糸
     crosswalk: null
+  - structure: kv-5fbd
+    occurrence: kvg:05fbd-g8
+    labelClaim: visual-u6535-strike
+    authoredForm: 攵
+    crosswalk: null
   fiction: true
-  textRevision: b20164c93f6bb043cdaca3285ad4cfa06c442826e348d3b4e6eb9fa7fb51a699
+  textRevision: 59dc319bbbce3cb9f6adbfcf73941422358a9bb3bc4e218b6ee9fe37fd64ad40

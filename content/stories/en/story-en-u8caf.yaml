@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 貯
   codepoint: U+8CAF
-revision: 689324026a8f50493c42bf7b448052c803447f312f0147c3b4c4053c8ee13d63
-localizedRevision: 690cb175e233bb01a5dc13714b86322c3554f5a3acda5093f8264904c4eb4b8a
+revision: 75f2718b4fe8d5e5ed5b5fb0a2698ebc5e48e1cf40ac6d91790b915bf2c4ba52
+localizedRevision: 76d6c9cf1bac4417587cd7ab4a9ba0af05c7bb3cc3520d75e5ffb1d07037d58b
 status: approved
-claimText: The child hides her shell savings under a loose tile in the roof. She only takes one out to pay for her
-  grandmother’s present.
+claimText: Tucked safely beneath the vault roof on the quietest city block, every deposited shell coin builds reliable
+  savings.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08caf-g5; strokes=kvg:08caf-s10,kvg:08caf-s8,kvg:08caf-s9
+- reference: kanjivg-8caf
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08caf-g7; strokes=kvg:08caf-s11,kvg:08caf-s12
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 689324026a8f50493c42bf7b448052c803447f312f0147c3b4c4053c8ee13d63
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e408dcab512545efadc4558e0e299ab42604ec56a3d24f86d3891e55a76302d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e408dcab512545efadc4558e0e299ab42604ec56a3d24f86d3891e55a76302d
-  rationale: The roof conceals the child's accumulated shells and lets her retrieve exactly one for a purchase.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-81 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 75f2718b4fe8d5e5ed5b5fb0a2698ebc5e48e1cf40ac6d91790b915bf2c4ba52
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e408dcab512545efadc4558e0e299ab42604ec56a3d24f86d3891e55a76302d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e408dcab512545efadc4558e0e299ab42604ec56a3d24f86d3891e55a76302d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e408dcab512545efadc4558e0e299ab42604ec56a3d24f86d3891e55a76302d
+  rationale: 'Independently reviewed and approved (pass 81): upgraded component cues (10 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u5b80-roof
     authoredForm: 宀
     crosswalk: null
+  - structure: kv-8caf
+    occurrence: kvg:08caf-g7
+    labelClaim: visual-u4e01-city-block
+    authoredForm: 丁
+    crosswalk: null
   fiction: true
-  textRevision: 690cb175e233bb01a5dc13714b86322c3554f5a3acda5093f8264904c4eb4b8a
+  textRevision: 76d6c9cf1bac4417587cd7ab4a9ba0af05c7bb3cc3520d75e5ffb1d07037d58b

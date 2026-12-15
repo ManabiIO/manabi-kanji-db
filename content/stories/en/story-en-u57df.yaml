@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 域
   codepoint: U+57DF
-revision: ebe45b9a2921a12b40ecc2cf949210d724d5798bcab858ac6e69967209e80586
-localizedRevision: f415d6b5c967f9485988685ccc91f9c070e69150504e8b5275cb40422f050020
+revision: 67e34420a6d74e9383ddf0b991bba7fe8a71581c23a9b8a2ee65ce08f730e6d6
+localizedRevision: 500828f684b3d3b3e74b7cccdb6865828611533a013f91642b2b2f3234a5e485
 status: approved
-claimText: Standing at the river mouth where dark alluvial soil spreads across the valley, the surveyor sights toward
-  the tiny hilltop beacon—just a single dot on her chart—and shades the entire guarded region between them.
+claimText: Guarding fertile soil behind a border trench cut in a straight horizontal stroke, a sentry levels his
+  spear and shouts challenges from a booming mouth to defend the region.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,19 +29,27 @@ evidence:
 - reference: kanjivg-57df
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:057df-g5; strokes=kvg:057df-s5,kvg:057df-s6,kvg:057df-s7
+  selector: kvg:057df-g3; strokes=kvg:057df-s4
 - reference: kanjivg-57df
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
-  selector: kvg:057df-g11; strokes=kvg:057df-s11
+  selector: kvg:057df-g5; strokes=kvg:057df-s5,kvg:057df-s6,kvg:057df-s7
+- reference: kanjivg-57df
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:057df-g6; strokes=kvg:057df-s8
+- reference: kanjivg-57df
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
+  selector: kvg:057df-g7; strokes=kvg:057df-s10,kvg:057df-s11,kvg:057df-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 3)
-  reviewedAt: '2026-12-14'
-  claimRevision: ebe45b9a2921a12b40ecc2cf949210d724d5798bcab858ac6e69967209e80586
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0013a37c7e3e57e6e5fbf08414cf9f09ceb56dfa102200504a906ffa06ac089c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0013a37c7e3e57e6e5fbf08414cf9f09ceb56dfa102200504a906ffa06ac089c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0013a37c7e3e57e6e5fbf08414cf9f09ceb56dfa102200504a906ffa06ac089c
-  rationale: Cleanly separates physical landscape from map notation, giving river mouth, alluvial soil, and chart
-    dot distinct causal roles in defining the surveyed region.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-78 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 67e34420a6d74e9383ddf0b991bba7fe8a71581c23a9b8a2ee65ce08f730e6d6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0013a37c7e3e57e6e5fbf08414cf9f09ceb56dfa102200504a906ffa06ac089c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0013a37c7e3e57e6e5fbf08414cf9f09ceb56dfa102200504a906ffa06ac089c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0013a37c7e3e57e6e5fbf08414cf9f09ceb56dfa102200504a906ffa06ac089c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0013a37c7e3e57e6e5fbf08414cf9f09ceb56dfa102200504a906ffa06ac089c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0013a37c7e3e57e6e5fbf08414cf9f09ceb56dfa102200504a906ffa06ac089c
+  rationale: 'Independently reviewed and approved (pass 78): upgraded component cues (7 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -54,14 +62,24 @@ story:
     authoredForm: 土
     crosswalk: null
   - structure: kv-57df
+    occurrence: kvg:057df-g3
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
+  - structure: kv-57df
     occurrence: kvg:057df-g5
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
   - structure: kv-57df
-    occurrence: kvg:057df-g11
-    labelClaim: visual-u4e36-stroke-cue
-    authoredForm: 丶
+    occurrence: kvg:057df-g6
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-57df
+    occurrence: kvg:057df-g7
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
     crosswalk: null
   fiction: true
-  textRevision: f415d6b5c967f9485988685ccc91f9c070e69150504e8b5275cb40422f050020
+  textRevision: 500828f684b3d3b3e74b7cccdb6865828611533a013f91642b2b2f3234a5e485

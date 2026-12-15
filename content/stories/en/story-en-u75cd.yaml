@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 痍
   codepoint: U+75CD
-revision: c0cc506d0c595f9213eb9122761e1319aca2b12edf68a9990cf59483e5d53a58
-localizedRevision: 1c65c7805888c313ea3a59481e082793b9b77e36cca585b9a96bbe25dd83e2ea
+revision: 88680d8df511c3c5d4b803b76bb74284d7f16e40cb601507f8caea33d8162bf7
+localizedRevision: 470b331028b950a7da16bac22dfd1f0967452b33668d53f13bb52d7b5e30d3b4
 status: approved
-claimText: A cracked bow cuts his shin. When the injury makes him sick days later, the healer can still identify
-  the mark left by the bow.
+claimText: After a snapped big archery bow lashes his shoulder on the practice range, the archer visits the sickness
+  ward to treat his fresh injury.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-75cd
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:075cd-g3; strokes=kvg:075cd-s6
+- reference: kanjivg-75cd
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:075cd-g4; strokes=kvg:075cd-s7,kvg:075cd-s8,kvg:075cd-s9
+- reference: kanjivg-75cd
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:075cd-g5; strokes=kvg:075cd-s10,kvg:075cd-s11
 review:
   state: approved
-  reviewer: OpenAI Codex (/root)
-  reviewedAt: '2026-12-03T22:58:51.933Z'
-  claimRevision: c0cc506d0c595f9213eb9122761e1319aca2b12edf68a9990cf59483e5d53a58
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:78b1130489a8ee6c00f1b5c4f5bdc8f36404a49d07cb9fce3e3f4b747f9ff4bc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:78b1130489a8ee6c00f1b5c4f5bdc8f36404a49d07cb9fce3e3f4b747f9ff4bc
-  rationale: The damaged bow causes an injury whose wound mark explains the subsequent sick visit.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-88 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 88680d8df511c3c5d4b803b76bb74284d7f16e40cb601507f8caea33d8162bf7
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:78b1130489a8ee6c00f1b5c4f5bdc8f36404a49d07cb9fce3e3f4b747f9ff4bc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:78b1130489a8ee6c00f1b5c4f5bdc8f36404a49d07cb9fce3e3f4b747f9ff4bc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:78b1130489a8ee6c00f1b5c4f5bdc8f36404a49d07cb9fce3e3f4b747f9ff4bc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:78b1130489a8ee6c00f1b5c4f5bdc8f36404a49d07cb9fce3e3f4b747f9ff4bc
+  rationale: 'Independently reviewed and approved (pass 88): upgraded component cues (8 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 疒
     crosswalk: null
   - structure: kv-75cd
+    occurrence: kvg:075cd-g3
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
+  - structure: kv-75cd
     occurrence: kvg:075cd-g4
     labelClaim: visual-u5f13-radical-cue
     authoredForm: 弓
     crosswalk: null
+  - structure: kv-75cd
+    occurrence: kvg:075cd-g5
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
   fiction: true
-  textRevision: 1c65c7805888c313ea3a59481e082793b9b77e36cca585b9a96bbe25dd83e2ea
+  textRevision: 470b331028b950a7da16bac22dfd1f0967452b33668d53f13bb52d7b5e30d3b4

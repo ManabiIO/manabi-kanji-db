@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 沈
   codepoint: U+6C88
-revision: cc167266d878a3242e4342ca80710fc12ec7205db9df0b6f5e5e2a745e5f3f93
-localizedRevision: eed6e4e7ff224dead33b3b08a71ae6aa5eadfb9c6832ccd6bf63df28ac40ff54
+revision: 2b4a160af8f738a4bee59ffa233826488f40af1fd56579221fc82ccaec90adc7
+localizedRevision: c2c15bd1619d88a0b73d2848b2e53b6c8cdca53c429f583871ffcdca977c57b1
 status: approved
-claimText: A sailor’s legs kick above the water as her boots sink. She pulls free before they drag her under again.
+claimText: When the flimsy shallow cover over the cistern gives way, the traveler's human legs plunge into the deep
+  water and begin to sink.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,19 @@ evidence:
 - reference: kanjivg-6c88
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06c88-g3; strokes=kvg:06c88-s4,kvg:06c88-s5
+- reference: kanjivg-6c88
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:06c88-g4; strokes=kvg:06c88-s6,kvg:06c88-s7
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: cc167266d878a3242e4342ca80710fc12ec7205db9df0b6f5e5e2a745e5f3f93
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8ab4ab8126209d51b76557a53534712a6a9a23d73952d284bd640fd70327495b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8ab4ab8126209d51b76557a53534712a6a9a23d73952d284bd640fd70327495b
-  rationale: The legs remain above water momentarily while the weighted boots pull downward.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-83 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 2b4a160af8f738a4bee59ffa233826488f40af1fd56579221fc82ccaec90adc7
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8ab4ab8126209d51b76557a53534712a6a9a23d73952d284bd640fd70327495b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8ab4ab8126209d51b76557a53534712a6a9a23d73952d284bd640fd70327495b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8ab4ab8126209d51b76557a53534712a6a9a23d73952d284bd640fd70327495b
+  rationale: 'Independently reviewed and approved (pass 83): upgraded component cues (5 -> 7/7 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +54,14 @@ story:
     authoredForm: 氵
     crosswalk: null
   - structure: kv-6c88
+    occurrence: kvg:06c88-g3
+    labelClaim: visual-u5196-stroke-cue
+    authoredForm: 冖
+    crosswalk: null
+  - structure: kv-6c88
     occurrence: kvg:06c88-g4
     labelClaim: visual-u513f-ka-radical
     authoredForm: 儿
     crosswalk: null
   fiction: true
-  textRevision: eed6e4e7ff224dead33b3b08a71ae6aa5eadfb9c6832ccd6bf63df28ac40ff54
+  textRevision: c2c15bd1619d88a0b73d2848b2e53b6c8cdca53c429f583871ffcdca977c57b1

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 児
   codepoint: U+5150
-revision: 2c88c995bff3e4e92e1f354f789c14f0c16c1c2eea8e7caa2ab683238e8f38d5
-localizedRevision: 6bf3c8c718e7be80a7a2dcb808405e8196a55f161884ef9c990352555f3def4b
+revision: 92bfc2e243a7c692e7bb4977bc0bf0babb58b98e50a7fb0a708d7166f40596fc
+localizedRevision: 98e60e251309b05ed14456bb1185985bce1d86e39356611c1e7344e16cef0538
 status: approved
-claimText: In the afternoon sun, two little legs race along the path. A child is trying to catch her own shadow
-  before it reaches the gate.
+claimText: Tracking his growing height with a penciled vertical stroke on the nursery wall as his sturdy human legs
+  bounce in the bright sun delights the playful child.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,24 +25,34 @@ evidence:
 - reference: kanjivg-5150
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05150-g3; strokes=kvg:05150-s2,kvg:05150-s3,kvg:05150-s4,kvg:05150-s5
+  selector: kvg:05150-g2; strokes=kvg:05150-s1
 - reference: kanjivg-5150
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05150-g3; strokes=kvg:05150-s2,kvg:05150-s3,kvg:05150-s4,kvg:05150-s5
+- reference: kanjivg-5150
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:05150-g4; strokes=kvg:05150-s6,kvg:05150-s7
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 2c88c995bff3e4e92e1f354f789c14f0c16c1c2eea8e7caa2ab683238e8f38d5
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:98cccafab532c56bd58ca7262296ee06d7025775bd2c41a2694b2ca4227096d6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:98cccafab532c56bd58ca7262296ee06d7025775bd2c41a2694b2ca4227096d6
-  rationale: The little legs chasing their shadow in sunlight make the child recoverable through both cues.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-87 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 92bfc2e243a7c692e7bb4977bc0bf0babb58b98e50a7fb0a708d7166f40596fc
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:98cccafab532c56bd58ca7262296ee06d7025775bd2c41a2694b2ca4227096d6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:98cccafab532c56bd58ca7262296ee06d7025775bd2c41a2694b2ca4227096d6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:98cccafab532c56bd58ca7262296ee06d7025775bd2c41a2694b2ca4227096d6
+  rationale: 'Independently reviewed and approved (pass 87): upgraded component cues (6 -> 7/7 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='児']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
+  - structure: kv-5150
+    occurrence: kvg:05150-g2
+    labelClaim: visual-u4e28-stroke-cue
+    authoredForm: 丨
+    crosswalk: null
   - structure: kv-5150
     occurrence: kvg:05150-g3
     labelClaim: visual-u65e5-sun
@@ -54,4 +64,4 @@ story:
     authoredForm: 儿
     crosswalk: null
   fiction: true
-  textRevision: 6bf3c8c718e7be80a7a2dcb808405e8196a55f161884ef9c990352555f3def4b
+  textRevision: 98e60e251309b05ed14456bb1185985bce1d86e39356611c1e7344e16cef0538

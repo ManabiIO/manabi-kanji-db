@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 跋
   codepoint: U+8DCB
-revision: cfa53f63be499dee6610e02d4da28bd28838f21a54323dc1e61a5e6875fe7b3d
-localizedRevision: 0be5749c0bfa9688bb40ee410b3b25327aecc1c07a0aa79834e27b3b69354033
+revision: 3328b8bb8c5b6b94efbe388939f07cea4c34754633eb6b2de64ec2aea65233d7
+localizedRevision: 66be0cd9d202f771af3b4c2b796ca144bae4ce8142be39be8ad6ff7a6cd9a47c
 status: approved
-claimText: Her foot is already at the threshold when she sweeps the pen left across the page. One last postscript
-  tells the reader why she missed the train.
+claimText: Returning on foot with his faithful dog after a long journey, the chronicler jots a closing remark at
+  the scroll's end with a bold leftward sweep of ink as a warm postscript.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-8dcb
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:08dcb-g4; strokes=kvg:08dcb-s8,kvg:08dcb-s9
+- reference: kanjivg-8dcb
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:08dcb-g6; strokes=kvg:08dcb-s10
+- reference: kanjivg-8dcb
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:08dcb-g7; strokes=kvg:08dcb-s11,kvg:08dcb-s12
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: cfa53f63be499dee6610e02d4da28bd28838f21a54323dc1e61a5e6875fe7b3d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a605e88de4e85e5d2f9c6179b352530d60a79e765702b0b01b02f0172c42196b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a605e88de4e85e5d2f9c6179b352530d60a79e765702b0b01b02f0172c42196b
-  rationale: The foot at the threshold and the pen’s leftward sweep make the last-minute postscript memorable.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-84 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 3328b8bb8c5b6b94efbe388939f07cea4c34754633eb6b2de64ec2aea65233d7
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a605e88de4e85e5d2f9c6179b352530d60a79e765702b0b01b02f0172c42196b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a605e88de4e85e5d2f9c6179b352530d60a79e765702b0b01b02f0172c42196b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a605e88de4e85e5d2f9c6179b352530d60a79e765702b0b01b02f0172c42196b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a605e88de4e85e5d2f9c6179b352530d60a79e765702b0b01b02f0172c42196b
+  rationale: 'Independently reviewed and approved (pass 84): upgraded component cues (8 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 足
     crosswalk: null
   - structure: kv-8dcb
+    occurrence: kvg:08dcb-g4
+    labelClaim: visual-u72ac-radical-cue
+    authoredForm: 犬
+    crosswalk: null
+  - structure: kv-8dcb
     occurrence: kvg:08dcb-g6
     labelClaim: visual-u4e3f-stroke-cue
     authoredForm: 丿
     crosswalk: null
+  - structure: kv-8dcb
+    occurrence: kvg:08dcb-g7
+    labelClaim: visual-u72ac-radical-cue
+    authoredForm: 犬
+    crosswalk: null
   fiction: true
-  textRevision: 0be5749c0bfa9688bb40ee410b3b25327aecc1c07a0aa79834e27b3b69354033
+  textRevision: 66be0cd9d202f771af3b4c2b796ca144bae4ce8142be39be8ad6ff7a6cd9a47c

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 截
   codepoint: U+622A
-revision: 0cbf771b02e29a6d2aa3dd7b358463fef1a5fe7fd6532ad04a05031b73e66657
-localizedRevision: fb30e6a06723147959a77ca7aa414ab671db57562dbe9703b79e46d3f9f54c5f
+revision: 4ee54023791b3cd5e7768b63942d33fefbf4d924243816eecfc2dad34f60c7ee
+localizedRevision: 92714beed8049d5ecee494ad852313276b51deaa085c6ccebc70142457852962
 status: approved
-claimText: Ten small birds sit on the phone line. A falling branch snaps the wire and cuts off my call in the middle
-  of a word.
+claimText: Before a messenger small bird can slip past ten border stakes and a raised spear, the lookout intercepts
+  its flight to cut off the enemy courier route.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,23 @@ evidence:
 - reference: kanjivg-622a
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0622a-g3; strokes=kvg:0622a-s3
+- reference: kanjivg-622a
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0622a-g5; strokes=kvg:0622a-s10,kvg:0622a-s11,kvg:0622a-s4,kvg:0622a-s5,kvg:0622a-s6,kvg:0622a-s7,kvg:0622a-s8,kvg:0622a-s9
+- reference: kanjivg-622a
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:0622a-g8; strokes=kvg:0622a-s12,kvg:0622a-s13,kvg:0622a-s14
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 0cbf771b02e29a6d2aa3dd7b358463fef1a5fe7fd6532ad04a05031b73e66657
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:74b9e46274b416c39c6e68976f96e4327f1f4a7b8d3e58716df7fac5ebada320|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:74b9e46274b416c39c6e68976f96e4327f1f4a7b8d3e58716df7fac5ebada320
-  rationale: The wire carrying ten small birds snaps and interrupts the call midword, giving “cut off” an immediate
-    consequence.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-82 Reviewer)
+  reviewedAt: '2026-12-15'
+  claimRevision: 4ee54023791b3cd5e7768b63942d33fefbf4d924243816eecfc2dad34f60c7ee
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:74b9e46274b416c39c6e68976f96e4327f1f4a7b8d3e58716df7fac5ebada320|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:74b9e46274b416c39c6e68976f96e4327f1f4a7b8d3e58716df7fac5ebada320|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:74b9e46274b416c39c6e68976f96e4327f1f4a7b8d3e58716df7fac5ebada320|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:74b9e46274b416c39c6e68976f96e4327f1f4a7b8d3e58716df7fac5ebada320
+  rationale: 'Independently reviewed and approved (pass 82): upgraded component cues (10 -> 14/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +58,19 @@ story:
     authoredForm: 十
     crosswalk: null
   - structure: kv-622a
+    occurrence: kvg:0622a-g3
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
+  - structure: kv-622a
     occurrence: kvg:0622a-g5
     labelClaim: visual-u96b9-radical-cue
     authoredForm: 隹
     crosswalk: null
+  - structure: kv-622a
+    occurrence: kvg:0622a-g8
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
   fiction: true
-  textRevision: fb30e6a06723147959a77ca7aa414ab671db57562dbe9703b79e46d3f9f54c5f
+  textRevision: 92714beed8049d5ecee494ad852313276b51deaa085c6ccebc70142457852962

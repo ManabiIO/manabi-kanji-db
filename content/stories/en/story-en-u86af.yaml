@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 蚯
   codepoint: U+86AF
-revision: 728cb0e707a6ed034fc813630254a874aec061fba60ebfc066b69acc8607419f
-localizedRevision: 3cd0010827178ada45abecd353c7813f36191b95067a071505b64d9344e7eb45
+revision: 5e35fa330f3284145e5daae6b74d9f32cd7d0a2bb5f069cbf59b83164664eaa0
+localizedRevision: ca97f30039d4edaa05a6ea6d5ea740280eac4ad8899481dbb89d9fc4a72e00d6
 status: approved
-claimText: I draw a horizontal line under the insect in my garden sketch. Below that line, deep in the soil, I draw
-  an earthworm.
+claimText: Where a garden ax cleaves a damp clod of mulch beside the painted horizontal stroke of a plot marker,
+  a startled insect scurries aside as a wriggling pink earthworm emerges.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-86af
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:086af-g6; strokes=kvg:086af-s10,kvg:086af-s7,kvg:086af-s8,kvg:086af-s9
+- reference: kanjivg-86af
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:086af-g7; strokes=kvg:086af-s11
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 728cb0e707a6ed034fc813630254a874aec061fba60ebfc066b69acc8607419f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24e5501f3774f8a5907ab6cd7651d42aa68f21d9e5bfc570dadb191227c9f528|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24e5501f3774f8a5907ab6cd7651d42aa68f21d9e5bfc570dadb191227c9f528
-  rationale: The insect above the horizontal boundary and the earthworm beneath it make the earthworm's habitat
-    clear.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-79 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 5e35fa330f3284145e5daae6b74d9f32cd7d0a2bb5f069cbf59b83164664eaa0
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24e5501f3774f8a5907ab6cd7651d42aa68f21d9e5bfc570dadb191227c9f528|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24e5501f3774f8a5907ab6cd7651d42aa68f21d9e5bfc570dadb191227c9f528|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24e5501f3774f8a5907ab6cd7651d42aa68f21d9e5bfc570dadb191227c9f528
+  rationale: 'Independently reviewed and approved (pass 79): upgraded component cues (7 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: 虫
     crosswalk: null
   - structure: kv-86af
+    occurrence: kvg:086af-g6
+    labelClaim: visual-u65a4-ax
+    authoredForm: 斤
+    crosswalk: null
+  - structure: kv-86af
     occurrence: kvg:086af-g7
     labelClaim: visual-u4e00-stroke-cue
     authoredForm: 一
     crosswalk: null
   fiction: true
-  textRevision: 3cd0010827178ada45abecd353c7813f36191b95067a071505b64d9344e7eb45
+  textRevision: ca97f30039d4edaa05a6ea6d5ea740280eac4ad8899481dbb89d9fc4a72e00d6

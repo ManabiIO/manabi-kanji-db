@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 鬣
   codepoint: U+9B23
-revision: e4c0ca59179c9d190be57c07dc1f15db23e48a6ee6002f4e24d30fbd40bfaf67
-localizedRevision: e627186763d37698cf4999648a44705436a60786c3d0c7390ca071ba503a98ef
+revision: c71a9dd7afe2aeea91962cf6e71dd83183eb15034c9330e87b6f44aee5bb7386
+localizedRevision: a1e81aa66cca7a70af3cffff96dce830703cb79b8d4e3e9dbbfcecf25c751198
 status: approved
-claimText: Brushing past the short hair on the pony’s neck to comb out the long flowing locks along its crest, the
-  groom braids the wild black mane before the parade.
+claimText: Brushed in brisk crossed strokes beside a winding river until it flows like hair hanging long, the proud
+  lion's shaggy ruff forms a magnificent mane.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,20 +25,23 @@ evidence:
 - reference: kanjivg-9b23
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09b23-g2; strokes=kvg:09b23-s1,kvg:09b23-s2,kvg:09b23-s3,kvg:09b23-s4,kvg:09b23-s5,kvg:09b23-s6,kvg:09b23-s7
+  selector: kvg:09b23-g1; strokes=kvg:09b23-s1,kvg:09b23-s10,kvg:09b23-s2,kvg:09b23-s3,kvg:09b23-s4,kvg:09b23-s5,kvg:09b23-s6,kvg:09b23-s7,kvg:09b23-s8,kvg:09b23-s9
 - reference: kanjivg-9b23
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09b23-g4; strokes=kvg:09b23-s10,kvg:09b23-s8,kvg:09b23-s9
+  selector: kvg:09b23-g6; strokes=kvg:09b23-s11,kvg:09b23-s12,kvg:09b23-s13
+- reference: kanjivg-9b23
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09b23-g7; strokes=kvg:09b23-s16,kvg:09b23-s17
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 7)
-  reviewedAt: '2026-12-14'
-  claimRevision: e4c0ca59179c9d190be57c07dc1f15db23e48a6ee6002f4e24d30fbd40bfaf67
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d656b2d8d46f0214619cd6386d00f3dfec5d7ff895692a2841e9c23e92c07b26|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d656b2d8d46f0214619cd6386d00f3dfec5d7ff895692a2841e9c23e92c07b26
-  rationale: Fluent, vivid, and physically accurate. Brushing past the 'short hair' on the pony's neck to comb out
-    the 'long' flowing locks along its crest cleanly integrates both cues and unmistakably retrieves 'mane' with
-    zero leaks.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-94 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: c71a9dd7afe2aeea91962cf6e71dd83183eb15034c9330e87b6f44aee5bb7386
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d656b2d8d46f0214619cd6386d00f3dfec5d7ff895692a2841e9c23e92c07b26|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d656b2d8d46f0214619cd6386d00f3dfec5d7ff895692a2841e9c23e92c07b26|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d656b2d8d46f0214619cd6386d00f3dfec5d7ff895692a2841e9c23e92c07b26
+  rationale: 'Independently reviewed and approved (pass 94): upgraded component cues (10 -> 15/25 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -46,14 +49,19 @@ story:
   targetSelector: character[literal='鬣']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9b23
-    occurrence: kvg:09b23-g2
-    labelClaim: visual-u9577-long
-    authoredForm: 長
+    occurrence: kvg:09b23-g1
+    labelClaim: visual-u9adf-hair-hanging-long
+    authoredForm: 髟
     crosswalk: null
   - structure: kv-9b23
-    occurrence: kvg:09b23-g4
-    labelClaim: visual-u5f61-short-hair
-    authoredForm: 彡
+    occurrence: kvg:09b23-g6
+    labelClaim: visual-u5ddb-ka-radical
+    authoredForm: 巛
+    crosswalk: null
+  - structure: kv-9b23
+    occurrence: kvg:09b23-g7
+    labelClaim: visual-u4e42-stroke-cue
+    authoredForm: 乂
     crosswalk: null
   fiction: true
-  textRevision: e627186763d37698cf4999648a44705436a60786c3d0c7390ca071ba503a98ef
+  textRevision: a1e81aa66cca7a70af3cffff96dce830703cb79b8d4e3e9dbbfcecf25c751198

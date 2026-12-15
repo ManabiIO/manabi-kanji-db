@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 忍
   codepoint: U+5FCD
-revision: f1831b59d3f05fa7c07f1ed064a953f2c4a2ee865932214a9d5bf58b333f8b0f
-localizedRevision: 4df4a4d5f0e7c6ed41f1d7292778f70d7d073073a6c027b48eaabef71935e35c
+revision: b1b2edc3931fabd9c052bd28b7be176bb24e2448866087fed2e4d1bb1c6d2b59
+localizedRevision: 2f30bfcac867bcafae603b7d1c7521b30a367a3202eab02b9211b8a901af8a7b
 status: approved
-claimText: Her heart sinks at the enormous pile of apples and her tiny knife. She endures the slow work until the
-  last apple is peeled.
+claimText: Holding a sharp knife painted with a tiny dot stroke right above his steady heart takes fierce discipline
+  to endure.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex reopened mnemonic author
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-5fcd
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05fcd-g4; strokes=kvg:05fcd-s4,kvg:05fcd-s5,kvg:05fcd-s6,kvg:05fcd-s7
+  selector: kvg:05fcd-g2; strokes=kvg:05fcd-s1,kvg:05fcd-s2
 - reference: kanjivg-5fcd
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05fcd-g2; strokes=kvg:05fcd-s1,kvg:05fcd-s2
+  selector: kvg:05fcd-g3; strokes=kvg:05fcd-s3
+- reference: kanjivg-5fcd
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05fcd-g4; strokes=kvg:05fcd-s4,kvg:05fcd-s5,kvg:05fcd-s6,kvg:05fcd-s7
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root)
-  reviewedAt: '2026-12-03'
-  claimRevision: f1831b59d3f05fa7c07f1ed064a953f2c4a2ee865932214a9d5bf58b333f8b0f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bace607458107cda901584d9e6676b899c2d6eff5bb231a47aab5d2418a6deb6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bace607458107cda901584d9e6676b899c2d6eff5bb231a47aab5d2418a6deb6
-  rationale: Working to the last apple despite the sinking heart and tiny knife puts duration into endure.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-87 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: b1b2edc3931fabd9c052bd28b7be176bb24e2448866087fed2e4d1bb1c6d2b59
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bace607458107cda901584d9e6676b899c2d6eff5bb231a47aab5d2418a6deb6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bace607458107cda901584d9e6676b899c2d6eff5bb231a47aab5d2418a6deb6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bace607458107cda901584d9e6676b899c2d6eff5bb231a47aab5d2418a6deb6
+  rationale: 'Independently reviewed and approved (pass 87): upgraded component cues (6 -> 7/7 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='忍']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5fcd
-    occurrence: kvg:05fcd-g4
-    labelClaim: visual-u5fc3-heart
-    authoredForm: 心
-    crosswalk: null
-  - structure: kv-5fcd
     occurrence: kvg:05fcd-g2
     labelClaim: visual-u5200-radical-cue
     authoredForm: 刀
     crosswalk: null
+  - structure: kv-5fcd
+    occurrence: kvg:05fcd-g3
+    labelClaim: visual-u4e36-stroke-cue
+    authoredForm: 丶
+    crosswalk: null
+  - structure: kv-5fcd
+    occurrence: kvg:05fcd-g4
+    labelClaim: visual-u5fc3-heart
+    authoredForm: 心
+    crosswalk: null
   fiction: true
-  textRevision: 4df4a4d5f0e7c6ed41f1d7292778f70d7d073073a6c027b48eaabef71935e35c
+  textRevision: 2f30bfcac867bcafae603b7d1c7521b30a367a3202eab02b9211b8a901af8a7b

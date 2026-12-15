@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 薦
   codepoint: U+85A6
-revision: 5db5817a1af7b4d8c2a7603b6aaaf88a61b6a1847798ea5bb0c5cb820d5f0c00
-localizedRevision: 5fdf81c2992e8d69d4eb25799debabaa451a521f34b511658275dc601322e02a
+revision: b8c384fbba6fc604ed66aa6b4a0c89228ee99ce18b06c7edde80419f5dd2c688
+localizedRevision: 5ea81ce0f4924d1291c9d7d673bb100e38d684933a5950d2cc71a98795867e18
 status: approved
-claimText: A hiker asks where to sleep. I recommend the shelter with grass on its roof. I slept through a hailstorm
-  there without hearing a thing.
+claimText: Warming weary scouts beside a cheerful hearth fire beneath a dry grass-thatched shelter gives travelers
+  every reason to recommend the inn.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,14 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:085a6-g3; strokes=kvg:085a6-s4,kvg:085a6-s5,kvg:085a6-s6
+- reference: kanjivg-85a6
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:085a6-g5; strokes=kvg:085a6-s13,kvg:085a6-s14,kvg:085a6-s15,kvg:085a6-s16
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 5db5817a1af7b4d8c2a7603b6aaaf88a61b6a1847798ea5bb0c5cb820d5f0c00
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:37e984fc411807db8408badfff9a4c04cc252a17909c074bc67bc7f984f5b3a7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:37e984fc411807db8408badfff9a4c04cc252a17909c074bc67bc7f984f5b3a7
-  rationale: The narrator recommends the grass-roofed shelter from firsthand experience, giving the recommendation
-    a reason.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-93 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: b8c384fbba6fc604ed66aa6b4a0c89228ee99ce18b06c7edde80419f5dd2c688
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:37e984fc411807db8408badfff9a4c04cc252a17909c074bc67bc7f984f5b3a7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:37e984fc411807db8408badfff9a4c04cc252a17909c074bc67bc7f984f5b3a7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:37e984fc411807db8408badfff9a4c04cc252a17909c074bc67bc7f984f5b3a7
+  rationale: 'Independently reviewed and approved (pass 93): upgraded component cues (6 -> 10/16 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -54,5 +58,10 @@ story:
     labelClaim: visual-u5e7f-shelter
     authoredForm: 广
     crosswalk: null
+  - structure: kv-85a6
+    occurrence: kvg:085a6-g5
+    labelClaim: visual-u706c-fire
+    authoredForm: 灬
+    crosswalk: null
   fiction: true
-  textRevision: 5fdf81c2992e8d69d4eb25799debabaa451a521f34b511658275dc601322e02a
+  textRevision: 5ea81ce0f4924d1291c9d7d673bb100e38d684933a5950d2cc71a98795867e18

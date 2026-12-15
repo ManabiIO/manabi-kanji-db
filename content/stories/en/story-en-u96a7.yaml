@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 隧
   codepoint: U+96A7
-revision: 834f92f5c5df45756d1827abd53c8d74e4b736c4c852387aac8823e499a404e4
-localizedRevision: bb39b2236d20deec72fa635813cdd753dbe3bee8cf79d6bf506bc16f80101523
+revision: 2f776953e8096b325a5cadbdd664f3c62d7759a7cb8bdec000d567c6953a1ce2
+localizedRevision: c1444f4d484d038c726cc1ce90950593ad7a85c74dabcededb9e6bea8456cfe1
 status: approved
-claimText: The pig trots into a tunnel through the hill. Its curly tail disappears into the dark and its snout pops
-  out on the far side.
+claimText: Following eight lantern posts along the dark walk bored beneath the steep hill where a stray pig once
+  wandered, miners emerge from the tunnel.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjipedia-priority-0003766400-u96a7
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-96a7
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:096a7-g4; strokes=kvg:096a7-s4,kvg:096a7-s5
+- reference: kanjivg-96a7
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:096a7-g7; strokes=kvg:096a7-s10,kvg:096a7-s11,kvg:096a7-s12,kvg:096a7-s6,kvg:096a7-s7,kvg:096a7-s8,kvg:096a7-s9
+- reference: kanjivg-96a7
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:096a7-g8; strokes=kvg:096a7-s13,kvg:096a7-s14,kvg:096a7-s15,kvg:096a7-s16
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: 834f92f5c5df45756d1827abd53c8d74e4b736c4c852387aac8823e499a404e4
-  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-13:439cb323a494b1b5ef492cddb4b8974dc36819ea716ddab55c643f2781fdcc82|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ff6ae1ae3ce291a97320441365b5ed6c942566ac479873933cd50297850c583|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ff6ae1ae3ce291a97320441365b5ed6c942566ac479873933cd50297850c583
-  rationale: A pig trotting into a dark passage through a hill vividly retrieves tunnel, clearly distinct from 隊.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-77 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 2f776953e8096b325a5cadbdd664f3c62d7759a7cb8bdec000d567c6953a1ce2
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-13:439cb323a494b1b5ef492cddb4b8974dc36819ea716ddab55c643f2781fdcc82|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ff6ae1ae3ce291a97320441365b5ed6c942566ac479873933cd50297850c583|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ff6ae1ae3ce291a97320441365b5ed6c942566ac479873933cd50297850c583|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ff6ae1ae3ce291a97320441365b5ed6c942566ac479873933cd50297850c583|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ff6ae1ae3ce291a97320441365b5ed6c942566ac479873933cd50297850c583
+  rationale: 'Independently reviewed and approved (pass 77): upgraded component cues (10 -> 16/16 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: ⻖
     crosswalk: null
   - structure: kv-96a7
+    occurrence: kvg:096a7-g4
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
+  - structure: kv-96a7
     occurrence: kvg:096a7-g7
     labelClaim: visual-u8c55-pig
     authoredForm: 豕
     crosswalk: null
+  - structure: kv-96a7
+    occurrence: kvg:096a7-g8
+    labelClaim: visual-u8fb6-walk
+    authoredForm: 辶
+    crosswalk: null
   fiction: true
-  textRevision: bb39b2236d20deec72fa635813cdd753dbe3bee8cf79d6bf506bc16f80101523
+  textRevision: c1444f4d484d038c726cc1ce90950593ad7a85c74dabcededb9e6bea8456cfe1

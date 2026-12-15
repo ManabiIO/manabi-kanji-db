@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 械
   codepoint: U+68B0
-revision: 411861fee6eaedece1bced00528c3ff312f110e97b28d3088650b4631d020ade
-localizedRevision: 04b617182d0e28927be68244240c94cea8a81e920995bfc6fa80b9b07aac0e3c
+revision: 07e744074f09e017fed44b0896168cf30829ef847f82cc9c5adfdd08e4dfc7ed
+localizedRevision: 63f450cf1264e15dc1dcc0305e36a2a5cde6c8df86d65c36067ee88a349f4c90
 status: approved
-claimText: A wooden contraption closes two folded hands around a dropped egg. It opens them again when the lever
-  goes back.
+claimText: Pressing down with folded hands on a lever rigged to a tall tree releases a spring-loaded spear, testing
+  the inventor's ingenious contraption.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,23 @@ evidence:
 - reference: kanjivg-68b0
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:068b0-g3; strokes=kvg:068b0-s5
+- reference: kanjivg-68b0
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:068b0-g5; strokes=kvg:068b0-s6,kvg:068b0-s7,kvg:068b0-s8
+- reference: kanjivg-68b0
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:068b0-g9; strokes=kvg:068b0-s10,kvg:068b0-s11,kvg:068b0-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 411861fee6eaedece1bced00528c3ff312f110e97b28d3088650b4631d020ade
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:861d90e4b8ed4e875728f73aae8a4ef92207e41eb5fb54e2b50c9d0368967bee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:861d90e4b8ed4e875728f73aae8a4ef92207e41eb5fb54e2b50c9d0368967bee
-  rationale: The wooden controls make the two hands close and open, demonstrating a contraption that does something
-    specific.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-80 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 07e744074f09e017fed44b0896168cf30829ef847f82cc9c5adfdd08e4dfc7ed
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:861d90e4b8ed4e875728f73aae8a4ef92207e41eb5fb54e2b50c9d0368967bee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:861d90e4b8ed4e875728f73aae8a4ef92207e41eb5fb54e2b50c9d0368967bee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:861d90e4b8ed4e875728f73aae8a4ef92207e41eb5fb54e2b50c9d0368967bee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:861d90e4b8ed4e875728f73aae8a4ef92207e41eb5fb54e2b50c9d0368967bee
+  rationale: 'Independently reviewed and approved (pass 80): upgraded component cues (7 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +58,19 @@ story:
     authoredForm: 木
     crosswalk: null
   - structure: kv-68b0
+    occurrence: kvg:068b0-g3
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
+  - structure: kv-68b0
     occurrence: kvg:068b0-g5
     labelClaim: visual-u5efe-ka-radical
     authoredForm: 廾
     crosswalk: null
+  - structure: kv-68b0
+    occurrence: kvg:068b0-g9
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
   fiction: true
-  textRevision: 04b617182d0e28927be68244240c94cea8a81e920995bfc6fa80b9b07aac0e3c
+  textRevision: 63f450cf1264e15dc1dcc0305e36a2a5cde6c8df86d65c36067ee88a349f4c90

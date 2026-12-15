@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 嗇
   codepoint: U+55C7
-revision: 5ad56f268bd6a8ffcc4d1116a9ac8dd5a2734adff52dc85ed8cf1d50a9b11514
-localizedRevision: 46790016f742a5b86b17337c9b9098d33e8680d57a5ce2911a96d832758652c4
+revision: 4657d3759fca8f0779a57014becd0ff79f64ce4e6927d2e2a0c4332b7bfbefed
+localizedRevision: d9861c0584d5d89466d71f83cfda23892ff723df0f731dddee9f407f7dc537d7
 status: approved
-claimText: One person orders a single pea for two. The other person is so stingy he asks for half the money back.
+claimText: A miserly sorcerer hoards every coin inside a locked round vault, far too stingy to share even a copper.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,19 +24,19 @@ evidence:
 - reference: kanjivg-55c7
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:055c7-g7; strokes=kvg:055c7-s3,kvg:055c7-s4
+  selector: kvg:055c7-g1; strokes=kvg:055c7-s1,kvg:055c7-s2,kvg:055c7-s3,kvg:055c7-s4,kvg:055c7-s5,kvg:055c7-s6,kvg:055c7-s7
 - reference: kanjivg-55c7
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:055c7-g8; strokes=kvg:055c7-s5,kvg:055c7-s6
+  selector: kvg:055c7-g11; strokes=kvg:055c7-s10,kvg:055c7-s11,kvg:055c7-s12,kvg:055c7-s13,kvg:055c7-s8,kvg:055c7-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 5ad56f268bd6a8ffcc4d1116a9ac8dd5a2734adff52dc85ed8cf1d50a9b11514
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-79 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 4657d3759fca8f0779a57014becd0ff79f64ce4e6927d2e2a0c4332b7bfbefed
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:03361069ee6ea27dc937938af6189e45a758990ada916e8fe5ed9c6442720772|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:03361069ee6ea27dc937938af6189e45a758990ada916e8fe5ed9c6442720772
-  rationale: The two people are distinct, and trying to recover part of the price of one pea is a pointed stinginess
-    cue.
+  rationale: 'Independently reviewed and approved (pass 79): upgraded component cues (4 -> 13/13 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +44,14 @@ story:
   targetSelector: character[literal='嗇']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-55c7
-    occurrence: kvg:055c7-g7
-    labelClaim: visual-u4eba-person
-    authoredForm: 人
+    occurrence: kvg:055c7-g1
+    labelClaim: visual-u5deb-sorcerer
+    authoredForm: 巫
     crosswalk: null
   - structure: kv-55c7
-    occurrence: kvg:055c7-g8
-    labelClaim: visual-u4eba-person
-    authoredForm: 人
+    occurrence: kvg:055c7-g11
+    labelClaim: visual-u56de-round
+    authoredForm: 回
     crosswalk: null
   fiction: true
-  textRevision: 46790016f742a5b86b17337c9b9098d33e8680d57a5ce2911a96d832758652c4
+  textRevision: d9861c0584d5d89466d71f83cfda23892ff723df0f731dddee9f407f7dc537d7

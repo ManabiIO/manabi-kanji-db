@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 僅
   codepoint: U+50C5
-revision: d4c3ad5bb9c627ae89664020a192d54d2e1d04b208739a3f1c2cc215b234b855
-localizedRevision: 8db31c7c14ad650a478ce650fef05f15ff3011310edcef4609953ec0c16c5c57
+revision: 55f4cbedb69742a661afeaa1a5a1b8d420c828b6a467b3d270b2a93121c313af
+localizedRevision: b4e664592b26783dc7bb64c1e0e073fe3d787f4a8263ffc47d129297ea6ad6f4
 status: approved
-claimText: 'A person samples the lawn for the grass-eating contest. How much did she eat? A wee bit: just the tip
-  of one blade.'
+claimText: Plucking only three tender blades of wild grass for tea, the frugal person uses just a wee bit.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +29,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:050c5-g4; strokes=kvg:050c5-s3,kvg:050c5-s4,kvg:050c5-s5
+- reference: kanjivg-50c5
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:050c5-g6; strokes=kvg:050c5-s11,kvg:050c5-s12,kvg:050c5-s13
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: d4c3ad5bb9c627ae89664020a192d54d2e1d04b208739a3f1c2cc215b234b855
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7f1c03a6a4c3069fd242f617f714e76f681bc54056aac1eff74ee7e392a814fd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7f1c03a6a4c3069fd242f617f714e76f681bc54056aac1eff74ee7e392a814fd
-  rationale: One person eats only the tip of one blade of grass, giving the small amount an unusually precise scale.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-93 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 55f4cbedb69742a661afeaa1a5a1b8d420c828b6a467b3d270b2a93121c313af
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7f1c03a6a4c3069fd242f617f714e76f681bc54056aac1eff74ee7e392a814fd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7f1c03a6a4c3069fd242f617f714e76f681bc54056aac1eff74ee7e392a814fd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7f1c03a6a4c3069fd242f617f714e76f681bc54056aac1eff74ee7e392a814fd
+  rationale: 'Independently reviewed and approved (pass 93): upgraded component cues (5 -> 8/13 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +57,10 @@ story:
     labelClaim: visual-u8279-grass
     authoredForm: 艹
     crosswalk: null
+  - structure: kv-50c5
+    occurrence: kvg:050c5-g6
+    labelClaim: visual-u4e09-three
+    authoredForm: 三
+    crosswalk: null
   fiction: true
-  textRevision: 8db31c7c14ad650a478ce650fef05f15ff3011310edcef4609953ec0c16c5c57
+  textRevision: b4e664592b26783dc7bb64c1e0e073fe3d787f4a8263ffc47d129297ea6ad6f4

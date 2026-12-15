@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 曽
   codepoint: U+66FD
-revision: c67c24f5a27a4d1c70df1d491b0ed524c1acefe4fdbc6c8378dd63a40288b4b5
-localizedRevision: efbbbe2a5a1f5719278fbab5bd99c11655144c2d83850cd845bf1eb7f408e2c7
+revision: fe626eb2f1eb68140f6557e72a43f0f809596d2b1537f5a5897b9ae5d220a214
+localizedRevision: a40a04e421f16e7590d15bc6eb60b5ab9c5e1f4239f26cbc5ab40e967ce2a10a
 status: approved
-claimText: At sunrise, the caretaker crosses the schoolyard. Its puddles catch the low sun the way a flooded
-  rice field once did on this same ground.
+claimText: Remembering when eight bustling plots of rice field gleamed beneath the harvest sun, the village elder
+  sighs over what thrived here once.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root/history_joyo)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,23 @@ evidence:
 - reference: kanjivg-66fd
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:066fd-g4; strokes=kvg:066fd-s10,kvg:066fd-s11,kvg:066fd-s8,kvg:066fd-s9
+  selector: kvg:066fd-g2; strokes=kvg:066fd-s1,kvg:066fd-s2
 - reference: kanjivg-66fd
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:066fd-g3; strokes=kvg:066fd-s3,kvg:066fd-s4,kvg:066fd-s5,kvg:066fd-s6,kvg:066fd-s7
+- reference: kanjivg-66fd
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:066fd-g4; strokes=kvg:066fd-s10,kvg:066fd-s11,kvg:066fd-s8,kvg:066fd-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic reviewer (/root/random_sample)
-  reviewedAt: '2026-12-04'
-  claimRevision: c67c24f5a27a4d1c70df1d491b0ed524c1acefe4fdbc6c8378dd63a40288b4b5
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ad9e1191fc165e2a93818d64701ba028dbcc6c01f9a261a29c94d37d001bf51|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ad9e1191fc165e2a93818d64701ba028dbcc6c01f9a261a29c94d37d001bf51
-  rationale: The full 田 above 日 provides a rice-field and sun image. The same ground’s former and current
-    uses convey the historical sense of once.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-83 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: fe626eb2f1eb68140f6557e72a43f0f809596d2b1537f5a5897b9ae5d220a214
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ad9e1191fc165e2a93818d64701ba028dbcc6c01f9a261a29c94d37d001bf51|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ad9e1191fc165e2a93818d64701ba028dbcc6c01f9a261a29c94d37d001bf51|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ad9e1191fc165e2a93818d64701ba028dbcc6c01f9a261a29c94d37d001bf51
+  rationale: 'Independently reviewed and approved (pass 83): upgraded component cues (9 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -45,14 +49,19 @@ story:
   targetSelector: character[literal='曽']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-66fd
+    occurrence: kvg:066fd-g2
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
+  - structure: kv-66fd
+    occurrence: kvg:066fd-g3
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  - structure: kv-66fd
     occurrence: kvg:066fd-g4
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
-  - structure: kv-66fd
-    occurrence: kvg:066fd-g3
-    authoredForm: 田
-    crosswalk: null
-    labelClaim: visual-u7530-rice-field
   fiction: true
-  textRevision: efbbbe2a5a1f5719278fbab5bd99c11655144c2d83850cd845bf1eb7f408e2c7
+  textRevision: a40a04e421f16e7590d15bc6eb60b5ab9c5e1f4239f26cbc5ab40e967ce2a10a

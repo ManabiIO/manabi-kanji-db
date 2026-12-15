@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 咫
   codepoint: U+54AB
-revision: 230a3ecc8a12de914c7560189da122a3f291a9de2588b8ec8fa5ba5e4c795d43
-localizedRevision: 4a5a5643b8d25a0d369bfda146606ba651a544c4ec7c288e744708d822124e72
+revision: 740ca7e46b9c50e82803482a3ac61ae5b96c6f2c02c76a8d690c92aa5a3ae3f4
+localizedRevision: 6d98a7c0061ce4de55749388a61d7d6c5bf72430956f88115e823dcc37b363bf
 status: approved
-claimText: I lay a ruler across the mouth of a jar. The span from rim to rim is exactly the width of my hand.
+claimText: Holding the measuring tape taut in her mouth while counting eight etched marks along an antique tailor's
+  ruler measures an exact classical span.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:054ab-g7; strokes=kvg:054ab-s5,kvg:054ab-s6,kvg:054ab-s7
+- reference: kanjivg-54ab
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:054ab-g8; strokes=kvg:054ab-s8,kvg:054ab-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 230a3ecc8a12de914c7560189da122a3f291a9de2588b8ec8fa5ba5e4c795d43
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:94ffd0c48b5d3c40253bb00a8e6518bd9a9209a3c33f8110e8dd073f7f445884|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:94ffd0c48b5d3c40253bb00a8e6518bd9a9209a3c33f8110e8dd073f7f445884
-  rationale: The ruler and rim of the jar make the hand-width span measurable.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-90 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 740ca7e46b9c50e82803482a3ac61ae5b96c6f2c02c76a8d690c92aa5a3ae3f4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:94ffd0c48b5d3c40253bb00a8e6518bd9a9209a3c33f8110e8dd073f7f445884|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:94ffd0c48b5d3c40253bb00a8e6518bd9a9209a3c33f8110e8dd073f7f445884|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:94ffd0c48b5d3c40253bb00a8e6518bd9a9209a3c33f8110e8dd073f7f445884
+  rationale: 'Independently reviewed and approved (pass 90): upgraded component cues (7 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -52,5 +58,10 @@ story:
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-54ab
+    occurrence: kvg:054ab-g8
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
   fiction: true
-  textRevision: 4a5a5643b8d25a0d369bfda146606ba651a544c4ec7c288e744708d822124e72
+  textRevision: 6d98a7c0061ce4de55749388a61d7d6c5bf72430956f88115e823dcc37b363bf

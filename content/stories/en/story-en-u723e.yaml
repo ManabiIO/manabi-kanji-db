@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 爾
   codepoint: U+723E
-revision: de2e91b0fcf6ea1cce67f88f8fede878ab9f826739414c9a09f4e4c524678f5b
-localizedRevision: 61a7199398991140b75cc5757a35d2d84b7f7d0d5344a7d908f2a9ab235a66cd
+revision: ac15b1a789b244c853fe54356a6a42ed5b9a2a16d9d4a6f4aada5dba1eea215a
+localizedRevision: de312f9acb3235904464afe15dbbfa9d4285568346152dbd0c3af55f77b1faf0
 status: approved
-claimText: Eight people try out for the play. The director draws two stacked crosses beside your name, looks straight
-  at you and says, “I choose you.”
+claimText: Hanging eight panels patterned with stacked crosses beside more stacked crosses under a loom's frame
+  open at the bottom, the weaver turns and calls out, 'This pattern is for you!'
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,23 @@ evidence:
 - reference: kanjivg-723e
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0723e-g5; strokes=kvg:0723e-s4,kvg:0723e-s5
+- reference: kanjivg-723e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0723e-g6; strokes=kvg:0723e-s10,kvg:0723e-s7,kvg:0723e-s8,kvg:0723e-s9
+- reference: kanjivg-723e
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:0723e-g9; strokes=kvg:0723e-s11,kvg:0723e-s12,kvg:0723e-s13,kvg:0723e-s14
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: de2e91b0fcf6ea1cce67f88f8fede878ab9f826739414c9a09f4e4c524678f5b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8be18f5e27d2a167eda0ae0a3d38874d596643038355b28f9d0693680b503f2b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8be18f5e27d2a167eda0ae0a3d38874d596643038355b28f9d0693680b503f2b
-  rationale: Eight auditioners and the two stacked crosses lead to a director singling out the addressed person
-    as you.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-94 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: ac15b1a789b244c853fe54356a6a42ed5b9a2a16d9d4a6f4aada5dba1eea215a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8be18f5e27d2a167eda0ae0a3d38874d596643038355b28f9d0693680b503f2b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8be18f5e27d2a167eda0ae0a3d38874d596643038355b28f9d0693680b503f2b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8be18f5e27d2a167eda0ae0a3d38874d596643038355b28f9d0693680b503f2b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8be18f5e27d2a167eda0ae0a3d38874d596643038355b28f9d0693680b503f2b
+  rationale: 'Independently reviewed and approved (pass 94): upgraded component cues (6 -> 12/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +58,19 @@ story:
     authoredForm: 八
     crosswalk: null
   - structure: kv-723e
+    occurrence: kvg:0723e-g5
+    labelClaim: visual-u5182-stroke-cue
+    authoredForm: 冂
+    crosswalk: null
+  - structure: kv-723e
     occurrence: kvg:0723e-g6
     labelClaim: visual-u723b-stroke-cue
     authoredForm: 爻
     crosswalk: null
+  - structure: kv-723e
+    occurrence: kvg:0723e-g9
+    labelClaim: visual-u723b-stroke-cue
+    authoredForm: 爻
+    crosswalk: null
   fiction: true
-  textRevision: 61a7199398991140b75cc5757a35d2d84b7f7d0d5344a7d908f2a9ab235a66cd
+  textRevision: de312f9acb3235904464afe15dbbfa9d4285568346152dbd0c3af55f77b1faf0

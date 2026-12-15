@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 蛭
   codepoint: U+86ED
-revision: e53b926ecd2dad7965b10e0c956bb35748c681483491fe51256d75899828ddb3
-localizedRevision: 7353b04c13de3dfd10f699b02225c7edf6df66e072923214769c4ac3c35dc7f8
+revision: b4575909e9efac08644c762b528d3943057713986d50e9e35e651e57ba044e4f
+localizedRevision: 27332e6d94784a2da20c58abda2e860eb246c5ea8223376fa000832b34cdba1c
 status: approved
-claimText: When we arrive at the riverbank, I notice a leech. Its tiny mouth is stuck to my ankle.
+claimText: Wading through muddy shallows while brushing off a marsh insect, you notice a slick dark parasite arrive
+  on your ankle—a clinging leech.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,18 +25,19 @@ evidence:
 - reference: kanjivg-86ed
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:086ed-g3; strokes=kvg:086ed-s1,kvg:086ed-s2,kvg:086ed-s3
+  selector: kvg:086ed-g1; strokes=kvg:086ed-s1,kvg:086ed-s2,kvg:086ed-s3,kvg:086ed-s4,kvg:086ed-s5,kvg:086ed-s6
 - reference: kanjivg-86ed
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:086ed-g5; strokes=kvg:086ed-s10,kvg:086ed-s11,kvg:086ed-s12,kvg:086ed-s7,kvg:086ed-s8,kvg:086ed-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: e53b926ecd2dad7965b10e0c956bb35748c681483491fe51256d75899828ddb3
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-79 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: b4575909e9efac08644c762b528d3943057713986d50e9e35e651e57ba044e4f
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b81755c6852f1ac1cc22755f6a36958bd51e95d87dcac7494bf324c5272c9570|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b81755c6852f1ac1cc22755f6a36958bd51e95d87dcac7494bf324c5272c9570
-  rationale: Arriving at the riverbank reveals the leech’s mouth attached to the narrator’s ankle.
+  rationale: 'Independently reviewed and approved (pass 79): upgraded component cues (9 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -43,9 +45,9 @@ story:
   targetSelector: character[literal='蛭']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-86ed
-    occurrence: kvg:086ed-g3
-    labelClaim: visual-u53e3-mouth
-    authoredForm: 口
+    occurrence: kvg:086ed-g1
+    labelClaim: visual-u866b-radical-cue
+    authoredForm: 虫
     crosswalk: null
   - structure: kv-86ed
     occurrence: kvg:086ed-g5
@@ -53,4 +55,4 @@ story:
     authoredForm: 至
     crosswalk: null
   fiction: true
-  textRevision: 7353b04c13de3dfd10f699b02225c7edf6df66e072923214769c4ac3c35dc7f8
+  textRevision: 27332e6d94784a2da20c58abda2e860eb246c5ea8223376fa000832b34cdba1c

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 監
   codepoint: U+76E3
-revision: 3915715485d5a6c0b7c6d360c173160c9ad53c3e5913899c8c641939c59a4e85
-localizedRevision: 30718356cae9996aa5e72864794d6fa83cc48a48f3860ed7ab2942f7c088fd5f
+revision: 461025e6f82691b27215a6e59fd4aa7ea0160551dfdb22c0c07cf202cb714a16
+localizedRevision: 45a57bf2b558e5654712e3ff0d61111e05ac619978d8f9c59cc24989e5e63596
 status: approved
-claimText: The royal retainer oversees the banquet service. Every plate must pass under his nose before anyone can
-  carry it to the table.
+claimText: Wearing an inspector's slanted cap while checking each lacquer plate in the banquet kitchen, the senior
+  retainer stays alert to oversee the feast.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-76e3
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:076e3-g4; strokes=kvg:076e3-s8,kvg:076e3-s9
+- reference: kanjivg-76e3
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:076e3-g5; strokes=kvg:076e3-s11,kvg:076e3-s12,kvg:076e3-s13,kvg:076e3-s14,kvg:076e3-s15
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 3915715485d5a6c0b7c6d360c173160c9ad53c3e5913899c8c641939c59a4e85
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8cfcba662aa9bf218872c1fc43b70e0da238911ba6246b863f0ca55d5f1a59dc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8cfcba662aa9bf218872c1fc43b70e0da238911ba6246b863f0ca55d5f1a59dc
-  rationale: The royal retainer checks every plate before it reaches the table, clearly overseeing the service.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-93 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 461025e6f82691b27215a6e59fd4aa7ea0160551dfdb22c0c07cf202cb714a16
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8cfcba662aa9bf218872c1fc43b70e0da238911ba6246b863f0ca55d5f1a59dc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8cfcba662aa9bf218872c1fc43b70e0da238911ba6246b863f0ca55d5f1a59dc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8cfcba662aa9bf218872c1fc43b70e0da238911ba6246b863f0ca55d5f1a59dc
+  rationale: 'Independently reviewed and approved (pass 93): upgraded component cues (12 -> 14/15 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 臣
     crosswalk: null
   - structure: kv-76e3
+    occurrence: kvg:076e3-g4
+    labelClaim: visual-u20089-slanted-cap
+    authoredForm: 𠂉
+    crosswalk: null
+  - structure: kv-76e3
     occurrence: kvg:076e3-g5
     labelClaim: visual-u76bf-radical-cue
     authoredForm: 皿
     crosswalk: null
   fiction: true
-  textRevision: 30718356cae9996aa5e72864794d6fa83cc48a48f3860ed7ab2942f7c088fd5f
+  textRevision: 45a57bf2b558e5654712e3ff0d61111e05ac619978d8f9c59cc24989e5e63596

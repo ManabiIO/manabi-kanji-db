@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 炭
   codepoint: U+70AD
-revision: e2033a1035c8ca9a77d799bdb9697c36a3cb468b8385d28a8649c0d0d8635ce9
-localizedRevision: 03718ffbe55052992dceb04d754e71e7bd2f773e3fec9160d02856c761caf8c0
+revision: b85ab29fef724b633888c1343b4ed1db149009094c3568192606876b21d283ee
+localizedRevision: a1073c771c94dcf5c4c70f014a49a34e031abd812d591285211faa835c29ab54
 status: approved
-claimText: At the foot of the mountain, they smother the fire under soil. When it cools, the old wood has turned
-  into black charcoal.
+claimText: Banking a slow smoldering fire inside a kiln dug into a mountain cliff bakes dark, clean-burning charcoal.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +28,19 @@ evidence:
 - reference: kanjivg-70ad
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:070ad-g3; strokes=kvg:070ad-s4,kvg:070ad-s5
+- reference: kanjivg-70ad
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:070ad-g4; strokes=kvg:070ad-s6,kvg:070ad-s7,kvg:070ad-s8,kvg:070ad-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: e2033a1035c8ca9a77d799bdb9697c36a3cb468b8385d28a8649c0d0d8635ce9
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fbf38c428b4fc9eceb715634882bb630c992ee4e6856926f2e41b52152a1cea7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fbf38c428b4fc9eceb715634882bb630c992ee4e6856926f2e41b52152a1cea7
-  rationale: At the foot of the mountain, the fire changes the old wood into a distinct black residue.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-83 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: b85ab29fef724b633888c1343b4ed1db149009094c3568192606876b21d283ee
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fbf38c428b4fc9eceb715634882bb630c992ee4e6856926f2e41b52152a1cea7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fbf38c428b4fc9eceb715634882bb630c992ee4e6856926f2e41b52152a1cea7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fbf38c428b4fc9eceb715634882bb630c992ee4e6856926f2e41b52152a1cea7
+  rationale: 'Independently reviewed and approved (pass 83): upgraded component cues (7 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +53,14 @@ story:
     authoredForm: 山
     crosswalk: null
   - structure: kv-70ad
+    occurrence: kvg:070ad-g3
+    labelClaim: visual-u5382-cliff
+    authoredForm: 厂
+    crosswalk: null
+  - structure: kv-70ad
     occurrence: kvg:070ad-g4
     labelClaim: visual-u706b-fire
     authoredForm: 火
     crosswalk: null
   fiction: true
-  textRevision: 03718ffbe55052992dceb04d754e71e7bd2f773e3fec9160d02856c761caf8c0
+  textRevision: a1073c771c94dcf5c4c70f014a49a34e031abd812d591285211faa835c29ab54

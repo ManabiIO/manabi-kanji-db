@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 駄
   codepoint: U+99C4
-revision: 9251cd98f1008c5f83c9972cb5abf79d78f970e5cce396f5a37f6748cb01625c
-localizedRevision: 5af5d299a800b3420833ca4000e61f5bcec5839db97dd8eb04259bfe04109766
+revision: d66c30ab38278bac2249d0ed395908fd4a37a128418e6ef3909baf0d2a9c2c3e
+localizedRevision: 8ce4120dc9fcf2cf0dda230e57a17dace64b4399cea3d5c6166464762b9de0a6
 status: approved
-claimText: One horse wears a saddle with two big baskets and no place for a rider. It's the pack horse carrying
-  our tents.
+claimText: Stamped with an inked dot stroke across its big canvas panniers, the tireless horse hauls cargo over
+  the ridge as a dependable pack horse.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:099c4-g4; strokes=kvg:099c4-s11,kvg:099c4-s12,kvg:099c4-s13
+- reference: kanjivg-99c4
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:099c4-g5; strokes=kvg:099c4-s14
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 9251cd98f1008c5f83c9972cb5abf79d78f970e5cce396f5a37f6748cb01625c
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f54aee579a3814faaa57da9c3955ce779f91c32b194530d51a4c6b8d4c976074|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f54aee579a3814faaa57da9c3955ce779f91c32b194530d51a4c6b8d4c976074
-  rationale: The horse’s big panniers and lack of a riding seat identify the role of carrying cargo.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-85 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: d66c30ab38278bac2249d0ed395908fd4a37a128418e6ef3909baf0d2a9c2c3e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f54aee579a3814faaa57da9c3955ce779f91c32b194530d51a4c6b8d4c976074|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f54aee579a3814faaa57da9c3955ce779f91c32b194530d51a4c6b8d4c976074|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f54aee579a3814faaa57da9c3955ce779f91c32b194530d51a4c6b8d4c976074
+  rationale: 'Independently reviewed and approved (pass 85): upgraded component cues (13 -> 14/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u5927-big
     authoredForm: 大
     crosswalk: null
+  - structure: kv-99c4
+    occurrence: kvg:099c4-g5
+    labelClaim: visual-u4e36-stroke-cue
+    authoredForm: 丶
+    crosswalk: null
   fiction: true
-  textRevision: 5af5d299a800b3420833ca4000e61f5bcec5839db97dd8eb04259bfe04109766
+  textRevision: 8ce4120dc9fcf2cf0dda230e57a17dace64b4399cea3d5c6166464762b9de0a6

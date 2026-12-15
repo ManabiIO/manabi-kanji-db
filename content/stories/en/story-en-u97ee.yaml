@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 韮
   codepoint: U+97EE
-revision: ae341c90286c2d099ed6c3824537585b9677981113e73498426da9c19464c245
-localizedRevision: b25f1b78aeb587a586130308caf2cfab0c429b8640c8830935c364ff5e16ba74
+revision: a2b2fbf3f4a30ebccdf0a38d13058e4dc37bed44d138459e80f2b768bca8b79b
+localizedRevision: 9f8b3c120caa6859c1d2077efa1fad54f33fce0d887de7adffecccd74998c7c6
 status: approved
-claimText: At first glance the gardener mistakes the flat green shoots for lawn grass, until crushing a single blade
-  between her fingers releases the sharp scent of garlic chives.
+claimText: Correcting a rookie's mistake of confusing wild grass with herbs, the chef trims the pungent stalks along
+  a chalked horizontal stroke on the counter to reveal fresh garlic chives.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjipedia-priority-0001407100-u97ee
@@ -30,14 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:097ee-g3; strokes=kvg:097ee-s10,kvg:097ee-s11,kvg:097ee-s4,kvg:097ee-s5,kvg:097ee-s6,kvg:097ee-s7,kvg:097ee-s8,kvg:097ee-s9
+- reference: kanjivg-97ee
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:097ee-g4; strokes=kvg:097ee-s12
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (Pass-9 Re-Reviewer (ae0f06ec))
-  reviewedAt: '2026-12-14'
-  claimRevision: ae341c90286c2d099ed6c3824537585b9677981113e73498426da9c19464c245
-  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-13:ed5d8952aa6c8fda0a12e7feb4b182f09a9026c50a35531d43a945841dbd61fe|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f1e906fd783b8e0547fc20c341652664a2e9e63161919b207c4ec1d66ea090be|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f1e906fd783b8e0547fc20c341652664a2e9e63161919b207c4ec1d66ea090be
-  rationale: 'Independently reviewed and approved (pass 9): upgraded component cues (11/12 -> 11/12 strokes) and
-    prose clarity.'
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-90 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: a2b2fbf3f4a30ebccdf0a38d13058e4dc37bed44d138459e80f2b768bca8b79b
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-13:ed5d8952aa6c8fda0a12e7feb4b182f09a9026c50a35531d43a945841dbd61fe|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f1e906fd783b8e0547fc20c341652664a2e9e63161919b207c4ec1d66ea090be|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f1e906fd783b8e0547fc20c341652664a2e9e63161919b207c4ec1d66ea090be|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f1e906fd783b8e0547fc20c341652664a2e9e63161919b207c4ec1d66ea090be
+  rationale: 'Independently reviewed and approved (pass 90): upgraded component cues (11 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -54,5 +58,10 @@ story:
     labelClaim: visual-u975e-mistake
     authoredForm: 非
     crosswalk: null
+  - structure: kv-97ee
+    occurrence: kvg:097ee-g4
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
   fiction: true
-  textRevision: b25f1b78aeb587a586130308caf2cfab0c429b8640c8830935c364ff5e16ba74
+  textRevision: 9f8b3c120caa6859c1d2077efa1fad54f33fce0d887de7adffecccd74998c7c6

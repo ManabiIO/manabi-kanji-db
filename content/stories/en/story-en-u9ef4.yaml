@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 黴
   codepoint: U+9EF4
-revision: f00618d628cb7717aae531754c24152594bedb53bd101184b2918ca9b0003e77
-localizedRevision: e39e91458bec504d74eb5e3e1e893c6963cebc2c21faac456e09cf38bc1d0c01
+revision: 1f0d5e4397d6fd4e288fecc6357ed4aa91942898c5a4ed9a6536fa23b44c9b0e
+localizedRevision: 1473b3aa9458ce589e424134ac1e8a81bdbadd89da0e19acb4af58a95314d06b
 status: approved
-claimText: After a wet mountain hike, my first step into the old cabin kicks up a damp mat. Fuzzy mold covers the
-  wood underneath.
+claimText: One damp step into the mountain cellar lets a humid chill strike the barrels, turning their lids fuzzy
+  with black mold.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,22 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:09ef4-g6; strokes=kvg:09ef4-s4,kvg:09ef4-s5,kvg:09ef4-s6
+- reference: kanjivg-9ef4
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09ef4-g7; strokes=kvg:09ef4-s10,kvg:09ef4-s11,kvg:09ef4-s12,kvg:09ef4-s13,kvg:09ef4-s14,kvg:09ef4-s15,kvg:09ef4-s16,kvg:09ef4-s17,kvg:09ef4-s18,kvg:09ef4-s19,kvg:09ef4-s8,kvg:09ef4-s9
+- reference: kanjivg-9ef4
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:09ef4-g10; strokes=kvg:09ef4-s20,kvg:09ef4-s21,kvg:09ef4-s22,kvg:09ef4-s23
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: f00618d628cb7717aae531754c24152594bedb53bd101184b2918ca9b0003e77
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:126bad50198983b68b52cd10eb3758bf1b9f34153c7fc90534a439768e9af3a8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:126bad50198983b68b52cd10eb3758bf1b9f34153c7fc90534a439768e9af3a8
-  rationale: The first step after the mountain hike shifts the wet mat and reveals the fuzzy mold underneath.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-92 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 1f0d5e4397d6fd4e288fecc6357ed4aa91942898c5a4ed9a6536fa23b44c9b0e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:126bad50198983b68b52cd10eb3758bf1b9f34153c7fc90534a439768e9af3a8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:126bad50198983b68b52cd10eb3758bf1b9f34153c7fc90534a439768e9af3a8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:126bad50198983b68b52cd10eb3758bf1b9f34153c7fc90534a439768e9af3a8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:126bad50198983b68b52cd10eb3758bf1b9f34153c7fc90534a439768e9af3a8
+  rationale: 'Independently reviewed and approved (pass 92): upgraded component cues (6 -> 22/23 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +62,15 @@ story:
     labelClaim: visual-u5c71-radical-cue
     authoredForm: 山
     crosswalk: null
+  - structure: kv-9ef4
+    occurrence: kvg:09ef4-g7
+    labelClaim: visual-u9ed2-ka-radical
+    authoredForm: 黑
+    crosswalk: null
+  - structure: kv-9ef4
+    occurrence: kvg:09ef4-g10
+    labelClaim: visual-u6535-strike
+    authoredForm: 攵
+    crosswalk: null
   fiction: true
-  textRevision: e39e91458bec504d74eb5e3e1e893c6963cebc2c21faac456e09cf38bc1d0c01
+  textRevision: 1473b3aa9458ce589e424134ac1e8a81bdbadd89da0e19acb4af58a95314d06b

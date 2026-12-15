@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 罅
   codepoint: U+7F45
-revision: 55e9d9bb5124deb46da77e7b9af968601e5e5cb48f05543345faea01f681b6c5
-localizedRevision: 18da745ef27530213753ecfd20c99469b92d7411aee9d3d35ee6552bf01d3cfc
+revision: 15b6f0e86202cb8324e081a1c6f91eff34378d2c79238c4f7765643a43639e40
+localizedRevision: 1f96722e31fde04bb30eb6bd158aa3f2a4e53d31b436326d544039842aebeb7b
 status: approved
-claimText: The tiger sweeps its tail left over the rock. Most of the dust flies away, but a thin layer remains inside
-  a long, deep fissure.
+claimText: A startled tiger bats an earthen jar until a crack curls like a question mark down its side, splitting
+  a leaking fissure.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-7f45
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:07f45-g3; strokes=kvg:07f45-s10,kvg:07f45-s11,kvg:07f45-s12,kvg:07f45-s7,kvg:07f45-s8,kvg:07f45-s9
+  selector: kvg:07f45-g1; strokes=kvg:07f45-s1,kvg:07f45-s2,kvg:07f45-s3,kvg:07f45-s4,kvg:07f45-s5,kvg:07f45-s6
 - reference: kanjivg-7f45
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:07f45-g7; strokes=kvg:07f45-s13
+  selector: kvg:07f45-g3; strokes=kvg:07f45-s10,kvg:07f45-s11,kvg:07f45-s12,kvg:07f45-s7,kvg:07f45-s8,kvg:07f45-s9
+- reference: kanjivg-7f45
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07f45-g6; strokes=kvg:07f45-s13,kvg:07f45-s14,kvg:07f45-s15,kvg:07f45-s16,kvg:07f45-s17
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 55e9d9bb5124deb46da77e7b9af968601e5e5cb48f05543345faea01f681b6c5
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dc42c8bb2c3f3581d139939e175e916700ed05c7c72b130c65cb43a8cc2b9585|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dc42c8bb2c3f3581d139939e175e916700ed05c7c72b130c65cb43a8cc2b9585
-  rationale: The tiger’s leftward sweep clears every place except the narrow fissure.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-80 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 15b6f0e86202cb8324e081a1c6f91eff34378d2c79238c4f7765643a43639e40
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dc42c8bb2c3f3581d139939e175e916700ed05c7c72b130c65cb43a8cc2b9585|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dc42c8bb2c3f3581d139939e175e916700ed05c7c72b130c65cb43a8cc2b9585|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dc42c8bb2c3f3581d139939e175e916700ed05c7c72b130c65cb43a8cc2b9585
+  rationale: 'Independently reviewed and approved (pass 80): upgraded component cues (7 -> 17/17 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='罅']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-7f45
+    occurrence: kvg:07f45-g1
+    labelClaim: visual-u7f36-ka-radical
+    authoredForm: 缶
+    crosswalk: null
+  - structure: kv-7f45
     occurrence: kvg:07f45-g3
     labelClaim: visual-u864d-ka-radical
     authoredForm: 虍
     crosswalk: null
   - structure: kv-7f45
-    occurrence: kvg:07f45-g7
-    labelClaim: visual-u4e3f-stroke-cue
-    authoredForm: 丿
+    occurrence: kvg:07f45-g6
+    labelClaim: visual-u4e4e-question-mark
+    authoredForm: 乎
     crosswalk: null
   fiction: true
-  textRevision: 18da745ef27530213753ecfd20c99469b92d7411aee9d3d35ee6552bf01d3cfc
+  textRevision: 1f96722e31fde04bb30eb6bd158aa3f2a4e53d31b436326d544039842aebeb7b

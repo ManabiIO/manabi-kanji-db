@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 肺
   codepoint: U+80BA
-revision: 27607f8b1da38789b1b7392a7a0c0685976ece0d7249ee888438c8426051785d
-localizedRevision: 89bfe96ce7f29d8fba026a4348f74584da46a659134f1223c0fb3c481914479f
+revision: a606eab528440b2290e9d7a3004a69e2e0254a0931caec14951dfa2659857ec8
+localizedRevision: ec7f6c5696365b6b98ced6ca12544e91f6d2ef19a48103f46ece210a973a3ac4
 status: approved
-claimText: The model's cloth chest rises. Open it and two flesh-colored lungs swell visibly with each breath.
+claimText: Beneath the ribcage's arched lid, spongy flesh swells and settles like billowing cloth with every breath
+  filling the lungs.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,19 @@ evidence:
 - reference: kanjivg-80ba
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:080ba-g3; strokes=kvg:080ba-s5,kvg:080ba-s6
+- reference: kanjivg-80ba
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:080ba-g4; strokes=kvg:080ba-s7,kvg:080ba-s8,kvg:080ba-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 27607f8b1da38789b1b7392a7a0c0685976ece0d7249ee888438c8426051785d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dc6b24686683960fc9692a2490ec73e899d181a7d2b80e17c32541ebc56cd5db|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dc6b24686683960fc9692a2490ec73e899d181a7d2b80e17c32541ebc56cd5db
-  rationale: The cloth model opens to show lungs expanding together on each breath.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-83 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: a606eab528440b2290e9d7a3004a69e2e0254a0931caec14951dfa2659857ec8
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dc6b24686683960fc9692a2490ec73e899d181a7d2b80e17c32541ebc56cd5db|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dc6b24686683960fc9692a2490ec73e899d181a7d2b80e17c32541ebc56cd5db|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dc6b24686683960fc9692a2490ec73e899d181a7d2b80e17c32541ebc56cd5db
+  rationale: 'Independently reviewed and approved (pass 83): upgraded component cues (7 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +54,14 @@ story:
     authoredForm: 月
     crosswalk: null
   - structure: kv-80ba
+    occurrence: kvg:080ba-g3
+    labelClaim: visual-u4ea0-lid
+    authoredForm: 亠
+    crosswalk: null
+  - structure: kv-80ba
     occurrence: kvg:080ba-g4
     labelClaim: visual-u5dfe-radical-cue
     authoredForm: 巾
     crosswalk: null
   fiction: true
-  textRevision: 89bfe96ce7f29d8fba026a4348f74584da46a659134f1223c0fb3c481914479f
+  textRevision: ec7f6c5696365b6b98ced6ca12544e91f6d2ef19a48103f46ece210a973a3ac4

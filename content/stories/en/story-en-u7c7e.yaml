@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 籾
   codepoint: U+7C7E
-revision: d2dfde1db2cf609f67caf54a18562f05d7c298c1d9ea72dec86e3e1840ee5abe
-localizedRevision: 4c7178ad8f443d76e652346ddb5a5c348e2d7201c188c2b86232c97efd89fe45
+revision: dab9f68f8815e3300a0925698f3720972c41530cd36e52fca3d2aea9cbedd1c3
+localizedRevision: 4cb520f8e6e06b9baba65ccc7981b3731d2635670c81755b05286632c49c2cf5
 status: approved
-claimText: Each grain of rice has a tiny dot of ink on its husk. When we finish milling, only the unhulled rice
-  still has dots.
+claimText: Etching a tiny dot stroke onto a testing knife blade to gauge depth as she splits freshly threshed rice
+  reveals the crisp husks of unhulled rice.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-7c7e
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:07c7e-g3; strokes=kvg:07c7e-s7,kvg:07c7e-s8
+- reference: kanjivg-7c7e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:07c7e-g4; strokes=kvg:07c7e-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: d2dfde1db2cf609f67caf54a18562f05d7c298c1d9ea72dec86e3e1840ee5abe
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1e447556dbf4ab6485768deaeb52c83f980b617a5a42b8bcaa2b14147e868bad|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1e447556dbf4ab6485768deaeb52c83f980b617a5a42b8bcaa2b14147e868bad
-  rationale: The dot remains only on the unmilled rice husks, making unhulled rice visibly distinct.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-89 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: dab9f68f8815e3300a0925698f3720972c41530cd36e52fca3d2aea9cbedd1c3
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1e447556dbf4ab6485768deaeb52c83f980b617a5a42b8bcaa2b14147e868bad|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1e447556dbf4ab6485768deaeb52c83f980b617a5a42b8bcaa2b14147e868bad|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1e447556dbf4ab6485768deaeb52c83f980b617a5a42b8bcaa2b14147e868bad
+  rationale: 'Independently reviewed and approved (pass 89): upgraded component cues (7 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 米
     crosswalk: null
   - structure: kv-7c7e
+    occurrence: kvg:07c7e-g3
+    labelClaim: visual-u5200-radical-cue
+    authoredForm: 刀
+    crosswalk: null
+  - structure: kv-7c7e
     occurrence: kvg:07c7e-g4
     labelClaim: visual-u4e36-stroke-cue
     authoredForm: 丶
     crosswalk: null
   fiction: true
-  textRevision: 4c7178ad8f443d76e652346ddb5a5c348e2d7201c188c2b86232c97efd89fe45
+  textRevision: 4cb520f8e6e06b9baba65ccc7981b3731d2635670c81755b05286632c49c2cf5

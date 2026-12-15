@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 馨
   codepoint: U+99A8
-revision: a96a9764175931decd57711c06d90e3b4cfb5ca601d2d7c8dc3c85ecc24453f0
-localizedRevision: 03da12565b9e786e98fadd1009c4669764016212993ca512c8f472e06b8358c5
+revision: b0698b437ff8454579e2d85b756ddb6e3d7f421f891e547c7d6378b770ec6d2c
+localizedRevision: ea1b6f47d9da016d0fa5193113be8de895731c75edadc928aeccc29194522555
 status: approved
-claimText: A bowl of steaming grain sits on the table. The rice is so fragrant I can smell it from the stairs.
+claimText: Resting his spear beside baskets of toasted grain warming in the afternoon sun, the samurai savors an
+  aroma that is richly fragrant.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,18 +25,27 @@ evidence:
 - reference: kanjivg-99a8
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:099a8-g6; strokes=kvg:099a8-s8,kvg:099a8-s9
+  selector: kvg:099a8-g3; strokes=kvg:099a8-s1,kvg:099a8-s2,kvg:099a8-s3
 - reference: kanjivg-99a8
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:099a8-g5; strokes=kvg:099a8-s10,kvg:099a8-s11,kvg:099a8-s8,kvg:099a8-s9
+- reference: kanjivg-99a8
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:099a8-g10; strokes=kvg:099a8-s12,kvg:099a8-s13,kvg:099a8-s14,kvg:099a8-s15,kvg:099a8-s16
+- reference: kanjivg-99a8
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:099a8-g13; strokes=kvg:099a8-s17,kvg:099a8-s18,kvg:099a8-s19,kvg:099a8-s20
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: a96a9764175931decd57711c06d90e3b4cfb5ca601d2d7c8dc3c85ecc24453f0
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ac7368ba8e7d6858d73ff156fcb3c95dac00e10988e38ebf0d7875e18e32c30e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ac7368ba8e7d6858d73ff156fcb3c95dac00e10988e38ebf0d7875e18e32c30e
-  rationale: Steaming grain on a table whose aroma reaches the stairs naturally binds both cues to retrieve fragrant.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-94 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: b0698b437ff8454579e2d85b756ddb6e3d7f421f891e547c7d6378b770ec6d2c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ac7368ba8e7d6858d73ff156fcb3c95dac00e10988e38ebf0d7875e18e32c30e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ac7368ba8e7d6858d73ff156fcb3c95dac00e10988e38ebf0d7875e18e32c30e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ac7368ba8e7d6858d73ff156fcb3c95dac00e10988e38ebf0d7875e18e32c30e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ac7368ba8e7d6858d73ff156fcb3c95dac00e10988e38ebf0d7875e18e32c30e
+  rationale: 'Independently reviewed and approved (pass 94): upgraded component cues (7 -> 16/20 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -43,14 +53,24 @@ story:
   targetSelector: character[literal='馨']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-99a8
-    occurrence: kvg:099a8-g6
-    labelClaim: visual-u51e0-ka-radical
-    authoredForm: 几
+    occurrence: kvg:099a8-g3
+    labelClaim: visual-u58eb-samurai
+    authoredForm: 士
+    crosswalk: null
+  - structure: kv-99a8
+    occurrence: kvg:099a8-g5
+    labelClaim: visual-u6bb3-spear
+    authoredForm: 殳
     crosswalk: null
   - structure: kv-99a8
     occurrence: kvg:099a8-g10
     labelClaim: visual-u79be-grain
     authoredForm: 禾
     crosswalk: null
+  - structure: kv-99a8
+    occurrence: kvg:099a8-g13
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
   fiction: true
-  textRevision: 03da12565b9e786e98fadd1009c4669764016212993ca512c8f472e06b8358c5
+  textRevision: ea1b6f47d9da016d0fa5193113be8de895731c75edadc928aeccc29194522555

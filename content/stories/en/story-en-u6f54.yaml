@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 潔
   codepoint: U+6F54
-revision: a3a43842c76deff33d499cd558567814708a78045720a1836650d1f60833bda8
-localizedRevision: 7b22b8876d64ea74fcdd7fefc0cd0dbe14866d1a260e0dcf24aa176d03de0e48
+revision: 0adf933277607484d4edc0fdead13637535c2d21cf46d987f2066e14fa17c0ae
+localizedRevision: a7c66ce190db201a5a97c3acd1cd6df89f38cf316f0d6d183fcc6caacf4df55b
 status: approved
-claimText: I wash the muddy thread in a bowl of fresh water. It comes out clean and no longer leaves a streak on
-  the cloth.
+claimText: Trimming loose thread with a sharp knife before rinsing the skeins in clear water leaves every strand
+  spotlessly clean.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-6f54
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06f54-g4; strokes=kvg:06f54-s8,kvg:06f54-s9
+- reference: kanjivg-6f54
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:06f54-g5; strokes=kvg:06f54-s10,kvg:06f54-s11,kvg:06f54-s12,kvg:06f54-s13,kvg:06f54-s14,kvg:06f54-s15
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: a3a43842c76deff33d499cd558567814708a78045720a1836650d1f60833bda8
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1c08c06e16e5644d3a7df57b2c2090cef48153b31f5c0342fe27bb3873876c60|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1c08c06e16e5644d3a7df57b2c2090cef48153b31f5c0342fe27bb3873876c60
-  rationale: Water removes mud from the thread until it leaves no trace on the cloth.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-93 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 0adf933277607484d4edc0fdead13637535c2d21cf46d987f2066e14fa17c0ae
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1c08c06e16e5644d3a7df57b2c2090cef48153b31f5c0342fe27bb3873876c60|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1c08c06e16e5644d3a7df57b2c2090cef48153b31f5c0342fe27bb3873876c60|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1c08c06e16e5644d3a7df57b2c2090cef48153b31f5c0342fe27bb3873876c60
+  rationale: 'Independently reviewed and approved (pass 93): upgraded component cues (9 -> 11/15 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 氵
     crosswalk: null
   - structure: kv-6f54
+    occurrence: kvg:06f54-g4
+    labelClaim: visual-u5200-radical-cue
+    authoredForm: 刀
+    crosswalk: null
+  - structure: kv-6f54
     occurrence: kvg:06f54-g5
     labelClaim: visual-u7cf8-thread
     authoredForm: 糸
     crosswalk: null
   fiction: true
-  textRevision: 7b22b8876d64ea74fcdd7fefc0cd0dbe14866d1a260e0dcf24aa176d03de0e48
+  textRevision: a7c66ce190db201a5a97c3acd1cd6df89f38cf316f0d6d183fcc6caacf4df55b

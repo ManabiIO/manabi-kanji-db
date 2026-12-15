@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 掻
   codepoint: U+63BB
-revision: fd52372aa95d1996213785ac486866efcbfc404c1288ddea158a25e275b68e9f
-localizedRevision: fa3c6649cc966fdccde692b1360919f5e2e8a7b3efc5854c44a59e950a7cb772
+revision: 733899a3dd7056ca2c4839773ff560cf26f66b78e4c9cdee92b47873bc11def2
+localizedRevision: d15a922410d269b09b670e6be1ccac6bb1f20b30cf1716d09708648202a2238d
 status: approved
-claimText: While he hikes up the mossy trail, an itchy bite from a tiny forest insect flares up again on his wrist,
-  forcing him to pause and scratch.
+claimText: Bitten again by a pesky summer insect, the hiker reaches down with an impatient hand to scratch the itchy
+  welt.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,25 +25,34 @@ evidence:
 - reference: kanjivg-63bb
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:063bb-g3; strokes=kvg:063bb-s4,kvg:063bb-s5
+  selector: kvg:063bb-g1; strokes=kvg:063bb-s1,kvg:063bb-s2,kvg:063bb-s3
 - reference: kanjivg-63bb
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:063bb-g3; strokes=kvg:063bb-s4,kvg:063bb-s5
+- reference: kanjivg-63bb
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:063bb-g4; strokes=kvg:063bb-s10,kvg:063bb-s11,kvg:063bb-s6,kvg:063bb-s7,kvg:063bb-s8,kvg:063bb-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 6)
-  reviewedAt: '2026-12-14'
-  claimRevision: fd52372aa95d1996213785ac486866efcbfc404c1288ddea158a25e275b68e9f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:08a64ae1b7392ec280857e9ad0187b2557cc67ed5760424458ecd78b9003e11a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:08a64ae1b7392ec280857e9ad0187b2557cc67ed5760424458ecd78b9003e11a
-  rationale: Eliminates the dangling modifier with 'While he hikes', reads idiomatically, and causally links the
-    forest insect bite flaring up again to 'scratch'.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-88 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 733899a3dd7056ca2c4839773ff560cf26f66b78e4c9cdee92b47873bc11def2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:08a64ae1b7392ec280857e9ad0187b2557cc67ed5760424458ecd78b9003e11a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:08a64ae1b7392ec280857e9ad0187b2557cc67ed5760424458ecd78b9003e11a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:08a64ae1b7392ec280857e9ad0187b2557cc67ed5760424458ecd78b9003e11a
+  rationale: 'Independently reviewed and approved (pass 88): upgraded component cues (8 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='掻']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-63bb
+    occurrence: kvg:063bb-g1
+    labelClaim: visual-u624c-hand
+    authoredForm: 扌
+    crosswalk: null
   - structure: kv-63bb
     occurrence: kvg:063bb-g3
     labelClaim: visual-u53c8-again
@@ -55,4 +64,4 @@ story:
     authoredForm: 虫
     crosswalk: null
   fiction: true
-  textRevision: fa3c6649cc966fdccde692b1360919f5e2e8a7b3efc5854c44a59e950a7cb772
+  textRevision: d15a922410d269b09b670e6be1ccac6bb1f20b30cf1716d09708648202a2238d

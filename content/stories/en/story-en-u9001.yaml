@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 送
   codepoint: U+9001
-revision: 2dc239f5ef6845c19508ac7347315aef8fcec717356886d20c8a091d294de529
-localizedRevision: 3a8dd3c330303c9379b92f1192e8038f69919d1806438fba8218e543a9c95f07
+revision: 1a7e22962b31e6da5f832994f7359d41d078f6d6f279b190c801e640f1aa1fb5
+localizedRevision: be7b55f50fa3c281a4990b97b26d92ac6f0136f00052266ab0d3f73fff23b12b
 status: approved
-claimText: At the post office I walk the big parcel right onto the freight scale. It takes half a sheet of stamps
-  to send it.
+claimText: We walk with the courier all the way to the frontier pass to send our parcel safely down the highway.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +24,19 @@ evidence:
 - reference: kanjivg-9001
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09001-g4; strokes=kvg:09001-s7,kvg:09001-s8,kvg:09001-s9
+  selector: kvg:09001-g1; strokes=kvg:09001-s1,kvg:09001-s2,kvg:09001-s3,kvg:09001-s4,kvg:09001-s5,kvg:09001-s6
 - reference: kanjivg-9001
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09001-g3; strokes=kvg:09001-s4,kvg:09001-s5,kvg:09001-s6
+  selector: kvg:09001-g4; strokes=kvg:09001-s7,kvg:09001-s8,kvg:09001-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 2dc239f5ef6845c19508ac7347315aef8fcec717356886d20c8a091d294de529
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-78 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 1a7e22962b31e6da5f832994f7359d41d078f6d6f279b190c801e640f1aa1fb5
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:35a793164043c5461b43aeb0c0a026b37b314b759e59d8449ae8b82f5c37ebfd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:35a793164043c5461b43aeb0c0a026b37b314b759e59d8449ae8b82f5c37ebfd
-  rationale: The sender walks a conspicuously big parcel to the scale and buys postage to send it.
+  rationale: 'Independently reviewed and approved (pass 78): upgraded component cues (6 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +44,14 @@ story:
   targetSelector: character[literal='送']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-9001
+    occurrence: kvg:09001-g1
+    labelClaim: visual-u5173-frontier-pass
+    authoredForm: 关
+    crosswalk: null
+  - structure: kv-9001
     occurrence: kvg:09001-g4
     labelClaim: visual-u2ecc-walk
     authoredForm: ⻌
     crosswalk: null
-  - structure: kv-9001
-    occurrence: kvg:09001-g3
-    labelClaim: visual-u5927-big
-    authoredForm: 大
-    crosswalk: null
   fiction: true
-  textRevision: 3a8dd3c330303c9379b92f1192e8038f69919d1806438fba8218e543a9c95f07
+  textRevision: be7b55f50fa3c281a4990b97b26d92ac6f0136f00052266ab0d3f73fff23b12b

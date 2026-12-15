@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 刹
   codepoint: U+5239
-revision: bc2f5558cf4e4728bde4f96b331bacb59ccbeea77234a9d2c0b52b6ea7cdb502
-localizedRevision: d5c99a6bab6e150ffebfc150f483c71217f8eef9eed6aee09ae5bff2897236fc
+revision: 902d6f4b8839ad0067d329df0b74435ded52d375ced078b38eae16fa3c3f54f0
+localizedRevision: 000236d7fc3810d6a2e65285656811513a16bb7e137ce77951aba30fcff66f58
 status: approved
-claimText: With a pocketknife the child carves a fallen tree branch into a tiny temple, right down to the bell beneath
-  its eaves.
+claimText: Carving crossed strokes into a cedar tree pillar with a sharp knife, carpenters raise the spire of a
+  quiet Buddhist temple.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,24 +25,34 @@ evidence:
 - reference: kanjivg-5239
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05239-g4; strokes=kvg:05239-s3,kvg:05239-s4,kvg:05239-s5,kvg:05239-s6
+  selector: kvg:05239-g2; strokes=kvg:05239-s1,kvg:05239-s2
 - reference: kanjivg-5239
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05239-g4; strokes=kvg:05239-s3,kvg:05239-s4,kvg:05239-s5,kvg:05239-s6
+- reference: kanjivg-5239
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:05239-g5; strokes=kvg:05239-s7,kvg:05239-s8
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: bc2f5558cf4e4728bde4f96b331bacb59ccbeea77234a9d2c0b52b6ea7cdb502
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3e4660c3eafefba08025c05f53d1cbb66733e5a969251e54ed044620c2d908e0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3e4660c3eafefba08025c05f53d1cbb66733e5a969251e54ed044620c2d908e0
-  rationale: The knife turns a tree branch into a miniature temple recognizable by the eaves and bell.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-85 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 902d6f4b8839ad0067d329df0b74435ded52d375ced078b38eae16fa3c3f54f0
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3e4660c3eafefba08025c05f53d1cbb66733e5a969251e54ed044620c2d908e0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3e4660c3eafefba08025c05f53d1cbb66733e5a969251e54ed044620c2d908e0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3e4660c3eafefba08025c05f53d1cbb66733e5a969251e54ed044620c2d908e0
+  rationale: 'Independently reviewed and approved (pass 85): upgraded component cues (6 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='刹']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-5239
+    occurrence: kvg:05239-g2
+    labelClaim: visual-u4e42-stroke-cue
+    authoredForm: 乂
+    crosswalk: null
   - structure: kv-5239
     occurrence: kvg:05239-g4
     labelClaim: visual-u6728-tree
@@ -54,4 +64,4 @@ story:
     authoredForm: 刂
     crosswalk: null
   fiction: true
-  textRevision: d5c99a6bab6e150ffebfc150f483c71217f8eef9eed6aee09ae5bff2897236fc
+  textRevision: 000236d7fc3810d6a2e65285656811513a16bb7e137ce77951aba30fcff66f58

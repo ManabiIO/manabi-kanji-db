@@ -248,6 +248,39 @@ class CorpusScreenTests(unittest.TestCase):
         self.assertEqual(empty_stroke_bindings, [], f"empty stroke bindings in approved stories: {empty_stroke_bindings}")
         self.assertEqual(overlapping_strokes, [], f"overlapping stroke bindings in approved stories: {overlapping_strokes}")
 
+    def test_non_self_english_stories_avoid_retired_visual_labels(self):
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        retired_labels = {
+            "visual-u4e09-stroke-cue",
+            "visual-u5f61-stroke-cue",
+            "visual-u51ab-stroke-cue",
+            "visual-u4e0b-stroke-cue",
+            "visual-u4e0a-stroke-cue",
+            "visual-u5341-stroke-cue",
+            "visual-u4e8c-stroke-cue",
+            "visual-u516b-stroke-cue",
+            "visual-u5e7a-priority-drawing",
+            "visual-u5ddb-stroke-cue",
+            "visual-u897f-priority-drawing",
+            "visual-u9577-priority-drawing",
+            "visual-u8fb6-priority-drawing",
+            "visual-u7f36-priority-drawing",
+        }
+        root = Path(__file__).resolve().parents[1]
+        offenders = []
+        for path in sorted((root / "content/stories/en").glob("*.yaml")):
+            claim = load(path)
+            if claim.get("status") != "approved" or claim.get("kind") != "mnemonic" or claim.get("locale") != "en":
+                continue
+            literal = claim["subject"]["literal"]
+            for occ in claim["story"]["occurrences"]:
+                lid = occ["labelClaim"]
+                if lid in retired_labels and occ.get("authoredForm") != literal:
+                    offenders.append((literal, occ["occurrence"], lid))
+        self.assertEqual(offenders, [], f"non-self approved English stories bound retired visual labels: {offenders}")
+
     def test_compare_visible_cues_only_to_the_same_groups_meaning(self):
         left, right = self.card["cues"]
         self.assertEqual((left["label"], left["meaningLabel"]), ("tree", "wood"))

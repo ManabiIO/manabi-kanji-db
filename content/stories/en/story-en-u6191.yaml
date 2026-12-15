@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 憑
   codepoint: U+6191
-revision: 63500c7401d6730b078e68725582a68001dc6e22e0114a9758fd8dd982534b08
-localizedRevision: cc00bfb1e6380faea416bfa861bd49225657eb87d6e72962b11033b7a6e820b1
+revision: 54b4c03792733c2413f9f17a2f351f213f96a0ca082491ff50bc73ae27edeba1
+localizedRevision: 627e16090b36564476c4f86743aa817551a8d2f7334e93b1ddf18ec7a31d6779
 status: approved
-claimText: My heart leaps when the bridge board gives way. I rely on my horse to get us across, letting her choose
-  every step.
+claimText: Crossing a slick pass coated in winter ice with an anxious heart, the messenger knows he can rely on
+  his surefooted horse.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-6191
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:06191-g7; strokes=kvg:06191-s13,kvg:06191-s14,kvg:06191-s15,kvg:06191-s16
+  selector: kvg:06191-g2; strokes=kvg:06191-s1,kvg:06191-s2
 - reference: kanjivg-6191
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06191-g5; strokes=kvg:06191-s10,kvg:06191-s11,kvg:06191-s12,kvg:06191-s3,kvg:06191-s4,kvg:06191-s5,kvg:06191-s6,kvg:06191-s7,kvg:06191-s8,kvg:06191-s9
+- reference: kanjivg-6191
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06191-g7; strokes=kvg:06191-s13,kvg:06191-s14,kvg:06191-s15,kvg:06191-s16
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 63500c7401d6730b078e68725582a68001dc6e22e0114a9758fd8dd982534b08
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c8922e9de94709cca0ab031c11d95c27a96fd4f39f9d2029832eecf1df7ad6ea|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c8922e9de94709cca0ab031c11d95c27a96fd4f39f9d2029832eecf1df7ad6ea
-  rationale: The narrator's fear on the failing bridge makes dependence on the horse's judgment immediate.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-90 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 54b4c03792733c2413f9f17a2f351f213f96a0ca082491ff50bc73ae27edeba1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c8922e9de94709cca0ab031c11d95c27a96fd4f39f9d2029832eecf1df7ad6ea|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c8922e9de94709cca0ab031c11d95c27a96fd4f39f9d2029832eecf1df7ad6ea|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c8922e9de94709cca0ab031c11d95c27a96fd4f39f9d2029832eecf1df7ad6ea
+  rationale: 'Independently reviewed and approved (pass 90): upgraded component cues (14 -> 16/16 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='憑']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-6191
-    occurrence: kvg:06191-g7
-    labelClaim: visual-u5fc3-heart
-    authoredForm: 心
+    occurrence: kvg:06191-g2
+    labelClaim: visual-u51ab-ice
+    authoredForm: 冫
     crosswalk: null
   - structure: kv-6191
     occurrence: kvg:06191-g5
     labelClaim: visual-u99ac-horse
     authoredForm: 馬
     crosswalk: null
+  - structure: kv-6191
+    occurrence: kvg:06191-g7
+    labelClaim: visual-u5fc3-heart
+    authoredForm: 心
+    crosswalk: null
   fiction: true
-  textRevision: cc00bfb1e6380faea416bfa861bd49225657eb87d6e72962b11033b7a6e820b1
+  textRevision: 627e16090b36564476c4f86743aa817551a8d2f7334e93b1ddf18ec7a31d6779

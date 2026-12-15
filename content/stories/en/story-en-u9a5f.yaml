@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 驟
   codepoint: U+9A5F
-revision: d9637bcc72a356c5b28c0a36adcb66b694b659db6dba885a216cfacfe652f99f
-localizedRevision: 523ff506ad987b797e2adb8311d3dff2a93454d9de3b456f658708cba6aa29b0
+revision: 0766f46c22fd590b560b7d4dbf1aa6179577da6f05976533aa5fe52df53dbecf
+localizedRevision: 7ef1dbf5bd43cff294f863ec8e564882f44181768c746ea6223b8f8d52335a51
 status: approved
-claimText: The horse’s ears prick up. Suddenly it wheels around and races back to the stable.
+claimText: Before the startled person can take hold of the reins, the spirited horse bolts into a gallop quite suddenly.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,15 +28,19 @@ evidence:
 - reference: kanjivg-9a5f
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09a5f-g5; strokes=kvg:09a5f-s11,kvg:09a5f-s12,kvg:09a5f-s13,kvg:09a5f-s14,kvg:09a5f-s15,kvg:09a5f-s16
+  selector: kvg:09a5f-g4; strokes=kvg:09a5f-s11,kvg:09a5f-s12,kvg:09a5f-s13,kvg:09a5f-s14,kvg:09a5f-s15,kvg:09a5f-s16,kvg:09a5f-s17,kvg:09a5f-s18
+- reference: kanjivg-9a5f
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09a5f-g8; strokes=kvg:09a5f-s19,kvg:09a5f-s20
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: d9637bcc72a356c5b28c0a36adcb66b694b659db6dba885a216cfacfe652f99f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:67fc44698439bcef668e510e0d671203b8188f889cd0393639250ab5c563e6ec|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:67fc44698439bcef668e510e0d671203b8188f889cd0393639250ab5c563e6ec
-  rationale: A horse pricking its ears before abruptly bolting back to the stable causally and vividly retrieves
-    suddenly.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-94 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 0766f46c22fd590b560b7d4dbf1aa6179577da6f05976533aa5fe52df53dbecf
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:67fc44698439bcef668e510e0d671203b8188f889cd0393639250ab5c563e6ec|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:67fc44698439bcef668e510e0d671203b8188f889cd0393639250ab5c563e6ec|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:67fc44698439bcef668e510e0d671203b8188f889cd0393639250ab5c563e6ec
+  rationale: 'Independently reviewed and approved (pass 94): upgraded component cues (16 -> 20/24 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +53,14 @@ story:
     authoredForm: 馬
     crosswalk: null
   - structure: kv-9a5f
-    occurrence: kvg:09a5f-g5
-    labelClaim: visual-u8033-ear
-    authoredForm: 耳
+    occurrence: kvg:09a5f-g4
+    labelClaim: visual-u53d6-take
+    authoredForm: 取
+    crosswalk: null
+  - structure: kv-9a5f
+    occurrence: kvg:09a5f-g8
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
     crosswalk: null
   fiction: true
-  textRevision: 523ff506ad987b797e2adb8311d3dff2a93454d9de3b456f658708cba6aa29b0
+  textRevision: 7ef1dbf5bd43cff294f863ec8e564882f44181768c746ea6223b8f8d52335a51

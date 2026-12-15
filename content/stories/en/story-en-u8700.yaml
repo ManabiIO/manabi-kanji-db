@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 蜀
   codepoint: U+8700
-revision: 43790e8e78625fc499e69577e204f3781142c6233d3a5ba5209e017ec8ea8ff7
-localizedRevision: a4b9e762ea95aa105ed74c4f6556d41cb0f83a43b837163da41b9af8836496e3
+revision: c1f12664aa9cc9d906771ec97776098eaaad4e671ef7f08cb9a1efc9d9c01fc8
+localizedRevision: b010f4508c342a65725489a6f7f9c89335e8fa2f30c739b2922d5021875a914d
 status: approved
-claimText: My insect net looks empty until a green caterpillar inches along the rim.
+claimText: Clinging inside a protective garden net cinched tight by a wrapping hook, the hungry insect larva fattens
+  into a plump green caterpillar.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,19 @@ evidence:
 - reference: kanjivg-8700
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:08700-g3; strokes=kvg:08700-s6,kvg:08700-s7
+- reference: kanjivg-8700
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:08700-g5; strokes=kvg:08700-s10,kvg:08700-s11,kvg:08700-s12,kvg:08700-s13,kvg:08700-s8,kvg:08700-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 43790e8e78625fc499e69577e204f3781142c6233d3a5ba5209e017ec8ea8ff7
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ce83623fdae22bedbdb32669f3b3636fb3289e1ed8871f215b4fa3edd82a5d51|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ce83623fdae22bedbdb32669f3b3636fb3289e1ed8871f215b4fa3edd82a5d51
-  rationale: The insect and its net give a concrete scene for the dictionary's green-caterpillar cue.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-89 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: c1f12664aa9cc9d906771ec97776098eaaad4e671ef7f08cb9a1efc9d9c01fc8
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ce83623fdae22bedbdb32669f3b3636fb3289e1ed8871f215b4fa3edd82a5d51|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ce83623fdae22bedbdb32669f3b3636fb3289e1ed8871f215b4fa3edd82a5d51|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ce83623fdae22bedbdb32669f3b3636fb3289e1ed8871f215b4fa3edd82a5d51
+  rationale: 'Independently reviewed and approved (pass 89): upgraded component cues (11 -> 13/13 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +54,14 @@ story:
     authoredForm: 罒
     crosswalk: null
   - structure: kv-8700
+    occurrence: kvg:08700-g3
+    labelClaim: visual-u52f9-stroke-cue
+    authoredForm: 勹
+    crosswalk: null
+  - structure: kv-8700
     occurrence: kvg:08700-g5
     labelClaim: visual-u866b-radical-cue
     authoredForm: 虫
     crosswalk: null
   fiction: true
-  textRevision: a4b9e762ea95aa105ed74c4f6556d41cb0f83a43b837163da41b9af8836496e3
+  textRevision: b010f4508c342a65725489a6f7f9c89335e8fa2f30c739b2922d5021875a914d

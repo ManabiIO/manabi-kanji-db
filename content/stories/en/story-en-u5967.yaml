@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 奧
   codepoint: U+5967
-revision: 7a8df0ec605bf9c53eefbb5b7090b2024ffe8f942664a33abbdba7c1a509ffea
-localizedRevision: 357c2bacaaf481ec49089fecef98a69f2ddd358a224d32c413e98f25a5313f5d
+revision: ff27aa92cc511a0f1af36ae39c25620b4ef3bd309758b51ea2a7561dee36f86c
+localizedRevision: a9a55954991075390de4c32b25673c4fe5a02345d60a0daeaff808b0eb5ef832
 status: approved
-claimText: The big rice ball looks plain from the outside. A bite reveals a bright red plum hidden deep in the interior.
+claimText: Curtains hung on a big frame open at the bottom separate the public parlor from the house's quiet interior.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,18 +24,23 @@ evidence:
 - reference: kanjivg-5967
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05967-g5; strokes=kvg:05967-s10,kvg:05967-s5,kvg:05967-s6,kvg:05967-s7,kvg:05967-s8,kvg:05967-s9
+  selector: kvg:05967-g2; strokes=kvg:05967-s2,kvg:05967-s3
 - reference: kanjivg-5967
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05967-g3; strokes=kvg:05967-s10,kvg:05967-s4,kvg:05967-s5,kvg:05967-s6,kvg:05967-s7,kvg:05967-s8,kvg:05967-s9
+- reference: kanjivg-5967
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:05967-g6; strokes=kvg:05967-s11,kvg:05967-s12,kvg:05967-s13
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 7a8df0ec605bf9c53eefbb5b7090b2024ffe8f942664a33abbdba7c1a509ffea
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4d7768b2fbbb5a4a753ed6e6128ad75116c846c08d71eb35870caa321124db1b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4d7768b2fbbb5a4a753ed6e6128ad75116c846c08d71eb35870caa321124db1b
-  rationale: The big rice ball hides the plum at its center, showing what is deep in the interior.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-94 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: ff27aa92cc511a0f1af36ae39c25620b4ef3bd309758b51ea2a7561dee36f86c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4d7768b2fbbb5a4a753ed6e6128ad75116c846c08d71eb35870caa321124db1b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4d7768b2fbbb5a4a753ed6e6128ad75116c846c08d71eb35870caa321124db1b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4d7768b2fbbb5a4a753ed6e6128ad75116c846c08d71eb35870caa321124db1b
+  rationale: 'Independently reviewed and approved (pass 94): upgraded component cues (9 -> 12/13 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -43,9 +48,14 @@ story:
   targetSelector: character[literal='奧']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-5967
-    occurrence: kvg:05967-g5
-    labelClaim: visual-u7c73-radical-cue
-    authoredForm: 米
+    occurrence: kvg:05967-g2
+    labelClaim: visual-u5182-stroke-cue
+    authoredForm: 冂
+    crosswalk: null
+  - structure: kv-5967
+    occurrence: kvg:05967-g3
+    labelClaim: visual-u91c6-radical-cue
+    authoredForm: 釆
     crosswalk: null
   - structure: kv-5967
     occurrence: kvg:05967-g6
@@ -53,4 +63,4 @@ story:
     authoredForm: 大
     crosswalk: null
   fiction: true
-  textRevision: 357c2bacaaf481ec49089fecef98a69f2ddd358a224d32c413e98f25a5313f5d
+  textRevision: a9a55954991075390de4c32b25673c4fe5a02345d60a0daeaff808b0eb5ef832

@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 捩
   codepoint: U+6369
-revision: da687103e00bc9d2442a78c42939f49c138c52a41b0b01b6bc21d8453149b007
-localizedRevision: 79f5a9a1ea619b80570ed037d6ce588b23804be0a916ba968e77cc5184b51d2e
+revision: 8508d970b593ef82117b7d2f242dbfc2938a10a9e4221ed92b6e6a6371895f23
+localizedRevision: 7368fac1da6d03da11820c9293da2a95034b450e51158814beb32eab89549dfa
 status: approved
-claimText: A hand twists the door handle sideways. The rusted spindle gives a small squeak before the latch finally
-  moves.
+claimText: Gripping the big latched door handle with a firm hand, the mechanic gives the stuck bolt a sharp twist.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +29,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06369-g3; strokes=kvg:06369-s4,kvg:06369-s5,kvg:06369-s6,kvg:06369-s7
+- reference: kanjivg-6369
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06369-g4; strokes=kvg:06369-s10,kvg:06369-s8,kvg:06369-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: da687103e00bc9d2442a78c42939f49c138c52a41b0b01b6bc21d8453149b007
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4dc97f6caa571ec0ca98b07a12e536abb1839021716cd813f67efe02324dc324|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4dc97f6caa571ec0ca98b07a12e536abb1839021716cd813f67efe02324dc324
-  rationale: The hand twists the door handle and the stuck latch finally responds.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-88 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 8508d970b593ef82117b7d2f242dbfc2938a10a9e4221ed92b6e6a6371895f23
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4dc97f6caa571ec0ca98b07a12e536abb1839021716cd813f67efe02324dc324|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4dc97f6caa571ec0ca98b07a12e536abb1839021716cd813f67efe02324dc324|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4dc97f6caa571ec0ca98b07a12e536abb1839021716cd813f67efe02324dc324
+  rationale: 'Independently reviewed and approved (pass 88): upgraded component cues (7 -> 10/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +57,10 @@ story:
     labelClaim: visual-u6238-door
     authoredForm: 戸
     crosswalk: null
+  - structure: kv-6369
+    occurrence: kvg:06369-g4
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
   fiction: true
-  textRevision: 79f5a9a1ea619b80570ed037d6ce588b23804be0a916ba968e77cc5184b51d2e
+  textRevision: 7368fac1da6d03da11820c9293da2a95034b450e51158814beb32eab89549dfa

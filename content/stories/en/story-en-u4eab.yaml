@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 享
   codepoint: U+4EAB
-revision: f22f2c1ba6d950a0b0f34ea83ccc61cbc5af3c52730295cc34e7aadf1a2ef5cd
-localizedRevision: f23fdad00eee411adcb4aa3a40b2aecdd3ba2f9f9e20136d94bd0bb7075c73ea
+revision: 87ed1986b047b25ca54b7633b3e2319aab9e78ad7d532799e105e7d36d84ef1f
+localizedRevision: 2caf029d1a8f962709511119ec961a8e3bffbfcb915b67229f27b7066332b70a
 status: approved
-claimText: A child tips a spoonful of chocolate into her mouth and closes her eyes, enjoying it so much she forgets
-  the next bite.
+claimText: Once the festival hamper lid lifts off, the delighted child's eager mouth savors every warm pastry there
+  is to enjoy.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,24 +25,34 @@ evidence:
 - reference: kanjivg-4eab
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:04eab-g3; strokes=kvg:04eab-s3,kvg:04eab-s4,kvg:04eab-s5
+  selector: kvg:04eab-g1; strokes=kvg:04eab-s1,kvg:04eab-s2
 - reference: kanjivg-4eab
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04eab-g3; strokes=kvg:04eab-s3,kvg:04eab-s4,kvg:04eab-s5
+- reference: kanjivg-4eab
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:04eab-g4; strokes=kvg:04eab-s6,kvg:04eab-s7,kvg:04eab-s8
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer B
-  reviewedAt: '2026-12-03'
-  claimRevision: f22f2c1ba6d950a0b0f34ea83ccc61cbc5af3c52730295cc34e7aadf1a2ef5cd
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ce0ef7b77322719909049bd1baf115c9a771f58c008eb0024bdf388d4c00d8da|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ce0ef7b77322719909049bd1baf115c9a771f58c008eb0024bdf388d4c00d8da
-  rationale: The child uses her mouth to savor the chocolate, and her pause shows enjoyment.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-85 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 87ed1986b047b25ca54b7633b3e2319aab9e78ad7d532799e105e7d36d84ef1f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ce0ef7b77322719909049bd1baf115c9a771f58c008eb0024bdf388d4c00d8da|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ce0ef7b77322719909049bd1baf115c9a771f58c008eb0024bdf388d4c00d8da|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ce0ef7b77322719909049bd1baf115c9a771f58c008eb0024bdf388d4c00d8da
+  rationale: 'Independently reviewed and approved (pass 85): upgraded component cues (6 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='享']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-4eab
+    occurrence: kvg:04eab-g1
+    labelClaim: visual-u4ea0-lid
+    authoredForm: 亠
+    crosswalk: null
   - structure: kv-4eab
     occurrence: kvg:04eab-g3
     labelClaim: visual-u53e3-mouth
@@ -54,4 +64,4 @@ story:
     authoredForm: 子
     crosswalk: null
   fiction: true
-  textRevision: f23fdad00eee411adcb4aa3a40b2aecdd3ba2f9f9e20136d94bd0bb7075c73ea
+  textRevision: 2caf029d1a8f962709511119ec961a8e3bffbfcb915b67229f27b7066332b70a

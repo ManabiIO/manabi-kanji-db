@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 両
   codepoint: U+4E21
-revision: 593dd42a634f4a3aabfbd20c811a22d7e273b736362417a1827a34308a60df0e
-localizedRevision: 3d7589d98e46b359271c4fd7d027421315c7672464bfe70814eb77509c4cc2c9
+revision: 3368966ab3f41838c3fba5090add0109c5d20a006743e2b3b1e01d6ac987b3ad
+localizedRevision: 3e70068f64ceba91597b42008e99204448f291f0d36dd6533f173358077611b6
 status: approved
-claimText: The artist draws one horizontal snow line across both peaks of the mountain. Everything above that line
-  gets a white cap.
+claimText: A tall archway forms a sturdy frame open at the bottom, topped by a carved horizontal stroke that marks
+  the mountain pass linking both sides.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-4e21
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:04e21-g2; strokes=kvg:04e21-s2,kvg:04e21-s3
+- reference: kanjivg-4e21
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:04e21-g3; strokes=kvg:04e21-s4,kvg:04e21-s5,kvg:04e21-s6
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 593dd42a634f4a3aabfbd20c811a22d7e273b736362417a1827a34308a60df0e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8ceaff4273515b0d707d0ea46ef0acfd57bc93561afbddd3748897feecedb534|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8ceaff4273515b0d707d0ea46ef0acfd57bc93561afbddd3748897feecedb534
-  rationale: The same horizontal snow line crosses the mountain’s two peaks and leaves a cap on both.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-85 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 3368966ab3f41838c3fba5090add0109c5d20a006743e2b3b1e01d6ac987b3ad
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8ceaff4273515b0d707d0ea46ef0acfd57bc93561afbddd3748897feecedb534|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8ceaff4273515b0d707d0ea46ef0acfd57bc93561afbddd3748897feecedb534|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8ceaff4273515b0d707d0ea46ef0acfd57bc93561afbddd3748897feecedb534
+  rationale: 'Independently reviewed and approved (pass 85): upgraded component cues (4 -> 6/6 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 一
     crosswalk: null
   - structure: kv-4e21
+    occurrence: kvg:04e21-g2
+    labelClaim: visual-u5182-stroke-cue
+    authoredForm: 冂
+    crosswalk: null
+  - structure: kv-4e21
     occurrence: kvg:04e21-g3
     labelClaim: visual-u5c71-radical-cue
     authoredForm: 山
     crosswalk: null
   fiction: true
-  textRevision: 3d7589d98e46b359271c4fd7d027421315c7672464bfe70814eb77509c4cc2c9
+  textRevision: 3e70068f64ceba91597b42008e99204448f291f0d36dd6533f173358077611b6

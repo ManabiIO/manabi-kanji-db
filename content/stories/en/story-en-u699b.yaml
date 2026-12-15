@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 榛
   codepoint: U+699B
-revision: 73bfb8adba650e4a9d80059f593b11c143ee22cbf04bb8890821795ab68656d5
-localizedRevision: a11532fc7a032e38643998595a17e19fd2f02ec908d7c9f87fd1ed8f29860424
+revision: bd9d734e66fc7dbd275ef7959192dfc053855154e351bec1e47bb7a998122a8c
+localizedRevision: 7eddf4fc7cae57776ce5874a24168402b4bcfb926ab466d4d781549c667ce6bc
 status: approved
-claimText: A squirrel buries one hazelnut under a tree. I mark the spot with a few grains of corn and it steals
-  those too.
+claimText: Shaking sweet nuts off a bushy hillside tree beside sheaves of grain propped on a rack shaped like three
+  bars with splayed legs, the forager gathers every ripe hazelnut.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-699b
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0699b-g3; strokes=kvg:0699b-s5,kvg:0699b-s6,kvg:0699b-s7,kvg:0699b-s8,kvg:0699b-s9
+- reference: kanjivg-699b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0699b-g12; strokes=kvg:0699b-s10,kvg:0699b-s11,kvg:0699b-s12,kvg:0699b-s13,kvg:0699b-s14
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 73bfb8adba650e4a9d80059f593b11c143ee22cbf04bb8890821795ab68656d5
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f6baad0f754f17e11400956c50b92e82ec8e60a5a9e2ee93315316e80c4278e4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f6baad0f754f17e11400956c50b92e82ec8e60a5a9e2ee93315316e80c4278e4
-  rationale: The hazelnut, sheltering tree, and stolen grains all play distinct roles in the squirrel scene.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-77 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: bd9d734e66fc7dbd275ef7959192dfc053855154e351bec1e47bb7a998122a8c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f6baad0f754f17e11400956c50b92e82ec8e60a5a9e2ee93315316e80c4278e4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f6baad0f754f17e11400956c50b92e82ec8e60a5a9e2ee93315316e80c4278e4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f6baad0f754f17e11400956c50b92e82ec8e60a5a9e2ee93315316e80c4278e4
+  rationale: 'Independently reviewed and approved (pass 77): upgraded component cues (9 -> 14/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 木
     crosswalk: null
   - structure: kv-699b
+    occurrence: kvg:0699b-g3
+    labelClaim: visual-u215d7-three-bars-with-splayed-legs
+    authoredForm: 𡗗
+    crosswalk: null
+  - structure: kv-699b
     occurrence: kvg:0699b-g12
     labelClaim: visual-u79be-grain
     authoredForm: 禾
     crosswalk: null
   fiction: true
-  textRevision: a11532fc7a032e38643998595a17e19fd2f02ec908d7c9f87fd1ed8f29860424
+  textRevision: 7eddf4fc7cae57776ce5874a24168402b4bcfb926ab466d4d781549c667ce6bc

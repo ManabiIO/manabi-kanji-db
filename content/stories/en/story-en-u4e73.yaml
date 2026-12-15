@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 乳
   codepoint: U+4E73
-revision: 645d9156528b68f69b04665f2b1c79dafba32fac2eef6c4d0e0dfa80dcf3ef17
-localizedRevision: 1ac800531c9a2134ecacff0d1d8b023276030da16a18fe79b087b40358611328
+revision: e1c3c232e6a07936f734978bc845589f88abe40eeece2fd1c1443457d2a189f7
+localizedRevision: e42e6150a7f0b1662459281b830ac28ba1472fb4c0a30783de9b722b4ddd18fe
 status: approved
-claimText: A kitten hooks one claw into the child's sleeve while she pours the milk. When she sets down
-  the saucer, the kitten drinks until its whiskers turn white.
+claimText: When a playful kitten's tiny claw tugs a dangling toy fishhook above the crib, the waking child reaches
+  eagerly for a warm mug of fresh milk.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex editorial author (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,14 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:04e73-g3; strokes=kvg:04e73-s5,kvg:04e73-s6,kvg:04e73-s7
+- reference: kanjivg-4e73
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:04e73-g4; strokes=kvg:04e73-s8
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic reviewer (/root/history_joyo)
-  reviewedAt: '2026-12-04'
-  claimRevision: 645d9156528b68f69b04665f2b1c79dafba32fac2eef6c4d0e0dfa80dcf3ef17
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:47505bb06901255348242b274b2005f4aa8279ee8974a7ca91b3f12dbd17c52c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:47505bb06901255348242b274b2005f4aa8279ee8974a7ca91b3f12dbd17c52c
-  rationale: The four-stroke claw above the three-stroke child is present in the drawing and both are
-    active in the scene. The saucer and white residue on the kitten’s whiskers reinforce the target.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-87 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: e1c3c232e6a07936f734978bc845589f88abe40eeece2fd1c1443457d2a189f7
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:47505bb06901255348242b274b2005f4aa8279ee8974a7ca91b3f12dbd17c52c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:47505bb06901255348242b274b2005f4aa8279ee8974a7ca91b3f12dbd17c52c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:47505bb06901255348242b274b2005f4aa8279ee8974a7ca91b3f12dbd17c52c
+  rationale: 'Independently reviewed and approved (pass 87): upgraded component cues (7 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -54,5 +58,10 @@ story:
     labelClaim: visual-u5b50-child
     authoredForm: 子
     crosswalk: null
+  - structure: kv-4e73
+    occurrence: kvg:04e73-g4
+    labelClaim: visual-u4e59-fishhook
+    authoredForm: 乙
+    crosswalk: null
   fiction: true
-  textRevision: 1ac800531c9a2134ecacff0d1d8b023276030da16a18fe79b087b40358611328
+  textRevision: e42e6150a7f0b1662459281b830ac28ba1472fb4c0a30783de9b722b4ddd18fe
