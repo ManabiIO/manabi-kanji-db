@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 痰
   codepoint: U+75F0
-revision: e3fea0bfb69bcdd819b0539655914d9f6b92046f96b4552a59f1f92a16d78cd9
-localizedRevision: d8ae2e64bdca6574fdb90f672051a1e957acf7ff912fc56da2a29aed34606c5d
+revision: 9c18f9013ce815fc96edf7a4b2aedc9bfa36f849035c2f332f7df421aede7f2a
+localizedRevision: cee0590eab25c10ebc6c35639e0c86ed3eeb19c36a7983720c214a4a09e014da
 status: approved
-claimText: I’m sick in bed and my throat feels like it’s on fire. A cough finally loosens the phlegm.
+claimText: When a winter sickness makes his chest burn like two coals of fire stacked inside, he coughs up thick
+  phlegm and reaches for warm honey water.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:075f0-g3; strokes=kvg:075f0-s6,kvg:075f0-s7,kvg:075f0-s8,kvg:075f0-s9
+- reference: kanjivg-75f0
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:075f0-g4; strokes=kvg:075f0-s10,kvg:075f0-s11,kvg:075f0-s12,kvg:075f0-s13
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: e3fea0bfb69bcdd819b0539655914d9f6b92046f96b4552a59f1f92a16d78cd9
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:959a12e59ad021561792fecd2b7dc37a46d4a8bfa5dc006178b89c94ba92a1e1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:959a12e59ad021561792fecd2b7dc37a46d4a8bfa5dc006178b89c94ba92a1e1
-  rationale: Sickness and a burning throat lead to a concrete instance of coughing up phlegm.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-26 Story Reviewer (6324ed56))
+  reviewedAt: '2026-12-14'
+  claimRevision: 9c18f9013ce815fc96edf7a4b2aedc9bfa36f849035c2f332f7df421aede7f2a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:959a12e59ad021561792fecd2b7dc37a46d4a8bfa5dc006178b89c94ba92a1e1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:959a12e59ad021561792fecd2b7dc37a46d4a8bfa5dc006178b89c94ba92a1e1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:959a12e59ad021561792fecd2b7dc37a46d4a8bfa5dc006178b89c94ba92a1e1
+  rationale: 'Independently reviewed and approved (pass 26): upgraded component cues (9/13 -> 13/13 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -52,5 +58,10 @@ story:
     labelClaim: visual-u706b-fire
     authoredForm: 火
     crosswalk: null
+  - structure: kv-75f0
+    occurrence: kvg:075f0-g4
+    labelClaim: visual-u706b-fire
+    authoredForm: 火
+    crosswalk: null
   fiction: true
-  textRevision: d8ae2e64bdca6574fdb90f672051a1e957acf7ff912fc56da2a29aed34606c5d
+  textRevision: cee0590eab25c10ebc6c35639e0c86ed3eeb19c36a7983720c214a4a09e014da

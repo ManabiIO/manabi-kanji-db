@@ -5,11 +5,11 @@ subject:
   type: character
   literal: 臂
   codepoint: U+81C2
-revision: 91b4d8137b4f771707867131bdbe738c9f06a8a9d9c9243c0960732efb82c81a
-localizedRevision: 171141d5996816dcac24d2383f9cd1be5d9065b27936926450427ed41612d1be
+revision: f0476f2bc25e5e6e64b8527ebe55a110bf9b6eb9212375f80579483ca20ded41
+localizedRevision: a3106a6ed3ed939599c69ac55b258d7251ff11d69af5809c2f0a5dff7d805a26
 status: approved
-claimText: Ducking under the café awning with both hands full, she mouths a silent hello and bumps the swinging
-  door open with the bare flesh of her bent elbow.
+claimText: Standing beneath the dojo awning after ten rapid archery draws, the archer lifts his elbow toward his
+  mouth to blow gently on the bowstring-stung flesh.
 targetLanguage: ja
 locale: en
 author:
@@ -33,14 +33,22 @@ evidence:
 - reference: kanjivg-81c2
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
+  selector: kvg:081c2-g7; strokes=kvg:081c2-s10,kvg:081c2-s11,kvg:081c2-s7,kvg:081c2-s8,kvg:081c2-s9
+- reference: kanjivg-81c2
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:081c2-g10; strokes=kvg:081c2-s12,kvg:081c2-s13
+- reference: kanjivg-81c2
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
   selector: kvg:081c2-g11; strokes=kvg:081c2-s14,kvg:081c2-s15,kvg:081c2-s16,kvg:081c2-s17
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (Pass-11 Re-Reviewer (35d5574d))
+  reviewer: Antigravity independent editorial reviewer agent (Pass-28 Story Reviewer (32a3d78e))
   reviewedAt: '2026-12-14'
-  claimRevision: 91b4d8137b4f771707867131bdbe738c9f06a8a9d9c9243c0960732efb82c81a
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58ac6f1a9da2cef1c0fef55d4f61d874e82b0bfcb93e4be372c5999c66f788b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58ac6f1a9da2cef1c0fef55d4f61d874e82b0bfcb93e4be372c5999c66f788b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58ac6f1a9da2cef1c0fef55d4f61d874e82b0bfcb93e4be372c5999c66f788b0
-  rationale: 'Independently reviewed and approved (pass 11): upgraded component cues (6/17 -> 10/17 strokes) and
+  claimRevision: f0476f2bc25e5e6e64b8527ebe55a110bf9b6eb9212375f80579483ca20ded41
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58ac6f1a9da2cef1c0fef55d4f61d874e82b0bfcb93e4be372c5999c66f788b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58ac6f1a9da2cef1c0fef55d4f61d874e82b0bfcb93e4be372c5999c66f788b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58ac6f1a9da2cef1c0fef55d4f61d874e82b0bfcb93e4be372c5999c66f788b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58ac6f1a9da2cef1c0fef55d4f61d874e82b0bfcb93e4be372c5999c66f788b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58ac6f1a9da2cef1c0fef55d4f61d874e82b0bfcb93e4be372c5999c66f788b0
+  rationale: 'Independently reviewed and approved (pass 28): upgraded component cues (10/17 -> 17/17 strokes) and
     prose clarity.'
 story:
   locale: en
@@ -59,9 +67,23 @@ story:
     authoredForm: 口
     crosswalk: null
   - structure: kv-81c2
+    occurrence: kvg:081c2-g7
+    labelClaim: visual-u7acb-ka-radical
+    authoredForm: 立
+    crosswalk: null
+  - structure: kv-81c2
+    occurrence: kvg:081c2-g10
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  - structure: kv-81c2
     occurrence: kvg:081c2-g11
     labelClaim: visual-u6708-flesh
-    authoredForm: 月
-    crosswalk: null
+    authoredForm: 肉
+    crosswalk:
+      fromCodepoint: U+6708
+      toCodepoint: U+8089
+      sourceAttribute: original
+      reference: kanjivg-81c2
   fiction: true
-  textRevision: 171141d5996816dcac24d2383f9cd1be5d9065b27936926450427ed41612d1be
+  textRevision: a3106a6ed3ed939599c69ac55b258d7251ff11d69af5809c2f0a5dff7d805a26

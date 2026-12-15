@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 飜
   codepoint: U+98DC
-revision: ea5c53518d023519237d51c1372bc90618d8c11061dc0d52be40cf6a08533c14
-localizedRevision: 7a14049cfbc7e664ce02e83b342a62e327895e0ac329c51393c047241e4c7d35
+revision: e0be043bc019aa7ed558bbd05da54e04620451ae272e77d6e73af4a36bc0accd
+localizedRevision: 9b25cb3187590620077112d4e4b1f100d5c7b539562a2dc1ce6afa5a67331850
 status: approved
-claimText: I count to ten and flip the bowl over. A perfect dome of rice slides onto the plate.
+claimText: After steaming fresh rice harvested from the terraced rice field, the cook packs a wooden bowl and flips
+  it over so a neat white dome slides onto the plate.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,18 +29,15 @@ evidence:
 - reference: kanjivg-98dc
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:098dc-g10; strokes=kvg:098dc-s18
-- reference: kanjivg-98dc
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:098dc-g12; strokes=kvg:098dc-s19
+  selector: kvg:098dc-g5; strokes=kvg:098dc-s10,kvg:098dc-s11,kvg:098dc-s12,kvg:098dc-s8,kvg:098dc-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
+  reviewer: Antigravity independent editorial reviewer agent (Pass-23 Story Reviewer (b5a7db74))
   reviewedAt: '2026-12-14'
-  claimRevision: ea5c53518d023519237d51c1372bc90618d8c11061dc0d52be40cf6a08533c14
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d79adff50255247cbe0a49c5908f0cfe6f0a787d9ff0aa87e33cbc38e9467b5a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d79adff50255247cbe0a49c5908f0cfe6f0a787d9ff0aa87e33cbc38e9467b5a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d79adff50255247cbe0a49c5908f0cfe6f0a787d9ff0aa87e33cbc38e9467b5a
-  rationale: Counting to ten before inverting a bowl of rice uses rice and the split ten cue to retrieve flip over.
+  claimRevision: e0be043bc019aa7ed558bbd05da54e04620451ae272e77d6e73af4a36bc0accd
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d79adff50255247cbe0a49c5908f0cfe6f0a787d9ff0aa87e33cbc38e9467b5a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d79adff50255247cbe0a49c5908f0cfe6f0a787d9ff0aa87e33cbc38e9467b5a
+  rationale: 'Independently reviewed and approved (pass 23): upgraded component cues (8/21 -> 11/21 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -52,14 +50,9 @@ story:
     authoredForm: 米
     crosswalk: null
   - structure: kv-98dc
-    occurrence: kvg:098dc-g10
-    labelClaim: visual-u5341-ten
-    authoredForm: 十
-    crosswalk: null
-  - structure: kv-98dc
-    occurrence: kvg:098dc-g12
-    labelClaim: visual-u5341-ten
-    authoredForm: 十
+    occurrence: kvg:098dc-g5
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
     crosswalk: null
   fiction: true
-  textRevision: 7a14049cfbc7e664ce02e83b342a62e327895e0ac329c51393c047241e4c7d35
+  textRevision: 9b25cb3187590620077112d4e4b1f100d5c7b539562a2dc1ce6afa5a67331850

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 疎
   codepoint: U+758E
-revision: 4eaed729b010a3c0e3f5d28d20347b8e0fea70edf5aa510cb5c6ef4dea976b98
-localizedRevision: 62fb4a2157891c1f4a5d8c90ac540d72ea56d79f125f333a4e6017ea41bbac86
+revision: df1e7dc4891c884e32f5e8cee040abb6d067a79debcc567c71571d767775caa0
+localizedRevision: 321d43ee3f0043f0069a972a31a7f4f8801e9b9be2fd4c938f0fbaaa6c30e5f8
 status: approved
-claimText: The person at the cave mouth used to welcome visitors. Today he shuns them all, turning his back whenever
-  footsteps approach.
+claimText: After a bitter oracle warns of bad luck, a superstitious person drops a tied bundle of letters on the
+  porch and begins to shun his old friend.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-758e
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0758e-g6; strokes=kvg:0758e-s7,kvg:0758e-s8,kvg:0758e-s9
+  selector: kvg:0758e-g2; strokes=kvg:0758e-s2,kvg:0758e-s3
 - reference: kanjivg-758e
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0758e-g3; strokes=kvg:0758e-s4,kvg:0758e-s5
+- reference: kanjivg-758e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0758e-g4; strokes=kvg:0758e-s10,kvg:0758e-s11,kvg:0758e-s12,kvg:0758e-s6,kvg:0758e-s7,kvg:0758e-s8,kvg:0758e-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 4eaed729b010a3c0e3f5d28d20347b8e0fea70edf5aa510cb5c6ef4dea976b98
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:93f56b13fc774451fbf6c33eb9f013d7fc5edd7dd402cc63bcf5fdcb8fc32348|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:93f56b13fc774451fbf6c33eb9f013d7fc5edd7dd402cc63bcf5fdcb8fc32348
-  rationale: The person at the cave mouth used to welcome visitors. Turning away each time now shows active shunning.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-23 Story Reviewer (b5a7db74))
+  reviewedAt: '2026-12-14'
+  claimRevision: df1e7dc4891c884e32f5e8cee040abb6d067a79debcc567c71571d767775caa0
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:93f56b13fc774451fbf6c33eb9f013d7fc5edd7dd402cc63bcf5fdcb8fc32348|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:93f56b13fc774451fbf6c33eb9f013d7fc5edd7dd402cc63bcf5fdcb8fc32348|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:93f56b13fc774451fbf6c33eb9f013d7fc5edd7dd402cc63bcf5fdcb8fc32348
+  rationale: 'Independently reviewed and approved (pass 23): upgraded component cues (5/12 -> 11/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='疎']/reading_meaning/rmgroup[1]/meaning[4]
   occurrences:
   - structure: kv-758e
-    occurrence: kvg:0758e-g6
-    labelClaim: visual-u53e3-mouth
-    authoredForm: 口
+    occurrence: kvg:0758e-g2
+    labelClaim: visual-u535c-ka-radical
+    authoredForm: 卜
     crosswalk: null
   - structure: kv-758e
     occurrence: kvg:0758e-g3
     labelClaim: visual-u4eba-person
     authoredForm: 人
     crosswalk: null
+  - structure: kv-758e
+    occurrence: kvg:0758e-g4
+    labelClaim: visual-u675f-bundle
+    authoredForm: 束
+    crosswalk: null
   fiction: true
-  textRevision: 62fb4a2157891c1f4a5d8c90ac540d72ea56d79f125f333a4e6017ea41bbac86
+  textRevision: 321d43ee3f0043f0069a972a31a7f4f8801e9b9be2fd4c938f0fbaaa6c30e5f8

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 膜
   codepoint: U+819C
-revision: db82f8a73a62a3062ab0a785acee3566426752f2fa9f14c85cf9827c96e314ac
-localizedRevision: 1e01a611606760c1a96d1990d5810a8cc74319300e4770dbf4d1373b4b36e5c5
+revision: 59aabc2cbd7dbb2e506175af2b1b774415304d780b0d203e11d63b822426ecfc
+localizedRevision: 1196508d440743793e952ff41ed425f4924d76e20cdf30988f9d81a180f2bd1e
 status: approved
-claimText: Sunlight shows the thin membrane stretched over the model’s flesh. The student can see the outline of
-  a blood vessel through it.
+claimText: Sitting on the warm grass in the morning sun while peeling a big grapefruit, she pulls back the thin
+  translucent membrane clinging to the juicy flesh.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-819c
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0819c-g3; strokes=kvg:0819c-s5,kvg:0819c-s6,kvg:0819c-s7
+- reference: kanjivg-819c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0819c-g5; strokes=kvg:0819c-s10,kvg:0819c-s11,kvg:0819c-s8,kvg:0819c-s9
+- reference: kanjivg-819c
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:0819c-g6; strokes=kvg:0819c-s12,kvg:0819c-s13,kvg:0819c-s14
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: db82f8a73a62a3062ab0a785acee3566426752f2fa9f14c85cf9827c96e314ac
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:53e9bb37c34d1bfe74571c5229588345528256d58677148f17ed9e27e7eb8af9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:53e9bb37c34d1bfe74571c5229588345528256d58677148f17ed9e27e7eb8af9
-  rationale: Sunlight reveals an underlying vessel through the thin layer over the model's flesh.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-26 Story Reviewer (6324ed56))
+  reviewedAt: '2026-12-14'
+  claimRevision: 59aabc2cbd7dbb2e506175af2b1b774415304d780b0d203e11d63b822426ecfc
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:53e9bb37c34d1bfe74571c5229588345528256d58677148f17ed9e27e7eb8af9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:53e9bb37c34d1bfe74571c5229588345528256d58677148f17ed9e27e7eb8af9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:53e9bb37c34d1bfe74571c5229588345528256d58677148f17ed9e27e7eb8af9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:53e9bb37c34d1bfe74571c5229588345528256d58677148f17ed9e27e7eb8af9
+  rationale: 'Independently reviewed and approved (pass 26): upgraded component cues (8/14 -> 14/14 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -46,12 +55,26 @@ story:
   - structure: kv-819c
     occurrence: kvg:0819c-g1
     labelClaim: visual-u6708-flesh
-    authoredForm: 月
+    authoredForm: 肉
+    crosswalk:
+      fromCodepoint: U+6708
+      toCodepoint: U+8089
+      sourceAttribute: original
+      reference: kanjivg-819c
+  - structure: kv-819c
+    occurrence: kvg:0819c-g3
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
     crosswalk: null
   - structure: kv-819c
     occurrence: kvg:0819c-g5
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
+  - structure: kv-819c
+    occurrence: kvg:0819c-g6
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
   fiction: true
-  textRevision: 1e01a611606760c1a96d1990d5810a8cc74319300e4770dbf4d1373b4b36e5c5
+  textRevision: 1196508d440743793e952ff41ed425f4924d76e20cdf30988f9d81a180f2bd1e

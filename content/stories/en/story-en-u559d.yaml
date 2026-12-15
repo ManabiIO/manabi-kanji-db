@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 喝
   codepoint: U+559D
-revision: 4aa66c7a8a35a4a53128437be6192d3b73a4cc0ed2a4b88822948acbcc44f98d
-localizedRevision: be56940ab6fb9167bf0697b2070f180ffc5699053c67dd60d8c32e315ec759d4
+revision: 6d26c71e2e47f907171c652f1781004b1d54a7a9517170f73b5f5c243d035b98
+localizedRevision: a01aced2d9b67d81648e69759c6676f5e03d4ab4baa81e9e32141da5335b2d66
 status: approved
-claimText: A person steals a bun from the cooling rack. The baker opens her mouth to scold him before he can swallow.
+claimText: Catching a careless person napping in the midday sun while the bread burns, the baker opens his mouth
+  to scold him loudly.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,19 @@ evidence:
 - reference: kanjivg-559d
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0559d-g3; strokes=kvg:0559d-s4,kvg:0559d-s5,kvg:0559d-s6,kvg:0559d-s7
+- reference: kanjivg-559d
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0559d-g7; strokes=kvg:0559d-s10,kvg:0559d-s11
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 4aa66c7a8a35a4a53128437be6192d3b73a4cc0ed2a4b88822948acbcc44f98d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:632bd97088f9ff00b60c96d730985dd557aa79d4f373ddbb29c3a2423b802b2b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:632bd97088f9ff00b60c96d730985dd557aa79d4f373ddbb29c3a2423b802b2b
-  rationale: The person’s stolen bun gives the baker’s immediate scolding a specific cause.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-24 Story Reviewer (fec7499c))
+  reviewedAt: '2026-12-14'
+  claimRevision: 6d26c71e2e47f907171c652f1781004b1d54a7a9517170f73b5f5c243d035b98
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:632bd97088f9ff00b60c96d730985dd557aa79d4f373ddbb29c3a2423b802b2b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:632bd97088f9ff00b60c96d730985dd557aa79d4f373ddbb29c3a2423b802b2b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:632bd97088f9ff00b60c96d730985dd557aa79d4f373ddbb29c3a2423b802b2b
+  rationale: 'Independently reviewed and approved (pass 24): upgraded component cues (5/11 -> 9/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +54,14 @@ story:
     authoredForm: 口
     crosswalk: null
   - structure: kv-559d
+    occurrence: kvg:0559d-g3
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-559d
     occurrence: kvg:0559d-g7
     labelClaim: visual-u4eba-person
     authoredForm: 人
     crosswalk: null
   fiction: true
-  textRevision: be56940ab6fb9167bf0697b2070f180ffc5699053c67dd60d8c32e315ec759d4
+  textRevision: a01aced2d9b67d81648e69759c6676f5e03d4ab4baa81e9e32141da5335b2d66

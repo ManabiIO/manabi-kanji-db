@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 苦
   codepoint: U+82E6
-revision: 60bbcad0f1cdc9cb30c7fd3584070bf6aa2cd29d1c106f54041b598a1744a505
-localizedRevision: b0ad34f4c786f006a1919c0a2444f410da9a9da27c53f690a55c85bb4b3319e2
+revision: 2709ddb752b6a804f880cddc0f4c1e018219cce7a99a1afeaaca70d5f78e8179
+localizedRevision: 2d3f4b052dbf6991a0f9cf888515b6065dbe6795fdae5319c02e46874437daba
 status: approved
-claimText: The rabbit stuffs its mouth with the wrong grass. One bitter bite and every blade comes straight back
-  out.
+claimText: Steeping ten freshly picked blades of wild meadow grass in hot water, the apprentice takes one sip, grimaces
+  at how sharply bitter it tastes, and hurries to rinse his mouth.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-82e6
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:082e6-g3; strokes=kvg:082e6-s4,kvg:082e6-s5
+- reference: kanjivg-82e6
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:082e6-g4; strokes=kvg:082e6-s6,kvg:082e6-s7,kvg:082e6-s8
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 60bbcad0f1cdc9cb30c7fd3584070bf6aa2cd29d1c106f54041b598a1744a505
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eb6fabe568efd9aaed81b62e878ef4af6faece8ec38141fda2f51d5e521297f0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eb6fabe568efd9aaed81b62e878ef4af6faece8ec38141fda2f51d5e521297f0
-  rationale: The rabbit’s mouth rejects the grassy bite immediately, making bitter a sensed property of the plant.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-24 Story Reviewer (fec7499c))
+  reviewedAt: '2026-12-14'
+  claimRevision: 2709ddb752b6a804f880cddc0f4c1e018219cce7a99a1afeaaca70d5f78e8179
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eb6fabe568efd9aaed81b62e878ef4af6faece8ec38141fda2f51d5e521297f0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eb6fabe568efd9aaed81b62e878ef4af6faece8ec38141fda2f51d5e521297f0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eb6fabe568efd9aaed81b62e878ef4af6faece8ec38141fda2f51d5e521297f0
+  rationale: 'Independently reviewed and approved (pass 24): upgraded component cues (6/8 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 艹
     crosswalk: null
   - structure: kv-82e6
+    occurrence: kvg:082e6-g3
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  - structure: kv-82e6
     occurrence: kvg:082e6-g4
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
   fiction: true
-  textRevision: b0ad34f4c786f006a1919c0a2444f410da9a9da27c53f690a55c85bb4b3319e2
+  textRevision: 2d3f4b052dbf6991a0f9cf888515b6065dbe6795fdae5319c02e46874437daba

@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 度
   codepoint: U+5EA6
-revision: 8b067fe3f688ca69cc2df7f2d1e96b4c0882a7020e1a8d1915e1a90f880e8e7f
-localizedRevision: 9fbcd3c2ae0aafa55a034c2e0cbf5b429f60500b02eed99f16c32a266e8ae68a
+revision: e45706df50c7980eb1ed23d5cbe6dc14d4f07eab836066be5f67b3af35ae280a
+localizedRevision: 2fddd75b08fdcca1ba0c3a04b6ac9b056c73eacb8c50f49f8090c32d221a2045
 status: approved
-claimText: Under the picnic shelter the thermometer reads ten degrees. Outside, even the butter has gone stiff.
+claimText: Stepping inside the weather shelter to check the thermometer again, she sees the needle has climbed right
+  back to twenty degrees.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,19 @@ evidence:
 - reference: kanjivg-5ea6
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05ea6-g5; strokes=kvg:05ea6-s4,kvg:05ea6-s5
+  selector: kvg:05ea6-g4; strokes=kvg:05ea6-s4,kvg:05ea6-s5,kvg:05ea6-s6,kvg:05ea6-s7
+- reference: kanjivg-5ea6
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05ea6-g6; strokes=kvg:05ea6-s8,kvg:05ea6-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 8b067fe3f688ca69cc2df7f2d1e96b4c0882a7020e1a8d1915e1a90f880e8e7f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f761e1aaa2c48d25d0ad399bf6775cd7348a1a79953ef21391655b9cf3939375|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f761e1aaa2c48d25d0ad399bf6775cd7348a1a79953ef21391655b9cf3939375
-  rationale: Ten on the shelter thermometer makes degrees a displayed temperature, reinforced by the stiff butter.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-29 Story Reviewer (19c583c2))
+  reviewedAt: '2026-12-14'
+  claimRevision: e45706df50c7980eb1ed23d5cbe6dc14d4f07eab836066be5f67b3af35ae280a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f761e1aaa2c48d25d0ad399bf6775cd7348a1a79953ef21391655b9cf3939375|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f761e1aaa2c48d25d0ad399bf6775cd7348a1a79953ef21391655b9cf3939375|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f761e1aaa2c48d25d0ad399bf6775cd7348a1a79953ef21391655b9cf3939375
+  rationale: 'Independently reviewed and approved (pass 29): upgraded component cues (5/9 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +54,14 @@ story:
     authoredForm: 广
     crosswalk: null
   - structure: kv-5ea6
-    occurrence: kvg:05ea6-g5
-    labelClaim: visual-u5341-ten
-    authoredForm: 十
+    occurrence: kvg:05ea6-g4
+    labelClaim: visual-u5eff-twenty
+    authoredForm: 廿
+    crosswalk: null
+  - structure: kv-5ea6
+    occurrence: kvg:05ea6-g6
+    labelClaim: visual-u53c8-again
+    authoredForm: 又
     crosswalk: null
   fiction: true
-  textRevision: 9fbcd3c2ae0aafa55a034c2e0cbf5b429f60500b02eed99f16c32a266e8ae68a
+  textRevision: 2fddd75b08fdcca1ba0c3a04b6ac9b056c73eacb8c50f49f8090c32d221a2045

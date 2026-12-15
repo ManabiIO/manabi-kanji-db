@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 伸
   codepoint: U+4F38
-revision: 1cf3c3e1838bc9e77020c71c88a04786fba0a0e5416e595fcf5d6eed4e8dcc74
-localizedRevision: 45d65ce20decd31c898cc68da89b0c1833ae7fe5635c5ad3ef9b3b7babeba806
+revision: f46bb6248c2cc03f6c07c7520e6da30cdef4f7b33c8af9b2276baa94b7d515c3
+localizedRevision: 812da6bccd1b9d825444b2765dc9c51f69b5f267ae01b6a57804a3a60e49f46a
 status: approved
-claimText: A person stretches upward to add a vertical stroke above her old height mark. She can reach farther up
-  the wall this year.
+claimText: Basking in the morning sun beside the doorframe’s height chart, a growing person reaches up on tiptoe
+  to stretch past the top vertical stroke of chalk.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-4f38
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:04f38-g3; strokes=kvg:04f38-s3,kvg:04f38-s4,kvg:04f38-s5,kvg:04f38-s6
+- reference: kanjivg-4f38
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:04f38-g4; strokes=kvg:04f38-s7
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 1cf3c3e1838bc9e77020c71c88a04786fba0a0e5416e595fcf5d6eed4e8dcc74
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4467df96ae85cc7b7675e400b78bae4e855ea592d4d30249d6b494add550f14c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4467df96ae85cc7b7675e400b78bae4e855ea592d4d30249d6b494add550f14c
-  rationale: The higher reach gives the learner a specific stretching action and a line showing the result.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-25 Story Reviewer (61f7443f))
+  reviewedAt: '2026-12-14'
+  claimRevision: f46bb6248c2cc03f6c07c7520e6da30cdef4f7b33c8af9b2276baa94b7d515c3
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4467df96ae85cc7b7675e400b78bae4e855ea592d4d30249d6b494add550f14c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4467df96ae85cc7b7675e400b78bae4e855ea592d4d30249d6b494add550f14c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4467df96ae85cc7b7675e400b78bae4e855ea592d4d30249d6b494add550f14c
+  rationale: 'Independently reviewed and approved (pass 25): upgraded component cues (3/7 -> 7/7 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 亻
     crosswalk: null
   - structure: kv-4f38
+    occurrence: kvg:04f38-g3
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-4f38
     occurrence: kvg:04f38-g4
     labelClaim: visual-u4e28-stroke-cue
     authoredForm: 丨
     crosswalk: null
   fiction: true
-  textRevision: 45d65ce20decd31c898cc68da89b0c1833ae7fe5635c5ad3ef9b3b7babeba806
+  textRevision: 812da6bccd1b9d825444b2765dc9c51f69b5f267ae01b6a57804a3a60e49f46a

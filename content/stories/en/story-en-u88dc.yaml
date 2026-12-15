@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 補
   codepoint: U+88DC
-revision: d014ed27adc0409e21251094a4e9ebeadc896754b6ac89388bd4353f6e78a790
-localizedRevision: 7d21b53568fa0171451beb362e13e548f32391f95aa2cbd8496f009fa8bad035
+revision: e6a62cd4dd8c4bee6483ecea8ffd808f3d1e19c12fd377de5453143f681a9a37
+localizedRevision: ee3018f66da7dab97dc5d1470be8269d215d232d0af0d51d0b281de2f217f314
 status: approved
-claimText: A camper uses her spare clothing to supplement the thin blanket. She lays a second sweater over her feet
-  before the light goes out.
+claimText: Packing warm winter clothing for a mountain trip for the first time, she adds an extra wool vest to supplement
+  her thin coat.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,15 @@ evidence:
 - reference: kanjivg-88dc
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:088dc-g3; strokes=kvg:088dc-s10,kvg:088dc-s11,kvg:088dc-s7,kvg:088dc-s8,kvg:088dc-s9
+  selector: kvg:088dc-g2; strokes=kvg:088dc-s10,kvg:088dc-s11,kvg:088dc-s12,kvg:088dc-s6,kvg:088dc-s7,kvg:088dc-s8,kvg:088dc-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: d014ed27adc0409e21251094a4e9ebeadc896754b6ac89388bd4353f6e78a790
+  reviewer: Antigravity independent editorial reviewer agent (Pass-29 Story Reviewer (19c583c2))
+  reviewedAt: '2026-12-14'
+  claimRevision: e6a62cd4dd8c4bee6483ecea8ffd808f3d1e19c12fd377de5453143f681a9a37
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1b94eaf4d303e36d70bbe3c98a894e1fc0fea8d474e329f9565d05f12a8ae75d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1b94eaf4d303e36d70bbe3c98a894e1fc0fea8d474e329f9565d05f12a8ae75d
-  rationale: The camper uses clothing to add the warmth the thin blanket lacks.
+  rationale: 'Independently reviewed and approved (pass 29): upgraded component cues (10/12 -> 12/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -46,12 +47,16 @@ story:
   - structure: kv-88dc
     occurrence: kvg:088dc-g1
     labelClaim: visual-u8863-radical-cue
-    authoredForm: 衤
-    crosswalk: null
+    authoredForm: 衣
+    crosswalk:
+      fromCodepoint: U+8864
+      toCodepoint: U+8863
+      sourceAttribute: original
+      reference: kanjivg-88dc
   - structure: kv-88dc
-    occurrence: kvg:088dc-g3
-    labelClaim: visual-u7528-radical-cue
-    authoredForm: 用
+    occurrence: kvg:088dc-g2
+    labelClaim: visual-u752b-for-the-first-time
+    authoredForm: 甫
     crosswalk: null
   fiction: true
-  textRevision: 7d21b53568fa0171451beb362e13e548f32391f95aa2cbd8496f009fa8bad035
+  textRevision: ee3018f66da7dab97dc5d1470be8269d215d232d0af0d51d0b281de2f217f314

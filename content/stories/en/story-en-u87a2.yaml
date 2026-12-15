@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 螢
   codepoint: U+87A2
-revision: dcb840b2e3a07525e24c2fecf48e1798f3f2204adfb955974d302e82ac3fa788
-localizedRevision: 434c8ea5ff8c000796db4abb1539708c4a8ff3737fc6360eccef2f285a0d44f1
+revision: cf60f44be681ef101770fd1fe6f073836d7c033091b2e51d05965b1eee9154cf
+localizedRevision: b14dbd135d6b80804bcdef9a798e8dca7e8f3a92c7b203f6d6a25d4fc6a990ed
 status: approved
-claimText: A speck of green fire drifts over the reeds. When it lands on my sleeve I see the tiny wings of a firefly.
+claimText: Sheltering beneath the shallow cover of a broad lotus leaf, an insect blinks like one spark of fire while
+  a second spark of fire answers from across the brook—two summer fireflies signaling in the dark.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,23 @@ evidence:
 - reference: kanjivg-87a2
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:087a2-g4; strokes=kvg:087a2-s5,kvg:087a2-s6,kvg:087a2-s7,kvg:087a2-s8
+- reference: kanjivg-87a2
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:087a2-g5; strokes=kvg:087a2-s10,kvg:087a2-s9
+- reference: kanjivg-87a2
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:087a2-g6; strokes=kvg:087a2-s11,kvg:087a2-s12,kvg:087a2-s13,kvg:087a2-s14,kvg:087a2-s15,kvg:087a2-s16
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: dcb840b2e3a07525e24c2fecf48e1798f3f2204adfb955974d302e82ac3fa788
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:54146ffb628c28ec5a4e4b8db3da958f6e94efad68d0cf25bc5e49a65d9233af|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:54146ffb628c28ec5a4e4b8db3da958f6e94efad68d0cf25bc5e49a65d9233af
-  rationale: The green speck of fire lands and reveals an insect with wings, turning both cues into a firefly.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-26 Story Reviewer (6324ed56))
+  reviewedAt: '2026-12-14'
+  claimRevision: cf60f44be681ef101770fd1fe6f073836d7c033091b2e51d05965b1eee9154cf
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:54146ffb628c28ec5a4e4b8db3da958f6e94efad68d0cf25bc5e49a65d9233af|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:54146ffb628c28ec5a4e4b8db3da958f6e94efad68d0cf25bc5e49a65d9233af|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:54146ffb628c28ec5a4e4b8db3da958f6e94efad68d0cf25bc5e49a65d9233af|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:54146ffb628c28ec5a4e4b8db3da958f6e94efad68d0cf25bc5e49a65d9233af
+  rationale: 'Independently reviewed and approved (pass 26): upgraded component cues (10/16 -> 16/16 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +58,19 @@ story:
     authoredForm: 火
     crosswalk: null
   - structure: kv-87a2
+    occurrence: kvg:087a2-g4
+    labelClaim: visual-u706b-fire
+    authoredForm: 火
+    crosswalk: null
+  - structure: kv-87a2
+    occurrence: kvg:087a2-g5
+    labelClaim: visual-u5196-stroke-cue
+    authoredForm: 冖
+    crosswalk: null
+  - structure: kv-87a2
     occurrence: kvg:087a2-g6
     labelClaim: visual-u866b-radical-cue
     authoredForm: 虫
     crosswalk: null
   fiction: true
-  textRevision: 434c8ea5ff8c000796db4abb1539708c4a8ff3737fc6360eccef2f285a0d44f1
+  textRevision: b14dbd135d6b80804bcdef9a798e8dca7e8f3a92c7b203f6d6a25d4fc6a990ed

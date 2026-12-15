@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 斜
   codepoint: U+659C
-revision: c667ab7f282828ed61bbdeea3cc8e801560a217925eae66922d3efc212d50ecc
-localizedRevision: e0a965794f6feb00a3d12889fc69ce743de9ce38353ae1d7e8796064d14e598d
+revision: 650b5786a4322393662c37a151b636baa5d6f9436b56772a4e8e54f95d14c573
+localizedRevision: ffdab7e6caa7e25fd2fb279f12759be5a4d9faa0683667fc395045400fbd2e0d
 status: approved
-claimText: A person lays a dipper diagonally across the square sink. Its handle goes from one corner to the opposite
-  corner.
+claimText: After skimming surplus broth with a long brass dipper, the cook lays the dipper diagonally across the
+  square wooden tray to drain.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-659c
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0659c-g5; strokes=kvg:0659c-s10,kvg:0659c-s11,kvg:0659c-s8,kvg:0659c-s9
+  selector: kvg:0659c-g1; strokes=kvg:0659c-s1,kvg:0659c-s2,kvg:0659c-s3,kvg:0659c-s4,kvg:0659c-s5,kvg:0659c-s6,kvg:0659c-s7
 - reference: kanjivg-659c
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0659c-g2; strokes=kvg:0659c-s1,kvg:0659c-s2
+  selector: kvg:0659c-g5; strokes=kvg:0659c-s10,kvg:0659c-s11,kvg:0659c-s8,kvg:0659c-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: c667ab7f282828ed61bbdeea3cc8e801560a217925eae66922d3efc212d50ecc
+  reviewer: Antigravity independent editorial reviewer agent (Pass-27 Story Reviewer Batch 2 (631865b7))
+  reviewedAt: '2026-12-14'
+  claimRevision: 650b5786a4322393662c37a151b636baa5d6f9436b56772a4e8e54f95d14c573
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:70decbbba5441f1a2d33fca462cc83dd19c6cd87954fb07253771d8679695e24|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:70decbbba5441f1a2d33fca462cc83dd19c6cd87954fb07253771d8679695e24
-  rationale: The person sets the dipper from one corner to the opposite corner to show a diagonal.
+  rationale: 'Independently reviewed and approved (pass 27): upgraded component cues (6/11 -> 11/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='斜']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-659c
+    occurrence: kvg:0659c-g1
+    labelClaim: visual-u4f59-surplus
+    authoredForm: 余
+    crosswalk: null
+  - structure: kv-659c
     occurrence: kvg:0659c-g5
     labelClaim: visual-u6597-dipper
     authoredForm: 斗
     crosswalk: null
-  - structure: kv-659c
-    occurrence: kvg:0659c-g2
-    labelClaim: visual-u4eba-person
-    authoredForm: 人
-    crosswalk: null
   fiction: true
-  textRevision: e0a965794f6feb00a3d12889fc69ce743de9ce38353ae1d7e8796064d14e598d
+  textRevision: ffdab7e6caa7e25fd2fb279f12759be5a4d9faa0683667fc395045400fbd2e0d

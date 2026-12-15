@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 患
   codepoint: U+60A3
-revision: 729d6c7ac26a7ab893e1c22128dc976581408a0b39a29319c64dce1d1f2ac1c0
-localizedRevision: 86777bca58cf81cc419d74183bf75941dbaeeca6366c76af4ebbcd98e1aa978b
+revision: a660d0d19e87b65ff0d31fc82da2e1ada36dd0457246dd1b04a3c0c0f5e931ad
+localizedRevision: 79f0562f97e63cf2ced7e7d65fba74537a0a4b522b64bc3b568da7814dbfc02d
 status: approved
-claimText: Her mouth goes dry whenever the heart condition flares up. She sits still until the racing pulse returns
-  to normal.
+claimText: When her mouth goes dry with fever and her brother’s mouth tightens with worry beside her bed, she tries
+  to keep her heart calm while she suffers from the winter illness.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-60a3
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:060a3-g6; strokes=kvg:060a3-s10,kvg:060a3-s11,kvg:060a3-s8,kvg:060a3-s9
+  selector: kvg:060a3-g2; strokes=kvg:060a3-s1,kvg:060a3-s2,kvg:060a3-s3
 - reference: kanjivg-60a3
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:060a3-g2; strokes=kvg:060a3-s1,kvg:060a3-s2,kvg:060a3-s3
+  selector: kvg:060a3-g4; strokes=kvg:060a3-s4,kvg:060a3-s5,kvg:060a3-s6
+- reference: kanjivg-60a3
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:060a3-g6; strokes=kvg:060a3-s10,kvg:060a3-s11,kvg:060a3-s8,kvg:060a3-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 729d6c7ac26a7ab893e1c22128dc976581408a0b39a29319c64dce1d1f2ac1c0
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4d0a5e45d84952aaf2e40aadf9c0a1b8594b352b928296d9a40b30bde3af860f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4d0a5e45d84952aaf2e40aadf9c0a1b8594b352b928296d9a40b30bde3af860f
-  rationale: The mouth's dryness accompanies a repeated episode of the heart condition.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-21 Reviewer Batch 2 (06028c58))
+  reviewedAt: '2026-12-14'
+  claimRevision: a660d0d19e87b65ff0d31fc82da2e1ada36dd0457246dd1b04a3c0c0f5e931ad
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4d0a5e45d84952aaf2e40aadf9c0a1b8594b352b928296d9a40b30bde3af860f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4d0a5e45d84952aaf2e40aadf9c0a1b8594b352b928296d9a40b30bde3af860f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4d0a5e45d84952aaf2e40aadf9c0a1b8594b352b928296d9a40b30bde3af860f
+  rationale: 'Independently reviewed and approved (pass 21): upgraded component cues (7/11 -> 10/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='患']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-60a3
-    occurrence: kvg:060a3-g6
-    labelClaim: visual-u5fc3-heart
-    authoredForm: 心
-    crosswalk: null
-  - structure: kv-60a3
     occurrence: kvg:060a3-g2
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-60a3
+    occurrence: kvg:060a3-g4
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-60a3
+    occurrence: kvg:060a3-g6
+    labelClaim: visual-u5fc3-heart
+    authoredForm: 心
+    crosswalk: null
   fiction: true
-  textRevision: 86777bca58cf81cc419d74183bf75941dbaeeca6366c76af4ebbcd98e1aa978b
+  textRevision: 79f0562f97e63cf2ced7e7d65fba74537a0a4b522b64bc3b568da7814dbfc02d

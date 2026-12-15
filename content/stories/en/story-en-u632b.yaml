@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 挫
   codepoint: U+632B
-revision: 83652124c7dab3b2107b525c07844485b9450598d44031f409a969dd415e37eb
-localizedRevision: 2974ab61be70b2898bd3f119cecce615967c431b386c8720b7abd3fad467e900
+revision: 90170e41c72a133e6339c6fa92179b97da8a5a140eb2de827a00e32b0fe100ab
+localizedRevision: 8c8d4b4a82a992fedf0262de3250421b90350ff9ef46a6d696f6f13d03dab12e
 status: approved
-claimText: He catches the falling runner with one hand. The runner still sprains an ankle when his foot lands sideways.
+claimText: When one person slips on loose trail soil and suffers a painful ankle sprain, a second person quickly
+  reaches out a steadying hand to help him upright.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +30,22 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0632b-g4; strokes=kvg:0632b-s4,kvg:0632b-s5
+- reference: kanjivg-632b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0632b-g5; strokes=kvg:0632b-s6,kvg:0632b-s7
+- reference: kanjivg-632b
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:0632b-g6; strokes=kvg:0632b-s10,kvg:0632b-s8,kvg:0632b-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 83652124c7dab3b2107b525c07844485b9450598d44031f409a969dd415e37eb
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:93c602885dd0c2e1c2fa0369ec4bc081d2681558eab750106add37a1338ae922|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:93c602885dd0c2e1c2fa0369ec4bc081d2681558eab750106add37a1338ae922
-  rationale: Catching the person still leaves the ankle twisting on landing, showing a sprain.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-21 Reviewer Batch 1 (dd00b52c))
+  reviewedAt: '2026-12-14'
+  claimRevision: 90170e41c72a133e6339c6fa92179b97da8a5a140eb2de827a00e32b0fe100ab
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:93c602885dd0c2e1c2fa0369ec4bc081d2681558eab750106add37a1338ae922|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:93c602885dd0c2e1c2fa0369ec4bc081d2681558eab750106add37a1338ae922|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:93c602885dd0c2e1c2fa0369ec4bc081d2681558eab750106add37a1338ae922|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:93c602885dd0c2e1c2fa0369ec4bc081d2681558eab750106add37a1338ae922
+  rationale: 'Independently reviewed and approved (pass 21): upgraded component cues (5/10 -> 10/10 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -52,5 +62,15 @@ story:
     labelClaim: visual-u4eba-person
     authoredForm: 人
     crosswalk: null
+  - structure: kv-632b
+    occurrence: kvg:0632b-g5
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  - structure: kv-632b
+    occurrence: kvg:0632b-g6
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
   fiction: true
-  textRevision: 2974ab61be70b2898bd3f119cecce615967c431b386c8720b7abd3fad467e900
+  textRevision: 8c8d4b4a82a992fedf0262de3250421b90350ff9ef46a6d696f6f13d03dab12e

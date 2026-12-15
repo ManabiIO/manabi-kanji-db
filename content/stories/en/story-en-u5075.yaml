@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 偵
   codepoint: U+5075
-revision: c7747d55cd69bc31bb22387d1cde94c449fa5391888b9463e2faf886f36b3f27
-localizedRevision: b313654c11a6072ebd6637d7de1c8c1dafcab1f05642fbba97ac3928228199e8
+revision: 0834b639ad22d39e437bc8b7a3da342591cc9d13990d5d2444337968522ed340
+localizedRevision: 150c76df04824fb0dc7e4dc25aab3daf10656be7fd641d4ee47a1820e7d89647
 status: approved
-claimText: A person spying from behind a shell display shifts one shell aside. The new gap lets him watch the door
-  without moving.
+claimText: Chatting casually with a street oracle beside a shell jewelry stand, the quiet person in the gray coat
+  is actually a spy listening to every whispered deal.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-5075
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05075-g3; strokes=kvg:05075-s3,kvg:05075-s4
+- reference: kanjivg-5075
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05075-g4; strokes=kvg:05075-s10,kvg:05075-s11,kvg:05075-s5,kvg:05075-s6,kvg:05075-s7,kvg:05075-s8,kvg:05075-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: c7747d55cd69bc31bb22387d1cde94c449fa5391888b9463e2faf886f36b3f27
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d6940f47125ee4105bc65e6aee920a2ad155630ebb1bd4f3ff7f51aa9a4a915|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d6940f47125ee4105bc65e6aee920a2ad155630ebb1bd4f3ff7f51aa9a4a915
-  rationale: The spying person moves a shell to create a hiding place with a clear view.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-23 Story Reviewer (b5a7db74))
+  reviewedAt: '2026-12-14'
+  claimRevision: 0834b639ad22d39e437bc8b7a3da342591cc9d13990d5d2444337968522ed340
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d6940f47125ee4105bc65e6aee920a2ad155630ebb1bd4f3ff7f51aa9a4a915|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d6940f47125ee4105bc65e6aee920a2ad155630ebb1bd4f3ff7f51aa9a4a915|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d6940f47125ee4105bc65e6aee920a2ad155630ebb1bd4f3ff7f51aa9a4a915
+  rationale: 'Independently reviewed and approved (pass 23): upgraded component cues (9/11 -> 11/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 亻
     crosswalk: null
   - structure: kv-5075
+    occurrence: kvg:05075-g3
+    labelClaim: visual-u535c-ka-radical
+    authoredForm: 卜
+    crosswalk: null
+  - structure: kv-5075
     occurrence: kvg:05075-g4
     labelClaim: visual-u8c9d-shell
     authoredForm: 貝
     crosswalk: null
   fiction: true
-  textRevision: b313654c11a6072ebd6637d7de1c8c1dafcab1f05642fbba97ac3928228199e8
+  textRevision: 150c76df04824fb0dc7e4dc25aab3daf10656be7fd641d4ee47a1820e7d89647

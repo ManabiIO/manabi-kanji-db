@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 蟇
   codepoint: U+87C7
-revision: 688bda2d2d20564bf7c3298f7f185e2ccee9612c103bd09c7245154464ba124f
-localizedRevision: eccd94aa642e90aae57636c2c44b97d1846204f0482bc1b24bb5787ac9d4b47d
+revision: 1c2559805b6ec26e4af392c22848937c364e4135650db432962080936ff88b9b
+localizedRevision: 478f85fe1163789047de88c0d84797cd67988bc416d3eaecc3145d8528019126
 status: approved
-claimText: A warty brown toad sits motionless in the grass. An insect lands nearby and vanishes in one flick of
-  its tongue.
+claimText: Waiting in the cool garden grass once the hot sun sets, a big bumpy toad flicks its tongue at a passing
+  insect.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,23 @@ evidence:
 - reference: kanjivg-87c7
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:087c7-g4; strokes=kvg:087c7-s4,kvg:087c7-s5,kvg:087c7-s6,kvg:087c7-s7
+- reference: kanjivg-87c7
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:087c7-g5; strokes=kvg:087c7-s10,kvg:087c7-s8,kvg:087c7-s9
+- reference: kanjivg-87c7
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:087c7-g6; strokes=kvg:087c7-s11,kvg:087c7-s12,kvg:087c7-s13,kvg:087c7-s14,kvg:087c7-s15,kvg:087c7-s16
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
+  reviewer: Antigravity independent editorial reviewer agent (Pass-28 Story Reviewer (32a3d78e))
   reviewedAt: '2026-12-14'
-  claimRevision: 688bda2d2d20564bf7c3298f7f185e2ccee9612c103bd09c7245154464ba124f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:82a78c94764ce20979e1d76faca2c46e1c85372e75da111dda75025229c1c399|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:82a78c94764ce20979e1d76faca2c46e1c85372e75da111dda75025229c1c399
-  rationale: A warty creature waiting in the grass to snap up a passing insect with its tongue cleanly links both
-    cues to toad.
+  claimRevision: 1c2559805b6ec26e4af392c22848937c364e4135650db432962080936ff88b9b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:82a78c94764ce20979e1d76faca2c46e1c85372e75da111dda75025229c1c399|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:82a78c94764ce20979e1d76faca2c46e1c85372e75da111dda75025229c1c399|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:82a78c94764ce20979e1d76faca2c46e1c85372e75da111dda75025229c1c399|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:82a78c94764ce20979e1d76faca2c46e1c85372e75da111dda75025229c1c399
+  rationale: 'Independently reviewed and approved (pass 28): upgraded component cues (9/16 -> 16/16 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +58,19 @@ story:
     authoredForm: 艹
     crosswalk: null
   - structure: kv-87c7
+    occurrence: kvg:087c7-g4
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-87c7
+    occurrence: kvg:087c7-g5
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
+  - structure: kv-87c7
     occurrence: kvg:087c7-g6
     labelClaim: visual-u866b-radical-cue
     authoredForm: 虫
     crosswalk: null
   fiction: true
-  textRevision: eccd94aa642e90aae57636c2c44b97d1846204f0482bc1b24bb5787ac9d4b47d
+  textRevision: 478f85fe1163789047de88c0d84797cd67988bc416d3eaecc3145d8528019126

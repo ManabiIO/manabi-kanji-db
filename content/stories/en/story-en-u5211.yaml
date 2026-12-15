@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 刑
   codepoint: U+5211
-revision: f45efa7b3f073b430691cc9daaa69fe54739120b100a15c9cffa7acc118fcd47
-localizedRevision: 2bd3c783ca76e50cc10252a4bab691e5bed492ab22a5b852681d0810b22336de
+revision: e257e65778124bbbcda140f5b8b39f566c43101f59b9405a043e6c0966acf3e8
+localizedRevision: c5403cd337968df28d618252232b759c70c98b2ba509e112d72cb149fe3873d0
 status: approved
-claimText: The cook catches an apprentice using her good knife to pry open tins. As punishment, he has to peel the
-  entire sack of potatoes with the blunt one.
+claimText: Caught carving his initials into a dry cedar beam at the shrine with a pocket knife, the mischievous
+  boy accepts his punishment and sweeps the courtyard for a week.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-5211
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:05211-g2; strokes=kvg:05211-s1,kvg:05211-s2,kvg:05211-s3
+- reference: kanjivg-5211
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:05211-g6; strokes=kvg:05211-s5,kvg:05211-s6
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: f45efa7b3f073b430691cc9daaa69fe54739120b100a15c9cffa7acc118fcd47
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ec0ddff39b4cd796716e6573f6b33a0e366f757e16415d58d08186e389d8e2aa
-  rationale: The misused knife causes a specific, laborious punishment with a second knife.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-21 Reviewer Batch 2 (06028c58))
+  reviewedAt: '2026-12-14'
+  claimRevision: e257e65778124bbbcda140f5b8b39f566c43101f59b9405a043e6c0966acf3e8
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ec0ddff39b4cd796716e6573f6b33a0e366f757e16415d58d08186e389d8e2aa|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ec0ddff39b4cd796716e6573f6b33a0e366f757e16415d58d08186e389d8e2aa
+  rationale: 'Independently reviewed and approved (pass 21): upgraded component cues (2/6 -> 5/6 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -40,9 +45,14 @@ story:
   targetSelector: character[literal='刑']/reading_meaning/rmgroup[1]/meaning[4]
   occurrences:
   - structure: kv-5211
+    occurrence: kvg:05211-g2
+    labelClaim: visual-u5e72-dry
+    authoredForm: 干
+    crosswalk: null
+  - structure: kv-5211
     occurrence: kvg:05211-g6
     labelClaim: visual-u5202-knife
     authoredForm: 刂
     crosswalk: null
   fiction: true
-  textRevision: 2bd3c783ca76e50cc10252a4bab691e5bed492ab22a5b852681d0810b22336de
+  textRevision: c5403cd337968df28d618252232b759c70c98b2ba509e112d72cb149fe3873d0

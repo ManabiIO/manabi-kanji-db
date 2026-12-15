@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 測
   codepoint: U+6E2C
-revision: 17a6fbd62f92991015b197c5477f1dd83a7d401ccf09185f3bbd84bc7d761f01
-localizedRevision: 63373706619114b04ec65ce904fc32542db1c314012efa2f2c6d7bd51fb5a6df
+revision: 1c4fa35bc7abe45ed6cd24027533b47c66b822074d322e92c4acc0bfb154dd15
+localizedRevision: c7bfe27e3bea939378b295f619632e5f33f20f63177017c2eb5b9a84a0cdeb05
 status: approved
-claimText: She lowers a shell on a string into the water. The wet line shows how deep it went when she measures
-  the string.
+claimText: Lowering a weighted shell on a cord into the harbor water, the surveyor hauls it up, lays the wet cord
+  along the dock rail, and marks its damp length with a pocket knife to measure the exact depth.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06e2c-g3; strokes=kvg:06e2c-s10,kvg:06e2c-s4,kvg:06e2c-s5,kvg:06e2c-s6,kvg:06e2c-s7,kvg:06e2c-s8,kvg:06e2c-s9
+- reference: kanjivg-6e2c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06e2c-g6; strokes=kvg:06e2c-s11,kvg:06e2c-s12
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 17a6fbd62f92991015b197c5477f1dd83a7d401ccf09185f3bbd84bc7d761f01
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:80504b73ece44c82492ad0b64fd25b59d7e33d846df645a05ca7136e4edf956c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:80504b73ece44c82492ad0b64fd25b59d7e33d846df645a05ca7136e4edf956c
-  rationale: The shell makes a wet mark on the string that measures the water's depth.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-23 Story Reviewer (b5a7db74))
+  reviewedAt: '2026-12-14'
+  claimRevision: 1c4fa35bc7abe45ed6cd24027533b47c66b822074d322e92c4acc0bfb154dd15
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:80504b73ece44c82492ad0b64fd25b59d7e33d846df645a05ca7136e4edf956c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:80504b73ece44c82492ad0b64fd25b59d7e33d846df645a05ca7136e4edf956c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:80504b73ece44c82492ad0b64fd25b59d7e33d846df645a05ca7136e4edf956c
+  rationale: 'Independently reviewed and approved (pass 23): upgraded component cues (10/12 -> 12/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u8c9d-shell
     authoredForm: 貝
     crosswalk: null
+  - structure: kv-6e2c
+    occurrence: kvg:06e2c-g6
+    labelClaim: visual-u5202-knife
+    authoredForm: 刂
+    crosswalk: null
   fiction: true
-  textRevision: 63373706619114b04ec65ce904fc32542db1c314012efa2f2c6d7bd51fb5a6df
+  textRevision: c7bfe27e3bea939378b295f619632e5f33f20f63177017c2eb5b9a84a0cdeb05

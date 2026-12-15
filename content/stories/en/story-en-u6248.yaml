@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 扈
   codepoint: U+6248
-revision: 91f9e725b7e2394beadc7c9d82202bfeec7456deaa9f255e9df44aa5fc8a202f
-localizedRevision: a2d82151a1fa8216e5d14477b344f2ce5139e30d73099c325a3f8195625ba11f
+revision: 1fa4f817c155c349fdd1ea1e75deb17bc109202c5e46094ac859476be0e1d3a5
+localizedRevision: 24e621d90c0fc38d581d200b3b29973925a24f269723a0ef9805a195d26f8e63
 status: approved
-claimText: The stagehand carries a divided box through the door. A loose ribbon curls out behind it. The
-  apprentice follows three steps behind her all the way to the stage.
+claimText: As the lord steps through his cedar door in a cloak embroidered with a gold comma-design, the attendants
+  keep their mouths shut and follow closely behind.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/history_joyo)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-6248
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06248-g3; strokes=kvg:06248-s5,kvg:06248-s6,kvg:06248-s7
+- reference: kanjivg-6248
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:06248-g4; strokes=kvg:06248-s10,kvg:06248-s11,kvg:06248-s8,kvg:06248-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent editorial reviewer (/root)
-  reviewedAt: '2026-12-04'
-  claimRevision: 91f9e725b7e2394beadc7c9d82202bfeec7456deaa9f255e9df44aa5fc8a202f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66478346b3710c50f1fefb96c9172b8c8b55197194bbbae96d942182c5334b13|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66478346b3710c50f1fefb96c9172b8c8b55197194bbbae96d942182c5334b13
-  rationale: Door and divided case with curling ribbon identify the two groups. Following behind the stagehand
-    supplies the selected verb.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-21 Reviewer Batch 1 (dd00b52c))
+  reviewedAt: '2026-12-14'
+  claimRevision: 1fa4f817c155c349fdd1ea1e75deb17bc109202c5e46094ac859476be0e1d3a5
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66478346b3710c50f1fefb96c9172b8c8b55197194bbbae96d942182c5334b13|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66478346b3710c50f1fefb96c9172b8c8b55197194bbbae96d942182c5334b13|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66478346b3710c50f1fefb96c9172b8c8b55197194bbbae96d942182c5334b13
+  rationale: 'Independently reviewed and approved (pass 21): upgraded component cues (8/11 -> 11/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: 戸
     crosswalk: null
   - structure: kv-6248
+    occurrence: kvg:06248-g3
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-6248
     occurrence: kvg:06248-g4
-    labelClaim: visual-u5df4-priority-drawing
+    labelClaim: visual-u5df4-comma-design
     authoredForm: 巴
     crosswalk: null
   fiction: true
-  textRevision: a2d82151a1fa8216e5d14477b344f2ce5139e30d73099c325a3f8195625ba11f
+  textRevision: 24e621d90c0fc38d581d200b3b29973925a24f269723a0ef9805a195d26f8e63

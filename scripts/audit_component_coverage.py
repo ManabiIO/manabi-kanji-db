@@ -384,7 +384,8 @@ def learner_inventory(database, *, all_entries=False, priority=False):
                     summary[field] += int(bool(evidence.get(field)))
                 summary["withoutLegacyCardFeatures"] += int(not any(evidence.get(f) for f in CARD_FEATURES))
         if priority:
-            return {"scope": "Packaged Jōyō and 1,000 frequent non-Jōyō KANJIDIC2 scalars",
+            freq_count = cohort_totals.get("frequent-non-joyo", {}).get("characters", 0)
+            return {"scope": f"Packaged Jōyō and {freq_count:,} frequent non-Jōyō KANJIDIC2 scalars",
                     "cohorts": cohort_totals, "characters": ordered}
         return {"scope": "All exact scalars in the packaged KANJIDIC2 baseline",
                 "cohorts": cohort_totals, "explainerGlyphsOutsideDictionary": drawings_outside_dictionary,
@@ -420,7 +421,7 @@ if __name__ == "__main__":
     scope.add_argument("--all-dictionary", action="store_true",
                        help="with --learner, include all KANJIDIC2 grades and ungraded characters")
     scope.add_argument("--priority-cohort", action="store_true",
-                       help="with --learner, audit the frozen Jōyō and 1,000 frequent non-Jōyō characters")
+                       help="with --learner, audit the frozen Jōyō and frequent non-Jōyō priority characters")
     parser.add_argument("--summary-only", action="store_true",
                         help="with --learner, omit individual character records")
     args = parser.parse_args()

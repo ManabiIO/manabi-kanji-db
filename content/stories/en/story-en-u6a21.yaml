@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 模
   codepoint: U+6A21
-revision: d198bde7235fd4d25625c39bd6b119eec9fa4e0b6c0ecc9021944f61bb610457
-localizedRevision: 3713d33b13012a6da5a40030167c11debf9333e5adec21279495791f37535311
+revision: 7178b5fa8ee84ccb53469ff48e833a85dd7a94665d24bb49852a70355e53e650
+localizedRevision: 7aa82837ab9ad5dd8264011cf90e718122e8ac2eb5f981ce75cc648e8d20f473
 status: approved
-claimText: A plastic imitation tree stands in the grass. A goat bends the grass with its nose, but the low green
-  branches stay rigid.
+claimText: Painting a big diorama in the bright studio sun, the artist twists wire into a miniature pine tree and
+  tufts green moss for grass—a lifelike imitation of the temple garden.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,22 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06a21-g3; strokes=kvg:06a21-s5,kvg:06a21-s6,kvg:06a21-s7
+- reference: kanjivg-6a21
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06a21-g5; strokes=kvg:06a21-s10,kvg:06a21-s11,kvg:06a21-s8,kvg:06a21-s9
+- reference: kanjivg-6a21
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:06a21-g6; strokes=kvg:06a21-s12,kvg:06a21-s13,kvg:06a21-s14
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: d198bde7235fd4d25625c39bd6b119eec9fa4e0b6c0ecc9021944f61bb610457
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab2b42423ca89d943228e44c8f00e6e1e8a224a3ce762cb8df227e406b66d183|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab2b42423ca89d943228e44c8f00e6e1e8a224a3ce762cb8df227e406b66d183
-  rationale: The grass bends naturally around the imitation tree, whose branches stay rigid.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-26 Story Reviewer (6324ed56))
+  reviewedAt: '2026-12-14'
+  claimRevision: 7178b5fa8ee84ccb53469ff48e833a85dd7a94665d24bb49852a70355e53e650
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab2b42423ca89d943228e44c8f00e6e1e8a224a3ce762cb8df227e406b66d183|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab2b42423ca89d943228e44c8f00e6e1e8a224a3ce762cb8df227e406b66d183|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab2b42423ca89d943228e44c8f00e6e1e8a224a3ce762cb8df227e406b66d183|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab2b42423ca89d943228e44c8f00e6e1e8a224a3ce762cb8df227e406b66d183
+  rationale: 'Independently reviewed and approved (pass 26): upgraded component cues (7/14 -> 14/14 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +62,15 @@ story:
     labelClaim: visual-u8279-grass
     authoredForm: 艹
     crosswalk: null
+  - structure: kv-6a21
+    occurrence: kvg:06a21-g5
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-6a21
+    occurrence: kvg:06a21-g6
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
   fiction: true
-  textRevision: 3713d33b13012a6da5a40030167c11debf9333e5adec21279495791f37535311
+  textRevision: 7aa82837ab9ad5dd8264011cf90e718122e8ac2eb5f981ce75cc648e8d20f473

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 迭
   codepoint: U+8FED
-revision: 605e961629d07cbb5cd7ce03e4d861ed4b3298bbeeac5df560ef87b369ea3674
-localizedRevision: 60e379e3d132084618f69af5c87a98b4bf533fff38df49395c157baca6ae4c02
+revision: 2664d3f38510b4dc296c3ca61c544d40df25b7667a6b17c5dc18a52dc75405aa
+localizedRevision: afa8cd327fb848f42764ff88ea9e69970375b0d4149ae83ccb46752c74f9164d
 status: approved
-claimText: He walks with a big red flag until his partner takes it. Their turns alternate at each bend so neither
-  has to carry it the whole way.
+claimText: At each leftward sweep of the mountain trail during their walk, husband and wife trade the heavy lantern
+  in steady alternation.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex reopened mnemonic author
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-8fed
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08fed-g5; strokes=kvg:08fed-s6,kvg:08fed-s7,kvg:08fed-s8
+  selector: kvg:08fed-g2; strokes=kvg:08fed-s1
 - reference: kanjivg-8fed
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:08fed-g4; strokes=kvg:08fed-s3,kvg:08fed-s4,kvg:08fed-s5
+  selector: kvg:08fed-g3; strokes=kvg:08fed-s2,kvg:08fed-s3,kvg:08fed-s4,kvg:08fed-s5
+- reference: kanjivg-8fed
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08fed-g5; strokes=kvg:08fed-s6,kvg:08fed-s7,kvg:08fed-s8
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root)
-  reviewedAt: '2026-12-03'
-  claimRevision: 605e961629d07cbb5cd7ce03e4d861ed4b3298bbeeac5df560ef87b369ea3674
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b63b20e5fad72870eef7f5d1280badc98ac6f19e0f7beb61daeedf294e58dfc0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b63b20e5fad72870eef7f5d1280badc98ac6f19e0f7beb61daeedf294e58dfc0
-  rationale: The walkers pass the large flag back and forth at successive bends, enacting alternation.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-29 Story Reviewer (19c583c2))
+  reviewedAt: '2026-12-14'
+  claimRevision: 2664d3f38510b4dc296c3ca61c544d40df25b7667a6b17c5dc18a52dc75405aa
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b63b20e5fad72870eef7f5d1280badc98ac6f19e0f7beb61daeedf294e58dfc0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b63b20e5fad72870eef7f5d1280badc98ac6f19e0f7beb61daeedf294e58dfc0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b63b20e5fad72870eef7f5d1280badc98ac6f19e0f7beb61daeedf294e58dfc0
+  rationale: 'Independently reviewed and approved (pass 29): upgraded component cues (6/8 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='迭']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-8fed
+    occurrence: kvg:08fed-g2
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  - structure: kv-8fed
+    occurrence: kvg:08fed-g3
+    labelClaim: visual-u592b-husband
+    authoredForm: 夫
+    crosswalk: null
+  - structure: kv-8fed
     occurrence: kvg:08fed-g5
     labelClaim: visual-u2ecc-walk
     authoredForm: ⻌
     crosswalk: null
-  - structure: kv-8fed
-    occurrence: kvg:08fed-g4
-    labelClaim: visual-u5927-big
-    authoredForm: 大
-    crosswalk: null
   fiction: true
-  textRevision: 60e379e3d132084618f69af5c87a98b4bf533fff38df49395c157baca6ae4c02
+  textRevision: afa8cd327fb848f42764ff88ea9e69970375b0d4149ae83ccb46752c74f9164d

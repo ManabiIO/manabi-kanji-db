@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 葉
   codepoint: U+8449
-revision: 92265d9a2ecb8eb22a3aaad9a3dfa3c127182840183363eca9f712a6d59ca3ce
-localizedRevision: 7412ab084030e8fcd0625369ed4a49acd599c53c831e307c4fea64abb99036fd
+revision: 769ced77d6bd6d57703fde6c0320baf4aeeffabd5d1ae1b4c54cba6813d16e2f
+localizedRevision: a2ae720c586ac5a05fbbbe29528d4c33c8a72bc50d56d07057b2330856f8d292
 status: approved
-claimText: All the grass points up. One red leaf lies flat on top of it. I look up and spot the matching gap in
-  the tree.
+claimText: Counting twenty crimson maple leaves drifting off the old tree onto the lawn grass, she presses the brightest
+  leaf inside her notebook.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-8449
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:08449-g4; strokes=kvg:08449-s4,kvg:08449-s5,kvg:08449-s6,kvg:08449-s7
+- reference: kanjivg-8449
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:08449-g7; strokes=kvg:08449-s10,kvg:08449-s11,kvg:08449-s12,kvg:08449-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 92265d9a2ecb8eb22a3aaad9a3dfa3c127182840183363eca9f712a6d59ca3ce
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2c10fb7fe97e205291a31b67431be923be186fd56e02191923f0ceca8f680301|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2c10fb7fe97e205291a31b67431be923be186fd56e02191923f0ceca8f680301
-  rationale: The flat red leaf stands out against the upright grass, and the matching gap ties it to the tree.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-30 Story Reviewer (e59ba90f))
+  reviewedAt: '2026-12-14'
+  claimRevision: 769ced77d6bd6d57703fde6c0320baf4aeeffabd5d1ae1b4c54cba6813d16e2f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2c10fb7fe97e205291a31b67431be923be186fd56e02191923f0ceca8f680301|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2c10fb7fe97e205291a31b67431be923be186fd56e02191923f0ceca8f680301|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2c10fb7fe97e205291a31b67431be923be186fd56e02191923f0ceca8f680301
+  rationale: 'Independently reviewed and approved (pass 30): upgraded component cues (7/12 -> 11/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 艹
     crosswalk: null
   - structure: kv-8449
+    occurrence: kvg:08449-g4
+    labelClaim: visual-u5eff-twenty
+    authoredForm: 廿
+    crosswalk: null
+  - structure: kv-8449
     occurrence: kvg:08449-g7
     labelClaim: visual-u6728-tree
     authoredForm: 木
     crosswalk: null
   fiction: true
-  textRevision: 7412ab084030e8fcd0625369ed4a49acd599c53c831e307c4fea64abb99036fd
+  textRevision: a2ae720c586ac5a05fbbbe29528d4c33c8a72bc50d56d07057b2330856f8d292

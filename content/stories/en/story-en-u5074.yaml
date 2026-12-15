@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 側
   codepoint: U+5074
-revision: 1aaf37096f2b3f6c5a58715a6912b8ca0898a91a88915f5546c5a4987136fb3b
-localizedRevision: 19461ed0a24a96d7391faec1c3e94c79d6a57d510e08d071e8e9b9afac96728f
+revision: 708144085e1847df9604d48ffc09bae654bc659aff5a7d3c5c18865517ca3001
+localizedRevision: 153b4503f8b28701fae81b80414a6cb7aabe776c3d865cbbb6c4911e55b1c282
 status: approved
-claimText: The person beside me presses a shell against the left side of my head. Only the ear on that side hears
-  the sea.
+claimText: Standing right at my side on the beach, a patient person uses a small pocket knife to pry a barnacle
+  off the left side of a smooth white shell.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05074-g3; strokes=kvg:05074-s3,kvg:05074-s4,kvg:05074-s5,kvg:05074-s6,kvg:05074-s7,kvg:05074-s8,kvg:05074-s9
+- reference: kanjivg-5074
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05074-g6; strokes=kvg:05074-s10,kvg:05074-s11
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 1aaf37096f2b3f6c5a58715a6912b8ca0898a91a88915f5546c5a4987136fb3b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:77ea35a2180adf494cf0f8173eef93356a9ec49fc9c4391a291e23defe086beb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:77ea35a2180adf494cf0f8173eef93356a9ec49fc9c4391a291e23defe086beb
-  rationale: The shell is placed at one side of the person’s head so that only one ear receives the sound.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-23 Story Reviewer (b5a7db74))
+  reviewedAt: '2026-12-14'
+  claimRevision: 708144085e1847df9604d48ffc09bae654bc659aff5a7d3c5c18865517ca3001
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:77ea35a2180adf494cf0f8173eef93356a9ec49fc9c4391a291e23defe086beb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:77ea35a2180adf494cf0f8173eef93356a9ec49fc9c4391a291e23defe086beb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:77ea35a2180adf494cf0f8173eef93356a9ec49fc9c4391a291e23defe086beb
+  rationale: 'Independently reviewed and approved (pass 23): upgraded component cues (9/11 -> 11/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u8c9d-shell
     authoredForm: 貝
     crosswalk: null
+  - structure: kv-5074
+    occurrence: kvg:05074-g6
+    labelClaim: visual-u5202-knife
+    authoredForm: 刂
+    crosswalk: null
   fiction: true
-  textRevision: 19461ed0a24a96d7391faec1c3e94c79d6a57d510e08d071e8e9b9afac96728f
+  textRevision: 153b4503f8b28701fae81b80414a6cb7aabe776c3d865cbbb6c4911e55b1c282
