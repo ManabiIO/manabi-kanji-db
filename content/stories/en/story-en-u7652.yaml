@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 癒
   codepoint: U+7652
-revision: 553186b84cf744327137881e86769a8875dc92535fadb0068663e28972b8e6f9
-localizedRevision: 649208d273386ad767c1bef1202b16e88143f7feb7e23cd9270bf0b0bd6592d8
+revision: a2203738ac4e56d5a762aa666222442c4181efa8775f23f5c300362257af2048
+localizedRevision: 84e86a42f728414390dd1ff5e64e8de0d956f35f49af4890bfb0bd32f129b921
 status: approved
-claimText: During her illness she keeps a paper heart from her grandson on the windowsill. When she can finally
-  walk outside, she tapes it to her coat.
+claimText: During a long sickness, the patient rests beneath a quiet roof over a healer’s medicine box and cutting
+  blade, where a warm tonic calms the heart and speeds healing.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-7652
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:07652-g3; strokes=kvg:07652-s10,kvg:07652-s11,kvg:07652-s12,kvg:07652-s13,kvg:07652-s14,kvg:07652-s6,kvg:07652-s7,kvg:07652-s8,kvg:07652-s9
+- reference: kanjivg-7652
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:07652-g9; strokes=kvg:07652-s15,kvg:07652-s16,kvg:07652-s17,kvg:07652-s18
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 553186b84cf744327137881e86769a8875dc92535fadb0068663e28972b8e6f9
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6a9d8f83adddc683f8b014a7d04a69359376a836e2278e090425670a2d9a8e90|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6a9d8f83adddc683f8b014a7d04a69359376a836e2278e090425670a2d9a8e90
-  rationale: The paper heart accompanies the illness and the first outdoor walk marks progress in healing.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-61 Reviewer Batch 1 (9ec942c2))
+  reviewedAt: '2026-12-15'
+  claimRevision: a2203738ac4e56d5a762aa666222442c4181efa8775f23f5c300362257af2048
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6a9d8f83adddc683f8b014a7d04a69359376a836e2278e090425670a2d9a8e90|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6a9d8f83adddc683f8b014a7d04a69359376a836e2278e090425670a2d9a8e90|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6a9d8f83adddc683f8b014a7d04a69359376a836e2278e090425670a2d9a8e90
+  rationale: 'Independently reviewed and approved (pass 61): upgraded component cues (9 -> 18/18 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 疒
     crosswalk: null
   - structure: kv-7652
+    occurrence: kvg:07652-g3
+    labelClaim: visual-u4fde-roof-over-box-and-blade
+    authoredForm: 俞
+    crosswalk: null
+  - structure: kv-7652
     occurrence: kvg:07652-g9
     labelClaim: visual-u5fc3-heart
     authoredForm: 心
     crosswalk: null
   fiction: true
-  textRevision: 649208d273386ad767c1bef1202b16e88143f7feb7e23cd9270bf0b0bd6592d8
+  textRevision: 84e86a42f728414390dd1ff5e64e8de0d956f35f49af4890bfb0bd32f129b921

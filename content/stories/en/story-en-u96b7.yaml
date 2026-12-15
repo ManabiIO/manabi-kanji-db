@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 隷
   codepoint: U+96B7
-revision: 5ae6c4d1f31e776d199a0bf0fdaf9e05cbe247f61c5b5de955748552ef453558
-localizedRevision: bbb8f7670af5e95e097cfcac1469255118119a4e949d061e7f4196166fcd5e4c
+revision: 9ded64ca86d0f9818a751735b168711be529aa8b7ddc6b7a9ab9617916582dd1
+localizedRevision: 38a6a9d41ce430a3f03534f06938e5d1e546941aff9e4cb640da1c026778b170
 status: approved
-claimText: The samurai’s servant polishes the altar every morning. His master checks the brass for fingerprints
-  before letting him sit down.
+claimText: After his patrol moved to capture a runaway hiding behind the shrine altar, the samurai spared the youth
+  and took him on as a household servant.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:096b7-g3; strokes=kvg:096b7-s4,kvg:096b7-s5,kvg:096b7-s6,kvg:096b7-s7,kvg:096b7-s8
+- reference: kanjivg-96b7
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:096b7-g6; strokes=kvg:096b7-s10,kvg:096b7-s11,kvg:096b7-s12,kvg:096b7-s13,kvg:096b7-s14,kvg:096b7-s15,kvg:096b7-s16,kvg:096b7-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer D
-  reviewedAt: '2026-12-03'
-  claimRevision: 5ae6c4d1f31e776d199a0bf0fdaf9e05cbe247f61c5b5de955748552ef453558
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:41eccb56eb4f427f7ab981a9af73c86806268de0ee2e43af9639f5ab15ce030f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:41eccb56eb4f427f7ab981a9af73c86806268de0ee2e43af9639f5ab15ce030f
-  rationale: The servant works for the samurai by maintaining the altar, making the assigned role concrete.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-63 Reviewer Batch 1 (0d22480d))
+  reviewedAt: '2026-12-15'
+  claimRevision: 9ded64ca86d0f9818a751735b168711be529aa8b7ddc6b7a9ab9617916582dd1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:41eccb56eb4f427f7ab981a9af73c86806268de0ee2e43af9639f5ab15ce030f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:41eccb56eb4f427f7ab981a9af73c86806268de0ee2e43af9639f5ab15ce030f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:41eccb56eb4f427f7ab981a9af73c86806268de0ee2e43af9639f5ab15ce030f
+  rationale: 'Independently reviewed and approved (pass 63): upgraded component cues (8 -> 16/16 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u793a-ka-radical
     authoredForm: 示
     crosswalk: null
+  - structure: kv-96b7
+    occurrence: kvg:096b7-g6
+    labelClaim: visual-u96b6-ka-radical
+    authoredForm: 隶
+    crosswalk: null
   fiction: true
-  textRevision: bbb8f7670af5e95e097cfcac1469255118119a4e949d061e7f4196166fcd5e4c
+  textRevision: 38a6a9d41ce430a3f03534f06938e5d1e546941aff9e4cb640da1c026778b170

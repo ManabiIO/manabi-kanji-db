@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 能
   codepoint: U+80FD
-revision: 8e23e5ac554a93d8e0737948c76d0445e24979dc64f42a52d8afe0e835b064f4
-localizedRevision: 35574f854edbbdc776c67c782dc7a382b1b10a644cfdf77512256ad7cfd8a340
+revision: 0599e2adf566720798798c1240e3b6404095ee002a51a1d8755fe3821e479d69
+localizedRevision: 80057318fc80bfc34f98bc3b27a35e4f0d8f90f54706bef01a3232d1fbf6fa9e
 status: approved
-claimText: The cook balances a cherry on one spoon and flips it into the other without spilling a drop of syrup.
-  That takes skill.
+claimText: Beneath a café sign shaped like a triangle over a moon, the pastry chef balances glaze on a tasting spoon
+  and folds custard with a second spoon, showing effortless skill.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author B
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,24 +25,34 @@ evidence:
 - reference: kanjivg-80fd
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:080fd-g5; strokes=kvg:080fd-s7,kvg:080fd-s8
+  selector: kvg:080fd-g1; strokes=kvg:080fd-s1,kvg:080fd-s2,kvg:080fd-s3,kvg:080fd-s4,kvg:080fd-s5,kvg:080fd-s6
 - reference: kanjivg-80fd
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:080fd-g5; strokes=kvg:080fd-s7,kvg:080fd-s8
+- reference: kanjivg-80fd
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:080fd-g6; strokes=kvg:080fd-s10,kvg:080fd-s9
 review:
   state: approved
-  reviewer: OpenAI Codex (/root)
-  reviewedAt: '2026-12-03T21:39:27.736Z'
-  claimRevision: 8e23e5ac554a93d8e0737948c76d0445e24979dc64f42a52d8afe0e835b064f4
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1c8bf68ff9911748346598224070b0495e134f439660e296462c080223b27c2d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1c8bf68ff9911748346598224070b0495e134f439660e296462c080223b27c2d
-  rationale: The transfer between the two spoons demonstrates the cook's skill.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-65 Reviewer Batch 1 (014f9a7a))
+  reviewedAt: '2026-12-15'
+  claimRevision: 0599e2adf566720798798c1240e3b6404095ee002a51a1d8755fe3821e479d69
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1c8bf68ff9911748346598224070b0495e134f439660e296462c080223b27c2d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1c8bf68ff9911748346598224070b0495e134f439660e296462c080223b27c2d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1c8bf68ff9911748346598224070b0495e134f439660e296462c080223b27c2d
+  rationale: 'Independently reviewed and approved (pass 65): upgraded component cues (4 -> 10/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='能']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
+  - structure: kv-80fd
+    occurrence: kvg:080fd-g1
+    labelClaim: visual-u43cd-triangle-over-moon
+    authoredForm: 䏍
+    crosswalk: null
   - structure: kv-80fd
     occurrence: kvg:080fd-g5
     labelClaim: visual-u5315-spoon
@@ -54,4 +64,4 @@ story:
     authoredForm: 匕
     crosswalk: null
   fiction: true
-  textRevision: 35574f854edbbdc776c67c782dc7a382b1b10a644cfdf77512256ad7cfd8a340
+  textRevision: 80057318fc80bfc34f98bc3b27a35e4f0d8f90f54706bef01a3232d1fbf6fa9e

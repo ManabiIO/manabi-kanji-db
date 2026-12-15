@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 暦
   codepoint: U+66A6
-revision: 7d27056b22d52126f33fdd2e2fdaae7f7b11215f7e491a00592b336e9fd89334
-localizedRevision: d5436476990f0f0ab1dbcbc47a8b304e52646f37d1edc20564dc2285b344ef2b
+revision: 405367badd08fe30ea35c0c4c6210150c1241c01cb1ed3c28abf7973f34b5c36
+localizedRevision: 9346f6c43870a60b25d88209d4fe547c7a968a93f41b55872c7b206fe20a9287
 status: approved
-claimText: Every sunrise the cliff keeper scratches one square in the stone. By the end of the month, the cliff
-  face is a calendar.
+claimText: From the quiet grove tucked beneath the canyon cliff, the observatory keeper tracks where the shifting
+  sun strikes the cliff face across the seasons to set the solar calendar.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-66a6
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:066a6-g3; strokes=kvg:066a6-s10,kvg:066a6-s3,kvg:066a6-s4,kvg:066a6-s5,kvg:066a6-s6,kvg:066a6-s7,kvg:066a6-s8,kvg:066a6-s9
+- reference: kanjivg-66a6
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:066a6-g6; strokes=kvg:066a6-s11,kvg:066a6-s12,kvg:066a6-s13,kvg:066a6-s14
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 7d27056b22d52126f33fdd2e2fdaae7f7b11215f7e491a00592b336e9fd89334
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ca08ada85dfb853e7a5207ad8d0fa5284ec7a056d98f938326077f306d36f71f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ca08ada85dfb853e7a5207ad8d0fa5284ec7a056d98f938326077f306d36f71f
-  rationale: A new square scratched in the cliff at each sunrise builds a physical calendar over the month.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-61 Reviewer Batch 1 (9ec942c2))
+  reviewedAt: '2026-12-15'
+  claimRevision: 405367badd08fe30ea35c0c4c6210150c1241c01cb1ed3c28abf7973f34b5c36
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ca08ada85dfb853e7a5207ad8d0fa5284ec7a056d98f938326077f306d36f71f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ca08ada85dfb853e7a5207ad8d0fa5284ec7a056d98f938326077f306d36f71f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ca08ada85dfb853e7a5207ad8d0fa5284ec7a056d98f938326077f306d36f71f
+  rationale: 'Independently reviewed and approved (pass 61): upgraded component cues (6 -> 14/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 厂
     crosswalk: null
   - structure: kv-66a6
+    occurrence: kvg:066a6-g3
+    labelClaim: visual-u6797-grove
+    authoredForm: 林
+    crosswalk: null
+  - structure: kv-66a6
     occurrence: kvg:066a6-g6
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
   fiction: true
-  textRevision: d5436476990f0f0ab1dbcbc47a8b304e52646f37d1edc20564dc2285b344ef2b
+  textRevision: 9346f6c43870a60b25d88209d4fe547c7a968a93f41b55872c7b206fe20a9287

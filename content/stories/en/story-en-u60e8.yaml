@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 惨
   codepoint: U+60E8
-revision: a048f3bd92d10ecc92a1570effc877e65206a26d8dbc627ebb9ebcad432f2feb
-localizedRevision: 0c95af28bcc09314b975282c519bed77989f817f87fc1b2173c36af2a2544d5e
+revision: 1f13e28220bbb45c3c5ceb992c1e48e2e52967a1eddfe12c41fde35a6cce049f
+localizedRevision: 3ac6ce65920479614866a7277ddf9ada8ac6bb7007a8540472e3bbc14049b2a6
 status: approved
-claimText: My heart sinks in the private room when I see the rain has soaked the bed. It’s another wretched night
-  on the bare floor.
+claimText: Huddled in a private alley, a big stray cat with matted short hair shivers so piteously that the rescue
+  volunteer’s heart aches at the wretched sight.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,22 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:060e8-g3; strokes=kvg:060e8-s4,kvg:060e8-s5
+- reference: kanjivg-60e8
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:060e8-g5; strokes=kvg:060e8-s6,kvg:060e8-s7,kvg:060e8-s8
+- reference: kanjivg-60e8
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:060e8-g6; strokes=kvg:060e8-s10,kvg:060e8-s11,kvg:060e8-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: a048f3bd92d10ecc92a1570effc877e65206a26d8dbc627ebb9ebcad432f2feb
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:868eb73162dc76b9d424a4c4ab495e0cd36cf87de3922e75761a9c676315e7fc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:868eb73162dc76b9d424a4c4ab495e0cd36cf87de3922e75761a9c676315e7fc
-  rationale: The private room's soaked bed gives the sinking heart a specific reason for feeling wretched.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-65 Reviewer Batch 1 (014f9a7a))
+  reviewedAt: '2026-12-15'
+  claimRevision: 1f13e28220bbb45c3c5ceb992c1e48e2e52967a1eddfe12c41fde35a6cce049f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:868eb73162dc76b9d424a4c4ab495e0cd36cf87de3922e75761a9c676315e7fc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:868eb73162dc76b9d424a4c4ab495e0cd36cf87de3922e75761a9c676315e7fc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:868eb73162dc76b9d424a4c4ab495e0cd36cf87de3922e75761a9c676315e7fc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:868eb73162dc76b9d424a4c4ab495e0cd36cf87de3922e75761a9c676315e7fc
+  rationale: 'Independently reviewed and approved (pass 65): upgraded component cues (5 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +62,15 @@ story:
     labelClaim: visual-u53b6-private
     authoredForm: 厶
     crosswalk: null
+  - structure: kv-60e8
+    occurrence: kvg:060e8-g5
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
+  - structure: kv-60e8
+    occurrence: kvg:060e8-g6
+    labelClaim: visual-u5f61-short-hair
+    authoredForm: 彡
+    crosswalk: null
   fiction: true
-  textRevision: 0c95af28bcc09314b975282c519bed77989f817f87fc1b2173c36af2a2544d5e
+  textRevision: 3ac6ce65920479614866a7277ddf9ada8ac6bb7007a8540472e3bbc14049b2a6

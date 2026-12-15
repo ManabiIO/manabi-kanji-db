@@ -1,0 +1,291 @@
+{
+  "auditDate": "2026-12-15",
+  "round": 10,
+  "seed": 2026121510,
+  "database": "learner-pr75.sqlite",
+  "databaseSha256": "81242e3714e8a0f880a1e92cdd8d1aa6d3ce7cc969f218b4da049d356d0c2edb",
+  "excludedPriorRoundsCount": 240,
+  "sampleSize": 24,
+  "methodology": "Disjoint 24-character stratified random draw (10 joyo [1 joyo-g1-g3, 5 joyo-g4-g6, 4 joyo-g8], 14 frequent non-joyo [11 freq-1-1000, 3 freq-1001-1500]; 15 recentPass=true) excluding all 240 Round 1-9 characters. Each entry was audited against its full KanjiVG structure in data/structures.yaml, approved visual-name claims and cue collisions across all 3,636 approved stories in learner-pr75.sqlite, KANJIDIC2/Kanjipedia senses, and public WaniKani, KanjiDamage, Kanshudo, and Kanji Koohii pedagogical standards (zero competitor text, setups, or signature hooks copied).",
+  "summary": {
+    "retained": 14,
+    "refined": 10,
+    "polished": 5,
+    "rewritten": 5,
+    "joyoRetained": 7,
+    "joyoTotal": 10,
+    "nonJoyoRetained": 7,
+    "nonJoyoTotal": 14,
+    "recentPassRetained": 11,
+    "recentPassTotal": 15,
+    "keyPatterns": [
+      "Overall retention rises to 14/24 (58.3%): Jōyō 7/10 (70.0%), frequent non-Jōyō 7/14 (50.0%), and recent editorial pass (recentPass=true) 11/15 (73.3%) with 0/15 rewrites. Among full-coverage (100% stroke-bound) recentPass=true stories, 11/13 (84.6%) were retained and only 2 (狼, 褌) were flagged for editorial polish, while 0/2 partial-coverage recentPass=true stories (埃 80%, 笏 80%) were retained.",
+      "Stroke coverage remains the single sharpest predictor of retention across all 24 kanji: 0/8 (0.0%) partial-coverage stories (<100%) were retained (5 rewrites: 岡 63%, 民 80%, 勿 50%, 捺 55%, 賽 53%; 3 polishes: 邸 88%, 埃 80%, 笏 80%), whereas 14/16 (87.5%) full-coverage stories were retained.",
+      "Two exact defective cue-signature collisions were caused directly by omitted strokes: 民 ('氏') collides with 氏 itself by omitting stroke 1, and 捺 ('大','扌') collides with 抉 by omitting 5-stroke approved 示. Two other cue-signature matches are benign/external: 倶 ('亻','具') matches only its traditional graphic variant 俱, and 杜 ('土','木') matches 堡 solely because 堡 omitted 亻+口 of 保.",
+      "Unlabeled high-leverage phonetic/structural components drove 6 of the 10 refinements: 勿 (cmp-u52ff) accounts for both 勿 (50%) and 笏 (80%); 氐 (cmp-u6c10) drives 邸 (88%) and 5/5 family members; 民 (cmp-u6c11) drives 民 (80%) and both derivatives 眠/罠; and the 10-stroke 寒/塞/賽 top lattice drives 賽 (53%, also omitting approved 宀 and split 三).",
+      "Two full-coverage recentPass=true polishes illustrate next-tier editorial polish opportunities: 狼 (10/10) crowds a single sentence with false-radical and phonetic-sibling distractors ('deer' 鹿, 'silver' 銀, 'wind' 風, 'mountain' 山, 'eyed' 目), while 褌 (14/14) needlessly splits approved Grade-4 軍 ('army') into 冖+車, forcing a contrived 'shallow spare-tire cover in his car trunk' stretch."
+    ],
+    "systemicSweepTargets": [
+      "Unlabeled 勿 (cmp-u52ff): 10/24 approved-story kanji leave 勿's two inner diagonal strokes uncovered — 勿 itself (2/4) plus 9/23 non-self derivatives (刎, 吻, 忽, 惚, 惣, 易, 物, 笏, 葱), including Grade-3 物 and Grade-5 易; adding an approved visual label for 勿 unlocks all 10 cleanly.",
+      "Unlabeled 氐 (cmp-u6c10): 5/5 (100%) approved-story kanji with 氏+一 omit part of 氐 — 4 Jōyō kanji (低 6/7, 底 7/8, 抵 7/8, 邸 7/8) omit the bottom horizontal bar 一 (already approved visual-u4e00-stroke-cue) and 砥 (6/10) omits 氏 itself; adding an approved label for 氐 or binding 一 alongside 氏 resolves all 5.",
+      "Unlabeled 民 (cmp-u6c11): 3/3 (100%) uncovered — 民 (4/5, colliding with 氏) plus both derivatives 眠 (9/10) and 罠 (9/10) omit 民's top closing stroke; adding an approved 'people' visual label for Grade-4 民 immediately fixes 眠 and 罠.",
+      "寒/塞/賽 top-lattice family (宀 + split 三 + 2 crossing verticals + 八): 3/3 (100%) severely uncovered — 寒 (5/12 = 42%, omitting split 三, 2 verticals, and approved 冫), 塞 (8/13 = 62%, omitting split 三 and 2 verticals), and 賽 (9/17 = 53%, omitting approved 宀, split 三, and 2 verticals).",
+      "Approved 厶 (cmp-u53b6, visual-u53b6-private) & unlabeled 矣 (cmp-u77e3): 2/3 矣 derivatives are uncovered (埃 omits 厶; 俟 omits 矢), and 21/131 non-self 厶 kanji leave 厶 uncovered (including Jōyō 充, 強, 態, 拡, 統, 能, 鉱, 蓋).",
+      "Approved 示 (cmp-u793a, visual-u793a-ka-radical) & unlabeled 奈 (cmp-u5948): 3/34 non-self 示 kanji omit all 5 strokes of 示 (捺 colliding with 抉; plus 噤 and 襟 omitting 示 inside 禁).",
+      "Approved 軍 (cmp-u8ecd, visual-u8ecd-army) unnecessary splits: 2/6 non-self 軍 derivatives (褌 and Jōyō 輝) split 軍 into 冖+車 instead of binding top-level 軍 like 運, 揮, 暈, and 渾.",
+      "Incidental collision target 堡 (story-en-u5821): collides on ('土','木') with 杜 because 堡 omitted 亻 and 口 (5 strokes) of 保."
+    ]
+  },
+  "entries": [
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g8",
+      "character": "丙",
+      "verdict": "retain",
+      "strokeCoverage": "5/5 (100%)",
+      "targetMeaning": "3rd",
+      "recentPass": true,
+      "rationale": "Full 5/5 coverage binding exact top-level 一 (horizontal stroke) + 内 (inside) with clear vertical alignment ('inside... beneath a dividing horizontal stroke separating the top pair') that crisply motivates 3rd with zero distractors."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g4-g6",
+      "character": "岡",
+      "verdict": "rewrite",
+      "strokeCoverage": "5/8 (63%)",
+      "targetMeaning": "hill",
+      "recentPass": false,
+      "rationale": "Binds only 冂 (frame open at the bottom) + 山 (mountain), leaving 3/8 prominent interior strokes (kvg:05ca1-s3, s4, s5 — the twin dots and crossbar atop 山) unbound and actively contradicting them by calling 冂 an 'empty frame', while 'My little brother' adds extraneous filler.",
+      "fixGuidance": "Keep 冂 (kvg:05ca1-g1) + 山 (kvg:05ca1-g2) and explicitly visualize the three interior strokes (twin dots/tufts perched on a crossbar ridge above the mountain inside the open frame) so learners see all 8 strokes; drop the 'little brother' filler."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g4-g6",
+      "character": "忠",
+      "verdict": "retain",
+      "strokeCoverage": "8/8 (100%)",
+      "targetMeaning": "loyalty",
+      "recentPass": true,
+      "rationale": "Full 8/8 coverage binding exact top-level 中 (middle) + 心 (heart) in a concise, culturally grounded retainer-oath scene that lands loyalty directly and cleanly."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g8",
+      "character": "恋",
+      "verdict": "retain",
+      "strokeCoverage": "10/10 (100%)",
+      "targetMeaning": "romance",
+      "recentPass": true,
+      "rationale": "Full 10/10 coverage binding exact top-level 亦 (also) + 心 (heart) in a vivid, natural veranda scene that genuinely earns the tricky cue 'also' via two reciprocally racing hearts to land romance."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g4-g6",
+      "character": "暖",
+      "verdict": "retain",
+      "strokeCoverage": "13/13 (100%)",
+      "targetMeaning": "warmth",
+      "recentPass": true,
+      "rationale": "Full 13/13 coverage binding exact top-level 日 (sun) + 爰 (therefore) in a concrete, sensory winter-tatami scene that integrates the conjunction cue 'therefore' naturally without awkward glue and directly lands warmth."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g4-g6",
+      "character": "民",
+      "verdict": "rewrite",
+      "strokeCoverage": "4/5 (80%)",
+      "targetMeaning": "people",
+      "recentPass": false,
+      "rationale": "Binds only 氏 (kvg:06c11-g1, surname), omitting the defining top horizontal-bend stroke (kvg:06c11-s1) in both bindings and prose and colliding identically on ('氏',) with 氏 itself; the flat census-ledger scene gives learners zero visual anchor distinguishing freq-#28 Jōyō 民 from 氏.",
+      "fixGuidance": "Rewrite around a concrete visual image that explicitly accounts for the closed top-left box stroke (s1) capping 氏 (surname) to clearly separate 民 from 氏 while landing people; also add an approved visual-name label ('people') for cmp-u6c11 so derivatives 眠 and 罠 achieve 100% coverage."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g4-g6",
+      "character": "舌",
+      "verdict": "retain",
+      "strokeCoverage": "6/6 (100%)",
+      "targetMeaning": "tongue",
+      "recentPass": false,
+      "rationale": "Full 6/6 coverage binding exact top-level 千 (thousand) + 口 (mouth) in a vivid, tactile sensory image (a thousand grains of sugar in the mouth swept up by the tongue) that is concise and immediately memorable."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g8",
+      "character": "轄",
+      "verdict": "retain",
+      "strokeCoverage": "17/17 (100%)",
+      "targetMeaning": "control",
+      "recentPass": true,
+      "rationale": "Full 17/17 coverage binding exact top-level 車 (car) + 害 (harm) in a clear, grounded braking scene that directly connects keeping a car from harm to firm control."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g8",
+      "character": "邸",
+      "verdict": "polish",
+      "strokeCoverage": "7/8 (88%)",
+      "targetMeaning": "residence",
+      "recentPass": false,
+      "rationale": "Solid village-surname residence scene aligned with pinned example 邸宅, but omits the bottom horizontal stroke 一 (kvg:090b8-g3, approved visual-u4e00-stroke-cue) of unlabeled 氐 (cmp-u6c10) and introduces a false-門 distractor ('above the gate') right where the omitted base stroke sits.",
+      "fixGuidance": "Bind kvg:090b8-g3 (一 horizontal stroke) alongside 氏 (g2) and ⻏ (g4) for 8/8 (100%) — or add an approved cmp-u6c10 (氐) label unlocking 低/底/抵/邸/砥 — and replace 'above the gate' with the surname resting on a stone foundation/threshold bar."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g1-g3",
+      "character": "門",
+      "verdict": "retain",
+      "strokeCoverage": "8/8 (100%)",
+      "targetMeaning": "gate",
+      "recentPass": false,
+      "rationale": "Full 8/8 coverage for an atomic Grade-2 pictograph with an unusually accurate, vivid visual breakdown of the exact glyph shape (two tall gateposts, slatted doors folded back, empty passage between)."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "倶",
+      "verdict": "retain",
+      "strokeCoverage": "10/10 (100%)",
+      "targetMeaning": "together",
+      "recentPass": true,
+      "rationale": "Full 10/10 coverage binding exact top-level 亻 (person) + 具 (tool) in a concrete, lively orchard-harvest scene cleanly earning together (cue-signature match with 俱 is solely its traditional graphic variant)."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "勿",
+      "verdict": "rewrite",
+      "strokeCoverage": "2/4 (50%)",
+      "targetMeaning": "must not",
+      "recentPass": false,
+      "rationale": "Only 50% bound (kvg:052ff-g1 勹 wrapping hook), leaving both defining interior slanted slash strokes (kvg:052ff-s3, s4) completely unbound and unvisualized ('a ribbon' suggests one strand, not two slashes), drifting from 'wrapping hook' to 'curved hook', and adding a false-門 distractor ('on the gate').",
+      "fixGuidance": "Rewrite to explicitly visualize the two diagonal slashes tucked inside the wrapping hook (e.g., two red slash-marks/warning strokes barring entry under the wrapping hook) with zero 'gate' distractor, and add an approved visual-name label for cmp-u52ff (勿) to unlock 9 uncovered derivatives (物, 易, 笏, 忽, etc.)."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "埃",
+      "verdict": "polish",
+      "strokeCoverage": "8/10 (80%)",
+      "targetMeaning": "dust",
+      "recentPass": true,
+      "rationale": "Vivid, concrete soil-and-arrow dust-puff scene, but omits the 2-stroke top-right component 厶 (kvg:057c3-g3, already approved as visual-u53b6-private and already bound in sibling 挨) in both bindings and prose.",
+      "fixGuidance": "Keep the vivid arrow-into-soil dust scene and bind kvg:057c3-g3 (厶 private, visual-u53b6-private) — e.g., landing in the dry soil of a private courtyard — to reach 10/10 (100%) with no new label needed."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "捺",
+      "verdict": "rewrite",
+      "strokeCoverage": "6/11 (55%)",
+      "targetMeaning": "stamp",
+      "recentPass": false,
+      "rationale": "Severe 45% stroke omission: binds only 扌 (hand) + 大 (big), omitting the entire 5-stroke bottom-right component 示 (kvg:0637a-g4, already approved as visual-u793a-ka-radical 'altar' and bound in 奈), colliding identically on ('大','扌') with 抉 and adding extraneous 'blue paper' filler.",
+      "fixGuidance": "Bind kvg:0637a-g1 (扌 hand) + kvg:0637a-g3 (大 big) + kvg:0637a-g4 (示 altar) for 11/11 (100%) in a crisp ceremonial scene of a hand pressing a big temple/altar seal stamp; no new label needed."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "杜",
+      "verdict": "retain",
+      "strokeCoverage": "7/7 (100%)",
+      "targetMeaning": "grove",
+      "recentPass": true,
+      "rationale": "Full 7/7 coverage binding exact top-level 木 (tree) + 土 (soil) in an atmospheric, culturally resonant cedar-grove scene with zero distractors (its ('土','木') signature match with 堡 is an omission defect in 堡, not 杜)."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "燐",
+      "verdict": "retain",
+      "strokeCoverage": "17/17 (100%)",
+      "targetMeaning": "phosphorus",
+      "recentPass": true,
+      "rationale": "Full 17/17 coverage binding exact top-level 火 (fire) + 粦 (phosphorus, consistent with 憐/隣/鱗/麟) in a scientifically accurate, concise matchbox-striker scene that cleanly lands phosphorus."
+    },
+    {
+      "stratum": "freq-1001-1500",
+      "subStratum": "freq-1001-1500",
+      "character": "牒",
+      "verdict": "retain",
+      "strokeCoverage": "13/13 (100%)",
+      "targetMeaning": "genealogy",
+      "recentPass": true,
+      "rationale": "Full 13/13 coverage binding 片 (split wood) + 世 (world) + 木 (tree) (since 枼 is unlabeled) in a historically authentic wooden-tablet chronicle scene that seamlessly lands genealogy."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "狼",
+      "verdict": "polish",
+      "strokeCoverage": "10/10 (100%)",
+      "targetMeaning": "wolf",
+      "recentPass": true,
+      "rationale": "Full 10/10 coverage binding exact top-level ⺨ (beast) + 良 (good), but packs five unrelated radical and phonetic-sibling distractors into a single sentence: 'deer' (鹿), 'silver' (literal 艮 phonetic sibling 銀), 'wind' (風), 'mountain' (山), and 'sharp-eyed' (目), while 'good nose' under-motivates 良.",
+      "fixGuidance": "Keep the exact 10/10 bindings (⺨ + 良) and strip 'deer', 'silver', 'wind', 'mountain', and 'eyed', focusing tightly on a pack-loyal beast with a good instinct for the hunt/scent that identifies the wolf."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "疇",
+      "verdict": "retain",
+      "strokeCoverage": "19/19 (100%)",
+      "targetMeaning": "same kind",
+      "recentPass": true,
+      "rationale": "Full 19/19 coverage binding exact top-level 田 (rice field) + 壽 (longevity) in a clever, grounded heirloom-crop scene that turns the abstract gloss 'same kind' (範疇) into a vivid, memorable image."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "礫",
+      "verdict": "retain",
+      "strokeCoverage": "20/20 (100%)",
+      "targetMeaning": "small stones",
+      "recentPass": true,
+      "rationale": "Full 20/20 coverage binding exact top-level 石 (stone) + 樂 (music) in a sensory, musical scene of tumbling chips of stone clinking like percussion to vividly motivate small stones."
+    },
+    {
+      "stratum": "freq-1001-1500",
+      "subStratum": "freq-1001-1500",
+      "character": "笏",
+      "verdict": "polish",
+      "strokeCoverage": "8/10 (80%)",
+      "targetMeaning": "baton",
+      "recentPass": true,
+      "rationale": "Culturally apt court-shaku scene, but (1) omits the 2 interior diagonal strokes (kvg:07b0f-s9, s10) of unlabeled bottom component 勿 (kvg:07b0f-g4, cmp-u52ff) in both bindings and prose, and (2) contradicts its own 'polished bamboo' (竹) cue by calling it a 'flat wooden baton' (false-木 distractor).",
+      "fixGuidance": "Best systemic fix: add an approved visual label for cmp-u52ff (勿) and bind kvg:07b0f-g1 (竹 bamboo) + kvg:07b0f-g4 (勿) for 10/10 (100%); drop 'wooden' so the baton stays cleanly bamboo (or court-shaku strip without 木)."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "紗",
+      "verdict": "retain",
+      "strokeCoverage": "10/10 (100%)",
+      "targetMeaning": "gauze",
+      "recentPass": false,
+      "rationale": "Full 10/10 coverage binding exact top-level 糸 (thread) + 少 (few) in a crisp, visual hospital-window scene that immediately explains why few threads make sheer gauze."
+    },
+    {
+      "stratum": "freq-1001-1500",
+      "subStratum": "freq-1001-1500",
+      "character": "褌",
+      "verdict": "polish",
+      "strokeCoverage": "14/14 (100%)",
+      "targetMeaning": "loincloth",
+      "recentPass": true,
+      "rationale": "Full 14/14 coverage with an authentic matsuri-drummer loincloth hook, but needlessly splits already-approved Grade-4 component 軍 (kvg:0890c-g2, visual-u8ecd-army, used directly in 運/揮/暈/渾) into 冖 (shallow cover) + 車 (car), forcing a contrived 'shallow spare-tire cover in his car trunk' gag and adding 'white' (白).",
+      "fixGuidance": "Collapse kvg:0890c-g3 (冖) + kvg:0890c-g4 (車) into top-level kvg:0890c-g2 (軍 army, visual-u8ecd-army) alongside 衤 (clothing) for cleaner 14/14 (100%) two-cue chunking consistent with the 軍 family (also consider tightening 輝)."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "賽",
+      "verdict": "rewrite",
+      "strokeCoverage": "9/17 (53%)",
+      "targetMeaning": "dice",
+      "recentPass": false,
+      "rationale": "Severe 47% stroke omission: binds only 八 (eight, 2s) + 貝 (shell, 7s), omitting 8/17 upper strokes — approved 宀 (kvg:08cfd-g2 roof, 3s), approved split 三 (g4 part=1 + g6 part=2, 3s), and the 2 vertical lattice strokes owned by kvg:08cfd-g1 — leaving almost half the kanji invisible in prose.",
+      "fixGuidance": "Bind kvg:08cfd-g2 (宀 roof) + split 三 (g4, g6 three horizontal bars) + kvg:08cfd-g9 (八 eight) + kvg:08cfd-g10 (貝 shell) for 15/17 (88%) while visually anchoring the two vertical lattice posts (e.g., a screened/latticed gambling roof over eight shell dice), or introduce a shared visual cue for the 10-stroke 寒/塞/賽 roof-lattice top to sweep all 3 family kanji."
+    }
+  ]
+}

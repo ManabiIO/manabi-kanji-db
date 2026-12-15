@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 鬩
   codepoint: U+9B29
-revision: fc99b96300b605deab82f644efa4eaea3476f6251ecbb5f4818b5fb09a665650
-localizedRevision: dd1f60c592083633df3090ac3810121954a2ac0c8cfcb4c59813b41f05771ca1
+revision: 8ff50ef0225f5125bf4fd2a019768b0a67e2be9505ff9fe2bc8198ecf78cd5ab
+localizedRevision: 772d69db52be467fb7b7581f7c1930dc8f551ebf11b81ba5b83646e2f472b934
 status: approved
-claimText: A stone mortar sits between two cooks. Each claims it belongs to them, and the quarrel ends when the
-  mortar sprouts legs and walks away.
+claimText: On the brink of fighting over a shared spice mortar, the rival cooks plant their human legs firmly apart
+  and erupt into a loud kitchen quarrel.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,25 +25,34 @@ evidence:
 - reference: kanjivg-9b29
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09b29-g7; strokes=kvg:09b29-s11,kvg:09b29-s12,kvg:09b29-s13,kvg:09b29-s14,kvg:09b29-s15,kvg:09b29-s16
+  selector: kvg:09b29-g1; strokes=kvg:09b29-s1,kvg:09b29-s10,kvg:09b29-s2,kvg:09b29-s3,kvg:09b29-s4,kvg:09b29-s5,kvg:09b29-s6,kvg:09b29-s7,kvg:09b29-s8,kvg:09b29-s9
 - reference: kanjivg-9b29
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09b29-g7; strokes=kvg:09b29-s11,kvg:09b29-s12,kvg:09b29-s13,kvg:09b29-s14,kvg:09b29-s15,kvg:09b29-s16
+- reference: kanjivg-9b29
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:09b29-g8; strokes=kvg:09b29-s17,kvg:09b29-s18
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: fc99b96300b605deab82f644efa4eaea3476f6251ecbb5f4818b5fb09a665650
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f3c4f639baa31c1b8f70e257d01de4fcca9ce7ce0e88699cbab839ad65327f69|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f3c4f639baa31c1b8f70e257d01de4fcca9ce7ce0e88699cbab839ad65327f69
-  rationale: The dispute over the mortar is obvious, and the absurd walking legs bring the quarrel to a memorable
-    end.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-66 Reviewer Batch 2 (e0b16acb))
+  reviewedAt: '2026-12-15'
+  claimRevision: 8ff50ef0225f5125bf4fd2a019768b0a67e2be9505ff9fe2bc8198ecf78cd5ab
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f3c4f639baa31c1b8f70e257d01de4fcca9ce7ce0e88699cbab839ad65327f69|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f3c4f639baa31c1b8f70e257d01de4fcca9ce7ce0e88699cbab839ad65327f69|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f3c4f639baa31c1b8f70e257d01de4fcca9ce7ce0e88699cbab839ad65327f69
+  rationale: 'Independently reviewed and approved (pass 66): upgraded component cues (8 -> 18/18 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='鬩']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-9b29
+    occurrence: kvg:09b29-g1
+    labelClaim: visual-u9b25-fighting
+    authoredForm: 鬥
+    crosswalk: null
   - structure: kv-9b29
     occurrence: kvg:09b29-g7
     labelClaim: visual-u81fc-radical-cue
@@ -55,4 +64,4 @@ story:
     authoredForm: 儿
     crosswalk: null
   fiction: true
-  textRevision: dd1f60c592083633df3090ac3810121954a2ac0c8cfcb4c59813b41f05771ca1
+  textRevision: 772d69db52be467fb7b7581f7c1930dc8f551ebf11b81ba5b83646e2f472b934

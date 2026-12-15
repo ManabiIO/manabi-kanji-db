@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 襲
   codepoint: U+8972
-revision: b410ebe524c600abd5cfd124e0e0cfad0e1ddfaeb1332f7b5cdbbc4269d0faf6
-localizedRevision: 1972b2e02fdd6b206760660d2432317fda322a73df0fa2f28c9db5cbb06a1817
+revision: 51c94f26968a3fe07fa0100300cafa8dc6cfe0caf5e6bf64742e958fff2e2e52
+localizedRevision: de8b631c36e2ee94fd51a25c49936f754cf8857d9bc2a19d1d541be26aac7e1b
 status: approved
-claimText: I stand guard over the clean clothing on the line. The moment I blink, a flock of crows attacks my best
-  shirt.
+claimText: During the festival parade, the painted dragon lunges off its poles and catches a spectator’s clothing
+  in its jaws, turning a joyful dance into a mock attack.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-8972
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08972-g3; strokes=kvg:08972-s1,kvg:08972-s2,kvg:08972-s3,kvg:08972-s4,kvg:08972-s5
+  selector: kvg:08972-g1; strokes=kvg:08972-s1,kvg:08972-s10,kvg:08972-s11,kvg:08972-s12,kvg:08972-s13,kvg:08972-s14,kvg:08972-s15,kvg:08972-s16,kvg:08972-s2,kvg:08972-s3,kvg:08972-s4,kvg:08972-s5,kvg:08972-s6,kvg:08972-s7,kvg:08972-s8,kvg:08972-s9
 - reference: kanjivg-8972
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08972-g8; strokes=kvg:08972-s17,kvg:08972-s18,kvg:08972-s19,kvg:08972-s20,kvg:08972-s21,kvg:08972-s22
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: b410ebe524c600abd5cfd124e0e0cfad0e1ddfaeb1332f7b5cdbbc4269d0faf6
+  reviewer: Antigravity independent editorial reviewer agent (Pass-61 Reviewer Batch 1 (9ec942c2))
+  reviewedAt: '2026-12-15'
+  claimRevision: 51c94f26968a3fe07fa0100300cafa8dc6cfe0caf5e6bf64742e958fff2e2e52
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e7b965b49e59787bb5d4e6a9580b7fa2f35621aa61b6b19599d9f13b05061f7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e7b965b49e59787bb5d4e6a9580b7fa2f35621aa61b6b19599d9f13b05061f7
-  rationale: Standing guard over the clothing sets up the sudden attack in 襲う.
+  rationale: 'Independently reviewed and approved (pass 61): upgraded component cues (11 -> 22/22 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,9 +45,9 @@ story:
   targetSelector: character[literal='襲']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-8972
-    occurrence: kvg:08972-g3
-    labelClaim: visual-u7acb-ka-radical
-    authoredForm: 立
+    occurrence: kvg:08972-g1
+    labelClaim: visual-u9f8d-dragon
+    authoredForm: 龍
     crosswalk: null
   - structure: kv-8972
     occurrence: kvg:08972-g8
@@ -54,4 +55,4 @@ story:
     authoredForm: 衣
     crosswalk: null
   fiction: true
-  textRevision: 1972b2e02fdd6b206760660d2432317fda322a73df0fa2f28c9db5cbb06a1817
+  textRevision: de8b631c36e2ee94fd51a25c49936f754cf8857d9bc2a19d1d541be26aac7e1b

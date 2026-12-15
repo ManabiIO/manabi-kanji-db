@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 齢
   codepoint: U+9F62
-revision: 5e63e5f33f6403cdbb1b8649c6248a6c00157c389cd0a961e2e3ea1d4f15845a
-localizedRevision: 838eaec66484d51355af99f0de3f7deef9a5bed564618b02646e5a453117520c
+revision: 4f4cbce7fc0011ecb9dc57e10881d53b4ad314fbbf2e57b0c5d41638ea9e3aad
+localizedRevision: e19953a804b0eaf0a76a684bd9e0b8f41b77d40e3f957ad23964c8f86fe0f464
 status: approved
-claimText: At the host’s command, everyone places one grain of rice for each year of her age. Her cup fills before
-  anyone reaches eighty.
+claimText: Following the veterinarian’s gentle command to hold still, the foal lets her check each growing tooth
+  to confirm its exact age.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-9f62
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09f62-g7; strokes=kvg:09f62-s13,kvg:09f62-s14,kvg:09f62-s15,kvg:09f62-s16,kvg:09f62-s17
+  selector: kvg:09f62-g1; strokes=kvg:09f62-s1,kvg:09f62-s10,kvg:09f62-s11,kvg:09f62-s12,kvg:09f62-s2,kvg:09f62-s3,kvg:09f62-s4,kvg:09f62-s5,kvg:09f62-s6,kvg:09f62-s7,kvg:09f62-s8,kvg:09f62-s9
 - reference: kanjivg-9f62
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09f62-g5; strokes=kvg:09f62-s10,kvg:09f62-s5,kvg:09f62-s6,kvg:09f62-s7,kvg:09f62-s8,kvg:09f62-s9
+  selector: kvg:09f62-g7; strokes=kvg:09f62-s13,kvg:09f62-s14,kvg:09f62-s15,kvg:09f62-s16,kvg:09f62-s17
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 5e63e5f33f6403cdbb1b8649c6248a6c00157c389cd0a961e2e3ea1d4f15845a
+  reviewer: Antigravity independent editorial reviewer agent (Pass-65 Reviewer Batch 2 (72d983ef))
+  reviewedAt: '2026-12-15'
+  claimRevision: 4f4cbce7fc0011ecb9dc57e10881d53b4ad314fbbf2e57b0c5d41638ea9e3aad
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3a86c5ab7aa64806984b04d8a9e57afe6b6b8535491a62633ee975e703b1d118|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3a86c5ab7aa64806984b04d8a9e57afe6b6b8535491a62633ee975e703b1d118
-  rationale: The host's command explicitly links each grain of rice to one year of age.
+  rationale: 'Independently reviewed and approved (pass 65): upgraded component cues (11 -> 17/17 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='齢']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9f62
+    occurrence: kvg:09f62-g1
+    labelClaim: visual-u6b6f-tooth
+    authoredForm: 歯
+    crosswalk: null
+  - structure: kv-9f62
     occurrence: kvg:09f62-g7
     labelClaim: visual-u4ee4-command
     authoredForm: 令
     crosswalk: null
-  - structure: kv-9f62
-    occurrence: kvg:09f62-g5
-    labelClaim: visual-u7c73-radical-cue
-    authoredForm: 米
-    crosswalk: null
   fiction: true
-  textRevision: 838eaec66484d51355af99f0de3f7deef9a5bed564618b02646e5a453117520c
+  textRevision: e19953a804b0eaf0a76a684bd9e0b8f41b77d40e3f957ad23964c8f86fe0f464

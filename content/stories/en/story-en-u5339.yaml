@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 匹
   codepoint: U+5339
-revision: 808e1b838ff9f8011c554ae12f106dd93a1a07f19aad85eb66989a151c2abfed
-localizedRevision: 3e3f06e70c25e5be07617f9ee7afd65139c445469db61c8d3e6585c5d88163f7
+revision: 7e62cbd5f1ed7aac530b1ab8e39408773b98c5536e572433d71beff2409643f4
+localizedRevision: a13ee5220f25be605424c68e23d8607549daf8d125699ff85d3323aec0ffd910
 status: approved
-claimText: Through the open side of the hutch I see two human legs. The keeper is counting small animals. Each time
-  a rabbit hops between her ankles, she clicks the counter once.
+claimText: Two curled hedgehogs try to conceal themselves inside a low crate behind human legs, making the vet use
+  the counter for small animals to tally them.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-11'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,15 +25,23 @@ evidence:
 - reference: kanjivg-5339
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:05339-g1; strokes=kvg:05339-s1
+- reference: kanjivg-5339
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:05339-g2; strokes=kvg:05339-s2,kvg:05339-s3
+- reference: kanjivg-5339
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05339-g6; strokes=kvg:05339-s4
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-11'
-  claimRevision: 808e1b838ff9f8011c554ae12f106dd93a1a07f19aad85eb66989a151c2abfed
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ec089ac2a1e38a251f5205cf549a9f42cae505b0b23fa0a01a7623a08bc2ef28
-  rationale: The two human legs match the parent group 儿. A click for each rabbit shows how to count small animals
-    without relying on a particular number.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-63 Reviewer Batch 1 (0d22480d))
+  reviewedAt: '2026-12-15'
+  claimRevision: 7e62cbd5f1ed7aac530b1ab8e39408773b98c5536e572433d71beff2409643f4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ec089ac2a1e38a251f5205cf549a9f42cae505b0b23fa0a01a7623a08bc2ef28|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ec089ac2a1e38a251f5205cf549a9f42cae505b0b23fa0a01a7623a08bc2ef28|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ec089ac2a1e38a251f5205cf549a9f42cae505b0b23fa0a01a7623a08bc2ef28
+  rationale: 'Independently reviewed and approved (pass 63): upgraded component cues (2 -> 4/4 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -41,9 +49,19 @@ story:
   targetSelector: character[literal='匹']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-5339
+    occurrence: kvg:05339-g1
+    labelClaim: visual-u5338-ka-radical
+    authoredForm: 匸
+    crosswalk: null
+  - structure: kv-5339
     occurrence: kvg:05339-g2
     labelClaim: visual-u513f-ka-radical
     authoredForm: 儿
     crosswalk: null
+  - structure: kv-5339
+    occurrence: kvg:05339-g6
+    labelClaim: visual-u5338-ka-radical
+    authoredForm: 匸
+    crosswalk: null
   fiction: true
-  textRevision: 3e3f06e70c25e5be07617f9ee7afd65139c445469db61c8d3e6585c5d88163f7
+  textRevision: a13ee5220f25be605424c68e23d8607549daf8d125699ff85d3323aec0ffd910

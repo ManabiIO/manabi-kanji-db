@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 懸
   codepoint: U+61F8
-revision: d31951e1f760684c62da4dbd1c10037f88396ab319500053d1d01dd1b3f8ab6d
-localizedRevision: 7cb0c81fb819ffd2757642854a8503255579eae03bd2609adacacd10468a00e4
+revision: 1449bf59f508d938fc0a2ee94d3249995af7ec689fe999043b34571305615e49
+localizedRevision: b57963d8cefb3c5908413c1a9c3a5dad1f5d94b9d15cd45b60d1cf16c578e7a2
 status: approved
-claimText: A child hangs a paper heart from thread over the hospital bed. Its shadow turns slowly on the wall.
+claimText: With proud heart, the curator unfurls the prefecture’s historic tapestry tracing its founding lineage
+  and prepares to hang it high in the main hall.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,18 +25,23 @@ evidence:
 - reference: kanjivg-61f8
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:061f8-g9; strokes=kvg:061f8-s17,kvg:061f8-s18,kvg:061f8-s19,kvg:061f8-s20
+  selector: kvg:061f8-g2; strokes=kvg:061f8-s1,kvg:061f8-s2,kvg:061f8-s3,kvg:061f8-s4,kvg:061f8-s5,kvg:061f8-s6,kvg:061f8-s7,kvg:061f8-s8,kvg:061f8-s9
 - reference: kanjivg-61f8
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:061f8-g8; strokes=kvg:061f8-s11,kvg:061f8-s12,kvg:061f8-s13,kvg:061f8-s14,kvg:061f8-s15,kvg:061f8-s16
+  selector: kvg:061f8-g6; strokes=kvg:061f8-s10,kvg:061f8-s11,kvg:061f8-s12,kvg:061f8-s13,kvg:061f8-s14,kvg:061f8-s15,kvg:061f8-s16
+- reference: kanjivg-61f8
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:061f8-g9; strokes=kvg:061f8-s17,kvg:061f8-s18,kvg:061f8-s19,kvg:061f8-s20
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: d31951e1f760684c62da4dbd1c10037f88396ab319500053d1d01dd1b3f8ab6d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eff69fa39d1e3c5234f5df41e70af7aacab45c329d75072ccd4471fd90fed958|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eff69fa39d1e3c5234f5df41e70af7aacab45c329d75072ccd4471fd90fed958
-  rationale: The thread suspends the heart and shows it swinging in the projected shadow.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-63 Reviewer Batch 2 (3cfc1f31))
+  reviewedAt: '2026-12-15'
+  claimRevision: 1449bf59f508d938fc0a2ee94d3249995af7ec689fe999043b34571305615e49
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eff69fa39d1e3c5234f5df41e70af7aacab45c329d75072ccd4471fd90fed958|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eff69fa39d1e3c5234f5df41e70af7aacab45c329d75072ccd4471fd90fed958|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eff69fa39d1e3c5234f5df41e70af7aacab45c329d75072ccd4471fd90fed958
+  rationale: 'Independently reviewed and approved (pass 63): upgraded component cues (10 -> 20/20 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -43,14 +49,19 @@ story:
   targetSelector: character[literal='懸']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-61f8
+    occurrence: kvg:061f8-g2
+    labelClaim: visual-u770c-prefecture
+    authoredForm: 県
+    crosswalk: null
+  - structure: kv-61f8
+    occurrence: kvg:061f8-g6
+    labelClaim: visual-u7cfb-lineage
+    authoredForm: 系
+    crosswalk: null
+  - structure: kv-61f8
     occurrence: kvg:061f8-g9
     labelClaim: visual-u5fc3-heart
     authoredForm: 心
     crosswalk: null
-  - structure: kv-61f8
-    occurrence: kvg:061f8-g8
-    labelClaim: visual-u7cf8-thread
-    authoredForm: 糸
-    crosswalk: null
   fiction: true
-  textRevision: 7cb0c81fb819ffd2757642854a8503255579eae03bd2609adacacd10468a00e4
+  textRevision: b57963d8cefb3c5908413c1a9c3a5dad1f5d94b9d15cd45b60d1cf16c578e7a2

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 窮
   codepoint: U+7AAE
-revision: 57b626ee6a1f28904cd34febb0f28336cfc0c95b2b2633d8d29db8f7309df3da
-localizedRevision: 6be5099b1752dd6ac9aff3c8bf4ce4238c1c06107eebda8adc401bb15f8271c9
+revision: 26c9a7da3dfb5d9012e1abfd53d530903d1794f8229dd5a8c8ae22222cc93fbd
+localizedRevision: 93e6df8d938c13c536be8d6231cac5cca9ea11a4e4f5a5ecbfa93ee0ff5028d8
 status: approved
-claimText: An archer backs into a hole under the wall. Cornered there, she lowers her bow because the ceiling is
-  too low to draw it.
+claimText: Ducking into a cramped hole with her archery bow pressed tight against her body, the scout finds herself
+  completely cornered with no room to draw it.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-7aae
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:07aae-g6; strokes=kvg:07aae-s10,kvg:07aae-s11,kvg:07aae-s12,kvg:07aae-s6,kvg:07aae-s7,kvg:07aae-s8,kvg:07aae-s9
+- reference: kanjivg-7aae
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:07aae-g7; strokes=kvg:07aae-s13,kvg:07aae-s14,kvg:07aae-s15
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 57b626ee6a1f28904cd34febb0f28336cfc0c95b2b2633d8d29db8f7309df3da
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:409be01f1952862b65a304a8e64c2eafc776a4d71b0c43e21a77c327b6d2287a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:409be01f1952862b65a304a8e64c2eafc776a4d71b0c43e21a77c327b6d2287a
-  rationale: The low hole traps the archer so thoroughly that she cannot use the bow.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-61 Reviewer Batch 2 (8ab594db))
+  reviewedAt: '2026-12-15'
+  claimRevision: 26c9a7da3dfb5d9012e1abfd53d530903d1794f8229dd5a8c8ae22222cc93fbd
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:409be01f1952862b65a304a8e64c2eafc776a4d71b0c43e21a77c327b6d2287a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:409be01f1952862b65a304a8e64c2eafc776a4d71b0c43e21a77c327b6d2287a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:409be01f1952862b65a304a8e64c2eafc776a4d71b0c43e21a77c327b6d2287a
+  rationale: 'Independently reviewed and approved (pass 61): upgraded component cues (8 -> 15/15 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 穴
     crosswalk: null
   - structure: kv-7aae
+    occurrence: kvg:07aae-g6
+    labelClaim: visual-u8eab-ka-radical
+    authoredForm: 身
+    crosswalk: null
+  - structure: kv-7aae
     occurrence: kvg:07aae-g7
     labelClaim: visual-u5f13-radical-cue
     authoredForm: 弓
     crosswalk: null
   fiction: true
-  textRevision: 6be5099b1752dd6ac9aff3c8bf4ce4238c1c06107eebda8adc401bb15f8271c9
+  textRevision: 93e6df8d938c13c536be8d6231cac5cca9ea11a4e4f5a5ecbfa93ee0ff5028d8

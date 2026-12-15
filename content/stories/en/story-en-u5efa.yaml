@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 建
   codepoint: U+5EFA
-revision: 1b7113e11a15151fa6ff1b461a9a7d543f7f0da5a1be0a464c42139f12ba2945
-localizedRevision: 145daee5e12aab9f706882c06ceda11641bdde2c0f65aaa51767f78d77963710
+revision: 46393a67b6743990570a199a3ac0b9cc20f22339c8887eed5d0af694e4db0b7a
+localizedRevision: ec4a777b32e6b9ebad21abc18d1871611d744b817d79e1fad703ada9245a154b
 status: approved
-claimText: A writing brush leaves black marks on the timber. The crew follows those marks as they build the first
-  wall.
+claimText: Drafting with a fine writing brush, the architect marks how far the outer eaves will stretch before crews
+  start to build the pavilion.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:05efa-g1; strokes=kvg:05efa-s1,kvg:05efa-s2,kvg:05efa-s3,kvg:05efa-s4,kvg:05efa-s5,kvg:05efa-s6
+- reference: kanjivg-5efa
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05efa-g4; strokes=kvg:05efa-s7,kvg:05efa-s8,kvg:05efa-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 1b7113e11a15151fa6ff1b461a9a7d543f7f0da5a1be0a464c42139f12ba2945
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e05f0ac6b2c9d159adfc157b6dc9ebf6d57ebeb7c1c1484a1e67d0582bf433b
-  rationale: Brush markings give the crew visible instructions for positioning the first wall.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-63 Reviewer Batch 1 (0d22480d))
+  reviewedAt: '2026-12-15'
+  claimRevision: 46393a67b6743990570a199a3ac0b9cc20f22339c8887eed5d0af694e4db0b7a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e05f0ac6b2c9d159adfc157b6dc9ebf6d57ebeb7c1c1484a1e67d0582bf433b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e05f0ac6b2c9d159adfc157b6dc9ebf6d57ebeb7c1c1484a1e67d0582bf433b
+  rationale: 'Independently reviewed and approved (pass 63): upgraded component cues (6 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,5 +49,10 @@ story:
     labelClaim: visual-u807f-radical-cue
     authoredForm: 聿
     crosswalk: null
+  - structure: kv-5efa
+    occurrence: kvg:05efa-g4
+    labelClaim: visual-u5ef4-ka-radical
+    authoredForm: 廴
+    crosswalk: null
   fiction: true
-  textRevision: 145daee5e12aab9f706882c06ceda11641bdde2c0f65aaa51767f78d77963710
+  textRevision: ec4a777b32e6b9ebad21abc18d1871611d744b817d79e1fad703ada9245a154b

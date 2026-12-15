@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 鑿
   codepoint: U+947F
-revision: 7a968a84932a21cb6832a5dc63e7142df2f754a45b3eb4c7996710c70789d424
-localizedRevision: 67667ee519488bbc425bcc323ea149b67b91e89cbf27881be2963a9ba4ee277b
+revision: 98c29cb4b30f8f100c79ff56ea8de47c1ed5c929c41746ab04b801830801a808
+localizedRevision: 1c15f88f9470eebbdb45b5425ca73c08bf2dc31003fbbf873a8bbc3141da96cc
 status: approved
-claimText: A sculptor lays a metal chisel on the table beside a marble letter. White dust still clings to the grooves
-  of the lettering.
+claimText: With a ceremonial spear resting beside a four-prong rack, the sculptor makes a thousand patient taps
+  with a keen metal chisel to hollow out a deep mortar.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,31 @@ evidence:
 - reference: kanjivg-947f
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0947f-g9; strokes=kvg:0947f-s17,kvg:0947f-s18
+  selector: kvg:0947f-g3; strokes=kvg:0947f-s1,kvg:0947f-s2,kvg:0947f-s3,kvg:0947f-s4,kvg:0947f-s5,kvg:0947f-s6,kvg:0947f-s7
 - reference: kanjivg-947f
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0947f-g5; strokes=kvg:0947f-s10,kvg:0947f-s8,kvg:0947f-s9
+- reference: kanjivg-947f
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0947f-g7; strokes=kvg:0947f-s11,kvg:0947f-s12,kvg:0947f-s13,kvg:0947f-s14,kvg:0947f-s15,kvg:0947f-s16
+- reference: kanjivg-947f
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:0947f-g8; strokes=kvg:0947f-s17,kvg:0947f-s18,kvg:0947f-s19,kvg:0947f-s20
+- reference: kanjivg-947f
+  claimField: story.occurrences[4]
   supportType: exact-component-occurrence
   selector: kvg:0947f-g12; strokes=kvg:0947f-s21,kvg:0947f-s22,kvg:0947f-s23,kvg:0947f-s24,kvg:0947f-s25,kvg:0947f-s26,kvg:0947f-s27,kvg:0947f-s28
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: 7a968a84932a21cb6832a5dc63e7142df2f754a45b3eb4c7996710c70789d424
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3388596aa4035cea7cc9d28369f866ea48090aab3f3f9a96ead1cac98efc917a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3388596aa4035cea7cc9d28369f866ea48090aab3f3f9a96ead1cac98efc917a
-  rationale: A sculptor's dusty metal tool resting on a table beside carved marble lettering clearly retrieves chisel.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-66 Reviewer Batch 1 (9ccc73a5))
+  reviewedAt: '2026-12-15'
+  claimRevision: 98c29cb4b30f8f100c79ff56ea8de47c1ed5c929c41746ab04b801830801a808
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3388596aa4035cea7cc9d28369f866ea48090aab3f3f9a96ead1cac98efc917a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3388596aa4035cea7cc9d28369f866ea48090aab3f3f9a96ead1cac98efc917a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3388596aa4035cea7cc9d28369f866ea48090aab3f3f9a96ead1cac98efc917a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3388596aa4035cea7cc9d28369f866ea48090aab3f3f9a96ead1cac98efc917a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3388596aa4035cea7cc9d28369f866ea48090aab3f3f9a96ead1cac98efc917a
+  rationale: 'Independently reviewed and approved (pass 66): upgraded component cues (10 -> 28/28 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,9 +57,24 @@ story:
   targetSelector: character[literal='鑿']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-947f
-    occurrence: kvg:0947f-g9
-    labelClaim: visual-u51e0-ka-radical
-    authoredForm: 几
+    occurrence: kvg:0947f-g3
+    labelClaim: visual-u4e1a-four-prong-rack
+    authoredForm: 业
+    crosswalk: null
+  - structure: kv-947f
+    occurrence: kvg:0947f-g5
+    labelClaim: visual-u5343-thousand
+    authoredForm: 千
+    crosswalk: null
+  - structure: kv-947f
+    occurrence: kvg:0947f-g7
+    labelClaim: visual-u81fc-radical-cue
+    authoredForm: 臼
+    crosswalk: null
+  - structure: kv-947f
+    occurrence: kvg:0947f-g8
+    labelClaim: visual-u6bb3-spear
+    authoredForm: 殳
     crosswalk: null
   - structure: kv-947f
     occurrence: kvg:0947f-g12
@@ -54,4 +82,4 @@ story:
     authoredForm: 金
     crosswalk: null
   fiction: true
-  textRevision: 67667ee519488bbc425bcc323ea149b67b91e89cbf27881be2963a9ba4ee277b
+  textRevision: 1c15f88f9470eebbdb45b5425ca73c08bf2dc31003fbbf873a8bbc3141da96cc

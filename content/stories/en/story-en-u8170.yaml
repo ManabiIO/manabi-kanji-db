@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 腰
   codepoint: U+8170
-revision: f0e44a5def224f5fa9a194926db5b7b1de823d36882f5a85e1269b1cfe26e603
-localizedRevision: 4856c79e1087ed1b21e39de8526ecaf2324a85e0052fc04bb52a837ed6edeed5
+revision: 3619007f3192f10850b5c6c911d9f7f68ecbcd72c29231e397ac848bf4a9e41d
+localizedRevision: 4ef7eccf4e2d07c979aab9f3d9c8515f8552292da4184a6fbb9c5b044659bc8c
 status: approved
-claimText: A woman measures around her waist. The tape dents the soft flesh a little just above the belt.
+claimText: Feeling a chill draft, the woman wraps a broad warm sash to cover the soft flesh around her waist.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +28,19 @@ evidence:
 - reference: kanjivg-8170
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:08170-g3; strokes=kvg:08170-s10,kvg:08170-s5,kvg:08170-s6,kvg:08170-s7,kvg:08170-s8,kvg:08170-s9
+- reference: kanjivg-8170
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:08170-g4; strokes=kvg:08170-s11,kvg:08170-s12,kvg:08170-s13
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: f0e44a5def224f5fa9a194926db5b7b1de823d36882f5a85e1269b1cfe26e603
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:34c76985c3fe30bcf3be713e4e76036dd698211497f5dce95c7a8be26d25405f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:34c76985c3fe30bcf3be713e4e76036dd698211497f5dce95c7a8be26d25405f
-  rationale: The woman holds a tape at the exact bend in the flesh above her belt.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-63 Reviewer Batch 2 (3cfc1f31))
+  reviewedAt: '2026-12-15'
+  claimRevision: 3619007f3192f10850b5c6c911d9f7f68ecbcd72c29231e397ac848bf4a9e41d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:34c76985c3fe30bcf3be713e4e76036dd698211497f5dce95c7a8be26d25405f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:34c76985c3fe30bcf3be713e4e76036dd698211497f5dce95c7a8be26d25405f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:34c76985c3fe30bcf3be713e4e76036dd698211497f5dce95c7a8be26d25405f
+  rationale: 'Independently reviewed and approved (pass 63): upgraded component cues (7 -> 13/13 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +53,14 @@ story:
     authoredForm: 月
     crosswalk: null
   - structure: kv-8170
+    occurrence: kvg:08170-g3
+    labelClaim: visual-u897e-cover
+    authoredForm: 覀
+    crosswalk: null
+  - structure: kv-8170
     occurrence: kvg:08170-g4
     labelClaim: visual-u5973-woman
     authoredForm: 女
     crosswalk: null
   fiction: true
-  textRevision: 4856c79e1087ed1b21e39de8526ecaf2324a85e0052fc04bb52a837ed6edeed5
+  textRevision: 4ef7eccf4e2d07c979aab9f3d9c8515f8552292da4184a6fbb9c5b044659bc8c

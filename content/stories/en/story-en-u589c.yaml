@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 墜
   codepoint: U+589C
-revision: cfffe53129322f73023abe0039966014916ceac40dae247a78461ab317d4b5bf
-localizedRevision: c32c28f002c62404b979c9d1bd0d9594044168368ce182f60b54a830d642f847
+revision: 3549b29f5109046224687015623295c4bce9705de1c2247ebd6c9eb476126f7d
+localizedRevision: baef27ce62788008105d1a69e8993915b939e7e9e5ed7a61c3c0f591d15e4196
 status: approved
-claimText: A sudden downdraft flips my model glider high above the hill; its nose tips straight down, and it falls
-  fast from the sky before burying its wings in the soft garden soil.
+claimText: Slipping off the steep hill rim, a startled wild pig starts to fall down the slope and thumps into the
+  soft soil below.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-589c
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0589c-g4; strokes=kvg:0589c-s10,kvg:0589c-s11,kvg:0589c-s12,kvg:0589c-s6,kvg:0589c-s7,kvg:0589c-s8,kvg:0589c-s9
+- reference: kanjivg-589c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0589c-g5; strokes=kvg:0589c-s13,kvg:0589c-s14,kvg:0589c-s15
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 3)
-  reviewedAt: '2026-12-14'
-  claimRevision: cfffe53129322f73023abe0039966014916ceac40dae247a78461ab317d4b5bf
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5c94dfafdd7900a0fb07d37357e52ce3e7564aef64e72f033135da4fc8f34ae8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5c94dfafdd7900a0fb07d37357e52ce3e7564aef64e72f033135da4fc8f34ae8
-  rationale: Fixes the chronological order cleanly, linking the hill downdraft, steep downward fall, and impact
-    into soft garden soil.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-64 Reviewer Batch 2 (80e35c6e))
+  reviewedAt: '2026-12-15'
+  claimRevision: 3549b29f5109046224687015623295c4bce9705de1c2247ebd6c9eb476126f7d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5c94dfafdd7900a0fb07d37357e52ce3e7564aef64e72f033135da4fc8f34ae8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5c94dfafdd7900a0fb07d37357e52ce3e7564aef64e72f033135da4fc8f34ae8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5c94dfafdd7900a0fb07d37357e52ce3e7564aef64e72f033135da4fc8f34ae8
+  rationale: 'Independently reviewed and approved (pass 64): upgraded component cues (6 -> 13/15 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: ⻖
     crosswalk: null
   - structure: kv-589c
+    occurrence: kvg:0589c-g4
+    labelClaim: visual-u8c55-pig
+    authoredForm: 豕
+    crosswalk: null
+  - structure: kv-589c
     occurrence: kvg:0589c-g5
     labelClaim: visual-u571f-soil
     authoredForm: 土
     crosswalk: null
   fiction: true
-  textRevision: c32c28f002c62404b979c9d1bd0d9594044168368ce182f60b54a830d642f847
+  textRevision: baef27ce62788008105d1a69e8993915b939e7e9e5ed7a61c3c0f591d15e4196

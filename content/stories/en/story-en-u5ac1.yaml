@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 嫁
   codepoint: U+5AC1
-revision: 23cafb519f24fabe06ac170f15470d2f2372ee7a6f7500d7008c4802da3f2b35
-localizedRevision: 16d8562e85fa197795882931ad5770aabfd4d407cf502a4f70ee483d234c0abd
+revision: a97de3291db3e4b8596191b4c534bb5a3cc0044b1a98c2ffb87d5a0108e676b7
+localizedRevision: e00f99b26126ae79b2e4b3e4c4ffa8e5976a0da0bdac4e7d4e5cf3242a3e40a1
 status: approved
-claimText: The bride pauses beneath her new roof. Everyone rushes out when the folded edge of her wedding dress
-  catches on the doorstep.
+claimText: Crossing beneath the family roof where a plump feast pig roasts for the wedding banquet, the smiling
+  woman is welcomed as the honored bride.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05ac1-g3; strokes=kvg:05ac1-s4,kvg:05ac1-s5,kvg:05ac1-s6
+- reference: kanjivg-5ac1
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05ac1-g5; strokes=kvg:05ac1-s10,kvg:05ac1-s11,kvg:05ac1-s12,kvg:05ac1-s13,kvg:05ac1-s7,kvg:05ac1-s8,kvg:05ac1-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 23cafb519f24fabe06ac170f15470d2f2372ee7a6f7500d7008c4802da3f2b35
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:120eb634ca68c71189762e3f6a5d43fccd2be5533538b6246b471ff523bda71a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:120eb634ca68c71189762e3f6a5d43fccd2be5533538b6246b471ff523bda71a
-  rationale: The woman arrives in her wedding dress beneath the roof of her new home.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-64 Reviewer Batch 1 (734396b8))
+  reviewedAt: '2026-12-15'
+  claimRevision: a97de3291db3e4b8596191b4c534bb5a3cc0044b1a98c2ffb87d5a0108e676b7
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:120eb634ca68c71189762e3f6a5d43fccd2be5533538b6246b471ff523bda71a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:120eb634ca68c71189762e3f6a5d43fccd2be5533538b6246b471ff523bda71a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:120eb634ca68c71189762e3f6a5d43fccd2be5533538b6246b471ff523bda71a
+  rationale: 'Independently reviewed and approved (pass 64): upgraded component cues (6 -> 13/13 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u5b80-roof
     authoredForm: 宀
     crosswalk: null
+  - structure: kv-5ac1
+    occurrence: kvg:05ac1-g5
+    labelClaim: visual-u8c55-pig
+    authoredForm: 豕
+    crosswalk: null
   fiction: true
-  textRevision: 16d8562e85fa197795882931ad5770aabfd4d407cf502a4f70ee483d234c0abd
+  textRevision: e00f99b26126ae79b2e4b3e4c4ffa8e5976a0da0bdac4e7d4e5cf3242a3e40a1

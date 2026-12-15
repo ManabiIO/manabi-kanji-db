@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 医
   codepoint: U+533B
-revision: 103970fc349216fef49d5e42cb74faca74a3c2cc2cc8130a30cd441550709f90
-localizedRevision: f2b1000002318f8ccd61e459b002403a088e6f853f8a41fa7863f2134d7de50e
+revision: 97a07a526aa93493a8a27a2af0d79b2c3a40381e2e4ea26fb9452d3a52090517
+localizedRevision: cc5eaf31dbd61db2dbe5491bf47f88d8f602d8c950451fbd65ad152a58f2f9f9
 status: approved
-claimText: The doctor draws an arrow on the chart from the sketch of your shoulder to the spot that hurts.
+claimText: Dropping the extracted arrow tip into a tidy case built to conceal it from nervous patients, the calm
+  doctor finishes stitching the wounded shoulder.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,14 +25,23 @@ evidence:
 - reference: kanjivg-533b
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:0533b-g1; strokes=kvg:0533b-s1
+- reference: kanjivg-533b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:0533b-g2; strokes=kvg:0533b-s2,kvg:0533b-s3,kvg:0533b-s4,kvg:0533b-s5,kvg:0533b-s6
+- reference: kanjivg-533b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0533b-g5; strokes=kvg:0533b-s7
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 103970fc349216fef49d5e42cb74faca74a3c2cc2cc8130a30cd441550709f90
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:63d666d8020ffae4224763658bb2bc3bce978618381df812d75970b0fcb4e04f
-  rationale: An arrow on a doctor's chart connects her anatomical sketch with the patient's specific pain.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-63 Reviewer Batch 1 (0d22480d))
+  reviewedAt: '2026-12-15'
+  claimRevision: 97a07a526aa93493a8a27a2af0d79b2c3a40381e2e4ea26fb9452d3a52090517
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:63d666d8020ffae4224763658bb2bc3bce978618381df812d75970b0fcb4e04f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:63d666d8020ffae4224763658bb2bc3bce978618381df812d75970b0fcb4e04f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:63d666d8020ffae4224763658bb2bc3bce978618381df812d75970b0fcb4e04f
+  rationale: 'Independently reviewed and approved (pass 63): upgraded component cues (5 -> 7/7 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -39,9 +49,19 @@ story:
   targetSelector: character[literal='医']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-533b
+    occurrence: kvg:0533b-g1
+    labelClaim: visual-u5338-ka-radical
+    authoredForm: 匸
+    crosswalk: null
+  - structure: kv-533b
     occurrence: kvg:0533b-g2
     labelClaim: visual-u77e2-radical-cue
     authoredForm: 矢
     crosswalk: null
+  - structure: kv-533b
+    occurrence: kvg:0533b-g5
+    labelClaim: visual-u5338-ka-radical
+    authoredForm: 匸
+    crosswalk: null
   fiction: true
-  textRevision: f2b1000002318f8ccd61e459b002403a088e6f853f8a41fa7863f2134d7de50e
+  textRevision: cc5eaf31dbd61db2dbe5491bf47f88d8f602d8c950451fbd65ad152a58f2f9f9

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 慌
   codepoint: U+614C
-revision: 746270f9e08fe9b22a77c9a3626b9898af2d3aa0d57f9094e85d8125be15add7
-localizedRevision: f76fd7fb12756db3b5e04692cb4bc73ab19b0c0999e0aa5da94375dbf17c35b6
+revision: df4978e8700b36a233d08e2bdd4f69827c8a75192b2fa7743c55b17a202e567f
+localizedRevision: 0d513ff6b402d3185105b4607bf8d0889075cc978ab0f3bbecd86f6abac75662
 status: approved
-claimText: My heart races when the river rises over the ford. I lose my head and run along the bank instead of back
-  to the bridge.
+claimText: Watching the pasture grass wither and perish as the river recedes into cracked mud, the young shepherd
+  feels his heart pound and completely loses his head in panic.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-614c
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0614c-g3; strokes=kvg:0614c-s4,kvg:0614c-s5,kvg:0614c-s6
+- reference: kanjivg-614c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0614c-g5; strokes=kvg:0614c-s7,kvg:0614c-s8,kvg:0614c-s9
+- reference: kanjivg-614c
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:0614c-g9; strokes=kvg:0614c-s10,kvg:0614c-s11,kvg:0614c-s12
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 746270f9e08fe9b22a77c9a3626b9898af2d3aa0d57f9094e85d8125be15add7
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0c8fef11285867e577ca89c758b6a094300161b5e6465e63da85d1a1df3fe339|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0c8fef11285867e577ca89c758b6a094300161b5e6465e63da85d1a1df3fe339
-  rationale: The rising river makes the heart race and panic sends the narrator away from the bridge.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-63 Reviewer Batch 1 (0d22480d))
+  reviewedAt: '2026-12-15'
+  claimRevision: df4978e8700b36a233d08e2bdd4f69827c8a75192b2fa7743c55b17a202e567f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0c8fef11285867e577ca89c758b6a094300161b5e6465e63da85d1a1df3fe339|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0c8fef11285867e577ca89c758b6a094300161b5e6465e63da85d1a1df3fe339|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0c8fef11285867e577ca89c758b6a094300161b5e6465e63da85d1a1df3fe339|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0c8fef11285867e577ca89c758b6a094300161b5e6465e63da85d1a1df3fe339
+  rationale: 'Independently reviewed and approved (pass 63): upgraded component cues (6 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 忄
     crosswalk: null
   - structure: kv-614c
+    occurrence: kvg:0614c-g3
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-614c
+    occurrence: kvg:0614c-g5
+    labelClaim: visual-u4ea1-perish
+    authoredForm: 亡
+    crosswalk: null
+  - structure: kv-614c
     occurrence: kvg:0614c-g9
     labelClaim: visual-u5ddd-ka-radical
     authoredForm: 川
     crosswalk: null
   fiction: true
-  textRevision: f76fd7fb12756db3b5e04692cb4bc73ab19b0c0999e0aa5da94375dbf17c35b6
+  textRevision: 0d513ff6b402d3185105b4607bf8d0889075cc978ab0f3bbecd86f6abac75662

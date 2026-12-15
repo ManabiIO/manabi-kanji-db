@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 曇
   codepoint: U+66C7
-revision: 3305ab9adcfc3c0056260b1abd707782b627ac8beb64547bec42f82151061657
-localizedRevision: 07da5d8660f233144492a7c181d2e007e4d5ce0d6b1c176882bce0729c5c2e70
+revision: dd1d103f3f04bcb93cca3e1933faf02b9486aec739b3e80fc018d26248543135
+localizedRevision: 60eb143eef9eed888daa61ded325fd50432d3dae725889a43a4b7ae7f0fbde7b
 status: approved
-claimText: The child says the sky is about to cloud up. Just as she brings in the wash, the sun disappears behind
-  the thickening clouds.
+claimText: The harbor lookout says rain is blowing in from the strait, and within minutes a gray front swallows
+  the afternoon sun as the sky begins to cloud up.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-66c7
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:066c7-g3; strokes=kvg:066c7-s10,kvg:066c7-s11,kvg:066c7-s12,kvg:066c7-s5,kvg:066c7-s6,kvg:066c7-s7,kvg:066c7-s8,kvg:066c7-s9
+- reference: kanjivg-66c7
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:066c7-g4; strokes=kvg:066c7-s13,kvg:066c7-s14,kvg:066c7-s15,kvg:066c7-s16
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 3305ab9adcfc3c0056260b1abd707782b627ac8beb64547bec42f82151061657
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7013904454b87ca2d59c11602e1abdb6da6cc7a64a7a1419eeef665369234183|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7013904454b87ca2d59c11602e1abdb6da6cc7a64a7a1419eeef665369234183
-  rationale: The child's spoken prediction is tested when clouds quickly hide the sun.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-61 Reviewer Batch 1 (9ec942c2))
+  reviewedAt: '2026-12-15'
+  claimRevision: dd1d103f3f04bcb93cca3e1933faf02b9486aec739b3e80fc018d26248543135
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7013904454b87ca2d59c11602e1abdb6da6cc7a64a7a1419eeef665369234183|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7013904454b87ca2d59c11602e1abdb6da6cc7a64a7a1419eeef665369234183|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7013904454b87ca2d59c11602e1abdb6da6cc7a64a7a1419eeef665369234183
+  rationale: 'Independently reviewed and approved (pass 61): upgraded component cues (8 -> 16/16 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 日
     crosswalk: null
   - structure: kv-66c7
+    occurrence: kvg:066c7-g3
+    labelClaim: visual-u96e8-radical-cue
+    authoredForm: 雨
+    crosswalk: null
+  - structure: kv-66c7
     occurrence: kvg:066c7-g4
     labelClaim: visual-u4e91-say
     authoredForm: 云
     crosswalk: null
   fiction: true
-  textRevision: 07da5d8660f233144492a7c181d2e007e4d5ce0d6b1c176882bce0729c5c2e70
+  textRevision: 60eb143eef9eed888daa61ded325fd50432d3dae725889a43a4b7ae7f0fbde7b

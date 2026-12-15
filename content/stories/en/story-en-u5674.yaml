@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 噴
   codepoint: U+5674
-revision: 1c66fed40c6ddda344298dcece2d7a6ef5140fac1044882d856b4cd64f15c6d2
-localizedRevision: 261b8b3d8aaf2f26c51d3ddca477eae48c710f9b97ed07755fb9c0228360d6d2
+revision: 1bab0aac8994603772d3a8122254ca303dca2679779b8a11abcd7a1799f2f4df
+localizedRevision: 155157599493adb415d924c0b6284eb69bebb07eee26721b0b21b66fb5c76a77
 status: approved
-claimText: A child tries to cap the stone mouth of the fountain with a shell. Water hisses beneath it,
-  then spouts through a crack and sprays her sleeve.
+claimText: Holding ten carved shell spigots in folded hands, the fountain mason watches the lion’s open mouth suddenly
+  spout a sparkling jet.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/random_sample)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,23 @@ evidence:
 - reference: kanjivg-5674
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05674-g4; strokes=kvg:05674-s4,kvg:05674-s5
+- reference: kanjivg-5674
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05674-g5; strokes=kvg:05674-s6,kvg:05674-s7,kvg:05674-s8
+- reference: kanjivg-5674
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:05674-g9; strokes=kvg:05674-s10,kvg:05674-s11,kvg:05674-s12,kvg:05674-s13,kvg:05674-s14,kvg:05674-s15,kvg:05674-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic reviewer (/root/history_joyo)
-  reviewedAt: '2026-12-04'
-  claimRevision: 1c66fed40c6ddda344298dcece2d7a6ef5140fac1044882d856b4cd64f15c6d2
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:65e13f39fbe04e3b224b8660e0360bf11af8b1de4b60097f409351367ae0c164|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:65e13f39fbe04e3b224b8660e0360bf11af8b1de4b60097f409351367ae0c164
-  rationale: The exact mouth is the fountain opening and the shell is its attempted plug. Pressurized
-    water escapes through a crack, giving the target the forceful verb sense verified in the dictionary.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-65 Reviewer Batch 2 (72d983ef))
+  reviewedAt: '2026-12-15'
+  claimRevision: 1bab0aac8994603772d3a8122254ca303dca2679779b8a11abcd7a1799f2f4df
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:65e13f39fbe04e3b224b8660e0360bf11af8b1de4b60097f409351367ae0c164|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:65e13f39fbe04e3b224b8660e0360bf11af8b1de4b60097f409351367ae0c164|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:65e13f39fbe04e3b224b8660e0360bf11af8b1de4b60097f409351367ae0c164|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:65e13f39fbe04e3b224b8660e0360bf11af8b1de4b60097f409351367ae0c164
+  rationale: 'Independently reviewed and approved (pass 65): upgraded component cues (10 -> 15/15 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +58,19 @@ story:
     authoredForm: 口
     crosswalk: null
   - structure: kv-5674
+    occurrence: kvg:05674-g4
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  - structure: kv-5674
+    occurrence: kvg:05674-g5
+    labelClaim: visual-u5efe-ka-radical
+    authoredForm: 廾
+    crosswalk: null
+  - structure: kv-5674
     occurrence: kvg:05674-g9
     labelClaim: visual-u8c9d-shell
     authoredForm: 貝
     crosswalk: null
   fiction: true
-  textRevision: 261b8b3d8aaf2f26c51d3ddca477eae48c710f9b97ed07755fb9c0228360d6d2
+  textRevision: 155157599493adb415d924c0b6284eb69bebb07eee26721b0b21b66fb5c76a77

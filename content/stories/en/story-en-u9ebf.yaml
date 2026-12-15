@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 麿
   codepoint: U+9EBF
-revision: 47363677ea075f89a84cae6c2e70e71a30469028b4d6773d65be56a682c27fc5
-localizedRevision: c1b3797a8ea99639649a0d02d2c0469f72546cf72e0dae0d99da1026dc4c68ca
+revision: ed6f413c5d16bbfaef2863d35172a1f8b3854e4ea18b08ac62e3ced384809623
+localizedRevision: 16bd60c894945ff3f809fd9c52a947c4a5debedc8991c37c83edb838b31df00e
 status: approved
-claimText: Two mouths speak at once when the lord asks who wrote the poem. Each courtier points to his own chest
-  and says, “I did.”
+claimText: Straightening his spine beneath a ceremonial hemp curtain in the hall, the Heian noble gestures with
+  stately poise, referring to himself as “I.”
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,19 @@ evidence:
 - reference: kanjivg-9ebf
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09ebf-g8; strokes=kvg:09ebf-s12,kvg:09ebf-s13,kvg:09ebf-s14
+  selector: kvg:09ebf-g1; strokes=kvg:09ebf-s1,kvg:09ebf-s10,kvg:09ebf-s11,kvg:09ebf-s2,kvg:09ebf-s3,kvg:09ebf-s4,kvg:09ebf-s5,kvg:09ebf-s6,kvg:09ebf-s7,kvg:09ebf-s8,kvg:09ebf-s9
 - reference: kanjivg-9ebf
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09ebf-g11; strokes=kvg:09ebf-s16,kvg:09ebf-s17,kvg:09ebf-s18
+  selector: kvg:09ebf-g7; strokes=kvg:09ebf-s12,kvg:09ebf-s13,kvg:09ebf-s14,kvg:09ebf-s15,kvg:09ebf-s16,kvg:09ebf-s17,kvg:09ebf-s18
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 47363677ea075f89a84cae6c2e70e71a30469028b4d6773d65be56a682c27fc5
+  reviewer: Antigravity independent editorial reviewer agent (Pass-66 Reviewer Batch 1 (9ccc73a5))
+  reviewedAt: '2026-12-15'
+  claimRevision: ed6f413c5d16bbfaef2863d35172a1f8b3854e4ea18b08ac62e3ced384809623
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ce2915d4e255aa026e267bb53c73e7406b18da7f5b02a687ce568772373b665b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ce2915d4e255aa026e267bb53c73e7406b18da7f5b02a687ce568772373b665b
-  rationale: The two mouths are separate speakers, and each courtier’s gesture identifies the classical first-person
-    sense.
+  rationale: 'Independently reviewed and approved (pass 66): upgraded component cues (6 -> 18/18 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -45,14 +45,14 @@ story:
   targetSelector: character[literal='麿']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9ebf
-    occurrence: kvg:09ebf-g8
-    labelClaim: visual-u53e3-mouth
-    authoredForm: 口
+    occurrence: kvg:09ebf-g1
+    labelClaim: visual-u9ebb-radical-cue
+    authoredForm: 麻
     crosswalk: null
   - structure: kv-9ebf
-    occurrence: kvg:09ebf-g11
-    labelClaim: visual-u53e3-mouth
-    authoredForm: 口
+    occurrence: kvg:09ebf-g7
+    labelClaim: visual-u5442-spine
+    authoredForm: 呂
     crosswalk: null
   fiction: true
-  textRevision: c1b3797a8ea99639649a0d02d2c0469f72546cf72e0dae0d99da1026dc4c68ca
+  textRevision: 16bd60c894945ff3f809fd9c52a947c4a5debedc8991c37c83edb838b31df00e

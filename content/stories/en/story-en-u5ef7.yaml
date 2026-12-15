@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 廷
   codepoint: U+5EF7
-revision: 7799546287e61667035c93e74e82412cff55df6cbdeed8aac05aa0cda4cf4223
-localizedRevision: 95feae3809ae6236d818e6f1872499b16980d16832d42ea3f2139766b0cb0307
+revision: 4865c514679bfb990e638ba925f8bc196de9c9e7a46efd8609c75dc7962b5c44
+localizedRevision: 2a8da638e43cab041ab9049d4dcc2af89a006b1b68b8a06234c47d76afb72cfa
 status: approved
-claimText: The samurai leaves his travel cloak at the doors of the imperial court. Inside, rows of officials wait
-  for the emperor's audience.
+claimText: After a crisp leftward sweep of his ceremonial sash, the senior samurai glides onto the broad tiled terrace
+  that seems to stretch across the imperial court.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,23 @@ evidence:
 - reference: kanjivg-5ef7
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:05ef7-g2; strokes=kvg:05ef7-s1
+- reference: kanjivg-5ef7
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:05ef7-g3; strokes=kvg:05ef7-s2,kvg:05ef7-s3,kvg:05ef7-s4
+- reference: kanjivg-5ef7
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05ef7-g4; strokes=kvg:05ef7-s5,kvg:05ef7-s6,kvg:05ef7-s7
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 7799546287e61667035c93e74e82412cff55df6cbdeed8aac05aa0cda4cf4223
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1a840ed912017c3e14d14be0c81afad248852990abd4de34a00c2168c94d74c7
-  rationale: The samurai passes through a doorway into the emperor’s court.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-63 Reviewer Batch 1 (0d22480d))
+  reviewedAt: '2026-12-15'
+  claimRevision: 4865c514679bfb990e638ba925f8bc196de9c9e7a46efd8609c75dc7962b5c44
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1a840ed912017c3e14d14be0c81afad248852990abd4de34a00c2168c94d74c7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1a840ed912017c3e14d14be0c81afad248852990abd4de34a00c2168c94d74c7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1a840ed912017c3e14d14be0c81afad248852990abd4de34a00c2168c94d74c7
+  rationale: 'Independently reviewed and approved (pass 63): upgraded component cues (3 -> 7/7 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -40,9 +49,19 @@ story:
   targetSelector: character[literal='廷']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-5ef7
+    occurrence: kvg:05ef7-g2
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  - structure: kv-5ef7
     occurrence: kvg:05ef7-g3
     labelClaim: visual-u58eb-samurai
     authoredForm: 士
     crosswalk: null
+  - structure: kv-5ef7
+    occurrence: kvg:05ef7-g4
+    labelClaim: visual-u5ef4-ka-radical
+    authoredForm: 廴
+    crosswalk: null
   fiction: true
-  textRevision: 95feae3809ae6236d818e6f1872499b16980d16832d42ea3f2139766b0cb0307
+  textRevision: 2a8da638e43cab041ab9049d4dcc2af89a006b1b68b8a06234c47d76afb72cfa

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 轡
   codepoint: U+8F61
-revision: fe173fa69cff91f07b5eade9629ae94db35574156772b15ef5be46ab22727af0
-localizedRevision: 36b99d99ce779a9c359fbe4d51c198e5933a2318fbad8d6af8a09a87c7428395
+revision: 3dc1ffd3d58b42ea7cacf4043773e5ae41f9fe2db33fcc70470db6d0b0a53b08
+localizedRevision: d3751db7c9e47371489077f268e2c6a12aefbc5e81a75ef10eeea5192280bd06
 status: approved
-claimText: A rider uses a thread to draw the metal bit into a model horse’s mouth, where the bar fits between the
-  front and back teeth.
+claimText: Braided reins of crimson thread and indigo thread lead back to the driver’s car from the smooth bar seated
+  gently in the steed’s mouth—the classic horse bit.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,27 @@ evidence:
 - reference: kanjivg-8f61
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08f61-g3; strokes=kvg:08f61-s10,kvg:08f61-s11,kvg:08f61-s12,kvg:08f61-s13,kvg:08f61-s8,kvg:08f61-s9
+  selector: kvg:08f61-g2; strokes=kvg:08f61-s1,kvg:08f61-s2,kvg:08f61-s3,kvg:08f61-s4,kvg:08f61-s5,kvg:08f61-s6,kvg:08f61-s7
 - reference: kanjivg-8f61
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08f61-g3; strokes=kvg:08f61-s10,kvg:08f61-s11,kvg:08f61-s12,kvg:08f61-s13,kvg:08f61-s8,kvg:08f61-s9
+- reference: kanjivg-8f61
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08f61-g4; strokes=kvg:08f61-s14,kvg:08f61-s15,kvg:08f61-s16,kvg:08f61-s17,kvg:08f61-s18,kvg:08f61-s19
+- reference: kanjivg-8f61
+  claimField: story.occurrences[3]
   supportType: exact-component-occurrence
   selector: kvg:08f61-g5; strokes=kvg:08f61-s20,kvg:08f61-s21,kvg:08f61-s22
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer B
-  reviewedAt: '2026-12-03'
-  claimRevision: fe173fa69cff91f07b5eade9629ae94db35574156772b15ef5be46ab22727af0
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f66ed3a1925c74a6e797bd51b936cf0f69ff015b718049e8775a88ac817e7eb6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f66ed3a1925c74a6e797bd51b936cf0f69ff015b718049e8775a88ac817e7eb6
-  rationale: The thread guides the bit into the horse's mouth and the position between the teeth identifies the
-    object.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-66 Reviewer Batch 1 (9ccc73a5))
+  reviewedAt: '2026-12-15'
+  claimRevision: 3dc1ffd3d58b42ea7cacf4043773e5ae41f9fe2db33fcc70470db6d0b0a53b08
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f66ed3a1925c74a6e797bd51b936cf0f69ff015b718049e8775a88ac817e7eb6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f66ed3a1925c74a6e797bd51b936cf0f69ff015b718049e8775a88ac817e7eb6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f66ed3a1925c74a6e797bd51b936cf0f69ff015b718049e8775a88ac817e7eb6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f66ed3a1925c74a6e797bd51b936cf0f69ff015b718049e8775a88ac817e7eb6
+  rationale: 'Independently reviewed and approved (pass 66): upgraded component cues (9 -> 22/22 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -45,7 +53,17 @@ story:
   targetSelector: character[literal='轡']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-8f61
+    occurrence: kvg:08f61-g2
+    labelClaim: visual-u8eca-car
+    authoredForm: 車
+    crosswalk: null
+  - structure: kv-8f61
     occurrence: kvg:08f61-g3
+    labelClaim: visual-u7cf8-thread
+    authoredForm: 糸
+    crosswalk: null
+  - structure: kv-8f61
+    occurrence: kvg:08f61-g4
     labelClaim: visual-u7cf8-thread
     authoredForm: 糸
     crosswalk: null
@@ -55,4 +73,4 @@ story:
     authoredForm: 口
     crosswalk: null
   fiction: true
-  textRevision: 36b99d99ce779a9c359fbe4d51c198e5933a2318fbad8d6af8a09a87c7428395
+  textRevision: d3751db7c9e47371489077f268e2c6a12aefbc5e81a75ef10eeea5192280bd06

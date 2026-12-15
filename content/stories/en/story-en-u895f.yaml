@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 襟
   codepoint: U+895F
-revision: 42485c8e4dcbe663489f99656ae0c39399768a2237046882cabb1727aa05dc25
-localizedRevision: fdbb70645be9f5ffc12865d7e3aa9d02b762566a09c733ecc251b5c97ebd46a9
+revision: eda6c18902d2f3cfce6af59709da2a9f93806e8c22e392a5e4f7bc2481bd3950
+localizedRevision: 365520ad2d15b968c14a3dec91c5678ef4bba7b3d5a9282b3ac368ecfba8228c
 status: approved
-claimText: I turn up the collar of my coat as I cross the grove. The fabric covers my neck until I come back into
-  the sun.
+claimText: Crossing the chilly shrine grove toward the quiet altar, she straightens her formal clothing and turns
+  up her neat collar against the draft.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0895f-g3; strokes=kvg:0895f-s10,kvg:0895f-s11,kvg:0895f-s12,kvg:0895f-s13,kvg:0895f-s6,kvg:0895f-s7,kvg:0895f-s8,kvg:0895f-s9
+- reference: kanjivg-895f
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0895f-g6; strokes=kvg:0895f-s14,kvg:0895f-s15,kvg:0895f-s16,kvg:0895f-s17,kvg:0895f-s18
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 42485c8e4dcbe663489f99656ae0c39399768a2237046882cabb1727aa05dc25
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:990bb5572b0650c50f432efe657e4965d57f10a47cceadcfd00989168153785e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:990bb5572b0650c50f432efe657e4965d57f10a47cceadcfd00989168153785e
-  rationale: The raised edge of the clothing covers the narrator's neck during passage through the grove.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-62 Reviewer Batch 2 (7381c0b3))
+  reviewedAt: '2026-12-15'
+  claimRevision: eda6c18902d2f3cfce6af59709da2a9f93806e8c22e392a5e4f7bc2481bd3950
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:990bb5572b0650c50f432efe657e4965d57f10a47cceadcfd00989168153785e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:990bb5572b0650c50f432efe657e4965d57f10a47cceadcfd00989168153785e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:990bb5572b0650c50f432efe657e4965d57f10a47cceadcfd00989168153785e
+  rationale: 'Independently reviewed and approved (pass 62): upgraded component cues (13 -> 18/18 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u6797-grove
     authoredForm: 林
     crosswalk: null
+  - structure: kv-895f
+    occurrence: kvg:0895f-g6
+    labelClaim: visual-u793a-ka-radical
+    authoredForm: 示
+    crosswalk: null
   fiction: true
-  textRevision: fdbb70645be9f5ffc12865d7e3aa9d02b762566a09c733ecc251b5c97ebd46a9
+  textRevision: 365520ad2d15b968c14a3dec91c5678ef4bba7b3d5a9282b3ac368ecfba8228c

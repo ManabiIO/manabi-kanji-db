@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 梁
   codepoint: U+6881
-revision: bfe709f323b96cba272fcc312cc66067509cbd1d922eeb986828306a4aaef1ac
-localizedRevision: 400832928ff6b09bf9162edd739cb1a989f485176c728e4e4d960f199bbe1fda
+revision: 6dc155955209b7be3096af91b3a8696aa3592d1eeac2a52353999c175b92092d
+localizedRevision: 55c0ad9d13919bf63d7a82e0c90d02a7c66db69ecec2e75668a655cd8c65decd
 status: approved
-claimText: A carpenter floats a trimmed tree downriver, then winches the trunk into place as the beam holding up
-  the boathouse roof.
+claimText: After floating a felled tree trunk through calm mill water, the carpenter marks a dot stroke with chalk,
+  shaves the rough bark smooth with a draw knife, and hoists the timber as a load-bearing beam.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-6881
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06881-g4; strokes=kvg:06881-s4,kvg:06881-s5
+- reference: kanjivg-6881
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06881-g5; strokes=kvg:06881-s7
+- reference: kanjivg-6881
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:06881-g6; strokes=kvg:06881-s10,kvg:06881-s11,kvg:06881-s8,kvg:06881-s9
 review:
   state: approved
-  reviewer: OpenAI Codex (/root)
-  reviewedAt: '2026-12-03T21:44:50.866Z'
-  claimRevision: bfe709f323b96cba272fcc312cc66067509cbd1d922eeb986828306a4aaef1ac
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6ab4bfacf91cb5563d0270a300095163834d183982e38b3e250d7db0d6a07d70|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6ab4bfacf91cb5563d0270a300095163834d183982e38b3e250d7db0d6a07d70
-  rationale: River water transports the tree trunk and the carpenter installs it as a structural beam.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-67 Reviewer (ce7ff8ff))
+  reviewedAt: '2026-12-15'
+  claimRevision: 6dc155955209b7be3096af91b3a8696aa3592d1eeac2a52353999c175b92092d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6ab4bfacf91cb5563d0270a300095163834d183982e38b3e250d7db0d6a07d70|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6ab4bfacf91cb5563d0270a300095163834d183982e38b3e250d7db0d6a07d70|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6ab4bfacf91cb5563d0270a300095163834d183982e38b3e250d7db0d6a07d70|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6ab4bfacf91cb5563d0270a300095163834d183982e38b3e250d7db0d6a07d70
+  rationale: 'Independently reviewed and approved (pass 67): upgraded component cues (7 -> 10/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 氵
     crosswalk: null
   - structure: kv-6881
+    occurrence: kvg:06881-g4
+    labelClaim: visual-u5200-radical-cue
+    authoredForm: 刀
+    crosswalk: null
+  - structure: kv-6881
+    occurrence: kvg:06881-g5
+    labelClaim: visual-u4e36-stroke-cue
+    authoredForm: 丶
+    crosswalk: null
+  - structure: kv-6881
     occurrence: kvg:06881-g6
     labelClaim: visual-u6728-tree
     authoredForm: 木
     crosswalk: null
   fiction: true
-  textRevision: 400832928ff6b09bf9162edd739cb1a989f485176c728e4e4d960f199bbe1fda
+  textRevision: 55c0ad9d13919bf63d7a82e0c90d02a7c66db69ecec2e75668a655cd8c65decd

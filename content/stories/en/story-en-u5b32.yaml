@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 嬲
   codepoint: U+5B32
-revision: 3e9f541f490c97bb0212738cca94aa856b614f349d6605422cf5c08a81664714
-localizedRevision: 63b2e07d8e310d77bf3c7fc9f437515c05fded59d4bdc54c707d9bd3a1f1ebb2
+revision: 95907d60d9719021bfd73ca84aa61b1c414a2b43ecafd8c1bfce573e2984837e
+localizedRevision: dc7cd9cf7d70a10c6134e7a4c6d13127b520a16891b43c4f38d5382a03165836
 status: approved
-claimText: A woman pretends she needs all her strength to lift the box. When her friend rushes over, she grins and
-  lifts the empty box with one finger.
+claimText: Flanked on opposite sides of the parlor by a mischievous male cousin and another male cousin tossing
+  playful jokes, the laughing woman grins as they tease her.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex reopened mnemonic author
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-5b32
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05b32-g5; strokes=kvg:05b32-s10,kvg:05b32-s8,kvg:05b32-s9
+  selector: kvg:05b32-g1; strokes=kvg:05b32-s1,kvg:05b32-s2,kvg:05b32-s3,kvg:05b32-s4,kvg:05b32-s5,kvg:05b32-s6,kvg:05b32-s7
 - reference: kanjivg-5b32
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05b32-g3; strokes=kvg:05b32-s6,kvg:05b32-s7
+  selector: kvg:05b32-g5; strokes=kvg:05b32-s10,kvg:05b32-s8,kvg:05b32-s9
+- reference: kanjivg-5b32
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05b32-g6; strokes=kvg:05b32-s11,kvg:05b32-s12,kvg:05b32-s13,kvg:05b32-s14,kvg:05b32-s15,kvg:05b32-s16,kvg:05b32-s17
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root)
-  reviewedAt: '2026-12-03'
-  claimRevision: 3e9f541f490c97bb0212738cca94aa856b614f349d6605422cf5c08a81664714
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b9563d7f9ed40dfa3ac6b62c4d056d3621089841d84c539cf7eb6158648bdd24|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b9563d7f9ed40dfa3ac6b62c4d056d3621089841d84c539cf7eb6158648bdd24
-  rationale: The woman's show of exertion over the empty box makes her joke at her friend's expense intelligible.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-66 Reviewer Batch 2 (e0b16acb))
+  reviewedAt: '2026-12-15'
+  claimRevision: 95907d60d9719021bfd73ca84aa61b1c414a2b43ecafd8c1bfce573e2984837e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b9563d7f9ed40dfa3ac6b62c4d056d3621089841d84c539cf7eb6158648bdd24|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b9563d7f9ed40dfa3ac6b62c4d056d3621089841d84c539cf7eb6158648bdd24|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b9563d7f9ed40dfa3ac6b62c4d056d3621089841d84c539cf7eb6158648bdd24
+  rationale: 'Independently reviewed and approved (pass 66): upgraded component cues (5 -> 17/17 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='嬲']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-5b32
+    occurrence: kvg:05b32-g1
+    labelClaim: visual-u7537-male
+    authoredForm: 男
+    crosswalk: null
+  - structure: kv-5b32
     occurrence: kvg:05b32-g5
     labelClaim: visual-u5973-woman
     authoredForm: 女
     crosswalk: null
   - structure: kv-5b32
-    occurrence: kvg:05b32-g3
-    labelClaim: visual-u529b-strength
-    authoredForm: 力
+    occurrence: kvg:05b32-g6
+    labelClaim: visual-u7537-male
+    authoredForm: 男
     crosswalk: null
   fiction: true
-  textRevision: 63b2e07d8e310d77bf3c7fc9f437515c05fded59d4bdc54c707d9bd3a1f1ebb2
+  textRevision: dc7cd9cf7d70a10c6134e7a4c6d13127b520a16891b43c4f38d5382a03165836

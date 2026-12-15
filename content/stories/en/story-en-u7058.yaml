@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 灘
   codepoint: U+7058
-revision: 106bab0014194e152003bd6a3adbba1c234d67ec526819a127c57aa91a80b844
-localizedRevision: 302d62aa40aa4f8ff8a43861652ba035c45cb06152d363980a0446b27aa58b59
+revision: c16c9c1aad04ecd917e58ed96a9f76af8f54c12270fed6cf613c155e1571b9c1
+localizedRevision: 7913748308a3eb40da489bf7687df226b7a32b3b44a303b7d779b1ebbaefe347
 status: approved
-claimText: A small bird rides the mast until the last island disappears. Now there’s water in every direction. We’re
-  on the open sea.
+claimText: Leaving coastal grass behind where the harbor mouth meets surging water, the sailor’s husband watches
+  a small bird wheel out toward the restless open sea.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,27 @@ evidence:
 - reference: kanjivg-7058
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:07058-g4; strokes=kvg:07058-s4,kvg:07058-s5,kvg:07058-s6,kvg:07058-s7
+- reference: kanjivg-7058
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07058-g5; strokes=kvg:07058-s10,kvg:07058-s8,kvg:07058-s9
+- reference: kanjivg-7058
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:07058-g6; strokes=kvg:07058-s11,kvg:07058-s12,kvg:07058-s13,kvg:07058-s14
+- reference: kanjivg-7058
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
   selector: kvg:07058-g8; strokes=kvg:07058-s15,kvg:07058-s16,kvg:07058-s17,kvg:07058-s18,kvg:07058-s19,kvg:07058-s20,kvg:07058-s21,kvg:07058-s22
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 106bab0014194e152003bd6a3adbba1c234d67ec526819a127c57aa91a80b844
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d041e010bf79d55586ac56413f250cb06e2067f9a12390745ed316147362eed2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d041e010bf79d55586ac56413f250cb06e2067f9a12390745ed316147362eed2
-  rationale: The mast bird and the surrounding water locate the scene on the open sea, the selected meaning.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-66 Reviewer Batch 2 (e0b16acb))
+  reviewedAt: '2026-12-15'
+  claimRevision: c16c9c1aad04ecd917e58ed96a9f76af8f54c12270fed6cf613c155e1571b9c1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d041e010bf79d55586ac56413f250cb06e2067f9a12390745ed316147362eed2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d041e010bf79d55586ac56413f250cb06e2067f9a12390745ed316147362eed2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d041e010bf79d55586ac56413f250cb06e2067f9a12390745ed316147362eed2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d041e010bf79d55586ac56413f250cb06e2067f9a12390745ed316147362eed2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d041e010bf79d55586ac56413f250cb06e2067f9a12390745ed316147362eed2
+  rationale: 'Independently reviewed and approved (pass 66): upgraded component cues (11 -> 22/22 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +62,24 @@ story:
     authoredForm: 氵
     crosswalk: null
   - structure: kv-7058
+    occurrence: kvg:07058-g4
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-7058
+    occurrence: kvg:07058-g5
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-7058
+    occurrence: kvg:07058-g6
+    labelClaim: visual-u592b-husband
+    authoredForm: 夫
+    crosswalk: null
+  - structure: kv-7058
     occurrence: kvg:07058-g8
     labelClaim: visual-u96b9-radical-cue
     authoredForm: 隹
     crosswalk: null
   fiction: true
-  textRevision: 302d62aa40aa4f8ff8a43861652ba035c45cb06152d363980a0446b27aa58b59
+  textRevision: 7913748308a3eb40da489bf7687df226b7a32b3b44a303b7d779b1ebbaefe347

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 蔑
   codepoint: U+8511
-revision: 4e019ba802858bfc522e9aae82cc038102855c3c48e01f7ef24508f1d01e2f8d
-localizedRevision: f64391d2ae3feb879977d08e729f6487ad8f282d5f6bff610d22f97a16756141
+revision: d9aa64bca88df28e86e7f7169549d148cd71416ecf6d5e888a1e42a224e5f671
+localizedRevision: 78c935e26c8cec2dc252a32f2fab86476d7debae825ba68f6f916b12086a4664
 status: approved
-claimText: The champion looks across the net at the barefoot players on the grass. “I despise amateurs,” he sneers.
-  “They aren’t worth a single serve.”
+claimText: Tangling the rival banner in wild grass and a frayed net during the tournament of the sign of the dog,
+  the boastful prince looks down in cold scorn.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,14 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08511-g3; strokes=kvg:08511-s4,kvg:08511-s5,kvg:08511-s6,kvg:08511-s7,kvg:08511-s8
+- reference: kanjivg-8511
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08511-g5; strokes=kvg:08511-s10,kvg:08511-s11,kvg:08511-s12,kvg:08511-s13,kvg:08511-s14,kvg:08511-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 4e019ba802858bfc522e9aae82cc038102855c3c48e01f7ef24508f1d01e2f8d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a7a0290d11a66281d431f5cbd99ad390048a183fe80e69dee649aafb8aab0b88|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a7a0290d11a66281d431f5cbd99ad390048a183fe80e69dee649aafb8aab0b88
-  rationale: The grass and net remain visible, and the champion treats the players across the net as beneath him,
-    making the contempt in 軽蔑 clear.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-63 Reviewer Batch 2 (3cfc1f31))
+  reviewedAt: '2026-12-15'
+  claimRevision: d9aa64bca88df28e86e7f7169549d148cd71416ecf6d5e888a1e42a224e5f671
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a7a0290d11a66281d431f5cbd99ad390048a183fe80e69dee649aafb8aab0b88|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a7a0290d11a66281d431f5cbd99ad390048a183fe80e69dee649aafb8aab0b88|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a7a0290d11a66281d431f5cbd99ad390048a183fe80e69dee649aafb8aab0b88
+  rationale: 'Independently reviewed and approved (pass 63): upgraded component cues (8 -> 14/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -54,5 +58,10 @@ story:
     labelClaim: visual-u7f52-net
     authoredForm: 罒
     crosswalk: null
+  - structure: kv-8511
+    occurrence: kvg:08511-g5
+    labelClaim: visual-u620c-sign-of-the-dog
+    authoredForm: 戌
+    crosswalk: null
   fiction: true
-  textRevision: f64391d2ae3feb879977d08e729f6487ad8f282d5f6bff610d22f97a16756141
+  textRevision: 78c935e26c8cec2dc252a32f2fab86476d7debae825ba68f6f916b12086a4664
