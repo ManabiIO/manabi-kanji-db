@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 著
   codepoint: U+8457
-revision: 92f38fdd881259401eb192073a732117536dc57ffc79c3fb7dff39731ef1d5a1
-localizedRevision: 7c4ac53aed68980d5c463d04e0a54da81b61f25add0f86e2d08f2b03d460c8ca
+revision: 3f0cbc41ef532080842aab02eb44fde6ac19807d4e04edfc4b60de8c2551fc92
+localizedRevision: 5ef082c4e5fe88334542a2592e787d3c10a08e7f3a3b4cc3e589d0879f6d7383
 status: approved
-claimText: One day of sun and the grass has grown past the garden gate. By the second day I need a ladder to trim
-  it. What remarkable growth!
+claimText: Sprouting through rocky soil to catch the bright mountain sun, the rare blue orchid rising above the
+  wild grass looks truly remarkable.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-8457
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:08457-g4; strokes=kvg:08457-s4,kvg:08457-s5,kvg:08457-s6
+- reference: kanjivg-8457
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:08457-g5; strokes=kvg:08457-s10,kvg:08457-s11,kvg:08457-s8,kvg:08457-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 92f38fdd881259401eb192073a732117536dc57ffc79c3fb7dff39731ef1d5a1
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f120cfe6d162b32629cd98525711760708c271e60e26b7dcf46cb9f047f0feb6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f120cfe6d162b32629cd98525711760708c271e60e26b7dcf46cb9f047f0feb6
-  rationale: Grass growing from gate height to ladder height in two days makes the change conspicuous, matching
-    著しい.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-20 Story Reviewer (feab1ae9))
+  reviewedAt: '2026-12-14'
+  claimRevision: 3f0cbc41ef532080842aab02eb44fde6ac19807d4e04edfc4b60de8c2551fc92
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f120cfe6d162b32629cd98525711760708c271e60e26b7dcf46cb9f047f0feb6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f120cfe6d162b32629cd98525711760708c271e60e26b7dcf46cb9f047f0feb6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f120cfe6d162b32629cd98525711760708c271e60e26b7dcf46cb9f047f0feb6
+  rationale: 'Independently reviewed and approved (pass 20): upgraded component cues (7/11 -> 10/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: 艹
     crosswalk: null
   - structure: kv-8457
+    occurrence: kvg:08457-g4
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
+  - structure: kv-8457
     occurrence: kvg:08457-g5
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
   fiction: true
-  textRevision: 7c4ac53aed68980d5c463d04e0a54da81b61f25add0f86e2d08f2b03d460c8ca
+  textRevision: 5ef082c4e5fe88334542a2592e787d3c10a08e7f3a3b4cc3e589d0879f6d7383

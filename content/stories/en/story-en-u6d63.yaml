@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 浣
   codepoint: U+6D63
-revision: 5e91b19a0d401c7ee309e7a79c2f588a2bb8a110e524063c7f9594854c454dff
-localizedRevision: c7db0a7da299d0672a9a3bc650d9980d85ebdf4005f1b7c822d385cf157a5c24
+revision: bb8b23b0d614a7818dc9eeda0682df25baba7b8b6fcf4dc43d1df71cda8408ff
+localizedRevision: 9ae409bf8ce8b2b34ebdf5a50efb95f08486a7e0173335c0cab8372a116dbc9d
 status: approved
-claimText: I wash the sheets in cold water and hang them over two horizontal bars. The lower sheet catches every
-  drip.
+claimText: Under the washhouse roof, she splashes two basins of cool water over both her muddy dog’s paws and her
+  own bare human legs to wash away the river clay.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,23 @@ evidence:
 - reference: kanjivg-6d63
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06d63-g3; strokes=kvg:06d63-s4,kvg:06d63-s5,kvg:06d63-s6
+- reference: kanjivg-6d63
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:06d63-g6; strokes=kvg:06d63-s7,kvg:06d63-s8
+- reference: kanjivg-6d63
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:06d63-g7; strokes=kvg:06d63-s10,kvg:06d63-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
+  reviewer: Antigravity independent editorial reviewer agent (Pass-10 Re-Reviewer (93b21951))
   reviewedAt: '2026-12-14'
-  claimRevision: 5e91b19a0d401c7ee309e7a79c2f588a2bb8a110e524063c7f9594854c454dff
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6a6b7e217e53e887e6b231eb049a37d6ee9807a0320c2945393224a0d3833bed|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6a6b7e217e53e887e6b231eb049a37d6ee9807a0320c2945393224a0d3833bed
-  rationale: Washing sheets in cold water and draping them over two horizontal bars clearly retrieves wash and contrasts
-    with oil-polluted 汚.
+  claimRevision: bb8b23b0d614a7818dc9eeda0682df25baba7b8b6fcf4dc43d1df71cda8408ff
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6a6b7e217e53e887e6b231eb049a37d6ee9807a0320c2945393224a0d3833bed|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6a6b7e217e53e887e6b231eb049a37d6ee9807a0320c2945393224a0d3833bed|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6a6b7e217e53e887e6b231eb049a37d6ee9807a0320c2945393224a0d3833bed|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6a6b7e217e53e887e6b231eb049a37d6ee9807a0320c2945393224a0d3833bed
+  rationale: 'Independently reviewed and approved (pass 10): upgraded component cues (5/10 -> 10/10 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +58,19 @@ story:
     authoredForm: 氵
     crosswalk: null
   - structure: kv-6d63
+    occurrence: kvg:06d63-g3
+    labelClaim: visual-u5b80-roof
+    authoredForm: 宀
+    crosswalk: null
+  - structure: kv-6d63
     occurrence: kvg:06d63-g6
-    labelClaim: visual-u4e8c-stroke-cue
+    labelClaim: visual-u4e8c-two
     authoredForm: 二
     crosswalk: null
+  - structure: kv-6d63
+    occurrence: kvg:06d63-g7
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
+    crosswalk: null
   fiction: true
-  textRevision: c7db0a7da299d0672a9a3bc650d9980d85ebdf4005f1b7c822d385cf157a5c24
+  textRevision: 9ae409bf8ce8b2b34ebdf5a50efb95f08486a7e0173335c0cab8372a116dbc9d

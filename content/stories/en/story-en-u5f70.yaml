@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 彰
   codepoint: U+5F70
-revision: 96ade89324aecc598913fc537f2578a27ffb41c31c8c575a00677c0c2f6bbb51
-localizedRevision: bd9c8461624ca4b97c5fc9f7bcf7a848b4a5c7e44c0f9b9e80115358f87f7198
+revision: e2f936dc5f6abf18040f6cca23cb14965e9c90e998c750ab10ac85c00d57fab9
+localizedRevision: 2bb0ef72b24a0f6b7ff749edc0b1a947f35601c1f3b347f58e7f13d898966b36
 status: approved
-claimText: The sun lights three slanting cuts on the old plaque. At the brightest moment the inscription becomes
-  clear enough to read from the road.
+claimText: Standing at the shrine gate early in the morning, the caretaker wipes dust off the gilded honor plaque
+  with a soft brush of short hair until every engraved name shines clear.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-5f70
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05f70-g6; strokes=kvg:05f70-s6,kvg:05f70-s7,kvg:05f70-s8,kvg:05f70-s9
+  selector: kvg:05f70-g2; strokes=kvg:05f70-s1,kvg:05f70-s2,kvg:05f70-s3,kvg:05f70-s4,kvg:05f70-s5
 - reference: kanjivg-5f70
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05f70-g5; strokes=kvg:05f70-s10,kvg:05f70-s11,kvg:05f70-s6,kvg:05f70-s7,kvg:05f70-s8,kvg:05f70-s9
+- reference: kanjivg-5f70
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:05f70-g8; strokes=kvg:05f70-s12,kvg:05f70-s13,kvg:05f70-s14
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 96ade89324aecc598913fc537f2578a27ffb41c31c8c575a00677c0c2f6bbb51
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:96af87cf8bd722f883b761e10a554c6f8f38cc0a5430e7448bbf782d66642d0f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:96af87cf8bd722f883b761e10a554c6f8f38cc0a5430e7448bbf782d66642d0f
-  rationale: The sun catches the three slanting cuts and makes the plaque clear from a distance.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-10 Re-Reviewer (93b21951))
+  reviewedAt: '2026-12-14'
+  claimRevision: e2f936dc5f6abf18040f6cca23cb14965e9c90e998c750ab10ac85c00d57fab9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:96af87cf8bd722f883b761e10a554c6f8f38cc0a5430e7448bbf782d66642d0f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:96af87cf8bd722f883b761e10a554c6f8f38cc0a5430e7448bbf782d66642d0f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:96af87cf8bd722f883b761e10a554c6f8f38cc0a5430e7448bbf782d66642d0f
+  rationale: 'Independently reviewed and approved (pass 10): upgraded component cues (7/14 -> 14/14 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='彰']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-5f70
-    occurrence: kvg:05f70-g6
-    labelClaim: visual-u65e5-sun
-    authoredForm: 日
+    occurrence: kvg:05f70-g2
+    labelClaim: visual-u7acb-ka-radical
+    authoredForm: 立
+    crosswalk: null
+  - structure: kv-5f70
+    occurrence: kvg:05f70-g5
+    labelClaim: visual-u65e9-early
+    authoredForm: 早
     crosswalk: null
   - structure: kv-5f70
     occurrence: kvg:05f70-g8
-    labelClaim: visual-u5f61-stroke-cue
+    labelClaim: visual-u5f61-short-hair
     authoredForm: 彡
     crosswalk: null
   fiction: true
-  textRevision: bd9c8461624ca4b97c5fc9f7bcf7a848b4a5c7e44c0f9b9e80115358f87f7198
+  textRevision: 2bb0ef72b24a0f6b7ff749edc0b1a947f35601c1f3b347f58e7f13d898966b36

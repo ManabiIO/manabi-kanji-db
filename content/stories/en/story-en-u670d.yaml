@@ -5,11 +5,11 @@ subject:
   type: character
   literal: 服
   codepoint: U+670D
-revision: c0761e7a1fbcea7ff09734c3a5fb09a53edac9d998e101415ccd03a81d1bf09b
-localizedRevision: f7987527579c24589edaba0b14cae67218968ee30c330092df258d7acfb1e0c8
+revision: 6e67ca6bac1171b6291939237d0a8ed616805e3739329e4cea15090c6cf6eb91
+localizedRevision: 09fe8160ee05194426889b56b0fd812c425a09a65f82ba1e3ce06552e720ef29
 status: approved
-claimText: After the tailor alters the sleeves and reseals the parcel, she breaks his wax seal again and lifts out
-  her ceremonial clothing.
+claimText: Breaking the red wax seal again, she lifts out the fresh silk clothing and slips it smoothly over her
+  chilled flesh.
 targetLanguage: ja
 locale: en
 author:
@@ -25,24 +25,34 @@ evidence:
 - reference: kanjivg-670d
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0670d-g3; strokes=kvg:0670d-s5,kvg:0670d-s6
+  selector: kvg:0670d-g1; strokes=kvg:0670d-s1,kvg:0670d-s2,kvg:0670d-s3,kvg:0670d-s4
 - reference: kanjivg-670d
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0670d-g3; strokes=kvg:0670d-s5,kvg:0670d-s6
+- reference: kanjivg-670d
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:0670d-g4; strokes=kvg:0670d-s7,kvg:0670d-s8
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 6)
+  reviewer: Antigravity independent editorial reviewer agent (Pass-11 Re-Reviewer (35d5574d))
   reviewedAt: '2026-12-14'
-  claimRevision: c0761e7a1fbcea7ff09734c3a5fb09a53edac9d998e101415ccd03a81d1bf09b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ad9b2835cd6b5606187a69f89a72f50ace23f4f0f2fa2b317c61ae0d8b85776e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ad9b2835cd6b5606187a69f89a72f50ace23f4f0f2fa2b317c61ae0d8b85776e
-  rationale: The tailor's alterations and resealing cleanly motivate breaking the wax seal 'again' to retrieve 'clothing'.
+  claimRevision: 6e67ca6bac1171b6291939237d0a8ed616805e3739329e4cea15090c6cf6eb91
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ad9b2835cd6b5606187a69f89a72f50ace23f4f0f2fa2b317c61ae0d8b85776e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ad9b2835cd6b5606187a69f89a72f50ace23f4f0f2fa2b317c61ae0d8b85776e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ad9b2835cd6b5606187a69f89a72f50ace23f4f0f2fa2b317c61ae0d8b85776e
+  rationale: 'Independently reviewed and approved (pass 11): upgraded component cues (4/8 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='服']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-670d
+    occurrence: kvg:0670d-g1
+    labelClaim: visual-u6708-flesh
+    authoredForm: 月
+    crosswalk: null
   - structure: kv-670d
     occurrence: kvg:0670d-g3
     labelClaim: visual-u5369-ka-radical
@@ -54,4 +64,4 @@ story:
     authoredForm: 又
     crosswalk: null
   fiction: true
-  textRevision: f7987527579c24589edaba0b14cae67218968ee30c330092df258d7acfb1e0c8
+  textRevision: 09fe8160ee05194426889b56b0fd812c425a09a65f82ba1e3ce06552e720ef29

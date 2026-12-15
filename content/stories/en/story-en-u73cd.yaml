@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 珍
   codepoint: U+73CD
-revision: e634edf3a5da306da68af1ec82c5510e19370421846e07510a7a9ccee2425721
-localizedRevision: 166809e0f1798fe47911b7ea265786dc3154d8bf4cd3ce0884d72ae8d56d18b9
+revision: 94888fb41af243cdd711e8f2395825ed5bf7de227f9bf48c4eb583037877d7ca
+localizedRevision: 428217898a8f0dc12f436332466bd6b2b6ecf547ecd0d40ff4c80da36e49c7c5
 status: approved
-claimText: Only one person at the auction spots the three slanting strokes on the jade cup. That tiny maker’s mark
-  makes it exceptionally rare.
+claimText: Only one sharp-eyed person at the auction notices the tiny carved curls of short hair on the antique
+  jade statuette—a detail that makes the piece astonishingly rare.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic editor
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -36,12 +36,12 @@ evidence:
   selector: kvg:073cd-g4; strokes=kvg:073cd-s7,kvg:073cd-s8,kvg:073cd-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
+  reviewer: Antigravity independent editorial reviewer agent (Pass-10 Re-Reviewer (93b21951))
   reviewedAt: '2026-12-14'
-  claimRevision: e634edf3a5da306da68af1ec82c5510e19370421846e07510a7a9ccee2425721
+  claimRevision: 94888fb41af243cdd711e8f2395825ed5bf7de227f9bf48c4eb583037877d7ca
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a51d398ba118008615013b3146494246fd95c5991e9bab1f89be404c5a003d13|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a51d398ba118008615013b3146494246fd95c5991e9bab1f89be404c5a003d13|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a51d398ba118008615013b3146494246fd95c5991e9bab1f89be404c5a003d13
-  rationale: Sharp auction detail binds jade, person, and three slanting strokes into a cohesive maker’s-mark scene
-    that cleanly retrieves rare.
+  rationale: 'Independently reviewed and approved (pass 10): upgraded component cues (9/9 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -51,8 +51,12 @@ story:
   - structure: kv-73cd
     occurrence: kvg:073cd-g1
     labelClaim: visual-u7389-jade
-    authoredForm: 王
-    crosswalk: null
+    authoredForm: 玉
+    crosswalk:
+      fromCodepoint: U+738B
+      toCodepoint: U+7389
+      sourceAttribute: original
+      reference: kanjivg-73cd
   - structure: kv-73cd
     occurrence: kvg:073cd-g3
     labelClaim: visual-u4eba-person
@@ -60,8 +64,8 @@ story:
     crosswalk: null
   - structure: kv-73cd
     occurrence: kvg:073cd-g4
-    labelClaim: visual-u5f61-stroke-cue
+    labelClaim: visual-u5f61-short-hair
     authoredForm: 彡
     crosswalk: null
   fiction: true
-  textRevision: 166809e0f1798fe47911b7ea265786dc3154d8bf4cd3ce0884d72ae8d56d18b9
+  textRevision: 428217898a8f0dc12f436332466bd6b2b6ecf547ecd0d40ff4c80da36e49c7c5

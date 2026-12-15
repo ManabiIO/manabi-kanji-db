@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 開
   codepoint: U+958B
-revision: a7647aa53d9524486d86a5a0f32cf576a2070a48cc23ef156915a85289174ceb
-localizedRevision: 6cb516855e340b6fc736362664ca211df81373838e4121f82ef1aa5f6159774a
+revision: 651e7e42a899cc31830a4fda982de030a1d4a5e4b5fec7a725466265b03b6e8b
+localizedRevision: 7e6d5859229964b2eefd35961db8bf9ddab69072a9074d1ee5411a973caa2ac1
 status: approved
-claimText: A gate is bolted shut by two crossbars. The keeper lifts both bars on their two uprights and the gate
-  swings open.
+claimText: Unbolting one dry cedar bar on the left and a second dry bar on the right, the watchman swings the tall
+  shrine gate wide open.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-11'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,22 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:0958b-g1; strokes=kvg:0958b-s1,kvg:0958b-s2,kvg:0958b-s3,kvg:0958b-s4,kvg:0958b-s5,kvg:0958b-s6,kvg:0958b-s7,kvg:0958b-s8
+- reference: kanjivg-958b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0958b-g5; strokes=kvg:0958b-s10,kvg:0958b-s11,kvg:0958b-s9
+- reference: kanjivg-958b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0958b-g7; strokes=kvg:0958b-s12
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-11'
-  claimRevision: a7647aa53d9524486d86a5a0f32cf576a2070a48cc23ef156915a85289174ceb
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d6629be86e03fd326004d1a07f316c7db1a346bf6a0689816039cd91ddfa1f12
-  rationale: Two crossbars slide on the inner uprights, and lifting them makes the gate open.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-15 Story Reviewer (97e9d7e2))
+  reviewedAt: '2026-12-14'
+  claimRevision: 651e7e42a899cc31830a4fda982de030a1d4a5e4b5fec7a725466265b03b6e8b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d6629be86e03fd326004d1a07f316c7db1a346bf6a0689816039cd91ddfa1f12|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d6629be86e03fd326004d1a07f316c7db1a346bf6a0689816039cd91ddfa1f12|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d6629be86e03fd326004d1a07f316c7db1a346bf6a0689816039cd91ddfa1f12
+  rationale: 'Independently reviewed and approved (pass 15): upgraded component cues (8/12 -> 12/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,5 +53,15 @@ story:
     labelClaim: visual-u9580-gate
     authoredForm: 門
     crosswalk: null
+  - structure: kv-958b
+    occurrence: kvg:0958b-g5
+    labelClaim: visual-u5e72-dry
+    authoredForm: 干
+    crosswalk: null
+  - structure: kv-958b
+    occurrence: kvg:0958b-g7
+    labelClaim: visual-u5e72-dry
+    authoredForm: 干
+    crosswalk: null
   fiction: true
-  textRevision: 6cb516855e340b6fc736362664ca211df81373838e4121f82ef1aa5f6159774a
+  textRevision: 7e6d5859229964b2eefd35961db8bf9ddab69072a9074d1ee5411a973caa2ac1

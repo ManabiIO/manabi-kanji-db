@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 臂
   codepoint: U+81C2
-revision: 492046168892e26870c2cb6d50340231c990db7324a1f27454a8d7f2753c24d2
-localizedRevision: 137ecda37a545ab20e2478036d290a6861c715aa478aba54e3f38e194c5beaa5
+revision: 91b4d8137b4f771707867131bdbe738c9f06a8a9d9c9243c0960732efb82c81a
+localizedRevision: 171141d5996816dcac24d2383f9cd1be5d9065b27936926450427ed41612d1be
 status: approved
-claimText: My hands are full of groceries. Under the awning at the café, I wave with my elbow and mouth a silent
-  hello.
+claimText: Ducking under the café awning with both hands full, she mouths a silent hello and bumps the swinging
+  door open with the bare flesh of her bent elbow.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:081c2-g5; strokes=kvg:081c2-s4,kvg:081c2-s5,kvg:081c2-s6
+- reference: kanjivg-81c2
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:081c2-g11; strokes=kvg:081c2-s14,kvg:081c2-s15,kvg:081c2-s16,kvg:081c2-s17
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 492046168892e26870c2cb6d50340231c990db7324a1f27454a8d7f2753c24d2
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58ac6f1a9da2cef1c0fef55d4f61d874e82b0bfcb93e4be372c5999c66f788b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58ac6f1a9da2cef1c0fef55d4f61d874e82b0bfcb93e4be372c5999c66f788b0
-  rationale: The café awning and silent mouth belong to the greeting in which the elbow takes the place of a wave.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-11 Re-Reviewer (35d5574d))
+  reviewedAt: '2026-12-14'
+  claimRevision: 91b4d8137b4f771707867131bdbe738c9f06a8a9d9c9243c0960732efb82c81a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58ac6f1a9da2cef1c0fef55d4f61d874e82b0bfcb93e4be372c5999c66f788b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58ac6f1a9da2cef1c0fef55d4f61d874e82b0bfcb93e4be372c5999c66f788b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58ac6f1a9da2cef1c0fef55d4f61d874e82b0bfcb93e4be372c5999c66f788b0
+  rationale: 'Independently reviewed and approved (pass 11): upgraded component cues (6/17 -> 10/17 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-81c2
+    occurrence: kvg:081c2-g11
+    labelClaim: visual-u6708-flesh
+    authoredForm: 月
+    crosswalk: null
   fiction: true
-  textRevision: 137ecda37a545ab20e2478036d290a6861c715aa478aba54e3f38e194c5beaa5
+  textRevision: 171141d5996816dcac24d2383f9cd1be5d9065b27936926450427ed41612d1be

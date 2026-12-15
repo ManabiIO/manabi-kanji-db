@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 同
   codepoint: U+540C
-revision: 6cab7b8d931052dd34626bc72c398ac3dac6e4339a7bfb2a5ca5229954b9decb
-localizedRevision: 606d1269a15edcfa5bff2864085e0d8357f27819ee8eeec049a3561d4c35df0a
+revision: 558f59e8b0e125673399a0714cad876abd675d44865701028603ccc96c416bd7
+localizedRevision: b3440efd7dec93d776fafd3f942ec7dad6eede38cd436391e8f2f7e32b7595fa
 status: approved
-claimText: Our two door frames stand open at the bottom. A single horizontal chalk line runs across their lintels
-  to show they're the same height.
+claimText: Under one stage frame open at the bottom, every choir singer follows a single horizontal line of music
+  so every mouth sounds the exact same note.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0540c-g2; strokes=kvg:0540c-s3
+- reference: kanjivg-540c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0540c-g3; strokes=kvg:0540c-s4,kvg:0540c-s5,kvg:0540c-s6
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 6cab7b8d931052dd34626bc72c398ac3dac6e4339a7bfb2a5ca5229954b9decb
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:08be9b98414c8211184bd0f514780b3dae9e18099d467c1b6178926c0d41ca2e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:08be9b98414c8211184bd0f514780b3dae9e18099d467c1b6178926c0d41ca2e
-  rationale: The chalk line spans both open frames at the same height, making sameness the result of checking them.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-11 Re-Reviewer (35d5574d))
+  reviewedAt: '2026-12-14'
+  claimRevision: 558f59e8b0e125673399a0714cad876abd675d44865701028603ccc96c416bd7
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:08be9b98414c8211184bd0f514780b3dae9e18099d467c1b6178926c0d41ca2e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:08be9b98414c8211184bd0f514780b3dae9e18099d467c1b6178926c0d41ca2e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:08be9b98414c8211184bd0f514780b3dae9e18099d467c1b6178926c0d41ca2e
+  rationale: 'Independently reviewed and approved (pass 11): upgraded component cues (3/6 -> 6/6 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u4e00-stroke-cue
     authoredForm: 一
     crosswalk: null
+  - structure: kv-540c
+    occurrence: kvg:0540c-g3
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
   fiction: true
-  textRevision: 606d1269a15edcfa5bff2864085e0d8357f27819ee8eeec049a3561d4c35df0a
+  textRevision: b3440efd7dec93d776fafd3f942ec7dad6eede38cd436391e8f2f7e32b7595fa

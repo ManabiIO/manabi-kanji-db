@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "date": "2026-12-14",
+    "baseCommit": "77c447d",
+    "seed": "manabi-kanji-db-competitive-audit-round3-2026-12-14-pr68",
+    "total": 24,
+    "retain": 5,
+    "refine": 19,
+    "topSystemicFindings": [
+      "Strong prose baseline when full structure is bound: all 5 entries with 100% stroke coverage and clean noun cues (眼, 箋, 訛, 鮎, 鈿) meet or exceed WaniKani, KanjiDamage, and Kanji Koohii standards.",
+      "Partial-stroke binding remains the dominant gap (18/24 items <100% KanjiVG stroke coverage, including 8/10 Jōyō): capping at 1–2 cues leaves 3–21 strokes unbound and produces lookalike collisions (e.g., 木+木 = 林 for both 鬱 and 梱; 氵+令 = 泠 for 澪; 口+亻 for 喉).",
+      "Omission or fragmentation of primary semantic radicals and enclosures: 囗 omitted in 因 and 梱, 川 omitted in 州, 鼻 reduced to 自 in 鼾 (losing 'nose' for 'snoring'), 鬼 omitted in 魘 (losing 'demon' for 'nightmare'), and 缶/冖/凵/匕/彡 omitted in 鬱.",
+      "Skipped or over-decomposed Jōyō sub-kanji despite available or cleanly citable labels: 日 in 厚, 長 in 帳, 王/玉 in 弄, 余 in 徐, 知 in 智, 医 in 翳, 左 in 楕, 雨 in 澪, 侯 in 喉, 亠+了 in 烹, and 廿+口+北+灬 in 臙.",
+      "Residual clunky stroke-description labels on 乙 ('bent stroke with an upturned tip' in 糺) and 缶 ('an open bin crossed by a central upright' in 鬱) hurt memorability compared with concise concrete noun cues ('fishhook', 'earthen jar')."
+    ],
+    "publicComparisonReferences": [
+      "https://www.wanikani.com/kanji/%E5%8E%9A",
+      "https://www.wanikani.com/kanji/%E5%9B%A0",
+      "https://www.wanikani.com/kanji/%E5%B7%9D",
+      "https://www.wanikani.com/kanji/%E5%B7%9E",
+      "https://www.wanikani.com/kanji/%E5%B8%B3",
+      "https://www.wanikani.com/kanji/%E5%BE%90",
+      "https://www.wanikani.com/kanji/%E7%9C%BC",
+      "https://www.wanikani.com/kanji/%E9%AC%B1",
+      "https://www.kanjidamage.com",
+      "https://kanji.koohii.com"
+    ]
+  },
+  "items": [
+    {"character": "厚", "stratum": "joyo", "decision": "refine", "strokeCoverageBefore": "5/9", "assessment": "Skips middle Grade-1 sub-kanji 日 (sun) between 厂 (cliff) and 子 (child); competitors bind all three.", "recommendedCueOrSenseFix": "Bind 日 (sun) alongside 厂 and 子 for 9/9 coverage."},
+    {"character": "喉", "stratum": "joyo", "decision": "refine", "strokeCoverageBefore": "5/12", "assessment": "Fragments 9-stroke phonetic 侯 down to 亻 (person), leaving 7 strokes unbound.", "recommendedCueOrSenseFix": "Add KANJIDIC2 label 侯 ('marquis') and bind 口 + 侯 for 12/12 coverage."},
+    {"character": "因", "stratum": "joyo", "decision": "refine", "strokeCoverageBefore": "3/6", "assessment": "Omits outer semantic radical 囗 (enclosure) around 大 (big).", "recommendedCueOrSenseFix": "Bind split 囗 ('outer enclosure') alongside 大 for 6/6 coverage."},
+    {"character": "州", "stratum": "joyo", "decision": "refine", "strokeCoverageBefore": "3/6", "assessment": "Omits traditional radical 川 (river) while repeating raw 'dot stroke' 3x.", "recommendedCueOrSenseFix": "Bind split 川 ('river') alongside the three sandbar dots for 6/6 coverage."},
+    {"character": "帳", "stratum": "joyo", "decision": "refine", "strokeCoverageBefore": "3/11", "assessment": "Omits dominant 8-stroke Grade-2 sub-kanji 長 (long) beside 巾 (cloth).", "recommendedCueOrSenseFix": "Bind 長 ('long') alongside 巾 for 11/11 coverage."},
+    {"character": "弄", "stratum": "joyo", "decision": "refine", "strokeCoverageBefore": "3/7", "assessment": "Omits top 4-stroke 王/玉 (jade) above 廾 (folded hands).", "recommendedCueOrSenseFix": "Bind 王 (orig 玉 'jade') alongside 廾 for 7/7 coverage."},
+    {"character": "徐", "stratum": "joyo", "decision": "refine", "strokeCoverageBefore": "5/10", "assessment": "Fragments 7-stroke Grade-5 phonetic 余 ('surplus') down to 2-stroke 人.", "recommendedCueOrSenseFix": "Replace 人 with 余 ('surplus') alongside 彳 for 10/10 coverage."},
+    {"character": "眼", "stratum": "joyo", "decision": "retain", "strokeCoverageBefore": "11/11", "assessment": "Full 11/11 coverage with clean 目 (eye) + 艮 (boundary) and vivid eyeball imagery matching top-tier pedagogy.", "recommendedCueOrSenseFix": null},
+    {"character": "箋", "stratum": "joyo", "decision": "retain", "strokeCoverageBefore": "14/14", "assessment": "Full 14/14 coverage binding 竹 (bamboo) + 戈 + 戈 with explicit vertical stacking and memorable letter-paper imagery.", "recommendedCueOrSenseFix": null},
+    {"character": "鬱", "stratum": "joyo", "decision": "refine", "strokeCoverageBefore": "8/29", "assessment": "Binds only 木 + 木 (8/29 strokes, colliding with 林), omitting 缶, 冖, 凵, 匕, and 彡.", "recommendedCueOrSenseFix": "Promote 缶 ('earthen jar') and bind 木 + 缶 + 木 + 冖 + 凵 + 匕 + 彡 for 25/29 coverage."},
+    {"character": "智", "stratum": "nonjoyo-1-1000", "decision": "refine", "strokeCoverageBefore": "9/12", "assessment": "Fragments Grade-2 kanji 知 (know) down to 矢, dropping 口 and obscuring the 知→智 semantic link.", "recommendedCueOrSenseFix": "Promote 知 ('know') and bind 知 + 日 for 12/12 coverage."},
+    {"character": "翳", "stratum": "nonjoyo-1-1000", "decision": "refine", "strokeCoverageBefore": "10/17", "assessment": "Skips upper-left Grade-3 sub-kanji 医 (doctor, 7 strokes).", "recommendedCueOrSenseFix": "Promote 医 ('doctor') and bind 医 + 殳 + 羽 for 17/17 coverage."},
+    {"character": "楕", "stratum": "nonjoyo-1-1000", "decision": "refine", "strokeCoverageBefore": "8/13", "assessment": "Skips Grade-1 sub-kanji 左 (left, 5 strokes) above 月.", "recommendedCueOrSenseFix": "Promote 左 ('left') and bind 木 + 左 + 月 for 13/13 coverage."},
+    {"character": "訛", "stratum": "nonjoyo-1-1000", "decision": "retain", "strokeCoverageBefore": "11/11", "assessment": "Full 11/11 coverage with ideal 言 (word) + 化 (change) breakdown and crisp radio-actor accent scene.", "recommendedCueOrSenseFix": null},
+    {"character": "梱", "stratum": "nonjoyo-1-1000", "decision": "refine", "strokeCoverageBefore": "8/11", "assessment": "Skips 囗 enclosure around right-side 木, reducing cues to 木+木 (林) and losing the crate visual.", "recommendedCueOrSenseFix": "Bind split 囗 ('outer enclosure') around the second 木 alongside left 木 for 11/11 coverage."},
+    {"character": "鮎", "stratum": "nonjoyo-1-1000", "decision": "retain", "strokeCoverageBefore": "16/16", "assessment": "Full 16/16 coverage with clean 魚 (fish) + 占 (divination) breakdown and vivid fairground sweetfish scene.", "recommendedCueOrSenseFix": null},
+    {"character": "澪", "stratum": "nonjoyo-1-1000", "decision": "refine", "strokeCoverageBefore": "8/16", "assessment": "Omits 8-stroke Grade-1 雨 (rain), collapsing 氵 + 令 into lookalike 泠.", "recommendedCueOrSenseFix": "Bind 雨 ('rain') alongside 氵 and 令 for 16/16 coverage."},
+    {"character": "卯", "stratum": "nonjoyo-1-1000", "decision": "refine", "strokeCoverageBefore": "3/5", "assessment": "Weak visual connection between leftward sweep + seal and the iconic upright hare ears.", "recommendedCueOrSenseFix": "Rewrite around carving a leftward sweep onto a seal to stamp upright hare ears."},
+    {"character": "烹", "stratum": "nonjoyo-1001-1500", "decision": "refine", "strokeCoverageBefore": "7/11", "assessment": "Omits 亠 (lid) and 了 (complete) from top 亨 above 灬 (fire).", "recommendedCueOrSenseFix": "Promote 了 ('complete') and bind 亠 + 口 + 了 + 灬 for 11/11 coverage."},
+    {"character": "臙", "stratum": "nonjoyo-1001-1500", "decision": "refine", "strokeCoverageBefore": "6/20", "assessment": "Grabs only 2-stroke 匕 inside 16-stroke 燕, leaving 14 strokes unbound despite approved 廿/口/北/灬 labels.", "recommendedCueOrSenseFix": "Bind 月 + 廿 + 口 + 北 + 灬 for 20/20 coverage."},
+    {"character": "糺", "stratum": "nonjoyo-1001-1500", "decision": "refine", "strokeCoverageBefore": "7/7", "assessment": "Uses clunky stroke-description label 'bent stroke with an upturned tip' on 乙 instead of a concrete noun.", "recommendedCueOrSenseFix": "Promote 乙 ('fishhook' distilled from KANJIDIC2 meaning[5]) and upgrade all 5 compound 乙 stories."},
+    {"character": "鼾", "stratum": "nonjoyo-1001-1500", "decision": "refine", "strokeCoverageBefore": "9/17", "assessment": "Fragments semantic radical 鼻 (nose, 14 strokes) down to 自 (self), losing 'nose' for 'snoring'.", "recommendedCueOrSenseFix": "Promote 鼻 ('nose') and bind 鼻 + 干 for 17/17 coverage."},
+    {"character": "鈿", "stratum": "nonjoyo-1001-1500", "decision": "retain", "strokeCoverageBefore": "13/13", "assessment": "Full 13/13 coverage with 金 (metal) + 田 (rice field) and vivid golden hairpiece imagery.", "recommendedCueOrSenseFix": null},
+    {"character": "魘", "stratum": "nonjoyo-1001-1500", "decision": "refine", "strokeCoverageBefore": "6/24", "assessment": "Omits 10-stroke semantic radical 鬼 (demon) plus 日 and 月 inside 厭 (only 6/24 strokes bound).", "recommendedCueOrSenseFix": "Bind 厂 + 日 + 月 + 犬 + 鬼 ('demon') for 24/24 coverage."}
+  ]
+}

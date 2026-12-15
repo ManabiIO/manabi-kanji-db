@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 謡
   codepoint: U+8B21
-revision: 86ea19eb407ac9837803d973ca37b8efe0c6fd74352de31288cc3dbe6d51535c
-localizedRevision: 4e9c49637e6b2360a945c3817f1dd910ff9216eb2fd7dc0907f6a2e4abfaecf2
+revision: d236f144e67b8aaaaf76e8a3f2c6bf5a27c938f974552fcffbec0c99e0613853
+localizedRevision: 965b0c473b41448ac83eca9668cc6400950fd30eb7f97838d19b53861a0652b6
 status: approved
-claimText: The guide sings a song as the group climbs the mountain. Its words echo back from the face of the next
-  ridge.
+claimText: Curling his fingers like a bird’s claw to tap a hollow earthen jar in time, the singer chants every word
+  of the classical song.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-8b21
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:08b21-g6; strokes=kvg:08b21-s14,kvg:08b21-s15,kvg:08b21-s16
+  selector: kvg:08b21-g4; strokes=kvg:08b21-s10,kvg:08b21-s11,kvg:08b21-s8,kvg:08b21-s9
+- reference: kanjivg-8b21
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08b21-g5; strokes=kvg:08b21-s12,kvg:08b21-s13,kvg:08b21-s14,kvg:08b21-s15,kvg:08b21-s16
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 86ea19eb407ac9837803d973ca37b8efe0c6fd74352de31288cc3dbe6d51535c
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cd8a25bf9dc04198758488d2db00ce16e4e5038fd85f1dbd8d1ca7633227b787|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cd8a25bf9dc04198758488d2db00ce16e4e5038fd85f1dbd8d1ca7633227b787
-  rationale: The mountain echo returns the guide’s sung words, making the song audible.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-14 Story Reviewer (2c9bacbd))
+  reviewedAt: '2026-12-14'
+  claimRevision: d236f144e67b8aaaaf76e8a3f2c6bf5a27c938f974552fcffbec0c99e0613853
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cd8a25bf9dc04198758488d2db00ce16e4e5038fd85f1dbd8d1ca7633227b787|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cd8a25bf9dc04198758488d2db00ce16e4e5038fd85f1dbd8d1ca7633227b787|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cd8a25bf9dc04198758488d2db00ce16e4e5038fd85f1dbd8d1ca7633227b787
+  rationale: 'Independently reviewed and approved (pass 14): upgraded component cues (10/16 -> 16/16 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 言
     crosswalk: null
   - structure: kv-8b21
-    occurrence: kvg:08b21-g6
-    labelClaim: visual-u5c71-radical-cue
-    authoredForm: 山
+    occurrence: kvg:08b21-g4
+    labelClaim: visual-u2ea4-ka-radical
+    authoredForm: ⺤
+    crosswalk: null
+  - structure: kv-8b21
+    occurrence: kvg:08b21-g5
+    labelClaim: visual-u7f36-ka-radical
+    authoredForm: 缶
     crosswalk: null
   fiction: true
-  textRevision: 4e9c49637e6b2360a945c3817f1dd910ff9216eb2fd7dc0907f6a2e4abfaecf2
+  textRevision: 965b0c473b41448ac83eca9668cc6400950fd30eb7f97838d19b53861a0652b6

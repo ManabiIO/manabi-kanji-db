@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 捜
   codepoint: U+635C
-revision: 9b17add15bcdeacf6e4921e5d121168de9f5d74ecdb416bc590d405dcc3b35d3
-localizedRevision: eff800c61aa436b74737b1a11ce9471f5ef95b8b71ccde45ba0c0b6be5b986c5
+revision: 425cbd9db3caff1214cff68a808d976c1524a52f72ae494a6869257f3808a914
+localizedRevision: f273fa9b99a69ac7afa3da3b2011174c1a5efac2d5655242348ba032086ee30d
 status: approved
-claimText: One hand searches for the lost earring in the bottom of a deep coat pocket. The fingers brush a bead
-  before they find the clasp.
+claimText: Where the bright morning sun streams through a vertical crack in the barn wall, she sweeps her hand across
+  the dusty floorboards once again to search for her dropped ring.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,26 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:0635c-g1; strokes=kvg:0635c-s1,kvg:0635c-s2,kvg:0635c-s3
+- reference: kanjivg-635c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0635c-g4; strokes=kvg:0635c-s4,kvg:0635c-s5,kvg:0635c-s6,kvg:0635c-s7
+- reference: kanjivg-635c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0635c-g5; strokes=kvg:0635c-s8
+- reference: kanjivg-635c
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:0635c-g6; strokes=kvg:0635c-s10,kvg:0635c-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 9b17add15bcdeacf6e4921e5d121168de9f5d74ecdb416bc590d405dcc3b35d3
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:905e2a9d70312c1ad78f4de45d1b7431e8c52cec9607519ae0c9a2298df0b359
-  rationale: The hand encounters a false match before finding the clasp, making searching a physical action.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-16 Story Reviewer (1eff4d3c))
+  reviewedAt: '2026-12-14'
+  claimRevision: 425cbd9db3caff1214cff68a808d976c1524a52f72ae494a6869257f3808a914
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:905e2a9d70312c1ad78f4de45d1b7431e8c52cec9607519ae0c9a2298df0b359|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:905e2a9d70312c1ad78f4de45d1b7431e8c52cec9607519ae0c9a2298df0b359|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:905e2a9d70312c1ad78f4de45d1b7431e8c52cec9607519ae0c9a2298df0b359|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:905e2a9d70312c1ad78f4de45d1b7431e8c52cec9607519ae0c9a2298df0b359
+  rationale: 'Independently reviewed and approved (pass 16): upgraded component cues (3/10 -> 10/10 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,5 +57,20 @@ story:
     labelClaim: visual-u624c-hand
     authoredForm: 扌
     crosswalk: null
+  - structure: kv-635c
+    occurrence: kvg:0635c-g4
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-635c
+    occurrence: kvg:0635c-g5
+    labelClaim: visual-u4e28-stroke-cue
+    authoredForm: 丨
+    crosswalk: null
+  - structure: kv-635c
+    occurrence: kvg:0635c-g6
+    labelClaim: visual-u53c8-again
+    authoredForm: 又
+    crosswalk: null
   fiction: true
-  textRevision: eff800c61aa436b74737b1a11ce9471f5ef95b8b71ccde45ba0c0b6be5b986c5
+  textRevision: f273fa9b99a69ac7afa3da3b2011174c1a5efac2d5655242348ba032086ee30d

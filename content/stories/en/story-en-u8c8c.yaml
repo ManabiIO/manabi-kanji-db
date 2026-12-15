@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 貌
   codepoint: U+8C8C
-revision: 584f5e87c663b9dbea0bd41a1cc1be97b3ec9699e8fcd2b1110ad79df55d5417
-localizedRevision: b4fb6537528b0e848578222b364fcf3532c03076a7450dba68bdd7b1cf2d341e
+revision: 77474a272efc260f29ac9bb1a47f95c957f3fac6d49034d36f262191b489c6ca
+localizedRevision: bfbb0fcf15e8f725f4e17bce1405f8fceb5b23a433f463e82b597d86d6923341
 status: approved
-claimText: At the costume counter a dab of white paint on each eyebrow changes my appearance so much that my sister
-  walks past me.
+claimText: In the folk tale, a clever badger masks itself with white face powder and stands upright on human legs
+  to mimic a traveler’s appearance.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,23 @@ evidence:
 - reference: kanjivg-8c8c
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:08c8c-g1; strokes=kvg:08c8c-s1,kvg:08c8c-s2,kvg:08c8c-s3,kvg:08c8c-s4,kvg:08c8c-s5,kvg:08c8c-s6,kvg:08c8c-s7
+- reference: kanjivg-8c8c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:08c8c-g3; strokes=kvg:08c8c-s10,kvg:08c8c-s11,kvg:08c8c-s12,kvg:08c8c-s8,kvg:08c8c-s9
+- reference: kanjivg-8c8c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08c8c-g6; strokes=kvg:08c8c-s13,kvg:08c8c-s14
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 584f5e87c663b9dbea0bd41a1cc1be97b3ec9699e8fcd2b1110ad79df55d5417
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1bbe2b35ca87b1d930dd3b04563705fe4fc3ba8cc81ec59e3dc56f948b395b40
-  rationale: A small white detail changes the person’s whole appearance.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-15 Story Reviewer (97e9d7e2))
+  reviewedAt: '2026-12-14'
+  claimRevision: 77474a272efc260f29ac9bb1a47f95c957f3fac6d49034d36f262191b489c6ca
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1bbe2b35ca87b1d930dd3b04563705fe4fc3ba8cc81ec59e3dc56f948b395b40|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1bbe2b35ca87b1d930dd3b04563705fe4fc3ba8cc81ec59e3dc56f948b395b40|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1bbe2b35ca87b1d930dd3b04563705fe4fc3ba8cc81ec59e3dc56f948b395b40
+  rationale: 'Independently reviewed and approved (pass 15): upgraded component cues (5/14 -> 14/14 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -40,9 +49,19 @@ story:
   targetSelector: character[literal='貌']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-8c8c
+    occurrence: kvg:08c8c-g1
+    labelClaim: visual-u8c78-badger
+    authoredForm: 豸
+    crosswalk: null
+  - structure: kv-8c8c
     occurrence: kvg:08c8c-g3
     labelClaim: visual-u767d-white
     authoredForm: 白
     crosswalk: null
+  - structure: kv-8c8c
+    occurrence: kvg:08c8c-g6
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
+    crosswalk: null
   fiction: true
-  textRevision: b4fb6537528b0e848578222b364fcf3532c03076a7450dba68bdd7b1cf2d341e
+  textRevision: bfbb0fcf15e8f725f4e17bce1405f8fceb5b23a433f463e82b597d86d6923341

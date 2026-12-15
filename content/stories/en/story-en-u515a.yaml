@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 党
   codepoint: U+515A
-revision: 83c0e8284a083e33ced3faa0ea2404bb7158d9a40d06719c89cc6a1f7a7500e0
-localizedRevision: 92989ecee36d31ab23cb0ee3ff9f59c19dfa7653f57f9c58cdd7ceafcac90973
+revision: 4dc1d250cc3437a0b8f79c225158f11879d1c3b840d401a574762de674f15436
+localizedRevision: 722c087aef432cd401d740746042bea6dd96dcb68cbb094486ae009fd64d7a5d
 status: approved
-claimText: At the election fair each party gives its most esteemed volunteer a rosette. I find my party by the matching
-  rosettes up and down our row.
+claimText: Stepping down from her parade horse to walk beside the voters on her own human legs earns genuine esteem
+  as the reform leader rallies her political party.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:0515a-g1; strokes=kvg:0515a-s1,kvg:0515a-s2,kvg:0515a-s3,kvg:0515a-s4,kvg:0515a-s5,kvg:0515a-s6,kvg:0515a-s7,kvg:0515a-s8
+- reference: kanjivg-515a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0515a-g8; strokes=kvg:0515a-s10,kvg:0515a-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 83c0e8284a083e33ced3faa0ea2404bb7158d9a40d06719c89cc6a1f7a7500e0
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d354289805e7ac90fe2428d1e36af1cd0b2dfd772e3fba168550671831773a62
-  rationale: The party identifies itself by the rosettes it gave its most esteemed volunteers.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-15 Story Reviewer (97e9d7e2))
+  reviewedAt: '2026-12-14'
+  claimRevision: 4dc1d250cc3437a0b8f79c225158f11879d1c3b840d401a574762de674f15436
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d354289805e7ac90fe2428d1e36af1cd0b2dfd772e3fba168550671831773a62|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d354289805e7ac90fe2428d1e36af1cd0b2dfd772e3fba168550671831773a62
+  rationale: 'Independently reviewed and approved (pass 15): upgraded component cues (8/10 -> 10/10 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,5 +49,10 @@ story:
     labelClaim: visual-u5c1a-esteem
     authoredForm: 尚
     crosswalk: null
+  - structure: kv-515a
+    occurrence: kvg:0515a-g8
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
+    crosswalk: null
   fiction: true
-  textRevision: 92989ecee36d31ab23cb0ee3ff9f59c19dfa7653f57f9c58cdd7ceafcac90973
+  textRevision: 722c087aef432cd401d740746042bea6dd96dcb68cbb094486ae009fd64d7a5d

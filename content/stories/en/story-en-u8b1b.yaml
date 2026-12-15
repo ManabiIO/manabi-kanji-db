@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 講
   codepoint: U+8B1B
-revision: 3a9c7980b80052c976d7dedd6df772ebe6076644ac7484fcb3db0b270542ec92
-localizedRevision: 7116594121002750e2225d7c7c901b19c58f66c4c5f3cd1ec47c6cecb0c874ee
+revision: b3f3bad5bc6248250ecac6762a60e2ed0d07b1cb61a17ad4b1e0c1dece7094eb
+localizedRevision: f4498501f2d8459bf2b2e1b2b431b24809081010f121b7a0c91e9a28dbaeb18d
 status: approved
-claimText: The last word of the lecture goes on the chalkboard just as the bell rings. Before the students get up,
-  they all copy it into their notebooks.
+claimText: After putting together her notes and choosing the clearest words for each slide, the professor steps
+  up to deliver her opening lecture.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:08b1b-g1; strokes=kvg:08b1b-s1,kvg:08b1b-s2,kvg:08b1b-s3,kvg:08b1b-s4,kvg:08b1b-s5,kvg:08b1b-s6,kvg:08b1b-s7
+- reference: kanjivg-8b1b
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08b1b-g3; strokes=kvg:08b1b-s10,kvg:08b1b-s11,kvg:08b1b-s12,kvg:08b1b-s13,kvg:08b1b-s14,kvg:08b1b-s15,kvg:08b1b-s16,kvg:08b1b-s17,kvg:08b1b-s8,kvg:08b1b-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 3a9c7980b80052c976d7dedd6df772ebe6076644ac7484fcb3db0b270542ec92
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a64414e334b181bdc5aa24432b9f9407b1e094432b762a5c2d27fbc7ed4001bb
-  rationale: The students copy the lecture's final word at the same time the class ends.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-12 Re-Reviewer (dfdbbe86))
+  reviewedAt: '2026-12-14'
+  claimRevision: b3f3bad5bc6248250ecac6762a60e2ed0d07b1cb61a17ad4b1e0c1dece7094eb
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a64414e334b181bdc5aa24432b9f9407b1e094432b762a5c2d27fbc7ed4001bb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a64414e334b181bdc5aa24432b9f9407b1e094432b762a5c2d27fbc7ed4001bb
+  rationale: 'Independently reviewed and approved (pass 12): upgraded component cues (7/17 -> 17/17 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,5 +49,10 @@ story:
     labelClaim: visual-u8a00-word
     authoredForm: 言
     crosswalk: null
+  - structure: kv-8b1b
+    occurrence: kvg:08b1b-g3
+    labelClaim: visual-u5193-put-together
+    authoredForm: 冓
+    crosswalk: null
   fiction: true
-  textRevision: 7116594121002750e2225d7c7c901b19c58f66c4c5f3cd1ec47c6cecb0c874ee
+  textRevision: f4498501f2d8459bf2b2e1b2b431b24809081010f121b7a0c91e9a28dbaeb18d

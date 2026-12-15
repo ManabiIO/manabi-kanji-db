@@ -90,8 +90,8 @@ def check_scene(card, drawing, seen):
             siblings = [
                 other["id"]
                 for other in drawing["groups"]
-                if other.get("parent") == g.get("parent")
-                and other["attributes"].get("element") == attrs.get("element")
+                if other["attributes"].get("element") == attrs.get("element")
+                and other["attributes"].get("number") == attrs.get("number")
                 and other["attributes"].get("part")
             ]
             if len(siblings) < 2 or not set(siblings) <= bound_ids:

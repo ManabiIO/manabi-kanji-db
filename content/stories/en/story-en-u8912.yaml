@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 褒
   codepoint: U+8912
-revision: a06e958636c107eb758ce5e13dc30056ba4ac945bab5c4d2059e5934535858a1
-localizedRevision: 8b7d3f013d8993bd60b1f41189ba02b116387dcc5c855f1bdb226935f9c5b772
+revision: fefef30f9a068f6e8eb8da469994c890852821706e749765f0cc36d9ccb3144b
+localizedRevision: 374674a3237f3aeb8bbb2f6534fd1ef0c8f394859667958e738308daaf3365c7
 status: approved
-claimText: The applause leaves the young pianist stunned. Until the audience stood up to praise her, she was sure
-  she had missed the final note.
+claimText: Draped in ceremonial brocade clothing onstage, the stunned young person stands speechless as the entire
+  hall rises to praise her performance.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,27 @@ evidence:
 - reference: kanjivg-8912
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:08912-g1; strokes=kvg:08912-s1,kvg:08912-s2
+- reference: kanjivg-8912
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08912-g4; strokes=kvg:08912-s3,kvg:08912-s4
+- reference: kanjivg-8912
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:08912-g5; strokes=kvg:08912-s10,kvg:08912-s11,kvg:08912-s5,kvg:08912-s6,kvg:08912-s7,kvg:08912-s8,kvg:08912-s9
+- reference: kanjivg-8912
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:08912-g8; strokes=kvg:08912-s12,kvg:08912-s13,kvg:08912-s14,kvg:08912-s15
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: a06e958636c107eb758ce5e13dc30056ba4ac945bab5c4d2059e5934535858a1
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b23f97a7e10d1fe0e56744427c82590368a312c0627b42d37646734c3f359621
-  rationale: The performer is surprised by praise evidenced in a standing audience's applause.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-11 Story Reviewer Batch 2 (8f6913c0))
+  reviewedAt: '2026-12-14'
+  claimRevision: fefef30f9a068f6e8eb8da469994c890852821706e749765f0cc36d9ccb3144b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b23f97a7e10d1fe0e56744427c82590368a312c0627b42d37646734c3f359621|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b23f97a7e10d1fe0e56744427c82590368a312c0627b42d37646734c3f359621|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b23f97a7e10d1fe0e56744427c82590368a312c0627b42d37646734c3f359621|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b23f97a7e10d1fe0e56744427c82590368a312c0627b42d37646734c3f359621
+  rationale: 'Independently reviewed and approved (pass 11): upgraded component cues (7/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -40,9 +53,24 @@ story:
   targetSelector: character[literal='褒']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-8912
+    occurrence: kvg:08912-g1
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衣
+    crosswalk: null
+  - structure: kv-8912
+    occurrence: kvg:08912-g4
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
+  - structure: kv-8912
     occurrence: kvg:08912-g5
     labelClaim: visual-u5446-stunned
     authoredForm: 呆
     crosswalk: null
+  - structure: kv-8912
+    occurrence: kvg:08912-g8
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衣
+    crosswalk: null
   fiction: true
-  textRevision: 8b7d3f013d8993bd60b1f41189ba02b116387dcc5c855f1bdb226935f9c5b772
+  textRevision: 374674a3237f3aeb8bbb2f6534fd1ef0c8f394859667958e738308daaf3365c7

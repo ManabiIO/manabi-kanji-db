@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 載
   codepoint: U+8F09
-revision: 566243c4e824646956408610f38fd8f4e70c780546f7da534e1fd57fe3e359d8
-localizedRevision: ac78c3fb9cc5526efe2be1ed8272de2d25ae584bf98b66c1bc290888e929998b
+revision: e311b7425498c870efcbd956d23f505137a76c8a5bb6cf77af3bfce27256803f
+localizedRevision: a8061358519dca1dc0689358d72cf9dda1a6c2a726c3601e4c34a62db20e9f12
 status: approved
-claimText: The newspaper waits to publish the story until its photographer returns with a picture of the first car
-  across the reopened bridge.
+claimText: After the museum car delivers a rare bronze spear unearthed beside ten ancient coins, the archaeology
+  journal rushes to publish the full report.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,27 @@ evidence:
 - reference: kanjivg-8f09
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:08f09-g3; strokes=kvg:08f09-s1,kvg:08f09-s2
+- reference: kanjivg-8f09
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08f09-g4; strokes=kvg:08f09-s3
+- reference: kanjivg-8f09
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:08f09-g6; strokes=kvg:08f09-s10,kvg:08f09-s4,kvg:08f09-s5,kvg:08f09-s6,kvg:08f09-s7,kvg:08f09-s8,kvg:08f09-s9
+- reference: kanjivg-8f09
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:08f09-g8; strokes=kvg:08f09-s11,kvg:08f09-s12,kvg:08f09-s13
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 566243c4e824646956408610f38fd8f4e70c780546f7da534e1fd57fe3e359d8
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:27fd98f2f5f67c37cd1036e15b0ed24b4fd0501305c1d213a9cd1fcfdc42d5a2
-  rationale: The first crossing supplies the photo the newspaper needs before it can publish the story.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-15 Story Reviewer (97e9d7e2))
+  reviewedAt: '2026-12-14'
+  claimRevision: e311b7425498c870efcbd956d23f505137a76c8a5bb6cf77af3bfce27256803f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:27fd98f2f5f67c37cd1036e15b0ed24b4fd0501305c1d213a9cd1fcfdc42d5a2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:27fd98f2f5f67c37cd1036e15b0ed24b4fd0501305c1d213a9cd1fcfdc42d5a2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:27fd98f2f5f67c37cd1036e15b0ed24b4fd0501305c1d213a9cd1fcfdc42d5a2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:27fd98f2f5f67c37cd1036e15b0ed24b4fd0501305c1d213a9cd1fcfdc42d5a2
+  rationale: 'Independently reviewed and approved (pass 15): upgraded component cues (7/13 -> 13/13 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -40,9 +53,24 @@ story:
   targetSelector: character[literal='載']/reading_meaning/rmgroup[1]/meaning[8]
   occurrences:
   - structure: kv-8f09
+    occurrence: kvg:08f09-g3
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  - structure: kv-8f09
+    occurrence: kvg:08f09-g4
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
+  - structure: kv-8f09
     occurrence: kvg:08f09-g6
     labelClaim: visual-u8eca-car
     authoredForm: 車
     crosswalk: null
+  - structure: kv-8f09
+    occurrence: kvg:08f09-g8
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
   fiction: true
-  textRevision: ac78c3fb9cc5526efe2be1ed8272de2d25ae584bf98b66c1bc290888e929998b
+  textRevision: a8061358519dca1dc0689358d72cf9dda1a6c2a726c3601e4c34a62db20e9f12

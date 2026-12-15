@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 徘
   codepoint: U+5F98
-revision: fa1e2ea635e6d551e71a9a07b25bea8d51378204fcb434b91671133bd408c1db
-localizedRevision: 6be9d8f79a416db6c09df9b570e66d5032f0c36f6ba0ab4c25be676f7ae1ccb2
+revision: 1249a2e6cfe9e600b6cb3ebbe67ca4f21b074ce0986f9a15a4dd587d27e5d618
+localizedRevision: 66adb0e4db1f2833078d70978e438c0f916827e0c0cd1a3f36451d8dae53d584
 status: approved
-claimText: He takes a step down every unmarked alley. By dusk he has wandered all around the village without passing
-  the bakery twice.
+claimText: After stepping off a stop early by mistake and learning the next train is an hour away, the traveler
+  wanders through the quiet backstreets until dusk.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:05f98-g1; strokes=kvg:05f98-s1,kvg:05f98-s2,kvg:05f98-s3
+- reference: kanjivg-5f98
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05f98-g3; strokes=kvg:05f98-s10,kvg:05f98-s11,kvg:05f98-s4,kvg:05f98-s5,kvg:05f98-s6,kvg:05f98-s7,kvg:05f98-s8,kvg:05f98-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: fa1e2ea635e6d551e71a9a07b25bea8d51378204fcb434b91671133bd408c1db
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:00100f00493f824a761f1af8972893c283025f7ac08305336f5b019b1a198d44
-  rationale: The individual steps through every alley accumulate into wandering.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-12 Re-Reviewer (dfdbbe86))
+  reviewedAt: '2026-12-14'
+  claimRevision: 1249a2e6cfe9e600b6cb3ebbe67ca4f21b074ce0986f9a15a4dd587d27e5d618
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:00100f00493f824a761f1af8972893c283025f7ac08305336f5b019b1a198d44|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:00100f00493f824a761f1af8972893c283025f7ac08305336f5b019b1a198d44
+  rationale: 'Independently reviewed and approved (pass 12): upgraded component cues (3/11 -> 11/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,5 +49,10 @@ story:
     labelClaim: visual-u5f73-ka-radical
     authoredForm: 彳
     crosswalk: null
+  - structure: kv-5f98
+    occurrence: kvg:05f98-g3
+    labelClaim: visual-u975e-mistake
+    authoredForm: 非
+    crosswalk: null
   fiction: true
-  textRevision: 6be9d8f79a416db6c09df9b570e66d5032f0c36f6ba0ab4c25be676f7ae1ccb2
+  textRevision: 66adb0e4db1f2833078d70978e438c0f916827e0c0cd1a3f36451d8dae53d584

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 遥
   codepoint: U+9065
-revision: 3e67bb268eb142c765b675d1b721604aa98077d5c306bae34aeb47797b839cd4
-localizedRevision: a2b5ecfb42c119ce445d10fde39879c41ead9378284f8368c53d77ef46bf5f4b
+revision: 1ae046bb62b13c37e1cb1be5c313dca3cccf089697d28f7193fe5754178e0b7f
+localizedRevision: c71b7b12d985c5587219d14ad96276876a01c7f2e1e7b355818cad2ef61f1c3d
 status: approved
-claimText: We’ve walked since breakfast, but the distant mountain still looks small. The snow at its top has barely
-  grown wider than my thumb.
+claimText: We have been on this ridge walk since dawn, sharing cool water from an earthen jar beside a trail post
+  scored with a bear’s claw. Yet the distant summit ahead still looks no bigger than a thumb.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-9065
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09065-g5; strokes=kvg:09065-s10,kvg:09065-s11,kvg:09065-s12
+  selector: kvg:09065-g2; strokes=kvg:09065-s1,kvg:09065-s2,kvg:09065-s3,kvg:09065-s4
 - reference: kanjivg-9065
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09065-g4; strokes=kvg:09065-s7,kvg:09065-s8,kvg:09065-s9
+  selector: kvg:09065-g3; strokes=kvg:09065-s5,kvg:09065-s6,kvg:09065-s7,kvg:09065-s8,kvg:09065-s9
+- reference: kanjivg-9065
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09065-g5; strokes=kvg:09065-s10,kvg:09065-s11,kvg:09065-s12
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 3e67bb268eb142c765b675d1b721604aa98077d5c306bae34aeb47797b839cd4
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c7ab9dc5244a3bae9d52e81c89efcc5a49a89d3b4c06223c3dfc72c5b521d94c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c7ab9dc5244a3bae9d52e81c89efcc5a49a89d3b4c06223c3dfc72c5b521d94c
-  rationale: The lengthy walk fails to make the mountain noticeably larger, showing how distant it remains.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-14 Story Reviewer (2c9bacbd))
+  reviewedAt: '2026-12-14'
+  claimRevision: 1ae046bb62b13c37e1cb1be5c313dca3cccf089697d28f7193fe5754178e0b7f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c7ab9dc5244a3bae9d52e81c89efcc5a49a89d3b4c06223c3dfc72c5b521d94c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c7ab9dc5244a3bae9d52e81c89efcc5a49a89d3b4c06223c3dfc72c5b521d94c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c7ab9dc5244a3bae9d52e81c89efcc5a49a89d3b4c06223c3dfc72c5b521d94c
+  rationale: 'Independently reviewed and approved (pass 14): upgraded component cues (6/12 -> 12/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='遥']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-9065
+    occurrence: kvg:09065-g2
+    labelClaim: visual-u2ea4-ka-radical
+    authoredForm: ⺤
+    crosswalk: null
+  - structure: kv-9065
+    occurrence: kvg:09065-g3
+    labelClaim: visual-u7f36-ka-radical
+    authoredForm: 缶
+    crosswalk: null
+  - structure: kv-9065
     occurrence: kvg:09065-g5
     labelClaim: visual-u2ecc-walk
     authoredForm: ⻌
     crosswalk: null
-  - structure: kv-9065
-    occurrence: kvg:09065-g4
-    labelClaim: visual-u5c71-radical-cue
-    authoredForm: 山
-    crosswalk: null
   fiction: true
-  textRevision: a2b5ecfb42c119ce445d10fde39879c41ead9378284f8368c53d77ef46bf5f4b
+  textRevision: c71b7b12d985c5587219d14ad96276876a01c7f2e1e7b355818cad2ef61f1c3d

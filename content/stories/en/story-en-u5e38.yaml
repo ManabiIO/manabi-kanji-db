@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 常
   codepoint: U+5E38
-revision: a385429272266722ad11dac8b7ec1772b6d454edd3a85f311335bf9c3e7ba06b
-localizedRevision: 4987fb94b9f8aaee68b49bd56081e577a40a0b8c16b93b5b5ef677c601d6144a
+revision: 7c6cdffda21b207fa8ad5c50a517f28f836bd9e75413459e6f4bb123aab9f8b6
+localizedRevision: cdb38b578fb9fe1db93decd5a1b499dcabd7861859cab85f5bc499be086002b6
 status: approved
-claimText: At the weekly fair, she gives her usual place of honor to the oldest tool. Today, like every week, it
-  goes on the top shelf.
+claimText: Treating even a plain linen cloth with quiet esteem every morning, the tea master follows his usual daily
+  routine without missing a single fold.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:05e38-g1; strokes=kvg:05e38-s1,kvg:05e38-s2,kvg:05e38-s3,kvg:05e38-s4,kvg:05e38-s5,kvg:05e38-s6,kvg:05e38-s7,kvg:05e38-s8
+- reference: kanjivg-5e38
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05e38-g8; strokes=kvg:05e38-s10,kvg:05e38-s11,kvg:05e38-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: a385429272266722ad11dac8b7ec1772b6d454edd3a85f311335bf9c3e7ba06b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0e23c27dfc6abbcbcd5747df227addeb6fdec24359139beceba395521f9bbea2
-  rationale: The top place of honor recurs at a weekly event, making the usual position recognizable.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-15 Story Reviewer (97e9d7e2))
+  reviewedAt: '2026-12-14'
+  claimRevision: 7c6cdffda21b207fa8ad5c50a517f28f836bd9e75413459e6f4bb123aab9f8b6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0e23c27dfc6abbcbcd5747df227addeb6fdec24359139beceba395521f9bbea2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0e23c27dfc6abbcbcd5747df227addeb6fdec24359139beceba395521f9bbea2
+  rationale: 'Independently reviewed and approved (pass 15): upgraded component cues (8/11 -> 11/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,5 +49,10 @@ story:
     labelClaim: visual-u5c1a-esteem
     authoredForm: 尚
     crosswalk: null
+  - structure: kv-5e38
+    occurrence: kvg:05e38-g8
+    labelClaim: visual-u5dfe-radical-cue
+    authoredForm: 巾
+    crosswalk: null
   fiction: true
-  textRevision: 4987fb94b9f8aaee68b49bd56081e577a40a0b8c16b93b5b5ef677c601d6144a
+  textRevision: cdb38b578fb9fe1db93decd5a1b499dcabd7861859cab85f5bc499be086002b6

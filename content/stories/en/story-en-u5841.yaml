@@ -5,11 +5,11 @@ subject:
   type: character
   literal: 塁
   codepoint: U+5841
-revision: 056afb639c33258075261351fa3916689dffb819016742f410fd484da78b2552
-localizedRevision: 6b3d720012cd2755260e660e3a119523bdd993fbc69e7c0886a57b0c952ad78c
+revision: 2a1c36502389074228dcf76f16c845695a915a12b204dc3064f6d4e11b8a4a77
+localizedRevision: 1db24acd68fa68358de92e3873aa96bb7bfdb321d230a6794798d550c4677a94
 status: approved
-claimText: Two short slanting cleat marks cut across the red infield soil right beside the canvas bag. Sliding in
-  a cloud of dust, the runner reaches first base safe.
+claimText: Beside a winter rice field where thin ice dusts the packed soil, the runner slides hard through the grit
+  to reach first base safe.
 targetLanguage: ja
 locale: en
 author:
@@ -25,19 +25,23 @@ evidence:
 - reference: kanjivg-5841
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05841-g3; strokes=kvg:05841-s6,kvg:05841-s7
+  selector: kvg:05841-g2; strokes=kvg:05841-s1,kvg:05841-s2,kvg:05841-s3,kvg:05841-s4,kvg:05841-s5
 - reference: kanjivg-5841
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05841-g3; strokes=kvg:05841-s6,kvg:05841-s7
+- reference: kanjivg-5841
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:05841-g6; strokes=kvg:05841-s10,kvg:05841-s11,kvg:05841-s12
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 3)
+  reviewer: Antigravity independent editorial reviewer agent (Pass-10 Re-Reviewer (93b21951))
   reviewedAt: '2026-12-14'
-  claimRevision: 056afb639c33258075261351fa3916689dffb819016742f410fd484da78b2552
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:193d4666b3b5bfa97874529eb73974cc81284ca619a2a94e0d760f051711f612|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:193d4666b3b5bfa97874529eb73974cc81284ca619a2a94e0d760f051711f612
-  rationale: Dynamic, vivid baseball image that cleanly retrieves 'base(ball)' and gives 'two short slanting strokes'
-    (cleat marks) and 'soil' (red infield soil) natural, causal roles.
+  claimRevision: 2a1c36502389074228dcf76f16c845695a915a12b204dc3064f6d4e11b8a4a77
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:193d4666b3b5bfa97874529eb73974cc81284ca619a2a94e0d760f051711f612|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:193d4666b3b5bfa97874529eb73974cc81284ca619a2a94e0d760f051711f612|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:193d4666b3b5bfa97874529eb73974cc81284ca619a2a94e0d760f051711f612
+  rationale: 'Independently reviewed and approved (pass 10): upgraded component cues (5/12 -> 10/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -45,8 +49,13 @@ story:
   targetSelector: character[literal='塁']/reading_meaning/rmgroup[1]/meaning[5]
   occurrences:
   - structure: kv-5841
+    occurrence: kvg:05841-g2
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  - structure: kv-5841
     occurrence: kvg:05841-g3
-    labelClaim: visual-u51ab-stroke-cue
+    labelClaim: visual-u51ab-ice
     authoredForm: 冫
     crosswalk: null
   - structure: kv-5841
@@ -55,4 +64,4 @@ story:
     authoredForm: 土
     crosswalk: null
   fiction: true
-  textRevision: 6b3d720012cd2755260e660e3a119523bdd993fbc69e7c0886a57b0c952ad78c
+  textRevision: 1db24acd68fa68358de92e3873aa96bb7bfdb321d230a6794798d550c4677a94

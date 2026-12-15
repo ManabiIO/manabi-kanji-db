@@ -5,11 +5,11 @@ subject:
   type: character
   literal: 園
   codepoint: U+5712
-revision: 83091c0ecab0dbe87268e499d3bd0ce234a8a8e786f15f9fb284ba6fabbffdbb
-localizedRevision: 3e0f515d223c0544ff41ed49b24aa1b86b26dd25dd4296aac5138511bd62e312
+revision: 17cbb8d37cd386ee7925417ee5e80338735d077ccda05263144d6970f5930a92
+localizedRevision: fa9d8299e424dfaecf3667cbe13f1e89083ca2ec4e488db16a6bcf89a6373978
 status: approved
-claimText: Kneeling beside dark, damp soil, I pick a sun-warmed strawberry and pop it straight into my mouth—the
-  sweetest prize of the garden.
+claimText: Inside the stone outer enclosure of the kitchen garden, she kneels by the rich soil to pick a sun-warmed
+  strawberry and pop it straight into her mouth.
 targetLanguage: ja
 locale: en
 author:
@@ -25,25 +25,38 @@ evidence:
 - reference: kanjivg-5712
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05712-g3; strokes=kvg:05712-s3,kvg:05712-s4,kvg:05712-s5
+  selector: kvg:05712-g1; strokes=kvg:05712-s1,kvg:05712-s2
 - reference: kanjivg-5712
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05712-g3; strokes=kvg:05712-s3,kvg:05712-s4,kvg:05712-s5
+- reference: kanjivg-5712
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05712-g7; strokes=kvg:05712-s6,kvg:05712-s7,kvg:05712-s8
+- reference: kanjivg-5712
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:05712-g9; strokes=kvg:05712-s13
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 3)
+  reviewer: Antigravity independent editorial reviewer agent (Pass-12 Re-Reviewer (dfdbbe86))
   reviewedAt: '2026-12-14'
-  claimRevision: 83091c0ecab0dbe87268e499d3bd0ce234a8a8e786f15f9fb284ba6fabbffdbb
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:20da0d8cdd0b94953ef9295eb8e5c8e6255b05e643251384a953760b107b9f15|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:20da0d8cdd0b94953ef9295eb8e5c8e6255b05e643251384a953760b107b9f15
-  rationale: Warm, concrete garden imagery with 'soil' and 'mouth' playing natural roles; a big improvement over
-    oldText's contrived 'mouth-shaped slot'.
+  claimRevision: 17cbb8d37cd386ee7925417ee5e80338735d077ccda05263144d6970f5930a92
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:20da0d8cdd0b94953ef9295eb8e5c8e6255b05e643251384a953760b107b9f15|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:20da0d8cdd0b94953ef9295eb8e5c8e6255b05e643251384a953760b107b9f15|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:20da0d8cdd0b94953ef9295eb8e5c8e6255b05e643251384a953760b107b9f15|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:20da0d8cdd0b94953ef9295eb8e5c8e6255b05e643251384a953760b107b9f15
+  rationale: 'Independently reviewed and approved (pass 12): upgraded component cues (6/13 -> 9/13 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='園']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
+  - structure: kv-5712
+    occurrence: kvg:05712-g1
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
+    crosswalk: null
   - structure: kv-5712
     occurrence: kvg:05712-g3
     labelClaim: visual-u571f-soil
@@ -54,5 +67,10 @@ story:
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-5712
+    occurrence: kvg:05712-g9
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
+    crosswalk: null
   fiction: true
-  textRevision: 3e0f515d223c0544ff41ed49b24aa1b86b26dd25dd4296aac5138511bd62e312
+  textRevision: fa9d8299e424dfaecf3667cbe13f1e89083ca2ec4e488db16a6bcf89a6373978

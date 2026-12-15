@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 難
   codepoint: U+96E3
-revision: 74e10c9c0a6a552580e81980979fab04eba793fe9029e7b66a343a5b7f0fa73a
-localizedRevision: 9031c073fefc7b185e4238b1b3caba4fae7beb7c129a77c0965505c9139d459c
+revision: a301e18c1a1f76f68204b072bf0ce364d1d5db089f3d348466a454f9dd885d55
+localizedRevision: 24d8b0eb729e12e91dabd5429fe1903556a175f92e4a23541b30b0f42180c70e
 status: approved
-claimText: A magician tries to whistle with grass sticking out of both corners of his mouth. Keeping a tune going
-  takes him all afternoon.
+claimText: Pursing his mouth to whistle a startled small bird out of the tall grass, her husband discovers how difficult
+  the rescue is.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,22 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:096e3-g3; strokes=kvg:096e3-s4,kvg:096e3-s5,kvg:096e3-s6
+- reference: kanjivg-96e3
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:096e3-g4; strokes=kvg:096e3-s10,kvg:096e3-s7,kvg:096e3-s8,kvg:096e3-s9
+- reference: kanjivg-96e3
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:096e3-g6; strokes=kvg:096e3-s11,kvg:096e3-s12,kvg:096e3-s13,kvg:096e3-s14,kvg:096e3-s15,kvg:096e3-s16,kvg:096e3-s17,kvg:096e3-s18
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer B
-  reviewedAt: '2026-12-03'
-  claimRevision: 74e10c9c0a6a552580e81980979fab04eba793fe9029e7b66a343a5b7f0fa73a
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:90eb89fd34c55ce9e7cec64268c1f6067ad4703ecc64c8061f1798920a88bb32|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:90eb89fd34c55ce9e7cec64268c1f6067ad4703ecc64c8061f1798920a88bb32
-  rationale: Grass in the magician's mouth makes the specific task of whistling difficult.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-11 Re-Reviewer (35d5574d))
+  reviewedAt: '2026-12-14'
+  claimRevision: a301e18c1a1f76f68204b072bf0ce364d1d5db089f3d348466a454f9dd885d55
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:90eb89fd34c55ce9e7cec64268c1f6067ad4703ecc64c8061f1798920a88bb32|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:90eb89fd34c55ce9e7cec64268c1f6067ad4703ecc64c8061f1798920a88bb32|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:90eb89fd34c55ce9e7cec64268c1f6067ad4703ecc64c8061f1798920a88bb32|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:90eb89fd34c55ce9e7cec64268c1f6067ad4703ecc64c8061f1798920a88bb32
+  rationale: 'Independently reviewed and approved (pass 11): upgraded component cues (6/18 -> 18/18 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +62,15 @@ story:
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-96e3
+    occurrence: kvg:096e3-g4
+    labelClaim: visual-u592b-husband
+    authoredForm: 夫
+    crosswalk: null
+  - structure: kv-96e3
+    occurrence: kvg:096e3-g6
+    labelClaim: visual-u96b9-radical-cue
+    authoredForm: 隹
+    crosswalk: null
   fiction: true
-  textRevision: 9031c073fefc7b185e4238b1b3caba4fae7beb7c129a77c0965505c9139d459c
+  textRevision: 24d8b0eb729e12e91dabd5429fe1903556a175f92e4a23541b30b0f42180c70e

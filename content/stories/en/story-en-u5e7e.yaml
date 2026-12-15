@@ -5,11 +5,11 @@ subject:
   type: character
   literal: 幾
   codepoint: U+5E7E
-revision: 66f82c83171b258a69f42e0da0241c88c71d93b51a856ae53df1b9959f0085ec
-localizedRevision: 3191755f37909ad75f417ec54354b4b6bc41fe700fa03c9ad60b511197953283
+revision: 015dcfa3e06b990ecad22179be473f4f5de9e0f4bf0169119b64fcc6802ccd05
+localizedRevision: bba461948c28960b491f901a2353d16328865ee8450057e888b5304b2565bca6
 status: approved
-claimText: One person stands at the mouth of two crooked alleys, each bending twice with a short side tick. Hearing
-  stray cats meow from both turns, she wonders how many are hiding in the dark.
+claimText: Seeing two short threads tied onto a single iron spear at the crossroads, a person pauses to wonder how
+  many travelers have passed this way.
 targetLanguage: ja
 locale: en
 author:
@@ -33,16 +33,23 @@ evidence:
 - reference: kanjivg-5e7e
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
+  selector: kvg:05e7e-g4; strokes=kvg:05e7e-s7
+- reference: kanjivg-5e7e
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:05e7e-g7; strokes=kvg:05e7e-s8,kvg:05e7e-s9
+- reference: kanjivg-5e7e
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
+  selector: kvg:05e7e-g10; strokes=kvg:05e7e-s10,kvg:05e7e-s11,kvg:05e7e-s12
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (second pass)
+  reviewer: Antigravity independent editorial reviewer agent (Pass-17 Reviewer (0006f5e6))
   reviewedAt: '2026-12-14'
-  claimRevision: 66f82c83171b258a69f42e0da0241c88c71d93b51a856ae53df1b9959f0085ec
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eed087331cb862017b121383bb68c2e27b40cea008b715ce860957f63bbfff4b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eed087331cb862017b121383bb68c2e27b40cea008b715ce860957f63bbfff4b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eed087331cb862017b121383bb68c2e27b40cea008b715ce860957f63bbfff4b
-  rationale: 'Resolves the cue-count mismatch and weak retrieval: a single person (人) faces two crooked alleys each
-    bending twice with a short side tick (幺, 幺), and hearing unseen stray cats from both turns naturally and causally
-    elicits ''how many''.'
+  claimRevision: 015dcfa3e06b990ecad22179be473f4f5de9e0f4bf0169119b64fcc6802ccd05
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eed087331cb862017b121383bb68c2e27b40cea008b715ce860957f63bbfff4b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eed087331cb862017b121383bb68c2e27b40cea008b715ce860957f63bbfff4b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eed087331cb862017b121383bb68c2e27b40cea008b715ce860957f63bbfff4b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eed087331cb862017b121383bb68c2e27b40cea008b715ce860957f63bbfff4b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eed087331cb862017b121383bb68c2e27b40cea008b715ce860957f63bbfff4b
+  rationale: 'Independently reviewed and approved (pass 17): upgraded component cues (8/12 -> 12/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -51,18 +58,28 @@ story:
   occurrences:
   - structure: kv-5e7e
     occurrence: kvg:05e7e-g1
-    labelClaim: visual-u5e7a-priority-drawing
+    labelClaim: visual-u5e7a-short-thread
     authoredForm: 幺
     crosswalk: null
   - structure: kv-5e7e
     occurrence: kvg:05e7e-g2
-    labelClaim: visual-u5e7a-priority-drawing
+    labelClaim: visual-u5e7a-short-thread
     authoredForm: 幺
+    crosswalk: null
+  - structure: kv-5e7e
+    occurrence: kvg:05e7e-g4
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
     crosswalk: null
   - structure: kv-5e7e
     occurrence: kvg:05e7e-g7
     labelClaim: visual-u4eba-person
     authoredForm: 人
     crosswalk: null
+  - structure: kv-5e7e
+    occurrence: kvg:05e7e-g10
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
   fiction: true
-  textRevision: 3191755f37909ad75f417ec54354b4b6bc41fe700fa03c9ad60b511197953283
+  textRevision: bba461948c28960b491f901a2353d16328865ee8450057e888b5304b2565bca6

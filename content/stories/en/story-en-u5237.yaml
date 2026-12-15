@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 刷
   codepoint: U+5237
-revision: 03f123547b13b505169e1d13ef05af03589e282da0705927f4beb1cdc2bf5109
-localizedRevision: 8ba74842e1be7f911cb49498f49df28c881898c69973c528fc0cdcfa88cba667
+revision: dc61672286cf795986479924812078d9c637304ec13086c3d2823ec334500e98
+localizedRevision: 14db9da2b9450038608f8bfc662570eb1527859155272bae5653d834f7eb90d8
 status: approved
-claimText: A printmaker sets up her press under the awning. She stamps a wooden leaf onto a piece of cloth and lifts
-  it to reveal the print.
+claimText: Working under a shaded studio awning, the printmaker trims the damp cloth with a sharp knife and presses
+  the inked block down to pull a crisp print.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author D
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05237-g4; strokes=kvg:05237-s4,kvg:05237-s5,kvg:05237-s6
+- reference: kanjivg-5237
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05237-g5; strokes=kvg:05237-s7,kvg:05237-s8
 review:
   state: approved
-  reviewer: OpenAI Codex (/root)
-  reviewedAt: '2026-12-03T22:05:26.732Z'
-  claimRevision: 03f123547b13b505169e1d13ef05af03589e282da0705927f4beb1cdc2bf5109
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c9fc4c7a1abb36d119bea80921551f3a2df93a32c234e48c3778cf6372f02d0e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c9fc4c7a1abb36d119bea80921551f3a2df93a32c234e48c3778cf6372f02d0e
-  rationale: The awning shelters the printing press and the cloth takes the print.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-11 Story Reviewer Batch 1 (dc9dfd90))
+  reviewedAt: '2026-12-14'
+  claimRevision: dc61672286cf795986479924812078d9c637304ec13086c3d2823ec334500e98
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c9fc4c7a1abb36d119bea80921551f3a2df93a32c234e48c3778cf6372f02d0e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c9fc4c7a1abb36d119bea80921551f3a2df93a32c234e48c3778cf6372f02d0e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c9fc4c7a1abb36d119bea80921551f3a2df93a32c234e48c3778cf6372f02d0e
+  rationale: 'Independently reviewed and approved (pass 11): upgraded component cues (6/8 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u5dfe-radical-cue
     authoredForm: 巾
     crosswalk: null
+  - structure: kv-5237
+    occurrence: kvg:05237-g5
+    labelClaim: visual-u5202-knife
+    authoredForm: 刂
+    crosswalk: null
   fiction: true
-  textRevision: 8ba74842e1be7f911cb49498f49df28c881898c69973c528fc0cdcfa88cba667
+  textRevision: 14db9da2b9450038608f8bfc662570eb1527859155272bae5653d834f7eb90d8

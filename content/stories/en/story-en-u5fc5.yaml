@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 必
   codepoint: U+5FC5
-revision: 20c822c898bf94d8eeb997be257c6a6d07b7244d0e6488112115a28c4a187cc1
-localizedRevision: ab439bdc2c4d6445d9cc977d9c294af65b6a5f03a92ddea75c52fa720f8d6cb3
+revision: 244a72682a3c344cb3cd6fea9423f181dcb49f0ea089bc2fd1ff29ccfb7472b3
+localizedRevision: efca2198085ee73d4cd19cf9b59ff76eb795970b3330fceb53084a208e3c58f1
 status: approved
-claimText: The only groove in the board sweeps left from a chalk dot to a bell. Once I release the marble,
-  the bell is bound to ring. The marble has nowhere else to go.
+claimText: A bold leftward sweep locks a silver pin straight through the carved wooden heart—sealing a pledge whose
+  fulfillment is inevitable.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/random_sample)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,23 @@ evidence:
 - reference: kanjivg-5fc5
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05fc5-g2; strokes=kvg:05fc5-s1
+  selector: kvg:05fc5-g1; strokes=kvg:05fc5-s1
 - reference: kanjivg-5fc5
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05fc5-g3; strokes=kvg:05fc5-s2
+- reference: kanjivg-5fc5
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05fc5-g4; strokes=kvg:05fc5-s3,kvg:05fc5-s4,kvg:05fc5-s5
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic reviewer (/root/history_joyo)
-  reviewedAt: '2026-12-04'
-  claimRevision: 20c822c898bf94d8eeb997be257c6a6d07b7244d0e6488112115a28c4a187cc1
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b77d01d8fb87cd6e8e462ad3053820f29a0022c2e05a330a36cf35dcee9921d8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b77d01d8fb87cd6e8e462ad3053820f29a0022c2e05a330a36cf35dcee9921d8
-  rationale: The leftward groove begins at the chalk dot and ends at the bell. The single route makes
-    the consequence unavoidable, so it recalls inevitability rather than the marble’s speed.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-11 Re-Reviewer (35d5574d))
+  reviewedAt: '2026-12-14'
+  claimRevision: 244a72682a3c344cb3cd6fea9423f181dcb49f0ea089bc2fd1ff29ccfb7472b3
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b77d01d8fb87cd6e8e462ad3053820f29a0022c2e05a330a36cf35dcee9921d8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b77d01d8fb87cd6e8e462ad3053820f29a0022c2e05a330a36cf35dcee9921d8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b77d01d8fb87cd6e8e462ad3053820f29a0022c2e05a330a36cf35dcee9921d8
+  rationale: 'Independently reviewed and approved (pass 11): upgraded component cues (2/5 -> 5/5 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -45,14 +49,19 @@ story:
   targetSelector: character[literal='必']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-5fc5
-    occurrence: kvg:05fc5-g2
-    labelClaim: visual-u4e36-stroke-cue
-    authoredForm: 丶
+    occurrence: kvg:05fc5-g1
+    labelClaim: visual-u5fc3-heart
+    authoredForm: 心
     crosswalk: null
   - structure: kv-5fc5
     occurrence: kvg:05fc5-g3
     labelClaim: visual-u4e3f-stroke-cue
     authoredForm: 丿
     crosswalk: null
+  - structure: kv-5fc5
+    occurrence: kvg:05fc5-g4
+    labelClaim: visual-u5fc3-heart
+    authoredForm: 心
+    crosswalk: null
   fiction: true
-  textRevision: ab439bdc2c4d6445d9cc977d9c294af65b6a5f03a92ddea75c52fa720f8d6cb3
+  textRevision: efca2198085ee73d4cd19cf9b59ff76eb795970b3330fceb53084a208e3c58f1

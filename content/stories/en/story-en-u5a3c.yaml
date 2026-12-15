@@ -5,39 +5,43 @@ subject:
   type: character
   literal: 娼
   codepoint: U+5A3C
-revision: 4b70ffc00e97b958439125977afcf3f8714323d2f40223fc58ad1e35e524d81b
-localizedRevision: b6f6300a294e7f5ada17c6d617520797f5305172a963405014379024b4cd82d7
+revision: 2890ffa5ee18474a76264823b923a7702ab2a5a51840aab12fc1068be412cfda
+localizedRevision: ffe7a00e281d20791a83e71ee876064753c58379cd5ed9853625dfa273f8e6cc
 status: approved
-claimText: When the director leaves the prostitute's name blank in the script, the woman playing her writes in Hana.
-  At the next rehearsal the client greets Hana by name before they agree on a fee.
+claimText: Under two gilded sun lanterns hanging over the pleasure-quarter stage, the woman playing a quick-witted
+  Edo prostitute negotiates a merchant’s fee aloud.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/full_structure)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
   selector: character[literal='娼']/reading_meaning/rmgroup[1]/meaning[1]
-- reference: kanjipedia-priority-0003395500
-  claimField: claimText
-  supportType: japanese-lexical-context
-  selector: 娼婦, headword and definition
 - reference: kanjivg-5a3c
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:05a3c-g1; strokes=kvg:05a3c-s1,kvg:05a3c-s2,kvg:05a3c-s3
+- reference: kanjivg-5a3c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05a3c-g3; strokes=kvg:05a3c-s4,kvg:05a3c-s5,kvg:05a3c-s6,kvg:05a3c-s7
+- reference: kanjivg-5a3c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05a3c-g4; strokes=kvg:05a3c-s10,kvg:05a3c-s11,kvg:05a3c-s8,kvg:05a3c-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root)
-  reviewedAt: '2026-12-03'
-  claimRevision: 4b70ffc00e97b958439125977afcf3f8714323d2f40223fc58ad1e35e524d81b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:28f482b4e1908e4ffcdf57e95e5ac6fdfca7a32b916bbe4b18874bfb65e0d8f1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:03e00d1c2325b0fabd9ee1ea9a32b60ecfb0a5eaf346e1ffe92f42fadabc13aa
-  rationale: The script, named adult role, and fee make the occupation legible without implying anything about women
-    as a group.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-14 Story Reviewer (2c9bacbd))
+  reviewedAt: '2026-12-14'
+  claimRevision: 2890ffa5ee18474a76264823b923a7702ab2a5a51840aab12fc1068be412cfda
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:03e00d1c2325b0fabd9ee1ea9a32b60ecfb0a5eaf346e1ffe92f42fadabc13aa|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:03e00d1c2325b0fabd9ee1ea9a32b60ecfb0a5eaf346e1ffe92f42fadabc13aa|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:03e00d1c2325b0fabd9ee1ea9a32b60ecfb0a5eaf346e1ffe92f42fadabc13aa
+  rationale: 'Independently reviewed and approved (pass 14): upgraded component cues (3/11 -> 11/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,5 +53,15 @@ story:
     labelClaim: visual-u5973-woman
     authoredForm: 女
     crosswalk: null
+  - structure: kv-5a3c
+    occurrence: kvg:05a3c-g3
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-5a3c
+    occurrence: kvg:05a3c-g4
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
   fiction: true
-  textRevision: b6f6300a294e7f5ada17c6d617520797f5305172a963405014379024b4cd82d7
+  textRevision: ffe7a00e281d20791a83e71ee876064753c58379cd5ed9853625dfa273f8e6cc

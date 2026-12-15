@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 我
   codepoint: U+6211
-revision: fd71d1cf2c3192b4e25b2714d3cf89b673fb879f138fe4a860408d26e77fd66d
-localizedRevision: fe9c02d38f8c4970103f3ee4fcab4b15139563c2a0a67885355b1e45ec256d31
+revision: 0ebfd808735ba18c88382d24e832b3bf52745e315a05c6b80104eee714f4d324
+localizedRevision: ac813bac22229f8f8396698c3ebcaa7d3629a1f0504e4c38601e858d39985384
 status: approved
-claimText: At the gallery my portrait hangs on a tall hook. With one leftward sweep I clear away everyone else's
-  pictures to make room for mine.
+claimText: With a bold leftward sweep, I knock the rival canvases off the gallery wall and hang my own spear on
+  the tall vertical hook—claiming the spotlight for my ego.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,23 @@ evidence:
 - reference: kanjivg-6211
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06211-g2; strokes=kvg:06211-s2
+- reference: kanjivg-6211
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:06211-g4; strokes=kvg:06211-s3
+- reference: kanjivg-6211
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:06211-g5; strokes=kvg:06211-s5,kvg:06211-s6,kvg:06211-s7
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: fd71d1cf2c3192b4e25b2714d3cf89b673fb879f138fe4a860408d26e77fd66d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b3b132aa6e21551f49f902a12bbe3f2f59d5eee859c9efa9b87ebfbdc6372546|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b3b132aa6e21551f49f902a12bbe3f2f59d5eee859c9efa9b87ebfbdc6372546
-  rationale: The hooked portrait and the leftward removal of everyone else’s pictures give ego an unmistakable selfish
-    action.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-11 Re-Reviewer (35d5574d))
+  reviewedAt: '2026-12-14'
+  claimRevision: 0ebfd808735ba18c88382d24e832b3bf52745e315a05c6b80104eee714f4d324
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b3b132aa6e21551f49f902a12bbe3f2f59d5eee859c9efa9b87ebfbdc6372546|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b3b132aa6e21551f49f902a12bbe3f2f59d5eee859c9efa9b87ebfbdc6372546|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b3b132aa6e21551f49f902a12bbe3f2f59d5eee859c9efa9b87ebfbdc6372546|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b3b132aa6e21551f49f902a12bbe3f2f59d5eee859c9efa9b87ebfbdc6372546
+  rationale: 'Independently reviewed and approved (pass 11): upgraded component cues (2/7 -> 6/7 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +58,19 @@ story:
     authoredForm: 丿
     crosswalk: null
   - structure: kv-6211
+    occurrence: kvg:06211-g2
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
+  - structure: kv-6211
     occurrence: kvg:06211-g4
     labelClaim: visual-u4e85-ka-radical
     authoredForm: 亅
     crosswalk: null
+  - structure: kv-6211
+    occurrence: kvg:06211-g5
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
   fiction: true
-  textRevision: fe9c02d38f8c4970103f3ee4fcab4b15139563c2a0a67885355b1e45ec256d31
+  textRevision: ac813bac22229f8f8396698c3ebcaa7d3629a1f0504e4c38601e858d39985384

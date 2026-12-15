@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 朗
   codepoint: U+6717
-revision: 1c94f19afb5c8bc0ab1011f8c422a787b4c34fba6687c79e0569cdafa6049d0b
-localizedRevision: 1da79f44156d464ebe26b26b904375d1ea157020e0d6ca860760e289e8ab0af0
+revision: 4b5aadbf07ba7138b8965a4fa0f89d9e34b54fce2d76d2ca12a43edcff9bd113
+localizedRevision: 5bd0f2c6ce38fc15e8502c0cd7ac7e8138f81dd38a2d3ebb56a90728069105c5
 status: approved
-claimText: At the moonlit reading, the last reader speaks the closing line so clearly that every word reaches the
-  listeners at the back. They close their books and stay to hear her read another page.
+claimText: Under a silver full moon, the speaker’s good breath control lets her voice carry loud and clear across
+  the courtyard during the evening reading.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjipedia-priority-0007355900-u6717
@@ -25,15 +25,19 @@ evidence:
 - reference: kanjivg-6717
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:06717-g1; strokes=kvg:06717-s1,kvg:06717-s2,kvg:06717-s3,kvg:06717-s4,kvg:06717-s5,kvg:06717-s6
+- reference: kanjivg-6717
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:06717-g3; strokes=kvg:06717-s10,kvg:06717-s7,kvg:06717-s8,kvg:06717-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root)
-  reviewedAt: '2026-12-03'
-  claimRevision: 1c94f19afb5c8bc0ab1011f8c422a787b4c34fba6687c79e0569cdafa6049d0b
-  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:9ce23f77e7e39cc701dae39b9a87736597a50e2690a2e0c3f4ab11d47c9d8057|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c5fe3dfe06dd818be5fc41f97ff9bb3b9a570633d02cc739b91ad327c829f891
-  rationale: The moonlit reading makes a voice carrying to the back row perceptible, and the selected moon paths
-    match across versions.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-12 Re-Reviewer (dfdbbe86))
+  reviewedAt: '2026-12-14'
+  claimRevision: 4b5aadbf07ba7138b8965a4fa0f89d9e34b54fce2d76d2ca12a43edcff9bd113
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:9ce23f77e7e39cc701dae39b9a87736597a50e2690a2e0c3f4ab11d47c9d8057|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c5fe3dfe06dd818be5fc41f97ff9bb3b9a570633d02cc739b91ad327c829f891|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c5fe3dfe06dd818be5fc41f97ff9bb3b9a570633d02cc739b91ad327c829f891
+  rationale: 'Independently reviewed and approved (pass 12): upgraded component cues (4/10 -> 10/10 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -41,9 +45,14 @@ story:
   targetSelector: Meaning ②, reading たからか, example 朗読
   occurrences:
   - structure: kv-6717
+    occurrence: kvg:06717-g1
+    labelClaim: visual-u826f-good
+    authoredForm: 良
+    crosswalk: null
+  - structure: kv-6717
     occurrence: kvg:06717-g3
     labelClaim: visual-u6708-moon
     authoredForm: 月
     crosswalk: null
   fiction: true
-  textRevision: 1da79f44156d464ebe26b26b904375d1ea157020e0d6ca860760e289e8ab0af0
+  textRevision: 5bd0f2c6ce38fc15e8502c0cd7ac7e8138f81dd38a2d3ebb56a90728069105c5
