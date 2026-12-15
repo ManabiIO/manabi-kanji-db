@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 笹
   codepoint: U+7B39
-revision: c28e47fad54323bb9e4aab6a54ca622a1ac440d266e00961cb9d9002a1017f62
-localizedRevision: 88f7427ce1348e0c84b3563c3022ba4cf382b9030992695aa65c5ec9fb003480
+revision: f776491584a584ae64e10b2fc1c5df64850b52705754e7e04e251d6d3ca58138
+localizedRevision: d7844dd41b6bac4f569749bf73c380cb67ecc966fe89b97973634f68f42a2eea
 status: approved
-claimText: Ten narrow leaves from the bamboo grass cover a rice cake. The child peels them off one by one, setting
-  a leaf beside each of her ten fingers.
+claimText: One blade of bamboo grass barely covers my rice cake. I wrap it in ten overlapping leaves and tie them
+  with a string.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-7b39
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:07b39-g1; strokes=kvg:07b39-s1,kvg:07b39-s2,kvg:07b39-s3,kvg:07b39-s4,kvg:07b39-s5,kvg:07b39-s6
+- reference: kanjivg-7b39
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:07b39-g6; strokes=kvg:07b39-s7,kvg:07b39-s8
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: c28e47fad54323bb9e4aab6a54ca622a1ac440d266e00961cb9d9002a1017f62
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:113d7777cb7350acc11b0dece688d7eed0c10cdf03bf11d1c67b8fdfeac95c2a
-  rationale: Exactly ten bamboo leaves are paired with ten fingers.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: f776491584a584ae64e10b2fc1c5df64850b52705754e7e04e251d6d3ca58138
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:113d7777cb7350acc11b0dece688d7eed0c10cdf03bf11d1c67b8fdfeac95c2a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:113d7777cb7350acc11b0dece688d7eed0c10cdf03bf11d1c67b8fdfeac95c2a
+  rationale: Wrapping a rice cake in ten overlapping bamboo-grass leaves binds both cues authentically and expands
+    coverage over the earlier ten-only draft.
 story:
   locale: en
   originality: original
@@ -40,9 +45,14 @@ story:
   targetSelector: character[literal='笹']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-7b39
+    occurrence: kvg:07b39-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
+  - structure: kv-7b39
     occurrence: kvg:07b39-g6
     labelClaim: visual-u5341-ten
     authoredForm: 十
     crosswalk: null
   fiction: true
-  textRevision: 88f7427ce1348e0c84b3563c3022ba4cf382b9030992695aa65c5ec9fb003480
+  textRevision: d7844dd41b6bac4f569749bf73c380cb67ecc966fe89b97973634f68f42a2eea

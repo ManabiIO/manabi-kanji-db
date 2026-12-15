@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 珍
   codepoint: U+73CD
-revision: 66b75ee2bafa1ae8cb2a0a71a5ac2424d7e736a82524924d5126ba8afef84cca
-localizedRevision: 7f756401620707c6d939a6727e08311c5006cecba13a025007608433a35100fc
+revision: e634edf3a5da306da68af1ec82c5510e19370421846e07510a7a9ccee2425721
+localizedRevision: 166809e0f1798fe47911b7ea265786dc3154d8bf4cd3ce0884d72ae8d56d18b9
 status: approved
-claimText: A person notices three slanting strokes on the back of a stamp. The dealer says that marking makes it
-  one of the rarest in the album.
+claimText: Only one person at the auction spots the three slanting strokes on the jade cup. That tiny maker’s mark
+  makes it exceptionally rare.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,24 +25,34 @@ evidence:
 - reference: kanjivg-73cd
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:073cd-g3; strokes=kvg:073cd-s5,kvg:073cd-s6
+  selector: kvg:073cd-g1; strokes=kvg:073cd-s1,kvg:073cd-s2,kvg:073cd-s3,kvg:073cd-s4
 - reference: kanjivg-73cd
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:073cd-g3; strokes=kvg:073cd-s5,kvg:073cd-s6
+- reference: kanjivg-73cd
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:073cd-g4; strokes=kvg:073cd-s7,kvg:073cd-s8,kvg:073cd-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 66b75ee2bafa1ae8cb2a0a71a5ac2424d7e736a82524924d5126ba8afef84cca
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a51d398ba118008615013b3146494246fd95c5991e9bab1f89be404c5a003d13|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a51d398ba118008615013b3146494246fd95c5991e9bab1f89be404c5a003d13
-  rationale: A small identifiable mark makes one stamp stand apart in an album of otherwise ordinary examples.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: e634edf3a5da306da68af1ec82c5510e19370421846e07510a7a9ccee2425721
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a51d398ba118008615013b3146494246fd95c5991e9bab1f89be404c5a003d13|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a51d398ba118008615013b3146494246fd95c5991e9bab1f89be404c5a003d13|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a51d398ba118008615013b3146494246fd95c5991e9bab1f89be404c5a003d13
+  rationale: Sharp auction detail binds jade, person, and three slanting strokes into a cohesive maker’s-mark scene
+    that cleanly retrieves rare.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='珍']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-73cd
+    occurrence: kvg:073cd-g1
+    labelClaim: visual-u7389-jade
+    authoredForm: 王
+    crosswalk: null
   - structure: kv-73cd
     occurrence: kvg:073cd-g3
     labelClaim: visual-u4eba-person
@@ -54,4 +64,4 @@ story:
     authoredForm: 彡
     crosswalk: null
   fiction: true
-  textRevision: 7f756401620707c6d939a6727e08311c5006cecba13a025007608433a35100fc
+  textRevision: 166809e0f1798fe47911b7ea265786dc3154d8bf4cd3ce0884d72ae8d56d18b9

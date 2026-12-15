@@ -5,15 +5,15 @@ subject:
   type: character
   literal: 調
   codepoint: U+8ABF
-revision: bb748159a0ddaf26ee80c3546359d0f545d57436ec0ee5ea42904fcef2057a2c
-localizedRevision: 69ea3c426b005de470939796b34b22d21d55c4a334f9267d10e9c2ff3a7755b1
+revision: e6bb394d13a89bd7edf71ba33b39698c423c2da438d746ba0ae07d11a5674eb4
+localizedRevision: 2f3881855a01e5d8cab2d606e3e796a88808f89fec08cd187f21e688da438707
 status: approved
-claimText: Two mouths tell me two different stories about the missing cake. I investigate with a magnifying glass
-  and find crumbs on both lips.
+claimText: The samurai opens his mouth to say one word. “Stolen!” I investigate the empty display case and find
+  his missing fan behind it.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
   recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
@@ -25,19 +25,23 @@ evidence:
 - reference: kanjivg-8abf
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08abf-g2; strokes=kvg:08abf-s5,kvg:08abf-s6,kvg:08abf-s7
+  selector: kvg:08abf-g1; strokes=kvg:08abf-s1,kvg:08abf-s2,kvg:08abf-s3,kvg:08abf-s4,kvg:08abf-s5,kvg:08abf-s6,kvg:08abf-s7
 - reference: kanjivg-8abf
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08abf-g6; strokes=kvg:08abf-s10,kvg:08abf-s11,kvg:08abf-s12
+- reference: kanjivg-8abf
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:08abf-g7; strokes=kvg:08abf-s13,kvg:08abf-s14,kvg:08abf-s15
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: bb748159a0ddaf26ee80c3546359d0f545d57436ec0ee5ea42904fcef2057a2c
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:339e5ac5330d4eceeab1a58cf66f215b94045c01511fce36480fd51f3d0bf49e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:339e5ac5330d4eceeab1a58cf66f215b94045c01511fce36480fd51f3d0bf49e
-  rationale: The separate accounts from two mouths prompt the investigation, and the crumbs provide evidence for
-    調べる.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: e6bb394d13a89bd7edf71ba33b39698c423c2da438d746ba0ae07d11a5674eb4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:339e5ac5330d4eceeab1a58cf66f215b94045c01511fce36480fd51f3d0bf49e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:339e5ac5330d4eceeab1a58cf66f215b94045c01511fce36480fd51f3d0bf49e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:339e5ac5330d4eceeab1a58cf66f215b94045c01511fce36480fd51f3d0bf49e
+  rationale: A samurai shouting one word from his mouth launches a crisp display-case search that retrieves investigate
+    and binds thirteen strokes.
 story:
   locale: en
   originality: original
@@ -45,9 +49,14 @@ story:
   targetSelector: character[literal='調']/reading_meaning/rmgroup[1]/meaning[8]
   occurrences:
   - structure: kv-8abf
-    occurrence: kvg:08abf-g2
-    labelClaim: visual-u53e3-mouth
-    authoredForm: 口
+    occurrence: kvg:08abf-g1
+    labelClaim: visual-u8a00-word
+    authoredForm: 言
+    crosswalk: null
+  - structure: kv-8abf
+    occurrence: kvg:08abf-g6
+    labelClaim: visual-u58eb-samurai
+    authoredForm: 士
     crosswalk: null
   - structure: kv-8abf
     occurrence: kvg:08abf-g7
@@ -55,4 +64,4 @@ story:
     authoredForm: 口
     crosswalk: null
   fiction: true
-  textRevision: 69ea3c426b005de470939796b34b22d21d55c4a334f9267d10e9c2ff3a7755b1
+  textRevision: 2f3881855a01e5d8cab2d606e3e796a88808f89fec08cd187f21e688da438707

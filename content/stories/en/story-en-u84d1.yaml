@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 蓑
   codepoint: U+84D1
-revision: af9589032a6f5bc86408029f220c7fa02b2799e1f0c6bd1e341582dba274329d
-localizedRevision: ee8cb21542e3de75872ee3cefed84d230c4b9518ebdcddc43d134e52bfae1561
+revision: 774f95532febf24eff7b0f2ad3339c6d015fbfc259d003188bb2c9c43a568e97
+localizedRevision: a01aa1d96f0b13fb520f5ff5f25dd44469c8e6d1c9d55e17f013591ff98c6b47
 status: approved
-claimText: Her straw raincoat looks like a moving pile of dry grass. Rain runs off the stiff strands without reaching
-  the robe underneath.
+claimText: As the downpour dwindles to a drizzle, a moving heap of grass stops at my door. The farmer slips off
+  his straw raincoat and hangs it up to dry.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:084d1-g1; strokes=kvg:084d1-s1,kvg:084d1-s2,kvg:084d1-s3
+- reference: kanjivg-84d1
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:084d1-g2; strokes=kvg:084d1-s10,kvg:084d1-s11,kvg:084d1-s12,kvg:084d1-s13,kvg:084d1-s4,kvg:084d1-s5,kvg:084d1-s6,kvg:084d1-s7,kvg:084d1-s8,kvg:084d1-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: af9589032a6f5bc86408029f220c7fa02b2799e1f0c6bd1e341582dba274329d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:15b97925fb2183adfa74444b8cf0b059a541f06ada39f422564cf381d2e425ac
-  rationale: The wet straw sheds water while the grass-like raincoat keeps the robe dry.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 774f95532febf24eff7b0f2ad3339c6d015fbfc259d003188bb2c9c43a568e97
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:15b97925fb2183adfa74444b8cf0b059a541f06ada39f422564cf381d2e425ac|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:15b97925fb2183adfa74444b8cf0b059a541f06ada39f422564cf381d2e425ac
+  rationale: A farmer shedding his grass raincoat as a storm dwindles naturally weaves decline and grass together
+    across all thirteen strokes.
 story:
   locale: en
   originality: original
@@ -44,5 +49,10 @@ story:
     labelClaim: visual-u8279-grass
     authoredForm: 艹
     crosswalk: null
+  - structure: kv-84d1
+    occurrence: kvg:084d1-g2
+    labelClaim: visual-u8870-decline
+    authoredForm: 衰
+    crosswalk: null
   fiction: true
-  textRevision: ee8cb21542e3de75872ee3cefed84d230c4b9518ebdcddc43d134e52bfae1561
+  textRevision: a01aa1d96f0b13fb520f5ff5f25dd44469c8e6d1c9d55e17f013591ff98c6b47

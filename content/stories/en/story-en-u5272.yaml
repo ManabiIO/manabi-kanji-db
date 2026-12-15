@@ -5,53 +5,53 @@ subject:
   type: character
   literal: 割
   codepoint: U+5272
-revision: bbdb7750f1eaa0a29876faff0566fe2d3786aaedbb84cfb4e87d61d9bdb047ee
-localizedRevision: 0d62e95075da0abb827013b4b6b69f3dd648f50c1a50fa23dc5345d318e7d940
+revision: c61753b4211315fcd376f7ef4655d1b20baa539dbd90d3ac7f83cc63e55586ba
+localizedRevision: 1bf26eea50329897af29f5ae6d700a4601765e6521c9a8f3ccf6d33c1c885fb3
 status: approved
-claimText: At the gingerbread contest, the baker uses a knife to divide the long roof in half. Each child gets a
-  piece with a chimney.
+claimText: Snow piles up on the gingerbread roof. Before my knife even touches it, the roof splits in two.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='割']/reading_meaning/rmgroup[1]/meaning[3]
+  selector: character[literal='割']/reading_meaning/rmgroup[1]/meaning[6]
 - reference: kanjivg-5272
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05272-g7; strokes=kvg:05272-s11,kvg:05272-s12
+  selector: kvg:05272-g2; strokes=kvg:05272-s1,kvg:05272-s2,kvg:05272-s3
 - reference: kanjivg-5272
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05272-g2; strokes=kvg:05272-s1,kvg:05272-s2,kvg:05272-s3
+  selector: kvg:05272-g7; strokes=kvg:05272-s11,kvg:05272-s12
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: bbdb7750f1eaa0a29876faff0566fe2d3786aaedbb84cfb4e87d61d9bdb047ee
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: c61753b4211315fcd376f7ef4655d1b20baa539dbd90d3ac7f83cc63e55586ba
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bca6ead68dfe2a54e29b3bdc87a7e2552d1d6d07d6067caf68abf6e585c46853|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bca6ead68dfe2a54e29b3bdc87a7e2552d1d6d07d6067caf68abf6e585c46853
-  rationale: The knife divides the gingerbread roof into matching edible sections, each with a chimney.
+  rationale: Concise gingerbread-roof scene binds roof and knife while capturing the intransitive split sense cleanly
+    before the blade even touches.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='割']/reading_meaning/rmgroup[1]/meaning[3]
+  targetSelector: character[literal='割']/reading_meaning/rmgroup[1]/meaning[6]
   occurrences:
-  - structure: kv-5272
-    occurrence: kvg:05272-g7
-    labelClaim: visual-u5202-knife
-    authoredForm: 刂
-    crosswalk: null
   - structure: kv-5272
     occurrence: kvg:05272-g2
     labelClaim: visual-u5b80-roof
     authoredForm: 宀
     crosswalk: null
+  - structure: kv-5272
+    occurrence: kvg:05272-g7
+    labelClaim: visual-u5202-knife
+    authoredForm: 刂
+    crosswalk: null
   fiction: true
-  textRevision: 0d62e95075da0abb827013b4b6b69f3dd648f50c1a50fa23dc5345d318e7d940
+  textRevision: 1bf26eea50329897af29f5ae6d700a4601765e6521c9a8f3ccf6d33c1c885fb3

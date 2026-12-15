@@ -5,27 +5,23 @@ subject:
   type: character
   literal: 薔
   codepoint: U+8594
-revision: 1296df2fa5cfb68424b12e7a5d7a0959a04a673e7ef53acf85a9155e4c34c947
-localizedRevision: d87bb11831e62829c49381c1f4cdb30b10f2a3f73cadc304c23a502bb5a97ba4
+revision: 451a09d212225864db23ea6f3f00d4ac296f4d0d5a5886f28093b3ed97454dd2
+localizedRevision: 54bacaac5e22f52c488ecee8fe874ff06ce2f39382034cb4283afa218f7006c4
 status: approved
-claimText: Two people kneel in the grass to find a missing plant tag. One catches a sleeve on a thorn. The other
-  follows the stem up to a red rose and remembers the first character on the tag.
+claimText: Inside the brick garden’s outer enclosure, one person clears wild grass from the dark soil while a second
+  person prunes a thorny bush. The first crimson rose blooms so sweetly that both pause with open mouths.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-11'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjipedia-priority-0003458400-u8594
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
   selector: 薔 — sense 1, rose in the word 薔薇
-- reference: kanjipedia-word-0003458700
-  claimField: claimText
-  supportType: japanese-lexical-context
-  selector: 薔薇 — word entry, headword reading and definition
 - reference: kanjivg-8594
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -33,19 +29,39 @@ evidence:
 - reference: kanjivg-8594
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:08594-g7; strokes=kvg:08594-s6,kvg:08594-s7
+  selector: kvg:08594-g5; strokes=kvg:08594-s4,kvg:08594-s5
 - reference: kanjivg-8594
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
+  selector: kvg:08594-g10; strokes=kvg:08594-s10
+- reference: kanjivg-8594
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:08594-g7; strokes=kvg:08594-s6,kvg:08594-s7
+- reference: kanjivg-8594
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
   selector: kvg:08594-g8; strokes=kvg:08594-s8,kvg:08594-s9
+- reference: kanjivg-8594
+  claimField: story.occurrences[5]
+  supportType: exact-component-occurrence
+  selector: kvg:08594-g12; strokes=kvg:08594-s11,kvg:08594-s12
+- reference: kanjivg-8594
+  claimField: story.occurrences[6]
+  supportType: exact-component-occurrence
+  selector: kvg:08594-g14; strokes=kvg:08594-s16
+- reference: kanjivg-8594
+  claimField: story.occurrences[7]
+  supportType: exact-component-occurrence
+  selector: kvg:08594-g13; strokes=kvg:08594-s13,kvg:08594-s14,kvg:08594-s15
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-11'
-  claimRevision: 1296df2fa5cfb68424b12e7a5d7a0959a04a673e7ef53acf85a9155e4c34c947
-  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:51b1c9874f0e66685738668a98f4404d333a8f14af0694d9d016d1db745adc34|kanjipedia-citation-only:retrieved-2026-12-04:75f1d410ec87262f57a9c1bef518107a46fe000dcd2afb98ee976146b360b638|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:83d68a3bbef128bbb5635818c89232dd2fbb18789ad90d9bb23e9db7034ae4fb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:83d68a3bbef128bbb5635818c89232dd2fbb18789ad90d9bb23e9db7034ae4fb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:83d68a3bbef128bbb5635818c89232dd2fbb18789ad90d9bb23e9db7034ae4fb
-  rationale: Two people act separately in the grass. The thorn and bloom identify the rose without assigning a separate
-    reading to one half of the word.
+  reviewer: Antigravity independent editorial reviewer agent (competitive audit)
+  reviewedAt: '2026-12-14'
+  claimRevision: 451a09d212225864db23ea6f3f00d4ac296f4d0d5a5886f28093b3ed97454dd2
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:51b1c9874f0e66685738668a98f4404d333a8f14af0694d9d016d1db745adc34|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:83d68a3bbef128bbb5635818c89232dd2fbb18789ad90d9bb23e9db7034ae4fb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:83d68a3bbef128bbb5635818c89232dd2fbb18789ad90d9bb23e9db7034ae4fb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:83d68a3bbef128bbb5635818c89232dd2fbb18789ad90d9bb23e9db7034ae4fb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:83d68a3bbef128bbb5635818c89232dd2fbb18789ad90d9bb23e9db7034ae4fb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:83d68a3bbef128bbb5635818c89232dd2fbb18789ad90d9bb23e9db7034ae4fb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:83d68a3bbef128bbb5635818c89232dd2fbb18789ad90d9bb23e9db7034ae4fb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:83d68a3bbef128bbb5635818c89232dd2fbb18789ad90d9bb23e9db7034ae4fb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:83d68a3bbef128bbb5635818c89232dd2fbb18789ad90d9bb23e9db7034ae4fb
+  rationale: Cleanly integrates grass, paired soil, two distinct people, paired outer enclosure, and mouth without
+    meta-tags to vividly retrieve rose.
 story:
   locale: en
   originality: original
@@ -58,6 +74,16 @@ story:
     authoredForm: 艹
     crosswalk: null
   - structure: kv-8594
+    occurrence: kvg:08594-g5
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
+  - structure: kv-8594
+    occurrence: kvg:08594-g10
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
+  - structure: kv-8594
     occurrence: kvg:08594-g7
     labelClaim: visual-u4eba-person
     authoredForm: 人
@@ -67,5 +93,20 @@ story:
     labelClaim: visual-u4eba-person
     authoredForm: 人
     crosswalk: null
+  - structure: kv-8594
+    occurrence: kvg:08594-g12
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
+    crosswalk: null
+  - structure: kv-8594
+    occurrence: kvg:08594-g14
+    labelClaim: visual-u56d7-stroke-cue
+    authoredForm: 囗
+    crosswalk: null
+  - structure: kv-8594
+    occurrence: kvg:08594-g13
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
   fiction: true
-  textRevision: d87bb11831e62829c49381c1f4cdb30b10f2a3f73cadc304c23a502bb5a97ba4
+  textRevision: 54bacaac5e22f52c488ecee8fe874ff06ce2f39382034cb4283afa218f7006c4

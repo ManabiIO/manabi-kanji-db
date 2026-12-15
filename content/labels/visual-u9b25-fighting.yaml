@@ -1,0 +1,43 @@
+---
+id: visual-u9b25-fighting
+kind: visual-name
+subject:
+  type: component
+  id: cmp-u9b25
+revision: b84707239ea1484db0110700aa7f4298d7212d69618f17167409790efa290b08
+localizedRevision: b84707239ea1484db0110700aa7f4298d7212d69618f17167409790efa290b08
+status: approved
+claimText: fighting
+targetLanguage: ja
+locale: en
+author:
+  name: OpenAI Codex mnemonic editor
+  type: agent
+  recordedAt: '2026-12-12'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=292; Radical=⾾ (U+2FBE); columns=Meaning
+- reference: kanji-alive-radicals-ids-csv
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: CSV row 292; ID=291; Kangxi#=191; Codepoint=U+2FBE; Radical=⾾
+- reference: unicode-cjk-radicals-17.0.0
+  claimField: subject
+  supportType: radical-number-evidence
+  selector: 191; 2FBE; 9B25
+- reference: kanjivg-9b28
+  claimField: subject
+  supportType: visible-japanese-form
+  selector: kvg:09b28-g1; strokes=kvg:09b28-s1,kvg:09b28-s10,kvg:09b28-s2,kvg:09b28-s3,kvg:09b28-s4,kvg:09b28-s5,kvg:09b28-s6,kvg:09b28-s7,kvg:09b28-s8,kvg:09b28-s9
+review:
+  state: approved
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: b84707239ea1484db0110700aa7f4298d7212d69618f17167409790efa290b08
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:ac1bf5273527e35fc15e1de34cc20c39af06416993d29d69432706a08848299b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b2e45e69baa56981a94138109c9d02c201e6c6478eaec48f863e8fb92d9df3a7|unicode-cjk-radicals-17.0.0:CJKRadicals-17.0.0.txt;
+    2025-05-07:826f83be25cd18fb8a5015a514704504e1982e840ea14d058bf583e1cc620c83
+  rationale: 'Exact Kanji Alive radical #191 (⾾, たたかいがまえ) meaning (''fighting'') with verified Unicode mapping,
+    far clearer than KANJIDIC2''s ''broken gate radical''.'

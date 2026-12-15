@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 殲
   codepoint: U+6BB2
-revision: 7b3df7bff9c47d4f389e0162b6d1e97d757fb087ee44e1cdd338723a29c4aa2e
-localizedRevision: cf1eab7535da9caa420c714d661defe4304ad2813b7a235ee57a3abb2b7ba103
+revision: 4dce4c0f7cada939f265c2e27ee88e3e4f6be73fbae53f74e723340435813767
+localizedRevision: 1df14972d529a3ff23c7c2c002f2733dff83618fbc418d7f993204c433b20059
 status: approved
-claimText: In the old theater, a single person names every villager lost in the massacre. At evening the empty chairs
-  remain lit after the final name.
+claimText: At the memorial two people stay until evening. One reads the names of the villagers lost in the massacre.
+  The other lights a candle for each name.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06bb2-g6; strokes=kvg:06bb2-s5,kvg:06bb2-s6
+- reference: kanjivg-6bb2
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06bb2-g7; strokes=kvg:06bb2-s7,kvg:06bb2-s8
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 7b3df7bff9c47d4f389e0162b6d1e97d757fb087ee44e1cdd338723a29c4aa2e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb830044a9c372f1b316b374cc673c06df6391523be415b562acb9cb5d8ae82e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb830044a9c372f1b316b374cc673c06df6391523be415b562acb9cb5d8ae82e
-  rationale: A lone person reads the names of those lost and the evening lights emphasize their absence.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 4dce4c0f7cada939f265c2e27ee88e3e4f6be73fbae53f74e723340435813767
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb830044a9c372f1b316b374cc673c06df6391523be415b562acb9cb5d8ae82e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb830044a9c372f1b316b374cc673c06df6391523be415b562acb9cb5d8ae82e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb830044a9c372f1b316b374cc673c06df6391523be415b562acb9cb5d8ae82e
+  rationale: Solemn memorial scene assigns distinct actions to both people until evening, clearly retrieving massacre
+    while improving repeated-cue fidelity.
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u4eba-person
     authoredForm: 人
     crosswalk: null
+  - structure: kv-6bb2
+    occurrence: kvg:06bb2-g7
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
   fiction: true
-  textRevision: cf1eab7535da9caa420c714d661defe4304ad2813b7a235ee57a3abb2b7ba103
+  textRevision: 1df14972d529a3ff23c7c2c002f2733dff83618fbc418d7f993204c433b20059

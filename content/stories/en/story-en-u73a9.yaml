@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 玩
   codepoint: U+73A9
-revision: b85cceecf411b8681a4b2fa2807582e8af8f2123f6072e774bd008668be1e2b2
-localizedRevision: b778aee12f74b995a847356d623a307497261eb27c5dbac1a12d693a1b0b8f2a
+revision: 08e97c65ce515e047e4160a61157c9efb01aa90ff31800f4bc6b41d5e236b316
+localizedRevision: ca552d50f95da65c8eae8a7cb6677da7abc5365c3410f82857f8a7eeab99b242
 status: approved
-claimText: The toy theater has a pair of human legs dangling below the curtain. Pull either foot and the little
-  figures play football with a wooden bead.
+claimText: I stretch my legs out on the rug to play marbles. The green jade one shoots between my ankles and rolls
+  under the sofa.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-73a9
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:073a9-g1; strokes=kvg:073a9-s1,kvg:073a9-s2,kvg:073a9-s3,kvg:073a9-s4
+- reference: kanjivg-73a9
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:073a9-g4; strokes=kvg:073a9-s7,kvg:073a9-s8
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: b85cceecf411b8681a4b2fa2807582e8af8f2123f6072e774bd008668be1e2b2
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fe1f754eb3c23b42cb10f79694a6247e7abb7f6a1bb28d125c6f42a75932d077
-  rationale: The dangling human legs control the figures at play.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 08e97c65ce515e047e4160a61157c9efb01aa90ff31800f4bc6b41d5e236b316
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fe1f754eb3c23b42cb10f79694a6247e7abb7f6a1bb28d125c6f42a75932d077|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fe1f754eb3c23b42cb10f79694a6247e7abb7f6a1bb28d125c6f42a75932d077
+  rationale: Tactile marbles game causally unites stretched legs and green jade to retrieve play, markedly improving
+    visual coverage over the earlier draft.
 story:
   locale: en
   originality: original
@@ -40,9 +45,14 @@ story:
   targetSelector: character[literal='玩']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-73a9
+    occurrence: kvg:073a9-g1
+    labelClaim: visual-u7389-jade
+    authoredForm: 王
+    crosswalk: null
+  - structure: kv-73a9
     occurrence: kvg:073a9-g4
     labelClaim: visual-u513f-ka-radical
     authoredForm: 儿
     crosswalk: null
   fiction: true
-  textRevision: b778aee12f74b995a847356d623a307497261eb27c5dbac1a12d693a1b0b8f2a
+  textRevision: ca552d50f95da65c8eae8a7cb6677da7abc5365c3410f82857f8a7eeab99b242

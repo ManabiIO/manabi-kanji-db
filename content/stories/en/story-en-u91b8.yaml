@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 醸
   codepoint: U+91B8
-revision: 1e90db97248e99d5ec7ecf9dbb0d840a6fd54c06500be7c765132b6d2b67499f
-localizedRevision: 0386aecc894a5c41da15e85e6ff7b455f11089b8ad69f9be7dc04335e4e795b8
+revision: 8f83bbd095d4b4a980bd024996c4780af9928962a9c978bb6f82513aa69b0afd
+localizedRevision: 34e88063c623bf78b7302bf244750f4df8c4d9828f5adb0832d353cbb2d936d9
 status: approved
-claimText: 'The brewer''s apron hem spreads either side of the barrel as she kneels to listen. Bubbles patter inside:
-  the batch of beer she set to brew is still fermenting.'
+claimText: I tie up the wide hem of my apron, scrub the sake jar and measure out the rice. This year I’m brewing
+  my own batch.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,15 +25,19 @@ evidence:
 - reference: kanjivg-91b8
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:091b8-g1; strokes=kvg:091b8-s1,kvg:091b8-s2,kvg:091b8-s3,kvg:091b8-s4,kvg:091b8-s5,kvg:091b8-s6,kvg:091b8-s7
+- reference: kanjivg-91b8
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:091b8-g14; strokes=kvg:091b8-s17,kvg:091b8-s18,kvg:091b8-s19,kvg:091b8-s20
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 1e90db97248e99d5ec7ecf9dbb0d840a6fd54c06500be7c765132b6d2b67499f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f5a5de190e127890dd71537f553c4be74078cc068492065d41728adab5623331
-  rationale: The spread apron places the brewer by a real fermentation vessel, and the bubbles make the progress
-    of brewing recognizable.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 8f83bbd095d4b4a980bd024996c4780af9928962a9c978bb6f82513aa69b0afd
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f5a5de190e127890dd71537f553c4be74078cc068492065d41728adab5623331|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f5a5de190e127890dd71537f553c4be74078cc068492065d41728adab5623331
+  rationale: Upgrades to sake jar alongside apron hem in a natural preparation scene that cleanly retrieves brewing
+    your own batch.
 story:
   locale: en
   originality: original
@@ -41,9 +45,14 @@ story:
   targetSelector: character[literal='醸']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-91b8
+    occurrence: kvg:091b8-g1
+    labelClaim: visual-u9149-sake-jar
+    authoredForm: 酉
+    crosswalk: null
+  - structure: kv-91b8
     occurrence: kvg:091b8-g14
     labelClaim: visual-u27607-splayed-hem
     authoredForm: 𧘇
     crosswalk: null
   fiction: true
-  textRevision: 0386aecc894a5c41da15e85e6ff7b455f11089b8ad69f9be7dc04335e4e795b8
+  textRevision: 34e88063c623bf78b7302bf244750f4df8c4d9828f5adb0832d353cbb2d936d9

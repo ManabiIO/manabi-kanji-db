@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 涅
   codepoint: U+6D85
-revision: 6dea9ba3518a570a526126556107e017b19c90f87cc403ef2b6628e30c1f903e
-localizedRevision: 0c5e39410a4b60e9b8550b92052690fdbe202d74ac76281bdfe9418b65187231
+revision: 79479d389885a121c2cb477eac2e79d89020484eea55c10389b0703357e4612e
+localizedRevision: c510cca76d6b30371113c05226eb8aab56f1efe05afb91143562abb8337ef77d
 status: approved
-claimText: Water from the garden hose runs dark across the pavement. When the sun dries it up, a fine layer of black
-  soil remains.
+claimText: After flood water retreats under a baking afternoon sun, thick dark silt settles into the riverbank soil.
+  I scoop a handful of rich black soil for the lotus pond.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06d85-g3; strokes=kvg:06d85-s4,kvg:06d85-s5,kvg:06d85-s6,kvg:06d85-s7
+- reference: kanjivg-6d85
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06d85-g4; strokes=kvg:06d85-s10,kvg:06d85-s8,kvg:06d85-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 6dea9ba3518a570a526126556107e017b19c90f87cc403ef2b6628e30c1f903e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:663e9050a0506dce04276818f1819c59e813dd301580e420af619d8a8f688311|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:663e9050a0506dce04276818f1819c59e813dd301580e420af619d8a8f688311
-  rationale: Water carries the dark soil and the sun reveals it after drying.
+  reviewer: Antigravity independent editorial reviewer agent (competitive audit)
+  reviewedAt: '2026-12-14'
+  claimRevision: 79479d389885a121c2cb477eac2e79d89020484eea55c10389b0703357e4612e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:663e9050a0506dce04276818f1819c59e813dd301580e420af619d8a8f688311|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:663e9050a0506dce04276818f1819c59e813dd301580e420af619d8a8f688311|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:663e9050a0506dce04276818f1819c59e813dd301580e420af619d8a8f688311
+  rationale: Adds the missing soil cue cleanly with water and sun in a vivid riverbank silt scene that directly
+    retrieves black soil.
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
+  - structure: kv-6d85
+    occurrence: kvg:06d85-g4
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
   fiction: true
-  textRevision: 0c5e39410a4b60e9b8550b92052690fdbe202d74ac76281bdfe9418b65187231
+  textRevision: c510cca76d6b30371113c05226eb8aab56f1efe05afb91143562abb8337ef77d

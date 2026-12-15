@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 瀆
   codepoint: U+7006
-revision: 18bb210d8b97b97d77f54ee7a631e214b7903708369dd1cedd0108a4f1a54f65
-localizedRevision: 0cf316f7d1d7a9c45b9f8d593b94a31da83b68d405ff3ef3640174a8abf7e2cf
+revision: 81c1a662566cdff25f9fbe730456b3012ac65208eabd576d57caabe7c9fa879c
+localizedRevision: 97c8c277e9cb00071cb577860c508dd57e0d2d300f510cb28030309c4b52c9cc
 status: approved
-claimText: A fisher dumps an oily old net into a shrine's spring. It pollutes the sacred water, and the caretaker
-  closes the basin.
+claimText: A samurai hauls a dripping net of oil-slicked shells from the shrine’s sacred water basin. Someone dumped
+  factory waste upstream to pollute the spring.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-7006
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:07006-g4; strokes=kvg:07006-s4,kvg:07006-s5,kvg:07006-s6
+- reference: kanjivg-7006
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:07006-g5; strokes=kvg:07006-s10,kvg:07006-s11,kvg:07006-s7,kvg:07006-s8,kvg:07006-s9
+- reference: kanjivg-7006
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:07006-g6; strokes=kvg:07006-s12,kvg:07006-s13,kvg:07006-s14,kvg:07006-s15,kvg:07006-s16,kvg:07006-s17,kvg:07006-s18
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 18bb210d8b97b97d77f54ee7a631e214b7903708369dd1cedd0108a4f1a54f65
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3d143e5f00ce3e32d7bfe0e3c38e4208d76694d4256f5378ac3ea327573305da|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3d143e5f00ce3e32d7bfe0e3c38e4208d76694d4256f5378ac3ea327573305da
-  rationale: The oily net contaminates the water and forces the shrine to close its basin.
+  reviewer: Antigravity independent editorial reviewer agent (competitive audit)
+  reviewedAt: '2026-12-14'
+  claimRevision: 81c1a662566cdff25f9fbe730456b3012ac65208eabd576d57caabe7c9fa879c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3d143e5f00ce3e32d7bfe0e3c38e4208d76694d4256f5378ac3ea327573305da|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3d143e5f00ce3e32d7bfe0e3c38e4208d76694d4256f5378ac3ea327573305da|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3d143e5f00ce3e32d7bfe0e3c38e4208d76694d4256f5378ac3ea327573305da|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3d143e5f00ce3e32d7bfe0e3c38e4208d76694d4256f5378ac3ea327573305da
+  rationale: Incorporates the missing samurai and shell cues with net and water in a stark shrine-contamination
+    scene that clearly retrieves pollute.
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 氵
     crosswalk: null
   - structure: kv-7006
+    occurrence: kvg:07006-g4
+    labelClaim: visual-u58eb-samurai
+    authoredForm: 士
+    crosswalk: null
+  - structure: kv-7006
     occurrence: kvg:07006-g5
     labelClaim: visual-u7f52-net
     authoredForm: 罒
     crosswalk: null
+  - structure: kv-7006
+    occurrence: kvg:07006-g6
+    labelClaim: visual-u8c9d-shell
+    authoredForm: 貝
+    crosswalk: null
   fiction: true
-  textRevision: 0cf316f7d1d7a9c45b9f8d593b94a31da83b68d405ff3ef3640174a8abf7e2cf
+  textRevision: 97c8c277e9cb00071cb577860c508dd57e0d2d300f510cb28030309c4b52c9cc

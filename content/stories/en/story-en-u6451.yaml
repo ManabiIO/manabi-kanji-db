@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 摑
   codepoint: U+6451
-revision: a897ca0c71e35ca2303fef3085c274b47c9e60997269bfc17054efe4fdf1124d
-localizedRevision: 4f1ca43c82f33b7f965f988e249d98ce938be28de60da2ba1868af6343b8f41b
+revision: 4dfdc19a8acbc17ead6c10da46b0c6f1a548b6d2481d6bc8b49c05c56f07ef71
+localizedRevision: c052516857984c6a594e71a29ba67ff084d0c7eb3e843914c88ed77b70dc6764
 status: approved
-claimText: A paper lantern comes loose and rises past the balcony. One hand grasps the cord just as the last knot
-  slides through; the lantern bobs at the end of a very tight fist.
+claimText: A gust carries my country’s flag over the rail. I reach out and grasp the last corner with one hand.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjipedia-priority-0000908200-u6451
@@ -26,13 +25,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:06451-g1; strokes=kvg:06451-s1,kvg:06451-s2,kvg:06451-s3
+- reference: kanjivg-6451
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06451-g2; strokes=kvg:06451-s10,kvg:06451-s11,kvg:06451-s12,kvg:06451-s13,kvg:06451-s14,kvg:06451-s4,kvg:06451-s5,kvg:06451-s6,kvg:06451-s7,kvg:06451-s8,kvg:06451-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-04'
-  claimRevision: a897ca0c71e35ca2303fef3085c274b47c9e60997269bfc17054efe4fdf1124d
-  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:fd8485acf20fd5350c631ade0e2f815c3bea6306c3a95008bab9ff1d92b40d52|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:324257d6135fe902467f45f49fb94ff1c4ce210d054836e869c7ded12cf61e26
-  rationale: The hand closes on the lantern cord in time, and the taut line shows that it held.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 4dfdc19a8acbc17ead6c10da46b0c6f1a548b6d2481d6bc8b49c05c56f07ef71
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:fd8485acf20fd5350c631ade0e2f815c3bea6306c3a95008bab9ff1d92b40d52|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:324257d6135fe902467f45f49fb94ff1c4ce210d054836e869c7ded12cf61e26|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:324257d6135fe902467f45f49fb94ff1c4ce210d054836e869c7ded12cf61e26
+  rationale: Dramatic windblown-flag rescue binds country and hand causally across all fourteen strokes, clearly
+    retrieving the Japanese sense taking hold.
 story:
   locale: en
   originality: original
@@ -44,5 +48,10 @@ story:
     labelClaim: visual-u624c-hand
     authoredForm: 扌
     crosswalk: null
+  - structure: kv-6451
+    occurrence: kvg:06451-g2
+    labelClaim: visual-u570b-country
+    authoredForm: 國
+    crosswalk: null
   fiction: true
-  textRevision: 4f1ca43c82f33b7f965f988e249d98ce938be28de60da2ba1868af6343b8f41b
+  textRevision: c052516857984c6a594e71a29ba67ff084d0c7eb3e843914c88ed77b70dc6764

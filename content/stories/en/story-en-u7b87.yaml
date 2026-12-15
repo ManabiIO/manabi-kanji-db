@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 箇
   codepoint: U+7B87
-revision: 97faf36ea3ed8dc53d4e3a1283bc00c45d13eb1f919592594bd1f8412adf4f94
-localizedRevision: 55835d4deb1bd0b5bcdd3cab7d21861308abaabd36f1ba464d6a92f81e404855
+revision: bc8659257e45a987bcb89cea4e6f02838d56bd4baa504295acd4c75453f69836
+localizedRevision: 75bcb728759aaec9ebc32b6a8b7d3828220432fcc01024dfe2759603fc6a97f2
 status: approved
-claimText: At the stockroom hatch an open mouth calls the count as each article goes into a crate. At ten the packer
-  seals it and starts counting the next crate.
+claimText: I tie a numbered bamboo tag onto each boxed article on the shelf while my mouth calls out the tally.
+  Ten separate articles sit neatly labeled in a row.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,24 +25,34 @@ evidence:
 - reference: kanjivg-7b87
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:07b87-g7; strokes=kvg:07b87-s10,kvg:07b87-s9
+  selector: kvg:07b87-g1; strokes=kvg:07b87-s1,kvg:07b87-s2,kvg:07b87-s3,kvg:07b87-s4,kvg:07b87-s5,kvg:07b87-s6
 - reference: kanjivg-7b87
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07b87-g7; strokes=kvg:07b87-s10,kvg:07b87-s9
+- reference: kanjivg-7b87
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:07b87-g8; strokes=kvg:07b87-s11,kvg:07b87-s12,kvg:07b87-s13
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 97faf36ea3ed8dc53d4e3a1283bc00c45d13eb1f919592594bd1f8412adf4f94
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8d8987dadfc1e665339cde584fda9083e5c8754e44d5aae7f83b359f1c17137f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8d8987dadfc1e665339cde584fda9083e5c8754e44d5aae7f83b359f1c17137f
-  rationale: The open mouth counts actual objects into batches of ten, grounding the item counter.
+  reviewer: Antigravity independent editorial reviewer agent (second pass)
+  reviewedAt: '2026-12-14'
+  claimRevision: bc8659257e45a987bcb89cea4e6f02838d56bd4baa504295acd4c75453f69836
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8d8987dadfc1e665339cde584fda9083e5c8754e44d5aae7f83b359f1c17137f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8d8987dadfc1e665339cde584fda9083e5c8754e44d5aae7f83b359f1c17137f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8d8987dadfc1e665339cde584fda9083e5c8754e44d5aae7f83b359f1c17137f
+  rationale: 'Resolves the drift away from ''counter for articles'': tying numbered bamboo (竹) tags onto boxed articles
+    while the mouth (口) calls out the tally up to ten (十) causally and unambiguously retrieves ''counter for articles''.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='箇']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-7b87
+    occurrence: kvg:07b87-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
   - structure: kv-7b87
     occurrence: kvg:07b87-g7
     labelClaim: visual-u5341-ten
@@ -54,4 +64,4 @@ story:
     authoredForm: 口
     crosswalk: null
   fiction: true
-  textRevision: 55835d4deb1bd0b5bcdd3cab7d21861308abaabd36f1ba464d6a92f81e404855
+  textRevision: 75bcb728759aaec9ebc32b6a8b7d3828220432fcc01024dfe2759603fc6a97f2

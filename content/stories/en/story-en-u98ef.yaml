@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 飯
   codepoint: U+98EF
-revision: cac51fda89be307bc54db5d562a71b85ba5e57964f128b21b5212da7a0ddcfe6
-localizedRevision: 3285ce29442f34958b741c779464ed94383c1ab4d98f51be7227a9fbac96cdb3
+revision: 4f12bc617e500d7d0ccf534c04937fdf77ca50f71cddd4bf81b5680198da264e
+localizedRevision: d3bd50946abc3085ee74ec7bf6676124ce13c82b9c4ee0a922a37c49f1b3a472
 status: approved
-claimText: The cliff overhang keeps rain off a pot of boiled rice. Hikers squeeze under the slope to eat
-  it, leaving a row of empty bowls along the ledge.
+claimText: The cook tips a bowl of food upside down on my plate. She lifts the empty bowl and there’s its exact
+  shape in reverse, a dome of cooked rice.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/random_sample)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,15 +25,18 @@ evidence:
 - reference: kanjivg-98ef
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:098ef-g3; strokes=kvg:098ef-s10,kvg:098ef-s9
+  selector: kvg:098ef-g1; strokes=kvg:098ef-s1,kvg:098ef-s2,kvg:098ef-s3,kvg:098ef-s4,kvg:098ef-s5,kvg:098ef-s6,kvg:098ef-s7,kvg:098ef-s8
+- reference: kanjivg-98ef
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:098ef-g2; strokes=kvg:098ef-s10,kvg:098ef-s11,kvg:098ef-s12,kvg:098ef-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent editorial reviewer (/root)
-  reviewedAt: '2026-12-04'
-  claimRevision: cac51fda89be307bc54db5d562a71b85ba5e57964f128b21b5212da7a0ddcfe6
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c5e6577e0776cc7343654d28f6822a96ea1724f37aa7e0078f9808c25a05dbf2
-  rationale: The overhanging cliff now keeps the pot dry. The meal served from the pot fits the selected
-    boiled rice sense.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 4f12bc617e500d7d0ccf534c04937fdf77ca50f71cddd4bf81b5680198da264e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c5e6577e0776cc7343654d28f6822a96ea1724f37aa7e0078f9808c25a05dbf2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c5e6577e0776cc7343654d28f6822a96ea1724f37aa7e0078f9808c25a05dbf2
+  rationale: Upgrades to all twelve strokes as reversing a bowl of food reveals an iconic dome of cooked rice.
 story:
   locale: en
   originality: original
@@ -41,9 +44,14 @@ story:
   targetSelector: character[literal='飯']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-98ef
-    occurrence: kvg:098ef-g3
-    labelClaim: visual-u5382-cliff
-    authoredForm: 厂
+    occurrence: kvg:098ef-g1
+    labelClaim: visual-u98df-radical-cue
+    authoredForm: 飠
+    crosswalk: null
+  - structure: kv-98ef
+    occurrence: kvg:098ef-g2
+    labelClaim: visual-u53cd-reverse
+    authoredForm: 反
     crosswalk: null
   fiction: true
-  textRevision: 3285ce29442f34958b741c779464ed94383c1ab4d98f51be7227a9fbac96cdb3
+  textRevision: d3bd50946abc3085ee74ec7bf6676124ce13c82b9c4ee0a922a37c49f1b3a472

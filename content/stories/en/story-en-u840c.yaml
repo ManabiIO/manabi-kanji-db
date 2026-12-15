@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 萌
   codepoint: U+840C
-revision: 73aa2b222120afac775e3555827c6a0a437176d7152d98cef246d99c0d25acf4
-localizedRevision: f21cf30cd54146d0a14bcdce9b0c7b173d32b619f4b297da44ad3462909ff717
+revision: 311cbc93675962bdf2c3c0443cad9cf719710cb716368aa33aabe00c3222bb40
+localizedRevision: df17ed99e45fcde6d1355fe4feb175c4e09894614b7fcd73f94a3ff9f8e059c7
 status: approved
-claimText: The spring sun warms the patch of bare soil. The next day a bright shoot of grass sprouts through the
-  cracked surface.
+claimText: At sunset the soil is bare. By the time the moon rises, a single blade of grass has sprouted.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +29,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0840c-g3; strokes=kvg:0840c-s4,kvg:0840c-s5,kvg:0840c-s6,kvg:0840c-s7
+- reference: kanjivg-840c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0840c-g4; strokes=kvg:0840c-s10,kvg:0840c-s11,kvg:0840c-s8,kvg:0840c-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 73aa2b222120afac775e3555827c6a0a437176d7152d98cef246d99c0d25acf4
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:063b985038b171e00cd218f97462781f4698e69c03ccafa95755590f2479677e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:063b985038b171e00cd218f97462781f4698e69c03ccafa95755590f2479677e
-  rationale: The spring sun warms the soil and a new blade of grass sprouts through it.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 311cbc93675962bdf2c3c0443cad9cf719710cb716368aa33aabe00c3222bb40
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:063b985038b171e00cd218f97462781f4698e69c03ccafa95755590f2479677e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:063b985038b171e00cd218f97462781f4698e69c03ccafa95755590f2479677e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:063b985038b171e00cd218f97462781f4698e69c03ccafa95755590f2479677e
+  rationale: A blade of grass emerging between sunset and moonrise poetically retrieves sprout while binding grass,
+    sun, and moon.
 story:
   locale: en
   originality: original
@@ -53,5 +57,10 @@ story:
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
+  - structure: kv-840c
+    occurrence: kvg:0840c-g4
+    labelClaim: visual-u6708-moon
+    authoredForm: 月
+    crosswalk: null
   fiction: true
-  textRevision: f21cf30cd54146d0a14bcdce9b0c7b173d32b619f4b297da44ad3462909ff717
+  textRevision: df17ed99e45fcde6d1355fe4feb175c4e09894614b7fcd73f94a3ff9f8e059c7

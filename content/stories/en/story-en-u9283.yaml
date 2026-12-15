@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 銃
   codepoint: U+9283
-revision: b767614d2975b3021e264ac98ab0f2b4ce7e8790fd967d0296c511abd0cdee24
-localizedRevision: 83b6ce0080dad3ef003aa26b7395f574676423d08d22c441fb0198908038d956
+revision: 8766dda1e18dedb47cbfd33971149f4d04c302119c8104f32b9b26dfffe28e67
+localizedRevision: 9aae82978ba8bf44727b225ec14a7d2129c0254f794d1e7ec297cb795e587dcb
 status: approved
-claimText: An old metal gun in the museum rests on a bracket shaped like a short upright over a bar. Its glass case
-  is long enough to show the whole outline.
+claimText: A private guard hides a cold metal barrel strapped along his human legs beneath his trench coat. One
+  quick reach to his knee draws the gun.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-9283
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09283-g4; strokes=kvg:09283-s10,kvg:09283-s9
+  selector: kvg:09283-g6; strokes=kvg:09283-s11,kvg:09283-s12
+- reference: kanjivg-9283
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09283-g8; strokes=kvg:09283-s13,kvg:09283-s14
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: b767614d2975b3021e264ac98ab0f2b4ce7e8790fd967d0296c511abd0cdee24
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8a4cedc99a3fcefdb22ca36c399f09f37d1fcf9abcf7410d8a1c8709371e1feb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8a4cedc99a3fcefdb22ca36c399f09f37d1fcf9abcf7410d8a1c8709371e1feb
-  rationale: The metal museum object is displayed on a shaped bracket that makes its outline easy to see.
+  reviewer: Antigravity independent editorial reviewer agent (competitive audit)
+  reviewedAt: '2026-12-14'
+  claimRevision: 8766dda1e18dedb47cbfd33971149f4d04c302119c8104f32b9b26dfffe28e67
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8a4cedc99a3fcefdb22ca36c399f09f37d1fcf9abcf7410d8a1c8709371e1feb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8a4cedc99a3fcefdb22ca36c399f09f37d1fcf9abcf7410d8a1c8709371e1feb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8a4cedc99a3fcefdb22ca36c399f09f37d1fcf9abcf7410d8a1c8709371e1feb
+  rationale: Replaces the awkward stroke cue with clean metal, private, and human-legs imagery in a vivid, natural
+    scene that clearly retrieves gun.
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 金
     crosswalk: null
   - structure: kv-9283
-    occurrence: kvg:09283-g4
-    labelClaim: visual-u4ea0-stroke-cue
-    authoredForm: 亠
+    occurrence: kvg:09283-g6
+    labelClaim: visual-u53b6-private
+    authoredForm: 厶
+    crosswalk: null
+  - structure: kv-9283
+    occurrence: kvg:09283-g8
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
     crosswalk: null
   fiction: true
-  textRevision: 83b6ce0080dad3ef003aa26b7395f574676423d08d22c441fb0198908038d956
+  textRevision: 9aae82978ba8bf44727b225ec14a7d2129c0254f794d1e7ec297cb795e587dcb

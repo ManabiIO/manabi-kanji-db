@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 喫
   codepoint: U+55AB
-revision: 5a10b53cbd268a973ae8d4c301e9404f6ba29837e581c0212cef7cdcc162c897
-localizedRevision: 3d0a613920a6fd6530861dab2d083d5ca184486b46183c0777500a51263a9a65
+revision: 19ae5e5f6bfdb63aa8d61b9d302caa4169b8bf3c66ff9d8d683aec1d3ae868f6
+localizedRevision: e06a0b116c482c117fed522b24b43e808760a10855a8bbff4637eb536a09ac2c
 status: approved
-claimText: The diner opens his mouth to eat the big sandwich. The top half slips out and lands on his napkin.
+claimText: I sit on a three-rail fence and eat my fill of peaches. The last one is too big for my mouth, so I cut
+  it in half with my knife.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,23 @@ evidence:
 - reference: kanjivg-55ab
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:055ab-g4; strokes=kvg:055ab-s4,kvg:055ab-s5,kvg:055ab-s6,kvg:055ab-s7
+- reference: kanjivg-55ab
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:055ab-g5; strokes=kvg:055ab-s8,kvg:055ab-s9
+- reference: kanjivg-55ab
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:055ab-g6; strokes=kvg:055ab-s10,kvg:055ab-s11,kvg:055ab-s12
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 5a10b53cbd268a973ae8d4c301e9404f6ba29837e581c0212cef7cdcc162c897
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50273772dfe7379b4fcb7a42e2da93114ee228585af4241736dc4eb66202c2a7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50273772dfe7379b4fcb7a42e2da93114ee228585af4241736dc4eb66202c2a7
-  rationale: The big sandwich partly escapes the diner's mouth as he tries to eat it.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 19ae5e5f6bfdb63aa8d61b9d302caa4169b8bf3c66ff9d8d683aec1d3ae868f6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50273772dfe7379b4fcb7a42e2da93114ee228585af4241736dc4eb66202c2a7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50273772dfe7379b4fcb7a42e2da93114ee228585af4241736dc4eb66202c2a7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50273772dfe7379b4fcb7a42e2da93114ee228585af4241736dc4eb66202c2a7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50273772dfe7379b4fcb7a42e2da93114ee228585af4241736dc4eb66202c2a7
+  rationale: Concrete peach-eating scene weaves three-rail fence, big, mouth, and knife naturally together, clearly
+    retrieving eat across all twelve strokes.
 story:
   locale: en
   originality: original
@@ -48,9 +58,19 @@ story:
     authoredForm: 口
     crosswalk: null
   - structure: kv-55ab
+    occurrence: kvg:055ab-g4
+    labelClaim: visual-u9fb6-three-rail-fence
+    authoredForm: 龶
+    crosswalk: null
+  - structure: kv-55ab
+    occurrence: kvg:055ab-g5
+    labelClaim: visual-u5200-radical-cue
+    authoredForm: 刀
+    crosswalk: null
+  - structure: kv-55ab
     occurrence: kvg:055ab-g6
     labelClaim: visual-u5927-big
     authoredForm: 大
     crosswalk: null
   fiction: true
-  textRevision: 3d0a613920a6fd6530861dab2d083d5ca184486b46183c0777500a51263a9a65
+  textRevision: e06a0b116c482c117fed522b24b43e808760a10855a8bbff4637eb536a09ac2c

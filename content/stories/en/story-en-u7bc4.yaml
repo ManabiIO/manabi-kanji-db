@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 範
   codepoint: U+7BC4
-revision: 057f5f200bf976968711193b74912b0c7dfa680a631a011b640c91e4db569aa0
-localizedRevision: ef5a4a1c06a5592807a9272f657bb607522a06880b84a83df3314ae39aa16de1
+revision: 093adbe758363a9e5b82b026fca0a04ee303a2f7a11fce46c426a24d532fe019
+localizedRevision: 094f54ac14c31df4ccea1c2f5bed1554865d2f0f612fcb777d4b95f2efbec2f2
 status: approved
-claimText: A toy maker rolls a model car onto the customer's desk. The inspector presses an official seal into its
-  roof to approve the design.
+claimText: The inspector stamps a seal on the first bamboo car. It will serve as the model for the rest. Every wheel
+  must match.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,24 +25,34 @@ evidence:
 - reference: kanjivg-7bc4
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:07bc4-g5; strokes=kvg:07bc4-s10,kvg:07bc4-s11,kvg:07bc4-s12,kvg:07bc4-s13,kvg:07bc4-s7,kvg:07bc4-s8,kvg:07bc4-s9
+  selector: kvg:07bc4-g1; strokes=kvg:07bc4-s1,kvg:07bc4-s2,kvg:07bc4-s3,kvg:07bc4-s4,kvg:07bc4-s5,kvg:07bc4-s6
 - reference: kanjivg-7bc4
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07bc4-g5; strokes=kvg:07bc4-s10,kvg:07bc4-s11,kvg:07bc4-s12,kvg:07bc4-s13,kvg:07bc4-s7,kvg:07bc4-s8,kvg:07bc4-s9
+- reference: kanjivg-7bc4
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:07bc4-g6; strokes=kvg:07bc4-s14,kvg:07bc4-s15
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer D
-  reviewedAt: '2026-12-03'
-  claimRevision: 057f5f200bf976968711193b74912b0c7dfa680a631a011b640c91e4db569aa0
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d38ad4e63d818bf547972de185de624f694efc0576c454fa6620815670590a45|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d38ad4e63d818bf547972de185de624f694efc0576c454fa6620815670590a45
-  rationale: The model car serves as a prototype, and the seal marks it as the approved example to follow.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 093adbe758363a9e5b82b026fca0a04ee303a2f7a11fce46c426a24d532fe019
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d38ad4e63d818bf547972de185de624f694efc0576c454fa6620815670590a45|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d38ad4e63d818bf547972de185de624f694efc0576c454fa6620815670590a45|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d38ad4e63d818bf547972de185de624f694efc0576c454fa6620815670590a45
+  rationale: Stamping a seal on the first bamboo car as the standard for others accurately retrieves model and matches
+    模範.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='範']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
+  - structure: kv-7bc4
+    occurrence: kvg:07bc4-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
   - structure: kv-7bc4
     occurrence: kvg:07bc4-g5
     labelClaim: visual-u8eca-car
@@ -54,4 +64,4 @@ story:
     authoredForm: 卩
     crosswalk: null
   fiction: true
-  textRevision: ef5a4a1c06a5592807a9272f657bb607522a06880b84a83df3314ae39aa16de1
+  textRevision: 094f54ac14c31df4ccea1c2f5bed1554865d2f0f612fcb777d4b95f2efbec2f2

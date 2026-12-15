@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 巷
   codepoint: U+5DF7
-revision: 47ebc80d71a326c48b631f2b9b8a053c65dc7638781bf96afa375d99ddeb7448
-localizedRevision: de3eae473f10a17e220f4c213dab6782b053d95074ff550cf2be0eb41db03882
+revision: 1f76f694bb53b7d2b8b8ba81328536b5db8a4ecb3b9ce2aac3e528c1f15c010c
+localizedRevision: f46709564116f3a9b7d4a443283bad2e930b31c02a5a7495cb19ff1b4db2ba22
 status: approved
-claimText: Eight shopkeepers pull their signs indoors at closing time. I slip along the narrow lane between
-  their back doors and come out at the main street.
+claimText: My friend and I start down a narrow lane together. Halfway along it gets so tight I have to squeeze through
+  by myself.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/history_joyo)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjipedia-priority-0002209500-u5df7
@@ -25,15 +25,19 @@ evidence:
 - reference: kanjivg-5df7
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05df7-g2; strokes=kvg:05df7-s5,kvg:05df7-s6
+  selector: kvg:05df7-g1; strokes=kvg:05df7-s1,kvg:05df7-s2,kvg:05df7-s3,kvg:05df7-s4,kvg:05df7-s5,kvg:05df7-s6
+- reference: kanjivg-5df7
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05df7-g3; strokes=kvg:05df7-s7,kvg:05df7-s8,kvg:05df7-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent editorial reviewer (/root)
-  reviewedAt: '2026-12-04'
-  claimRevision: 47ebc80d71a326c48b631f2b9b8a053c65dc7638781bf96afa375d99ddeb7448
-  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:73b63e4b4b45380a9db76917192176042ed241379cf6e8481898423f9567e8ea|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3266f62c5ca29f199aa85d2c2d3c75a3d8e4c0c93e01c76ed7ed86f4e09aa1c5
-  rationale: The released 八 group counts the shopkeepers. The passage between their back doors clearly
-    conveys the attested town-lane sense.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 1f76f694bb53b7d2b8b8ba81328536b5db8a4ecb3b9ce2aac3e528c1f15c010c
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:73b63e4b4b45380a9db76917192176042ed241379cf6e8481898423f9567e8ea|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3266f62c5ca29f199aa85d2c2d3c75a3d8e4c0c93e01c76ed7ed86f4e09aa1c5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3266f62c5ca29f199aa85d2c2d3c75a3d8e4c0c93e01c76ed7ed86f4e09aa1c5
+  rationale: Clever narrowing-passage image binds together and self causally across all nine strokes, vividly retrieving
+    a narrow town lane.
 story:
   locale: en
   originality: original
@@ -41,9 +45,14 @@ story:
   targetSelector: 巷 — headword definition, a street or lane in town
   occurrences:
   - structure: kv-5df7
-    occurrence: kvg:05df7-g2
-    labelClaim: visual-u516b-eight
-    authoredForm: 八
+    occurrence: kvg:05df7-g1
+    labelClaim: visual-u5171-together
+    authoredForm: 共
+    crosswalk: null
+  - structure: kv-5df7
+    occurrence: kvg:05df7-g3
+    labelClaim: visual-u5df1-self
+    authoredForm: 己
     crosswalk: null
   fiction: true
-  textRevision: de3eae473f10a17e220f4c213dab6782b053d95074ff550cf2be0eb41db03882
+  textRevision: f46709564116f3a9b7d4a443283bad2e930b31c02a5a7495cb19ff1b4db2ba22

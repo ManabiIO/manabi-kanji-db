@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 遁
   codepoint: U+9041
-revision: 95cc7035dba377557615fb3afb2a7edace23688c854b65415bac3647a3580536
-localizedRevision: 6f28b5a3325a118f815c31d99d15a25d491f11fa574e3cd343fef145059824eb
+revision: 8a0415cb0da27441777e2a9c5de89b87f8893e8e7294d995395a1794d6dc6149
+localizedRevision: 6fba23bbc093dcce7c3f67c91ad0b6368b7ea6973dfd6c744a12588663e628a9
 status: approved
-claimText: The shadow of the monster reaches the cliff. The travelers flee along the narrow bottom path before its
-  head appears above the rim.
+claimText: Two dots on the map mark a zigzag trail with a long sweep at the end. I drop my heavy shield and flee
+  down that trail.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-9041
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09041-g2; strokes=kvg:09041-s1,kvg:09041-s2
+  selector: kvg:09041-g1; strokes=kvg:09041-s1,kvg:09041-s2,kvg:09041-s3,kvg:09041-s4,kvg:09041-s5,kvg:09041-s6,kvg:09041-s7,kvg:09041-s8,kvg:09041-s9
+- reference: kanjivg-9041
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09041-g5; strokes=kvg:09041-s10,kvg:09041-s11,kvg:09041-s12,kvg:09041-s13
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 95cc7035dba377557615fb3afb2a7edace23688c854b65415bac3647a3580536
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:05d7f0599cb9b0e6713eb51cb9eefff28ee54616fb43a38587820da9215d698d
-  rationale: The travelers flee from the cliff’s shadow before its source appears.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 8a0415cb0da27441777e2a9c5de89b87f8893e8e7294d995395a1794d6dc6149
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:05d7f0599cb9b0e6713eb51cb9eefff28ee54616fb43a38587820da9215d698d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:05d7f0599cb9b0e6713eb51cb9eefff28ee54616fb43a38587820da9215d698d
+  rationale: Dropping a heavy shield to flee down a map's dotted zigzag trail with a sweep cleanly binds all thirteen
+    strokes.
 story:
   locale: en
   originality: original
@@ -40,9 +45,14 @@ story:
   targetSelector: character[literal='遁']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9041
-    occurrence: kvg:09041-g2
-    labelClaim: visual-u5382-cliff
-    authoredForm: 厂
+    occurrence: kvg:09041-g1
+    labelClaim: visual-u76fe-shield
+    authoredForm: 盾
+    crosswalk: null
+  - structure: kv-9041
+    occurrence: kvg:09041-g5
+    labelClaim: visual-u8fb6-priority-drawing
+    authoredForm: 辶
     crosswalk: null
   fiction: true
-  textRevision: 6f28b5a3325a118f815c31d99d15a25d491f11fa574e3cd343fef145059824eb
+  textRevision: 6fba23bbc093dcce7c3f67c91ad0b6368b7ea6973dfd6c744a12588663e628a9

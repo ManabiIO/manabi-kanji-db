@@ -5,44 +5,63 @@ subject:
   type: character
   literal: 簡
   codepoint: U+7C21
-revision: bbc7cf26f266f16eb9f18847832ddcb5158f5e7f0d524b1e45bfada1a30139dd
-localizedRevision: 9c2663657f09b87f281d5afec24aec1a9a120a3c3579f249c6ed3ea7609c6d3a
+revision: c82ba71edf6c2448f9d2428a01ce877618a77820e8b937074fd72258cfbd1034
+localizedRevision: fd633701e0c6279907c6cf8fac19a4c21ac5b5cb542021ba88d3fa5f576bdda1
 status: approved
-claimText: 'The gate bears a sign with a single word: CLOSED. Even the delivery rider can take in its brevity without
-  slowing.'
+claimText: I love the simplicity of the temple clock. A single bamboo pole casts a shadow across the gate as the
+  sun moves.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='簡']/reading_meaning/rmgroup[1]/meaning[2]
+  selector: character[literal='簡']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-7c21
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:07c21-g1; strokes=kvg:07c21-s1,kvg:07c21-s2,kvg:07c21-s3,kvg:07c21-s4,kvg:07c21-s5,kvg:07c21-s6
+- reference: kanjivg-7c21
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:07c21-g5; strokes=kvg:07c21-s10,kvg:07c21-s11,kvg:07c21-s12,kvg:07c21-s13,kvg:07c21-s14,kvg:07c21-s7,kvg:07c21-s8,kvg:07c21-s9
+- reference: kanjivg-7c21
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07c21-g8; strokes=kvg:07c21-s15,kvg:07c21-s16,kvg:07c21-s17,kvg:07c21-s18
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: bbc7cf26f266f16eb9f18847832ddcb5158f5e7f0d524b1e45bfada1a30139dd
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:08c6108abb54b25b63ae08515ea0af2575025518852dbebf0135ea71c7d5da56
-  rationale: A one-word gate sign can be understood in passing and illustrates brevity.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: c82ba71edf6c2448f9d2428a01ce877618a77820e8b937074fd72258cfbd1034
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:08c6108abb54b25b63ae08515ea0af2575025518852dbebf0135ea71c7d5da56|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:08c6108abb54b25b63ae08515ea0af2575025518852dbebf0135ea71c7d5da56|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:08c6108abb54b25b63ae08515ea0af2575025518852dbebf0135ea71c7d5da56
+  rationale: A single bamboo pole casting a sundial shadow across a gate memorably retrieves simplicity and binds
+    all eighteen strokes.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='簡']/reading_meaning/rmgroup[1]/meaning[2]
+  targetSelector: character[literal='簡']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-7c21
+    occurrence: kvg:07c21-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
   - structure: kv-7c21
     occurrence: kvg:07c21-g5
     labelClaim: visual-u9580-gate
     authoredForm: 門
     crosswalk: null
+  - structure: kv-7c21
+    occurrence: kvg:07c21-g8
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
   fiction: true
-  textRevision: 9c2663657f09b87f281d5afec24aec1a9a120a3c3579f249c6ed3ea7609c6d3a
+  textRevision: fd633701e0c6279907c6cf8fac19a4c21ac5b5cb542021ba88d3fa5f576bdda1

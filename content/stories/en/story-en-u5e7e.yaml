@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 幾
   codepoint: U+5E7E
-revision: 14e20555b3c36f52988f543a853b504671815d6b388330ee8a034436ce726c05
-localizedRevision: 394b6d0f251139fdf02099c2b420bc6be20fc8aa3c6af7572b52add3f09facab
+revision: 66f82c83171b258a69f42e0da0241c88c71d93b51a856ae53df1b9959f0085ec
+localizedRevision: 3191755f37909ad75f417ec54354b4b6bc41fe700fa03c9ad60b511197953283
 status: approved
-claimText: A person walks along the empty bleachers, touching each wooden seat to see how many guests can sit down.
+claimText: One person stands at the mouth of two crooked alleys, each bending twice with a short side tick. Hearing
+  stray cats meow from both turns, she wonders how many are hiding in the dark.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,14 +25,24 @@ evidence:
 - reference: kanjivg-5e7e
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:05e7e-g1; strokes=kvg:05e7e-s1,kvg:05e7e-s2,kvg:05e7e-s3
+- reference: kanjivg-5e7e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05e7e-g2; strokes=kvg:05e7e-s4,kvg:05e7e-s5,kvg:05e7e-s6
+- reference: kanjivg-5e7e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05e7e-g7; strokes=kvg:05e7e-s8,kvg:05e7e-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 14e20555b3c36f52988f543a853b504671815d6b388330ee8a034436ce726c05
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eed087331cb862017b121383bb68c2e27b40cea008b715ce860957f63bbfff4b
-  rationale: A person goes seat by seat to answer a specific question about the number of people who will fit.
+  reviewer: Antigravity independent editorial reviewer agent (second pass)
+  reviewedAt: '2026-12-14'
+  claimRevision: 66f82c83171b258a69f42e0da0241c88c71d93b51a856ae53df1b9959f0085ec
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eed087331cb862017b121383bb68c2e27b40cea008b715ce860957f63bbfff4b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eed087331cb862017b121383bb68c2e27b40cea008b715ce860957f63bbfff4b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eed087331cb862017b121383bb68c2e27b40cea008b715ce860957f63bbfff4b
+  rationale: 'Resolves the cue-count mismatch and weak retrieval: a single person (人) faces two crooked alleys each
+    bending twice with a short side tick (幺, 幺), and hearing unseen stray cats from both turns naturally and causally
+    elicits ''how many''.'
 story:
   locale: en
   originality: original
@@ -39,9 +50,19 @@ story:
   targetSelector: character[literal='幾']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5e7e
+    occurrence: kvg:05e7e-g1
+    labelClaim: visual-u5e7a-priority-drawing
+    authoredForm: 幺
+    crosswalk: null
+  - structure: kv-5e7e
+    occurrence: kvg:05e7e-g2
+    labelClaim: visual-u5e7a-priority-drawing
+    authoredForm: 幺
+    crosswalk: null
+  - structure: kv-5e7e
     occurrence: kvg:05e7e-g7
     labelClaim: visual-u4eba-person
     authoredForm: 人
     crosswalk: null
   fiction: true
-  textRevision: 394b6d0f251139fdf02099c2b420bc6be20fc8aa3c6af7572b52add3f09facab
+  textRevision: 3191755f37909ad75f417ec54354b4b6bc41fe700fa03c9ad60b511197953283

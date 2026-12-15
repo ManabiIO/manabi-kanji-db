@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 酪
   codepoint: U+916A
-revision: 6823f87ccaff8b4dde42ece141e9f7d5cf38be784baf8e601e440fcd7002a841
-localizedRevision: f771f0d3b7c28850464db34cfe8a61a3db4a08cbb704f92ee41b6caa60d665e6
+revision: 45e67b384a2f65b5acdb69364987549a64f8c2c342696622ef866dc962b7e407
+localizedRevision: 6d0056649ab25c69c94465003533c0848f602ce5e175b276ac83db05cfe5ac07
 status: approved
-claimText: A horizontal shelf holds a row of dairy products. Each jar has its own label, so she can tell the yogurt
-  from the cream.
+claimText: The dairy farmer puts her empty sake jars to a new use. Each holds a different milk product. I lift the
+  lids to find cream, yogurt and soft cheese.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-916a
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0916a-g3; strokes=kvg:0916a-s6
+  selector: kvg:0916a-g1; strokes=kvg:0916a-s1,kvg:0916a-s2,kvg:0916a-s3,kvg:0916a-s4,kvg:0916a-s5,kvg:0916a-s6,kvg:0916a-s7
 - reference: kanjivg-916a
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0916a-g5; strokes=kvg:0916a-s10,kvg:0916a-s11,kvg:0916a-s12,kvg:0916a-s13,kvg:0916a-s8,kvg:0916a-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 6823f87ccaff8b4dde42ece141e9f7d5cf38be784baf8e601e440fcd7002a841
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 45e67b384a2f65b5acdb69364987549a64f8c2c342696622ef866dc962b7e407
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:02fc53270fe6129306db9cc350a2e45429747288b02b5b3e4150f354d7e8aecf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:02fc53270fe6129306db9cc350a2e45429747288b02b5b3e4150f354d7e8aecf
-  rationale: The horizontal shelf and the individual jar labels identify several dairy products.
+  rationale: Reusing empty sake jars so each holds cream, yogurt, or cheese concretely retrieves dairy products
+    and binds all thirteen strokes.
 story:
   locale: en
   originality: original
@@ -44,9 +45,9 @@ story:
   targetSelector: character[literal='酪']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-916a
-    occurrence: kvg:0916a-g3
-    labelClaim: visual-u4e00-stroke-cue
-    authoredForm: 一
+    occurrence: kvg:0916a-g1
+    labelClaim: visual-u9149-sake-jar
+    authoredForm: 酉
     crosswalk: null
   - structure: kv-916a
     occurrence: kvg:0916a-g5
@@ -54,4 +55,4 @@ story:
     authoredForm: 各
     crosswalk: null
   fiction: true
-  textRevision: f771f0d3b7c28850464db34cfe8a61a3db4a08cbb704f92ee41b6caa60d665e6
+  textRevision: 6d0056649ab25c69c94465003533c0848f602ce5e175b276ac83db05cfe5ac07

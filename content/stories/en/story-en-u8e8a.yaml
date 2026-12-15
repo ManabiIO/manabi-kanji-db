@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 躊
   codepoint: U+8E8A
-revision: 730f12f0145de8e59421e8be6b1252e55cb0462bd4d7dadad0aafaa7f56e99b7
-localizedRevision: b1290351321cf01ba596bfe44faaa3c460630cbba01969e2a5a518d3f7b6a21d
+revision: 7d4890e9f98c482fc2ba70ea1991db2d03bd8cad136e7edec9aea62c00afc477
+localizedRevision: bc9bc7e919bf121015315d1415aed3fa89741f814c427759a1a08f15893257ef
 status: approved
-claimText: The samurai’s foot hovers above the rope bridge. She hesitates when she hears a board grind against the
-  cliff.
+claimText: A samurai stops one inch short of the craft shop’s doorstep, his foot frozen in midair and his mouth
+  half-open. Unsure whether to place the order, he hesitates outside.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,26 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08e8a-g4; strokes=kvg:08e8a-s10,kvg:08e8a-s8,kvg:08e8a-s9
+- reference: kanjivg-8e8a
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08e8a-g6; strokes=kvg:08e8a-s12,kvg:08e8a-s13,kvg:08e8a-s14
+- reference: kanjivg-8e8a
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:08e8a-g8; strokes=kvg:08e8a-s16,kvg:08e8a-s17,kvg:08e8a-s18
+- reference: kanjivg-8e8a
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
+  selector: kvg:08e8a-g9; strokes=kvg:08e8a-s19,kvg:08e8a-s20,kvg:08e8a-s21
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 730f12f0145de8e59421e8be6b1252e55cb0462bd4d7dadad0aafaa7f56e99b7
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:40ac95bb336f995ce4ecd1b05df23b6db77208821cc91789e0afedaff9c1e89e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:40ac95bb336f995ce4ecd1b05df23b6db77208821cc91789e0afedaff9c1e89e
-  rationale: The samurai's foot slows and stops over the bridge when the board's sound gives her reason to hesitate.
+  reviewer: Antigravity independent editorial reviewer agent (competitive audit)
+  reviewedAt: '2026-12-14'
+  claimRevision: 7d4890e9f98c482fc2ba70ea1991db2d03bd8cad136e7edec9aea62c00afc477
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:40ac95bb336f995ce4ecd1b05df23b6db77208821cc91789e0afedaff9c1e89e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:40ac95bb336f995ce4ecd1b05df23b6db77208821cc91789e0afedaff9c1e89e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:40ac95bb336f995ce4ecd1b05df23b6db77208821cc91789e0afedaff9c1e89e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:40ac95bb336f995ce4ecd1b05df23b6db77208821cc91789e0afedaff9c1e89e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:40ac95bb336f995ce4ecd1b05df23b6db77208821cc91789e0afedaff9c1e89e
+  rationale: Binds foot, samurai, craft, mouth, and inch into a crisp, frozen-doorstep tableau that causally and
+    unmistakably retrieves hesitate.
 story:
   locale: en
   originality: original
@@ -53,5 +66,20 @@ story:
     labelClaim: visual-u58eb-samurai
     authoredForm: 士
     crosswalk: null
+  - structure: kv-8e8a
+    occurrence: kvg:08e8a-g6
+    labelClaim: visual-u5de5-craft
+    authoredForm: 工
+    crosswalk: null
+  - structure: kv-8e8a
+    occurrence: kvg:08e8a-g8
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-8e8a
+    occurrence: kvg:08e8a-g9
+    labelClaim: visual-u5bf8-inch
+    authoredForm: 寸
+    crosswalk: null
   fiction: true
-  textRevision: b1290351321cf01ba596bfe44faaa3c460630cbba01969e2a5a518d3f7b6a21d
+  textRevision: bc9bc7e919bf121015315d1415aed3fa89741f814c427759a1a08f15893257ef

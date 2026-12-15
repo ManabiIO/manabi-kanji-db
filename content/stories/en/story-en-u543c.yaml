@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 吼
   codepoint: U+543C
-revision: becdb1d5519b4841339d5a1d64e567a35bb894e2db017969ca938228736a5e53
-localizedRevision: 40bf6a2d434a7e3fa910ffe9f9a91d27cef12dd96a153b332b054a16a93e75f5
+revision: 213af53314e1bb15447123ee793adc4466e7861a46b4156a740372a39b827607
+localizedRevision: 8d2703672faff5674f57c5a64877a754757df056edcd9b102fbf48039bb706ee
 status: approved
-claimText: A child opens her mouth and roars inside the tunnel. The echo sounds so big that she backs out to see
-  who answered.
+claimText: A child pulls a cord with an upturned hook. The museum dinosaur opens its mouth and roars so loudly the
+  glass rattles.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0543c-g3; strokes=kvg:0543c-s4,kvg:0543c-s5,kvg:0543c-s6
+- reference: kanjivg-543c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0543c-g4; strokes=kvg:0543c-s7
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: becdb1d5519b4841339d5a1d64e567a35bb894e2db017969ca938228736a5e53
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e5b8ef797e040a46ef4ed4b0402b7e982d988aa13275bb4976d4e96e3b4bebf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e5b8ef797e040a46ef4ed4b0402b7e982d988aa13275bb4976d4e96e3b4bebf
-  rationale: The child’s open mouth produces a roar loud enough to throw an unexpected echo.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 213af53314e1bb15447123ee793adc4466e7861a46b4156a740372a39b827607
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e5b8ef797e040a46ef4ed4b0402b7e982d988aa13275bb4976d4e96e3b4bebf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e5b8ef797e040a46ef4ed4b0402b7e982d988aa13275bb4976d4e96e3b4bebf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8e5b8ef797e040a46ef4ed4b0402b7e982d988aa13275bb4976d4e96e3b4bebf
+  rationale: Vivid museum-dinosaur scene binds child, upturned hook, and mouth causally to retrieve roar while contrasting
+    cleanly with 哮.
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u5b50-child
     authoredForm: 子
     crosswalk: null
+  - structure: kv-543c
+    occurrence: kvg:0543c-g4
+    labelClaim: visual-u4e59-priority-drawing
+    authoredForm: 乙
+    crosswalk: null
   fiction: true
-  textRevision: 40bf6a2d434a7e3fa910ffe9f9a91d27cef12dd96a153b332b054a16a93e75f5
+  textRevision: 8d2703672faff5674f57c5a64877a754757df056edcd9b102fbf48039bb706ee

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 樽
   codepoint: U+6A3D
-revision: 48f19802c84e4bc174b9f3a199df25586fd94aafa9ac8f66fd7391b2c7dc09ca
-localizedRevision: f00e3ffa3b1e49c4c6c23ebecefa0b5e4fd68c0ba5463ffeeb2f260422fd1edb
+revision: 536f673dbbcab508fe6a490029b637b9c7be03dcbf8c74bc1ba5e02469b9403c
+localizedRevision: e817e4472107e3a1d67ee0e45e240797e29d0d8493dc54a754ae0554b54439a8
 status: approved
-claimText: A cooper works oak from the old tree into a barrel. The lid misses by an inch, so he trims the rim until
-  it seats.
+claimText: I bend strips from an oak tree around a sake jar, leaving an inch to spare. I lift the jar out and fit
+  a bottom to my new wooden barrel.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-6a3d
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06a3d-g7; strokes=kvg:06a3d-s10,kvg:06a3d-s11,kvg:06a3d-s12,kvg:06a3d-s13,kvg:06a3d-s7,kvg:06a3d-s8,kvg:06a3d-s9
+- reference: kanjivg-6a3d
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:06a3d-g11; strokes=kvg:06a3d-s14,kvg:06a3d-s15,kvg:06a3d-s16
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 48f19802c84e4bc174b9f3a199df25586fd94aafa9ac8f66fd7391b2c7dc09ca
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be65ba39fcf92a9516ad891774a7f50e05a4bd615a11fdc37958b949b8b6ead1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be65ba39fcf92a9516ad891774a7f50e05a4bd615a11fdc37958b949b8b6ead1
-  rationale: Tree wood becomes a barrel, and the inch of missed fit is corrected at the rim.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 536f673dbbcab508fe6a490029b637b9c7be03dcbf8c74bc1ba5e02469b9403c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be65ba39fcf92a9516ad891774a7f50e05a4bd615a11fdc37958b949b8b6ead1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be65ba39fcf92a9516ad891774a7f50e05a4bd615a11fdc37958b949b8b6ead1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be65ba39fcf92a9516ad891774a7f50e05a4bd615a11fdc37958b949b8b6ead1
+  rationale: Bending oak strips around a sake jar with an inch to spare causally builds a barrel while doubling
+    bound stroke coverage.
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 木
     crosswalk: null
   - structure: kv-6a3d
+    occurrence: kvg:06a3d-g7
+    labelClaim: visual-u9149-sake-jar
+    authoredForm: 酉
+    crosswalk: null
+  - structure: kv-6a3d
     occurrence: kvg:06a3d-g11
     labelClaim: visual-u5bf8-inch
     authoredForm: 寸
     crosswalk: null
   fiction: true
-  textRevision: f00e3ffa3b1e49c4c6c23ebecefa0b5e4fd68c0ba5463ffeeb2f260422fd1edb
+  textRevision: e817e4472107e3a1d67ee0e45e240797e29d0d8493dc54a754ae0554b54439a8

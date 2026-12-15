@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 教
   codepoint: U+6559
-revision: df7bfdfabc49f06c100df1b4ac236bbc1f9fd151c1e8814342e995752f0159f8
-localizedRevision: fd1d96354e2f3c63048709189b9e077144ae9a52ad042126e21af8211dabc4e3
+revision: f1ee42fd5956f7cbfa3c4a90f627d8fd38b388f2e2d1f4623bb5ef61708fc270
+localizedRevision: 47bbca7c755c33ff8288a176377e5f020fbba517c59ee20181434e00ee86b08b
 status: approved
-claimText: The teacher shows a child how to draw crossed strokes. The child adds a third line and the teacher shows
-  where it has gone wrong.
+claimText: An old man teaches a child to draw a snowflake. Two crossed strokes start it. He draws one little branch,
+  then lets her finish the rest.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,24 +25,34 @@ evidence:
 - reference: kanjivg-6559
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:06559-g4; strokes=kvg:06559-s5,kvg:06559-s6,kvg:06559-s7
+  selector: kvg:06559-g2; strokes=kvg:06559-s1,kvg:06559-s2,kvg:06559-s3,kvg:06559-s4
 - reference: kanjivg-6559
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06559-g4; strokes=kvg:06559-s5,kvg:06559-s6,kvg:06559-s7
+- reference: kanjivg-6559
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:06559-g7; strokes=kvg:06559-s10,kvg:06559-s11
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: df7bfdfabc49f06c100df1b4ac236bbc1f9fd151c1e8814342e995752f0159f8
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab2a7bbc05b7f360a3da715013455aefa6159a805b2ad0354847175634338e4f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab2a7bbc05b7f360a3da715013455aefa6159a805b2ad0354847175634338e4f
-  rationale: The child's attempted crossing gives the teacher a specific stroke to correct.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: f1ee42fd5956f7cbfa3c4a90f627d8fd38b388f2e2d1f4623bb5ef61708fc270
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab2a7bbc05b7f360a3da715013455aefa6159a805b2ad0354847175634338e4f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab2a7bbc05b7f360a3da715013455aefa6159a805b2ad0354847175634338e4f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab2a7bbc05b7f360a3da715013455aefa6159a805b2ad0354847175634338e4f
+  rationale: Gentle snowflake-drawing lesson unites old man, child, and crossed strokes naturally, clearly retrieving
+    teach across nine strokes.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='教']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-6559
+    occurrence: kvg:06559-g2
+    labelClaim: visual-u8001-old-man
+    authoredForm: 耂
+    crosswalk: null
   - structure: kv-6559
     occurrence: kvg:06559-g4
     labelClaim: visual-u5b50-child
@@ -54,4 +64,4 @@ story:
     authoredForm: 乂
     crosswalk: null
   fiction: true
-  textRevision: fd1d96354e2f3c63048709189b9e077144ae9a52ad042126e21af8211dabc4e3
+  textRevision: 47bbca7c755c33ff8288a176377e5f020fbba517c59ee20181434e00ee86b08b

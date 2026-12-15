@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 噂
   codepoint: U+5642
-revision: bc4a94e99bd3e9ca494e2844dba6c0826aeb504949737395fc58ceca2d4ff836
-localizedRevision: 63ccbefe729ea5f79554eb2a9eb350a51bfade8b6946978ba45d28abb986d83a
+revision: 084c667249a242795c03396fdf162cd88c1af853dc71b160f269041913309510
+localizedRevision: 7094809f1fb54c442a3290dc4152ba909338827772bfd8e7fea7286ecb8dcf52
 status: approved
-claimText: With their mouths an inch apart, two neighbors trade a rumor. By dusk the bakery has heard three different
-  versions.
+claimText: The crack in the sake jar is an inch long. By the time the news passes from mouth to mouth, the rumor
+  is that the whole cellar flooded.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-5642
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05642-g7; strokes=kvg:05642-s10,kvg:05642-s11,kvg:05642-s12,kvg:05642-s6,kvg:05642-s7,kvg:05642-s8,kvg:05642-s9
+- reference: kanjivg-5642
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05642-g11; strokes=kvg:05642-s13,kvg:05642-s14,kvg:05642-s15
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: bc4a94e99bd3e9ca494e2844dba6c0826aeb504949737395fc58ceca2d4ff836
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c5a70ef9926e03053c28dd1d185bfdfe25c5b6973a8708f0c3d9991fb960ec2e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c5a70ef9926e03053c28dd1d185bfdfe25c5b6973a8708f0c3d9991fb960ec2e
-  rationale: The mouths are close enough to whisper, and the changing versions show a rumor spreading.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 084c667249a242795c03396fdf162cd88c1af853dc71b160f269041913309510
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c5a70ef9926e03053c28dd1d185bfdfe25c5b6973a8708f0c3d9991fb960ec2e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c5a70ef9926e03053c28dd1d185bfdfe25c5b6973a8708f0c3d9991fb960ec2e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c5a70ef9926e03053c28dd1d185bfdfe25c5b6973a8708f0c3d9991fb960ec2e
+  rationale: Funny exaggeration from an inch-long crack in a sake jar to a flooded cellar binds all three cues and
+    retrieves rumor.
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 口
     crosswalk: null
   - structure: kv-5642
+    occurrence: kvg:05642-g7
+    labelClaim: visual-u9149-sake-jar
+    authoredForm: 酉
+    crosswalk: null
+  - structure: kv-5642
     occurrence: kvg:05642-g11
     labelClaim: visual-u5bf8-inch
     authoredForm: 寸
     crosswalk: null
   fiction: true
-  textRevision: 63ccbefe729ea5f79554eb2a9eb350a51bfade8b6946978ba45d28abb986d83a
+  textRevision: 7094809f1fb54c442a3290dc4152ba909338827772bfd8e7fea7286ecb8dcf52

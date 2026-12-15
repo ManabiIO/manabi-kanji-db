@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 班
   codepoint: U+73ED
-revision: a2c50eb3f8bc4457862668c942819e8d6196043eac72edd4ab0ef2552d6c2f61
-localizedRevision: 8ad68a6f405053892104842628ad82c4c6d73660c5c9a6eeade8b28ccb64bb89
+revision: 1c065f120eb47c11209a647604049870a6d7b875b3660e64f5ae310178e4e746
+localizedRevision: aa04d1c7b9a3b3e3b9d9459979102326abef67e127955133cb86d510a160fd42
 status: approved
-claimText: The cooks have one bread knife for the whole squad. They line up shoulder to shoulder and pass the knife
-  down with each finished sandwich.
+claimText: At camp each cooking squad gets one knife. I can always pick out our squad’s knife by the two strips
+  of jade, one on each side of the handle.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,23 @@ evidence:
 - reference: kanjivg-73ed
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:073ed-g1; strokes=kvg:073ed-s1,kvg:073ed-s2,kvg:073ed-s3,kvg:073ed-s4
+- reference: kanjivg-73ed
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:073ed-g3; strokes=kvg:073ed-s5,kvg:073ed-s6
+- reference: kanjivg-73ed
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:073ed-g4; strokes=kvg:073ed-s10,kvg:073ed-s7,kvg:073ed-s8,kvg:073ed-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: a2c50eb3f8bc4457862668c942819e8d6196043eac72edd4ab0ef2552d6c2f61
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:23c9f751292dde01f4ec8a4f19cac76a9dab316c3b01d0225782e98712b69619
-  rationale: The squad shares a single bread knife in an orderly line.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 1c065f120eb47c11209a647604049870a6d7b875b3660e64f5ae310178e4e746
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:23c9f751292dde01f4ec8a4f19cac76a9dab316c3b01d0225782e98712b69619|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:23c9f751292dde01f4ec8a4f19cac76a9dab316c3b01d0225782e98712b69619|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:23c9f751292dde01f4ec8a4f19cac76a9dab316c3b01d0225782e98712b69619
+  rationale: Placing two separate jade inlays on either side of a camp squad’s knife mirrors the glyph’s geometry
+    and fits pinned example 班長.
 story:
   locale: en
   originality: original
@@ -40,9 +49,19 @@ story:
   targetSelector: character[literal='班']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-73ed
+    occurrence: kvg:073ed-g1
+    labelClaim: visual-u7389-jade
+    authoredForm: 王
+    crosswalk: null
+  - structure: kv-73ed
     occurrence: kvg:073ed-g3
     labelClaim: visual-u5202-knife
     authoredForm: 刂
     crosswalk: null
+  - structure: kv-73ed
+    occurrence: kvg:073ed-g4
+    labelClaim: visual-u7389-jade
+    authoredForm: 王
+    crosswalk: null
   fiction: true
-  textRevision: 8ad68a6f405053892104842628ad82c4c6d73660c5c9a6eeade8b28ccb64bb89
+  textRevision: aa04d1c7b9a3b3e3b9d9459979102326abef67e127955133cb86d510a160fd42

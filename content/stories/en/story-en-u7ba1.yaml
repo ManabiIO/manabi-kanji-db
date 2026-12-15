@@ -5,44 +5,54 @@ subject:
   type: character
   literal: 管
   codepoint: U+7BA1
-revision: 94b5bbfabb7d978e5ccdf449bdce520c74c806162db902503119f56dc2fe6bbf
-localizedRevision: 00876bab3d0d3708506d0bc81fd64c231d04c57f75f5b3441cb4259e47d89ae9
+revision: b028bc0240f5fcf699212e711023f59abf21f70820315fbc322d35858cb63539
+localizedRevision: 6571f4c65dafd507f14d8afa4ba10a83477012fb2bcae3d5053df54f04f0aeba
 status: approved
-claimText: A pipe along the edge of the roof carries rainwater to a barrel. Listen for the hollow rumble when it
-  fills.
+claimText: A bureaucrat controls the village water supply with a single bamboo pipe. He swings it toward my field
+  and my neighbor’s stream runs dry.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='管']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='管']/reading_meaning/rmgroup[1]/meaning[5]
 - reference: kanjivg-7ba1
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:07ba1-g5; strokes=kvg:07ba1-s7,kvg:07ba1-s8,kvg:07ba1-s9
+  selector: kvg:07ba1-g1; strokes=kvg:07ba1-s1,kvg:07ba1-s2,kvg:07ba1-s3,kvg:07ba1-s4,kvg:07ba1-s5,kvg:07ba1-s6
+- reference: kanjivg-7ba1
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07ba1-g4; strokes=kvg:07ba1-s10,kvg:07ba1-s11,kvg:07ba1-s12,kvg:07ba1-s13,kvg:07ba1-s14,kvg:07ba1-s7,kvg:07ba1-s8,kvg:07ba1-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 94b5bbfabb7d978e5ccdf449bdce520c74c806162db902503119f56dc2fe6bbf
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a05cfe3bee6b9fb89ca2952571a55c9dc8cd9912f2a4d99f1ccc5e4670bfaa55
-  rationale: The roof pipe carries water to a known destination and makes itself audible while filling.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: b028bc0240f5fcf699212e711023f59abf21f70820315fbc322d35858cb63539
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a05cfe3bee6b9fb89ca2952571a55c9dc8cd9912f2a4d99f1ccc5e4670bfaa55|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a05cfe3bee6b9fb89ca2952571a55c9dc8cd9912f2a4d99f1ccc5e4670bfaa55
+  rationale: A bureaucrat directing village water through a bamboo pipe memorably retrieves control while retaining
+    pipe imagery and full stroke coverage.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='管']/reading_meaning/rmgroup[1]/meaning[1]
+  targetSelector: character[literal='管']/reading_meaning/rmgroup[1]/meaning[5]
   occurrences:
   - structure: kv-7ba1
-    occurrence: kvg:07ba1-g5
-    labelClaim: visual-u5b80-roof
-    authoredForm: 宀
+    occurrence: kvg:07ba1-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
+  - structure: kv-7ba1
+    occurrence: kvg:07ba1-g4
+    labelClaim: visual-u5b98-bureaucrat
+    authoredForm: 官
     crosswalk: null
   fiction: true
-  textRevision: 00876bab3d0d3708506d0bc81fd64c231d04c57f75f5b3441cb4259e47d89ae9
+  textRevision: 6571f4c65dafd507f14d8afa4ba10a83477012fb2bcae3d5053df54f04f0aeba

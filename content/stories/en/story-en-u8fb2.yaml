@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 農
   codepoint: U+8FB2
-revision: f26bc81e023fd8954b4cc0f27da055b016f8c8c0865092298ca91439b6e27789
-localizedRevision: d531e457a58fc7dea0b173cdd45204a990b15b065154bef47643cc0ea4b5e99d
+revision: a11525d86d510f8bb15b8befbea2ce25bc6bad7b32cf02adc77a77aa356735a8
+localizedRevision: 7fd54159285c83fe99e14936d2d4264b6bef87f7370890c00e769c4bacd0021d
 status: approved
-claimText: The cliffs leave almost no flat land for agriculture. Farmers carve narrow terraces down the face and
-  plant one row of rice on each.
+claimText: The road bends around the cliff. From here I can see how agriculture reached these steep slopes. The
+  farmers carved a staircase of rice fields.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-8fb2
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:08fb2-g1; strokes=kvg:08fb2-s1,kvg:08fb2-s2,kvg:08fb2-s3,kvg:08fb2-s4,kvg:08fb2-s5,kvg:08fb2-s6
+- reference: kanjivg-8fb2
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:08fb2-g9; strokes=kvg:08fb2-s7,kvg:08fb2-s8
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: f26bc81e023fd8954b4cc0f27da055b016f8c8c0865092298ca91439b6e27789
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e9737d6ab232881fc07bf563bcc49071582584e8292bd29c880abd46ba8e6371
-  rationale: The terraces turn the cliff into a place where agriculture is visible.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: a11525d86d510f8bb15b8befbea2ce25bc6bad7b32cf02adc77a77aa356735a8
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e9737d6ab232881fc07bf563bcc49071582584e8292bd29c880abd46ba8e6371|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e9737d6ab232881fc07bf563bcc49071582584e8292bd29c880abd46ba8e6371
+  rationale: Bending around a cliff to reveal terraced rice fields vividly retrieves agriculture, fits 農業, and adds
+    the bend cue.
 story:
   locale: en
   originality: original
@@ -40,9 +45,14 @@ story:
   targetSelector: character[literal='農']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-8fb2
+    occurrence: kvg:08fb2-g1
+    labelClaim: visual-u66f2-bend
+    authoredForm: 曲
+    crosswalk: null
+  - structure: kv-8fb2
     occurrence: kvg:08fb2-g9
     labelClaim: visual-u5382-cliff
     authoredForm: 厂
     crosswalk: null
   fiction: true
-  textRevision: d531e457a58fc7dea0b173cdd45204a990b15b065154bef47643cc0ea4b5e99d
+  textRevision: 7fd54159285c83fe99e14936d2d4264b6bef87f7370890c00e769c4bacd0021d

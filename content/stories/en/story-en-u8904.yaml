@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 褄
   codepoint: U+8904
-revision: cc3a84b97bccf5e53448756f996fd17e8b7b08f365954eac453de07c8d29203f
-localizedRevision: af389e0bf6a56d8f946b5ed0029ce4a6db942e4330da921ed406056cd9673c85
+revision: 10144a78c3a464d10b2ea6320fb7a5301f16c34ce7489f98aa6adb6ed0dbd3f3
+localizedRevision: e4906fe47dcf917bdde30862aa940072bd06cb8fac7b91f34db41c48f6f48fbc
 status: approved
-claimText: A woman hears a soft swish as she turns to leave. One front corner of her kimono hem has caught under
-  a cushion; she lifts just that corner and the cushion drops back into place.
+claimText: A woman steps up onto the porch. Her clothing catches on a nail. She frees one front corner of her kimono
+  hem and checks the other for snags.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root)
+  name: OpenAI Codex mnemonic editor
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-12'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjipedia-priority-0004923500-u8904
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-8904
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:08904-g1; strokes=kvg:08904-s1,kvg:08904-s2,kvg:08904-s3,kvg:08904-s4,kvg:08904-s5
+- reference: kanjivg-8904
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:08904-g5; strokes=kvg:08904-s11,kvg:08904-s12,kvg:08904-s13
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-04'
-  claimRevision: cc3a84b97bccf5e53448756f996fd17e8b7b08f365954eac453de07c8d29203f
-  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:5deae5ffb26963b5f175cf5e8a9abf6654c5acc81ea8008fb6d8e0fdab9d8d9e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:32493e2d4685dedf66f6924ba30a8f15698aabc59d672a802994cbdf21a8e4b1
-  rationale: The woman has to free one specific front corner of her kimono hem before she can move.
+  reviewer: Antigravity independent editorial reviewer agent
+  reviewedAt: '2026-12-14'
+  claimRevision: 10144a78c3a464d10b2ea6320fb7a5301f16c34ce7489f98aa6adb6ed0dbd3f3
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:5deae5ffb26963b5f175cf5e8a9abf6654c5acc81ea8008fb6d8e0fdab9d8d9e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:32493e2d4685dedf66f6924ba30a8f15698aabc59d672a802994cbdf21a8e4b1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:32493e2d4685dedf66f6924ba30a8f15698aabc59d672a802994cbdf21a8e4b1
+  rationale: A woman freeing her snagged kimono front hem corner accurately preserves the headword sense while adding
+    the clothing cue.
 story:
   locale: en
   originality: original
@@ -40,9 +45,14 @@ story:
   targetSelector: 褄 — headword definition, kimono front hem edges
   occurrences:
   - structure: kv-8904
+    occurrence: kvg:08904-g1
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衤
+    crosswalk: null
+  - structure: kv-8904
     occurrence: kvg:08904-g5
     labelClaim: visual-u5973-woman
     authoredForm: 女
     crosswalk: null
   fiction: true
-  textRevision: af389e0bf6a56d8f946b5ed0029ce4a6db942e4330da921ed406056cd9673c85
+  textRevision: e4906fe47dcf917bdde30862aa940072bd06cb8fac7b91f34db41c48f6f48fbc
