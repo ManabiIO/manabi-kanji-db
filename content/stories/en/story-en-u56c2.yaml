@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 囂
   codepoint: U+56C2
-revision: 1a5c37806925b488b7376a3675bbb399ba3cf1d4d0b80fce4d1860122b6ce90f
-localizedRevision: 3bc887d6f5d76104d07390519a845516549eac512a2482ee982d20e18e04dda8
+revision: 70e057e870727288fbdfca2499771f492e22ae838afc89dc033e086ae2719ff2
+localizedRevision: d18a9cafefe9770b077195e209717eeb8c5256f1dd272cc9c636cb9db679c21a
 status: approved
-claimText: Two mouths argue upstairs and two more shout back from below. This house is so noisy the neighbors can’t
-  hear their own television.
+claimText: In the narrow two-story bazaar alley, two shouting mouths lean from upper balconies above his aching
+  head while two more yell from low stalls below, making the market unbearably noisy.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -33,18 +33,23 @@ evidence:
 - reference: kanjivg-56c2
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
-  selector: kvg:056c2-g10; strokes=kvg:056c2-s16,kvg:056c2-s17,kvg:056c2-s18
+  selector: kvg:056c2-g5; strokes=kvg:056c2-s10,kvg:056c2-s11,kvg:056c2-s12,kvg:056c2-s13,kvg:056c2-s14,kvg:056c2-s15,kvg:056c2-s7,kvg:056c2-s8,kvg:056c2-s9
 - reference: kanjivg-56c2
   claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:056c2-g10; strokes=kvg:056c2-s16,kvg:056c2-s17,kvg:056c2-s18
+- reference: kanjivg-56c2
+  claimField: story.occurrences[4]
   supportType: exact-component-occurrence
   selector: kvg:056c2-g11; strokes=kvg:056c2-s19,kvg:056c2-s20,kvg:056c2-s21
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 1a5c37806925b488b7376a3675bbb399ba3cf1d4d0b80fce4d1860122b6ce90f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4f559a48f25d1968de7593141e8352f2f8a7846a96f02ccf6ead2c11b7a45626|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4f559a48f25d1968de7593141e8352f2f8a7846a96f02ccf6ead2c11b7a45626|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4f559a48f25d1968de7593141e8352f2f8a7846a96f02ccf6ead2c11b7a45626|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4f559a48f25d1968de7593141e8352f2f8a7846a96f02ccf6ead2c11b7a45626
-  rationale: The two pairs of mouths are individually represented, and the shouting makes the target explicit.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-51 Reviewer Batch 2 (0abbf35b))
+  reviewedAt: '2026-12-15'
+  claimRevision: 70e057e870727288fbdfca2499771f492e22ae838afc89dc033e086ae2719ff2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4f559a48f25d1968de7593141e8352f2f8a7846a96f02ccf6ead2c11b7a45626|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4f559a48f25d1968de7593141e8352f2f8a7846a96f02ccf6ead2c11b7a45626|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4f559a48f25d1968de7593141e8352f2f8a7846a96f02ccf6ead2c11b7a45626|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4f559a48f25d1968de7593141e8352f2f8a7846a96f02ccf6ead2c11b7a45626|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4f559a48f25d1968de7593141e8352f2f8a7846a96f02ccf6ead2c11b7a45626
+  rationale: 'Independently reviewed and approved (pass 51): upgraded component cues (12/21 -> 21/21 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -62,6 +67,11 @@ story:
     authoredForm: 口
     crosswalk: null
   - structure: kv-56c2
+    occurrence: kvg:056c2-g5
+    labelClaim: visual-u9801-head
+    authoredForm: 頁
+    crosswalk: null
+  - structure: kv-56c2
     occurrence: kvg:056c2-g10
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
@@ -72,4 +82,4 @@ story:
     authoredForm: 口
     crosswalk: null
   fiction: true
-  textRevision: 3bc887d6f5d76104d07390519a845516549eac512a2482ee982d20e18e04dda8
+  textRevision: d18a9cafefe9770b077195e209717eeb8c5256f1dd272cc9c636cb9db679c21a

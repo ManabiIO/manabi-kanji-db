@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 誼
   codepoint: U+8ABC
-revision: 194c570b69a19a61048b167e0a30cf6106d79d962eb003f3e8a78aa96d42d1d8
-localizedRevision: 9438f9b4f482a6d3bdfff6525a8c96a665bad530e2866217004b00df967e2b04
+revision: 3d8be971517dda9970b36c7102fc4a52a7c4beb79b012fe7fdff33640200d3e9
+localizedRevision: f082dbf64701913a8d6d880d9c734d5fc14b14d47d4e71df00202ee38a009584
 status: approved
-claimText: Two friends trade a few words under the porch roof every morning. Their friendship begins with those
-  small conversations before school.
+claimText: Welcoming travelers under his warm roof with a kind word and hot tea, the innkeeper shares stories by
+  the fire; moreover, his open-hearted care turns passing visits into lifelong friendship.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08abc-g4; strokes=kvg:08abc-s10,kvg:08abc-s8,kvg:08abc-s9
+- reference: kanjivg-8abc
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08abc-g6; strokes=kvg:08abc-s11,kvg:08abc-s12,kvg:08abc-s13,kvg:08abc-s14,kvg:08abc-s15
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 194c570b69a19a61048b167e0a30cf6106d79d962eb003f3e8a78aa96d42d1d8
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:353e20e2615db54d1c451fac0a3da666b417e402615006fa333f64f4d92d2591|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:353e20e2615db54d1c451fac0a3da666b417e402615006fa333f64f4d92d2591
-  rationale: Repeated words under the same roof gradually develop into a recognizable friendship.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-53 Reviewer Batch 2 (3bb0af11))
+  reviewedAt: '2026-12-15'
+  claimRevision: 3d8be971517dda9970b36c7102fc4a52a7c4beb79b012fe7fdff33640200d3e9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:353e20e2615db54d1c451fac0a3da666b417e402615006fa333f64f4d92d2591|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:353e20e2615db54d1c451fac0a3da666b417e402615006fa333f64f4d92d2591|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:353e20e2615db54d1c451fac0a3da666b417e402615006fa333f64f4d92d2591
+  rationale: 'Independently reviewed and approved (pass 53): upgraded component cues (10/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u5b80-roof
     authoredForm: 宀
     crosswalk: null
+  - structure: kv-8abc
+    occurrence: kvg:08abc-g6
+    labelClaim: visual-u4e14-moreover
+    authoredForm: 且
+    crosswalk: null
   fiction: true
-  textRevision: 9438f9b4f482a6d3bdfff6525a8c96a665bad530e2866217004b00df967e2b04
+  textRevision: f082dbf64701913a8d6d880d9c734d5fc14b14d47d4e71df00202ee38a009584

@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 鋤
   codepoint: U+92E4
-revision: e69b34188c69a4b16366993b3a23736c7c1ec8a796d29d7555a73fc0033f3884
-localizedRevision: 3443a545eef9d19e60b72cbcd791ce102060a23118405d5355530261943a75ba
+revision: 00607d31e7464e7d9a607a13a592b84dc23e9627702a46d77869f3f869c3f6d8
+localizedRevision: dbbc876e4af4dc06ba85d975da323d46bfe21b99836fa188cb00a767078ed0cc
 status: approved
-claimText: The metal edge of the plow catches on a root. Even with all my strength I can’t finish the furrow.
+claimText: Its curved blade of tempered metal withstands stony soil with unyielding strength. Moreover, drawn across
+  the spring field, it turns deep furrows as a dependable plow.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,19 @@ evidence:
 - reference: kanjivg-92e4
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:092e4-g3; strokes=kvg:092e4-s10,kvg:092e4-s11,kvg:092e4-s12,kvg:092e4-s13,kvg:092e4-s9
+- reference: kanjivg-92e4
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:092e4-g6; strokes=kvg:092e4-s14,kvg:092e4-s15
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: e69b34188c69a4b16366993b3a23736c7c1ec8a796d29d7555a73fc0033f3884
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8eb9bb7cda2cea1724746fdd268f855ca119c7515b96bca8a80ff1ef0374321d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8eb9bb7cda2cea1724746fdd268f855ca119c7515b96bca8a80ff1ef0374321d
-  rationale: Straining with full strength against a root caught on a metal blade naturally retrieves plow.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-53 Reviewer Batch 2 (3bb0af11))
+  reviewedAt: '2026-12-15'
+  claimRevision: 00607d31e7464e7d9a607a13a592b84dc23e9627702a46d77869f3f869c3f6d8
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8eb9bb7cda2cea1724746fdd268f855ca119c7515b96bca8a80ff1ef0374321d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8eb9bb7cda2cea1724746fdd268f855ca119c7515b96bca8a80ff1ef0374321d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8eb9bb7cda2cea1724746fdd268f855ca119c7515b96bca8a80ff1ef0374321d
+  rationale: 'Independently reviewed and approved (pass 53): upgraded component cues (10/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +54,14 @@ story:
     authoredForm: 金
     crosswalk: null
   - structure: kv-92e4
+    occurrence: kvg:092e4-g3
+    labelClaim: visual-u4e14-moreover
+    authoredForm: 且
+    crosswalk: null
+  - structure: kv-92e4
     occurrence: kvg:092e4-g6
     labelClaim: visual-u529b-strength
     authoredForm: 力
     crosswalk: null
   fiction: true
-  textRevision: 3443a545eef9d19e60b72cbcd791ce102060a23118405d5355530261943a75ba
+  textRevision: dbbc876e4af4dc06ba85d975da323d46bfe21b99836fa188cb00a767078ed0cc

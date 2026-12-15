@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 旋
   codepoint: U+65CB
-revision: 60e77c1072620f80669562209ef0905b857c1ade7ceac01694a35969789c66ac
-localizedRevision: ea27824012c6703c2178587b00a9f1e5fc25fce6c48cda6b9e6fad9459fca3ed
+revision: 4542468c7e5a46b5ab47f063fadae2dffc909d14b1ced758f89338ac147959e2
+localizedRevision: 35f3414d95e4bc1d164f30ed02081bf44532adea6c7a2e57e68ccf775cb85312
 status: approved
-claimText: A person tests a turntable by chalking the direction of each rotation. When the chalk mark faces her
-  again, the circle is complete.
+claimText: In a slanted cap, the dyer spins a dripping bolt of cloth in one smooth direction over the vat, watching
+  every stripe blur in rapid rotation.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-65cb
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:065cb-g8; strokes=kvg:065cb-s10,kvg:065cb-s11
+  selector: kvg:065cb-g5; strokes=kvg:065cb-s5,kvg:065cb-s6
+- reference: kanjivg-65cb
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:065cb-g6; strokes=kvg:065cb-s10,kvg:065cb-s11,kvg:065cb-s7,kvg:065cb-s8,kvg:065cb-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 60e77c1072620f80669562209ef0905b857c1ade7ceac01694a35969789c66ac
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:465568e8da7c30f17c29b39a0cbaa3332174574857c689f58765942b8a4767f2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:465568e8da7c30f17c29b39a0cbaa3332174574857c689f58765942b8a4767f2
-  rationale: The person marks a direction, and returning to that direction makes one complete rotation visible.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-52 Reviewer Batch 1 (ceb81994))
+  reviewedAt: '2026-12-15'
+  claimRevision: 4542468c7e5a46b5ab47f063fadae2dffc909d14b1ced758f89338ac147959e2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:465568e8da7c30f17c29b39a0cbaa3332174574857c689f58765942b8a4767f2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:465568e8da7c30f17c29b39a0cbaa3332174574857c689f58765942b8a4767f2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:465568e8da7c30f17c29b39a0cbaa3332174574857c689f58765942b8a4767f2
+  rationale: 'Independently reviewed and approved (pass 52): upgraded component cues (6/11 -> 11/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 方
     crosswalk: null
   - structure: kv-65cb
-    occurrence: kvg:065cb-g8
-    labelClaim: visual-u4eba-person
-    authoredForm: 人
+    occurrence: kvg:065cb-g5
+    labelClaim: visual-u20089-slanted-cap
+    authoredForm: 𠂉
+    crosswalk: null
+  - structure: kv-65cb
+    occurrence: kvg:065cb-g6
+    labelClaim: visual-u758b-ka-radical
+    authoredForm: 疋
     crosswalk: null
   fiction: true
-  textRevision: ea27824012c6703c2178587b00a9f1e5fc25fce6c48cda6b9e6fad9459fca3ed
+  textRevision: 35f3414d95e4bc1d164f30ed02081bf44532adea6c7a2e57e68ccf775cb85312

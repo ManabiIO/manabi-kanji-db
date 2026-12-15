@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 羅
   codepoint: U+7F85
-revision: df7108f073ff6275e3e50775dd1034042541c225aeadf1a3851d5c0c97de5354
-localizedRevision: 968d13b50b60be4ad23ba1a273d707d6073abcb36c1f79ce66816340d999c05e
+revision: ff51dc0445310d76878f26e78a6c89b61b18d8481607f55e011990acbc268469
+localizedRevision: fd134a96ccced0636eaed43d0f6db12eb33453815744ee467abcad383b3f2fe9
 status: approved
-claimText: The seamstress stretches gauze over a lamp. The thread crosses in a net so delicate that the light barely
-  dims.
+claimText: Fine silk thread woven as airy as a fowler’s net to catch a fluttering small bird shimmers in the sun
+  as sheer summer gauze.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:07f85-g3; strokes=kvg:07f85-s10,kvg:07f85-s11,kvg:07f85-s6,kvg:07f85-s7,kvg:07f85-s8,kvg:07f85-s9
+- reference: kanjivg-7f85
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07f85-g4; strokes=kvg:07f85-s12,kvg:07f85-s13,kvg:07f85-s14,kvg:07f85-s15,kvg:07f85-s16,kvg:07f85-s17,kvg:07f85-s18,kvg:07f85-s19
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: df7108f073ff6275e3e50775dd1034042541c225aeadf1a3851d5c0c97de5354
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1895b65d809f308f25d4a95ef49f0b803ed507838e62b876e4f207631ecdd1e2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1895b65d809f308f25d4a95ef49f0b803ed507838e62b876e4f207631ecdd1e2
-  rationale: The fine threads visibly form a mesh and let light through, distinguishing gauze from opaque cloth.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-51 Reviewer Batch 2 (0abbf35b))
+  reviewedAt: '2026-12-15'
+  claimRevision: ff51dc0445310d76878f26e78a6c89b61b18d8481607f55e011990acbc268469
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1895b65d809f308f25d4a95ef49f0b803ed507838e62b876e4f207631ecdd1e2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1895b65d809f308f25d4a95ef49f0b803ed507838e62b876e4f207631ecdd1e2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1895b65d809f308f25d4a95ef49f0b803ed507838e62b876e4f207631ecdd1e2
+  rationale: 'Independently reviewed and approved (pass 51): upgraded component cues (11/19 -> 19/19 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u7cf8-thread
     authoredForm: 糸
     crosswalk: null
+  - structure: kv-7f85
+    occurrence: kvg:07f85-g4
+    labelClaim: visual-u96b9-radical-cue
+    authoredForm: 隹
+    crosswalk: null
   fiction: true
-  textRevision: 968d13b50b60be4ad23ba1a273d707d6073abcb36c1f79ce66816340d999c05e
+  textRevision: fd134a96ccced0636eaed43d0f6db12eb33453815744ee467abcad383b3f2fe9

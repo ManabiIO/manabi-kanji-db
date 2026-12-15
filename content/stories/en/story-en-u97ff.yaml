@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 響
   codepoint: U+97FF
-revision: ef5c974be720f0da1fc73b246cb20ec0f33a7040c871f42d259fde2abc3b0486
-localizedRevision: 7edee58277bd51443def71caa14a0e4a5343e7abd29e400d2d7998ff9d5a82c6
+revision: 2bca8ae312ff2576e04b80809375717c3bf353b87c282364f256698f36fbe7bf
+localizedRevision: 7d3c46c7be1dfe9643dd962ded2976770486f78c64b7ff78e350bae8f1bf86b5
 status: approved
-claimText: A bell sounds at one end of the village. Its echo comes back from the far hill after the bell itself
-  has fallen silent.
+claimText: Beyond the village boundary, where the canyon trail climbs in a zigzag past a narrow slash in the cliff
+  face, the clear sound of the temple bell rebounds off the rock wall as a lingering echo.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,27 @@ evidence:
 - reference: kanjivg-97ff
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:097ff-g6; strokes=kvg:097ff-s12,kvg:097ff-s13,kvg:097ff-s14,kvg:097ff-s15,kvg:097ff-s16,kvg:097ff-s17,kvg:097ff-s18,kvg:097ff-s19,kvg:097ff-s20
+  selector: kvg:097ff-g3; strokes=kvg:097ff-s1,kvg:097ff-s2,kvg:097ff-s3
 - reference: kanjivg-97ff
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:097ff-g4; strokes=kvg:097ff-s4,kvg:097ff-s5,kvg:097ff-s6,kvg:097ff-s7,kvg:097ff-s8
+- reference: kanjivg-97ff
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:097ff-g5; strokes=kvg:097ff-s10,kvg:097ff-s11,kvg:097ff-s9
+- reference: kanjivg-97ff
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:097ff-g6; strokes=kvg:097ff-s12,kvg:097ff-s13,kvg:097ff-s14,kvg:097ff-s15,kvg:097ff-s16,kvg:097ff-s17,kvg:097ff-s18,kvg:097ff-s19,kvg:097ff-s20
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: ef5c974be720f0da1fc73b246cb20ec0f33a7040c871f42d259fde2abc3b0486
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:37ab6e5847ff39956842059d8908ba39e95c6ffd0a094a325fca07729dd6e6a3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:37ab6e5847ff39956842059d8908ba39e95c6ffd0a094a325fca07729dd6e6a3
-  rationale: The sound returns across the village after the bell stops, distinguishing the echo from its source.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-54 Reviewer Batch 2 (cbb7e0d1))
+  reviewedAt: '2026-12-15'
+  claimRevision: 2bca8ae312ff2576e04b80809375717c3bf353b87c282364f256698f36fbe7bf
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:37ab6e5847ff39956842059d8908ba39e95c6ffd0a094a325fca07729dd6e6a3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:37ab6e5847ff39956842059d8908ba39e95c6ffd0a094a325fca07729dd6e6a3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:37ab6e5847ff39956842059d8908ba39e95c6ffd0a094a325fca07729dd6e6a3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:37ab6e5847ff39956842059d8908ba39e95c6ffd0a094a325fca07729dd6e6a3
+  rationale: 'Independently reviewed and approved (pass 54): upgraded component cues (12/20 -> 20/20 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +53,24 @@ story:
   targetSelector: character[literal='響']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-97ff
-    occurrence: kvg:097ff-g6
-    labelClaim: visual-u97f3-sound
-    authoredForm: 音
+    occurrence: kvg:097ff-g3
+    labelClaim: visual-u4e61-zigzag-with-slash
+    authoredForm: 乡
+    crosswalk: null
+  - structure: kv-97ff
+    occurrence: kvg:097ff-g4
+    labelClaim: visual-u826e-boundary
+    authoredForm: 艮
     crosswalk: null
   - structure: kv-97ff
     occurrence: kvg:097ff-g5
     labelClaim: visual-u2ecf-ka-radical
     authoredForm: ⻏
     crosswalk: null
+  - structure: kv-97ff
+    occurrence: kvg:097ff-g6
+    labelClaim: visual-u97f3-sound
+    authoredForm: 音
+    crosswalk: null
   fiction: true
-  textRevision: 7edee58277bd51443def71caa14a0e4a5343e7abd29e400d2d7998ff9d5a82c6
+  textRevision: 7d3c46c7be1dfe9643dd962ded2976770486f78c64b7ff78e350bae8f1bf86b5

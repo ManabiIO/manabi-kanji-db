@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 縦
   codepoint: U+7E26
-revision: 14f094d3429ed1a83b9d874cf018d6a2d0683712305b39758750f240a918e4d9
-localizedRevision: f5a6f847024e800726f903a956b19a3ad770685d983a3b82fbae9c6d81a52656
+revision: 2a57518146b758b392dae310720cbefe4c304c507d8ed41aa4f40de899eeb444
+localizedRevision: d10e9ee1e870a2e7bb7afae43853a2966e0a4f6c866f2d73ee38d4e72e1eefec
 status: approved
-claimText: The builder holds a weight on a thread while I take a step back. From there I can see whether the wall
-  is vertical.
+claimText: Taking one careful step back from the hanging bolt of cloth, the tailor holds up a weighted thread to
+  verify that the stripes run dead vertical.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:07e26-g3; strokes=kvg:07e26-s7,kvg:07e26-s8,kvg:07e26-s9
+- reference: kanjivg-7e26
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07e26-g6; strokes=kvg:07e26-s12,kvg:07e26-s13,kvg:07e26-s14,kvg:07e26-s15,kvg:07e26-s16
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 14f094d3429ed1a83b9d874cf018d6a2d0683712305b39758750f240a918e4d9
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b222e45f02f6d48f84ffd1a21089bf427c8b2411751372fc4709232723e9b098|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b222e45f02f6d48f84ffd1a21089bf427c8b2411751372fc4709232723e9b098
-  rationale: The weighted thread provides a real vertical line and the step back makes it useful for comparison.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-52 Reviewer Batch 1 (ceb81994))
+  reviewedAt: '2026-12-15'
+  claimRevision: 2a57518146b758b392dae310720cbefe4c304c507d8ed41aa4f40de899eeb444
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b222e45f02f6d48f84ffd1a21089bf427c8b2411751372fc4709232723e9b098|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b222e45f02f6d48f84ffd1a21089bf427c8b2411751372fc4709232723e9b098|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b222e45f02f6d48f84ffd1a21089bf427c8b2411751372fc4709232723e9b098
+  rationale: 'Independently reviewed and approved (pass 52): upgraded component cues (9/16 -> 14/16 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u5f73-ka-radical
     authoredForm: 彳
     crosswalk: null
+  - structure: kv-7e26
+    occurrence: kvg:07e26-g6
+    labelClaim: visual-u758b-ka-radical
+    authoredForm: 疋
+    crosswalk: null
   fiction: true
-  textRevision: f5a6f847024e800726f903a956b19a3ad770685d983a3b82fbae9c6d81a52656
+  textRevision: d10e9ee1e870a2e7bb7afae43853a2966e0a4f6c866f2d73ee38d4e72e1eefec

@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 通
   codepoint: U+901A
-revision: ffb7318afc48369bf22694ab6ac6dfbefbd399008448f9de9f7d80613e488071
-localizedRevision: e9130bc01f99b0dbf905cda9cd002e0694abdb072e11dee00de8c2facf48ccff
+revision: dae6aae05b58b52cfdc69d5757c6c62d5544aa58bc62df4150c5fdc00ea4894a
+localizedRevision: f9ca75b78ec8854a3207284b518d7f35fedd5be316c8884dc2c936ff92802cac
 status: approved
-claimText: You can walk up to the turnstile all you like. To pass through, you have to use the brass token.
+claimText: During her morning walk along a narrow road with walls on both sides, she ducks beneath the stone arch
+  to pass through straight into the market square.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,18 +25,19 @@ evidence:
 - reference: kanjivg-901a
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0901a-g4; strokes=kvg:0901a-s10,kvg:0901a-s8,kvg:0901a-s9
+  selector: kvg:0901a-g1; strokes=kvg:0901a-s1,kvg:0901a-s2,kvg:0901a-s3,kvg:0901a-s4,kvg:0901a-s5,kvg:0901a-s6,kvg:0901a-s7
 - reference: kanjivg-901a
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0901a-g3; strokes=kvg:0901a-s3,kvg:0901a-s4,kvg:0901a-s5,kvg:0901a-s6,kvg:0901a-s7
+  selector: kvg:0901a-g4; strokes=kvg:0901a-s10,kvg:0901a-s8,kvg:0901a-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: ffb7318afc48369bf22694ab6ac6dfbefbd399008448f9de9f7d80613e488071
+  reviewer: Antigravity independent editorial reviewer agent (Pass-53 Reviewer Batch 1 (d06c75e8))
+  reviewedAt: '2026-12-15'
+  claimRevision: dae6aae05b58b52cfdc69d5757c6c62d5544aa58bc62df4150c5fdc00ea4894a
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7a3131ee562b0dd45cc7fdb67f459893be5903ca332c5af49725cca8658874b6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7a3131ee562b0dd45cc7fdb67f459893be5903ca332c5af49725cca8658874b6
-  rationale: Walking up to the turnstile and using a token changes approach into actual passage.
+  rationale: 'Independently reviewed and approved (pass 53): upgraded component cues (8/10 -> 10/10 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -43,14 +45,14 @@ story:
   targetSelector: character[literal='通']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-901a
+    occurrence: kvg:0901a-g1
+    labelClaim: visual-u752c-road-with-walls-on-both-sides
+    authoredForm: 甬
+    crosswalk: null
+  - structure: kv-901a
     occurrence: kvg:0901a-g4
     labelClaim: visual-u2ecc-walk
     authoredForm: ⻌
     crosswalk: null
-  - structure: kv-901a
-    occurrence: kvg:0901a-g3
-    labelClaim: visual-u7528-radical-cue
-    authoredForm: 用
-    crosswalk: null
   fiction: true
-  textRevision: e9130bc01f99b0dbf905cda9cd002e0694abdb072e11dee00de8c2facf48ccff
+  textRevision: f9ca75b78ec8854a3207284b518d7f35fedd5be316c8884dc2c936ff92802cac

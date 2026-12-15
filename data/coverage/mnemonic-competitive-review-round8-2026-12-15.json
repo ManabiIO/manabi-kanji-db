@@ -1,0 +1,50 @@
+{
+  "auditDate": "2026-12-15",
+  "round": 8,
+  "seed": "manabi-kanji-db-competitive-audit-round8-2026-12-15-pr73",
+  "database": "learner-pr73.sqlite",
+  "databaseSha256": "1f053bb2fd6816c8d68db16b74128805bc642a1a45f51a32509e350125d63082",
+  "excludedPriorRoundsCount": 192,
+  "sampleSize": 24,
+  "methodology": "Disjoint 24-character stratified random draw (10 joyo [4 joyo-g1-g3, 3 joyo-g4-g6, 3 joyo-g8], 8 frequent non-joyo ranks 1-1000, 6 extended non-joyo ranks 1001-1500) excluding all 192 Round 1-7 characters. Independently benchmarked against public WaniKani, KanjiDamage, Kanshudo, and Kanji Koohii pedagogical principles (zero competitor story text, setups, or signature hooks copied).",
+  "summary": {
+    "retained": 14,
+    "refined": 10,
+    "polished": 2,
+    "rewritten": 8,
+    "joyoRetained": 8,
+    "joyoTotal": 10,
+    "keyPatterns": [
+      "Overall retention rose to 14/24 (58.3%; Jōyō 8/10 = 80.0%, non-Jōyō 6/14 = 42.9%), with 8/8 full-coverage recent editorial-pass stories in the draw (孝, 拭, 綻, 吃, 噪, 颶, 脹, 剽) retained and zero Jōyō rewrites required.",
+      "Omitted bindable components with existing approved labels drove 7 of 8 rewrites (鍬 omits 火 of 秋; 糊 omits 古 and 月 of 胡; 囮 omits split 囗; 呻 omits 日 of 申; 曙 omits 者 of 署; 鑼 omits 罒+糸 of 羅; 鬚 omits full 髟 and 頁 of 須).",
+      "Both Jōyō refinements are targeted polishes: 主 (self-binding 主 -> 丶+王) and 官 (lower stacked chamber).",
+      "Next-wave systemic sweep targets: 13/42 split 囗 kanji, 7/7 unlabeled 韋 kanji, 6/9 申 kanji, 4/4 胡 kanji, 4/18 者 kanji, 4/40 頁 kanji, 3/3 秋 kanji, and 2/2 羅 derivative kanji."
+    ]
+  },
+  "entries": [
+    {"stratum": "joyo", "subStratum": "joyo-g1-g3", "character": "家", "verdict": "retain", "strokeCoverage": "10/10 (100%)", "targetMeaning": "house"},
+    {"stratum": "joyo", "subStratum": "joyo-g1-g3", "character": "主", "verdict": "polish", "strokeCoverage": "5/5 (100%)", "targetMeaning": "master"},
+    {"stratum": "joyo", "subStratum": "joyo-g1-g3", "character": "手", "verdict": "retain", "strokeCoverage": "4/4 (100%)", "targetMeaning": "hand"},
+    {"stratum": "joyo", "subStratum": "joyo-g1-g3", "character": "番", "verdict": "retain", "strokeCoverage": "12/12 (100%)", "targetMeaning": "turn"},
+    {"stratum": "joyo", "subStratum": "joyo-g4-g6", "character": "孝", "verdict": "retain", "strokeCoverage": "7/7 (100%)", "targetMeaning": "child's respect"},
+    {"stratum": "joyo", "subStratum": "joyo-g4-g6", "character": "官", "verdict": "polish", "strokeCoverage": "6/8 (75%)", "targetMeaning": "bureaucrat"},
+    {"stratum": "joyo", "subStratum": "joyo-g4-g6", "character": "続", "verdict": "retain", "strokeCoverage": "13/13 (100%)", "targetMeaning": "continue"},
+    {"stratum": "joyo", "subStratum": "joyo-g8", "character": "雷", "verdict": "retain", "strokeCoverage": "13/13 (100%)", "targetMeaning": "thunder"},
+    {"stratum": "joyo", "subStratum": "joyo-g8", "character": "拭", "verdict": "retain", "strokeCoverage": "9/9 (100%)", "targetMeaning": "wipe"},
+    {"stratum": "joyo", "subStratum": "joyo-g8", "character": "綻", "verdict": "retain", "strokeCoverage": "14/14 (100%)", "targetMeaning": "unravel"},
+    {"stratum": "freq-1-1000", "subStratum": "freq-1-1000", "character": "吃", "verdict": "retain", "strokeCoverage": "6/6 (100%)", "targetMeaning": "stammer"},
+    {"stratum": "freq-1-1000", "subStratum": "freq-1-1000", "character": "葦", "verdict": "rewrite", "strokeCoverage": "6/13 (46%)", "targetMeaning": "reed"},
+    {"stratum": "freq-1-1000", "subStratum": "freq-1-1000", "character": "鍬", "verdict": "rewrite", "strokeCoverage": "13/17 (76%)", "targetMeaning": "hoe with long blade at acute angle"},
+    {"stratum": "freq-1-1000", "subStratum": "freq-1-1000", "character": "糊", "verdict": "rewrite", "strokeCoverage": "9/15 (60%)", "targetMeaning": "paste"},
+    {"stratum": "freq-1-1000", "subStratum": "freq-1-1000", "character": "噪", "verdict": "retain", "strokeCoverage": "16/16 (100%)", "targetMeaning": "be noisy"},
+    {"stratum": "freq-1-1000", "subStratum": "freq-1-1000", "character": "牢", "verdict": "retain", "strokeCoverage": "7/7 (100%)", "targetMeaning": "jail"},
+    {"stratum": "freq-1-1000", "subStratum": "freq-1-1000", "character": "囮", "verdict": "rewrite", "strokeCoverage": "4/7 (57%)", "targetMeaning": "decoy"},
+    {"stratum": "freq-1-1000", "subStratum": "freq-1-1000", "character": "呻", "verdict": "rewrite", "strokeCoverage": "4/8 (50%)", "targetMeaning": "groan"},
+    {"stratum": "freq-1001-1500", "subStratum": "freq-1001-1500", "character": "曙", "verdict": "rewrite", "strokeCoverage": "9/17 (53%)", "targetMeaning": "dawn"},
+    {"stratum": "freq-1001-1500", "subStratum": "freq-1001-1500", "character": "颶", "verdict": "retain", "strokeCoverage": "17/17 (100%)", "targetMeaning": "storm"},
+    {"stratum": "freq-1001-1500", "subStratum": "freq-1001-1500", "character": "脹", "verdict": "retain", "strokeCoverage": "12/12 (100%)", "targetMeaning": "swell"},
+    {"stratum": "freq-1001-1500", "subStratum": "freq-1001-1500", "character": "鑼", "verdict": "rewrite", "strokeCoverage": "16/27 (59%)", "targetMeaning": "gong"},
+    {"stratum": "freq-1001-1500", "subStratum": "freq-1001-1500", "character": "剽", "verdict": "retain", "strokeCoverage": "13/13 (100%)", "targetMeaning": "threat"},
+    {"stratum": "freq-1001-1500", "subStratum": "freq-1001-1500", "character": "鬚", "verdict": "rewrite", "strokeCoverage": "6/22 (27%)", "targetMeaning": "beard"}
+  ]
+}

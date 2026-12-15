@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 躇
   codepoint: U+8E87
-revision: 2ed77aac523a8e0eeb23ec1506c2cfd55161f2b226943d51c6887dedbaadd6eb
-localizedRevision: 17aa23fece713598fd08cdf3eb24a5aad44fd95619c83db6dd3f5aa0eb31f781
+revision: 63d3786e7748eaf939336a3a63daf08b478421735d6302322ffd534f45ce3bc2
+localizedRevision: 2daadeb4dc5e6f673aef6db57bc5511b5c1b0fa4cd760d78c67a5c5d2cf91409
 status: approved
-claimText: My foot hovers above the tall grass when the blade nearest it moves. I hesitate before putting my weight
-  down.
+claimText: Hearing someone rustle in the tall roadside grass ahead, the hiker freezes one foot mid-stride and starts
+  to hesitate before stepping off the trail.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08e87-g4; strokes=kvg:08e87-s10,kvg:08e87-s8,kvg:08e87-s9
+- reference: kanjivg-8e87
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08e87-g5; strokes=kvg:08e87-s11,kvg:08e87-s12,kvg:08e87-s13,kvg:08e87-s14,kvg:08e87-s15,kvg:08e87-s16,kvg:08e87-s17,kvg:08e87-s18,kvg:08e87-s19
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 2ed77aac523a8e0eeb23ec1506c2cfd55161f2b226943d51c6887dedbaadd6eb
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c93dc75e1b3b31bc6d72a3f3ed7fec97d9316b6f62125757234accd2434b4ebe|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c93dc75e1b3b31bc6d72a3f3ed7fec97d9316b6f62125757234accd2434b4ebe
-  rationale: The stationary raised foot and movement in the grass capture the pause before deciding.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-51 Reviewer Batch 2 (0abbf35b))
+  reviewedAt: '2026-12-15'
+  claimRevision: 63d3786e7748eaf939336a3a63daf08b478421735d6302322ffd534f45ce3bc2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c93dc75e1b3b31bc6d72a3f3ed7fec97d9316b6f62125757234accd2434b4ebe|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c93dc75e1b3b31bc6d72a3f3ed7fec97d9316b6f62125757234accd2434b4ebe|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c93dc75e1b3b31bc6d72a3f3ed7fec97d9316b6f62125757234accd2434b4ebe
+  rationale: 'Independently reviewed and approved (pass 51): upgraded component cues (10/19 -> 19/19 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u8279-grass
     authoredForm: 艹
     crosswalk: null
+  - structure: kv-8e87
+    occurrence: kvg:08e87-g5
+    labelClaim: visual-u8005-someone
+    authoredForm: 者
+    crosswalk: null
   fiction: true
-  textRevision: 17aa23fece713598fd08cdf3eb24a5aad44fd95619c83db6dd3f5aa0eb31f781
+  textRevision: 2daadeb4dc5e6f673aef6db57bc5511b5c1b0fa4cd760d78c67a5c5d2cf91409

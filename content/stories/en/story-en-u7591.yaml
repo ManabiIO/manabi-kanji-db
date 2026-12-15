@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 疑
   codepoint: U+7591
-revision: 44f18ec4079c24157340c428f957ccc88e3a954a2e362c1cca80bcfe0756efa5
-localizedRevision: 99c7a3c4b5614be541aedd665adcb999572b34db6e63279d9ed2dca79da0bd5d
+revision: 215853130346292c9547efbaa539cce6b0668513906e448e21d687edabda22b1
+localizedRevision: 021e6d25a8cbce35fe60de10587d7f07086b36367033b82af1d888095c9227e7
 status: approved
-claimText: The cook says no arrow ever came through her kitchen. I hold up a bent spoon with an arrowhead stuck
-  in it. Now I have my doubts.
+claimText: Unrolling a bolt of cloth stamped with a katakana ma mark at the market, the buyer finds a bent arrow
+  and a heavy tin spoon hidden inside the core to fake its weight, and frowns in sharp doubt.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agents (/root/origins_b; revisions by /root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,22 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:07591-g3; strokes=kvg:07591-s3,kvg:07591-s4,kvg:07591-s5,kvg:07591-s6,kvg:07591-s7
+- reference: kanjivg-7591
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07591-g7; strokes=kvg:07591-s8,kvg:07591-s9
+- reference: kanjivg-7591
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:07591-g8; strokes=kvg:07591-s10,kvg:07591-s11,kvg:07591-s12,kvg:07591-s13,kvg:07591-s14
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 44f18ec4079c24157340c428f957ccc88e3a954a2e362c1cca80bcfe0756efa5
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6a640f33a7fa95146da0c4a32aefd675f53e23f708d771659be3324a8f580440|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6a640f33a7fa95146da0c4a32aefd675f53e23f708d771659be3324a8f580440
-  rationale: The arrowhead lodged in the spoon gives the narrator a specific reason to doubt the cook's claim.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-52 Reviewer Batch 1 (ceb81994))
+  reviewedAt: '2026-12-15'
+  claimRevision: 215853130346292c9547efbaa539cce6b0668513906e448e21d687edabda22b1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6a640f33a7fa95146da0c4a32aefd675f53e23f708d771659be3324a8f580440|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6a640f33a7fa95146da0c4a32aefd675f53e23f708d771659be3324a8f580440|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6a640f33a7fa95146da0c4a32aefd675f53e23f708d771659be3324a8f580440|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6a640f33a7fa95146da0c4a32aefd675f53e23f708d771659be3324a8f580440
+  rationale: 'Independently reviewed and approved (pass 52): upgraded component cues (7/14 -> 14/14 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +62,15 @@ story:
     labelClaim: visual-u77e2-radical-cue
     authoredForm: 矢
     crosswalk: null
+  - structure: kv-7591
+    occurrence: kvg:07591-g7
+    labelClaim: visual-u30de-katakana-ma
+    authoredForm: マ
+    crosswalk: null
+  - structure: kv-7591
+    occurrence: kvg:07591-g8
+    labelClaim: visual-u758b-ka-radical
+    authoredForm: 疋
+    crosswalk: null
   fiction: true
-  textRevision: 99c7a3c4b5614be541aedd665adcb999572b34db6e63279d9ed2dca79da0bd5d
+  textRevision: 021e6d25a8cbce35fe60de10587d7f07086b36367033b82af1d888095c9227e7

@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 端
   codepoint: U+7AEF
-revision: e4245ed2475b03ab8e2266393d1725153e9c89dd90e0e4d52880179a97223f5d
-localizedRevision: 407f5feda263d3801ecb036a6bd7d381a5d71608e924808e18c4088a0ff7ccc3
+revision: 42c52f21c758eb5efd85ece394265da58d05b3e9615656856079bcd4b211492f
+localizedRevision: 473d20cbccb02352ef19656f66f4f4e684ce38d6551d070fdfce1139f64182d4
 status: approved
-claimText: My guide makes me stand well back from the mountain's edge. The pebbles at my toes vanish without a sound.
+claimText: Gusts buffet the mountain ridge, and yet the surveyor manages to stand steady right at the narrow cliff’s
+  edge.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:07aef-g5; strokes=kvg:07aef-s6,kvg:07aef-s7,kvg:07aef-s8
+- reference: kanjivg-7aef
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07aef-g6; strokes=kvg:07aef-s10,kvg:07aef-s11,kvg:07aef-s12,kvg:07aef-s13,kvg:07aef-s14,kvg:07aef-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: e4245ed2475b03ab8e2266393d1725153e9c89dd90e0e4d52880179a97223f5d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0e18a9424467edee80f0c13f85ca1595e5248a27c32ac6bea7447c0bcb6646a3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0e18a9424467edee80f0c13f85ca1595e5248a27c32ac6bea7447c0bcb6646a3
-  rationale: Standing at the mountain’s drop and watching pebbles vanish locates the edge precisely.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-53 Reviewer Batch 1 (d06c75e8))
+  reviewedAt: '2026-12-15'
+  claimRevision: 42c52f21c758eb5efd85ece394265da58d05b3e9615656856079bcd4b211492f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0e18a9424467edee80f0c13f85ca1595e5248a27c32ac6bea7447c0bcb6646a3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0e18a9424467edee80f0c13f85ca1595e5248a27c32ac6bea7447c0bcb6646a3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0e18a9424467edee80f0c13f85ca1595e5248a27c32ac6bea7447c0bcb6646a3
+  rationale: 'Independently reviewed and approved (pass 53): upgraded component cues (8/14 -> 14/14 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -52,5 +58,10 @@ story:
     labelClaim: visual-u5c71-radical-cue
     authoredForm: 山
     crosswalk: null
+  - structure: kv-7aef
+    occurrence: kvg:07aef-g6
+    labelClaim: visual-u800c-and-yet
+    authoredForm: 而
+    crosswalk: null
   fiction: true
-  textRevision: 407f5feda263d3801ecb036a6bd7d381a5d71608e924808e18c4088a0ff7ccc3
+  textRevision: 473d20cbccb02352ef19656f66f4f4e684ce38d6551d070fdfce1139f64182d4

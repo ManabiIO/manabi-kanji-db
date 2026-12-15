@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 氈
   codepoint: U+6C08
-revision: c7c6d70c78518b65f1ef2f30c922b4cdab14eb1ab9f6d79042144d9a380ca533
-localizedRevision: dd1560059c441bc2b3c77e5a30006b3a47eec151e571d46065baab9ee78d7a65
+revision: 911d29dfe50a6af8868010cef963155ea94ca2a71595863c309bcd74537b009f
+localizedRevision: 22eeaf1b1947391e066e7f6d60051d361c90e6b00d5420b13cd5ff94c1cc9216
 status: approved
-claimText: At dawn I brush the cat hair off my woolen rug. By breakfast the cat has claimed it again.
+claimText: Pressing sheared sheep hair beneath a heavy wooden lid inside a round felting frame at dawn yields a
+  dense, warm woollen cloth rug.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,24 +25,43 @@ evidence:
 - reference: kanjivg-6c08
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:06c08-g8; strokes=kvg:06c08-s10,kvg:06c08-s11,kvg:06c08-s12,kvg:06c08-s13,kvg:06c08-s9
+  selector: kvg:06c08-g3; strokes=kvg:06c08-s1,kvg:06c08-s2
 - reference: kanjivg-6c08
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06c08-g4; strokes=kvg:06c08-s3,kvg:06c08-s4,kvg:06c08-s5,kvg:06c08-s6,kvg:06c08-s7,kvg:06c08-s8
+- reference: kanjivg-6c08
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06c08-g8; strokes=kvg:06c08-s10,kvg:06c08-s11,kvg:06c08-s12,kvg:06c08-s13,kvg:06c08-s9
+- reference: kanjivg-6c08
+  claimField: story.occurrences[3]
   supportType: exact-component-occurrence
   selector: kvg:06c08-g11; strokes=kvg:06c08-s14,kvg:06c08-s15,kvg:06c08-s16,kvg:06c08-s17
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: c7c6d70c78518b65f1ef2f30c922b4cdab14eb1ab9f6d79042144d9a380ca533
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c40d7e833c60eab2dbe71ac665389950fe2203ef329653d3fa9f8bb30b58cd32|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c40d7e833c60eab2dbe71ac665389950fe2203ef329653d3fa9f8bb30b58cd32
-  rationale: Dawn marks the cleaning, and the cat hair gives the woollen rug a specific recurring problem.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-52 Reviewer Batch 2 (7f998849))
+  reviewedAt: '2026-12-15'
+  claimRevision: 911d29dfe50a6af8868010cef963155ea94ca2a71595863c309bcd74537b009f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c40d7e833c60eab2dbe71ac665389950fe2203ef329653d3fa9f8bb30b58cd32|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c40d7e833c60eab2dbe71ac665389950fe2203ef329653d3fa9f8bb30b58cd32|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c40d7e833c60eab2dbe71ac665389950fe2203ef329653d3fa9f8bb30b58cd32|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c40d7e833c60eab2dbe71ac665389950fe2203ef329653d3fa9f8bb30b58cd32
+  rationale: 'Independently reviewed and approved (pass 52): upgraded component cues (9/17 -> 17/17 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='氈']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-6c08
+    occurrence: kvg:06c08-g3
+    labelClaim: visual-u4ea0-lid
+    authoredForm: 亠
+    crosswalk: null
+  - structure: kv-6c08
+    occurrence: kvg:06c08-g4
+    labelClaim: visual-u56de-round
+    authoredForm: 回
+    crosswalk: null
   - structure: kv-6c08
     occurrence: kvg:06c08-g8
     labelClaim: visual-u65e6-dawn
@@ -53,4 +73,4 @@ story:
     authoredForm: 毛
     crosswalk: null
   fiction: true
-  textRevision: dd1560059c441bc2b3c77e5a30006b3a47eec151e571d46065baab9ee78d7a65
+  textRevision: 22eeaf1b1947391e066e7f6d60051d361c90e6b00d5420b13cd5ff94c1cc9216

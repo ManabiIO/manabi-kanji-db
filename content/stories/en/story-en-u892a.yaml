@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 褪
   codepoint: U+892A
-revision: ab8dadd9d247d514faad4e6145bde97a96b78197c9670f4b46a1f628116326b9
-localizedRevision: d137bcf601e91a283542680cbee6ed68b6374e395c4982a29d2f8e509a765d4f
+revision: 65ca9605a6ff048da950e1a441d36f49f3fb3fcc86989ef46f8c61bee9959f69
+localizedRevision: c631384551a2ee1fdc7290114143cfdaa476da667d66e4b34389beee39a3b84b
 status: approved
-claimText: Her clothing hangs in bright sunlight day after day. By autumn the red dye has faded everywhere except
-  beneath the collar.
+claimText: Week after week of bright midday walks past the sunlit garden boundary leaves the crimson dye on her
+  linen clothing starting to fade.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,22 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:0892a-g1; strokes=kvg:0892a-s1,kvg:0892a-s2,kvg:0892a-s3,kvg:0892a-s4,kvg:0892a-s5
+- reference: kanjivg-892a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0892a-g3; strokes=kvg:0892a-s10,kvg:0892a-s11,kvg:0892a-s6,kvg:0892a-s7,kvg:0892a-s8,kvg:0892a-s9
+- reference: kanjivg-892a
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0892a-g4; strokes=kvg:0892a-s12,kvg:0892a-s13,kvg:0892a-s14,kvg:0892a-s15
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: ab8dadd9d247d514faad4e6145bde97a96b78197c9670f4b46a1f628116326b9
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cb6a45d2dde613fa72ea1cca4efbbe90b7b1bb2e513c4ba7cb9fb91f985f4182
-  rationale: The unfaded patch beneath the clothing’s collar shows what the original dye looked like.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-54 Reviewer Batch 2 (cbb7e0d1))
+  reviewedAt: '2026-12-15'
+  claimRevision: 65ca9605a6ff048da950e1a441d36f49f3fb3fcc86989ef46f8c61bee9959f69
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cb6a45d2dde613fa72ea1cca4efbbe90b7b1bb2e513c4ba7cb9fb91f985f4182|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cb6a45d2dde613fa72ea1cca4efbbe90b7b1bb2e513c4ba7cb9fb91f985f4182|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cb6a45d2dde613fa72ea1cca4efbbe90b7b1bb2e513c4ba7cb9fb91f985f4182
+  rationale: 'Independently reviewed and approved (pass 54): upgraded component cues (5/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,5 +53,15 @@ story:
     labelClaim: visual-u8863-radical-cue
     authoredForm: 衤
     crosswalk: null
+  - structure: kv-892a
+    occurrence: kvg:0892a-g3
+    labelClaim: visual-u826e-boundary
+    authoredForm: 艮
+    crosswalk: null
+  - structure: kv-892a
+    occurrence: kvg:0892a-g4
+    labelClaim: visual-u8fb6-walk
+    authoredForm: 辶
+    crosswalk: null
   fiction: true
-  textRevision: d137bcf601e91a283542680cbee6ed68b6374e395c4982a29d2f8e509a765d4f
+  textRevision: c631384551a2ee1fdc7290114143cfdaa476da667d66e4b34389beee39a3b84b

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 街
   codepoint: U+8857
-revision: 1f72be72d538d5bac3b5cd9dbb494e7d4f8e66b1d5981467f06b2b038051e501
-localizedRevision: 29529e085becf0af3300a96d90854c2a7fa0efc8ece7d5687a94541b72bae4e2
+revision: 909a0819f72e3d55dc07f150e907757563e02ea6ffa46e9741e332950f3ebb55
+localizedRevision: bd86c652bf8559d587c5797011704d0ab876e2b01206a3a868e0d92c0b116fe0
 status: approved
-claimText: With each lively step over two tightly packed layers of dark soil, shoppers stroll down the lantern-lit
-  market street.
+claimText: Packing two fresh layers of smooth soil where shoppers go back and forth between the lantern-hung shops
+  turns the muddy lane into a bustling market street.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,7 +25,7 @@ evidence:
 - reference: kanjivg-8857
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08857-g2; strokes=kvg:08857-s1,kvg:08857-s2,kvg:08857-s3
+  selector: kvg:08857-g1; strokes=kvg:08857-s1,kvg:08857-s2,kvg:08857-s3
 - reference: kanjivg-8857
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
@@ -34,13 +34,17 @@ evidence:
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:08857-g6; strokes=kvg:08857-s7,kvg:08857-s8,kvg:08857-s9
+- reference: kanjivg-8857
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:08857-g7; strokes=kvg:08857-s10,kvg:08857-s11,kvg:08857-s12
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (749a259d)
-  reviewedAt: '2026-12-14'
-  claimRevision: 1f72be72d538d5bac3b5cd9dbb494e7d4f8e66b1d5981467f06b2b038051e501
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c270678d01665dd352826325c8065ccca8c517cc965ae2d2db7ac88b6b4c133e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c270678d01665dd352826325c8065ccca8c517cc965ae2d2db7ac88b6b4c133e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c270678d01665dd352826325c8065ccca8c517cc965ae2d2db7ac88b6b4c133e
-  rationale: 'Independently reviewed and approved (pass 31): upgraded component cues (6/12 -> 9/12 strokes) and
+  reviewer: Antigravity independent editorial reviewer agent (Pass-52 Reviewer Batch 2 (7f998849))
+  reviewedAt: '2026-12-15'
+  claimRevision: 909a0819f72e3d55dc07f150e907757563e02ea6ffa46e9741e332950f3ebb55
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c270678d01665dd352826325c8065ccca8c517cc965ae2d2db7ac88b6b4c133e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c270678d01665dd352826325c8065ccca8c517cc965ae2d2db7ac88b6b4c133e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c270678d01665dd352826325c8065ccca8c517cc965ae2d2db7ac88b6b4c133e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c270678d01665dd352826325c8065ccca8c517cc965ae2d2db7ac88b6b4c133e
+  rationale: 'Independently reviewed and approved (pass 52): upgraded component cues (9/12 -> 12/12 strokes) and
     prose clarity.'
 story:
   locale: en
@@ -49,9 +53,9 @@ story:
   targetSelector: character[literal='街']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-8857
-    occurrence: kvg:08857-g2
-    labelClaim: visual-u5f73-ka-radical
-    authoredForm: 彳
+    occurrence: kvg:08857-g1
+    labelClaim: visual-u884c-ka-radical
+    authoredForm: 行
     crosswalk: null
   - structure: kv-8857
     occurrence: kvg:08857-g5
@@ -63,5 +67,10 @@ story:
     labelClaim: visual-u571f-soil
     authoredForm: 土
     crosswalk: null
+  - structure: kv-8857
+    occurrence: kvg:08857-g7
+    labelClaim: visual-u884c-ka-radical
+    authoredForm: 行
+    crosswalk: null
   fiction: true
-  textRevision: 29529e085becf0af3300a96d90854c2a7fa0efc8ece7d5687a94541b72bae4e2
+  textRevision: bd86c652bf8559d587c5797011704d0ab876e2b01206a3a868e0d92c0b116fe0
