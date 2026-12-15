@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 薬
   codepoint: U+85AC
-revision: aa4532258de95cef1523ea54d0f64f3c71fe2a87d5b2d4c7c38d7a92d81f51d5
-localizedRevision: fa2daca5eeee45d3f20bfa632a779d5546fcd1a7a71b29f9cbb92133e7959ddb
+revision: c8e290f7d22d9147d53a06ecf3bef9baeded80227d1d99ab7a4d07d534825dbf
+localizedRevision: ea32724c12c510441054eeecda83568163151302e12e407ed9e6fc2a2b848936
 status: approved
-claimText: The pharmacist dries grass from beneath a tree, then folds a pinch into each packet of medicine. The
-  patient brews it before bedtime.
+claimText: After grinding dried meadow grass and white willow bark from an old tree in a stone mortar, the apothecary
+  chills the brew over ice to make a soothing fever medicine.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-85ac
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:085ac-g4; strokes=kvg:085ac-s4,kvg:085ac-s5,kvg:085ac-s6,kvg:085ac-s7,kvg:085ac-s8
+- reference: kanjivg-85ac
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:085ac-g7; strokes=kvg:085ac-s10,kvg:085ac-s9
+- reference: kanjivg-85ac
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:085ac-g8; strokes=kvg:085ac-s13,kvg:085ac-s14,kvg:085ac-s15,kvg:085ac-s16
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: aa4532258de95cef1523ea54d0f64f3c71fe2a87d5b2d4c7c38d7a92d81f51d5
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:69adb1a236be403e2b74b42f0bbb5ec123f66f2c1b2671e4ed3d59392b126121|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:69adb1a236be403e2b74b42f0bbb5ec123f66f2c1b2671e4ed3d59392b126121
-  rationale: The plants beneath the tree become a specific fictional medicine prepared by the pharmacist.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-30 Story Reviewer (e59ba90f))
+  reviewedAt: '2026-12-14'
+  claimRevision: c8e290f7d22d9147d53a06ecf3bef9baeded80227d1d99ab7a4d07d534825dbf
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:69adb1a236be403e2b74b42f0bbb5ec123f66f2c1b2671e4ed3d59392b126121|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:69adb1a236be403e2b74b42f0bbb5ec123f66f2c1b2671e4ed3d59392b126121|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:69adb1a236be403e2b74b42f0bbb5ec123f66f2c1b2671e4ed3d59392b126121|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:69adb1a236be403e2b74b42f0bbb5ec123f66f2c1b2671e4ed3d59392b126121
+  rationale: 'Independently reviewed and approved (pass 30): upgraded component cues (7/16 -> 14/16 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 艹
     crosswalk: null
   - structure: kv-85ac
+    occurrence: kvg:085ac-g4
+    labelClaim: visual-u767d-white
+    authoredForm: 白
+    crosswalk: null
+  - structure: kv-85ac
+    occurrence: kvg:085ac-g7
+    labelClaim: visual-u51ab-ice
+    authoredForm: 冫
+    crosswalk: null
+  - structure: kv-85ac
     occurrence: kvg:085ac-g8
     labelClaim: visual-u6728-tree
     authoredForm: 木
     crosswalk: null
   fiction: true
-  textRevision: fa2daca5eeee45d3f20bfa632a779d5546fcd1a7a71b29f9cbb92133e7959ddb
+  textRevision: ea32724c12c510441054eeecda83568163151302e12e407ed9e6fc2a2b848936

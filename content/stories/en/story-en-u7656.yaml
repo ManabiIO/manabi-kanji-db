@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 癖
   codepoint: U+7656
-revision: 2d585847088008e53c6af780884707d9f93af8dce4997720efc1cddd78d9c126
-localizedRevision: 9602ec7069b267f2beb8bdcc3418953f4f82664f3a90b982cecaece618021662
+revision: be6d6923494974ab20aa33ad9f9f36d7b20f528cfe6007e7e639e78cb8b13e7d
+localizedRevision: 5deea54e7c3fc18ac43de1e8eb5517414dbbc0e8bfec4b9fb2e243623d415d1f
 status: approved
-claimText: After an illness, she keeps the habit of holding a thermometer in her mouth. Her family has to remind
-  her she’s well now.
+claimText: Ever since a winter sickness left his voice raspy, he has kept the quirky habit of standing beneath the
+  porch awning each morning to open his mouth and clear his throat ten times.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,27 @@ evidence:
 - reference: kanjivg-7656
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:07656-g5; strokes=kvg:07656-s6,kvg:07656-s7,kvg:07656-s8
+- reference: kanjivg-7656
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:07656-g6; strokes=kvg:07656-s10,kvg:07656-s11,kvg:07656-s9
+- reference: kanjivg-7656
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:07656-g8; strokes=kvg:07656-s12,kvg:07656-s13,kvg:07656-s14,kvg:07656-s15,kvg:07656-s16
+- reference: kanjivg-7656
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
+  selector: kvg:07656-g11; strokes=kvg:07656-s17,kvg:07656-s18
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 2d585847088008e53c6af780884707d9f93af8dce4997720efc1cddd78d9c126
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2fd9eaf5ac988f5436456e6f5cb5ed545a21dedf6216d25588bc0645423ad69|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2fd9eaf5ac988f5436456e6f5cb5ed545a21dedf6216d25588bc0645423ad69
-  rationale: The former sickness explains how the mouth's repeated thermometer routine became an enduring habit.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-25 Story Reviewer (61f7443f))
+  reviewedAt: '2026-12-14'
+  claimRevision: be6d6923494974ab20aa33ad9f9f36d7b20f528cfe6007e7e639e78cb8b13e7d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2fd9eaf5ac988f5436456e6f5cb5ed545a21dedf6216d25588bc0645423ad69|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2fd9eaf5ac988f5436456e6f5cb5ed545a21dedf6216d25588bc0645423ad69|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2fd9eaf5ac988f5436456e6f5cb5ed545a21dedf6216d25588bc0645423ad69|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2fd9eaf5ac988f5436456e6f5cb5ed545a21dedf6216d25588bc0645423ad69|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2fd9eaf5ac988f5436456e6f5cb5ed545a21dedf6216d25588bc0645423ad69
+  rationale: 'Independently reviewed and approved (pass 25): upgraded component cues (8/18 -> 18/18 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +62,24 @@ story:
     authoredForm: 疒
     crosswalk: null
   - structure: kv-7656
+    occurrence: kvg:07656-g5
+    labelClaim: visual-u5c38-ka-radical
+    authoredForm: 尸
+    crosswalk: null
+  - structure: kv-7656
     occurrence: kvg:07656-g6
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-7656
+    occurrence: kvg:07656-g8
+    labelClaim: visual-u7acb-ka-radical
+    authoredForm: 立
+    crosswalk: null
+  - structure: kv-7656
+    occurrence: kvg:07656-g11
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
   fiction: true
-  textRevision: 9602ec7069b267f2beb8bdcc3418953f4f82664f3a90b982cecaece618021662
+  textRevision: 5deea54e7c3fc18ac43de1e8eb5517414dbbc0e8bfec4b9fb2e243623d415d1f

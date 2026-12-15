@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 蕗
   codepoint: U+8557
-revision: 9c494ef5310a8bfdae4426872e87423b18ed7ab7f7c83a0196365929306df12d
-localizedRevision: ae1a5fec7ab95829789e3a6845ea63c5ecc352d4ec8cbc54012ed85930ac8bad
+revision: 07c5669c5248e620febb2a8ecb1f2e7e408d1605587a1ffc5994e3a4f3023007
+localizedRevision: 7b8faae7782d3ecf9c4fe72927a123c8cd513544340a88b18e4fea9a6a9a5310
 status: approved
-claimText: A butterbur leaf spreads over the grass like an umbrella. I put my foot beside it and the leaf is twice
-  as wide.
+claimText: Spreading wide like a green umbrella above the damp hillside grass, each broad butterbur leaf is large
+  enough to shelter a hiker’s muddy foot from the drizzle.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,14 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08557-g3; strokes=kvg:08557-s10,kvg:08557-s4,kvg:08557-s5,kvg:08557-s6,kvg:08557-s7,kvg:08557-s8,kvg:08557-s9
+- reference: kanjivg-8557
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08557-g5; strokes=kvg:08557-s11,kvg:08557-s12,kvg:08557-s13,kvg:08557-s14,kvg:08557-s15,kvg:08557-s16
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
+  reviewer: Antigravity independent editorial reviewer agent (Pass-25 Story Reviewer (61f7443f))
   reviewedAt: '2026-12-14'
-  claimRevision: 9c494ef5310a8bfdae4426872e87423b18ed7ab7f7c83a0196365929306df12d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e2e629f85fd91b583a8709e06afb655423195b4b9e26bfc79de1cccc24232e0d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e2e629f85fd91b583a8709e06afb655423195b4b9e26bfc79de1cccc24232e0d
-  rationale: Measuring an umbrella-wide leaf over the grass against a foot naturally uses both cues to retrieve
-    butterbur and contrasts with 躇.
+  claimRevision: 07c5669c5248e620febb2a8ecb1f2e7e408d1605587a1ffc5994e3a4f3023007
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e2e629f85fd91b583a8709e06afb655423195b4b9e26bfc79de1cccc24232e0d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e2e629f85fd91b583a8709e06afb655423195b4b9e26bfc79de1cccc24232e0d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e2e629f85fd91b583a8709e06afb655423195b4b9e26bfc79de1cccc24232e0d
+  rationale: 'Independently reviewed and approved (pass 25): upgraded component cues (10/16 -> 16/16 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -54,5 +58,10 @@ story:
     labelClaim: visual-u8db3-radical-cue
     authoredForm: 足
     crosswalk: null
+  - structure: kv-8557
+    occurrence: kvg:08557-g5
+    labelClaim: visual-u5404-each
+    authoredForm: 各
+    crosswalk: null
   fiction: true
-  textRevision: ae1a5fec7ab95829789e3a6845ea63c5ecc352d4ec8cbc54012ed85930ac8bad
+  textRevision: 7b8faae7782d3ecf9c4fe72927a123c8cd513544340a88b18e4fea9a6a9a5310

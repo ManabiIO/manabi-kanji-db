@@ -1,0 +1,48 @@
+{
+  "auditDate": "2026-12-14",
+  "round": 4,
+  "seed": "manabi-kanji-db-competitive-audit-round4-2026-12-14-pr69",
+  "database": "learner-pr69.sqlite",
+  "databaseSha256": "e912a802df00e08f7ab2b6ff2d37f4c6fdbf576761b4b9687cb09ccdaf4291d8",
+  "excludedPriorRoundsCount": 96,
+  "sampleSize": 24,
+  "methodology": "Disjoint 24-character stratified random draw (10 joyo, 8 frequent non-joyo ranks 1-1000, 6 extended non-joyo ranks 1001-1500) excluding all 96 Round 1-3 characters. Independently benchmarked against public WaniKani, KanjiDamage, Kanshudo, and Kanji Koohii pedagogical principles (zero competitor story text, setups, or signature hooks copied).",
+  "summary": {
+    "retained": 9,
+    "refined": 15,
+    "joyoRetained": 6,
+    "joyoTotal": 10,
+    "keyPatterns": [
+      "Omitted major components with existing approved labels drive 12 of the 15 refine verdicts (四 omits 囗; 漸 omits 斤; 癖 omits 尸/立/十 of 辟; 伸 omits 日 of 申; 涸 omits 囗 and 口 of 固; 萬 omits 田/冂; 怯 omits 土 of 去; 蕗 omits 各 of 路; 舜 omits 㐄 and 冖; 芙 binds nested 大 instead of full 夫; 摸 omits 日 and 大 of 莫; 鶯 binds only one of two 火 and omits 冖).",
+      "Partial-component binding directly causes exact cue-sequence and scene collisions (四/匹/先, 漸/漣, 癖/癌, 涸/汁, 萬/葛/藹, 怯/惨, 蕗/躇, 芙/葵).",
+      "Three full-coverage stories still needed targeted pedagogical fixes: 梢 contradicted Japanese こずえ ('treetops') by saying 'lowest branch'; 柏 lacked an oak-specific recall hook; and 已 lacked a visual anchor for its half-closed stroke distinguishing it from 己 and 巳.",
+      "All 9 retained stories (墳, 現, 昭, 沢, 甘, 謡, 嵩, 靱, 猜) achieved 87%-100% stroke coverage, zero distracting collisions, authentic Japanese sense alignment, and vivid idiomatic English."
+    ]
+  },
+  "entries": [
+    {"stratum": "joyo", "character": "墳", "verdict": "retain", "strokeCoverage": "13/15 (87%)", "targetMeaning": "tomb", "publicUrls": ["https://www.wanikani.com/kanji/墳", "https://www.kanshudo.com/kanji/墳", "https://kanji.koohii.com/"], "rationale": "Binds 土, 廾, 貝 at 87% with zero collisions and moving tomb imagery."},
+    {"stratum": "joyo", "character": "現", "verdict": "retain", "strokeCoverage": "11/11 (100%)", "targetMeaning": "present", "publicUrls": ["https://www.wanikani.com/kanji/現", "https://www.kanjidamage.com/", "https://kanji.koohii.com/"], "rationale": "Full 11/11 coverage honoring authentic 玉 ('jade') origin alongside 見 ('see')."},
+    {"stratum": "joyo", "character": "昭", "verdict": "retain", "strokeCoverage": "9/9 (100%)", "targetMeaning": "shining", "publicUrls": ["https://www.wanikani.com/kanji/昭", "https://www.kanjidamage.com/", "https://kanji.koohii.com/"], "rationale": "Full 9/9 coverage binding 日 + 召 with crisp curtain-call imagery."},
+    {"stratum": "joyo", "character": "四", "verdict": "refine", "strokeCoverage": "2/5 (40%)", "targetMeaning": "four", "publicUrls": ["https://www.wanikani.com/kanji/四", "https://www.kanjidamage.com/", "https://kanji.koohii.com/"], "rationale": "Omits split 囗 ('outer enclosure'), colliding with 匹 and 先.", "resolvedIn": "pass 25 (5/5 strokes)"},
+    {"stratum": "joyo", "character": "漸", "verdict": "refine", "strokeCoverage": "10/14 (71%)", "targetMeaning": "gradually advancing", "publicUrls": ["https://www.wanikani.com/kanji/漸", "https://www.kanshudo.com/kanji/漸", "https://kanji.koohii.com/"], "rationale": "Omits 斤 ('ax'), colliding in cues and scene with 漣.", "resolvedIn": "pass 25 (14/14 strokes)"},
+    {"stratum": "joyo", "character": "癖", "verdict": "refine", "strokeCoverage": "8/18 (44%)", "targetMeaning": "habit", "publicUrls": ["https://www.wanikani.com/kanji/癖", "https://www.kanjidamage.com/", "https://kanji.koohii.com/"], "rationale": "Omits 尸, 立, 十 of 辟, colliding with 癌.", "resolvedIn": "pass 25 (18/18 strokes)"},
+    {"stratum": "joyo", "character": "沢", "verdict": "retain", "strokeCoverage": "7/7 (100%)", "targetMeaning": "brilliance", "publicUrls": ["https://www.wanikani.com/kanji/沢", "https://www.kanjidamage.com/", "https://kanji.koohii.com/"], "rationale": "Full 7/7 coverage anchored to official Jōyō compound 光沢."},
+    {"stratum": "joyo", "character": "甘", "verdict": "retain", "strokeCoverage": "5/5 (100%)", "targetMeaning": "sweet", "publicUrls": ["https://www.wanikani.com/kanji/甘", "https://www.kanjidamage.com/", "https://kanji.koohii.com/"], "rationale": "Full 5/5 concrete pictogram imagery directly tracking the strokes."},
+    {"stratum": "joyo", "character": "謡", "verdict": "retain", "strokeCoverage": "16/16 (100%)", "targetMeaning": "song", "publicUrls": ["https://www.wanikani.com/kanji/謡", "https://www.kanshudo.com/kanji/謡", "https://kanji.koohii.com/"], "rationale": "Recently upgraded in Pass 14 to full 16/16 binding 言 + ⺤ + 缶."},
+    {"stratum": "joyo", "character": "伸", "verdict": "refine", "strokeCoverage": "3/7 (43%)", "targetMeaning": "stretch", "publicUrls": ["https://www.wanikani.com/kanji/伸", "https://www.kanjidamage.com/", "https://kanji.koohii.com/"], "rationale": "Omits 日 body of 申 and uses meta-calligraphic phrasing.", "resolvedIn": "pass 25 (7/7 strokes)"},
+    {"stratum": "freq-1-1000", "character": "涸", "verdict": "refine", "strokeCoverage": "5/11 (45%)", "targetMeaning": "dry up", "publicUrls": ["https://www.kanshudo.com/kanji/涸", "https://kanji.koohii.com/"], "rationale": "Omits 囗 and 口 of 固, colliding with 汁.", "resolvedIn": "pass 25 (11/11 strokes)"},
+    {"stratum": "freq-1-1000", "character": "梢", "verdict": "refine", "strokeCoverage": "11/11 (100%)", "targetMeaning": "twig", "publicUrls": ["https://www.kanshudo.com/kanji/梢", "https://kanji.koohii.com/"], "rationale": "Contradicts Japanese こずえ ('treetops') by describing 'lowest branch'.", "resolvedIn": "pass 25 (11/11 strokes)"},
+    {"stratum": "freq-1-1000", "character": "嵩", "verdict": "retain", "strokeCoverage": "13/13 (100%)", "targetMeaning": "grow bulky", "publicUrls": ["https://www.kanshudo.com/kanji/嵩", "https://kanji.koohii.com/"], "rationale": "Full 13/13 coverage cleanly grounded in modern 嵩む."},
+    {"stratum": "freq-1-1000", "character": "靱", "verdict": "retain", "strokeCoverage": "11/12 (92%)", "targetMeaning": "pliable", "publicUrls": ["https://www.kanshudo.com/kanji/靱", "https://kanji.koohii.com/"], "rationale": "Clean 11/12 coverage anchored in 強靱/靱帯."},
+    {"stratum": "freq-1-1000", "character": "萬", "verdict": "refine", "strokeCoverage": "7/12 (58%)", "targetMeaning": "ten thousand", "publicUrls": ["https://www.kanshudo.com/kanji/萬", "https://kanji.koohii.com/"], "rationale": "Omits lower 田/冂 strokes (colliding with 葛/藹) and forces 10x1000 arithmetic.", "resolvedIn": "pass 25 (10/12 strokes)"},
+    {"stratum": "freq-1-1000", "character": "猜", "verdict": "retain", "strokeCoverage": "11/11 (100%)", "targetMeaning": "jealousy", "publicUrls": ["https://www.kanshudo.com/kanji/猜", "https://kanji.koohii.com/"], "rationale": "Full 11/11 coverage with vivid, original jealousy scene."},
+    {"stratum": "freq-1-1000", "character": "柏", "verdict": "refine", "strokeCoverage": "9/9 (100%)", "targetMeaning": "oak", "publicUrls": ["https://www.kanshudo.com/kanji/柏", "https://kanji.koohii.com/"], "rationale": "Generic snowfall-and-fox scene lacked any oak-identifying recall hook.", "resolvedIn": "pass 25 (9/9 strokes)"},
+    {"stratum": "freq-1-1000", "character": "怯", "verdict": "refine", "strokeCoverage": "5/8 (63%)", "targetMeaning": "flinch", "publicUrls": ["https://www.kanjidamage.com/", "https://www.kanshudo.com/kanji/怯", "https://kanji.koohii.com/"], "rationale": "Omits 土 of 去, colliding in cues and 'private room' setting with 惨.", "resolvedIn": "pass 25 (8/8 strokes)"},
+    {"stratum": "freq-1001-1500", "character": "蕗", "verdict": "refine", "strokeCoverage": "10/16 (63%)", "targetMeaning": "butterbur", "publicUrls": ["https://www.kanshudo.com/kanji/蕗", "https://kanji.koohii.com/"], "rationale": "Omits 各 ('each') of 路, colliding with 躇.", "resolvedIn": "pass 25 (16/16 strokes)"},
+    {"stratum": "freq-1001-1500", "character": "已", "verdict": "refine", "strokeCoverage": "3/3 (100%)", "targetMeaning": "already", "publicUrls": ["https://www.kanshudo.com/kanji/已", "https://kanji.koohii.com/"], "rationale": "Lacked a visual cue for its half-closed left stroke distinguishing it from 己 and 巳.", "resolvedIn": "pass 25 (3/3 strokes)"},
+    {"stratum": "freq-1001-1500", "character": "舜", "verdict": "refine", "strokeCoverage": "7/13 (54%)", "targetMeaning": "rose of Sharon", "publicUrls": ["https://www.kanshudo.com/kanji/舜", "https://kanji.koohii.com/"], "rationale": "Omits 冖 ('shallow cover') and 㐄 ('crossed step').", "resolvedIn": "pass 25 (13/13 strokes)"},
+    {"stratum": "freq-1001-1500", "character": "芙", "verdict": "refine", "strokeCoverage": "6/7 (86%)", "targetMeaning": "lotus", "publicUrls": ["https://www.kanshudo.com/kanji/芙", "https://kanji.koohii.com/"], "rationale": "Bound nested 大 instead of full 夫 ('husband'), creating a near-clone of 葵.", "resolvedIn": "pass 25 (7/7 strokes)"},
+    {"stratum": "freq-1001-1500", "character": "摸", "verdict": "refine", "strokeCoverage": "6/13 (46%)", "targetMeaning": "search", "publicUrls": ["https://www.kanshudo.com/kanji/摸", "https://kanji.koohii.com/"], "rationale": "Omits 日 ('sun') and 大 ('big') of 莫.", "resolvedIn": "pass 25 (13/13 strokes)"},
+    {"stratum": "freq-1001-1500", "character": "鶯", "verdict": "refine", "strokeCoverage": "15/21 (71%)", "targetMeaning": "Japanese bush warbler", "publicUrls": ["https://www.kanshudo.com/kanji/鶯", "https://kanji.koohii.com/"], "rationale": "Bound only one of two side-by-side 火 fires and omitted 冖 ('shallow cover').", "resolvedIn": "pass 25 (21/21 strokes)"}
+  ]
+}

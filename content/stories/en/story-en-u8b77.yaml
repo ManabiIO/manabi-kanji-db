@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 護
   codepoint: U+8B77
-revision: 075bab85af4aab8d2d3a50713ccd302d53b3d5f595036f0a91a18f093cba881e
-localizedRevision: fd7947b7e152a6d6e6e6f664a583de761cb60c30bc3d37fbcb533685ccd8ef7e
+revision: 0a04d26748e3df6ab1b09e43000d3b3b553a1a39c19fcfe1a6cf601d971e3943
+localizedRevision: 6ca423efb67cb03a56c0dcdcb84941fb8add7976eec9fe85abb91360769a01be
 status: approved
-claimText: 'The small bird''s nest is at eye level. We protect it with three words painted on the gate: “Dogs on
-  leashes.”'
+claimText: Spotting a small bird nesting in the tall meadow grass again, the ranger posts clear warning words along
+  the trail to protect the chicks.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-8b77
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:08b77-g4; strokes=kvg:08b77-s10,kvg:08b77-s8,kvg:08b77-s9
+- reference: kanjivg-8b77
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:08b77-g6; strokes=kvg:08b77-s11,kvg:08b77-s12,kvg:08b77-s13,kvg:08b77-s14,kvg:08b77-s15,kvg:08b77-s16,kvg:08b77-s17,kvg:08b77-s18
+- reference: kanjivg-8b77
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:08b77-g8; strokes=kvg:08b77-s19,kvg:08b77-s20
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 075bab85af4aab8d2d3a50713ccd302d53b3d5f595036f0a91a18f093cba881e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f03d2f6e146956c33806d55bc9f09eed93a5958a30f05589e9a3e43fd04258ee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f03d2f6e146956c33806d55bc9f09eed93a5958a30f05589e9a3e43fd04258ee
-  rationale: Words on the gate lead visitors to leash dogs and protect the small bird’s nest.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-23 Story Reviewer (b5a7db74))
+  reviewedAt: '2026-12-14'
+  claimRevision: 0a04d26748e3df6ab1b09e43000d3b3b553a1a39c19fcfe1a6cf601d971e3943
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f03d2f6e146956c33806d55bc9f09eed93a5958a30f05589e9a3e43fd04258ee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f03d2f6e146956c33806d55bc9f09eed93a5958a30f05589e9a3e43fd04258ee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f03d2f6e146956c33806d55bc9f09eed93a5958a30f05589e9a3e43fd04258ee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f03d2f6e146956c33806d55bc9f09eed93a5958a30f05589e9a3e43fd04258ee
+  rationale: 'Independently reviewed and approved (pass 23): upgraded component cues (15/20 -> 20/20 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 言
     crosswalk: null
   - structure: kv-8b77
+    occurrence: kvg:08b77-g4
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
+    crosswalk: null
+  - structure: kv-8b77
     occurrence: kvg:08b77-g6
     labelClaim: visual-u96b9-radical-cue
     authoredForm: 隹
     crosswalk: null
+  - structure: kv-8b77
+    occurrence: kvg:08b77-g8
+    labelClaim: visual-u53c8-again
+    authoredForm: 又
+    crosswalk: null
   fiction: true
-  textRevision: fd7947b7e152a6d6e6e6f664a583de761cb60c30bc3d37fbcb533685ccd8ef7e
+  textRevision: 6ca423efb67cb03a56c0dcdcb84941fb8add7976eec9fe85abb91360769a01be

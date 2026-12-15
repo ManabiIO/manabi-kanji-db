@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 氷
   codepoint: U+6C37
-revision: 9859141d58f0ab12d79c76b9752d71101110d7eadffd58bd85e42043be98fc90
-localizedRevision: 7e256ac5daec3bafa0a0204153e5703f88c66a5321ddcdfe470fefb45dee2ce7
+revision: a153cd1f2a809aa2599bd880981856d762f7479612eee768bf7c76ca359c3bd2
+localizedRevision: 8a216716316967ee1d1b18550c0a30a8e709c92d1433d143fcf99cba635420ca
 status: approved
-claimText: A splash of water freezes in midair. I tap the little drop at the upper left. It breaks off in one hard
-  chip of ice.
+claimText: A cold splash of water hangs in midair as a single dot of frost lands on its edge, turning the liquid
+  into clear ice.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic editor
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,15 +25,23 @@ evidence:
 - reference: kanjivg-6c37
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:06c37-g1; strokes=kvg:06c37-s1
+- reference: kanjivg-6c37
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:06c37-g2; strokes=kvg:06c37-s2
+- reference: kanjivg-6c37
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06c37-g3; strokes=kvg:06c37-s3,kvg:06c37-s4,kvg:06c37-s5
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
+  reviewer: Antigravity independent editorial reviewer agent (Pass-21 Reviewer Batch 1 (dd00b52c))
   reviewedAt: '2026-12-14'
-  claimRevision: 9859141d58f0ab12d79c76b9752d71101110d7eadffd58bd85e42043be98fc90
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ed214a36be62543e4e350eaee4f0fd2305d11a017f5fc1f762f50d713e2311af
-  rationale: Locating the frozen drop specifically at the upper left sharpens glyph accuracy for ice while remaining
-    clearly distinct from neighbor 叉.
+  claimRevision: a153cd1f2a809aa2599bd880981856d762f7479612eee768bf7c76ca359c3bd2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ed214a36be62543e4e350eaee4f0fd2305d11a017f5fc1f762f50d713e2311af|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ed214a36be62543e4e350eaee4f0fd2305d11a017f5fc1f762f50d713e2311af|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ed214a36be62543e4e350eaee4f0fd2305d11a017f5fc1f762f50d713e2311af
+  rationale: 'Independently reviewed and approved (pass 21): upgraded component cues (1/5 -> 5/5 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -41,9 +49,19 @@ story:
   targetSelector: character[literal='氷']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-6c37
+    occurrence: kvg:06c37-g1
+    labelClaim: visual-u6c34-water
+    authoredForm: 水
+    crosswalk: null
+  - structure: kv-6c37
     occurrence: kvg:06c37-g2
     labelClaim: visual-u4e36-stroke-cue
     authoredForm: 丶
     crosswalk: null
+  - structure: kv-6c37
+    occurrence: kvg:06c37-g3
+    labelClaim: visual-u6c34-water
+    authoredForm: 水
+    crosswalk: null
   fiction: true
-  textRevision: 7e256ac5daec3bafa0a0204153e5703f88c66a5321ddcdfe470fefb45dee2ce7
+  textRevision: 8a216716316967ee1d1b18550c0a30a8e709c92d1433d143fcf99cba635420ca

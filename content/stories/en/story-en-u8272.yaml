@@ -5,18 +5,17 @@ subject:
   type: character
   literal: 色
   codepoint: U+8272
-revision: 247d482a1dd76917ffbcd976612e3365e8981ea2ef0f9530957eeca9e8e91619
-localizedRevision: bee26a874ff685e62253b55ab3f65839fc201842783df0b77ca2f0afa234ed14
+revision: b50dc3213044252770539dcbdeb43236ebcfc20aba87424990fa34766d441285
+localizedRevision: 41a097c1657c9eb158ca3ad4de50d7807cd0d17485ba895164a6ca22c6f437d0
 status: approved
-claimText: Each compartment of the divided box holds a glass pane with a curling pull tab. I hold one
-  pane to the window, then the other. The same snow looks blue through the first and pink through the
-  second.
+claimText: Lifting a dyed silk banner marked with a curled comma-design off a brass wrapping hook, the dyer checks
+  its deep indigo color in the morning sun.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/history_joyo)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,15 +25,19 @@ evidence:
 - reference: kanjivg-8272
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:08272-g1; strokes=kvg:08272-s1,kvg:08272-s2
+- reference: kanjivg-8272
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:08272-g2; strokes=kvg:08272-s3,kvg:08272-s4,kvg:08272-s5,kvg:08272-s6
 review:
   state: approved
-  reviewer: OpenAI Codex independent editorial reviewer (/root)
-  reviewedAt: '2026-12-04'
-  claimRevision: 247d482a1dd76917ffbcd976612e3365e8981ea2ef0f9530957eeca9e8e91619
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ccc1b9aaf45541b65fe016709172b019a35171ccb79b6cff37534487c05688bc
-  rationale: The changing colors of the same snow are caused by the panes in the divided box with curling
-    tabs. This removes the unsupported upper hook mapping.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-21 Reviewer Batch 1 (dd00b52c))
+  reviewedAt: '2026-12-14'
+  claimRevision: b50dc3213044252770539dcbdeb43236ebcfc20aba87424990fa34766d441285
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ccc1b9aaf45541b65fe016709172b019a35171ccb79b6cff37534487c05688bc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ccc1b9aaf45541b65fe016709172b019a35171ccb79b6cff37534487c05688bc
+  rationale: 'Independently reviewed and approved (pass 21): upgraded component cues (4/6 -> 6/6 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -42,9 +45,18 @@ story:
   targetSelector: character[literal='色']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-8272
+    occurrence: kvg:08272-g1
+    labelClaim: visual-u52f9-stroke-cue
+    authoredForm: 勹
+    crosswalk:
+      fromCodepoint: U+2008A
+      toCodepoint: U+52F9
+      sourceAttribute: original
+      reference: kanjivg-8272
+  - structure: kv-8272
     occurrence: kvg:08272-g2
-    labelClaim: visual-u5df4-priority-drawing
+    labelClaim: visual-u5df4-comma-design
     authoredForm: 巴
     crosswalk: null
   fiction: true
-  textRevision: bee26a874ff685e62253b55ab3f65839fc201842783df0b77ca2f0afa234ed14
+  textRevision: 41a097c1657c9eb158ca3ad4de50d7807cd0d17485ba895164a6ca22c6f437d0

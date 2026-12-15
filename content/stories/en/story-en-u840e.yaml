@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 萎
   codepoint: U+840E
-revision: bd2a8107cc70e5103992bd4498fca382a4a082986f025f9b3b32eacfb2a69522
-localizedRevision: f90a0c11e5a51eecdec3b1c96ba5f49232c3f556fbaabcac5104435508804487
+revision: 1934de74414dcb5520865de087196b660d8719aa2447a7ce3a43ed1575bc8466
+localizedRevision: 716f4a83b4d43f75771fc0cc370ceff103351c17026373f58b32302e49959517
 status: approved
-claimText: The grass withers first. When the grain beside it begins to droop as well, the farmer knows the drought
-  has reached the field.
+claimText: Walking past parched field grass during the dry spell, the farm woman sighs as the thirsty stalks of
+  grain droop and begin to wither.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0840e-g3; strokes=kvg:0840e-s4,kvg:0840e-s5,kvg:0840e-s6,kvg:0840e-s7,kvg:0840e-s8
+- reference: kanjivg-840e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0840e-g6; strokes=kvg:0840e-s10,kvg:0840e-s11,kvg:0840e-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: bd2a8107cc70e5103992bd4498fca382a4a082986f025f9b3b32eacfb2a69522
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a4eb578992f1dcd798d37ec96d621ec559dc563eb46708338237aecc13f32437|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a4eb578992f1dcd798d37ec96d621ec559dc563eb46708338237aecc13f32437
-  rationale: Grass and grain each droop as the drought spreads, showing withering.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-30 Story Reviewer (e59ba90f))
+  reviewedAt: '2026-12-14'
+  claimRevision: 1934de74414dcb5520865de087196b660d8719aa2447a7ce3a43ed1575bc8466
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a4eb578992f1dcd798d37ec96d621ec559dc563eb46708338237aecc13f32437|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a4eb578992f1dcd798d37ec96d621ec559dc563eb46708338237aecc13f32437|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a4eb578992f1dcd798d37ec96d621ec559dc563eb46708338237aecc13f32437
+  rationale: 'Independently reviewed and approved (pass 30): upgraded component cues (8/11 -> 11/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u79be-grain
     authoredForm: 禾
     crosswalk: null
+  - structure: kv-840e
+    occurrence: kvg:0840e-g6
+    labelClaim: visual-u5973-woman
+    authoredForm: 女
+    crosswalk: null
   fiction: true
-  textRevision: f90a0c11e5a51eecdec3b1c96ba5f49232c3f556fbaabcac5104435508804487
+  textRevision: 716f4a83b4d43f75771fc0cc370ceff103351c17026373f58b32302e49959517

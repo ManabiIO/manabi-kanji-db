@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 戚
   codepoint: U+621A
-revision: 84fa6764ff47a1322e7e9666d92eb790bbf9640350d4cf8df7588c4b708957fd
-localizedRevision: 0008acd3fd7ae8795774c8b02964a96c004c21481ff62506ce3c6caa65fc921d
+revision: 366eadd12d1d14598d61ba8562568cec6824082cb9b6a53c0f5538b9d40c4176
+localizedRevision: 2517aa43c3f03034af0701a167a9b5dbd5adc4bb49b982ba5355c509df1b10b3
 status: approved
-claimText: The family photograph was meant to be small. Every time the shutter clicks, another relative squeezes
-  in until the frame is all elbows.
+claimText: Drawing a New Year oracle slip beside a small heirloom spear displayed in the alcove, the visiting relatives
+  laugh together over the bright fortune it predicts.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,27 @@ evidence:
 - reference: kanjivg-621a
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:0621a-g3; strokes=kvg:0621a-s2
+- reference: kanjivg-621a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0621a-g7; strokes=kvg:0621a-s3,kvg:0621a-s4
+- reference: kanjivg-621a
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0621a-g9; strokes=kvg:0621a-s6,kvg:0621a-s7,kvg:0621a-s8
+- reference: kanjivg-621a
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:0621a-g11; strokes=kvg:0621a-s10,kvg:0621a-s11,kvg:0621a-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 84fa6764ff47a1322e7e9666d92eb790bbf9640350d4cf8df7588c4b708957fd
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a54a3e239f4680e608dd743865890bd311202c590568a721ea05476a7876aeb
-  rationale: The small photograph fills with successively more relatives.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-21 Reviewer Batch 2 (06028c58))
+  reviewedAt: '2026-12-14'
+  claimRevision: 366eadd12d1d14598d61ba8562568cec6824082cb9b6a53c0f5538b9d40c4176
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a54a3e239f4680e608dd743865890bd311202c590568a721ea05476a7876aeb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a54a3e239f4680e608dd743865890bd311202c590568a721ea05476a7876aeb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a54a3e239f4680e608dd743865890bd311202c590568a721ea05476a7876aeb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a54a3e239f4680e608dd743865890bd311202c590568a721ea05476a7876aeb
+  rationale: 'Independently reviewed and approved (pass 21): upgraded component cues (3/11 -> 9/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -40,9 +53,24 @@ story:
   targetSelector: character[literal='戚']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-621a
+    occurrence: kvg:0621a-g3
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
+  - structure: kv-621a
+    occurrence: kvg:0621a-g7
+    labelClaim: visual-u535c-ka-radical
+    authoredForm: 卜
+    crosswalk: null
+  - structure: kv-621a
     occurrence: kvg:0621a-g9
     labelClaim: visual-u5c0f-radical-cue
     authoredForm: 小
     crosswalk: null
+  - structure: kv-621a
+    occurrence: kvg:0621a-g11
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
   fiction: true
-  textRevision: 0008acd3fd7ae8795774c8b02964a96c004c21481ff62506ce3c6caa65fc921d
+  textRevision: 2517aa43c3f03034af0701a167a9b5dbd5adc4bb49b982ba5355c509df1b10b3

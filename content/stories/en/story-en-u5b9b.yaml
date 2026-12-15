@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 宛
   codepoint: U+5B9B
-revision: 98d09cb8627e6d6807a098c7d74116045064abf9b1b3dd490acd7ebc58ae332b
-localizedRevision: ba9d3bfd4e82700313ec1e926a5e3f37c077def5d3892b775e6f2143d19f7c96
+revision: d97425fac04e4c0da417267a25afc5d4910918540212b43561ffc73d4397f355
+localizedRevision: 7d704ca94eaf873ba53b7a3c31ec23802ef44265843e87792272caf6bba0159f
 status: approved
-claimText: At evening, I check the address on the envelope against the number under the roof. It’s the last house
-  on the route.
+claimText: Under a warm tiled roof in the quiet evening, she presses a wax seal onto the envelope and writes her
+  cousin’s street address in neat ink.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05b9b-g4; strokes=kvg:05b9b-s4,kvg:05b9b-s5,kvg:05b9b-s6
+- reference: kanjivg-5b9b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05b9b-g5; strokes=kvg:05b9b-s7,kvg:05b9b-s8
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 98d09cb8627e6d6807a098c7d74116045064abf9b1b3dd490acd7ebc58ae332b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a3c208d5032ff7398e099d4619d12a82321c90aa5200da07dade62159b29add3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a3c208d5032ff7398e099d4619d12a82321c90aa5200da07dade62159b29add3
-  rationale: At evening the roof's house number confirms the exact address written on the envelope.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-29 Story Reviewer (19c583c2))
+  reviewedAt: '2026-12-14'
+  claimRevision: d97425fac04e4c0da417267a25afc5d4910918540212b43561ffc73d4397f355
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a3c208d5032ff7398e099d4619d12a82321c90aa5200da07dade62159b29add3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a3c208d5032ff7398e099d4619d12a82321c90aa5200da07dade62159b29add3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a3c208d5032ff7398e099d4619d12a82321c90aa5200da07dade62159b29add3
+  rationale: 'Independently reviewed and approved (pass 29): upgraded component cues (6/8 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u5915-evening
     authoredForm: 夕
     crosswalk: null
+  - structure: kv-5b9b
+    occurrence: kvg:05b9b-g5
+    labelClaim: visual-u5369-ka-radical
+    authoredForm: 卩
+    crosswalk: null
   fiction: true
-  textRevision: ba9d3bfd4e82700313ec1e926a5e3f37c077def5d3892b775e6f2143d19f7c96
+  textRevision: 7d704ca94eaf873ba53b7a3c31ec23802ef44265843e87792272caf6bba0159f

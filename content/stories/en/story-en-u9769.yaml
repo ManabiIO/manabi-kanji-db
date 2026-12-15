@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 革
   codepoint: U+9769
-revision: e442b52ee37bd2d23937c97f516aa36f6fc89e07e5d4704a97bcd9f688bba285
-localizedRevision: 647f440c6b362a4d70d56b23dcd850e4ac4afe90f3570ad80d476c11c6e0b6ab
+revision: fed0e1d76ce6cba58f1917f9373e6d70c9325a0fecd416f1aa41accbc9719db0
+localizedRevision: 1c1a1e6be1e0f0d5b4ac69f31856b419ae969717708ca32b2a89f09690ca3988
 status: approved
-claimText: A shoemaker stretches leather across the mouths of ten boots. The last opening shrinks as the damp hide
-  dries.
+claimText: Holding brass tacks in his mouth so he can grab each one quickly, the saddler taps twenty of them along
+  the edge of the supple brown leather.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-9769
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09769-g4; strokes=kvg:09769-s5,kvg:09769-s6,kvg:09769-s7
+  selector: kvg:09769-g1; strokes=kvg:09769-s1,kvg:09769-s2,kvg:09769-s3,kvg:09769-s4
 - reference: kanjivg-9769
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09769-g2; strokes=kvg:09769-s1,kvg:09769-s2
+  selector: kvg:09769-g4; strokes=kvg:09769-s5,kvg:09769-s6,kvg:09769-s7
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: e442b52ee37bd2d23937c97f516aa36f6fc89e07e5d4704a97bcd9f688bba285
+  reviewer: Antigravity independent editorial reviewer agent (Pass-29 Story Reviewer (19c583c2))
+  reviewedAt: '2026-12-14'
+  claimRevision: fed0e1d76ce6cba58f1917f9373e6d70c9325a0fecd416f1aa41accbc9719db0
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f70e371e0e31289f5f92727abd5a00df277a148859b6c91a9927622bf3038eb2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f70e371e0e31289f5f92727abd5a00df277a148859b6c91a9927622bf3038eb2
-  rationale: Wet leather stretches over the mouths of the ten boots and changes shape as it dries.
+  rationale: 'Independently reviewed and approved (pass 29): upgraded component cues (5/9 -> 7/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='革']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9769
+    occurrence: kvg:09769-g1
+    labelClaim: visual-u5eff-twenty
+    authoredForm: 廿
+    crosswalk: null
+  - structure: kv-9769
     occurrence: kvg:09769-g4
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
-  - structure: kv-9769
-    occurrence: kvg:09769-g2
-    labelClaim: visual-u5341-ten
-    authoredForm: 十
-    crosswalk: null
   fiction: true
-  textRevision: 647f440c6b362a4d70d56b23dcd850e4ac4afe90f3570ad80d476c11c6e0b6ab
+  textRevision: 1c1a1e6be1e0f0d5b4ac69f31856b419ae969717708ca32b2a89f09690ca3988

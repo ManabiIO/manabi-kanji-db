@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 勇
   codepoint: U+52C7
-revision: 7db1290f108a64e00d20f0d4456166b1fc1032cb5100c40593a22309c97e88c2
-localizedRevision: 46973e6b4818e0739f5674f86dbf907d58ed4c68751967d44f6a844aa5fda76f
+revision: b0ab97c9d0b51fe4ef4076918c4d78f55af910c07116f6b3883b8fb700a743fd
+localizedRevision: b029efd92e706a877b3cf9682a1bd225bef3002206e0f8eaadbe8e9a836ac01f
 status: approved
-claimText: Villagers chalk マ on the fence to mark the path beside the flooded rice field. A volunteer follows it
-  into the mud to bring back a stranded calf. Even with shaking knees, she keeps going.
+claimText: Seeing a katakana ma warning sign posted beside the flooded rice field, a volunteer summons every ounce
+  of strength and courage to wade in and clear the sluice.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,14 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:052c7-g3; strokes=kvg:052c7-s3,kvg:052c7-s4,kvg:052c7-s5,kvg:052c7-s6,kvg:052c7-s7
+- reference: kanjivg-52c7
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:052c7-g4; strokes=kvg:052c7-s8,kvg:052c7-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 7db1290f108a64e00d20f0d4456166b1fc1032cb5100c40593a22309c97e88c2
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0d3c5dad6c90cdbc78befc5c3fd2eafabfe16b10750c9e9602c6df6ff6688b69|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0d3c5dad6c90cdbc78befc5c3fd2eafabfe16b10750c9e9602c6df6ff6688b69
-  rationale: The agreed symbol maps a route beside the rice field, and the volunteer chooses to continue despite
-    her visible fear.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-22 Story Reviewer (e6d849c8))
+  reviewedAt: '2026-12-14'
+  claimRevision: b0ab97c9d0b51fe4ef4076918c4d78f55af910c07116f6b3883b8fb700a743fd
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0d3c5dad6c90cdbc78befc5c3fd2eafabfe16b10750c9e9602c6df6ff6688b69|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0d3c5dad6c90cdbc78befc5c3fd2eafabfe16b10750c9e9602c6df6ff6688b69|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0d3c5dad6c90cdbc78befc5c3fd2eafabfe16b10750c9e9602c6df6ff6688b69
+  rationale: 'Independently reviewed and approved (pass 22): upgraded component cues (7/9 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -54,5 +58,10 @@ story:
     labelClaim: visual-u7530-rice-field
     authoredForm: 田
     crosswalk: null
+  - structure: kv-52c7
+    occurrence: kvg:052c7-g4
+    labelClaim: visual-u529b-strength
+    authoredForm: 力
+    crosswalk: null
   fiction: true
-  textRevision: 46973e6b4818e0739f5674f86dbf907d58ed4c68751967d44f6a844aa5fda76f
+  textRevision: b029efd92e706a877b3cf9682a1bd225bef3002206e0f8eaadbe8e9a836ac01f

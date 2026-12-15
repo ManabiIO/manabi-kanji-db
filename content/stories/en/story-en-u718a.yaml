@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 熊
   codepoint: U+718A
-revision: ff4596cab887bd563c74ede15680c417a06ec4f834158ce3d6e4f9c83a2f1af7
-localizedRevision: 06c4da9cb2da29d23741b885135789fba02dbf4ec66833ef1cdaadd007466c39
+revision: 7014bc2c048465f8b5f0e7083228f8d1ee97831a31dac7035dc0d0f18ced75f0
+localizedRevision: c9f65fc1f0a37e09688fc1f0a95d8ff3265966dbed481e5f617e16dba7c92a04
 status: approved
-claimText: Moonlight reveals a bear sitting beyond the fire. It watches the sparks rise, then turns its round ears
-  toward the river.
+claimText: Under a bright moon, a huge brown bear wanders into our private clearing beside the dying fire and licks
+  honey off two forgotten spoons.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,31 @@ evidence:
 - reference: kanjivg-718a
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0718a-g8; strokes=kvg:0718a-s11,kvg:0718a-s12,kvg:0718a-s13,kvg:0718a-s14
+  selector: kvg:0718a-g3; strokes=kvg:0718a-s1,kvg:0718a-s2
 - reference: kanjivg-718a
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0718a-g4; strokes=kvg:0718a-s3,kvg:0718a-s4,kvg:0718a-s5,kvg:0718a-s6
+- reference: kanjivg-718a
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0718a-g6; strokes=kvg:0718a-s7,kvg:0718a-s8
+- reference: kanjivg-718a
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:0718a-g7; strokes=kvg:0718a-s10,kvg:0718a-s9
+- reference: kanjivg-718a
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
+  selector: kvg:0718a-g8; strokes=kvg:0718a-s11,kvg:0718a-s12,kvg:0718a-s13,kvg:0718a-s14
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: ff4596cab887bd563c74ede15680c417a06ec4f834158ce3d6e4f9c83a2f1af7
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8f830f4bd9ceb72a0f6d60f8d06103b7ff4ae672d03dd42bd578c5dbf6a1961c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8f830f4bd9ceb72a0f6d60f8d06103b7ff4ae672d03dd42bd578c5dbf6a1961c
-  rationale: Moonlight reveals the bear behind the fire, and the round ears complete its distinctive silhouette.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-29 Story Reviewer (19c583c2))
+  reviewedAt: '2026-12-14'
+  claimRevision: 7014bc2c048465f8b5f0e7083228f8d1ee97831a31dac7035dc0d0f18ced75f0
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8f830f4bd9ceb72a0f6d60f8d06103b7ff4ae672d03dd42bd578c5dbf6a1961c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8f830f4bd9ceb72a0f6d60f8d06103b7ff4ae672d03dd42bd578c5dbf6a1961c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8f830f4bd9ceb72a0f6d60f8d06103b7ff4ae672d03dd42bd578c5dbf6a1961c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8f830f4bd9ceb72a0f6d60f8d06103b7ff4ae672d03dd42bd578c5dbf6a1961c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8f830f4bd9ceb72a0f6d60f8d06103b7ff4ae672d03dd42bd578c5dbf6a1961c
+  rationale: 'Independently reviewed and approved (pass 29): upgraded component cues (8/14 -> 14/14 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +57,29 @@ story:
   targetSelector: character[literal='熊']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-718a
-    occurrence: kvg:0718a-g8
-    labelClaim: visual-u706c-fire
-    authoredForm: 灬
+    occurrence: kvg:0718a-g3
+    labelClaim: visual-u53b6-private
+    authoredForm: 厶
     crosswalk: null
   - structure: kv-718a
     occurrence: kvg:0718a-g4
     labelClaim: visual-u6708-moon
     authoredForm: 月
     crosswalk: null
+  - structure: kv-718a
+    occurrence: kvg:0718a-g6
+    labelClaim: visual-u5315-spoon
+    authoredForm: 匕
+    crosswalk: null
+  - structure: kv-718a
+    occurrence: kvg:0718a-g7
+    labelClaim: visual-u5315-spoon
+    authoredForm: 匕
+    crosswalk: null
+  - structure: kv-718a
+    occurrence: kvg:0718a-g8
+    labelClaim: visual-u706c-fire
+    authoredForm: 灬
+    crosswalk: null
   fiction: true
-  textRevision: 06c4da9cb2da29d23741b885135789fba02dbf4ec66833ef1cdaadd007466c39
+  textRevision: c9f65fc1f0a37e09688fc1f0a95d8ff3265966dbed481e5f617e16dba7c92a04

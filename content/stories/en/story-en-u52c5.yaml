@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 勅
   codepoint: U+52C5
-revision: 368010e83e72de985f12c76dd4ac1ec24c5dfe0762acae2d1fdf73b4da48afc6
-localizedRevision: 16b045d033834163379d65686c85b44dd0387245ccf5057ba88fe26be34170eb
+revision: f6857587c97867e5874d5bc74f8b8791d9bfe0849afc84d19ee5865b4a932015
+localizedRevision: 7d794d242583aa8bbb5dc7a759cb407e005f2bc3d49995112e5be5badcd78032
 status: approved
-claimText: The emperor speaks the order himself. The strength of his voice sends the whole court to its feet before
-  the herald can repeat it.
+claimText: Carrying a silk-wrapped bundle of sealed scrolls backed by the full strength of the throne, the envoy
+  proclaims a formal imperial order in the square.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-52c5
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:052c5-g5; strokes=kvg:052c5-s8,kvg:052c5-s9
+  selector: kvg:052c5-g1; strokes=kvg:052c5-s1,kvg:052c5-s2,kvg:052c5-s3,kvg:052c5-s4,kvg:052c5-s5,kvg:052c5-s6,kvg:052c5-s7
 - reference: kanjivg-52c5
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:052c5-g3; strokes=kvg:052c5-s2,kvg:052c5-s3,kvg:052c5-s4
+  selector: kvg:052c5-g5; strokes=kvg:052c5-s8,kvg:052c5-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 368010e83e72de985f12c76dd4ac1ec24c5dfe0762acae2d1fdf73b4da48afc6
+  reviewer: Antigravity independent editorial reviewer agent (Pass-27 Story Reviewer Batch 1 (2e3d6aac))
+  reviewedAt: '2026-12-14'
+  claimRevision: f6857587c97867e5874d5bc74f8b8791d9bfe0849afc84d19ee5865b4a932015
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:07286dd61c48ba19c58bf8272fa2daf64fa2faba57722107e3a3008807b0870d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:07286dd61c48ba19c58bf8272fa2daf64fa2faba57722107e3a3008807b0870d
-  rationale: The emperor’s words and forceful voice move the entire court before a herald repeats the order.
+  rationale: 'Independently reviewed and approved (pass 27): upgraded component cues (5/9 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='勅']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-52c5
+    occurrence: kvg:052c5-g1
+    labelClaim: visual-u675f-bundle
+    authoredForm: 束
+    crosswalk: null
+  - structure: kv-52c5
     occurrence: kvg:052c5-g5
     labelClaim: visual-u529b-strength
     authoredForm: 力
     crosswalk: null
-  - structure: kv-52c5
-    occurrence: kvg:052c5-g3
-    labelClaim: visual-u53e3-mouth
-    authoredForm: 口
-    crosswalk: null
   fiction: true
-  textRevision: 16b045d033834163379d65686c85b44dd0387245ccf5057ba88fe26be34170eb
+  textRevision: 7d794d242583aa8bbb5dc7a759cb407e005f2bc3d49995112e5be5badcd78032

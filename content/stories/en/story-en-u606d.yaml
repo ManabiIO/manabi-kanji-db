@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 恭
   codepoint: U+606D
-revision: a3ca7e60cabae8ced6c2a65f62e406b8e6dd0d0730496e65dd5954852f3dadd5
-localizedRevision: 95afc61fdf17a561156519ce29a36399760816685473153a79a6858d06f87fa2
+revision: 51fcaf148b827ff82b0f2b503ae1b89af2af4ec8b19a66b9bd04c034d14a0a3f
+localizedRevision: 1f2bc62fcc07113b1f9e03f5a6d9cd9da6e623d7ab6bcad0e4ff85126c4a8804
 status: approved
-claimText: At the memorial, eight friends bow and touch their hearts. They stay silent until the bereaved family
-  raises its heads.
+claimText: Standing together with humble hearts as the retired master enters the dojo, the students bow deeply out
+  of genuine respect.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-606d
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0606d-g4; strokes=kvg:0606d-s10,kvg:0606d-s7,kvg:0606d-s8,kvg:0606d-s9
+  selector: kvg:0606d-g1; strokes=kvg:0606d-s1,kvg:0606d-s2,kvg:0606d-s3,kvg:0606d-s4,kvg:0606d-s5,kvg:0606d-s6
 - reference: kanjivg-606d
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0606d-g3; strokes=kvg:0606d-s5,kvg:0606d-s6
+  selector: kvg:0606d-g4; strokes=kvg:0606d-s10,kvg:0606d-s7,kvg:0606d-s8,kvg:0606d-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: a3ca7e60cabae8ced6c2a65f62e406b8e6dd0d0730496e65dd5954852f3dadd5
+  reviewer: Antigravity independent editorial reviewer agent (Pass-27 Story Reviewer Batch 1 (2e3d6aac))
+  reviewedAt: '2026-12-14'
+  claimRevision: 51fcaf148b827ff82b0f2b503ae1b89af2af4ec8b19a66b9bd04c034d14a0a3f
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2fbc92c033c34e4ec0db401c2ed3753d059798f0678865edfc35efdbb9826a91|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2fbc92c033c34e4ec0db401c2ed3753d059798f0678865edfc35efdbb9826a91
-  rationale: Eight friends touch their hearts and wait to rise, showing respect through deliberate restraint.
+  rationale: 'Independently reviewed and approved (pass 27): upgraded component cues (6/10 -> 10/10 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,18 @@ story:
   targetSelector: character[literal='恭']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-606d
-    occurrence: kvg:0606d-g4
-    labelClaim: visual-u2e97-ka-radical
-    authoredForm: ⺗
+    occurrence: kvg:0606d-g1
+    labelClaim: visual-u5171-together
+    authoredForm: 共
     crosswalk: null
   - structure: kv-606d
-    occurrence: kvg:0606d-g3
-    labelClaim: visual-u516b-eight
-    authoredForm: 八
-    crosswalk: null
+    occurrence: kvg:0606d-g4
+    labelClaim: visual-u5fc3-heart
+    authoredForm: 心
+    crosswalk:
+      fromCodepoint: U+2E97
+      toCodepoint: U+5FC3
+      sourceAttribute: original
+      reference: kanjivg-606d
   fiction: true
-  textRevision: 95afc61fdf17a561156519ce29a36399760816685473153a79a6858d06f87fa2
+  textRevision: 1f2bc62fcc07113b1f9e03f5a6d9cd9da6e623d7ab6bcad0e4ff85126c4a8804

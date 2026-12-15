@@ -5,11 +5,11 @@ subject:
   type: character
   literal: 髪
   codepoint: U+9AEA
-revision: f75afa179c22c3348f8cc0216cf85fced99442dae83ba8a31524e3ee894ce08e
-localizedRevision: aceec61bf8ed7cb5c18af94d6f8338fb516943f4942c165c045771ffa49f35a3
+revision: 2eafac77fc55f78e634257acb586cab5bf6ece04274dbc3559464a92da84e69e
+localizedRevision: 3ede04222c5864f5c325cb72c0c905923af7127242fda86fc44bb929f6904580
 status: approved
-claimText: She brushes her short hair smoothly off her forehead, only for a brisk coastal gust to blow the wisps
-  across her brow—forcing her to brush her hair back again and pin it neatly in place.
+claimText: After cutting her long braid into neat short hair last summer, she brushes the glossy strands crowning
+  her head as they grow past her shoulders again.
 targetLanguage: ja
 locale: en
 author:
@@ -25,25 +25,34 @@ evidence:
 - reference: kanjivg-9aea
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09aea-g4; strokes=kvg:09aea-s10,kvg:09aea-s8,kvg:09aea-s9
+  selector: kvg:09aea-g2; strokes=kvg:09aea-s1,kvg:09aea-s2,kvg:09aea-s3,kvg:09aea-s4,kvg:09aea-s5,kvg:09aea-s6,kvg:09aea-s7
 - reference: kanjivg-9aea
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09aea-g4; strokes=kvg:09aea-s10,kvg:09aea-s8,kvg:09aea-s9
+- reference: kanjivg-9aea
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:09aea-g6; strokes=kvg:09aea-s13,kvg:09aea-s14
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 6)
+  reviewer: Antigravity independent editorial reviewer agent (Pass-30 Story Reviewer (e59ba90f))
   reviewedAt: '2026-12-14'
-  claimRevision: f75afa179c22c3348f8cc0216cf85fced99442dae83ba8a31524e3ee894ce08e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3c162a45310e3a82f89f4f042eb04386b403ade39723677d4ac72c04008b6b60|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3c162a45310e3a82f89f4f042eb04386b403ade39723677d4ac72c04008b6b60
-  rationale: Replaces the stilted dictionary-gloss phrasing with natural, idiomatic English that establishes a prior
-    brushing for 'again' and cleanly retrieves head hair.
+  claimRevision: 2eafac77fc55f78e634257acb586cab5bf6ece04274dbc3559464a92da84e69e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3c162a45310e3a82f89f4f042eb04386b403ade39723677d4ac72c04008b6b60|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3c162a45310e3a82f89f4f042eb04386b403ade39723677d4ac72c04008b6b60|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3c162a45310e3a82f89f4f042eb04386b403ade39723677d4ac72c04008b6b60
+  rationale: 'Independently reviewed and approved (pass 30): upgraded component cues (5/14 -> 12/14 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='髪']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-9aea
+    occurrence: kvg:09aea-g2
+    labelClaim: visual-u9577-long
+    authoredForm: 長
+    crosswalk: null
   - structure: kv-9aea
     occurrence: kvg:09aea-g4
     labelClaim: visual-u5f61-short-hair
@@ -55,4 +64,4 @@ story:
     authoredForm: 又
     crosswalk: null
   fiction: true
-  textRevision: aceec61bf8ed7cb5c18af94d6f8338fb516943f4942c165c045771ffa49f35a3
+  textRevision: 3ede04222c5864f5c325cb72c0c905923af7127242fda86fc44bb929f6904580

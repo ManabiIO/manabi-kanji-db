@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 萬
   codepoint: U+842C
-revision: dce7552d152a6535a6630e639355ae6315fc8a5e86433618c20774cefe2af198
-localizedRevision: 524f15fcfbb5e156c43afc2557db96fc2e7fb49eded00f5e1c0f908d81cf4410
+revision: 0cc0314acac523550e8109d1295f38b09da529bb5226f03a5232cfe7dc7e063b
+localizedRevision: 1698bc8c404c7c850c9e6bb17d17e9ba4f40204d759de259722c6c1a1660234a
 status: approved
-claimText: At sunrise, the groundskeeper opens ten sections of the grass stadium. Each section has one
-  thousand seats. By kickoff every seat is taken.
+claimText: Peering through the wooden gate frame open at the bottom across a wide border of grass and a single golden
+  rice field, the farmer admires ten thousand ripe stalks rippling in the wind.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root/history_joyo)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,23 @@ evidence:
 - reference: kanjivg-842c
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0842c-g3; strokes=kvg:0842c-s4,kvg:0842c-s5,kvg:0842c-s6,kvg:0842c-s7
+  selector: kvg:0842c-g4; strokes=kvg:0842c-s4,kvg:0842c-s5,kvg:0842c-s6,kvg:0842c-s7
+- reference: kanjivg-842c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0842c-g6; strokes=kvg:0842c-s8,kvg:0842c-s9
+- reference: kanjivg-842c
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:0842c-g7; strokes=kvg:0842c-s10
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic reviewer (/root/random_sample)
-  reviewedAt: '2026-12-04'
-  claimRevision: dce7552d152a6535a6630e639355ae6315fc8a5e86433618c20774cefe2af198
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa8aebe01c75efe911e6c908b0bf667c7d54d5f783b455d124a840ea17a9d03c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa8aebe01c75efe911e6c908b0bf667c7d54d5f783b455d124a840ea17a9d03c
-  rationale: Ten sections times a thousand seats yields the number unambiguously once every seat is filled.
-    The grass and sunrise supply conventional cues for the top 艹 and exact nested 日 shape.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-25 Story Reviewer (61f7443f))
+  reviewedAt: '2026-12-14'
+  claimRevision: 0cc0314acac523550e8109d1295f38b09da529bb5226f03a5232cfe7dc7e063b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa8aebe01c75efe911e6c908b0bf667c7d54d5f783b455d124a840ea17a9d03c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa8aebe01c75efe911e6c908b0bf667c7d54d5f783b455d124a840ea17a9d03c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa8aebe01c75efe911e6c908b0bf667c7d54d5f783b455d124a840ea17a9d03c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa8aebe01c75efe911e6c908b0bf667c7d54d5f783b455d124a840ea17a9d03c
+  rationale: 'Independently reviewed and approved (pass 25): upgraded component cues (7/12 -> 10/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +58,19 @@ story:
     authoredForm: 艹
     crosswalk: null
   - structure: kv-842c
-    occurrence: kvg:0842c-g3
-    labelClaim: visual-u65e5-sun
-    authoredForm: 日
+    occurrence: kvg:0842c-g4
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  - structure: kv-842c
+    occurrence: kvg:0842c-g6
+    labelClaim: visual-u5182-stroke-cue
+    authoredForm: 冂
+    crosswalk: null
+  - structure: kv-842c
+    occurrence: kvg:0842c-g7
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
     crosswalk: null
   fiction: true
-  textRevision: 524f15fcfbb5e156c43afc2557db96fc2e7fb49eded00f5e1c0f908d81cf4410
+  textRevision: 1698bc8c404c7c850c9e6bb17d17e9ba4f40204d759de259722c6c1a1660234a

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 豊
   codepoint: U+8C4A
-revision: fa396d08a030a5390cdeab76bfc1bb48b83648f182559998caa06c3beb686fa9
-localizedRevision: a8510f74f31af325a46ec4e904c8ac2474894f061c12ce9a1c2e3da94cbec443
+revision: b1d784b5e2ce5b492b246164f3df19839b81e33dbe526f4ce41a3a773f397913
+localizedRevision: 37d30625c782f44aab15a45e185a22c3e834256dd265436ea2a8f4398bc3fdc7
 status: approved
-claimText: Before supper, the family folds their hands over a bountiful harvest. Beans spill from the bowl onto
-  the empty plates.
+claimText: Heavy pods make the bean vines bend nearly to the soil—a joyful sign that this autumn’s harvest will
+  be truly bountiful.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-8c4a
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08c4a-g7; strokes=kvg:08c4a-s10,kvg:08c4a-s11,kvg:08c4a-s12,kvg:08c4a-s13,kvg:08c4a-s7,kvg:08c4a-s8,kvg:08c4a-s9
+  selector: kvg:08c4a-g1; strokes=kvg:08c4a-s1,kvg:08c4a-s2,kvg:08c4a-s3,kvg:08c4a-s4,kvg:08c4a-s5,kvg:08c4a-s6
 - reference: kanjivg-8c4a
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:08c4a-g3; strokes=kvg:08c4a-s3,kvg:08c4a-s4,kvg:08c4a-s5
+  selector: kvg:08c4a-g7; strokes=kvg:08c4a-s10,kvg:08c4a-s11,kvg:08c4a-s12,kvg:08c4a-s13,kvg:08c4a-s7,kvg:08c4a-s8,kvg:08c4a-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: fa396d08a030a5390cdeab76bfc1bb48b83648f182559998caa06c3beb686fa9
+  reviewer: Antigravity independent editorial reviewer agent (Pass-28 Story Reviewer (32a3d78e))
+  reviewedAt: '2026-12-14'
+  claimRevision: b1d784b5e2ce5b492b246164f3df19839b81e33dbe526f4ce41a3a773f397913
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dcc7adb7de70a4f3c4be3ca20ec26fc9faf5f5c8500b452e39f36326aa555ae8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dcc7adb7de70a4f3c4be3ca20ec26fc9faf5f5c8500b452e39f36326aa555ae8
-  rationale: The folded hands give thanks while beans overflow the bowl and demonstrate the abundant harvest.
+  rationale: 'Independently reviewed and approved (pass 28): upgraded component cues (10/13 -> 13/13 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='豊']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-8c4a
+    occurrence: kvg:08c4a-g1
+    labelClaim: visual-u66f2-bend
+    authoredForm: 曲
+    crosswalk: null
+  - structure: kv-8c4a
     occurrence: kvg:08c4a-g7
     labelClaim: visual-u8c46-radical-cue
     authoredForm: 豆
     crosswalk: null
-  - structure: kv-8c4a
-    occurrence: kvg:08c4a-g3
-    labelClaim: visual-u5efe-ka-radical
-    authoredForm: 廾
-    crosswalk: null
   fiction: true
-  textRevision: a8510f74f31af325a46ec4e904c8ac2474894f061c12ce9a1c2e3da94cbec443
+  textRevision: 37d30625c782f44aab15a45e185a22c3e834256dd265436ea2a8f4398bc3fdc7

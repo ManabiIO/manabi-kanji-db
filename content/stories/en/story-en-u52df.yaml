@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 募
   codepoint: U+52DF
-revision: 5a42af14ba15df0ce48360680f3f5b1c1ce2671860a8823df165fe3d2650cea0
-localizedRevision: da45b0556cc3ea6d7f20f19ee994f2046f43fbab059418b8837431c4344ac347
+revision: f5e6f55bf836e8a386cdb1cd3156797915ac58d727c3cac2d704424900874324
+localizedRevision: 659fea3eefb7d237acd7c27a3363041a1df315e5591b91aea4df37e166434834
 status: approved
-claimText: The coach recruits strong volunteers in the sun. Anyone willing to carry a tent comes forward before
-  the shadows reach the yard.
+claimText: Standing out on the green grass of the park field in the bright sun, the rowing coach raises a big banner
+  to recruit rowers with plenty of strength.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,27 @@ evidence:
 - reference: kanjivg-52df
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:052df-g6; strokes=kvg:052df-s11,kvg:052df-s12
+  selector: kvg:052df-g2; strokes=kvg:052df-s1,kvg:052df-s2,kvg:052df-s3
 - reference: kanjivg-52df
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:052df-g4; strokes=kvg:052df-s4,kvg:052df-s5,kvg:052df-s6,kvg:052df-s7
+- reference: kanjivg-52df
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:052df-g5; strokes=kvg:052df-s10,kvg:052df-s8,kvg:052df-s9
+- reference: kanjivg-52df
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:052df-g6; strokes=kvg:052df-s11,kvg:052df-s12
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 5a42af14ba15df0ce48360680f3f5b1c1ce2671860a8823df165fe3d2650cea0
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d540991d7b3c66450bc3d8eadb96bedf9ad6ac06a59c7d2bd253ce4fdd9526c0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d540991d7b3c66450bc3d8eadb96bedf9ad6ac06a59c7d2bd253ce4fdd9526c0
-  rationale: Sunlight times the gathering and the tent-carrying task lets volunteers offer the strength being recruited.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-26 Story Reviewer (6324ed56))
+  reviewedAt: '2026-12-14'
+  claimRevision: f5e6f55bf836e8a386cdb1cd3156797915ac58d727c3cac2d704424900874324
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d540991d7b3c66450bc3d8eadb96bedf9ad6ac06a59c7d2bd253ce4fdd9526c0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d540991d7b3c66450bc3d8eadb96bedf9ad6ac06a59c7d2bd253ce4fdd9526c0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d540991d7b3c66450bc3d8eadb96bedf9ad6ac06a59c7d2bd253ce4fdd9526c0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d540991d7b3c66450bc3d8eadb96bedf9ad6ac06a59c7d2bd253ce4fdd9526c0
+  rationale: 'Independently reviewed and approved (pass 26): upgraded component cues (6/12 -> 12/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +53,24 @@ story:
   targetSelector: character[literal='募']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-52df
-    occurrence: kvg:052df-g6
-    labelClaim: visual-u529b-strength
-    authoredForm: 力
+    occurrence: kvg:052df-g2
+    labelClaim: visual-u8279-grass
+    authoredForm: 艹
     crosswalk: null
   - structure: kv-52df
     occurrence: kvg:052df-g4
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
+  - structure: kv-52df
+    occurrence: kvg:052df-g5
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
+  - structure: kv-52df
+    occurrence: kvg:052df-g6
+    labelClaim: visual-u529b-strength
+    authoredForm: 力
+    crosswalk: null
   fiction: true
-  textRevision: da45b0556cc3ea6d7f20f19ee994f2046f43fbab059418b8837431c4344ac347
+  textRevision: 659fea3eefb7d237acd7c27a3363041a1df315e5591b91aea4df37e166434834

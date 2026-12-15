@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 年
   codepoint: U+5E74
-revision: b3d5716d6bd64c87ab199e8f7dd4dfe42b840e0e09e68a0208ed36b887c177a1
-localizedRevision: 3e3fd52643bc71ef23e68d658f32ba4b6e7684fac8c7c00caf3fa09e4d1ca8fe
+revision: c535e37d47cfdb5190d607d8bf9d83e71610c5f2c383853511ec094449072580
+localizedRevision: 95eaf9a9e08ac7de8da588ce6e9513183fd58a6b1be6e5944a027537f2cd4293
 status: approved
-claimText: A leftward sweep of my mitten clears the snow from our gatepost. Three horizontal marks, one for each
-  year we’ve lived here. At year’s end I’ll carve a fourth.
+claimText: With one leftward sweep of her broom, the farmer clears dry stalks from the barn floor to mark the close
+  of another harvest year.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic editor
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,14 +26,22 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:05e74-g1; strokes=kvg:05e74-s1
+- reference: kanjivg-5e74
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05e74-g2; strokes=kvg:05e74-s2,kvg:05e74-s3
+- reference: kanjivg-5e74
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05e74-g4; strokes=kvg:05e74-s6
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
+  reviewer: Antigravity independent editorial reviewer agent (Pass-21 Reviewer Batch 1 (dd00b52c))
   reviewedAt: '2026-12-14'
-  claimRevision: b3d5716d6bd64c87ab199e8f7dd4dfe42b840e0e09e68a0208ed36b887c177a1
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b001e2335b27a552f46597258d9647d91d5c1566d9b2cb9e90fad8f34ab47a48
-  rationale: Evocative snow-swept gatepost traces the leftward sweep and horizontal marks naturally, retrieving
-    year while standing apart from 乃, 九, 爪, and 飛.
+  claimRevision: c535e37d47cfdb5190d607d8bf9d83e71610c5f2c383853511ec094449072580
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b001e2335b27a552f46597258d9647d91d5c1566d9b2cb9e90fad8f34ab47a48|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b001e2335b27a552f46597258d9647d91d5c1566d9b2cb9e90fad8f34ab47a48|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b001e2335b27a552f46597258d9647d91d5c1566d9b2cb9e90fad8f34ab47a48
+  rationale: 'Independently reviewed and approved (pass 21): upgraded component cues (1/6 -> 4/6 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -45,5 +53,15 @@ story:
     labelClaim: visual-u4e3f-stroke-cue
     authoredForm: 丿
     crosswalk: null
+  - structure: kv-5e74
+    occurrence: kvg:05e74-g2
+    labelClaim: visual-u5e72-dry
+    authoredForm: 干
+    crosswalk: null
+  - structure: kv-5e74
+    occurrence: kvg:05e74-g4
+    labelClaim: visual-u5e72-dry
+    authoredForm: 干
+    crosswalk: null
   fiction: true
-  textRevision: 3e3fd52643bc71ef23e68d658f32ba4b6e7684fac8c7c00caf3fa09e4d1ca8fe
+  textRevision: 95eaf9a9e08ac7de8da588ce6e9513183fd58a6b1be6e5944a027537f2cd4293

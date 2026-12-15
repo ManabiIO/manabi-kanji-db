@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 劈
   codepoint: U+5288
-revision: 8896ce4c47608a8f410a13fc904a1440b86bd161f5c9d2124b079ab5ee439b98
-localizedRevision: e12153af2ad05508af5907ad892d6b3afb792aca244a4bf844ce107fa68625b2
+revision: eafdb4299f79c9efc5913192c5a94b88e5ea082c13d29594af18f904e7d7e32b
+localizedRevision: a1e7649a4d270f1f3f7fcb188ae1c5d10e41ced250438e9df18f6cd482ff20ce
 status: approved
-claimText: A crack of thunder splits the sky. Under the awning I stand with my mouth open, waiting for the rain.
+claimText: Standing beneath the woodshed awning, the forester counts ten cedar billets, sets his mouth firm, and
+  brings a heavy knife down to split each block cleanly.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +30,26 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05288-g5; strokes=kvg:05288-s4,kvg:05288-s5,kvg:05288-s6
+- reference: kanjivg-5288
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05288-g7; strokes=kvg:05288-s10,kvg:05288-s11,kvg:05288-s7,kvg:05288-s8,kvg:05288-s9
+- reference: kanjivg-5288
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:05288-g10; strokes=kvg:05288-s12,kvg:05288-s13
+- reference: kanjivg-5288
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
+  selector: kvg:05288-g11; strokes=kvg:05288-s14,kvg:05288-s15
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 8896ce4c47608a8f410a13fc904a1440b86bd161f5c9d2124b079ab5ee439b98
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8000d4282df557e7c61b4acdc28ce1b51d0fa9811ebd8d77205b62d30da50821|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8000d4282df557e7c61b4acdc28ce1b51d0fa9811ebd8d77205b62d30da50821
-  rationale: The thunder crack gives “split” an audible break while the awning shelters the open-mouthed narrator.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-28 Story Reviewer (32a3d78e))
+  reviewedAt: '2026-12-14'
+  claimRevision: eafdb4299f79c9efc5913192c5a94b88e5ea082c13d29594af18f904e7d7e32b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8000d4282df557e7c61b4acdc28ce1b51d0fa9811ebd8d77205b62d30da50821|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8000d4282df557e7c61b4acdc28ce1b51d0fa9811ebd8d77205b62d30da50821|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8000d4282df557e7c61b4acdc28ce1b51d0fa9811ebd8d77205b62d30da50821|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8000d4282df557e7c61b4acdc28ce1b51d0fa9811ebd8d77205b62d30da50821|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8000d4282df557e7c61b4acdc28ce1b51d0fa9811ebd8d77205b62d30da50821
+  rationale: 'Independently reviewed and approved (pass 28): upgraded component cues (6/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -52,5 +66,20 @@ story:
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-5288
+    occurrence: kvg:05288-g7
+    labelClaim: visual-u7acb-ka-radical
+    authoredForm: 立
+    crosswalk: null
+  - structure: kv-5288
+    occurrence: kvg:05288-g10
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  - structure: kv-5288
+    occurrence: kvg:05288-g11
+    labelClaim: visual-u5200-radical-cue
+    authoredForm: 刀
+    crosswalk: null
   fiction: true
-  textRevision: e12153af2ad05508af5907ad892d6b3afb792aca244a4bf844ce107fa68625b2
+  textRevision: a1e7649a4d270f1f3f7fcb188ae1c5d10e41ced250438e9df18f6cd482ff20ce

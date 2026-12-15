@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 真
   codepoint: U+771F
-revision: b23495340a57ebf85bd9591ba1f07d58cb1ae654296585a9075fc35358627473
-localizedRevision: b7a733738d7086553bded19b41152a5af00c0c6b7368fb60aa3d7e8694c672aa
+revision: 09a6c932c6667d2a6892c27e473ac48a3d3993eced252438397b4715b6116da5
+localizedRevision: aa06d76c19a936cb108d11c356f3b85ff9c2a2d150ae6883bd7f8cbbb1b548ae
 status: approved
-claimText: The ticket inspector says there are ten passengers. I count eight in seats and two by the door. This
-  time his claim is true.
+claimText: The ledger claims ten silver coins remain, yet one keen eye counts only eight on the tray—revealing the
+  true tally at a glance.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-771f
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0771f-g3; strokes=kvg:0771f-s3,kvg:0771f-s4,kvg:0771f-s5,kvg:0771f-s6,kvg:0771f-s7
+- reference: kanjivg-771f
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0771f-g5; strokes=kvg:0771f-s10,kvg:0771f-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: b23495340a57ebf85bd9591ba1f07d58cb1ae654296585a9075fc35358627473
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cf8ffd6d1999bcf21c38ebc44e0edbd4bf69b928093a53f0b363ec2ec39a52ef|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cf8ffd6d1999bcf21c38ebc44e0edbd4bf69b928093a53f0b363ec2ec39a52ef
-  rationale: Eight seated riders and two standing give a direct check that the inspector’s count of ten is true.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-22 Story Reviewer (e6d849c8))
+  reviewedAt: '2026-12-14'
+  claimRevision: 09a6c932c6667d2a6892c27e473ac48a3d3993eced252438397b4715b6116da5
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cf8ffd6d1999bcf21c38ebc44e0edbd4bf69b928093a53f0b363ec2ec39a52ef|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cf8ffd6d1999bcf21c38ebc44e0edbd4bf69b928093a53f0b363ec2ec39a52ef|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cf8ffd6d1999bcf21c38ebc44e0edbd4bf69b928093a53f0b363ec2ec39a52ef
+  rationale: 'Independently reviewed and approved (pass 22): upgraded component cues (4/10 -> 9/10 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 十
     crosswalk: null
   - structure: kv-771f
+    occurrence: kvg:0771f-g3
+    labelClaim: visual-u76ee-eye
+    authoredForm: 目
+    crosswalk: null
+  - structure: kv-771f
     occurrence: kvg:0771f-g5
     labelClaim: visual-u516b-eight
     authoredForm: 八
     crosswalk: null
   fiction: true
-  textRevision: b7a733738d7086553bded19b41152a5af00c0c6b7368fb60aa3d7e8694c672aa
+  textRevision: aa06d76c19a936cb108d11c356f3b85ff9c2a2d150ae6883bd7f8cbbb1b548ae

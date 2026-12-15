@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 談
   codepoint: U+8AC7
-revision: c99eb68ceadda973550f43f71df08406f4b34aba08c085f8223bc93ac49410a3
-localizedRevision: b4efc9a90273cc96888826b718e3e13d85122749427c990b39418efd3f35ac65
+revision: c457c6834bdbeee48ac6a7eccccc992a10d65d7051064f3c84c3b544a83f8145
+localizedRevision: 6f12c685beea74ad84255de278c4130c899759e759502a1c939f223e6fb6d2aa
 status: approved
-claimText: Each camper adds a word about tomorrow's hike as we sit round the fire. By the last ember we've discussed
-  the entire route.
+claimText: Gathered between two crackling campfires at night, the trail guides trade thoughtful words to discuss
+  tomorrow’s route over the pass.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08ac7-g4; strokes=kvg:08ac7-s10,kvg:08ac7-s11,kvg:08ac7-s8,kvg:08ac7-s9
+- reference: kanjivg-8ac7
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08ac7-g5; strokes=kvg:08ac7-s12,kvg:08ac7-s13,kvg:08ac7-s14,kvg:08ac7-s15
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: c99eb68ceadda973550f43f71df08406f4b34aba08c085f8223bc93ac49410a3
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4de3dffeb2aefde2cbce408fbbda870b4b7d19645e7fae9a88f115a7a9a59d79|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4de3dffeb2aefde2cbce408fbbda870b4b7d19645e7fae9a88f115a7a9a59d79
-  rationale: Each contribution of words around the fire builds one shared discussion of the route.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-26 Story Reviewer (6324ed56))
+  reviewedAt: '2026-12-14'
+  claimRevision: c457c6834bdbeee48ac6a7eccccc992a10d65d7051064f3c84c3b544a83f8145
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4de3dffeb2aefde2cbce408fbbda870b4b7d19645e7fae9a88f115a7a9a59d79|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4de3dffeb2aefde2cbce408fbbda870b4b7d19645e7fae9a88f115a7a9a59d79|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4de3dffeb2aefde2cbce408fbbda870b4b7d19645e7fae9a88f115a7a9a59d79
+  rationale: 'Independently reviewed and approved (pass 26): upgraded component cues (11/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u706b-fire
     authoredForm: 火
     crosswalk: null
+  - structure: kv-8ac7
+    occurrence: kvg:08ac7-g5
+    labelClaim: visual-u706b-fire
+    authoredForm: 火
+    crosswalk: null
   fiction: true
-  textRevision: b4efc9a90273cc96888826b718e3e13d85122749427c990b39418efd3f35ac65
+  textRevision: 6f12c685beea74ad84255de278c4130c899759e759502a1c939f223e6fb6d2aa

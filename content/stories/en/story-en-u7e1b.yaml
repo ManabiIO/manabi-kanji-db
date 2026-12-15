@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 縛
   codepoint: U+7E1B
-revision: 198a5fbf41b23453466429ad2474215f540bf7defab3289d12072956927dd6b0
-localizedRevision: dabda5f439e58054c4656acd6301350cbc3e6d9dd9d761e12bb9ceb56f6cd2cd
+revision: 3582d2e4baed50b444402f506d5323473ffdefd03b19bde3d91d11a4b53aefba
+localizedRevision: bd76df9d2604adf7919178cee2a6b8bbd27d67486f37582d81b8bad97b2d0def
 status: approved
-claimText: A dot of ink marks one end of the thread. Tie that end to the parcel first so you can find it again after
-  winding.
+claimText: Using heavy linen thread to bind a stack of scrolls for the first time, the apprentice pulls every inch
+  taut to tie a firm knot.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-7e1b
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:07e1b-g6; strokes=kvg:07e1b-s13
+  selector: kvg:07e1b-g3; strokes=kvg:07e1b-s10,kvg:07e1b-s11,kvg:07e1b-s12,kvg:07e1b-s13,kvg:07e1b-s7,kvg:07e1b-s8,kvg:07e1b-s9
+- reference: kanjivg-7e1b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07e1b-g8; strokes=kvg:07e1b-s14,kvg:07e1b-s15,kvg:07e1b-s16
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 198a5fbf41b23453466429ad2474215f540bf7defab3289d12072956927dd6b0
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:05a079d2ab02cd0195135027bbf95f77316a73ce7e3cca14ffe9f7d78a27d0cc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:05a079d2ab02cd0195135027bbf95f77316a73ce7e3cca14ffe9f7d78a27d0cc
-  rationale: The ink dot distinguishes the edge of the thread that is tied first.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-29 Story Reviewer (19c583c2))
+  reviewedAt: '2026-12-14'
+  claimRevision: 3582d2e4baed50b444402f506d5323473ffdefd03b19bde3d91d11a4b53aefba
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:05a079d2ab02cd0195135027bbf95f77316a73ce7e3cca14ffe9f7d78a27d0cc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:05a079d2ab02cd0195135027bbf95f77316a73ce7e3cca14ffe9f7d78a27d0cc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:05a079d2ab02cd0195135027bbf95f77316a73ce7e3cca14ffe9f7d78a27d0cc
+  rationale: 'Independently reviewed and approved (pass 29): upgraded component cues (7/16 -> 16/16 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 糸
     crosswalk: null
   - structure: kv-7e1b
-    occurrence: kvg:07e1b-g6
-    labelClaim: visual-u4e36-stroke-cue
-    authoredForm: 丶
+    occurrence: kvg:07e1b-g3
+    labelClaim: visual-u752b-for-the-first-time
+    authoredForm: 甫
+    crosswalk: null
+  - structure: kv-7e1b
+    occurrence: kvg:07e1b-g8
+    labelClaim: visual-u5bf8-inch
+    authoredForm: 寸
     crosswalk: null
   fiction: true
-  textRevision: dabda5f439e58054c4656acd6301350cbc3e6d9dd9d761e12bb9ceb56f6cd2cd
+  textRevision: bd76df9d2604adf7919178cee2a6b8bbd27d67486f37582d81b8bad97b2d0def

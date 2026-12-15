@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 鶯
   codepoint: U+9DAF
-revision: 66db0f87ba95d603a12810d94db0c77d2b63a29d48dc10e070af002583fbfca6
-localizedRevision: bb7401f6837b2a344991306a5c5907fdff13456d92b8caf7b10ea3b00c7618f0
+revision: 980c5aa0d7052bcb3f3e260dab478a947c3840246c2634376b48560e24f34680
+localizedRevision: 8004d334654f7c978afe108e4113ae2744a2b5ea30736843dd49a39582c287f0
 status: approved
-claimText: Beside the dying campfire I hear a bird sing “hō-hokekyo.” A Japanese bush warbler is announcing spring.
+claimText: Between two glowing garden fire baskets set beneath the shallow cover of the teahouse eaves, we pause
+  to hear a tiny olive bird sing “hō-hokekyo”—the first Japanese bush warbler of spring.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjipedia-priority-0000541000-u9daf
@@ -28,15 +29,23 @@ evidence:
 - reference: kanjivg-9daf
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:09daf-g4; strokes=kvg:09daf-s5,kvg:09daf-s6,kvg:09daf-s7,kvg:09daf-s8
+- reference: kanjivg-9daf
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09daf-g5; strokes=kvg:09daf-s10,kvg:09daf-s9
+- reference: kanjivg-9daf
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:09daf-g6; strokes=kvg:09daf-s11,kvg:09daf-s12,kvg:09daf-s13,kvg:09daf-s14,kvg:09daf-s15,kvg:09daf-s16,kvg:09daf-s17,kvg:09daf-s18,kvg:09daf-s19,kvg:09daf-s20,kvg:09daf-s21
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
+  reviewer: Antigravity independent editorial reviewer agent (Pass-25 Story Reviewer (61f7443f))
   reviewedAt: '2026-12-14'
-  claimRevision: 66db0f87ba95d603a12810d94db0c77d2b63a29d48dc10e070af002583fbfca6
-  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-13:368d71b52a702bf78b53608689faec43a21a88cc498e387959249896af6bf59d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab6f9913bf3b1d8f3dafaf5a9d406b6738ab0d5d2de6be71672d305e1548015e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab6f9913bf3b1d8f3dafaf5a9d406b6738ab0d5d2de6be71672d305e1548015e
-  rationale: Hearing a bird's iconic 'hō-hokekyo' call beside a dying campfire naturally retrieves Japanese bush
-    warbler.
+  claimRevision: 980c5aa0d7052bcb3f3e260dab478a947c3840246c2634376b48560e24f34680
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-13:368d71b52a702bf78b53608689faec43a21a88cc498e387959249896af6bf59d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab6f9913bf3b1d8f3dafaf5a9d406b6738ab0d5d2de6be71672d305e1548015e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab6f9913bf3b1d8f3dafaf5a9d406b6738ab0d5d2de6be71672d305e1548015e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab6f9913bf3b1d8f3dafaf5a9d406b6738ab0d5d2de6be71672d305e1548015e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab6f9913bf3b1d8f3dafaf5a9d406b6738ab0d5d2de6be71672d305e1548015e
+  rationale: 'Independently reviewed and approved (pass 25): upgraded component cues (15/21 -> 21/21 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 火
     crosswalk: null
   - structure: kv-9daf
+    occurrence: kvg:09daf-g4
+    labelClaim: visual-u706b-fire
+    authoredForm: 火
+    crosswalk: null
+  - structure: kv-9daf
+    occurrence: kvg:09daf-g5
+    labelClaim: visual-u5196-stroke-cue
+    authoredForm: 冖
+    crosswalk: null
+  - structure: kv-9daf
     occurrence: kvg:09daf-g6
     labelClaim: visual-u9ce5-bird
     authoredForm: 鳥
     crosswalk: null
   fiction: true
-  textRevision: bb7401f6837b2a344991306a5c5907fdff13456d92b8caf7b10ea3b00c7618f0
+  textRevision: 8004d334654f7c978afe108e4113ae2744a2b5ea30736843dd49a39582c287f0

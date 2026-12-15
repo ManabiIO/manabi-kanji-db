@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 掲
   codepoint: U+63B2
-revision: 3a0b7b0c7be0abdbb04cdeee0b6ce265781fb6e2ffab031a18ac7844d0b7ab68
-localizedRevision: 8cb363269ae7e61075c619b19db1455de15137f42e31e51ae696fdc007a747b0
+revision: 96a09f83b6a35d8d2be902c1063cfb565f6ce9f3266ce7bd2ef7e855b6423d1a
+localizedRevision: 3569098f87cd718d4845b58903af38e8f0d91641f6473569e67e7bb0b5dc2bad
 status: approved
-claimText: My hand pins a notice where the sun hits the board. By noon its shadow has shifted enough for everyone
-  to read it.
+claimText: Stepping into the bright morning sun outside the community hall, a volunteer raises one hand to put up
+  a notice for every passing person to read.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:063b2-g3; strokes=kvg:063b2-s4,kvg:063b2-s5,kvg:063b2-s6,kvg:063b2-s7
+- reference: kanjivg-63b2
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:063b2-g7; strokes=kvg:063b2-s10,kvg:063b2-s11
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 3a0b7b0c7be0abdbb04cdeee0b6ce265781fb6e2ffab031a18ac7844d0b7ab68
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d47326f00bbc9017f207b8331769048f80e166e47d3d3f49afd46ca9b6f39669|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d47326f00bbc9017f207b8331769048f80e166e47d3d3f49afd46ca9b6f39669
-  rationale: The hand pins the notice where movement of the sunlight makes it visible to readers.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-24 Story Reviewer (fec7499c))
+  reviewedAt: '2026-12-14'
+  claimRevision: 96a09f83b6a35d8d2be902c1063cfb565f6ce9f3266ce7bd2ef7e855b6423d1a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d47326f00bbc9017f207b8331769048f80e166e47d3d3f49afd46ca9b6f39669|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d47326f00bbc9017f207b8331769048f80e166e47d3d3f49afd46ca9b6f39669|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d47326f00bbc9017f207b8331769048f80e166e47d3d3f49afd46ca9b6f39669
+  rationale: 'Independently reviewed and approved (pass 24): upgraded component cues (7/11 -> 9/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
+  - structure: kv-63b2
+    occurrence: kvg:063b2-g7
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
   fiction: true
-  textRevision: 8cb363269ae7e61075c619b19db1455de15137f42e31e51ae696fdc007a747b0
+  textRevision: 3569098f87cd718d4845b58903af38e8f0d91641f6473569e67e7bb0b5dc2bad

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 驀
   codepoint: U+9A40
-revision: 219e33c9ba4433b9db35df2d8d92ad9799964ec88092970ea318b590ba7f53a8
-localizedRevision: e084a29e527bd738f6a098712411e3cb5a24561866254879ef71b4c4ec86ab6c
+revision: b32286f02f53fe8e957da313f30eb66946aa2f1ae7cd8ee6c0666505361a6ff2
+localizedRevision: 59bf1282a62871360ffa129247328a06aecd637a4c2b729bf81e6a2b5a35647a
 status: approved
-claimText: While the path winds across the meadow, the horse goes straight ahead. A perfectly straight trail of
-  flattened grass leads to the barn.
+claimText: Spurring his swift horse across a big plain of spring grass under the bright sun, the messenger keeps
+  going straight forward toward the distant ridge without a single detour.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,23 @@ evidence:
 - reference: kanjivg-9a40
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:09a40-g4; strokes=kvg:09a40-s4,kvg:09a40-s5,kvg:09a40-s6,kvg:09a40-s7
+- reference: kanjivg-9a40
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09a40-g5; strokes=kvg:09a40-s10,kvg:09a40-s8,kvg:09a40-s9
+- reference: kanjivg-9a40
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:09a40-g6; strokes=kvg:09a40-s11,kvg:09a40-s12,kvg:09a40-s13,kvg:09a40-s14,kvg:09a40-s15,kvg:09a40-s16,kvg:09a40-s17,kvg:09a40-s18,kvg:09a40-s19,kvg:09a40-s20
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
+  reviewer: Antigravity independent editorial reviewer agent (Pass-28 Story Reviewer (32a3d78e))
   reviewedAt: '2026-12-14'
-  claimRevision: 219e33c9ba4433b9db35df2d8d92ad9799964ec88092970ea318b590ba7f53a8
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6771b9ad422f35de467249b3ac1696296ce9d04e27e3fc2c69fa80b8a60df4f7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6771b9ad422f35de467249b3ac1696296ce9d04e27e3fc2c69fa80b8a60df4f7
-  rationale: A horse ignoring a winding path to leave a straight trail of flattened grass vividly retrieves going
-    straight forward.
+  claimRevision: b32286f02f53fe8e957da313f30eb66946aa2f1ae7cd8ee6c0666505361a6ff2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6771b9ad422f35de467249b3ac1696296ce9d04e27e3fc2c69fa80b8a60df4f7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6771b9ad422f35de467249b3ac1696296ce9d04e27e3fc2c69fa80b8a60df4f7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6771b9ad422f35de467249b3ac1696296ce9d04e27e3fc2c69fa80b8a60df4f7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6771b9ad422f35de467249b3ac1696296ce9d04e27e3fc2c69fa80b8a60df4f7
+  rationale: 'Independently reviewed and approved (pass 28): upgraded component cues (13/20 -> 20/20 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +58,19 @@ story:
     authoredForm: 艹
     crosswalk: null
   - structure: kv-9a40
+    occurrence: kvg:09a40-g4
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-9a40
+    occurrence: kvg:09a40-g5
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
+  - structure: kv-9a40
     occurrence: kvg:09a40-g6
     labelClaim: visual-u99ac-horse
     authoredForm: 馬
     crosswalk: null
   fiction: true
-  textRevision: e084a29e527bd738f6a098712411e3cb5a24561866254879ef71b4c4ec86ab6c
+  textRevision: 59bf1282a62871360ffa129247328a06aecd637a4c2b729bf81e6a2b5a35647a

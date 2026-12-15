@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 獏
   codepoint: U+734F
-revision: 25707973bc31e7ee126d0e178712bd32bdab116059e76f66a65c51bc092009af
-localizedRevision: 9e118d330bc334951b005af86759f41a677bd87c06335dffbdae2a876fa89bc1
+revision: 893fc6f298d3005976bb782483ba30732605fa3dcdbb4ca2582d3f945196587b
+localizedRevision: 4fd79c62822275a1d81620c1fbca90db9d9a19ffa4342fc255593889d2d383cf
 status: approved
-claimText: The beast in the grass has a nose like a little trunk. The tapir curls it around a juicy stem.
+claimText: Stepping from the forest shade into the morning sun, a big, shy beast lowers its flexible snout to nibble
+  damp riverbank grass—a banded tapir.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +30,22 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0734f-g3; strokes=kvg:0734f-s4,kvg:0734f-s5,kvg:0734f-s6
+- reference: kanjivg-734f
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0734f-g5; strokes=kvg:0734f-s10,kvg:0734f-s7,kvg:0734f-s8,kvg:0734f-s9
+- reference: kanjivg-734f
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:0734f-g6; strokes=kvg:0734f-s11,kvg:0734f-s12,kvg:0734f-s13
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 25707973bc31e7ee126d0e178712bd32bdab116059e76f66a65c51bc092009af
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:857e8e3d4a449dec7337dfb9b4bbccdf00bd1c2df1d5f285cf6f1c20135308d6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:857e8e3d4a449dec7337dfb9b4bbccdf00bd1c2df1d5f285cf6f1c20135308d6
-  rationale: The beast in the grass becomes recognizable as a tapir through its little trunk and feeding motion.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-28 Story Reviewer (32a3d78e))
+  reviewedAt: '2026-12-14'
+  claimRevision: 893fc6f298d3005976bb782483ba30732605fa3dcdbb4ca2582d3f945196587b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:857e8e3d4a449dec7337dfb9b4bbccdf00bd1c2df1d5f285cf6f1c20135308d6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:857e8e3d4a449dec7337dfb9b4bbccdf00bd1c2df1d5f285cf6f1c20135308d6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:857e8e3d4a449dec7337dfb9b4bbccdf00bd1c2df1d5f285cf6f1c20135308d6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:857e8e3d4a449dec7337dfb9b4bbccdf00bd1c2df1d5f285cf6f1c20135308d6
+  rationale: 'Independently reviewed and approved (pass 28): upgraded component cues (6/13 -> 13/13 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -52,5 +62,15 @@ story:
     labelClaim: visual-u8279-grass
     authoredForm: 艹
     crosswalk: null
+  - structure: kv-734f
+    occurrence: kvg:0734f-g5
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-734f
+    occurrence: kvg:0734f-g6
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
   fiction: true
-  textRevision: 9e118d330bc334951b005af86759f41a677bd87c06335dffbdae2a876fa89bc1
+  textRevision: 4fd79c62822275a1d81620c1fbca90db9d9a19ffa4342fc255593889d2d383cf
