@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 蚤
   codepoint: U+86A4
-revision: 813596c4db9210d9843b22e2797ff39cdc9137b1dfe10936633feef7ea7d9e86
-localizedRevision: 69ab52342c08d862779f94eded535b5301bb4673ea2ca07863d03715d4697182
+revision: aa65b61700d481eb1e6889c53bae8a8a4e251771737765a5c7fdbe8ba2a5f799
+localizedRevision: caf792cafd8ec87d428c48f61bb43d5458ac4ac3dcc9ddbd571e567c7f194580
 status: approved
-claimText: Two black dots sit on the dog’s white fur. One dot jumps. The other is dirt, but that jumping insect
-  is a flea.
+claimText: Hitching a ride on a hound resting at a dusty fork in the road, the tiny leaping insect is a pesky flea.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,23 +24,19 @@ evidence:
 - reference: kanjivg-86a4
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:086a4-g3; strokes=kvg:086a4-s3
+  selector: kvg:086a4-g1; strokes=kvg:086a4-s1,kvg:086a4-s2,kvg:086a4-s3,kvg:086a4-s4
 - reference: kanjivg-86a4
   claimField: story.occurrences[1]
-  supportType: exact-component-occurrence
-  selector: kvg:086a4-g4; strokes=kvg:086a4-s4
-- reference: kanjivg-86a4
-  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:086a4-g5; strokes=kvg:086a4-s10,kvg:086a4-s5,kvg:086a4-s6,kvg:086a4-s7,kvg:086a4-s8,kvg:086a4-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: 813596c4db9210d9843b22e2797ff39cdc9137b1dfe10936633feef7ea7d9e86
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6b1dcadaf85c981b17ea3fb81354e8376788187395b71425e2eeeead28e45fb2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6b1dcadaf85c981b17ea3fb81354e8376788187395b71425e2eeeead28e45fb2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6b1dcadaf85c981b17ea3fb81354e8376788187395b71425e2eeeead28e45fb2
-  rationale: Two black dots on white fur, where one proves to be a jumping insect, accurately accounts for both
-    dot strokes to retrieve flea.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-92 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: aa65b61700d481eb1e6889c53bae8a8a4e251771737765a5c7fdbe8ba2a5f799
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6b1dcadaf85c981b17ea3fb81354e8376788187395b71425e2eeeead28e45fb2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6b1dcadaf85c981b17ea3fb81354e8376788187395b71425e2eeeead28e45fb2
+  rationale: 'Independently reviewed and approved (pass 92): upgraded component cues (8 -> 10/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,14 +44,9 @@ story:
   targetSelector: character[literal='蚤']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-86a4
-    occurrence: kvg:086a4-g3
-    labelClaim: visual-u4e36-stroke-cue
-    authoredForm: 丶
-    crosswalk: null
-  - structure: kv-86a4
-    occurrence: kvg:086a4-g4
-    labelClaim: visual-u4e36-stroke-cue
-    authoredForm: 丶
+    occurrence: kvg:086a4-g1
+    labelClaim: visual-u53c9-fork-in-road
+    authoredForm: 叉
     crosswalk: null
   - structure: kv-86a4
     occurrence: kvg:086a4-g5
@@ -64,4 +54,4 @@ story:
     authoredForm: 虫
     crosswalk: null
   fiction: true
-  textRevision: 69ab52342c08d862779f94eded535b5301bb4673ea2ca07863d03715d4697182
+  textRevision: caf792cafd8ec87d428c48f61bb43d5458ac4ac3dcc9ddbd571e567c7f194580

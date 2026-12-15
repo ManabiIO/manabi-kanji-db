@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 錚
   codepoint: U+931A
-revision: f36512215774ba147a16964b88bbb0d442af51c1113ae0b35cf883608562fd9e
-localizedRevision: 35caf91e50d3ff23502b637beebbb1047a33b8477bed4e9c240bbd57e3432033
+revision: c16ef816f46778dc38b2697ade087bf1dad92492df5db48156057e3a9f8898d7
+localizedRevision: 7ca32e638f0a44019b68dc9eee695cb742795a0c5ec8457bb4fe249d4f184f0c
 status: approved
-claimText: A dragon lowers one claw onto a huge metal gong. The ringing echoes across the valley.
+claimText: Engraved with a claw, a pig’s head, and a crisp hooked vertical stroke, the hammered bronze metal disk
+  rings out like a resonant gong.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +30,22 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0931a-g3; strokes=kvg:0931a-s10,kvg:0931a-s11,kvg:0931a-s12,kvg:0931a-s9
+- reference: kanjivg-931a
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0931a-g5; strokes=kvg:0931a-s13,kvg:0931a-s14,kvg:0931a-s15
+- reference: kanjivg-931a
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:0931a-g6; strokes=kvg:0931a-s16
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: f36512215774ba147a16964b88bbb0d442af51c1113ae0b35cf883608562fd9e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2be82ed473b6c988988975659abae0286b93ac43b586081f88d4880c7cb5faba|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2be82ed473b6c988988975659abae0286b93ac43b586081f88d4880c7cb5faba
-  rationale: The dragon's claw directly sounds the metal gong, giving the target a distinctive noise.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-79 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: c16ef816f46778dc38b2697ade087bf1dad92492df5db48156057e3a9f8898d7
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2be82ed473b6c988988975659abae0286b93ac43b586081f88d4880c7cb5faba|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2be82ed473b6c988988975659abae0286b93ac43b586081f88d4880c7cb5faba|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2be82ed473b6c988988975659abae0286b93ac43b586081f88d4880c7cb5faba|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2be82ed473b6c988988975659abae0286b93ac43b586081f88d4880c7cb5faba
+  rationale: 'Independently reviewed and approved (pass 79): upgraded component cues (12 -> 16/16 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -52,5 +62,15 @@ story:
     labelClaim: visual-u2ea4-ka-radical
     authoredForm: ⺤
     crosswalk: null
+  - structure: kv-931a
+    occurrence: kvg:0931a-g5
+    labelClaim: visual-u2e95-ka-radical
+    authoredForm: ⺕
+    crosswalk: null
+  - structure: kv-931a
+    occurrence: kvg:0931a-g6
+    labelClaim: visual-u4e85-ka-radical
+    authoredForm: 亅
+    crosswalk: null
   fiction: true
-  textRevision: 35caf91e50d3ff23502b637beebbb1047a33b8477bed4e9c240bbd57e3432033
+  textRevision: 7ca32e638f0a44019b68dc9eee695cb742795a0c5ec8457bb4fe249d4f184f0c

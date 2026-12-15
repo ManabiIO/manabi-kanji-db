@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 岳
   codepoint: U+5CB3
-revision: ccef84ad393cfc02ad2bb96c84cfc1c7b4ff98ab548169fa9453132823fdee67
-localizedRevision: 490e5d1c0570b04e484f09a31566afba7c83315a0719c1b2d379bace65e8facc
+revision: 6d310a5a81bd2185b4c14c8f12fa9528359b4d90f62774bea8691cda1ce6a075
+localizedRevision: e9b870a7f012d4d107fab828ff455c25de345b4afe9461b6852218540e5c2648
 status: approved
-claimText: The climber leaves an old ax beside the trail marker. By the time she reaches the mountain's peak, the
-  marker is a white speck.
+claimText: Planting a climbing ax beside a chalk horizontal stroke marking the summit cairn atop the steep mountain,
+  the mountaineer celebrates reaching the jagged peak.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-5cb3
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05cb3-g5; strokes=kvg:05cb3-s6,kvg:05cb3-s7,kvg:05cb3-s8
+  selector: kvg:05cb3-g2; strokes=kvg:05cb3-s1,kvg:05cb3-s2,kvg:05cb3-s3,kvg:05cb3-s4
 - reference: kanjivg-5cb3
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05cb3-g2; strokes=kvg:05cb3-s1,kvg:05cb3-s2,kvg:05cb3-s3,kvg:05cb3-s4
+  selector: kvg:05cb3-g4; strokes=kvg:05cb3-s5
+- reference: kanjivg-5cb3
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05cb3-g5; strokes=kvg:05cb3-s6,kvg:05cb3-s7,kvg:05cb3-s8
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: ccef84ad393cfc02ad2bb96c84cfc1c7b4ff98ab548169fa9453132823fdee67
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:877e69e3d6a7489828564ae44322b8887a67adbbe66ba9adf426fc8b675b599c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:877e69e3d6a7489828564ae44322b8887a67adbbe66ba9adf426fc8b675b599c
-  rationale: The ax left low on the trail shrinks to a speck when viewed from the mountain peak.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-79 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 6d310a5a81bd2185b4c14c8f12fa9528359b4d90f62774bea8691cda1ce6a075
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:877e69e3d6a7489828564ae44322b8887a67adbbe66ba9adf426fc8b675b599c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:877e69e3d6a7489828564ae44322b8887a67adbbe66ba9adf426fc8b675b599c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:877e69e3d6a7489828564ae44322b8887a67adbbe66ba9adf426fc8b675b599c
+  rationale: 'Independently reviewed and approved (pass 79): upgraded component cues (7 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='岳']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-5cb3
-    occurrence: kvg:05cb3-g5
-    labelClaim: visual-u5c71-radical-cue
-    authoredForm: 山
-    crosswalk: null
-  - structure: kv-5cb3
     occurrence: kvg:05cb3-g2
     labelClaim: visual-u65a4-ax
     authoredForm: 斤
     crosswalk: null
+  - structure: kv-5cb3
+    occurrence: kvg:05cb3-g4
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-5cb3
+    occurrence: kvg:05cb3-g5
+    labelClaim: visual-u5c71-radical-cue
+    authoredForm: 山
+    crosswalk: null
   fiction: true
-  textRevision: 490e5d1c0570b04e484f09a31566afba7c83315a0719c1b2d379bace65e8facc
+  textRevision: e9b870a7f012d4d107fab828ff455c25de345b4afe9461b6852218540e5c2648

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 坐
   codepoint: U+5750
-revision: a1616abd4efe19637e6b1f512205c5be85aef9e3097f75137405a11715effbf0
-localizedRevision: c71733340d159181ed8368a5f10e84a84c7e5fc8d12552b7bc2375c6cf27a8ec
+revision: fa3113e499a0d068f0daaba78c0a9da014ed53ee95fb878a2b7323ddcf67f8ad
+localizedRevision: 9da0de6bf80de455b2898f5fa6af6457386685aa4c6386c18002858f6006a0dc
 status: approved
-claimText: A tired hiker drops her pack onto the soft forest soil and sits down cross-legged beside another resting
-  person.
+claimText: After a steep climb, a weary person settles beside another person on soft garden soil, folding their
+  knees to rest and sit.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-5750
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05750-g3; strokes=kvg:05750-s3,kvg:05750-s4
+- reference: kanjivg-5750
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05750-g4; strokes=kvg:05750-s5,kvg:05750-s6,kvg:05750-s7
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 3)
-  reviewedAt: '2026-12-14'
-  claimRevision: a1616abd4efe19637e6b1f512205c5be85aef9e3097f75137405a11715effbf0
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4de5d07524184d4f74a54860e60a3b00e9c1a8c8eaa1ce68014d821db60e40e0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4de5d07524184d4f74a54860e60a3b00e9c1a8c8eaa1ce68014d821db60e40e0
-  rationale: Natural, concrete scene that integrates 'soil' and 'person' (even echoing the glyph's two people on
-    soil) to retrieve 'sit'.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-90 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: fa3113e499a0d068f0daaba78c0a9da014ed53ee95fb878a2b7323ddcf67f8ad
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4de5d07524184d4f74a54860e60a3b00e9c1a8c8eaa1ce68014d821db60e40e0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4de5d07524184d4f74a54860e60a3b00e9c1a8c8eaa1ce68014d821db60e40e0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4de5d07524184d4f74a54860e60a3b00e9c1a8c8eaa1ce68014d821db60e40e0
+  rationale: 'Independently reviewed and approved (pass 90): upgraded component cues (5 -> 7/7 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: 人
     crosswalk: null
   - structure: kv-5750
+    occurrence: kvg:05750-g3
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  - structure: kv-5750
     occurrence: kvg:05750-g4
     labelClaim: visual-u571f-soil
     authoredForm: 土
     crosswalk: null
   fiction: true
-  textRevision: c71733340d159181ed8368a5f10e84a84c7e5fc8d12552b7bc2375c6cf27a8ec
+  textRevision: 9da0de6bf80de455b2898f5fa6af6457386685aa4c6386c18002858f6006a0dc

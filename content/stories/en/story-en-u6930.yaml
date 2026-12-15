@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 椰
   codepoint: U+6930
-revision: 7dc5f07e24c528fc50ffa9476b1dacab859995e07a95fa17b4f34f2a4ce8fb24
-localizedRevision: 0c316b45d0970f84685711e62372584aff0bc37cda6f4afdfdb21b69cb74e71c
+revision: 9be9b94f5aa222b159ff782d1bd5c34cbc74dee75fe8efbfabd6c5ac0be2452a
+localizedRevision: dc0b4c8c30cbe5e916c006fdc219720797a1d9e2690db19e6f9243c40bffd5db
 status: approved
-claimText: Everyone in the village knows that hollow thump. I cover my ears as another nut falls from the coconut
-  tree.
+claimText: Listening with a sharp ear beside the coastal village for rustling fronds overhead, islanders gather
+  sweet green husks beneath the tall coconut tree.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,24 +25,34 @@ evidence:
 - reference: kanjivg-6930
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:06930-g3; strokes=kvg:06930-s10,kvg:06930-s5,kvg:06930-s6,kvg:06930-s7,kvg:06930-s8,kvg:06930-s9
+  selector: kvg:06930-g1; strokes=kvg:06930-s1,kvg:06930-s2,kvg:06930-s3,kvg:06930-s4
 - reference: kanjivg-6930
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06930-g3; strokes=kvg:06930-s10,kvg:06930-s5,kvg:06930-s6,kvg:06930-s7,kvg:06930-s8,kvg:06930-s9
+- reference: kanjivg-6930
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:06930-g4; strokes=kvg:06930-s11,kvg:06930-s12,kvg:06930-s13
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 7dc5f07e24c528fc50ffa9476b1dacab859995e07a95fa17b4f34f2a4ce8fb24
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dd7dc6c416e079341dcc37807948db2293370df2ab839696ce5cf0715ab796da|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dd7dc6c416e079341dcc37807948db2293370df2ab839696ce5cf0715ab796da
-  rationale: The village reacts to the falling coconut by sound, giving the ear cue a reason to be there.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-81 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 9be9b94f5aa222b159ff782d1bd5c34cbc74dee75fe8efbfabd6c5ac0be2452a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dd7dc6c416e079341dcc37807948db2293370df2ab839696ce5cf0715ab796da|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dd7dc6c416e079341dcc37807948db2293370df2ab839696ce5cf0715ab796da|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dd7dc6c416e079341dcc37807948db2293370df2ab839696ce5cf0715ab796da
+  rationale: 'Independently reviewed and approved (pass 81): upgraded component cues (9 -> 13/13 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='椰']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-6930
+    occurrence: kvg:06930-g1
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
   - structure: kv-6930
     occurrence: kvg:06930-g3
     labelClaim: visual-u8033-ear
@@ -54,4 +64,4 @@ story:
     authoredForm: ⻏
     crosswalk: null
   fiction: true
-  textRevision: 0c316b45d0970f84685711e62372584aff0bc37cda6f4afdfdb21b69cb74e71c
+  textRevision: dc0b4c8c30cbe5e916c006fdc219720797a1d9e2690db19e6f9243c40bffd5db

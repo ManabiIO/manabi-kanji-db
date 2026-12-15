@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 欣
   codepoint: U+6B23
-revision: daf11048cf1ff14b0084447b172f3dd3f25f9adcef10a09be16bb2b6e28d333b
-localizedRevision: 9aab8ac393f3a4d2b33e379d0d8bc7022d7b64d13be8d12d52dabad4223236d3
+revision: 854ab9895fdc7fe3573504da2ec631f727eb322492265f1b2e6c993059b3afa6
+localizedRevision: a278d6900808d9fd71fa3151e597ab81585932e806a5c980be14e007a411113c
 status: approved
-claimText: The twins yawn in perfect unison. Their exhausted parents rejoice at the prospect of a full night’s sleep.
+claimText: Dropping her ax at the sudden news of victory, the camper turns a wide yawn into a triumphant cheer as
+  the whole camp begins to rejoice.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,15 +25,19 @@ evidence:
 - reference: kanjivg-6b23
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:06b23-g1; strokes=kvg:06b23-s1,kvg:06b23-s2,kvg:06b23-s3,kvg:06b23-s4
+- reference: kanjivg-6b23
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:06b23-g2; strokes=kvg:06b23-s5,kvg:06b23-s6,kvg:06b23-s7,kvg:06b23-s8
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: daf11048cf1ff14b0084447b172f3dd3f25f9adcef10a09be16bb2b6e28d333b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7cc52eaffcf58fdbad87755bc8730a057af467f4f0332719a293d9fcd9db0302
-  rationale: Exhausted parents celebrating their twins' synchronized yawn turn the single yawn cue into a vivid
-    retrieval of rejoice.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-81 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 854ab9895fdc7fe3573504da2ec631f727eb322492265f1b2e6c993059b3afa6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7cc52eaffcf58fdbad87755bc8730a057af467f4f0332719a293d9fcd9db0302|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7cc52eaffcf58fdbad87755bc8730a057af467f4f0332719a293d9fcd9db0302
+  rationale: 'Independently reviewed and approved (pass 81): upgraded component cues (4 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -40,9 +45,14 @@ story:
   targetSelector: character[literal='欣']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-6b23
+    occurrence: kvg:06b23-g1
+    labelClaim: visual-u65a4-ax
+    authoredForm: 斤
+    crosswalk: null
+  - structure: kv-6b23
     occurrence: kvg:06b23-g2
     labelClaim: visual-u6b20-ka-radical
     authoredForm: 欠
     crosswalk: null
   fiction: true
-  textRevision: 9aab8ac393f3a4d2b33e379d0d8bc7022d7b64d13be8d12d52dabad4223236d3
+  textRevision: a278d6900808d9fd71fa3151e597ab81585932e806a5c980be14e007a411113c

@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 槇
   codepoint: U+69C7
-revision: 7e097a421afaec171ef797484285afd458a6a7251874e44aa0401690ead1eb54
-localizedRevision: 2379c7334b9f9205c4d6ecb7d9b8239ea501e3203e958dec48fc73fc10181d20
+revision: 000b99f33240ed1b6a622e7fb0e1841acfafe183a8c47e95a078823892163037
+localizedRevision: 13727db1de63ba7ff9ad370f121eec78c8d5aff5e55021d158f06bd434628d02
 status: approved
-claimText: A twig drops from the tree into my soup. I scoop it out with a spoon, leaves and all.
+claimText: Keeping a sharp eye on eight buds of an evergreen tree, the botanist plucks a slender twig just wide
+  enough to shape into a tiny tasting spoon.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +30,22 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:069c7-g3; strokes=kvg:069c7-s5,kvg:069c7-s6
+- reference: kanjivg-69c7
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:069c7-g5; strokes=kvg:069c7-s10,kvg:069c7-s11,kvg:069c7-s7,kvg:069c7-s8,kvg:069c7-s9
+- reference: kanjivg-69c7
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:069c7-g6; strokes=kvg:069c7-s13,kvg:069c7-s14
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 7e097a421afaec171ef797484285afd458a6a7251874e44aa0401690ead1eb54
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66daf0b60de5b6d1ff2a51f704306b3a87ae57f2aa00c47bbfe89f1b62ed07e4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66daf0b60de5b6d1ff2a51f704306b3a87ae57f2aa00c47bbfe89f1b62ed07e4
-  rationale: The small twig falls from the tree and is brought into view with the spoon, cueing the selected dictionary
-    meaning.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-94 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 000b99f33240ed1b6a622e7fb0e1841acfafe183a8c47e95a078823892163037
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66daf0b60de5b6d1ff2a51f704306b3a87ae57f2aa00c47bbfe89f1b62ed07e4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66daf0b60de5b6d1ff2a51f704306b3a87ae57f2aa00c47bbfe89f1b62ed07e4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66daf0b60de5b6d1ff2a51f704306b3a87ae57f2aa00c47bbfe89f1b62ed07e4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:66daf0b60de5b6d1ff2a51f704306b3a87ae57f2aa00c47bbfe89f1b62ed07e4
+  rationale: 'Independently reviewed and approved (pass 94): upgraded component cues (6 -> 13/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +62,15 @@ story:
     labelClaim: visual-u5315-spoon
     authoredForm: 匕
     crosswalk: null
+  - structure: kv-69c7
+    occurrence: kvg:069c7-g5
+    labelClaim: visual-u76ee-eye
+    authoredForm: 目
+    crosswalk: null
+  - structure: kv-69c7
+    occurrence: kvg:069c7-g6
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
   fiction: true
-  textRevision: 2379c7334b9f9205c4d6ecb7d9b8239ea501e3203e958dec48fc73fc10181d20
+  textRevision: 13727db1de63ba7ff9ad370f121eec78c8d5aff5e55021d158f06bd434628d02

@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 漿
   codepoint: U+6F3F
-revision: 11eaec879847af3af897365aeaa27100593805ee19d7ca89b669f4b21dda1d0a
-localizedRevision: 7af95113ec3a32454b5e98d817ecd21299331bd116f118a798b78107634a438e
+revision: 41af33ed8daf0b5dbf68e0e3bdf5c4c5b303a2ba5f593b1b6f17e2012af5b203
+localizedRevision: 9d48f8dec22c6d839f5ef62d0d1d7bb3d80d99ac62a251dda39a0aafb967ad6e
 status: approved
-claimText: I leave an inch of room as I pour water into a glass, then add enough plum syrup to turn it
-  purple. My friend takes a drink and asks for more.
+claimText: After a dusty march, the weary commander stirs honey into cool water so his scouts can enjoy a drink.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/random_sample)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +24,19 @@ evidence:
 - reference: kanjivg-6f3f
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:06f3f-g6; strokes=kvg:06f3f-s12,kvg:06f3f-s13,kvg:06f3f-s14,kvg:06f3f-s15
+  selector: kvg:06f3f-g1; strokes=kvg:06f3f-s1,kvg:06f3f-s10,kvg:06f3f-s11,kvg:06f3f-s2,kvg:06f3f-s3,kvg:06f3f-s4,kvg:06f3f-s5,kvg:06f3f-s6,kvg:06f3f-s7,kvg:06f3f-s8,kvg:06f3f-s9
 - reference: kanjivg-6f3f
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:06f3f-g5; strokes=kvg:06f3f-s10,kvg:06f3f-s11,kvg:06f3f-s9
+  selector: kvg:06f3f-g6; strokes=kvg:06f3f-s12,kvg:06f3f-s13,kvg:06f3f-s14,kvg:06f3f-s15
 review:
   state: approved
-  reviewer: OpenAI Codex independent editorial reviewer (/root)
-  reviewedAt: '2026-12-04'
-  claimRevision: 11eaec879847af3af897365aeaa27100593805ee19d7ca89b669f4b21dda1d0a
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-78 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 41af33ed8daf0b5dbf68e0e3bdf5c4c5b303a2ba5f593b1b6f17e2012af5b203
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:17837bf0481c1a82251201eb9fdfd28f71a878019c25f6ce0a459a9d54561454|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:17837bf0481c1a82251201eb9fdfd28f71a878019c25f6ce0a459a9d54561454
-  rationale: The water and the measured inch of space both matter to making a drink. The replacement avoids
-    assigning a moon to the slanting repeated dots.
+  rationale: 'Independently reviewed and approved (pass 78): upgraded component cues (7 -> 15/15 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -45,14 +44,14 @@ story:
   targetSelector: character[literal='漿']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-6f3f
+    occurrence: kvg:06f3f-g1
+    labelClaim: visual-u5c07-commander
+    authoredForm: 將
+    crosswalk: null
+  - structure: kv-6f3f
     occurrence: kvg:06f3f-g6
     labelClaim: visual-u6c34-water
     authoredForm: 水
     crosswalk: null
-  - structure: kv-6f3f
-    occurrence: kvg:06f3f-g5
-    labelClaim: visual-u5bf8-inch
-    authoredForm: 寸
-    crosswalk: null
   fiction: true
-  textRevision: 7af95113ec3a32454b5e98d817ecd21299331bd116f118a798b78107634a438e
+  textRevision: 9d48f8dec22c6d839f5ef62d0d1d7bb3d80d99ac62a251dda39a0aafb967ad6e

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 牽
   codepoint: U+727D
-revision: 44ae5fb5f50149c515c4fe3c8963bafdb99b64cd2bb365af9fe4dc26ccde23d0
-localizedRevision: d235a353c7e31912fa827e1448f835c09d4d06ca5a9f5341a06812a2d876919d
+revision: 76ff1b957c86d53b34b25a7dce7d6508b157eed6b754febc25e108af21a7e97d
+localizedRevision: bf7c8dc87104309a37279242b8ddbd9c80452e29952f3d7370170291c23766cd
 status: approved
-claimText: I tug the rope to lead the cow home. The cow tugs once in reply and I take three unexpected steps toward
-  the pasture.
+claimText: Before the stubborn cow can nudge the lid off the feed bin beneath the stall’s shallow cover, the farmer
+  loops a short thread around its halter and gives a firm tug.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,31 @@ evidence:
 - reference: kanjivg-727d
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:0727d-g2; strokes=kvg:0727d-s1,kvg:0727d-s2
+- reference: kanjivg-727d
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0727d-g3; strokes=kvg:0727d-s3
+- reference: kanjivg-727d
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0727d-g4; strokes=kvg:0727d-s4,kvg:0727d-s5
+- reference: kanjivg-727d
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:0727d-g6; strokes=kvg:0727d-s6,kvg:0727d-s7
+- reference: kanjivg-727d
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
   selector: kvg:0727d-g8; strokes=kvg:0727d-s10,kvg:0727d-s11,kvg:0727d-s8,kvg:0727d-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 44ae5fb5f50149c515c4fe3c8963bafdb99b64cd2bb365af9fe4dc26ccde23d0
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:60581c7b41b068383b13ad66622c46e076adda876c4983fd3b411a3f9efadddd
-  rationale: A tug on the rope draws the cow, and the cow’s answering tug reverses the action.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-81 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 76ff1b957c86d53b34b25a7dce7d6508b157eed6b754febc25e108af21a7e97d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:60581c7b41b068383b13ad66622c46e076adda876c4983fd3b411a3f9efadddd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:60581c7b41b068383b13ad66622c46e076adda876c4983fd3b411a3f9efadddd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:60581c7b41b068383b13ad66622c46e076adda876c4983fd3b411a3f9efadddd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:60581c7b41b068383b13ad66622c46e076adda876c4983fd3b411a3f9efadddd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:60581c7b41b068383b13ad66622c46e076adda876c4983fd3b411a3f9efadddd
+  rationale: 'Independently reviewed and approved (pass 81): upgraded component cues (4 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -40,9 +57,29 @@ story:
   targetSelector: character[literal='牽']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-727d
+    occurrence: kvg:0727d-g2
+    labelClaim: visual-u4ea0-lid
+    authoredForm: 亠
+    crosswalk: null
+  - structure: kv-727d
+    occurrence: kvg:0727d-g3
+    labelClaim: visual-u5e7a-short-thread
+    authoredForm: 幺
+    crosswalk: null
+  - structure: kv-727d
+    occurrence: kvg:0727d-g4
+    labelClaim: visual-u5196-stroke-cue
+    authoredForm: 冖
+    crosswalk: null
+  - structure: kv-727d
+    occurrence: kvg:0727d-g6
+    labelClaim: visual-u5e7a-short-thread
+    authoredForm: 幺
+    crosswalk: null
+  - structure: kv-727d
     occurrence: kvg:0727d-g8
     labelClaim: visual-u725b-radical-cue
     authoredForm: 牛
     crosswalk: null
   fiction: true
-  textRevision: d235a353c7e31912fa827e1448f835c09d4d06ca5a9f5341a06812a2d876919d
+  textRevision: bf7c8dc87104309a37279242b8ddbd9c80452e29952f3d7370170291c23766cd

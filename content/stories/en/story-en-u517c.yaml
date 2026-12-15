@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 兼
   codepoint: U+517C
-revision: 7886993fe51dd2cc50c920c3db73ce30e94a3d5da2c5af178a8de9f25c711bc7
-localizedRevision: 958a2612c072cc4f139483dbc33a878748731487fb8daa1ddd89f953626b9a18
+revision: da0e5eeb911f44cb8b19d391a4df1593adc9a5105eda5350480bf0904190bb22
+localizedRevision: 932279d2b6c3be7e4d173a0014287c8f9ae1a5f8917335e1a0cc62f3cf721b8a
 status: approved
-claimText: A wooden pig’s head has two upright handles. I squeeze them together. The snout stamps a ticket and rings
-  a bell at the same time.
+claimText: Beneath a painted pig’s head butcher sign, the clerk tallies eight festival orders by chalking a vertical
+  stroke and a parallel vertical stroke on twin ledgers, handling both jobs concurrently.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic editor
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,29 +25,38 @@ evidence:
 - reference: kanjivg-517c
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0517c-g5; strokes=kvg:0517c-s4,kvg:0517c-s5,kvg:0517c-s6
+  selector: kvg:0517c-g1; strokes=kvg:0517c-s1,kvg:0517c-s2
 - reference: kanjivg-517c
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0517c-g6; strokes=kvg:0517c-s7
+  selector: kvg:0517c-g5; strokes=kvg:0517c-s4,kvg:0517c-s5,kvg:0517c-s6
 - reference: kanjivg-517c
   claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0517c-g6; strokes=kvg:0517c-s7
+- reference: kanjivg-517c
+  claimField: story.occurrences[3]
   supportType: exact-component-occurrence
   selector: kvg:0517c-g7; strokes=kvg:0517c-s8
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: 7886993fe51dd2cc50c920c3db73ce30e94a3d5da2c5af178a8de9f25c711bc7
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:654de7e0cd0709fff53c86165dcab6527379a71bb9e9740dcf88e27898a27db9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:654de7e0cd0709fff53c86165dcab6527379a71bb9e9740dcf88e27898a27db9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:654de7e0cd0709fff53c86165dcab6527379a71bb9e9740dcf88e27898a27db9
-  rationale: Memorable dual-action wooden pig’s head uses both upright handles causally, clearly retrieving concurrently
-    by performing two jobs at once.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-93 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: da0e5eeb911f44cb8b19d391a4df1593adc9a5105eda5350480bf0904190bb22
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:654de7e0cd0709fff53c86165dcab6527379a71bb9e9740dcf88e27898a27db9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:654de7e0cd0709fff53c86165dcab6527379a71bb9e9740dcf88e27898a27db9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:654de7e0cd0709fff53c86165dcab6527379a71bb9e9740dcf88e27898a27db9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:654de7e0cd0709fff53c86165dcab6527379a71bb9e9740dcf88e27898a27db9
+  rationale: 'Independently reviewed and approved (pass 93): upgraded component cues (5 -> 7/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='兼']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-517c
+    occurrence: kvg:0517c-g1
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
   - structure: kv-517c
     occurrence: kvg:0517c-g5
     labelClaim: visual-u2e95-ka-radical
@@ -64,4 +73,4 @@ story:
     authoredForm: 丨
     crosswalk: null
   fiction: true
-  textRevision: 958a2612c072cc4f139483dbc33a878748731487fb8daa1ddd89f953626b9a18
+  textRevision: 932279d2b6c3be7e4d173a0014287c8f9ae1a5f8917335e1a0cc62f3cf721b8a

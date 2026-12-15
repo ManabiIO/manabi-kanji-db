@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 饐
   codepoint: U+9950
-revision: fbc206e23a5936153fb71cf3a074dd03cd2652814097dbe070f4ea50d2d0c1bd
-localizedRevision: 363935eb157364673ad071b8c7905e7c3dbf82d733c054861e52d75a3f8f7bb9
+revision: af0630d73fc652a287d8a2ae6351b30544da9a63478ca85dd84bf3217befd61c
+localizedRevision: 69ee005f1ed6e62e996bffd18071fde107e8f4fa66e86c718af94ba0ca5b6930
 status: approved
-claimText: I lift the shallow cover off yesterday’s beans. One whiff tells me they’ve gone bad.
+claimText: Forgetting a pot of cooked bean rations beneath a loose shallow cover in humid heat, the samurai returns
+  to find the food sour and starting to go bad.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,25 +25,43 @@ evidence:
 - reference: kanjivg-9950
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09950-g5; strokes=kvg:09950-s13,kvg:09950-s14
+  selector: kvg:09950-g1; strokes=kvg:09950-s1,kvg:09950-s2,kvg:09950-s3,kvg:09950-s4,kvg:09950-s5,kvg:09950-s6,kvg:09950-s7,kvg:09950-s8,kvg:09950-s9
 - reference: kanjivg-9950
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09950-g3; strokes=kvg:09950-s10,kvg:09950-s11,kvg:09950-s12
+- reference: kanjivg-9950
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09950-g5; strokes=kvg:09950-s13,kvg:09950-s14
+- reference: kanjivg-9950
+  claimField: story.occurrences[3]
   supportType: exact-component-occurrence
   selector: kvg:09950-g6; strokes=kvg:09950-s15,kvg:09950-s16,kvg:09950-s17,kvg:09950-s18,kvg:09950-s19,kvg:09950-s20,kvg:09950-s21
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: fbc206e23a5936153fb71cf3a074dd03cd2652814097dbe070f4ea50d2d0c1bd
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:87192ce591042bc786f9c4b009e49d617fe86ce378e660d7c755b3c07738fab6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:87192ce591042bc786f9c4b009e49d617fe86ce378e660d7c755b3c07738fab6
-  rationale: Lifting a shallow cover off yesterday's beans to smell spoilage causally and concisely retrieves go
-    bad.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-84 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: af0630d73fc652a287d8a2ae6351b30544da9a63478ca85dd84bf3217befd61c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:87192ce591042bc786f9c4b009e49d617fe86ce378e660d7c755b3c07738fab6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:87192ce591042bc786f9c4b009e49d617fe86ce378e660d7c755b3c07738fab6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:87192ce591042bc786f9c4b009e49d617fe86ce378e660d7c755b3c07738fab6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:87192ce591042bc786f9c4b009e49d617fe86ce378e660d7c755b3c07738fab6
+  rationale: 'Independently reviewed and approved (pass 84): upgraded component cues (9 -> 21/21 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='饐']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-9950
+    occurrence: kvg:09950-g1
+    labelClaim: visual-u98df-radical-cue
+    authoredForm: ⻞
+    crosswalk: null
+  - structure: kv-9950
+    occurrence: kvg:09950-g3
+    labelClaim: visual-u58eb-samurai
+    authoredForm: 士
+    crosswalk: null
   - structure: kv-9950
     occurrence: kvg:09950-g5
     labelClaim: visual-u5196-stroke-cue
@@ -54,4 +73,4 @@ story:
     authoredForm: 豆
     crosswalk: null
   fiction: true
-  textRevision: 363935eb157364673ad071b8c7905e7c3dbf82d733c054861e52d75a3f8f7bb9
+  textRevision: 69ee005f1ed6e62e996bffd18071fde107e8f4fa66e86c718af94ba0ca5b6930

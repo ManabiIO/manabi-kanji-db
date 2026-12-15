@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 輜
   codepoint: U+8F1C
-revision: 09149c63f1fa6aa75b6670b70138d4a9257d83837c15545fc76707f79a2ab61e
-localizedRevision: 57176f6cc3d3de7087600c39dede8614a4663b1a263e7b3d500b3b94e0aa1c2a
+revision: 87185d0d3bcb49c272a28daac1cd32c1b131f9390cff59d9c811e81b55acfe43
+localizedRevision: 3fdb14e13ddb3b061c15b88bce334c01be21bc2c320f54cea12ef0d5696e73f0
 status: approved
-claimText: Our car is stuck in the mud beside the rice field. A farmer gives us a ride home under the canvas of
-  his canopied cart.
+claimText: Rattling past a winding river beside a muddy rice field, the supply car rolls under heavy canvas—a shielded
+  canopied cart.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-8f1c
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:08f1c-g3; strokes=kvg:08f1c-s10,kvg:08f1c-s8,kvg:08f1c-s9
+- reference: kanjivg-8f1c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:08f1c-g4; strokes=kvg:08f1c-s11,kvg:08f1c-s12,kvg:08f1c-s13,kvg:08f1c-s14,kvg:08f1c-s15
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: 09149c63f1fa6aa75b6670b70138d4a9257d83837c15545fc76707f79a2ab61e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:648b6bde8ce94633d3d83ced3c58e397a6391c42c992fbf0a6cdbe3840641853|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:648b6bde8ce94633d3d83ced3c58e397a6391c42c992fbf0a6cdbe3840641853
-  rationale: A car mired beside a rice field leads naturally to riding home in a farmer's canopied cart, distinct
-    from 輻.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-81 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 87185d0d3bcb49c272a28daac1cd32c1b131f9390cff59d9c811e81b55acfe43
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:648b6bde8ce94633d3d83ced3c58e397a6391c42c992fbf0a6cdbe3840641853|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:648b6bde8ce94633d3d83ced3c58e397a6391c42c992fbf0a6cdbe3840641853|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:648b6bde8ce94633d3d83ced3c58e397a6391c42c992fbf0a6cdbe3840641853
+  rationale: 'Independently reviewed and approved (pass 81): upgraded component cues (12 -> 15/15 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: 車
     crosswalk: null
   - structure: kv-8f1c
+    occurrence: kvg:08f1c-g3
+    labelClaim: visual-u5ddb-ka-radical
+    authoredForm: 巛
+    crosswalk: null
+  - structure: kv-8f1c
     occurrence: kvg:08f1c-g4
     labelClaim: visual-u7530-rice-field
     authoredForm: 田
     crosswalk: null
   fiction: true
-  textRevision: 57176f6cc3d3de7087600c39dede8614a4663b1a263e7b3d500b3b94e0aa1c2a
+  textRevision: 3fdb14e13ddb3b061c15b88bce334c01be21bc2c320f54cea12ef0d5696e73f0

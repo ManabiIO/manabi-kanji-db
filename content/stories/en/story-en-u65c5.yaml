@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 旅
   codepoint: U+65C5
-revision: 771f1fa787ed308f8633a63cca9e20d53f29f36cc47cd34bf113b3187b70324e
-localizedRevision: 487952f4f1a7e9ec4f7ce4906441558f2af0ef28d7eee684f9fa6b9af79c7fcd
+revision: 3c260012157848ed3ae8a612875cbfcac43a6f45c5f8bb92092c4e0ebaeca785
+localizedRevision: 4d490963cdfcfb5385b7b31f732074886c8c48ed1802c8b0e5e35d15633e70b8
 status: approved
-claimText: A traveler spins a signpost and sets off on a trip in whatever direction the arrow points. Today it points
-  straight up the mountain.
+claimText: Adjusting a traveler's slanted cap and checking the compass direction, the eager person sets off on a
+  long scenic trip.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-65c5
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:065c5-g5; strokes=kvg:065c5-s5,kvg:065c5-s6
+- reference: kanjivg-65c5
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:065c5-g6; strokes=kvg:065c5-s7,kvg:065c5-s8
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 771f1fa787ed308f8633a63cca9e20d53f29f36cc47cd34bf113b3187b70324e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7ffb39a1836c331148e0801330bfbe069596563c71cc8b93ad547731be8721ee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7ffb39a1836c331148e0801330bfbe069596563c71cc8b93ad547731be8721ee
-  rationale: A person follows a spinning signpost’s direction and leaves on an actual trip, with the mountain giving
-    it a destination.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-93 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 3c260012157848ed3ae8a612875cbfcac43a6f45c5f8bb92092c4e0ebaeca785
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7ffb39a1836c331148e0801330bfbe069596563c71cc8b93ad547731be8721ee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7ffb39a1836c331148e0801330bfbe069596563c71cc8b93ad547731be8721ee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7ffb39a1836c331148e0801330bfbe069596563c71cc8b93ad547731be8721ee
+  rationale: 'Independently reviewed and approved (pass 93): upgraded component cues (6 -> 8/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: 方
     crosswalk: null
   - structure: kv-65c5
+    occurrence: kvg:065c5-g5
+    labelClaim: visual-u20089-slanted-cap
+    authoredForm: 𠂉
+    crosswalk: null
+  - structure: kv-65c5
     occurrence: kvg:065c5-g6
     labelClaim: visual-u4ebb-person
     authoredForm: 亻
     crosswalk: null
   fiction: true
-  textRevision: 487952f4f1a7e9ec4f7ce4906441558f2af0ef28d7eee684f9fa6b9af79c7fcd
+  textRevision: 4d490963cdfcfb5385b7b31f732074886c8c48ed1802c8b0e5e35d15633e70b8

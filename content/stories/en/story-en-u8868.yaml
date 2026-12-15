@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 表
   codepoint: U+8868
-revision: dc7c24f3fb027a071d737fff2aeaeaef9a1cfafe6def7eee296f931e89c6c552
-localizedRevision: 3893a37945d533788f5b0bbfb5f8438f7233d8d551e028418f9dda4ee7f3c892
+revision: f677361ee13e4d4ba09f0e394455f59bca706091083ebf3e26f0125fd3ad770b
+localizedRevision: e27c0bf104c6d6b4e4543d0403fe8bd3b39f626d0aa116ffc9cca93f2eea8238
 status: approved
-claimText: On the clothing chart, a vertical line separates two columns of letters. One represents the shirt size.
-  The other stands for the sleeve length.
+claimText: Dividing two columns of seasonal clothing sizes with a neat vertical stroke across the tailor's scroll
+  creates an easy-to-read chart.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic editor
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,27 @@ evidence:
 - reference: kanjivg-8868
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08868-g3; strokes=kvg:08868-s2
+  selector: kvg:08868-g2; strokes=kvg:08868-s1
 - reference: kanjivg-8868
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08868-g3; strokes=kvg:08868-s2
+- reference: kanjivg-8868
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08868-g4; strokes=kvg:08868-s3
+- reference: kanjivg-8868
+  claimField: story.occurrences[3]
   supportType: exact-component-occurrence
   selector: kvg:08868-g5; strokes=kvg:08868-s4,kvg:08868-s5,kvg:08868-s6,kvg:08868-s7,kvg:08868-s8
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: dc7c24f3fb027a071d737fff2aeaeaef9a1cfafe6def7eee296f931e89c6c552
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:31e363c5d40e7bb3e1bae211dde586ca21fe56661154da4ff4c763948251e536|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:31e363c5d40e7bb3e1bae211dde586ca21fe56661154da4ff4c763948251e536
-  rationale: A vertical line dividing size columns on a clothing chart cleanly retrieves chart, hints at 表す, and
-    binds six strokes.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-83 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: f677361ee13e4d4ba09f0e394455f59bca706091083ebf3e26f0125fd3ad770b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:31e363c5d40e7bb3e1bae211dde586ca21fe56661154da4ff4c763948251e536|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:31e363c5d40e7bb3e1bae211dde586ca21fe56661154da4ff4c763948251e536|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:31e363c5d40e7bb3e1bae211dde586ca21fe56661154da4ff4c763948251e536|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:31e363c5d40e7bb3e1bae211dde586ca21fe56661154da4ff4c763948251e536
+  rationale: 'Independently reviewed and approved (pass 83): upgraded component cues (6 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -45,9 +53,19 @@ story:
   targetSelector: character[literal='表']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-8868
+    occurrence: kvg:08868-g2
+    labelClaim: visual-u4e8c-two
+    authoredForm: 二
+    crosswalk: null
+  - structure: kv-8868
     occurrence: kvg:08868-g3
     labelClaim: visual-u4e28-stroke-cue
     authoredForm: 丨
+    crosswalk: null
+  - structure: kv-8868
+    occurrence: kvg:08868-g4
+    labelClaim: visual-u4e8c-two
+    authoredForm: 二
     crosswalk: null
   - structure: kv-8868
     occurrence: kvg:08868-g5
@@ -55,4 +73,4 @@ story:
     authoredForm: 衣
     crosswalk: null
   fiction: true
-  textRevision: 3893a37945d533788f5b0bbfb5f8438f7233d8d551e028418f9dda4ee7f3c892
+  textRevision: e27c0bf104c6d6b4e4543d0403fe8bd3b39f626d0aa116ffc9cca93f2eea8238

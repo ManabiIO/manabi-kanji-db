@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 葺
   codepoint: U+847A
-revision: 9be64afc3b577755acfe2f189855d967430f087df5d647adfe9ba803fa96fc2e
-localizedRevision: 2f5c118b28ce92de44c87f2961ec427f574d04311b50f00ef8e765a7713e5b9a
+revision: 1d22f57c7cf7287ea2ae24d67da6b75a648c7b7155e18aa83e7e2019e9eabf84
+localizedRevision: 234d988f9fafe1d5f0acc766ebdad50fb3a9e77e58d560f3dec1b55e63b79c92
 status: approved
-claimText: I press my ear to the roof as rain falls. A thick thatch of dried grass muffles every drop.
+claimText: Passing spacing counts from mouth to ear along the ridge beam, builders lash dense sheaves of meadow
+  grass to thatch the eaves.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,19 @@ evidence:
 - reference: kanjivg-847a
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0847a-g3; strokes=kvg:0847a-s4,kvg:0847a-s5,kvg:0847a-s6
+- reference: kanjivg-847a
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0847a-g4; strokes=kvg:0847a-s10,kvg:0847a-s11,kvg:0847a-s12,kvg:0847a-s7,kvg:0847a-s8,kvg:0847a-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 9be64afc3b577755acfe2f189855d967430f087df5d647adfe9ba803fa96fc2e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8d3f1dedc918009990b7c6376961f40b74ac2b2d9a313572bb8389bf5872d45d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8d3f1dedc918009990b7c6376961f40b74ac2b2d9a313572bb8389bf5872d45d
-  rationale: The grass laid over the roof muffles the rain heard through the ear, showing what the thatch does.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-81 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 1d22f57c7cf7287ea2ae24d67da6b75a648c7b7155e18aa83e7e2019e9eabf84
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8d3f1dedc918009990b7c6376961f40b74ac2b2d9a313572bb8389bf5872d45d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8d3f1dedc918009990b7c6376961f40b74ac2b2d9a313572bb8389bf5872d45d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8d3f1dedc918009990b7c6376961f40b74ac2b2d9a313572bb8389bf5872d45d
+  rationale: 'Independently reviewed and approved (pass 81): upgraded component cues (9 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +54,14 @@ story:
     authoredForm: 艹
     crosswalk: null
   - structure: kv-847a
+    occurrence: kvg:0847a-g3
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-847a
     occurrence: kvg:0847a-g4
     labelClaim: visual-u8033-ear
     authoredForm: 耳
     crosswalk: null
   fiction: true
-  textRevision: 2f5c118b28ce92de44c87f2961ec427f574d04311b50f00ef8e765a7713e5b9a
+  textRevision: 234d988f9fafe1d5f0acc766ebdad50fb3a9e77e58d560f3dec1b55e63b79c92

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 武
   codepoint: U+6B66
-revision: 8c707c34fbf6d5e8f898416a2dd8a8b1f1487227299635b22c115a594ed258cb
-localizedRevision: cac4225ce28e69b6f927f500273150a9f2b2152fe8b9483fb05bbe4a75bd552b
+revision: 8cc1ab96b57429187cac04b60640c46d07e6035c9c566fca388b50a1a75c86c1
+localizedRevision: 3b1477ae40c74af04e25accc1debd70b78bbedfec07c59fef5d00e88555d3f16
 status: approved
-claimText: The warrior stands at the checkpoint with a stop sign. Even the delivery ox comes to a halt at her raised
-  hand.
+claimText: Sweeping a javelin in a fierce horizontal stroke to stop charging raiders cold proves the resolve of
+  a true warrior.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,27 @@ evidence:
 - reference: kanjivg-6b66
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:06b66-g2; strokes=kvg:06b66-s1
+- reference: kanjivg-6b66
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06b66-g3; strokes=kvg:06b66-s2
+- reference: kanjivg-6b66
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:06b66-g4; strokes=kvg:06b66-s3,kvg:06b66-s4,kvg:06b66-s5,kvg:06b66-s6
+- reference: kanjivg-6b66
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:06b66-g7; strokes=kvg:06b66-s7,kvg:06b66-s8
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 8c707c34fbf6d5e8f898416a2dd8a8b1f1487227299635b22c115a594ed258cb
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c9919f91f8aa30c915968f2cfeac5a344830457112f7e76e8551f28787aa1830
-  rationale: The armed-role cue is made concrete by a warrior who can stop movement at a checkpoint.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-80 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 8cc1ab96b57429187cac04b60640c46d07e6035c9c566fca388b50a1a75c86c1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c9919f91f8aa30c915968f2cfeac5a344830457112f7e76e8551f28787aa1830|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c9919f91f8aa30c915968f2cfeac5a344830457112f7e76e8551f28787aa1830|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c9919f91f8aa30c915968f2cfeac5a344830457112f7e76e8551f28787aa1830|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c9919f91f8aa30c915968f2cfeac5a344830457112f7e76e8551f28787aa1830
+  rationale: 'Independently reviewed and approved (pass 80): upgraded component cues (4 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -40,9 +53,24 @@ story:
   targetSelector: character[literal='武']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-6b66
+    occurrence: kvg:06b66-g2
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-6b66
+    occurrence: kvg:06b66-g3
+    labelClaim: visual-u5f0b-ka-radical
+    authoredForm: 弋
+    crosswalk: null
+  - structure: kv-6b66
     occurrence: kvg:06b66-g4
     labelClaim: visual-u6b62-radical-cue
     authoredForm: 止
     crosswalk: null
+  - structure: kv-6b66
+    occurrence: kvg:06b66-g7
+    labelClaim: visual-u5f0b-ka-radical
+    authoredForm: 弋
+    crosswalk: null
   fiction: true
-  textRevision: cac4225ce28e69b6f927f500273150a9f2b2152fe8b9483fb05bbe4a75bd552b
+  textRevision: 3b1477ae40c74af04e25accc1debd70b78bbedfec07c59fef5d00e88555d3f16

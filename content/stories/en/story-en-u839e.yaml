@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 莞
   codepoint: U+839E
-revision: 5f0bd8729461d0db4501c3597ec3876c0cb1326d3e4b7c5f354fdf5c6ddea124
-localizedRevision: 076720b3b108089e34247e513fc27564742c5f9ede0acb92349bbbf8968030ca
+revision: f6078ffb57479f03abf4626998959fb4feacb16b7c4df6bcbeb7bde0d9c61fe1
+localizedRevision: 7447923d583b339656246e1ed853da95379b8d3c5690c30236b6855b1364e4ac
 status: approved
-claimText: Two little legs stick out of the tall grass. I’m already smiling when my grandson pops up and shouts
-  “Surprise!”
+claimText: Hearing cheerful childhood tales at her family's place of origin beneath the familiar thatched roof beside
+  lush garden grass leaves her warmly amused and softly smiling.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-839e
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0839e-g7; strokes=kvg:0839e-s10,kvg:0839e-s9
+  selector: kvg:0839e-g3; strokes=kvg:0839e-s4,kvg:0839e-s5,kvg:0839e-s6
+- reference: kanjivg-839e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0839e-g5; strokes=kvg:0839e-s10,kvg:0839e-s7,kvg:0839e-s8,kvg:0839e-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 5f0bd8729461d0db4501c3597ec3876c0cb1326d3e4b7c5f354fdf5c6ddea124
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9d47650f5ca971bd4c98172a1caba6eddb4d59b2285c07f97393549f398ef364|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9d47650f5ca971bd4c98172a1caba6eddb4d59b2285c07f97393549f398ef364
-  rationale: The legs in the grass set up the surprise that makes the narrator smile.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-84 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: f6078ffb57479f03abf4626998959fb4feacb16b7c4df6bcbeb7bde0d9c61fe1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9d47650f5ca971bd4c98172a1caba6eddb4d59b2285c07f97393549f398ef364|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9d47650f5ca971bd4c98172a1caba6eddb4d59b2285c07f97393549f398ef364|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9d47650f5ca971bd4c98172a1caba6eddb4d59b2285c07f97393549f398ef364
+  rationale: 'Independently reviewed and approved (pass 84): upgraded component cues (5 -> 10/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 艹
     crosswalk: null
   - structure: kv-839e
-    occurrence: kvg:0839e-g7
-    labelClaim: visual-u513f-ka-radical
-    authoredForm: 儿
+    occurrence: kvg:0839e-g3
+    labelClaim: visual-u5b80-roof
+    authoredForm: 宀
+    crosswalk: null
+  - structure: kv-839e
+    occurrence: kvg:0839e-g5
+    labelClaim: visual-u5143-origin
+    authoredForm: 元
     crosswalk: null
   fiction: true
-  textRevision: 076720b3b108089e34247e513fc27564742c5f9ede0acb92349bbbf8968030ca
+  textRevision: 7447923d583b339656246e1ed853da95379b8d3c5690c30236b6855b1364e4ac

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 乞
   codepoint: U+4E5E
-revision: 560049bfd2f29fa6bd98bd653610f4d860bfbcb5733a570eaf861d67ece82e0b
-localizedRevision: 3bb0f853244162cf18011380daadfc0c54cd68fd0f9c91bfeb30696c55c2f635
+revision: df1d10f34eceb685c571585496efc433a1c9342f117586b5ef260ea839dc6e65
+localizedRevision: 0c11a6762c26a31875001d1552e026024fb5747687d1b287c3b4e146756a96ad
 status: approved
-claimText: The puppet tips its slanted cap upside down and begs the audience for a coin. A button drops in and the
-  show goes on.
+claimText: Holding out a tattered slanted cap with a bent posture curved like a fishhook, the destitute wanderer
+  pauses to beg for mercy.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:04e5e-g1; strokes=kvg:04e5e-s1,kvg:04e5e-s2
+- reference: kanjivg-4e5e
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04e5e-g2; strokes=kvg:04e5e-s3
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 560049bfd2f29fa6bd98bd653610f4d860bfbcb5733a570eaf861d67ece82e0b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb7983b85b60211844f60b8bc9030d609e5ed7e108b3d84e86d67fab30de8e0d
-  rationale: The tilted cap actually catches the payment requested by the begging puppet.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-87 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: df1d10f34eceb685c571585496efc433a1c9342f117586b5ef260ea839dc6e65
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb7983b85b60211844f60b8bc9030d609e5ed7e108b3d84e86d67fab30de8e0d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb7983b85b60211844f60b8bc9030d609e5ed7e108b3d84e86d67fab30de8e0d
+  rationale: 'Independently reviewed and approved (pass 87): upgraded component cues (2 -> 3/3 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,5 +49,10 @@ story:
     labelClaim: visual-u20089-slanted-cap
     authoredForm: 𠂉
     crosswalk: null
+  - structure: kv-4e5e
+    occurrence: kvg:04e5e-g2
+    labelClaim: visual-u4e59-fishhook
+    authoredForm: 乙
+    crosswalk: null
   fiction: true
-  textRevision: 3bb0f853244162cf18011380daadfc0c54cd68fd0f9c91bfeb30696c55c2f635
+  textRevision: 0c11a6762c26a31875001d1552e026024fb5747687d1b287c3b4e146756a96ad

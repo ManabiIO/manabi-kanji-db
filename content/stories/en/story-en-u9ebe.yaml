@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 麾
   codepoint: U+9EBE
-revision: 4b7c00285affb15030e9601be3ebe92400f903a63b539104571db215d231a2ef
-localizedRevision: b87b4bae046082015992a52ca1174b7ac699106f4aad8687542587dbb74424e0
+revision: 3612c13c5d1d23b26959ec93a41708cd185b6cc17dd188100685575f372facca
+localizedRevision: f45b271c66e939d5ed3ef137c8ee5a4c0c9f19c194b97682571340ee7c81fa4e
 status: approved
-claimText: The ranger beckons to us from the shelter. We hurry through the grove just as the first hailstones fall.
+claimText: Waving a battle standard tasseled with woven hemp and yak hair, the general signals across the ridge
+  to beckon to reserve troops.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,18 +25,19 @@ evidence:
 - reference: kanjivg-9ebe
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09ebe-g2; strokes=kvg:09ebe-s1,kvg:09ebe-s2,kvg:09ebe-s3
+  selector: kvg:09ebe-g1; strokes=kvg:09ebe-s1,kvg:09ebe-s10,kvg:09ebe-s11,kvg:09ebe-s2,kvg:09ebe-s3,kvg:09ebe-s4,kvg:09ebe-s5,kvg:09ebe-s6,kvg:09ebe-s7,kvg:09ebe-s8,kvg:09ebe-s9
 - reference: kanjivg-9ebe
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09ebe-g4; strokes=kvg:09ebe-s10,kvg:09ebe-s11,kvg:09ebe-s4,kvg:09ebe-s5,kvg:09ebe-s6,kvg:09ebe-s7,kvg:09ebe-s8,kvg:09ebe-s9
+  selector: kvg:09ebe-g7; strokes=kvg:09ebe-s12,kvg:09ebe-s13,kvg:09ebe-s14,kvg:09ebe-s15
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 4b7c00285affb15030e9601be3ebe92400f903a63b539104571db215d231a2ef
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-81 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 3612c13c5d1d23b26959ec93a41708cd185b6cc17dd188100685575f372facca
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f5d00618532663d194d481f46a729abf9170d8abeadf4611e2598a824f322cc0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f5d00618532663d194d481f46a729abf9170d8abeadf4611e2598a824f322cc0
-  rationale: The ranger’s beckoning makes the shelter their destination and sends them through the grove.
+  rationale: 'Independently reviewed and approved (pass 81): upgraded component cues (11 -> 15/15 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -43,14 +45,14 @@ story:
   targetSelector: character[literal='麾']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9ebe
-    occurrence: kvg:09ebe-g2
-    labelClaim: visual-u5e7f-shelter
-    authoredForm: 广
+    occurrence: kvg:09ebe-g1
+    labelClaim: visual-u9ebb-radical-cue
+    authoredForm: 麻
     crosswalk: null
   - structure: kv-9ebe
-    occurrence: kvg:09ebe-g4
-    labelClaim: visual-u6797-grove
-    authoredForm: 林
+    occurrence: kvg:09ebe-g7
+    labelClaim: visual-u6bdb-radical-cue
+    authoredForm: 毛
     crosswalk: null
   fiction: true
-  textRevision: b87b4bae046082015992a52ca1174b7ac699106f4aad8687542587dbb74424e0
+  textRevision: f45b271c66e939d5ed3ef137c8ee5a4c0c9f19c194b97682571340ee7c81fa4e

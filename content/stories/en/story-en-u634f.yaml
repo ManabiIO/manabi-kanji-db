@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 捏
   codepoint: U+634F
-revision: e3d20e28c248f88f44247bbf15d9b3c8236f55d78d1d06af34b85ae04fab5e6e
-localizedRevision: 53e4f6378c576c8c86e7aceeabbf34f7155f7d4c002cb863c2a53f34adb6fbca
+revision: be0b04ccdaa70c12e1293cac4ac1015f646cbc0a13f4decc5f52ee5b84bc4420
+localizedRevision: 6410f8d679eea0d0bacd799520cf4912f95b6beb3b097c341f784854da5e27bb
 status: approved
-claimText: The dough is warm from the sun. I push it away with the heel of my hand, fold it back, and knead until
-  smooth.
+claimText: Working damp potter’s soil warmed in the morning sun with a steady hand, the ceramicist presses and folds
+  it smoothly to knead out air pockets.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,14 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0634f-g3; strokes=kvg:0634f-s4,kvg:0634f-s5,kvg:0634f-s6,kvg:0634f-s7
+- reference: kanjivg-634f
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0634f-g4; strokes=kvg:0634f-s10,kvg:0634f-s8,kvg:0634f-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: e3d20e28c248f88f44247bbf15d9b3c8236f55d78d1d06af34b85ae04fab5e6e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:327ab6b339bbb401b97d13ee1752dd543b49b278316161aa757eac26cf10e10b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:327ab6b339bbb401b97d13ee1752dd543b49b278316161aa757eac26cf10e10b
-  rationale: The sun warms the dough, and the heel of the hand presses and folds it in the recognizable kneading
-    motion.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-81 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: be0b04ccdaa70c12e1293cac4ac1015f646cbc0a13f4decc5f52ee5b84bc4420
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:327ab6b339bbb401b97d13ee1752dd543b49b278316161aa757eac26cf10e10b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:327ab6b339bbb401b97d13ee1752dd543b49b278316161aa757eac26cf10e10b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:327ab6b339bbb401b97d13ee1752dd543b49b278316161aa757eac26cf10e10b
+  rationale: 'Independently reviewed and approved (pass 81): upgraded component cues (7 -> 10/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -54,5 +58,10 @@ story:
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
+  - structure: kv-634f
+    occurrence: kvg:0634f-g4
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
   fiction: true
-  textRevision: 53e4f6378c576c8c86e7aceeabbf34f7155f7d4c002cb863c2a53f34adb6fbca
+  textRevision: 6410f8d679eea0d0bacd799520cf4912f95b6beb3b097c341f784854da5e27bb

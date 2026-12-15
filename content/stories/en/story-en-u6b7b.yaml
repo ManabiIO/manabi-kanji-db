@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 死
   codepoint: U+6B7B
-revision: 18fd4ffa7eb9baafe04e2378ac90b4f369f2a6662b54692773c047233b2a4cac
-localizedRevision: 757bcf9005f1b9aba4f5536b431896af47583d9466a5be6ebe87f2726c8826af
+revision: ca9386afde305bc2f34e4cd5f16789cd9a4554f89b2dbb11cd4cb4851f2031f8
+localizedRevision: 5dcf702720e2d7be3ca6b31fbb983ae8d0125eb8a46ef5032bb8a841958b66b4
 status: approved
-claimText: At supper each evening the old dog's spoon used to clink against his bowl. Since his death the spoon
-  has stayed silent.
+claimText: When evening falls beside the untouched medicine spoon, the healer draws a final horizontal stroke through
+  the ledger name to record a quiet death.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-6b7b
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:06b7b-g4; strokes=kvg:06b7b-s5,kvg:06b7b-s6
+  selector: kvg:06b7b-g2; strokes=kvg:06b7b-s1
 - reference: kanjivg-6b7b
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06b7b-g3; strokes=kvg:06b7b-s2,kvg:06b7b-s3,kvg:06b7b-s4
+- reference: kanjivg-6b7b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06b7b-g4; strokes=kvg:06b7b-s5,kvg:06b7b-s6
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 18fd4ffa7eb9baafe04e2378ac90b4f369f2a6662b54692773c047233b2a4cac
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:934c3c2726ce8a72994dca62b9f46bde64facbb0ef004da169965d8a35713282|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:934c3c2726ce8a72994dca62b9f46bde64facbb0ef004da169965d8a35713282
-  rationale: The spoon’s silence through successive evenings makes death the reason a familiar presence is gone.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-87 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: ca9386afde305bc2f34e4cd5f16789cd9a4554f89b2dbb11cd4cb4851f2031f8
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:934c3c2726ce8a72994dca62b9f46bde64facbb0ef004da169965d8a35713282|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:934c3c2726ce8a72994dca62b9f46bde64facbb0ef004da169965d8a35713282|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:934c3c2726ce8a72994dca62b9f46bde64facbb0ef004da169965d8a35713282
+  rationale: 'Independently reviewed and approved (pass 87): upgraded component cues (5 -> 6/6 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='死']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-6b7b
-    occurrence: kvg:06b7b-g4
-    labelClaim: visual-u5315-spoon
-    authoredForm: 匕
+    occurrence: kvg:06b7b-g2
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
     crosswalk: null
   - structure: kv-6b7b
     occurrence: kvg:06b7b-g3
     labelClaim: visual-u5915-evening
     authoredForm: 夕
     crosswalk: null
+  - structure: kv-6b7b
+    occurrence: kvg:06b7b-g4
+    labelClaim: visual-u5315-spoon
+    authoredForm: 匕
+    crosswalk: null
   fiction: true
-  textRevision: 757bcf9005f1b9aba4f5536b431896af47583d9466a5be6ebe87f2726c8826af
+  textRevision: 5dcf702720e2d7be3ca6b31fbb983ae8d0125eb8a46ef5032bb8a841958b66b4

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 妖
   codepoint: U+5996
-revision: ee1dc5af5ab04568506c55c59fcbfb595a00e80ebf493bfa06550a61997a5522
-localizedRevision: 70cbb7e1d4246a75108e43659f2c7b72e5ba2c212f19479a50ebd8871d7680ad
+revision: 98879cebe49a1cbbbfe47c9163cabc4b5163395d31fabb8776ebcb6e70212073
+localizedRevision: 11330996d843e2caa0b5403eb125bebe7c582be100e329f448c0d5a660f72702
 status: approved
-claimText: A woman bends over a big lantern. When she sings, the flame sways toward her and no one at the table
-  can look away.
+claimText: Waving a big folding fan in a graceful leftward sweep, the mysterious woman casts an enchanting, bewitching
+  spell over the banquet.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-5996
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05996-g3; strokes=kvg:05996-s4
+- reference: kanjivg-5996
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05996-g4; strokes=kvg:05996-s5,kvg:05996-s6,kvg:05996-s7
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: ee1dc5af5ab04568506c55c59fcbfb595a00e80ebf493bfa06550a61997a5522
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ac4d6b058840c64c0a544b4aa26599a2fdcac4fef21c0485b7664680465a5e10|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ac4d6b058840c64c0a544b4aa26599a2fdcac4fef21c0485b7664680465a5e10
-  rationale: The woman attracts the flame toward the big lantern's edge and holds everyone's attention.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-87 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 98879cebe49a1cbbbfe47c9163cabc4b5163395d31fabb8776ebcb6e70212073
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ac4d6b058840c64c0a544b4aa26599a2fdcac4fef21c0485b7664680465a5e10|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ac4d6b058840c64c0a544b4aa26599a2fdcac4fef21c0485b7664680465a5e10|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ac4d6b058840c64c0a544b4aa26599a2fdcac4fef21c0485b7664680465a5e10
+  rationale: 'Independently reviewed and approved (pass 87): upgraded component cues (6 -> 7/7 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 女
     crosswalk: null
   - structure: kv-5996
+    occurrence: kvg:05996-g3
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  - structure: kv-5996
     occurrence: kvg:05996-g4
     labelClaim: visual-u5927-big
     authoredForm: 大
     crosswalk: null
   fiction: true
-  textRevision: 70cbb7e1d4246a75108e43659f2c7b72e5ba2c212f19479a50ebd8871d7680ad
+  textRevision: 11330996d843e2caa0b5403eb125bebe7c582be100e329f448c0d5a660f72702

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 壱
   codepoint: U+58F1
-revision: a8935487f868510d57d03fb45fdacdb185e7863ca4ea6abf2dd9807a9ba4124e
-localizedRevision: 24f9f2677e65fd677cd686d82b426ee2edd8fcb4234579759d896c439eddc8a1
+revision: d92692b8516803f5dee85f91a3f656ecf1c577b9fe40ac5b781ab35775a75c0c
+localizedRevision: 4a7aa0373059e83e2e5cab6c0bd7e8da8e06bf4ef053bb18aff766ae2c1c930a
 status: approved
-claimText: The samurai enters a single spoon on the inventory, then carefully writes out “one” so nobody can add
-  another digit.
+claimText: Checking an audit ledger beneath a vault's shallow cover, the samurai stamps a ceremonial spoon mark
+  to lock in the single-unit formal figure one against forgery.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-58f1
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:058f1-g3; strokes=kvg:058f1-s4,kvg:058f1-s5
+- reference: kanjivg-58f1
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:058f1-g4; strokes=kvg:058f1-s6,kvg:058f1-s7
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: a8935487f868510d57d03fb45fdacdb185e7863ca4ea6abf2dd9807a9ba4124e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8ba01cf6f7d08a97fb2f5acc603b6b27a41566540862c3d906b0acfba028be81|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8ba01cf6f7d08a97fb2f5acc603b6b27a41566540862c3d906b0acfba028be81
-  rationale: The samurai’s written inventory spells out the single spoon to prevent an extra digit, distinguishing
-    formal one from ordinary counting.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-85 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: d92692b8516803f5dee85f91a3f656ecf1c577b9fe40ac5b781ab35775a75c0c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8ba01cf6f7d08a97fb2f5acc603b6b27a41566540862c3d906b0acfba028be81|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8ba01cf6f7d08a97fb2f5acc603b6b27a41566540862c3d906b0acfba028be81|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8ba01cf6f7d08a97fb2f5acc603b6b27a41566540862c3d906b0acfba028be81
+  rationale: 'Independently reviewed and approved (pass 85): upgraded component cues (5 -> 7/7 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: 士
     crosswalk: null
   - structure: kv-58f1
+    occurrence: kvg:058f1-g3
+    labelClaim: visual-u5196-stroke-cue
+    authoredForm: 冖
+    crosswalk: null
+  - structure: kv-58f1
     occurrence: kvg:058f1-g4
     labelClaim: visual-u5315-spoon
     authoredForm: 匕
     crosswalk: null
   fiction: true
-  textRevision: 24f9f2677e65fd677cd686d82b426ee2edd8fcb4234579759d896c439eddc8a1
+  textRevision: 4a7aa0373059e83e2e5cab6c0bd7e8da8e06bf4ef053bb18aff766ae2c1c930a

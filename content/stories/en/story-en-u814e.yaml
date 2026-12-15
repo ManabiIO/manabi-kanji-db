@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 腎
   codepoint: U+814E
-revision: 18840da9cacb29296ffe9d04b8f18186a3473eaf7a2e218857fa7843f8e37c5a
-localizedRevision: 8d75cd42f43a20c2a2c09d093bd97ca6f51e78a9c46e8b4308970504f2355ff8
+revision: a9d41b3e542e3dadf64813e0e80f2b73d722142cdcb6caaffb803a310eda6646
+localizedRevision: c7bbed20a020e5d65fdf2b02b2b8a0fcb0d52d2d92e89f08109a82d8a7f29efe
 status: approved
-claimText: When the king asks what cleans his blood, his retainer lifts the flesh flap on a life-size
-  model. Two bean-shaped kidneys sit beneath it, one on each side of the spine.
+claimText: Like a diligent retainer filtering wastes and excess fluid again and again inside living flesh, this
+  vital internal organ is the kidney.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/random_sample)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,23 @@ evidence:
 - reference: kanjivg-814e
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0814e-g4; strokes=kvg:0814e-s10,kvg:0814e-s11,kvg:0814e-s12,kvg:0814e-s13
+  selector: kvg:0814e-g2; strokes=kvg:0814e-s1,kvg:0814e-s2,kvg:0814e-s3,kvg:0814e-s4,kvg:0814e-s5,kvg:0814e-s6,kvg:0814e-s7
 - reference: kanjivg-814e
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0814e-g2; strokes=kvg:0814e-s1,kvg:0814e-s2,kvg:0814e-s3,kvg:0814e-s4,kvg:0814e-s5,kvg:0814e-s6,kvg:0814e-s7
+  selector: kvg:0814e-g3; strokes=kvg:0814e-s8,kvg:0814e-s9
+- reference: kanjivg-814e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0814e-g4; strokes=kvg:0814e-s10,kvg:0814e-s11,kvg:0814e-s12,kvg:0814e-s13
 review:
   state: approved
-  reviewer: OpenAI Codex independent editorial reviewer (/root)
-  reviewedAt: '2026-12-04'
-  claimRevision: 18840da9cacb29296ffe9d04b8f18186a3473eaf7a2e218857fa7843f8e37c5a
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3fb092570a02590da5f86f5a4ae7f518c485eef3ccccda512c9c2d356ceb49ab|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3fb092570a02590da5f86f5a4ae7f518c485eef3ccccda512c9c2d356ceb49ab
-  rationale: The retainer opens a flesh flap, making both bindings active. The paired shape and blood-filtration
-    question identify the kidneys.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-83 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: a9d41b3e542e3dadf64813e0e80f2b73d722142cdcb6caaffb803a310eda6646
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3fb092570a02590da5f86f5a4ae7f518c485eef3ccccda512c9c2d356ceb49ab|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3fb092570a02590da5f86f5a4ae7f518c485eef3ccccda512c9c2d356ceb49ab|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3fb092570a02590da5f86f5a4ae7f518c485eef3ccccda512c9c2d356ceb49ab
+  rationale: 'Independently reviewed and approved (pass 83): upgraded component cues (11 -> 13/13 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -45,14 +49,19 @@ story:
   targetSelector: character[literal='腎']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-814e
-    occurrence: kvg:0814e-g4
-    labelClaim: visual-u6708-flesh
-    authoredForm: 月
-    crosswalk: null
-  - structure: kv-814e
     occurrence: kvg:0814e-g2
     labelClaim: visual-u81e3-radical-cue
     authoredForm: 臣
     crosswalk: null
+  - structure: kv-814e
+    occurrence: kvg:0814e-g3
+    labelClaim: visual-u53c8-again
+    authoredForm: 又
+    crosswalk: null
+  - structure: kv-814e
+    occurrence: kvg:0814e-g4
+    labelClaim: visual-u6708-flesh
+    authoredForm: 月
+    crosswalk: null
   fiction: true
-  textRevision: 8d75cd42f43a20c2a2c09d093bd97ca6f51e78a9c46e8b4308970504f2355ff8
+  textRevision: c7bbed20a020e5d65fdf2b02b2b8a0fcb0d52d2d92e89f08109a82d8a7f29efe

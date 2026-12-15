@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 餉
   codepoint: U+9909
-revision: 57744c9fd9459e46c29867767e0782d942f59f8db96f615fc0510aa07418fb0e
-localizedRevision: d6c424c1cec4ea1e2a2e299ee9a792a140c12aba642461605d7035dc9d8bda58
+revision: 572fc1b689f825368ac6d672a6bb3f36383fe2ad6c0b993a060daa22230ddeb6
+localizedRevision: 70941fe3748a37deeab9ad4060e989380268b013f1b46b97be85002aa9daac2c
 status: approved
-claimText: The traveler puts a mouthful of dried boiled rice into his mouth. The food softens slowly while he walks
-  the next mile.
+claimText: Beneath a camp airing frame open at the bottom, a cook gathers parched kernels with a quick leftward
+  sweep of his scoop, packing portable food for every hungry mouth—dried boiled rice.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-9909
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:09909-g3; strokes=kvg:09909-s10
+- reference: kanjivg-9909
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09909-g4; strokes=kvg:09909-s11,kvg:09909-s12
+- reference: kanjivg-9909
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:09909-g5; strokes=kvg:09909-s13,kvg:09909-s14,kvg:09909-s15
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 57744c9fd9459e46c29867767e0782d942f59f8db96f615fc0510aa07418fb0e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6f6f8e5f72569ea76d9be61f9a9fb9ce62ca7b1507bd45759992b4a075278462|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6f6f8e5f72569ea76d9be61f9a9fb9ce62ca7b1507bd45759992b4a075278462
-  rationale: Dried boiled rice softens in the traveler’s mouth, differentiating this preserved food.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-88 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 572fc1b689f825368ac6d672a6bb3f36383fe2ad6c0b993a060daa22230ddeb6
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6f6f8e5f72569ea76d9be61f9a9fb9ce62ca7b1507bd45759992b4a075278462|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6f6f8e5f72569ea76d9be61f9a9fb9ce62ca7b1507bd45759992b4a075278462|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6f6f8e5f72569ea76d9be61f9a9fb9ce62ca7b1507bd45759992b4a075278462|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6f6f8e5f72569ea76d9be61f9a9fb9ce62ca7b1507bd45759992b4a075278462
+  rationale: 'Independently reviewed and approved (pass 88): upgraded component cues (12 -> 15/15 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: ⻞
     crosswalk: null
   - structure: kv-9909
+    occurrence: kvg:09909-g3
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  - structure: kv-9909
+    occurrence: kvg:09909-g4
+    labelClaim: visual-u5182-stroke-cue
+    authoredForm: 冂
+    crosswalk: null
+  - structure: kv-9909
     occurrence: kvg:09909-g5
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
   fiction: true
-  textRevision: d6c424c1cec4ea1e2a2e299ee9a792a140c12aba642461605d7035dc9d8bda58
+  textRevision: 70941fe3748a37deeab9ad4060e989380268b013f1b46b97be85002aa9daac2c

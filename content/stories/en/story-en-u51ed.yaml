@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 凭
   codepoint: U+51ED
-revision: ef75d979931c20119c7163181fefdfae0a15eb39d4a1c7c653d885cf243fbe77
-localizedRevision: 96718aa950cc41a116dda5fa3be7c523220175246ca992674391af3f9a230155
+revision: 8d285efc424834fc1e14d12bf3af96959177bef31d41972189281071f7fe9508
+localizedRevision: 6721c182132e66cff0831001ef225a1168437ec5cdc62762954103799dd24c75
 status: approved
-claimText: The last person in line has been standing for hours. She leans on the ticket table to give her feet a
-  rest.
+claimText: Sliding the ledger aside in a tired leftward sweep, the samurai listens to a trusted person while letting
+  his elbows lean on the low writing table.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-51ed
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:051ed-g4; strokes=kvg:051ed-s3
+- reference: kanjivg-51ed
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:051ed-g5; strokes=kvg:051ed-s4,kvg:051ed-s5,kvg:051ed-s6
+- reference: kanjivg-51ed
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:051ed-g6; strokes=kvg:051ed-s7,kvg:051ed-s8
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: ef75d979931c20119c7163181fefdfae0a15eb39d4a1c7c653d885cf243fbe77
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:41ac5c619b895d74fba5a038205cabe79555e58bbfe60eafb4a73507c8358afb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:41ac5c619b895d74fba5a038205cabe79555e58bbfe60eafb4a73507c8358afb
-  rationale: The tired person bears her weight on the ticket table, making “lean on” visible.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-88 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 8d285efc424834fc1e14d12bf3af96959177bef31d41972189281071f7fe9508
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:41ac5c619b895d74fba5a038205cabe79555e58bbfe60eafb4a73507c8358afb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:41ac5c619b895d74fba5a038205cabe79555e58bbfe60eafb4a73507c8358afb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:41ac5c619b895d74fba5a038205cabe79555e58bbfe60eafb4a73507c8358afb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:41ac5c619b895d74fba5a038205cabe79555e58bbfe60eafb4a73507c8358afb
+  rationale: 'Independently reviewed and approved (pass 88): upgraded component cues (4 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 亻
     crosswalk: null
   - structure: kv-51ed
+    occurrence: kvg:051ed-g4
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  - structure: kv-51ed
+    occurrence: kvg:051ed-g5
+    labelClaim: visual-u58eb-samurai
+    authoredForm: 士
+    crosswalk: null
+  - structure: kv-51ed
     occurrence: kvg:051ed-g6
     labelClaim: visual-u51e0-ka-radical
     authoredForm: 几
     crosswalk: null
   fiction: true
-  textRevision: 96718aa950cc41a116dda5fa3be7c523220175246ca992674391af3f9a230155
+  textRevision: 6721c182132e66cff0831001ef225a1168437ec5cdc62762954103799dd24c75

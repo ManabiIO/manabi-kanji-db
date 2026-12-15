@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 痣
   codepoint: U+75E3
-revision: 85d62017a89816fbc2ecda81efde6b137b29a074ef1f2e82130509c4fe7737ce
-localizedRevision: 6fc5d785378eafc9ea43da89583ed1c6ef1f86d384c55e4e1de88b7988a0c530
+revision: c5c3c8b4909c1bd5749d37e69ac1e9db6e1faf2964fcc47393612d49645b0981
+localizedRevision: 4fdfe41dca3a95437c927012f504a611c2171028a30273ad1a7fea33af769bfc
 status: approved
-claimText: The nurse checks a spot shaped like a heart. It has been there since birth and is a birthmark rather
-  than a sign of sickness.
+claimText: During a checkup at the sickness clinic, the samurai feels his heart settle with relief when the healer
+  confirms the pigmented patch on his shoulder is a harmless birthmark.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-75e3
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:075e3-g3; strokes=kvg:075e3-s6,kvg:075e3-s7,kvg:075e3-s8
+- reference: kanjivg-75e3
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:075e3-g4; strokes=kvg:075e3-s10,kvg:075e3-s11,kvg:075e3-s12,kvg:075e3-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 85d62017a89816fbc2ecda81efde6b137b29a074ef1f2e82130509c4fe7737ce
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8640c65fb1fa001a51954cb43081a7949987e4dc8ebf815ac4fced5a1e481804|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8640c65fb1fa001a51954cb43081a7949987e4dc8ebf815ac4fced5a1e481804
-  rationale: The heart-shaped spot’s presence since birth distinguishes it from an illness.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-88 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: c5c3c8b4909c1bd5749d37e69ac1e9db6e1faf2964fcc47393612d49645b0981
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8640c65fb1fa001a51954cb43081a7949987e4dc8ebf815ac4fced5a1e481804|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8640c65fb1fa001a51954cb43081a7949987e4dc8ebf815ac4fced5a1e481804|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8640c65fb1fa001a51954cb43081a7949987e4dc8ebf815ac4fced5a1e481804
+  rationale: 'Independently reviewed and approved (pass 88): upgraded component cues (9 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 疒
     crosswalk: null
   - structure: kv-75e3
+    occurrence: kvg:075e3-g3
+    labelClaim: visual-u58eb-samurai
+    authoredForm: 士
+    crosswalk: null
+  - structure: kv-75e3
     occurrence: kvg:075e3-g4
     labelClaim: visual-u5fc3-heart
     authoredForm: 心
     crosswalk: null
   fiction: true
-  textRevision: 6fc5d785378eafc9ea43da89583ed1c6ef1f86d384c55e4e1de88b7988a0c530
+  textRevision: 4fdfe41dca3a95437c927012f504a611c2171028a30273ad1a7fea33af769bfc

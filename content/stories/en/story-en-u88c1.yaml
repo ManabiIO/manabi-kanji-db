@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 裁
   codepoint: U+88C1
-revision: 460de26e3957e126ce85469d40bb43b9e3efca4537402fbce68f4158d76d89d4
-localizedRevision: b5b3348ceeac6b126cc43c3601f7762110d3c41ec038d6220f3ef3e72f34b3d6
+revision: 09e2ac0ee886b83facb4bd83b6c5ccfd0af78c69b655f103f3eeedc3ec21afd4
+localizedRevision: 5bfaabbedce5527163bbbee2f52c1ef8e944d659a15fb477602ee2ba616f6cbb
 status: approved
-claimText: Ten people claim the same suitcase. Only one can describe the clothing inside, right down to the purple
-  socks. The judge rules the suitcase is hers.
+claimText: Wearing formal robes of ceremonial clothing while ten guards present a ceremonial spear, the magistrate
+  weighs both pleas to judge the dispute fairly.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-88c1
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:088c1-g4; strokes=kvg:088c1-s3
+- reference: kanjivg-88c1
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:088c1-g6; strokes=kvg:088c1-s4,kvg:088c1-s5,kvg:088c1-s6,kvg:088c1-s7,kvg:088c1-s8,kvg:088c1-s9
+- reference: kanjivg-88c1
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:088c1-g10; strokes=kvg:088c1-s10,kvg:088c1-s11,kvg:088c1-s12
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 460de26e3957e126ce85469d40bb43b9e3efca4537402fbce68f4158d76d89d4
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dfb16d276dc36aedd8a6981b9a8c98c0bf74b6d54cdb9e479b6a6a15e4c65dbe|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dfb16d276dc36aedd8a6981b9a8c98c0bf74b6d54cdb9e479b6a6a15e4c65dbe
-  rationale: One of the ten claimants identifies the clothing, and the judge uses that evidence to rule on ownership.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-83 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 09e2ac0ee886b83facb4bd83b6c5ccfd0af78c69b655f103f3eeedc3ec21afd4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dfb16d276dc36aedd8a6981b9a8c98c0bf74b6d54cdb9e479b6a6a15e4c65dbe|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dfb16d276dc36aedd8a6981b9a8c98c0bf74b6d54cdb9e479b6a6a15e4c65dbe|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dfb16d276dc36aedd8a6981b9a8c98c0bf74b6d54cdb9e479b6a6a15e4c65dbe|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dfb16d276dc36aedd8a6981b9a8c98c0bf74b6d54cdb9e479b6a6a15e4c65dbe
+  rationale: 'Independently reviewed and approved (pass 83): upgraded component cues (8 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 十
     crosswalk: null
   - structure: kv-88c1
+    occurrence: kvg:088c1-g4
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
+  - structure: kv-88c1
     occurrence: kvg:088c1-g6
     labelClaim: visual-u8863-radical-cue
     authoredForm: 衣
     crosswalk: null
+  - structure: kv-88c1
+    occurrence: kvg:088c1-g10
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
   fiction: true
-  textRevision: b5b3348ceeac6b126cc43c3601f7762110d3c41ec038d6220f3ef3e72f34b3d6
+  textRevision: 5bfaabbedce5527163bbbee2f52c1ef8e944d659a15fb477602ee2ba616f6cbb

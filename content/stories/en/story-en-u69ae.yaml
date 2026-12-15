@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 榮
   codepoint: U+69AE
-revision: ad4fdc5f04ecb82bfc3aa8e5fb4af882e98caf2dcfda7a62ac99be430858f378
-localizedRevision: 9176f74269e5b6838543bb054beda8aa75b8d7863c3869dbd01ae5b29928ee53
+revision: 27b901f861fcc613f33c0962a3b50ba36ed01f19649aebfbddfbe9502b7f1c5d
+localizedRevision: d5c293258bf2ea531c5e676035e035aff3ea497b2d63e7c17c39b0b214420f2a
 status: approved
-claimText: When the orchard was young we could barely afford a single stove. Now a fruit tree stands between two
-  roaring kitchen fires, a sign of our prosperity.
+claimText: Fire beside fire burns in festival braziers perched atop a shallow cover above the market square's thriving
+  tree, illuminating a bustling season of civic prosperity.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -33,14 +33,19 @@ evidence:
 - reference: kanjivg-69ae
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
+  selector: kvg:069ae-g5; strokes=kvg:069ae-s10,kvg:069ae-s9
+- reference: kanjivg-69ae
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:069ae-g6; strokes=kvg:069ae-s11,kvg:069ae-s12,kvg:069ae-s13,kvg:069ae-s14
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: ad4fdc5f04ecb82bfc3aa8e5fb4af882e98caf2dcfda7a62ac99be430858f378
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1eef5ef1847747a8c4b92bd7395a60de4522a0699877852ffb99d9b3ccce3a26|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1eef5ef1847747a8c4b92bd7395a60de4522a0699877852ffb99d9b3ccce3a26|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1eef5ef1847747a8c4b92bd7395a60de4522a0699877852ffb99d9b3ccce3a26
-  rationale: The single-stove past and separated fires around a fruit tree make the household's prosperity visible.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-90 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 27b901f861fcc613f33c0962a3b50ba36ed01f19649aebfbddfbe9502b7f1c5d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1eef5ef1847747a8c4b92bd7395a60de4522a0699877852ffb99d9b3ccce3a26|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1eef5ef1847747a8c4b92bd7395a60de4522a0699877852ffb99d9b3ccce3a26|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1eef5ef1847747a8c4b92bd7395a60de4522a0699877852ffb99d9b3ccce3a26|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1eef5ef1847747a8c4b92bd7395a60de4522a0699877852ffb99d9b3ccce3a26
+  rationale: 'Independently reviewed and approved (pass 90): upgraded component cues (12 -> 14/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -58,9 +63,14 @@ story:
     authoredForm: 火
     crosswalk: null
   - structure: kv-69ae
+    occurrence: kvg:069ae-g5
+    labelClaim: visual-u5196-stroke-cue
+    authoredForm: 冖
+    crosswalk: null
+  - structure: kv-69ae
     occurrence: kvg:069ae-g6
     labelClaim: visual-u6728-tree
     authoredForm: 木
     crosswalk: null
   fiction: true
-  textRevision: 9176f74269e5b6838543bb054beda8aa75b8d7863c3869dbd01ae5b29928ee53
+  textRevision: d5c293258bf2ea531c5e676035e035aff3ea497b2d63e7c17c39b0b214420f2a

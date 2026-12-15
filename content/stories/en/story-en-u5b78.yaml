@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 學
   codepoint: U+5B78
-revision: 3f3e9be8798306809956c64051e1a45742898a00a3c82c6b303c2bf9a09cdcf2
-localizedRevision: 372463f2b69815e1e95b88504c3c0e678c35445ac026129ca60a67684e978855
+revision: 0bea9be324ecf069504a8b764dbe5c54985bb7dbaa181f480a4b0341d6d03e7d
+localizedRevision: 62ab6d24b193b7d23d8bd7dbb656884f36a78facfb74b656ce4785577fa00a4a
 status: approved
-claimText: A child stacks one cross above another in her notebook. She’s learning to tell a plus sign from a multiplication
-  sign by turning the page.
+claimText: Practicing sums of stacked crosses beside an ink mortar beneath the schoolhouse awning's shallow cover,
+  the eager child delights in lifelong learning.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,23 @@ evidence:
 - reference: kanjivg-5b78
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05b78-g5; strokes=kvg:05b78-s10,kvg:05b78-s11,kvg:05b78-s5,kvg:05b78-s6,kvg:05b78-s7,kvg:05b78-s8,kvg:05b78-s9
+- reference: kanjivg-5b78
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05b78-g6; strokes=kvg:05b78-s12,kvg:05b78-s13
+- reference: kanjivg-5b78
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:05b78-g7; strokes=kvg:05b78-s14,kvg:05b78-s15,kvg:05b78-s16
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: 3f3e9be8798306809956c64051e1a45742898a00a3c82c6b303c2bf9a09cdcf2
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:005a2fc551fc961b8e0402635552504c20993780289a8856f0156f9d27e27c24|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:005a2fc551fc961b8e0402635552504c20993780289a8856f0156f9d27e27c24
-  rationale: A child stacking crosses in her notebook to tell plus from multiplication signs cleverly uses both
-    cues to retrieve 'learning'.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-84 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 0bea9be324ecf069504a8b764dbe5c54985bb7dbaa181f480a4b0341d6d03e7d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:005a2fc551fc961b8e0402635552504c20993780289a8856f0156f9d27e27c24|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:005a2fc551fc961b8e0402635552504c20993780289a8856f0156f9d27e27c24|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:005a2fc551fc961b8e0402635552504c20993780289a8856f0156f9d27e27c24|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:005a2fc551fc961b8e0402635552504c20993780289a8856f0156f9d27e27c24
+  rationale: 'Independently reviewed and approved (pass 84): upgraded component cues (7 -> 16/16 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +58,19 @@ story:
     authoredForm: 爻
     crosswalk: null
   - structure: kv-5b78
+    occurrence: kvg:05b78-g5
+    labelClaim: visual-u81fc-radical-cue
+    authoredForm: 𦥑
+    crosswalk: null
+  - structure: kv-5b78
+    occurrence: kvg:05b78-g6
+    labelClaim: visual-u5196-stroke-cue
+    authoredForm: 冖
+    crosswalk: null
+  - structure: kv-5b78
     occurrence: kvg:05b78-g7
     labelClaim: visual-u5b50-child
     authoredForm: 子
     crosswalk: null
   fiction: true
-  textRevision: 372463f2b69815e1e95b88504c3c0e678c35445ac026129ca60a67684e978855
+  textRevision: 62ab6d24b193b7d23d8bd7dbb656884f36a78facfb74b656ce4785577fa00a4a

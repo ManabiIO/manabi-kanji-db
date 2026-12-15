@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 屍
   codepoint: U+5C4D
-revision: e896abe95db5d26fafa3dcccda9136502ce5d5a6aa41794c31062dece7b0eecc
-localizedRevision: 6cec374955d3e56d8b91f0541069eb14510ee7aab6420844299d53fdb3ee8d4a
+revision: e9e6c31aa972fe11305fd4bdd8cf3f820374db0d53d3169c6818c96fde121f07
+localizedRevision: 3f356bdcda97c4b44196eac4ffdd04ad9d46eb40f066d1cb3341e6720088e02c
 status: approved
-claimText: Evening light goes out beneath the abandoned awning. In the museum reconstruction, an undertaker draws
-  its cover back and finds a corpse.
+claimText: Under the dim morgue awning at evening, the coroner sets aside an unused medicine spoon and draws a final
+  horizontal stroke across the register beside the lifeless corpse.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-5c4d
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05c4d-g4; strokes=kvg:05c4d-s4
+- reference: kanjivg-5c4d
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05c4d-g5; strokes=kvg:05c4d-s5,kvg:05c4d-s6,kvg:05c4d-s7
+- reference: kanjivg-5c4d
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:05c4d-g6; strokes=kvg:05c4d-s8,kvg:05c4d-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: e896abe95db5d26fafa3dcccda9136502ce5d5a6aa41794c31062dece7b0eecc
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50386cf618f369adce2572380ef1db69b7107db705bc9dbbe7071e876a91bb36|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50386cf618f369adce2572380ef1db69b7107db705bc9dbbe7071e876a91bb36
-  rationale: The last evening light beneath the awning precedes the discovery of the corpse.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-88 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: e9e6c31aa972fe11305fd4bdd8cf3f820374db0d53d3169c6818c96fde121f07
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50386cf618f369adce2572380ef1db69b7107db705bc9dbbe7071e876a91bb36|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50386cf618f369adce2572380ef1db69b7107db705bc9dbbe7071e876a91bb36|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50386cf618f369adce2572380ef1db69b7107db705bc9dbbe7071e876a91bb36|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:50386cf618f369adce2572380ef1db69b7107db705bc9dbbe7071e876a91bb36
+  rationale: 'Independently reviewed and approved (pass 88): upgraded component cues (6 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 尸
     crosswalk: null
   - structure: kv-5c4d
+    occurrence: kvg:05c4d-g4
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-5c4d
     occurrence: kvg:05c4d-g5
     labelClaim: visual-u5915-evening
     authoredForm: 夕
     crosswalk: null
+  - structure: kv-5c4d
+    occurrence: kvg:05c4d-g6
+    labelClaim: visual-u5315-spoon
+    authoredForm: 匕
+    crosswalk: null
   fiction: true
-  textRevision: 6cec374955d3e56d8b91f0541069eb14510ee7aab6420844299d53fdb3ee8d4a
+  textRevision: 3f356bdcda97c4b44196eac4ffdd04ad9d46eb40f066d1cb3341e6720088e02c

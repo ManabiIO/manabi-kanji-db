@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 栞
   codepoint: U+681E
-revision: 39c2d75ba72d6e3f673be10f10a1dbe9c9ed0904122f20f046384d73d7bf8ab7
-localizedRevision: ee25202aa6197b1d6279e7a76cafe2d1b3b294b72ba02d23d7e5c3a1a7701adc
+revision: ab57054e44aa1676584b7f4a3ecca6d434c7fee045a31e106434fa4eea2c3643
+localizedRevision: e7a34a4405be227b57de511cec010e0da02779b8f90bc5aada8d2d093fbe12f6
 status: approved
-claimText: A strip of dry bark from the old tree becomes her bookmark. It keeps her place when she closes the book
-  for supper.
+claimText: Pressing a pair of dry autumn leaves from a maple tree flat inside a notebook turns them into a cherished
+  bookmark.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-681e
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0681e-g6; strokes=kvg:0681e-s10,kvg:0681e-s7,kvg:0681e-s8,kvg:0681e-s9
+  selector: kvg:0681e-g2; strokes=kvg:0681e-s1,kvg:0681e-s2,kvg:0681e-s3
 - reference: kanjivg-681e
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0681e-g2; strokes=kvg:0681e-s1,kvg:0681e-s2,kvg:0681e-s3
+  selector: kvg:0681e-g4; strokes=kvg:0681e-s4,kvg:0681e-s5,kvg:0681e-s6
+- reference: kanjivg-681e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0681e-g6; strokes=kvg:0681e-s10,kvg:0681e-s7,kvg:0681e-s8,kvg:0681e-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 39c2d75ba72d6e3f673be10f10a1dbe9c9ed0904122f20f046384d73d7bf8ab7
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:174be1d4f5da02ea15931ab7cc52cbe07656bd7161ecd0ff33e7c5888665c742|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:174be1d4f5da02ea15931ab7cc52cbe07656bd7161ecd0ff33e7c5888665c742
-  rationale: The dry strip of tree bark keeps a specific place inside the book.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-79 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: ab57054e44aa1676584b7f4a3ecca6d434c7fee045a31e106434fa4eea2c3643
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:174be1d4f5da02ea15931ab7cc52cbe07656bd7161ecd0ff33e7c5888665c742|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:174be1d4f5da02ea15931ab7cc52cbe07656bd7161ecd0ff33e7c5888665c742|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:174be1d4f5da02ea15931ab7cc52cbe07656bd7161ecd0ff33e7c5888665c742
+  rationale: 'Independently reviewed and approved (pass 79): upgraded component cues (7 -> 10/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='栞']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-681e
-    occurrence: kvg:0681e-g6
-    labelClaim: visual-u6728-tree
-    authoredForm: 木
-    crosswalk: null
-  - structure: kv-681e
     occurrence: kvg:0681e-g2
     labelClaim: visual-u5e72-dry
     authoredForm: 干
     crosswalk: null
+  - structure: kv-681e
+    occurrence: kvg:0681e-g4
+    labelClaim: visual-u5e72-dry
+    authoredForm: 干
+    crosswalk: null
+  - structure: kv-681e
+    occurrence: kvg:0681e-g6
+    labelClaim: visual-u6728-tree
+    authoredForm: 木
+    crosswalk: null
   fiction: true
-  textRevision: ee25202aa6197b1d6279e7a76cafe2d1b3b294b72ba02d23d7e5c3a1a7701adc
+  textRevision: e7a34a4405be227b57de511cec010e0da02779b8f90bc5aada8d2d093fbe12f6

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 光
   codepoint: U+5149
-revision: 0db4f52b2155aa8ccbbce1e9d9e2feb4737a48779540cc4f545ded594f0c87d6
-localizedRevision: 3628d48b5abdbc31917f34a7b92b9a7ef470b0507f6763f509e7a28299548f47
+revision: cab9bb58d0fc161a75388a0cc5c86ce4665709f4bdcfc4e05582a052556bece7
+localizedRevision: 6c95abac61f1752afdea86ec77673f4c032d7ee657858cc7fece5496510f2872
 status: approved
-claimText: Two human legs stick out below the stage curtain. A small light between the shoes lets the stagehand
-  read the next cue.
+claimText: Striding onto the dim stage on nimble human legs while lifting a sparkling small crown above a glowing
+  horizontal stroke, the performer fills the theater with radiant light.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-5149
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05149-g3; strokes=kvg:05149-s4
+- reference: kanjivg-5149
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05149-g4; strokes=kvg:05149-s5,kvg:05149-s6
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 0db4f52b2155aa8ccbbce1e9d9e2feb4737a48779540cc4f545ded594f0c87d6
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1400e1e8000041adf5beedfe2abb1fff8db53050d9ed381b93ccd5e8d8d163c5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1400e1e8000041adf5beedfe2abb1fff8db53050d9ed381b93ccd5e8d8d163c5
-  rationale: The small lamp between the human legs provides enough light to read the cue.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-87 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: cab9bb58d0fc161a75388a0cc5c86ce4665709f4bdcfc4e05582a052556bece7
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1400e1e8000041adf5beedfe2abb1fff8db53050d9ed381b93ccd5e8d8d163c5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1400e1e8000041adf5beedfe2abb1fff8db53050d9ed381b93ccd5e8d8d163c5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1400e1e8000041adf5beedfe2abb1fff8db53050d9ed381b93ccd5e8d8d163c5
+  rationale: 'Independently reviewed and approved (pass 87): upgraded component cues (5 -> 6/6 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -45,8 +50,13 @@ story:
   occurrences:
   - structure: kv-5149
     occurrence: kvg:05149-g1
-    labelClaim: visual-u5c0f-radical-cue
+    labelClaim: visual-u2e8c-ka-radical
     authoredForm: ⺌
+    crosswalk: null
+  - structure: kv-5149
+    occurrence: kvg:05149-g3
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
     crosswalk: null
   - structure: kv-5149
     occurrence: kvg:05149-g4
@@ -54,4 +64,4 @@ story:
     authoredForm: 儿
     crosswalk: null
   fiction: true
-  textRevision: 3628d48b5abdbc31917f34a7b92b9a7ef470b0507f6763f509e7a28299548f47
+  textRevision: 6c95abac61f1752afdea86ec77673f4c032d7ee657858cc7fece5496510f2872

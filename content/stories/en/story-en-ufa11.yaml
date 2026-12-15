@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 﨑
   codepoint: U+FA11
-revision: c3f108a3d57a7c5427f925bd85187130e218c3ad719df89c04d722e60a2b438b
-localizedRevision: f81ff35f8d554095f31385fdcb33a54557b192cdb9110e9325c8582700b1f2a3
+revision: 98a14b7f94d4b960f7fe88f79cbd6d302f270d3155b8d2c62441ee452b76138f
+localizedRevision: 8e040101735cc70ff1f257798221ee8b1a4e3804189b92e4bb4966b9b7a90016
 status: approved
-claimText: The mountain juts so far into the sea that waves break on three sides of the rocky promontory. Seals
-  bask on its tip.
+claimText: A steep coastal mountain jutting far out draws every traveler's curiosity to its dramatic promontory.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,14 +25,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:0fa11-g1; strokes=kvg:0fa11-s1,kvg:0fa11-s2,kvg:0fa11-s3
+- reference: kanjivg-variant-fa11
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0fa11-g2; strokes=kvg:0fa11-s10,kvg:0fa11-s11,kvg:0fa11-s12,kvg:0fa11-s4,kvg:0fa11-s5,kvg:0fa11-s6,kvg:0fa11-s7,kvg:0fa11-s8,kvg:0fa11-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: c3f108a3d57a7c5427f925bd85187130e218c3ad719df89c04d722e60a2b438b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-manabi-adaptations:2026-12-12:c741b5cd5906812e396135a4e143dc71544025b030ce6997c414a07749c9c47f
-  rationale: A mountain jutting into the sea with waves on three sides clearly retrieves promontory and contrasts
-    cleanly with 島.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-92 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 98a14b7f94d4b960f7fe88f79cbd6d302f270d3155b8d2c62441ee452b76138f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-manabi-adaptations:2026-12-12:c741b5cd5906812e396135a4e143dc71544025b030ce6997c414a07749c9c47f|kanjivg-manabi-adaptations:2026-12-12:c741b5cd5906812e396135a4e143dc71544025b030ce6997c414a07749c9c47f
+  rationale: 'Independently reviewed and approved (pass 92): upgraded component cues (3 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -45,5 +48,10 @@ story:
     labelClaim: visual-u5c71-radical-cue
     authoredForm: 山
     crosswalk: null
+  - structure: kv-fa11
+    occurrence: kvg:0fa11-g2
+    labelClaim: visual-u7ad2-curiosity
+    authoredForm: 竒
+    crosswalk: null
   fiction: true
-  textRevision: f81ff35f8d554095f31385fdcb33a54557b192cdb9110e9325c8582700b1f2a3
+  textRevision: 8e040101735cc70ff1f257798221ee8b1a4e3804189b92e4bb4966b9b7a90016

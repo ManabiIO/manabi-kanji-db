@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 鉾
   codepoint: U+927E
-revision: e5601921c15acb67012388a84d6d9b45b6e74013eabb0cf47c9e40baa7dc0e5a
-localizedRevision: d1aaf147129ff56870422c3c7ea20dfdf7c7b54c0fe6d46ec5ad38817335247e
+revision: 9b7439ff5aa0a114cc8266308ed7d6ecbdad46bd88c4a517bfe7a88f3e6a19be
+localizedRevision: c4c705bdd88235c9a6338cf6fc611b3fa4566381f9374dbb00a4bf861ffae78e
 status: approved
-claimText: A cow made of polished metal rides high above the crowd. The festival float turns the corner and sunlight
-  flashes off its horns.
+claimText: Rolled out from its private storehouse with gleaming metal halberds towering overhead while a decorated
+  cow paces ahead, the grand parade shrine is a festival float.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-927e
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0927e-g3; strokes=kvg:0927e-s10,kvg:0927e-s9
+- reference: kanjivg-927e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0927e-g4; strokes=kvg:0927e-s11,kvg:0927e-s12,kvg:0927e-s13,kvg:0927e-s14
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: e5601921c15acb67012388a84d6d9b45b6e74013eabb0cf47c9e40baa7dc0e5a
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:87a37262cf89e479786c794d19c849ed3756d907ad66539772fc0f5014899a8f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:87a37262cf89e479786c794d19c849ed3756d907ad66539772fc0f5014899a8f
-  rationale: The polished metal cow rides on the festival float and gives the parade scene a distinctive silhouette.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-89 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 9b7439ff5aa0a114cc8266308ed7d6ecbdad46bd88c4a517bfe7a88f3e6a19be
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:87a37262cf89e479786c794d19c849ed3756d907ad66539772fc0f5014899a8f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:87a37262cf89e479786c794d19c849ed3756d907ad66539772fc0f5014899a8f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:87a37262cf89e479786c794d19c849ed3756d907ad66539772fc0f5014899a8f
+  rationale: 'Independently reviewed and approved (pass 89): upgraded component cues (12 -> 14/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 金
     crosswalk: null
   - structure: kv-927e
+    occurrence: kvg:0927e-g3
+    labelClaim: visual-u53b6-private
+    authoredForm: 厶
+    crosswalk: null
+  - structure: kv-927e
     occurrence: kvg:0927e-g4
     labelClaim: visual-u725b-radical-cue
     authoredForm: 牛
     crosswalk: null
   fiction: true
-  textRevision: d1aaf147129ff56870422c3c7ea20dfdf7c7b54c0fe6d46ec5ad38817335247e
+  textRevision: c4c705bdd88235c9a6338cf6fc611b3fa4566381f9374dbb00a4bf861ffae78e

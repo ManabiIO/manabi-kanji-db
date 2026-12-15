@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 厠
   codepoint: U+53A0
-revision: e7368f40d9ef22052fd787911c78909a8080c3498af033a488705ecc1c98eabb
-localizedRevision: b07685f4406932d504fcd45c6ecdec19279d1d73996584249b02fc8faa1c1c20
+revision: b3c34e3280198bcbc65100a4fbea3cc6b09f06cd4bc3088b2d19f913390d2b63
+localizedRevision: 8ddd74122950f47a99b07f08c8cbcca52dc3ed16112e212ea02f2088c8cfa0f3
 status: approved
-claimText: A seashell hangs from the door of the only toilet on the cliff. Turn the shell over to show it’s occupied.
+claimText: Carved into a quiet cliff niche beside a smooth shell basin and a spare knife on a ledge sits the monastery's
+  modest toilet.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:053a0-g3; strokes=kvg:053a0-s3,kvg:053a0-s4,kvg:053a0-s5,kvg:053a0-s6,kvg:053a0-s7,kvg:053a0-s8,kvg:053a0-s9
+- reference: kanjivg-53a0
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:053a0-g6; strokes=kvg:053a0-s10,kvg:053a0-s11
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: e7368f40d9ef22052fd787911c78909a8080c3498af033a488705ecc1c98eabb
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c979abaa4aa395f4f0931a35f11be888d74d2ff84f58fc5bca2f84816980878a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c979abaa4aa395f4f0931a35f11be888d74d2ff84f58fc5bca2f84816980878a
-  rationale: The shell acts as an occupancy marker on the cliffside toilet, making both cues identify the place.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-90 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: b3c34e3280198bcbc65100a4fbea3cc6b09f06cd4bc3088b2d19f913390d2b63
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c979abaa4aa395f4f0931a35f11be888d74d2ff84f58fc5bca2f84816980878a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c979abaa4aa395f4f0931a35f11be888d74d2ff84f58fc5bca2f84816980878a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c979abaa4aa395f4f0931a35f11be888d74d2ff84f58fc5bca2f84816980878a
+  rationale: 'Independently reviewed and approved (pass 90): upgraded component cues (9 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -52,5 +58,10 @@ story:
     labelClaim: visual-u8c9d-shell
     authoredForm: 貝
     crosswalk: null
+  - structure: kv-53a0
+    occurrence: kvg:053a0-g6
+    labelClaim: visual-u5202-knife
+    authoredForm: 刂
+    crosswalk: null
   fiction: true
-  textRevision: b07685f4406932d504fcd45c6ecdec19279d1d73996584249b02fc8faa1c1c20
+  textRevision: 8ddd74122950f47a99b07f08c8cbcca52dc3ed16112e212ea02f2088c8cfa0f3

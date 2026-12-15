@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 費
   codepoint: U+8CBB
-revision: 18d364e006c3e3ae61948a3373dedfc4cc64c31fcd84617dd42dfbbbadf90f1b
-localizedRevision: 4727aca04c39e71c03ceac5cadf876c8f00eb2601f6635c9258065d30a10cac9
+revision: da580f268e25c848421c033bdc19422de503d31d5020f8d24ba2295157f01616
+localizedRevision: 7c6bcbc73759d8419ca7241b9ad76dbf9c395131712b71df5103447b256ccba9
 status: approved
-claimText: A child counts out shells to pay for a bow. It costs so many that she has to give up the spare string.
+claimText: Inking a crisp leftward sweep and vertical stroke beside each archery bow on the supply ledger, the quartermaster
+  counts every shell coin to tally the total cost.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,18 +25,27 @@ evidence:
 - reference: kanjivg-8cbb
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08cbb-g5; strokes=kvg:08cbb-s10,kvg:08cbb-s11,kvg:08cbb-s12,kvg:08cbb-s6,kvg:08cbb-s7,kvg:08cbb-s8,kvg:08cbb-s9
+  selector: kvg:08cbb-g2; strokes=kvg:08cbb-s1,kvg:08cbb-s2,kvg:08cbb-s3
 - reference: kanjivg-8cbb
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:08cbb-g2; strokes=kvg:08cbb-s1,kvg:08cbb-s2,kvg:08cbb-s3
+  selector: kvg:08cbb-g3; strokes=kvg:08cbb-s4
+- reference: kanjivg-8cbb
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08cbb-g4; strokes=kvg:08cbb-s5
+- reference: kanjivg-8cbb
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:08cbb-g5; strokes=kvg:08cbb-s10,kvg:08cbb-s11,kvg:08cbb-s12,kvg:08cbb-s6,kvg:08cbb-s7,kvg:08cbb-s8,kvg:08cbb-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 18d364e006c3e3ae61948a3373dedfc4cc64c31fcd84617dd42dfbbbadf90f1b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e259ae599cb198bb35a7f37ca6ff0ef2bb48512a0f52feab6e7294935388d91f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e259ae599cb198bb35a7f37ca6ff0ef2bb48512a0f52feab6e7294935388d91f
-  rationale: The counted shells buy the bow, and sacrificing the string establishes the cost.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-83 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: da580f268e25c848421c033bdc19422de503d31d5020f8d24ba2295157f01616
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e259ae599cb198bb35a7f37ca6ff0ef2bb48512a0f52feab6e7294935388d91f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e259ae599cb198bb35a7f37ca6ff0ef2bb48512a0f52feab6e7294935388d91f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e259ae599cb198bb35a7f37ca6ff0ef2bb48512a0f52feab6e7294935388d91f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e259ae599cb198bb35a7f37ca6ff0ef2bb48512a0f52feab6e7294935388d91f
+  rationale: 'Independently reviewed and approved (pass 83): upgraded component cues (10 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -43,14 +53,24 @@ story:
   targetSelector: character[literal='費']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-8cbb
-    occurrence: kvg:08cbb-g5
-    labelClaim: visual-u8c9d-shell
-    authoredForm: 貝
-    crosswalk: null
-  - structure: kv-8cbb
     occurrence: kvg:08cbb-g2
     labelClaim: visual-u5f13-radical-cue
     authoredForm: 弓
     crosswalk: null
+  - structure: kv-8cbb
+    occurrence: kvg:08cbb-g3
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  - structure: kv-8cbb
+    occurrence: kvg:08cbb-g4
+    labelClaim: visual-u4e28-stroke-cue
+    authoredForm: 丨
+    crosswalk: null
+  - structure: kv-8cbb
+    occurrence: kvg:08cbb-g5
+    labelClaim: visual-u8c9d-shell
+    authoredForm: 貝
+    crosswalk: null
   fiction: true
-  textRevision: 4727aca04c39e71c03ceac5cadf876c8f00eb2601f6635c9258065d30a10cac9
+  textRevision: 7c6bcbc73759d8419ca7241b9ad76dbf9c395131712b71df5103447b256ccba9

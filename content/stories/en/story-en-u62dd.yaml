@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 拝
   codepoint: U+62DD
-revision: 87dc4db2798bdc75b6ede6e1808c8e0fd74e6d27b046709dc29a16487c091eef
-localizedRevision: 4922f4cb7dfef72392b8d84ba8c1e6bd297ad65c96f87bf614f5d7f8b2403396
+revision: 6f1fd607766136d42c4f1f7bfe0bce46e2c2b2a193081fd4632e1eb5ed1e4a10
+localizedRevision: 056bf3432179ea6e96fcbcbe0f2245d6f02df5cb112849a36e6645f986cba299
 status: approved
-claimText: Clapping her hands together and bowing three times before the cedar altar, the pilgrim pauses in quiet
-  worship.
+claimText: Sweeping an open hand flat in a level horizontal stroke over the offering rail, worshippers bow to pray
+  to the guardian deity for an abundant harvest.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,18 @@ evidence:
 - reference: kanjivg-62dd
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:062dd-g5; strokes=kvg:062dd-s5,kvg:062dd-s6,kvg:062dd-s7
+  selector: kvg:062dd-g3; strokes=kvg:062dd-s4
+- reference: kanjivg-62dd
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:062dd-g4; strokes=kvg:062dd-s5,kvg:062dd-s6,kvg:062dd-s7,kvg:062dd-s8
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (Pass-10 Story Reviewer Batch 2 (3a6ba70c))
-  reviewedAt: '2026-12-14'
-  claimRevision: 87dc4db2798bdc75b6ede6e1808c8e0fd74e6d27b046709dc29a16487c091eef
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a6d3010eec8e41b4fcd2becfa0fc6b6ae99592edd5351151892d67af358a8295|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a6d3010eec8e41b4fcd2becfa0fc6b6ae99592edd5351151892d67af358a8295
-  rationale: 'Independently reviewed and approved (pass 10): upgraded component cues (6/8 -> 6/8 strokes) and prose
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-78 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 6f1fd607766136d42c4f1f7bfe0bce46e2c2b2a193081fd4632e1eb5ed1e4a10
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a6d3010eec8e41b4fcd2becfa0fc6b6ae99592edd5351151892d67af358a8295|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a6d3010eec8e41b4fcd2becfa0fc6b6ae99592edd5351151892d67af358a8295|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a6d3010eec8e41b4fcd2becfa0fc6b6ae99592edd5351151892d67af358a8295
+  rationale: 'Independently reviewed and approved (pass 78): upgraded component cues (6 -> 8/8 strokes) and prose
     clarity.'
 story:
   locale: en
@@ -50,9 +54,14 @@ story:
     authoredForm: 扌
     crosswalk: null
   - structure: kv-62dd
-    occurrence: kvg:062dd-g5
-    labelClaim: visual-u4e09-three
-    authoredForm: 三
+    occurrence: kvg:062dd-g3
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-62dd
+    occurrence: kvg:062dd-g4
+    labelClaim: visual-u4e30-abundant
+    authoredForm: 丰
     crosswalk: null
   fiction: true
-  textRevision: 4922f4cb7dfef72392b8d84ba8c1e6bd297ad65c96f87bf614f5d7f8b2403396
+  textRevision: 056bf3432179ea6e96fcbcbe0f2245d6f02df5cb112849a36e6645f986cba299

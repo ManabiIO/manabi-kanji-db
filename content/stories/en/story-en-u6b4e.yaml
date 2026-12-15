@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 歎
   codepoint: U+6B4E
-revision: bc87713bb331bfe21f4871ad4e9eaf5c7c6fbbef8308bfbf83e87072ed1255bd
-localizedRevision: 7eb50467abaf4f55c46ff68d17db9a9af5110f5a2bd30e019a2ced7f2317e3ab
+revision: 3d1bee67ddce3ccf926e03e9c6d868745940ae5d73a23fa9e64f41680e492550
+localizedRevision: 8cc414d866d017537ba86fed878b4e488921ddc1fb2c4f3abc23c8e926ab6f75
 status: approved
-claimText: I open my mouth to speak at the graveside. Grief catches in my throat and I stare down at the grass.
+claimText: Kneeling beside overgrown grass as a weary yawn catches in his dry mouth, the bereaved husband sighs
+  in deep grief.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +30,22 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06b4e-g3; strokes=kvg:06b4e-s5,kvg:06b4e-s6,kvg:06b4e-s7
+- reference: kanjivg-6b4e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06b4e-g4; strokes=kvg:06b4e-s10,kvg:06b4e-s11,kvg:06b4e-s8,kvg:06b4e-s9
+- reference: kanjivg-6b4e
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:06b4e-g6; strokes=kvg:06b4e-s12,kvg:06b4e-s13,kvg:06b4e-s14,kvg:06b4e-s15
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: bc87713bb331bfe21f4871ad4e9eaf5c7c6fbbef8308bfbf83e87072ed1255bd
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c8c1c4a88a9d6b1077180f65b4629b2d4c20ce7a0e73781f16aaef1858b75699|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c8c1c4a88a9d6b1077180f65b4629b2d4c20ce7a0e73781f16aaef1858b75699
-  rationale: The narrator's open mouth and gaze toward the grass make grief stop a specific graveside action.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-94 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 3d1bee67ddce3ccf926e03e9c6d868745940ae5d73a23fa9e64f41680e492550
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c8c1c4a88a9d6b1077180f65b4629b2d4c20ce7a0e73781f16aaef1858b75699|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c8c1c4a88a9d6b1077180f65b4629b2d4c20ce7a0e73781f16aaef1858b75699|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c8c1c4a88a9d6b1077180f65b4629b2d4c20ce7a0e73781f16aaef1858b75699|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c8c1c4a88a9d6b1077180f65b4629b2d4c20ce7a0e73781f16aaef1858b75699
+  rationale: 'Independently reviewed and approved (pass 94): upgraded component cues (6 -> 14/15 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -52,5 +62,15 @@ story:
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-6b4e
+    occurrence: kvg:06b4e-g4
+    labelClaim: visual-u592b-husband
+    authoredForm: 夫
+    crosswalk: null
+  - structure: kv-6b4e
+    occurrence: kvg:06b4e-g6
+    labelClaim: visual-u6b20-ka-radical
+    authoredForm: 欠
+    crosswalk: null
   fiction: true
-  textRevision: 7eb50467abaf4f55c46ff68d17db9a9af5110f5a2bd30e019a2ced7f2317e3ab
+  textRevision: 8cc414d866d017537ba86fed878b4e488921ddc1fb2c4f3abc23c8e926ab6f75

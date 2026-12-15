@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 嫣
   codepoint: U+5AE3
-revision: 93062a7596fd882b9cae6867991842f1355c83c5fdf3d4090589a4960875afe8
-localizedRevision: e4d3f0cd1c1658badaa4d97e6818d28892be3d56deadb3d45a314c06445dd4c5
+revision: dd4b091b4a3995554f05468ce3fbbe4753021dc0934c0dbdc8b9fafae9a77f79
+localizedRevision: 63b8df880e2daa338a8591ba610203a184cd5badfdb532b985460996cbbf9afb
 status: approved
-claimText: A woman stops in front of a portrait. She’s struck by the beauty of the smile, then recognizes her grandmother.
+claimText: Illuminated by warm hearth fire with poised, correct posture, the smiling woman radiates effortless beauty.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +28,19 @@ evidence:
 - reference: kanjivg-5ae3
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05ae3-g4; strokes=kvg:05ae3-s5,kvg:05ae3-s6,kvg:05ae3-s7,kvg:05ae3-s8
+  selector: kvg:05ae3-g3; strokes=kvg:05ae3-s4,kvg:05ae3-s5,kvg:05ae3-s6,kvg:05ae3-s7,kvg:05ae3-s8
+- reference: kanjivg-5ae3
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05ae3-g7; strokes=kvg:05ae3-s11,kvg:05ae3-s12,kvg:05ae3-s13,kvg:05ae3-s14
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 93062a7596fd882b9cae6867991842f1355c83c5fdf3d4090589a4960875afe8
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:71620cc9173b341acfee80db2c2b22c14649c704d6ce6dfd8e58b919db01c3b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:71620cc9173b341acfee80db2c2b22c14649c704d6ce6dfd8e58b919db01c3b0
-  rationale: The woman's stop and recognition of her grandmother make the beauty of the painted smile memorable.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-94 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: dd4b091b4a3995554f05468ce3fbbe4753021dc0934c0dbdc8b9fafae9a77f79
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:71620cc9173b341acfee80db2c2b22c14649c704d6ce6dfd8e58b919db01c3b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:71620cc9173b341acfee80db2c2b22c14649c704d6ce6dfd8e58b919db01c3b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:71620cc9173b341acfee80db2c2b22c14649c704d6ce6dfd8e58b919db01c3b0
+  rationale: 'Independently reviewed and approved (pass 94): upgraded component cues (7 -> 12/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +53,14 @@ story:
     authoredForm: 女
     crosswalk: null
   - structure: kv-5ae3
-    occurrence: kvg:05ae3-g4
-    labelClaim: visual-u6b62-radical-cue
-    authoredForm: 止
+    occurrence: kvg:05ae3-g3
+    labelClaim: visual-u6b63-correct
+    authoredForm: 正
+    crosswalk: null
+  - structure: kv-5ae3
+    occurrence: kvg:05ae3-g7
+    labelClaim: visual-u706c-fire
+    authoredForm: 灬
     crosswalk: null
   fiction: true
-  textRevision: e4d3f0cd1c1658badaa4d97e6818d28892be3d56deadb3d45a314c06445dd4c5
+  textRevision: 63b8df880e2daa338a8591ba610203a184cd5badfdb532b985460996cbbf9afb

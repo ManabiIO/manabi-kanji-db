@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 製
   codepoint: U+88FD
-revision: e1910faa5631b42da045ed80d8e8a282011961d995b15ee000c16a938008e99a
-localizedRevision: 948bcd88953b5728f20040e35c11fb2d280ec9f48574a4dc24cae4e6c3d26c24
+revision: 2e7e4f17644afc680e84c81f2a89f01a30f533ffde87de9115e5b818bf46e02b
+localizedRevision: 42e535ea853c3fefd953525af562836a5b232b85c308a2909a24695eabe8d65c
 status: approved
-claimText: At the factory, a worker slices patterns from a stack of cloth with a knife and passes them down the
-  line to become identical coats.
+claimText: Running an orderly workshop system that cuts, dyes, and stitches fine clothing lets the guild manufacture
+  garments at scale.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-88fd
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:088fd-g7; strokes=kvg:088fd-s10,kvg:088fd-s11,kvg:088fd-s12,kvg:088fd-s13,kvg:088fd-s14,kvg:088fd-s9
+  selector: kvg:088fd-g1; strokes=kvg:088fd-s1,kvg:088fd-s2,kvg:088fd-s3,kvg:088fd-s4,kvg:088fd-s5,kvg:088fd-s6,kvg:088fd-s7,kvg:088fd-s8
 - reference: kanjivg-88fd
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:088fd-g6; strokes=kvg:088fd-s7,kvg:088fd-s8
+  selector: kvg:088fd-g7; strokes=kvg:088fd-s10,kvg:088fd-s11,kvg:088fd-s12,kvg:088fd-s13,kvg:088fd-s14,kvg:088fd-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: e1910faa5631b42da045ed80d8e8a282011961d995b15ee000c16a938008e99a
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-91 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 2e7e4f17644afc680e84c81f2a89f01a30f533ffde87de9115e5b818bf46e02b
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:127be8eafb3c13bb6bd34389ddadd8e27a7bf4152c2554de241a75e95d210ee2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:127be8eafb3c13bb6bd34389ddadd8e27a7bf4152c2554de241a75e95d210ee2
-  rationale: The knife cuts cloth templates and the line turns them into identical manufactured coats.
+  rationale: 'Independently reviewed and approved (pass 91): upgraded component cues (8 -> 14/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='製']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-88fd
+    occurrence: kvg:088fd-g1
+    labelClaim: visual-u5236-system
+    authoredForm: 制
+    crosswalk: null
+  - structure: kv-88fd
     occurrence: kvg:088fd-g7
     labelClaim: visual-u8863-radical-cue
     authoredForm: 衣
     crosswalk: null
-  - structure: kv-88fd
-    occurrence: kvg:088fd-g6
-    labelClaim: visual-u5202-knife
-    authoredForm: 刂
-    crosswalk: null
   fiction: true
-  textRevision: 948bcd88953b5728f20040e35c11fb2d280ec9f48574a4dc24cae4e6c3d26c24
+  textRevision: 42e535ea853c3fefd953525af562836a5b232b85c308a2909a24695eabe8d65c

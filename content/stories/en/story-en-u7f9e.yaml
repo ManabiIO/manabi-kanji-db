@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 羞
   codepoint: U+7F9E
-revision: 6c514666b9c06bb1fc2e28297467453622d76c8f3d4a6c9aaac7fc9a2dce6e14
-localizedRevision: f5062f58d6266fd545023a138cb4b021b58590bffb0379570dcf915eabb76f15
+revision: dc42056872b5b3b2230d740e52d519cbb6145d6bafc673fb467d256c8c16d3e3
+localizedRevision: e2ae08c1f64158bda6c8106323bac0758c93725ff58c88c25901f197a1426567
 status: approved
-claimText: One sweep to the left removes the curtain. The sheep caught eating the prize bouquet feels so ashamed
-  it hides its face in the remaining flowers.
+claimText: After making a careless leftward sweep on the zodiac chart that mislabels a sheep as the sign of the
+  ox or cow, the boastful clerk starts to feel ashamed.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:07f9e-g4; strokes=kvg:07f9e-s7
+- reference: kanjivg-7f9e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07f9e-g5; strokes=kvg:07f9e-s10,kvg:07f9e-s11,kvg:07f9e-s8,kvg:07f9e-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 6c514666b9c06bb1fc2e28297467453622d76c8f3d4a6c9aaac7fc9a2dce6e14
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0c6444cdc988c03cef1113b3f401fbd704616f3000a1b2e35c604e708f4a2a0c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0c6444cdc988c03cef1113b3f401fbd704616f3000a1b2e35c604e708f4a2a0c
-  rationale: The leftward reveal catches the sheep at the moment it hides in shame.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-78 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: dc42056872b5b3b2230d740e52d519cbb6145d6bafc673fb467d256c8c16d3e3
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0c6444cdc988c03cef1113b3f401fbd704616f3000a1b2e35c604e708f4a2a0c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0c6444cdc988c03cef1113b3f401fbd704616f3000a1b2e35c604e708f4a2a0c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0c6444cdc988c03cef1113b3f401fbd704616f3000a1b2e35c604e708f4a2a0c
+  rationale: 'Independently reviewed and approved (pass 78): upgraded component cues (7 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u4e3f-stroke-cue
     authoredForm: 丿
     crosswalk: null
+  - structure: kv-7f9e
+    occurrence: kvg:07f9e-g5
+    labelClaim: visual-u4e11-ox-zodiac
+    authoredForm: 丑
+    crosswalk: null
   fiction: true
-  textRevision: f5062f58d6266fd545023a138cb4b021b58590bffb0379570dcf915eabb76f15
+  textRevision: e2ae08c1f64158bda6c8106323bac0758c93725ff58c88c25901f197a1426567

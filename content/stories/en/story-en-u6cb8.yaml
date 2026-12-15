@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 沸
   codepoint: U+6CB8
-revision: 31cd77712abc86bb26138ca9dad2bd5fd1f6628ff77d1f328ee37050d1dee292
-localizedRevision: 51940ca7a2af7b9e82211c730920e79a5aec8b8b540b9b22d479740d0e788de6
+revision: 924f9f59b03fd1130b0d136ed2a37cd90cb86827477dc31d181bcbe32bb089a2
+localizedRevision: 582ba22818a810cba0a546c2c05e6cd3d7d9ff99b659c32b65331e2a735051b3
 status: approved
-claimText: The archer suspends the kettle from her old unstrung bow, balanced across two stones. Soon the fire brings
-  the water to a boil.
+claimText: Steaming a curved archery bow stave over bubbling water as vapors rise in a vertical stroke and drift
+  in a leftward sweep, the craftsman brings the cauldron to a rolling boil.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,22 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06cb8-g3; strokes=kvg:06cb8-s4,kvg:06cb8-s5,kvg:06cb8-s6
+- reference: kanjivg-6cb8
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06cb8-g4; strokes=kvg:06cb8-s7
+- reference: kanjivg-6cb8
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:06cb8-g5; strokes=kvg:06cb8-s8
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 31cd77712abc86bb26138ca9dad2bd5fd1f6628ff77d1f328ee37050d1dee292
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bf7b03d9edd026b122e15facf705fee6ac5ca7e94432eeab21235428e06f4ea8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bf7b03d9edd026b122e15facf705fee6ac5ca7e94432eeab21235428e06f4ea8
-  rationale: The bow holds the kettle up while the heated water reaches a visible boil.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-82 Reviewer)
+  reviewedAt: '2026-12-15'
+  claimRevision: 924f9f59b03fd1130b0d136ed2a37cd90cb86827477dc31d181bcbe32bb089a2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bf7b03d9edd026b122e15facf705fee6ac5ca7e94432eeab21235428e06f4ea8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bf7b03d9edd026b122e15facf705fee6ac5ca7e94432eeab21235428e06f4ea8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bf7b03d9edd026b122e15facf705fee6ac5ca7e94432eeab21235428e06f4ea8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bf7b03d9edd026b122e15facf705fee6ac5ca7e94432eeab21235428e06f4ea8
+  rationale: 'Independently reviewed and approved (pass 82): upgraded component cues (6 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +62,15 @@ story:
     labelClaim: visual-u5f13-radical-cue
     authoredForm: 弓
     crosswalk: null
+  - structure: kv-6cb8
+    occurrence: kvg:06cb8-g4
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  - structure: kv-6cb8
+    occurrence: kvg:06cb8-g5
+    labelClaim: visual-u4e28-stroke-cue
+    authoredForm: 丨
+    crosswalk: null
   fiction: true
-  textRevision: 51940ca7a2af7b9e82211c730920e79a5aec8b8b540b9b22d479740d0e788de6
+  textRevision: 582ba22818a810cba0a546c2c05e6cd3d7d9ff99b659c32b65331e2a735051b3

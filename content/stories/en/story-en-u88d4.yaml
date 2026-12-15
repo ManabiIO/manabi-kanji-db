@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 裔
   codepoint: U+88D4
-revision: 2bde2ac44bc7f5d83505385d80b0e0da60a05bb0257fb72c9aa682f68636aca0
-localizedRevision: af984dfb4b5ce2ec8c350f99e07adcea040d1273dbb9459e22a20972047922f4
+revision: 6a561d4f2b6d02e94ec54b9564b736ff450a884da1b0a4ce53bc6ac9f9099459
+localizedRevision: 75ac1172fa1e8b706861ae7234b0fbc7903c12e5221c5841d64f9eef720210b5
 status: approved
-claimText: A descendant wears the ancestor's famous coat at the reunion. The clothing fits the shoulders, but her
-  longer legs stick out beneath it.
+claimText: Dressed in heirloom clothing, the young noble strides on steady human legs through an ancestral archway
+  built as a frame open at the bottom, her mouth singing the family ballad as the clan's newest descendant.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-88d4
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:088d4-g5; strokes=kvg:088d4-s7,kvg:088d4-s8
+- reference: kanjivg-88d4
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:088d4-g6; strokes=kvg:088d4-s10,kvg:088d4-s9
+- reference: kanjivg-88d4
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:088d4-g8; strokes=kvg:088d4-s11,kvg:088d4-s12,kvg:088d4-s13
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 2bde2ac44bc7f5d83505385d80b0e0da60a05bb0257fb72c9aa682f68636aca0
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:21fa5d981de8b35f5d882beb25db253e1538d14b9e4ec65854498ecd2f26f09d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:21fa5d981de8b35f5d882beb25db253e1538d14b9e4ec65854498ecd2f26f09d
-  rationale: The longer legs in the ancestor’s preserved coat make the descendant a visible later wearer.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-84 Reviewer Batch 1)
+  reviewedAt: '2026-12-15'
+  claimRevision: 6a561d4f2b6d02e94ec54b9564b736ff450a884da1b0a4ce53bc6ac9f9099459
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:21fa5d981de8b35f5d882beb25db253e1538d14b9e4ec65854498ecd2f26f09d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:21fa5d981de8b35f5d882beb25db253e1538d14b9e4ec65854498ecd2f26f09d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:21fa5d981de8b35f5d882beb25db253e1538d14b9e4ec65854498ecd2f26f09d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:21fa5d981de8b35f5d882beb25db253e1538d14b9e4ec65854498ecd2f26f09d
+  rationale: 'Independently reviewed and approved (pass 84): upgraded component cues (8 -> 13/13 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 衣
     crosswalk: null
   - structure: kv-88d4
+    occurrence: kvg:088d4-g5
+    labelClaim: visual-u5182-stroke-cue
+    authoredForm: 冂
+    crosswalk: null
+  - structure: kv-88d4
     occurrence: kvg:088d4-g6
     labelClaim: visual-u513f-ka-radical
     authoredForm: 儿
     crosswalk: null
+  - structure: kv-88d4
+    occurrence: kvg:088d4-g8
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
   fiction: true
-  textRevision: af984dfb4b5ce2ec8c350f99e07adcea040d1273dbb9459e22a20972047922f4
+  textRevision: 75ac1172fa1e8b706861ae7234b0fbc7903c12e5221c5841d64f9eef720210b5

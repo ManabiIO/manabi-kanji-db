@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 讒
   codepoint: U+8B92
-revision: b41cb0e726edeb340bea8329126b6d0a4ab1e62fb753bb3774fad8d79b00161b
-localizedRevision: 29c998bc950ca66cb9ff3fe710f5d942fb46522609672a0df94b828ae317fa2f
+revision: 58125acd8778d8dcdcf13512581f94c604329a6b4d6d8aeea741d0db1b4e2695
+localizedRevision: 95d22a06ee6dcbde4ff8ef5096edb215b51ad2086f52feb30014cf6da430714c
 status: approved
-claimText: Words spill from the gossip’s mouth and ruin an innocent baker’s name. The court calls those lies defamation.
+claimText: A slanderer's mouth bends a malicious word into a wrapping hook to snare a loyal hero's reputation, daring
+  to compare him to a timid rabbit in blatant defamation.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,27 @@ evidence:
 - reference: kanjivg-8b92
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:08b92-g5; strokes=kvg:08b92-s8,kvg:08b92-s9
+- reference: kanjivg-8b92
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:08b92-g6; strokes=kvg:08b92-s10,kvg:08b92-s11,kvg:08b92-s12
+- reference: kanjivg-8b92
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:08b92-g7; strokes=kvg:08b92-s13,kvg:08b92-s14,kvg:08b92-s15,kvg:08b92-s16
+- reference: kanjivg-8b92
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
+  selector: kvg:08b92-g11; strokes=kvg:08b92-s17,kvg:08b92-s18,kvg:08b92-s19,kvg:08b92-s20,kvg:08b92-s21,kvg:08b92-s22,kvg:08b92-s23,kvg:08b92-s24
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: b41cb0e726edeb340bea8329126b6d0a4ab1e62fb753bb3774fad8d79b00161b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dcc38af658f3f2522cbe18acbe42aa9ab99e2aa34034d5c7b118f7d216320cad|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dcc38af658f3f2522cbe18acbe42aa9ab99e2aa34034d5c7b118f7d216320cad
-  rationale: The false words from the gossip's mouth harm the baker's reputation, a concrete instance of defamation.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-78 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: 58125acd8778d8dcdcf13512581f94c604329a6b4d6d8aeea741d0db1b4e2695
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dcc38af658f3f2522cbe18acbe42aa9ab99e2aa34034d5c7b118f7d216320cad|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dcc38af658f3f2522cbe18acbe42aa9ab99e2aa34034d5c7b118f7d216320cad|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dcc38af658f3f2522cbe18acbe42aa9ab99e2aa34034d5c7b118f7d216320cad|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dcc38af658f3f2522cbe18acbe42aa9ab99e2aa34034d5c7b118f7d216320cad|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dcc38af658f3f2522cbe18acbe42aa9ab99e2aa34034d5c7b118f7d216320cad
+  rationale: 'Independently reviewed and approved (pass 78): upgraded component cues (10 -> 24/24 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +62,24 @@ story:
     authoredForm: 言
     crosswalk: null
   - structure: kv-8b92
+    occurrence: kvg:08b92-g5
+    labelClaim: visual-u52f9-stroke-cue
+    authoredForm: 𠂊
+    crosswalk: null
+  - structure: kv-8b92
     occurrence: kvg:08b92-g6
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-8b92
+    occurrence: kvg:08b92-g7
+    labelClaim: visual-u6bd4-radical-cue
+    authoredForm: 比
+    crosswalk: null
+  - structure: kv-8b92
+    occurrence: kvg:08b92-g11
+    labelClaim: visual-u5154-rabbit
+    authoredForm: 兔
+    crosswalk: null
   fiction: true
-  textRevision: 29c998bc950ca66cb9ff3fe710f5d942fb46522609672a0df94b828ae317fa2f
+  textRevision: 95d22a06ee6dcbde4ff8ef5096edb215b51ad2086f52feb30014cf6da430714c

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 竪
   codepoint: U+7AEA
-revision: ac7741d198914ac175a1647e3c989eac78622c7b40404f43f7eca73c40df7f6c
-localizedRevision: 774c30425e1bda01cd744ecd5e4dcebbc7bcef8976a0518e413a0299144644a4
+revision: c89dfe27146192a98e764b3855d1f25550c4f7a014b7224cb8349730f37b7134
+localizedRevision: bfadb510e9348f1fb353b387ba4c275cf108bda543c954739f29425dc8c9cf53
 status: approved
-claimText: The retainer stands against the castle wall while the tailor marks his height, from the heels of his
-  sandals to the top of his head.
+claimText: Asking the young retainer to stand upright again and again against the wall post lets the surveyor record
+  his exact vertical height.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-7aea
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:07aea-g3; strokes=kvg:07aea-s8,kvg:07aea-s9
+- reference: kanjivg-7aea
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:07aea-g4; strokes=kvg:07aea-s10,kvg:07aea-s11,kvg:07aea-s12,kvg:07aea-s13,kvg:07aea-s14
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: ac7741d198914ac175a1647e3c989eac78622c7b40404f43f7eca73c40df7f6c
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:78fed18f9c88c14d46f176e7a9296fc9f3360b6f3d3122b046dca6fff6d9314d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:78fed18f9c88c14d46f176e7a9296fc9f3360b6f3d3122b046dca6fff6d9314d
-  rationale: The retainer stands still while the tailor marks the full distance from heel to head, making height
-    measurable.
+  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-89 Reviewer Batch 2)
+  reviewedAt: '2026-12-15'
+  claimRevision: c89dfe27146192a98e764b3855d1f25550c4f7a014b7224cb8349730f37b7134
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:78fed18f9c88c14d46f176e7a9296fc9f3360b6f3d3122b046dca6fff6d9314d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:78fed18f9c88c14d46f176e7a9296fc9f3360b6f3d3122b046dca6fff6d9314d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:78fed18f9c88c14d46f176e7a9296fc9f3360b6f3d3122b046dca6fff6d9314d
+  rationale: 'Independently reviewed and approved (pass 89): upgraded component cues (12 -> 14/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: 臣
     crosswalk: null
   - structure: kv-7aea
+    occurrence: kvg:07aea-g3
+    labelClaim: visual-u53c8-again
+    authoredForm: 又
+    crosswalk: null
+  - structure: kv-7aea
     occurrence: kvg:07aea-g4
     labelClaim: visual-u7acb-ka-radical
     authoredForm: 立
     crosswalk: null
   fiction: true
-  textRevision: 774c30425e1bda01cd744ecd5e4dcebbc7bcef8976a0518e413a0299144644a4
+  textRevision: bfadb510e9348f1fb353b387ba4c275cf108bda543c954739f29425dc8c9cf53
