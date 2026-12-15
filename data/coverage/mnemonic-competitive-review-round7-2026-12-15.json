@@ -1,0 +1,369 @@
+{
+  "auditDate": "2026-12-15",
+  "round": 7,
+  "seed": "manabi-kanji-db-competitive-audit-round7-2026-12-15-pr72",
+  "database": "learner-pr72.sqlite",
+  "databaseSha256": "0b2762a00ccb3e88a5bc3682f5227b4f8ff4be5ab3579f0b07ca4f8a1df18244",
+  "excludedPriorRoundsCount": 168,
+  "sampleSize": 24,
+  "methodology": "Disjoint 24-character stratified random draw (10 joyo [4 joyo-g1-g3, 3 joyo-g4-g6, 3 joyo-g8], 8 frequent non-joyo ranks 1-1000, 6 extended non-joyo ranks 1001-1500) excluding all 168 Round 1-6 characters. Independently benchmarked against public WaniKani, KanjiDamage, Kanshudo, and Kanji Koohii pedagogical principles (zero competitor story text, setups, or signature hooks copied).",
+  "summary": {
+    "retained": 9,
+    "refined": 15,
+    "polished": 3,
+    "rewritten": 12,
+    "joyoRetained": 4,
+    "joyoTotal": 10,
+    "keyPatterns": [
+      "Overall retention was 9/24 (37.5%; Jōyō 4/10 = 40.0%, non-Jōyō 5/14 = 35.7%), with 7/7 full-coverage recent editorial-pass stories in the draw (績, 飯, 壁, 碗, 毬, 鵬, 笙) retained, while three early prose-only 2026-12-14 edits (餐 pass 6, 褸 pass 5, 喇) still left 31-50% of bindable strokes omitted.",
+      "Omitted bindable components with existing approved labels drove 11 of 15 refinements (歯 omits 米; 溶 omits 谷; 穂 omits 心 of 恵; 拗 omits 幺; 餐 omits 卜+夕; 瀟 omits 聿/丨/丿 of 肅; 髏 and 褸 omit split 串 [part=1+part=2] of 婁; 弑 omits 工+split 弋 of 式; 喇 omits 束+刂; 燗 omits 門).",
+      "Three Jōyō g1-g3 entries hit unlabeled or ungrouped structural ceilings (作 3/7 omitting unlabeled 乍; 里 4/7 colliding with 日/白 and adding a false 'valley' [谷] distractor while leaving the bottom 3 strokes unvisualized; 考 5/6 strong chess scene missing only the unlabeled 丂 bent hook), while 100%-bound 妓 needs only minor polishing to drop a false-木 ('wooden prop') cue.",
+      "Corpus-wide checks confirmed major systemic sweep targets: 51/95 弋 kanji (incl. 3/3 式: 弑/拭/試); 13/28 幺 kanji (incl. 幼/拗/玄/呟/磯/畿); 10/60 米 kanji (incl. 歯/燐/燦/粥/薮/藩/襖/隣); 7/16 束 kanji (剌/喇/竦/欄/瀾/爛/蘭); 6/6 串 kanji (患 + 5/5 婁: 窶/縷/藪/褸/髏); 5/17 聿 kanji (incl. 3/3 肅: 嘯/瀟/繡); 4/10 谷 kanji (慾 + 3/3 容: 溶/熔/蓉); 7/7 unlabeled 乍 kanji (作/搾/昨/炸/窄/詐/酢); and 4/4 unlabeled 丂 kanji (考/巧/拷/朽)."
+    ]
+  },
+  "entries": [
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g1-g3",
+      "character": "歯",
+      "verdict": "rewrite",
+      "strokeCoverage": "6/12 (50%)",
+      "targetMeaning": "tooth",
+      "publicUrls": [
+        "https://www.wanikani.com/kanji/歯",
+        "https://www.kanjidamage.com/kanji/1700-tooth-歯",
+        "https://www.kanshudo.com/kanji/歯",
+        "https://kanji.koohii.com/study/kanji/歯"
+      ],
+      "rationale": "Omits the central 6-stroke 米 ('rice', visual-u7c73-radical-cue; ceiling 12/12), leaving half the kanji invisible in both bindings and prose while all major competitors anchor 歯 on 止 + 米 + 凵.",
+      "fixGuidance": "Bind kvg:06b6f-g1 (止 stop) + kvg:06b6f-g4 (米 rice, visual-u7c73-radical-cue) + kvg:06b6f-g5 (凵 box open at the top) for 12/12 (100%); no new label needed."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g1-g3",
+      "character": "作",
+      "verdict": "rewrite",
+      "strokeCoverage": "3/7 (43%)",
+      "targetMeaning": "make",
+      "publicUrls": [
+        "https://www.wanikani.com/kanji/作",
+        "https://www.kanjidamage.com/kanji/75-make-作",
+        "https://www.kanshudo.com/kanji/作",
+        "https://kanji.koohii.com/study/kanji/作"
+      ],
+      "rationale": "Leaves 4/5 strokes of right-hand 乍 unbound (cmp-u4e4d currently unlabeled across 7/7 乍 kanji) and completely unmentioned in prose, relying on cluttered ink-and-horse filler around a single leftward tick 丿.",
+      "fixGuidance": "Add a visual-shape label for cmp-u4e4d (乍) unlocking 作/搾/昨/炸/窄/詐/酢, then bind 亻 + 乍 for 7/7 (100%)."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g1-g3",
+      "character": "里",
+      "verdict": "rewrite",
+      "strokeCoverage": "4/7 (57%)",
+      "targetMeaning": "village",
+      "publicUrls": [
+        "https://www.wanikani.com/kanji/里",
+        "https://www.kanjidamage.com/kanji/144-village-里",
+        "https://www.kanshudo.com/kanji/里",
+        "https://kanji.koohii.com/study/kanji/里"
+      ],
+      "rationale": "Collides identically on ('日',) with 日 and 白, leaves the bottom 3 strokes unvisualized in prose, and introduces a false 'valley' (谷) distractor in a generic sunrise vignette.",
+      "fixGuidance": "Keep kvg:091cc-g1 (日 sun), drop the false 'valley' cue, and visually ground the lower soil/crossroad strokes beneath the sunlit square."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g1-g3",
+      "character": "考",
+      "verdict": "polish",
+      "strokeCoverage": "5/6 (83%)",
+      "targetMeaning": "think over",
+      "publicUrls": [
+        "https://www.wanikani.com/kanji/考",
+        "https://www.kanjidamage.com/kanji/1078-consider-考",
+        "https://www.kanshudo.com/kanji/考",
+        "https://kanji.koohii.com/study/kanji/考"
+      ],
+      "rationale": "Crisp, vivid chess-hesitation scene hitting the current 5/6 ceiling, but stroke 6 (the prominent hooked curve of 丂, unlabeled across 4/4 丂 kanji) is left unbound and invisible in prose.",
+      "fixGuidance": "Add an approved visual-shape label for cmp-u4e02 (丂) unlocking 考/巧/拷/朽, then bind 耂 + 丂 for 6/6 (100%)."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g4-g6",
+      "character": "績",
+      "verdict": "retain",
+      "strokeCoverage": "17/17 (100%)",
+      "targetMeaning": "achievements",
+      "publicUrls": [
+        "https://www.wanikani.com/kanji/績",
+        "https://www.kanjidamage.com/kanji/1557-achievements-績",
+        "https://www.kanshudo.com/kanji/績",
+        "https://kanji.koohii.com/study/kanji/績"
+      ],
+      "rationale": "Full 17/17 coverage binding exact top-level 糸 + 責 in a vivid master-weaver tapestry reveal that lands achievements cleanly at the climax."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g4-g6",
+      "character": "独",
+      "verdict": "retain",
+      "strokeCoverage": "9/9 (100%)",
+      "targetMeaning": "alone",
+      "publicUrls": [
+        "https://www.wanikani.com/kanji/独",
+        "https://www.kanjidamage.com/kanji/1535-solitary-独",
+        "https://www.kanshudo.com/kanji/独",
+        "https://kanji.koohii.com/study/kanji/独"
+      ],
+      "rationale": "Full 9/9 coverage binding ⺨ + 虫 with an evocative, concrete cave scene where even the last buzzing insect leaves, cleanly anchoring alone."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g4-g6",
+      "character": "飯",
+      "verdict": "retain",
+      "strokeCoverage": "12/12 (100%)",
+      "targetMeaning": "boiled rice",
+      "publicUrls": [
+        "https://www.wanikani.com/kanji/飯",
+        "https://www.kanshudo.com/kanji/飯",
+        "https://kanji.koohii.com/study/kanji/飯"
+      ],
+      "rationale": "Full 12/12 coverage binding 飠 + 反 with an unforgettable inverted rice-bowl dome image that directly motivates boiled/cooked rice."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g8",
+      "character": "壁",
+      "verdict": "retain",
+      "strokeCoverage": "16/16 (100%)",
+      "targetMeaning": "wall",
+      "publicUrls": [
+        "https://www.wanikani.com/kanji/壁",
+        "https://www.kanshudo.com/kanji/壁",
+        "https://kanji.koohii.com/study/kanji/壁"
+      ],
+      "rationale": "Full 16/16 coverage weaving all five cues (尸 + 口 + 立 + 十 + 土) effortlessly into a realistic plasterer scene tightly anchored to wall."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g8",
+      "character": "溶",
+      "verdict": "rewrite",
+      "strokeCoverage": "6/13 (46%)",
+      "targetMeaning": "dissolve",
+      "publicUrls": [
+        "https://www.wanikani.com/kanji/溶",
+        "https://www.kanshudo.com/kanji/溶",
+        "https://kanji.koohii.com/study/kanji/溶"
+      ],
+      "rationale": "Omits approved 7-stroke 谷 ('valley', visual-u8c37-radical-cue; ceiling 13/13)—part of a 3/3 容 omission across 溶/熔/蓉—and never uses the target word 'dissolve' (saying only 'disappear').",
+      "fixGuidance": "Add KANJIDIC2 label for cmp-u5bb9 (容 'contain') or bind 氵 + 宀 + 谷 for 13/13 (100%) and land 'dissolve' explicitly."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g8",
+      "character": "穂",
+      "verdict": "rewrite",
+      "strokeCoverage": "10/15 (67%)",
+      "targetMeaning": "ear (grain)",
+      "publicUrls": [
+        "https://www.wanikani.com/kanji/穂",
+        "https://www.kanshudo.com/kanji/穂",
+        "https://kanji.koohii.com/study/kanji/穂"
+      ],
+      "rationale": "Omits approved 4-stroke 心 ('heart', visual-u5fc3-heart) at the base of 恵 (existing ceiling 14/15; 15/15 with a 恵 label), leaving the bottom-right third of the glyph invisible.",
+      "fixGuidance": "Add KANJIDIC2 label for cmp-u6075 (恵 'blessing') and bind 禾 + 恵 for 15/15 (100%)."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "碗",
+      "verdict": "retain",
+      "strokeCoverage": "13/13 (100%)",
+      "targetMeaning": "porcelain bowl",
+      "publicUrls": [
+        "https://www.kanshudo.com/kanji/碗",
+        "https://kanji.koohii.com/study/kanji/碗"
+      ],
+      "rationale": "Full 13/13 coverage binding 石 + 宛 in an authentic, concrete kiln-glazing scene stamped with the kiln's address that nails porcelain bowl."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "拗",
+      "verdict": "rewrite",
+      "strokeCoverage": "5/8 (63%)",
+      "targetMeaning": "twisted",
+      "publicUrls": [
+        "https://www.kanshudo.com/kanji/拗",
+        "https://kanji.koohii.com/study/kanji/拗"
+      ],
+      "rationale": "Omits approved central 3-stroke 幺 ('short thread', visual-u5e7a-short-thread; ceiling 8/8)—part of a 13/28 幺 systemic omission.",
+      "fixGuidance": "Bind 扌 + 幺 (short thread) + 力 (strength) for 8/8 (100%)."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "餐",
+      "verdict": "rewrite",
+      "strokeCoverage": "11/16 (69%)",
+      "targetMeaning": "eat",
+      "publicUrls": [
+        "https://www.kanshudo.com/kanji/餐",
+        "https://kanji.koohii.com/study/kanji/餐"
+      ],
+      "rationale": "Omits the entire 5-stroke upper-left quadrant—approved 卜 ('oracle') and 夕 ('evening'; ceiling 16/16).",
+      "fixGuidance": "Bind 卜 + 夕 + 又 + 食 for 16/16 (100%)."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "妓",
+      "verdict": "polish",
+      "strokeCoverage": "7/7 (100%)",
+      "targetMeaning": "geisha",
+      "publicUrls": [
+        "https://www.kanshudo.com/kanji/妓",
+        "https://kanji.koohii.com/study/kanji/妓"
+      ],
+      "rationale": "Full 7/7 coverage (女 + 支) and solid shamisen-stage imagery, but opening with 'A wooden prop' introduces a slight false-木 radical distractor.",
+      "fixGuidance": "Keep 7/7 bindings (女 + 支), drop 'wooden', and connect support directly to the woman performer onstage as a geisha."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "凧",
+      "verdict": "retain",
+      "strokeCoverage": "5/5 (100%)",
+      "targetMeaning": "kite",
+      "publicUrls": [
+        "https://www.kanshudo.com/kanji/凧",
+        "https://kanji.koohii.com/study/kanji/凧"
+      ],
+      "rationale": "Full 5/5 coverage binding 几 + 巾 in a crisp, visual kite-building scene that smoothly connects cloth on a table to flying a kite."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "毬",
+      "verdict": "retain",
+      "strokeCoverage": "11/11 (100%)",
+      "targetMeaning": "ball",
+      "publicUrls": [
+        "https://www.kanshudo.com/kanji/毬",
+        "https://kanji.koohii.com/study/kanji/毬"
+      ],
+      "rationale": "Full 11/11 coverage binding 毛 + 求 with a charming, tactile wool-felting scene that accurately reflects the hair-ball origin of 毬."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "瀟",
+      "verdict": "rewrite",
+      "strokeCoverage": "6/19 (32%)",
+      "targetMeaning": "clean",
+      "publicUrls": [
+        "https://www.kanshudo.com/kanji/瀟",
+        "https://kanji.koohii.com/study/kanji/瀟"
+      ],
+      "rationale": "Omits the entire 13-stroke 肅 block (68% of the kanji), causing a 5-way ('氵','艹') collision with 満, 濛, 蒲, and 薄.",
+      "fixGuidance": "Add KANJIDIC2 label for cmp-u8085 (肅 'quietly'/'solemnly') to bind 氵 + 艹 + 肅 for 19/19 (100%) across 瀟/嘯/繡."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "髏",
+      "verdict": "rewrite",
+      "strokeCoverage": "13/21 (62%)",
+      "targetMeaning": "skull",
+      "publicUrls": [
+        "https://www.kanshudo.com/kanji/髏",
+        "https://kanji.koohii.com/study/kanji/髏"
+      ],
+      "rationale": "Omits the entire 8-stroke upper block of 婁—part of a 5/5 婁 systemic omission across 窶/縷/藪/褸/髏.",
+      "fixGuidance": "Add KANJIDIC2 label for cmp-u5a41 (婁 'tie') to bind 骨 + 婁 for 21/21 (100%) across all 5 婁 kanji."
+    },
+    {
+      "stratum": "freq-1001-1500",
+      "subStratum": "freq-1001-1500",
+      "character": "褸",
+      "verdict": "polish",
+      "strokeCoverage": "11/16 (69%)",
+      "targetMeaning": "rags",
+      "publicUrls": [
+        "https://www.kanshudo.com/kanji/褸",
+        "https://kanji.koohii.com/study/kanji/褸"
+      ],
+      "rationale": "Vivid attic-chest prose, but binds only inner 口 instead of 婁 (leaving 5 upper-婁 strokes unbound).",
+      "fixGuidance": "Bind 衤 + 婁 ('tie') for 16/16 (100%), adjusting the middle clause around tied bundles of ruined clothing turned to rags."
+    },
+    {
+      "stratum": "freq-1001-1500",
+      "subStratum": "freq-1001-1500",
+      "character": "弑",
+      "verdict": "rewrite",
+      "strokeCoverage": "6/12 (50%)",
+      "targetMeaning": "murder one's lord or father",
+      "publicUrls": [
+        "https://www.kanshudo.com/kanji/弑",
+        "https://kanji.koohii.com/study/kanji/弑"
+      ],
+      "rationale": "Omits the entire 6-stroke right half 式 (part of a 3/3 式 omission) and uses flat meta/graphic prose ('The playbill shows two strokes crossed over a family tree').",
+      "fixGuidance": "Add KANJIDIC2 label for cmp-u5f0f (式 'ceremony'/'style') unlocking 弑/拭/試, then bind 乂 + 木 + 式 for 12/12 (100%)."
+    },
+    {
+      "stratum": "freq-1001-1500",
+      "subStratum": "freq-1001-1500",
+      "character": "鵬",
+      "verdict": "retain",
+      "strokeCoverage": "19/19 (100%)",
+      "targetMeaning": "phoenix (DB target: a gigantic bird of legend)",
+      "publicUrls": [
+        "https://www.kanshudo.com/kanji/鵬",
+        "https://kanji.koohii.com/study/kanji/鵬"
+      ],
+      "rationale": "Full 19/19 coverage binding exact top-level 朋 + 鳥 with memorable star-blotting wings imagery that accurately matches its Kanjipedia target selector."
+    },
+    {
+      "stratum": "freq-1001-1500",
+      "subStratum": "freq-1001-1500",
+      "character": "喇",
+      "verdict": "rewrite",
+      "strokeCoverage": "6/12 (50%)",
+      "targetMeaning": "chatter",
+      "publicUrls": [
+        "https://www.kanshudo.com/kanji/喇",
+        "https://kanji.koohii.com/study/kanji/喇"
+      ],
+      "rationale": "Omits approved 束 ('bundle') and 刂 ('knife'; ceiling 12/12), trapping 喇 in a 7-way ('口','口') collision.",
+      "fixGuidance": "Bind 口 + 束 (bundle) + 刂 (knife) for 12/12 (100%)."
+    },
+    {
+      "stratum": "freq-1001-1500",
+      "subStratum": "freq-1001-1500",
+      "character": "笙",
+      "verdict": "retain",
+      "strokeCoverage": "11/11 (100%)",
+      "targetMeaning": "a reed instrument",
+      "publicUrls": [
+        "https://www.kanshudo.com/kanji/笙",
+        "https://kanji.koohii.com/study/kanji/笙"
+      ],
+      "rationale": "Full 11/11 coverage binding 竹 + 生 in an evocative, authentic gagaku shō scene that lands a reed instrument vividly."
+    },
+    {
+      "stratum": "freq-1001-1500",
+      "subStratum": "freq-1001-1500",
+      "character": "燗",
+      "verdict": "rewrite",
+      "strokeCoverage": "8/16 (50%)",
+      "targetMeaning": "warming sake",
+      "publicUrls": [
+        "https://www.kanshudo.com/kanji/燗",
+        "https://kanji.koohii.com/study/kanji/燗"
+      ],
+      "rationale": "Omits approved 8-stroke 門 ('gate'; ceiling 16/16), leaving half the kanji invisible and colliding identically on ('月','火') with 炙.",
+      "fixGuidance": "Bind 火 + 門 (gate) + 月 (moon) for 16/16 (100%)."
+    }
+  ]
+}

@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 遇
   codepoint: U+9047
-revision: 8325671b00939dd2994d7b2e679e860c6eb4bc37ea5df38a2f3e72c228c19aa9
-localizedRevision: f878ec12bf141433a7fa9b856d955ce463ae88c811d61fc98554edd431af996b
+revision: 02fa686d85559f28d664f4a6165f19fd677fac2b9745a1c909f9493bdb747e75
+localizedRevision: c86bfd938a3cd5f35b70069756247e3a7312aa055ccf8091de542aafbdfac066
 status: approved
-claimText: On my walk at sunset, I encounter the lost pony. Its shadow reaches me long before it rounds the corner.
+claimText: Out for an early walk along the cedar trail, the hiker pauses in delight at a sudden face-to-face encounter
+  with a curious long-tailed monkey.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,18 +25,19 @@ evidence:
 - reference: kanjivg-9047
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09047-g7; strokes=kvg:09047-s10,kvg:09047-s11,kvg:09047-s12
+  selector: kvg:09047-g1; strokes=kvg:09047-s1,kvg:09047-s2,kvg:09047-s3,kvg:09047-s4,kvg:09047-s5,kvg:09047-s6,kvg:09047-s7,kvg:09047-s8,kvg:09047-s9
 - reference: kanjivg-9047
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09047-g2; strokes=kvg:09047-s1,kvg:09047-s2,kvg:09047-s3,kvg:09047-s4
+  selector: kvg:09047-g7; strokes=kvg:09047-s10,kvg:09047-s11,kvg:09047-s12
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 8325671b00939dd2994d7b2e679e860c6eb4bc37ea5df38a2f3e72c228c19aa9
+  reviewer: Antigravity independent editorial reviewer agent (895426c8)
+  reviewedAt: '2026-12-15'
+  claimRevision: 02fa686d85559f28d664f4a6165f19fd677fac2b9745a1c909f9493bdb747e75
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a6486bbe16a5642c6147257aaf381b0a7abfaaa95f397390375705f9a4f4d900|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a6486bbe16a5642c6147257aaf381b0a7abfaaa95f397390375705f9a4f4d900
-  rationale: Sunset changes what the walker sees first in the unexpected encounter with the pony.
+  rationale: 'Independently reviewed and approved (pass 45): upgraded component cues (7/12 -> 12/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -43,14 +45,14 @@ story:
   targetSelector: character[literal='遇']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-9047
+    occurrence: kvg:09047-g1
+    labelClaim: visual-u79ba-long-tailed-monkey
+    authoredForm: 禺
+    crosswalk: null
+  - structure: kv-9047
     occurrence: kvg:09047-g7
     labelClaim: visual-u2ecc-walk
     authoredForm: ⻌
     crosswalk: null
-  - structure: kv-9047
-    occurrence: kvg:09047-g2
-    labelClaim: visual-u65e5-sun
-    authoredForm: 日
-    crosswalk: null
   fiction: true
-  textRevision: f878ec12bf141433a7fa9b856d955ce463ae88c811d61fc98554edd431af996b
+  textRevision: c86bfd938a3cd5f35b70069756247e3a7312aa055ccf8091de542aafbdfac066

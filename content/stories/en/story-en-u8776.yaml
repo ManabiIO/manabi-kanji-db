@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 蝶
   codepoint: U+8776
-revision: 297af9ff2a3db6222357d54fad2238e19bc3bfdcc4d9e8104b6a24928441ced6
-localizedRevision: 91ea192ac4f6b822005ba902f2bcf091b926a07e1476846b27abd01e0b4f337c
+revision: e3111847ab433d7189e041b1a767260944e438a4998e7623010b591ade2f2bee
+localizedRevision: 8f856ee2ce8dfa2df42601847d3007b9c005e3409a2bd45654a1a28da99f989b
 status: approved
-claimText: A small insect crawls out of its case on the tree and slowly opens two vividly patterned butterfly wings.
+claimText: Emerging from its chrysalis on a flowering citrus tree into a sunlit world, the delicate insect unfurls
+  its painted wings—a graceful swallowtail butterfly.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,19 @@ evidence:
 - reference: kanjivg-8776
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:08776-g6; strokes=kvg:08776-s10,kvg:08776-s11,kvg:08776-s7,kvg:08776-s8,kvg:08776-s9
+- reference: kanjivg-8776
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:08776-g10; strokes=kvg:08776-s12,kvg:08776-s13,kvg:08776-s14,kvg:08776-s15
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 297af9ff2a3db6222357d54fad2238e19bc3bfdcc4d9e8104b6a24928441ced6
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2a9e28c562d8f89543dd3bbf9aaf87744ebe4b2abd9a11992203ad2fb79dc82f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2a9e28c562d8f89543dd3bbf9aaf87744ebe4b2abd9a11992203ad2fb79dc82f
-  rationale: The tree-borne insect opens patterned wings when it emerges from its case.
+  reviewer: Antigravity independent editorial reviewer agent (a94066f9)
+  reviewedAt: '2026-12-15'
+  claimRevision: e3111847ab433d7189e041b1a767260944e438a4998e7623010b591ade2f2bee
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2a9e28c562d8f89543dd3bbf9aaf87744ebe4b2abd9a11992203ad2fb79dc82f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2a9e28c562d8f89543dd3bbf9aaf87744ebe4b2abd9a11992203ad2fb79dc82f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2a9e28c562d8f89543dd3bbf9aaf87744ebe4b2abd9a11992203ad2fb79dc82f
+  rationale: 'Independently reviewed and approved (pass 50): upgraded component cues (10/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +54,14 @@ story:
     authoredForm: 虫
     crosswalk: null
   - structure: kv-8776
+    occurrence: kvg:08776-g6
+    labelClaim: visual-u4e16-world
+    authoredForm: 世
+    crosswalk: null
+  - structure: kv-8776
     occurrence: kvg:08776-g10
     labelClaim: visual-u6728-tree
     authoredForm: 木
     crosswalk: null
   fiction: true
-  textRevision: 91ea192ac4f6b822005ba902f2bcf091b926a07e1476846b27abd01e0b4f337c
+  textRevision: 8f856ee2ce8dfa2df42601847d3007b9c005e3409a2bd45654a1a28da99f989b

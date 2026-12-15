@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 激
   codepoint: U+6FC0
-revision: 57af862a9ff838f14905272b241c4838a7bd5bda87dcee3809e2e5fbec1acef1
-localizedRevision: 733884bf84f0d43257dc32872619e47bf2493885d1cd1ec402a7b262ffc2eb61
+revision: f7efaf12e32a5302a49dd73dcffa21d4606a0aae285f4d0dfec86e302eae99bd
+localizedRevision: 29ebe8fc546aff83511df853ebc516b25dcd29f39cc79d218bcb7b291cf4b46e
 status: approved
-claimText: The white water knocks the empty raft onto its side. Even from shore we can see how violent the current
-  has become.
+claimText: Churning torrents of white water shift direction without warning and strike the canyon boulders with
+  violent force, flinging cold spray overhead.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,22 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06fc0-g4; strokes=kvg:06fc0-s4,kvg:06fc0-s5,kvg:06fc0-s6,kvg:06fc0-s7,kvg:06fc0-s8
+- reference: kanjivg-6fc0
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06fc0-g8; strokes=kvg:06fc0-s10,kvg:06fc0-s11,kvg:06fc0-s12,kvg:06fc0-s9
+- reference: kanjivg-6fc0
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:06fc0-g12; strokes=kvg:06fc0-s13,kvg:06fc0-s14,kvg:06fc0-s15,kvg:06fc0-s16
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 57af862a9ff838f14905272b241c4838a7bd5bda87dcee3809e2e5fbec1acef1
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a2c447de06066111213a0182ce7579cd094bf3c9603bd45c750433eab525141|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a2c447de06066111213a0182ce7579cd094bf3c9603bd45c750433eab525141
-  rationale: White water turns over the raft, giving violent force a visible result.
+  reviewer: Antigravity independent editorial reviewer agent (7f8c24d9)
+  reviewedAt: '2026-12-15'
+  claimRevision: f7efaf12e32a5302a49dd73dcffa21d4606a0aae285f4d0dfec86e302eae99bd
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a2c447de06066111213a0182ce7579cd094bf3c9603bd45c750433eab525141|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a2c447de06066111213a0182ce7579cd094bf3c9603bd45c750433eab525141|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a2c447de06066111213a0182ce7579cd094bf3c9603bd45c750433eab525141|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a2c447de06066111213a0182ce7579cd094bf3c9603bd45c750433eab525141
+  rationale: 'Independently reviewed and approved (pass 48): upgraded component cues (8/16 -> 16/16 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +62,15 @@ story:
     labelClaim: visual-u767d-white
     authoredForm: 白
     crosswalk: null
+  - structure: kv-6fc0
+    occurrence: kvg:06fc0-g8
+    labelClaim: visual-u65b9-direction
+    authoredForm: 方
+    crosswalk: null
+  - structure: kv-6fc0
+    occurrence: kvg:06fc0-g12
+    labelClaim: visual-u6535-strike
+    authoredForm: 攵
+    crosswalk: null
   fiction: true
-  textRevision: 733884bf84f0d43257dc32872619e47bf2493885d1cd1ec402a7b262ffc2eb61
+  textRevision: 29ebe8fc546aff83511df853ebc516b25dcd29f39cc79d218bcb7b291cf4b46e

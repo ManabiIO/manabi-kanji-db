@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 冬
   codepoint: U+51AC
-revision: 5b02b3698c5613c84e561701b2d621ce35a30ff485b0bf52ad499f31a108fb18
-localizedRevision: 9b358ad652fcc905a78297c095e9faa2436c09cbfeaaef6a1e24b0a455ee7e2c
+revision: c384cf7a7fc7f912bfbee26e2c14b402aa774d96ce191d85418e44fbbb3ba09e
+localizedRevision: c981368417c434ea0889bd145af1a944e856a8d88a4cb3e5b8208738808b613f
 status: approved
-claimText: Thin frost and ice glaze every windowpane while thick ice seals the village pond solid, announcing that
-  deep winter has arrived.
+claimText: Arriving late after the autumn geese have gone, a sheet of river ice locks the mill wheel solid—deep
+  winter has settled in.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,15 +25,19 @@ evidence:
 - reference: kanjivg-51ac
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:051ac-g1; strokes=kvg:051ac-s1,kvg:051ac-s2,kvg:051ac-s3
+- reference: kanjivg-51ac
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:051ac-g2; strokes=kvg:051ac-s4,kvg:051ac-s5
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 4)
-  reviewedAt: '2026-12-14'
-  claimRevision: 5b02b3698c5613c84e561701b2d621ce35a30ff485b0bf52ad499f31a108fb18
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c40db54f4aa34c53bf1df279048f56680c269676bae9aa5f11c349af6d6a0e59
-  rationale: Accurately distinguishes thin frost and ice glazing windowpanes from thick ice sealing the village
-    pond to vividly retrieve winter.
+  reviewer: Antigravity independent editorial reviewer agent (9bf1074f)
+  reviewedAt: '2026-12-15'
+  claimRevision: c384cf7a7fc7f912bfbee26e2c14b402aa774d96ce191d85418e44fbbb3ba09e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c40db54f4aa34c53bf1df279048f56680c269676bae9aa5f11c349af6d6a0e59|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c40db54f4aa34c53bf1df279048f56680c269676bae9aa5f11c349af6d6a0e59
+  rationale: 'Independently reviewed and approved (pass 43): upgraded component cues (2/5 -> 5/5 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -41,9 +45,14 @@ story:
   targetSelector: character[literal='冬']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-51ac
+    occurrence: kvg:051ac-g1
+    labelClaim: visual-u5902-late
+    authoredForm: 夂
+    crosswalk: null
+  - structure: kv-51ac
     occurrence: kvg:051ac-g2
     labelClaim: visual-u51ab-ice
     authoredForm: 冫
     crosswalk: null
   fiction: true
-  textRevision: 9b358ad652fcc905a78297c095e9faa2436c09cbfeaaef6a1e24b0a455ee7e2c
+  textRevision: c981368417c434ea0889bd145af1a944e856a8d88a4cb3e5b8208738808b613f

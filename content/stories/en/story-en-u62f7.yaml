@@ -5,27 +5,23 @@ subject:
   type: character
   literal: 拷
   codepoint: U+62F7
-revision: 204685e0508720b77a0ed5c5d0e0fb219de40fbf3ee39e591c289038eb54d96b
-localizedRevision: 8a3660bb120c2f9b7ee9fbe188bf527402fd3418161c838cf979c273f6cba677
+revision: b28e400892b738ff6ab892bc76f14c315c4934549564350b0d5c7af38fa3a577
+localizedRevision: 0f3402f3e8cfa5d41e940fd4a118f65b611033237aa4757829f563101ca623c0
 status: approved
-claimText: The archivist sweeps a curtain to the left with one hand. Behind it hangs the court’s decision. The judges
-  threw out the confession because it was obtained by torture.
+claimText: In a dark dungeon cell, the ruthless inquisitor lifts an iron bent hook in his hand to force a confession
+  from a captive old man through cruel torture.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-11'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
   selector: character[literal='拷']/reading_meaning/rmgroup[1]/meaning[1]
-- reference: kanjipedia-priority-0002347800-u62f7
-  claimField: claimText
-  supportType: japanese-lexical-context
-  selector: Meaning ①, the use represented by 拷問
 - reference: kanjivg-62f7
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -33,15 +29,19 @@ evidence:
 - reference: kanjivg-62f7
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:062f7-g6; strokes=kvg:062f7-s8
+  selector: kvg:062f7-g3; strokes=kvg:062f7-s4,kvg:062f7-s5,kvg:062f7-s6,kvg:062f7-s7
+- reference: kanjivg-62f7
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:062f7-g5; strokes=kvg:062f7-s8,kvg:062f7-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-11'
-  claimRevision: 204685e0508720b77a0ed5c5d0e0fb219de40fbf3ee39e591c289038eb54d96b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:3644a95ef7563e872e83d1d3c96c87571f911c32789e74a5e18adbfd1c2a3c48|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb5788e31188f7ed00719150e715c3bacdb6edd772de888e42e60e5794d39c12|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb5788e31188f7ed00719150e715c3bacdb6edd772de888e42e60e5794d39c12
-  rationale: A sweep of the hand to the left reveals a court decision that identifies torture as the reason for
-    rejecting a confession.
+  reviewer: Antigravity independent editorial reviewer agent (ce057990)
+  reviewedAt: '2026-12-15'
+  claimRevision: b28e400892b738ff6ab892bc76f14c315c4934549564350b0d5c7af38fa3a577
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb5788e31188f7ed00719150e715c3bacdb6edd772de888e42e60e5794d39c12|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb5788e31188f7ed00719150e715c3bacdb6edd772de888e42e60e5794d39c12|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb5788e31188f7ed00719150e715c3bacdb6edd772de888e42e60e5794d39c12
+  rationale: 'Independently reviewed and approved (pass 47): upgraded component cues (4/9 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -54,9 +54,14 @@ story:
     authoredForm: 扌
     crosswalk: null
   - structure: kv-62f7
-    occurrence: kvg:062f7-g6
-    labelClaim: visual-u4e3f-stroke-cue
-    authoredForm: 丿
+    occurrence: kvg:062f7-g3
+    labelClaim: visual-u8001-old-man
+    authoredForm: 耂
+    crosswalk: null
+  - structure: kv-62f7
+    occurrence: kvg:062f7-g5
+    labelClaim: visual-u4e02-bent-hook
+    authoredForm: 丂
     crosswalk: null
   fiction: true
-  textRevision: 8a3660bb120c2f9b7ee9fbe188bf527402fd3418161c838cf979c273f6cba677
+  textRevision: 0f3402f3e8cfa5d41e940fd4a118f65b611033237aa4757829f563101ca623c0

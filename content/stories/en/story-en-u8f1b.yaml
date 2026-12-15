@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 輛
   codepoint: U+8F1B
-revision: 3e7466bef01b2529f784e6f64f5fa3f881c86f0671877e84f460d2587febf7d4
-localizedRevision: 1828cbacf2c19829cd9d5950414543a08b1629520b0dfa89b1a51ce45f3e2767
+revision: 92c893b02b337a73ccbf51df91e74bb6d5f94611fadd7792dbee05adddcebc72
+localizedRevision: b81efd7f6c29f5a6b55b7914393c7ad17af4569a6e86a48a4ad48608d398a193
 status: approved
-claimText: I count the train cars as they enter the tunnel. One goes in, then another. I use the counter for large
-  vehicles to count all twelve.
+claimText: Checking both heavy axles beneath each iron rail car on the siding, the stationmaster logs the tally
+  using the counter for large vehicles.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,19 +29,15 @@ evidence:
 - reference: kanjivg-8f1b
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:08f1b-g4; strokes=kvg:08f1b-s12,kvg:08f1b-s13
-- reference: kanjivg-8f1b
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:08f1b-g5; strokes=kvg:08f1b-s14,kvg:08f1b-s15
+  selector: kvg:08f1b-g2; strokes=kvg:08f1b-s10,kvg:08f1b-s11,kvg:08f1b-s12,kvg:08f1b-s13,kvg:08f1b-s14,kvg:08f1b-s15,kvg:08f1b-s8,kvg:08f1b-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 3e7466bef01b2529f784e6f64f5fa3f881c86f0671877e84f460d2587febf7d4
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d46da0cd1a0edcc793c5029f61149897e8d0ba2247eb748b71473ca9afe5985d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d46da0cd1a0edcc793c5029f61149897e8d0ba2247eb748b71473ca9afe5985d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d46da0cd1a0edcc793c5029f61149897e8d0ba2247eb748b71473ca9afe5985d
-  rationale: Two train cars entering successively illustrate the repeated vehicle counter without merging the two
-    entry cues.
+  reviewer: Antigravity independent editorial reviewer agent (1df13a29)
+  reviewedAt: '2026-12-15'
+  claimRevision: 92c893b02b337a73ccbf51df91e74bb6d5f94611fadd7792dbee05adddcebc72
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d46da0cd1a0edcc793c5029f61149897e8d0ba2247eb748b71473ca9afe5985d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d46da0cd1a0edcc793c5029f61149897e8d0ba2247eb748b71473ca9afe5985d
+  rationale: 'Independently reviewed and approved (pass 50): upgraded component cues (11/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -54,14 +50,9 @@ story:
     authoredForm: 車
     crosswalk: null
   - structure: kv-8f1b
-    occurrence: kvg:08f1b-g4
-    labelClaim: visual-u5165-radical-cue
-    authoredForm: 入
-    crosswalk: null
-  - structure: kv-8f1b
-    occurrence: kvg:08f1b-g5
-    labelClaim: visual-u5165-radical-cue
-    authoredForm: 入
+    occurrence: kvg:08f1b-g2
+    labelClaim: visual-u5169-both
+    authoredForm: 兩
     crosswalk: null
   fiction: true
-  textRevision: 1828cbacf2c19829cd9d5950414543a08b1629520b0dfa89b1a51ce45f3e2767
+  textRevision: b81efd7f6c29f5a6b55b7914393c7ad17af4569a6e86a48a4ad48608d398a193

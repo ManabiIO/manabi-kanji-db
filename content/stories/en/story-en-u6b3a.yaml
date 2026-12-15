@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 欺
   codepoint: U+6B3A
-revision: a2e1b7e4016c8ccf39773b85d9b28e7810a225a405dfc0450d015cacadab108c
-localizedRevision: 80d8b478bd07e441e7bf4fa7663c6e6efedd3a52fd02f9868097364f65f804fd
+revision: d79d9057eb038f4dbfe6ae1fd3c7c4a670a186bcfe63c5b6b52f7d034ebc8c30
+localizedRevision: bf5c19e0b6baa3b0ffdadb47773a986b8cb7677ee7ff240f6ab27af5c95959d9
 status: approved
-claimText: The card dealer waits for the clerk to yawn. Then he slips eight extra counters under his sleeve and
-  cheats his way to a win.
+claimText: Faking a wide yawn to distract the dealer, he palms that marked ace off the stack in a brazen attempt
+  to cheat.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-6b3a
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:06b3a-g8; strokes=kvg:06b3a-s10,kvg:06b3a-s11,kvg:06b3a-s12,kvg:06b3a-s9
+  selector: kvg:06b3a-g1; strokes=kvg:06b3a-s1,kvg:06b3a-s2,kvg:06b3a-s3,kvg:06b3a-s4,kvg:06b3a-s5,kvg:06b3a-s6,kvg:06b3a-s7,kvg:06b3a-s8
 - reference: kanjivg-6b3a
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:06b3a-g7; strokes=kvg:06b3a-s7,kvg:06b3a-s8
+  selector: kvg:06b3a-g8; strokes=kvg:06b3a-s10,kvg:06b3a-s11,kvg:06b3a-s12,kvg:06b3a-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: a2e1b7e4016c8ccf39773b85d9b28e7810a225a405dfc0450d015cacadab108c
+  reviewer: Antigravity independent editorial reviewer agent (29d9e3c0)
+  reviewedAt: '2026-12-15'
+  claimRevision: d79d9057eb038f4dbfe6ae1fd3c7c4a670a186bcfe63c5b6b52f7d034ebc8c30
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d3bf81a1ceb3ccc7f8a1c95d5b93c058516cc75114192dffd7372d3f8515d4c8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d3bf81a1ceb3ccc7f8a1c95d5b93c058516cc75114192dffd7372d3f8515d4c8
-  rationale: The yawn gives the dealer a chance to cheat by slipping extra counters away.
+  rationale: 'Independently reviewed and approved (pass 44): upgraded component cues (6/12 -> 12/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='欺']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-6b3a
+    occurrence: kvg:06b3a-g1
+    labelClaim: visual-u5176-that
+    authoredForm: 其
+    crosswalk: null
+  - structure: kv-6b3a
     occurrence: kvg:06b3a-g8
     labelClaim: visual-u6b20-ka-radical
     authoredForm: 欠
     crosswalk: null
-  - structure: kv-6b3a
-    occurrence: kvg:06b3a-g7
-    labelClaim: visual-u516b-eight
-    authoredForm: 八
-    crosswalk: null
   fiction: true
-  textRevision: 80d8b478bd07e441e7bf4fa7663c6e6efedd3a52fd02f9868097364f65f804fd
+  textRevision: bf5c19e0b6baa3b0ffdadb47773a986b8cb7677ee7ff240f6ab27af5c95959d9

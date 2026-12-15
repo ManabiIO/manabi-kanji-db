@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 弑
   codepoint: U+5F11
-revision: 359330582349d16b3203f5c4b47bef93debc06bdb7f9741b70044ad123a5944a
-localizedRevision: 1de94a20404200fa33b7e7e1e9f14a72b347f20f03421c8444e02a1a1d0c9870
+revision: 8e7ebc7bad1b2dc67f8183b28eff9530eca628b66731071a86e28fe0cfedb5ee
+localizedRevision: 7ddd2383c8228279a45f4bacc7a551f257b498afe997fc0c1af89753fab02e73
 status: approved
-claimText: The playbill shows two strokes crossed over a family tree. In this tragedy the prince murders his own
-  father.
+claimText: During a midnight palace ceremony beneath the courtyard cedar tree, a rebel prince carves two crossed
+  strokes into the bark as a signal and strikes to murder his lord and father.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05f11-g4; strokes=kvg:05f11-s3,kvg:05f11-s4,kvg:05f11-s5,kvg:05f11-s6
+- reference: kanjivg-5f11
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05f11-g5; strokes=kvg:05f11-s10,kvg:05f11-s11,kvg:05f11-s12,kvg:05f11-s7,kvg:05f11-s8,kvg:05f11-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 359330582349d16b3203f5c4b47bef93debc06bdb7f9741b70044ad123a5944a
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dbd3f721b56959e45aeca29d935b6f1bffa74948dda8e2b905552608a4aaac60|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dbd3f721b56959e45aeca29d935b6f1bffa74948dda8e2b905552608a4aaac60
-  rationale: The playbill's crossed strokes and family tree lead to the exact kinship relation in the tragic plot.
+  reviewer: Antigravity independent editorial reviewer agent (fc8ac977)
+  reviewedAt: '2026-12-15'
+  claimRevision: 8e7ebc7bad1b2dc67f8183b28eff9530eca628b66731071a86e28fe0cfedb5ee
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dbd3f721b56959e45aeca29d935b6f1bffa74948dda8e2b905552608a4aaac60|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dbd3f721b56959e45aeca29d935b6f1bffa74948dda8e2b905552608a4aaac60|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dbd3f721b56959e45aeca29d935b6f1bffa74948dda8e2b905552608a4aaac60
+  rationale: 'Independently reviewed and approved (pass 47): upgraded component cues (6/12 -> 12/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u6728-tree
     authoredForm: 木
     crosswalk: null
+  - structure: kv-5f11
+    occurrence: kvg:05f11-g5
+    labelClaim: visual-u5f0f-ceremony
+    authoredForm: 式
+    crosswalk: null
   fiction: true
-  textRevision: 1de94a20404200fa33b7e7e1e9f14a72b347f20f03421c8444e02a1a1d0c9870
+  textRevision: 7ddd2383c8228279a45f4bacc7a551f257b498afe997fc0c1af89753fab02e73

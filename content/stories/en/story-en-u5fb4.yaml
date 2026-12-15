@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 徴
   codepoint: U+5FB4
-revision: 3904ff69d28efaae440d51326e2283fa315a843cb6ed0838daa1d1a39b6d1313
-localizedRevision: fdfeb4adb753c1f05719cfba47491c7675371549a724fbdcc4f83666ecad41ef
+revision: b4491e948c0adb02f9502b8d24c3d5f1ebba64e1ca434c5011958be349ff4383
+localizedRevision: 145d48eaafaa0d78f5287d94581e65d08a082c00ebcab67a5cd1f524ba2e7b84
 status: approved
-claimText: One step up the mountain trail brings her boot beside fresh pawprints. The tracks are a sign that a fox
-  passed after the snowfall.
+claimText: At the mountain pass, the king’s courier halts his step to strike the bronze gong—the unmistakable royal
+  sign that the levy has begun.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author D
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,22 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05fb4-g5; strokes=kvg:05fb4-s4,kvg:05fb4-s5,kvg:05fb4-s6
+- reference: kanjivg-5fb4
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05fb4-g6; strokes=kvg:05fb4-s10,kvg:05fb4-s7,kvg:05fb4-s8,kvg:05fb4-s9
+- reference: kanjivg-5fb4
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:05fb4-g7; strokes=kvg:05fb4-s11,kvg:05fb4-s12,kvg:05fb4-s13,kvg:05fb4-s14
 review:
   state: approved
-  reviewer: OpenAI Codex (/root)
-  reviewedAt: '2026-12-03T22:05:26.732Z'
-  claimRevision: 3904ff69d28efaae440d51326e2283fa315a843cb6ed0838daa1d1a39b6d1313
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:67394492d15901c6eeff85075759bd30d5c984edeffbe01d7a4613c055ba1fd3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:67394492d15901c6eeff85075759bd30d5c984edeffbe01d7a4613c055ba1fd3
-  rationale: Pawprints discovered a step up the mountain trail give concrete evidence of a fox.
+  reviewer: Antigravity independent editorial reviewer agent (7f8c24d9)
+  reviewedAt: '2026-12-15'
+  claimRevision: b4491e948c0adb02f9502b8d24c3d5f1ebba64e1ca434c5011958be349ff4383
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:67394492d15901c6eeff85075759bd30d5c984edeffbe01d7a4613c055ba1fd3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:67394492d15901c6eeff85075759bd30d5c984edeffbe01d7a4613c055ba1fd3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:67394492d15901c6eeff85075759bd30d5c984edeffbe01d7a4613c055ba1fd3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:67394492d15901c6eeff85075759bd30d5c984edeffbe01d7a4613c055ba1fd3
+  rationale: 'Independently reviewed and approved (pass 48): upgraded component cues (6/14 -> 14/14 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +62,15 @@ story:
     labelClaim: visual-u5c71-radical-cue
     authoredForm: 山
     crosswalk: null
+  - structure: kv-5fb4
+    occurrence: kvg:05fb4-g6
+    labelClaim: visual-u738b-king
+    authoredForm: 王
+    crosswalk: null
+  - structure: kv-5fb4
+    occurrence: kvg:05fb4-g7
+    labelClaim: visual-u6535-strike
+    authoredForm: 攵
+    crosswalk: null
   fiction: true
-  textRevision: fdfeb4adb753c1f05719cfba47491c7675371549a724fbdcc4f83666ecad41ef
+  textRevision: 145d48eaafaa0d78f5287d94581e65d08a082c00ebcab67a5cd1f524ba2e7b84

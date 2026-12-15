@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 懲
   codepoint: U+61F2
-revision: 118d44dbb6f2eb13529db3a75227f336bcfb62d4ca7e6e4fb3afa7f999cd730d
-localizedRevision: 51cd15cd1dae9756810b934c95256911bcad07d89518efaa1455ec2f3c23c8d3
+revision: f2a4ec0d6d42e96812bc01e6d9b8e377880297690b8177decea7f96d3adea6e9
+localizedRevision: bf10993dcfc16510338a31061040cea9213fae1d1e5db3a0b9616667103e4cd1
 status: approved
-claimText: My heart sinks when the guide makes me retrace every muddy step as punishment for taking a shortcut.
-  I’ve learned my lesson. Next time I’ll stay on the path.
+claimText: Banishing the corrupt official to march every bitter step up the mountain road, the king lets exile strike
+  straight at his stubborn heart to punish him.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,27 @@ evidence:
 - reference: kanjivg-61f2
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:061f2-g6; strokes=kvg:061f2-s4,kvg:061f2-s5,kvg:061f2-s6
+- reference: kanjivg-61f2
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:061f2-g7; strokes=kvg:061f2-s10,kvg:061f2-s7,kvg:061f2-s8,kvg:061f2-s9
+- reference: kanjivg-61f2
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:061f2-g8; strokes=kvg:061f2-s11,kvg:061f2-s12,kvg:061f2-s13,kvg:061f2-s14
+- reference: kanjivg-61f2
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
   selector: kvg:061f2-g12; strokes=kvg:061f2-s15,kvg:061f2-s16,kvg:061f2-s17,kvg:061f2-s18
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 118d44dbb6f2eb13529db3a75227f336bcfb62d4ca7e6e4fb3afa7f999cd730d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:88f9d5762b91f35842f0a987a84ef158fc74f2c24be827fdcd2487abd680098c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:88f9d5762b91f35842f0a987a84ef158fc74f2c24be827fdcd2487abd680098c
-  rationale: Retracing the muddy steps delivers the selected punishment sense, and the narrator’s decision to stay
-    on the path shows the lesson learned in 懲りる.
+  reviewer: Antigravity independent editorial reviewer agent (7f8c24d9)
+  reviewedAt: '2026-12-15'
+  claimRevision: f2a4ec0d6d42e96812bc01e6d9b8e377880297690b8177decea7f96d3adea6e9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:88f9d5762b91f35842f0a987a84ef158fc74f2c24be827fdcd2487abd680098c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:88f9d5762b91f35842f0a987a84ef158fc74f2c24be827fdcd2487abd680098c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:88f9d5762b91f35842f0a987a84ef158fc74f2c24be827fdcd2487abd680098c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:88f9d5762b91f35842f0a987a84ef158fc74f2c24be827fdcd2487abd680098c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:88f9d5762b91f35842f0a987a84ef158fc74f2c24be827fdcd2487abd680098c
+  rationale: 'Independently reviewed and approved (pass 48): upgraded component cues (7/18 -> 18/18 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +62,24 @@ story:
     authoredForm: 彳
     crosswalk: null
   - structure: kv-61f2
+    occurrence: kvg:061f2-g6
+    labelClaim: visual-u5c71-radical-cue
+    authoredForm: 山
+    crosswalk: null
+  - structure: kv-61f2
+    occurrence: kvg:061f2-g7
+    labelClaim: visual-u738b-king
+    authoredForm: 王
+    crosswalk: null
+  - structure: kv-61f2
+    occurrence: kvg:061f2-g8
+    labelClaim: visual-u6535-strike
+    authoredForm: 攵
+    crosswalk: null
+  - structure: kv-61f2
     occurrence: kvg:061f2-g12
     labelClaim: visual-u5fc3-heart
     authoredForm: 心
     crosswalk: null
   fiction: true
-  textRevision: 51cd15cd1dae9756810b934c95256911bcad07d89518efaa1455ec2f3c23c8d3
+  textRevision: bf10993dcfc16510338a31061040cea9213fae1d1e5db3a0b9616667103e4cd1

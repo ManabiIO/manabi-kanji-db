@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 槌
   codepoint: U+69CC
-revision: e432b296f20628f3183de9e1b81f3cbae229816f74696301e6de7cf911471327
-localizedRevision: 5d209bbe7cc92f85ec927fdd93112a2b9e815ed6d7af3fa808cbeda6ff9898dc
+revision: e380bb3621c0ce69f4cbac91bc26068b727e773576664039b05810f7e9cf0792
+localizedRevision: 8ee4573cbbe4846cfb0ba24754665cbd4dce5ba08123e2b6cbaaa0b1786495fd
 status: approved
-claimText: One leftward sweep of the wooden mallet drives a wedge into the tree stump. The broad head makes a hollow
-  thump instead of a sharp clang.
+claimText: Returning from a brisk walk through the timber yard to pile up cut sections of a felled oak tree by his
+  bench, the cooper shapes the densest hardwood block into a heavy wooden mallet.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-69cc
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:069cc-g4; strokes=kvg:069cc-s5
+  selector: kvg:069cc-g3; strokes=kvg:069cc-s10,kvg:069cc-s5,kvg:069cc-s6,kvg:069cc-s7,kvg:069cc-s8,kvg:069cc-s9
+- reference: kanjivg-69cc
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:069cc-g5; strokes=kvg:069cc-s11,kvg:069cc-s12,kvg:069cc-s13,kvg:069cc-s14
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: e432b296f20628f3183de9e1b81f3cbae229816f74696301e6de7cf911471327
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6de7403cc6c1de517655f31241986e8645b9a3ccc8ce61790bf0604c686dc334|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6de7403cc6c1de517655f31241986e8645b9a3ccc8ce61790bf0604c686dc334
-  rationale: The leftward swing of the wooden mallet sounds distinctly against the tree stump.
+  reviewer: Antigravity independent editorial reviewer agent (d3b6b0b5)
+  reviewedAt: '2026-12-15'
+  claimRevision: e380bb3621c0ce69f4cbac91bc26068b727e773576664039b05810f7e9cf0792
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6de7403cc6c1de517655f31241986e8645b9a3ccc8ce61790bf0604c686dc334|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6de7403cc6c1de517655f31241986e8645b9a3ccc8ce61790bf0604c686dc334|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6de7403cc6c1de517655f31241986e8645b9a3ccc8ce61790bf0604c686dc334
+  rationale: 'Independently reviewed and approved (pass 49): upgraded component cues (5/14 -> 14/14 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 木
     crosswalk: null
   - structure: kv-69cc
-    occurrence: kvg:069cc-g4
-    labelClaim: visual-u4e3f-stroke-cue
-    authoredForm: 丿
+    occurrence: kvg:069cc-g3
+    labelClaim: visual-u200a4-to-pile-up
+    authoredForm: 𠂤
+    crosswalk: null
+  - structure: kv-69cc
+    occurrence: kvg:069cc-g5
+    labelClaim: visual-u8fb6-walk
+    authoredForm: 辶
     crosswalk: null
   fiction: true
-  textRevision: 5d209bbe7cc92f85ec927fdd93112a2b9e815ed6d7af3fa808cbeda6ff9898dc
+  textRevision: 8ee4573cbbe4846cfb0ba24754665cbd4dce5ba08123e2b6cbaaa0b1786495fd

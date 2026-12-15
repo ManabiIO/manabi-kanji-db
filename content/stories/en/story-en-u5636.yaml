@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 嘶
   codepoint: U+5636
-revision: 37d5887b4e6a68a697d7711fdb623b15b50b9e5e65658a4fc534b3ba9478bd8e
-localizedRevision: 0da3e095f2c9a9fd6a107608de4b4f6b7fbd22ae675158b12806c069a944a21a
+revision: a4fd1a4d27cdea8d0f8a0dfdc63c398dd07c530500b88017a0dbbcdeb1b9b781
+localizedRevision: 4a621de368b2dc528ffa229415986121cf4e42978c1f3c473e873a5163b2ec2a
 status: approved
-claimText: The pony smells something sweet in my pocket. Before I can unwrap the apple candy, he opens his mouth
-  and lets out a loud neigh.
+claimText: Spooked by the gleam of that woodcutter’s ax beside the stall, the stallion throws back its foaming mouth
+  and lets out a shrill neigh.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-5636
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05636-g5; strokes=kvg:05636-s4,kvg:05636-s5,kvg:05636-s6,kvg:05636-s7,kvg:05636-s8
+  selector: kvg:05636-g3; strokes=kvg:05636-s10,kvg:05636-s11,kvg:05636-s4,kvg:05636-s5,kvg:05636-s6,kvg:05636-s7,kvg:05636-s8,kvg:05636-s9
+- reference: kanjivg-5636
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05636-g10; strokes=kvg:05636-s12,kvg:05636-s13,kvg:05636-s14,kvg:05636-s15
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 37d5887b4e6a68a697d7711fdb623b15b50b9e5e65658a4fc534b3ba9478bd8e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a386d10f88f9e141a90708477cbf2ea97effb87b8091b9129233e514d9890a1e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a386d10f88f9e141a90708477cbf2ea97effb87b8091b9129233e514d9890a1e
-  rationale: The sweet candy prompts the pony to open its mouth and neigh before it gets a taste.
+  reviewer: Antigravity independent editorial reviewer agent (29d9e3c0)
+  reviewedAt: '2026-12-15'
+  claimRevision: a4fd1a4d27cdea8d0f8a0dfdc63c398dd07c530500b88017a0dbbcdeb1b9b781
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a386d10f88f9e141a90708477cbf2ea97effb87b8091b9129233e514d9890a1e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a386d10f88f9e141a90708477cbf2ea97effb87b8091b9129233e514d9890a1e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a386d10f88f9e141a90708477cbf2ea97effb87b8091b9129233e514d9890a1e
+  rationale: 'Independently reviewed and approved (pass 44): upgraded component cues (8/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 口
     crosswalk: null
   - structure: kv-5636
-    occurrence: kvg:05636-g5
-    labelClaim: visual-u7518-radical-cue
-    authoredForm: 甘
+    occurrence: kvg:05636-g3
+    labelClaim: visual-u5176-that
+    authoredForm: 其
+    crosswalk: null
+  - structure: kv-5636
+    occurrence: kvg:05636-g10
+    labelClaim: visual-u65a4-ax
+    authoredForm: 斤
     crosswalk: null
   fiction: true
-  textRevision: 0da3e095f2c9a9fd6a107608de4b4f6b7fbd22ae675158b12806c069a944a21a
+  textRevision: 4a621de368b2dc528ffa229415986121cf4e42978c1f3c473e873a5163b2ec2a

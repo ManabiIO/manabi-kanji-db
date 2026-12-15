@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 藹
   codepoint: U+85F9
-revision: 9c58081b026cd06aeb58f7adc9c0d0be1874052995f26429a65460c8a000e99b
-localizedRevision: d1d4f3ecc023a1f8dcaf4cea89e4bf7e71ce499609242810f45c2cca42f75d50
+revision: 1e6e3590c41c2edb0014152e6cf0fdc8a42139bc6128e4a6a85781f700aa4bee
+localizedRevision: fa8698590291e35eb097fa3a9be27fce75c4802be54980257973dd6bdf61bc81
 status: approved
-claimText: The grass growing in the sunny courtyard sends out fresh shoots. By summer the flourishing bed hides
-  all the bare soil.
+claimText: Guests ask why the courtyard’s emerald grass grows so lush around the pavilion, until a warm word from
+  the gardener reveals the hidden spring keeping the estate flourishing.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-85f9
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:085f9-g6; strokes=kvg:085f9-s11,kvg:085f9-s12,kvg:085f9-s13,kvg:085f9-s14
+  selector: kvg:085f9-g3; strokes=kvg:085f9-s10,kvg:085f9-s4,kvg:085f9-s5,kvg:085f9-s6,kvg:085f9-s7,kvg:085f9-s8,kvg:085f9-s9
+- reference: kanjivg-85f9
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:085f9-g5; strokes=kvg:085f9-s11,kvg:085f9-s12,kvg:085f9-s13,kvg:085f9-s14,kvg:085f9-s15,kvg:085f9-s16,kvg:085f9-s17,kvg:085f9-s18,kvg:085f9-s19
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 9c58081b026cd06aeb58f7adc9c0d0be1874052995f26429a65460c8a000e99b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b5adc37589f58bf19d52defbd434060975de04c616074356318e6ff6e919ff74|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b5adc37589f58bf19d52defbd434060975de04c616074356318e6ff6e919ff74
-  rationale: The sunny patch of grass spreads over bare soil through new growth.
+  reviewer: Antigravity independent editorial reviewer agent (2c221e8c)
+  reviewedAt: '2026-12-15'
+  claimRevision: 1e6e3590c41c2edb0014152e6cf0fdc8a42139bc6128e4a6a85781f700aa4bee
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b5adc37589f58bf19d52defbd434060975de04c616074356318e6ff6e919ff74|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b5adc37589f58bf19d52defbd434060975de04c616074356318e6ff6e919ff74|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b5adc37589f58bf19d52defbd434060975de04c616074356318e6ff6e919ff74
+  rationale: 'Independently reviewed and approved (pass 44): upgraded component cues (7/19 -> 19/19 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 艹
     crosswalk: null
   - structure: kv-85f9
-    occurrence: kvg:085f9-g6
-    labelClaim: visual-u65e5-sun
-    authoredForm: 日
+    occurrence: kvg:085f9-g3
+    labelClaim: visual-u8a00-word
+    authoredForm: 言
+    crosswalk: null
+  - structure: kv-85f9
+    occurrence: kvg:085f9-g5
+    labelClaim: visual-u66f7-why
+    authoredForm: 曷
     crosswalk: null
   fiction: true
-  textRevision: d1d4f3ecc023a1f8dcaf4cea89e4bf7e71ce499609242810f45c2cca42f75d50
+  textRevision: fa8698590291e35eb097fa3a9be27fce75c4802be54980257973dd6bdf61bc81

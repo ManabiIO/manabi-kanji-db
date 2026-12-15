@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 侠
   codepoint: U+4FA0
-revision: f76378b5b8b112c886bbca14a59743eb3d1a39ab2e44f3388ce74b8c3274948a
-localizedRevision: 4e6529c8dce74e0edb2e2c61eab00f4b234fd5313c0946d33a6d70a554f4dd97
+revision: 99b6c4998a2a6baec422342253f2ad3a1a83216dd7a895df69d03b786bb7cf4b
+localizedRevision: 6bed540e2c5b3879a5842690fa91648f79f9fb47ca7033f1b9f8025924320761
 status: approved
-claimText: One person gives up her place in the dry coach to the traveler caught in a storm. The passenger calls
-  that simple act chivalry.
+claimText: Stepping forward to insert himself between a bully and a frightened merchant, the brave person earns
+  the town’s respect for his selfless chivalry.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:04fa0-g1; strokes=kvg:04fa0-s1,kvg:04fa0-s2
+- reference: kanjivg-4fa0
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04fa0-g2; strokes=kvg:04fa0-s3,kvg:04fa0-s4,kvg:04fa0-s5,kvg:04fa0-s6,kvg:04fa0-s7,kvg:04fa0-s8
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: f76378b5b8b112c886bbca14a59743eb3d1a39ab2e44f3388ce74b8c3274948a
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f3e407989f6bab0679280b6a82eaa4d155b6b2d1d0b1e1ea20ff18e7acfa47a8
-  rationale: The person’s deed for a stranded traveler concretely shows chivalry.
+  reviewer: Antigravity independent editorial reviewer agent (1df13a29)
+  reviewedAt: '2026-12-15'
+  claimRevision: 99b6c4998a2a6baec422342253f2ad3a1a83216dd7a895df69d03b786bb7cf4b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f3e407989f6bab0679280b6a82eaa4d155b6b2d1d0b1e1ea20ff18e7acfa47a8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f3e407989f6bab0679280b6a82eaa4d155b6b2d1d0b1e1ea20ff18e7acfa47a8
+  rationale: 'Independently reviewed and approved (pass 50): upgraded component cues (2/8 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,5 +49,10 @@ story:
     labelClaim: visual-u4ebb-person
     authoredForm: 亻
     crosswalk: null
+  - structure: kv-4fa0
+    occurrence: kvg:04fa0-g2
+    labelClaim: visual-u593e-insert-between
+    authoredForm: 夾
+    crosswalk: null
   fiction: true
-  textRevision: 4e6529c8dce74e0edb2e2c61eab00f4b234fd5313c0946d33a6d70a554f4dd97
+  textRevision: 6bed540e2c5b3879a5842690fa91648f79f9fb47ca7033f1b9f8025924320761

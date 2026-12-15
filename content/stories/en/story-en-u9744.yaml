@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 靄
   codepoint: U+9744
-revision: 6e235be0925f9ac218684e864430fbb8b96ea14e970e890c3ae822d763898134
-localizedRevision: eede77d34256d60a321e1ca0959529c4c4d89a40bae0f755828dd0cc0ac07967
+revision: 5738d80afbd3344606b9fe0cdc0b1a84b944977839b8fd1c18cdd586115af199
+localizedRevision: bf8cf332135a0d4816bf983e43a20d2074979f4f49aaf78805a504b5dbec229f
 status: approved
-claimText: The rain lets up and the sun returns as a white disk. Mist still hangs across the street thick enough
-  to blur its edges.
+claimText: Before the hiker can utter a word to ask why the mountain rain never reaches the trail, the drops dissolve
+  into drifting silver mist.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-9744
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09744-g6; strokes=kvg:09744-s16,kvg:09744-s17,kvg:09744-s18,kvg:09744-s19
+  selector: kvg:09744-g3; strokes=kvg:09744-s10,kvg:09744-s11,kvg:09744-s12,kvg:09744-s13,kvg:09744-s14,kvg:09744-s15,kvg:09744-s9
+- reference: kanjivg-9744
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09744-g5; strokes=kvg:09744-s16,kvg:09744-s17,kvg:09744-s18,kvg:09744-s19,kvg:09744-s20,kvg:09744-s21,kvg:09744-s22,kvg:09744-s23,kvg:09744-s24
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 6e235be0925f9ac218684e864430fbb8b96ea14e970e890c3ae822d763898134
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae539d34d3464957341f56f76f9b662105fe3a52da8fc4e2431c8a95f598724a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae539d34d3464957341f56f76f9b662105fe3a52da8fc4e2431c8a95f598724a
-  rationale: The sun remains blurred by lingering mist even after the rain clears.
+  reviewer: Antigravity independent editorial reviewer agent (2c221e8c)
+  reviewedAt: '2026-12-15'
+  claimRevision: 5738d80afbd3344606b9fe0cdc0b1a84b944977839b8fd1c18cdd586115af199
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae539d34d3464957341f56f76f9b662105fe3a52da8fc4e2431c8a95f598724a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae539d34d3464957341f56f76f9b662105fe3a52da8fc4e2431c8a95f598724a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae539d34d3464957341f56f76f9b662105fe3a52da8fc4e2431c8a95f598724a
+  rationale: 'Independently reviewed and approved (pass 44): upgraded component cues (12/24 -> 24/24 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 雨
     crosswalk: null
   - structure: kv-9744
-    occurrence: kvg:09744-g6
-    labelClaim: visual-u65e5-sun
-    authoredForm: 日
+    occurrence: kvg:09744-g3
+    labelClaim: visual-u8a00-word
+    authoredForm: 言
+    crosswalk: null
+  - structure: kv-9744
+    occurrence: kvg:09744-g5
+    labelClaim: visual-u66f7-why
+    authoredForm: 曷
     crosswalk: null
   fiction: true
-  textRevision: eede77d34256d60a321e1ca0959529c4c4d89a40bae0f755828dd0cc0ac07967
+  textRevision: bf8cf332135a0d4816bf983e43a20d2074979f4f49aaf78805a504b5dbec229f
