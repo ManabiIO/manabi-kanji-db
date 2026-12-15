@@ -281,6 +281,48 @@ class CorpusScreenTests(unittest.TestCase):
                     offenders.append((literal, occ["occurrence"], lid))
         self.assertEqual(offenders, [], f"non-self approved English stories bound retired visual labels: {offenders}")
 
+    def test_approved_english_stories_meet_prose_hygiene_and_positive_cue_framing(self):
+        import re
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        root = Path(__file__).resolve().parents[1]
+        label_texts = {
+            claim["id"]: claim["claimText"].strip().casefold()
+            for path in sorted((root / "content/labels").glob("*.yaml"))
+            for claim in (load(path),)
+            if claim.get("status") == "approved" and claim.get("locale") == "en" and claim.get("kind") == "visual-name"
+        }
+        terminal_punct = re.compile(r'[.!?]["”\']?$')
+        bad_punct = []
+        too_short = []
+        negated_cues = []
+
+        for path in sorted((root / "content/stories/en").glob("*.yaml")):
+            claim = load(path)
+            if claim.get("status") != "approved" or claim.get("kind") != "mnemonic" or claim.get("locale") != "en":
+                continue
+            literal = claim["subject"]["literal"]
+            text = claim["claimText"].strip()
+            if not terminal_punct.search(text):
+                bad_punct.append((literal, text))
+            if len(text.split()) < 10:
+                too_short.append((literal, text))
+            lowered = text.casefold()
+            for occ in claim["story"]["occurrences"]:
+                cue = label_texts.get(occ["labelClaim"], "")
+                if cue and re.search(
+                    r"\bwithout\s+(?:a\s+|an\s+|the\s+|any\s+|his\s+|her\s+|their\s+|my\s+)?"
+                    + re.escape(cue)
+                    + r"\b",
+                    lowered,
+                ):
+                    negated_cues.append((literal, cue, text))
+
+        self.assertEqual(bad_punct, [], f"approved English stories missing terminal punctuation: {bad_punct}")
+        self.assertEqual(too_short, [], f"approved English stories shorter than 10 words: {too_short}")
+        self.assertEqual(negated_cues, [], f"approved English stories with negated 'without <cue>' framing: {negated_cues}")
+
     def test_compare_visible_cues_only_to_the_same_groups_meaning(self):
         left, right = self.card["cues"]
         self.assertEqual((left["label"], left["meaningLabel"]), ("tree", "wood"))

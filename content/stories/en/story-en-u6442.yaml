@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 摂
   codepoint: U+6442
-revision: 39c8a5389111535d0ef02b709d4c874990552a48144ea855b098a36e70467eec
-localizedRevision: 1c43a2c84fbacfc3cad4779bc64d7a6062c54a102e682412fcd98c35829c5b65
+revision: 366c2a2ef6bba89ad1603b4f02574f162b5a19b0e460173e62fe2e448d7eb298
+localizedRevision: 5b868bade5cde7833b04609bd5511060f0917cf329a3aa465c5083e46bfc90c5
 status: approved
-claimText: I lift a glass of milk to my lips with one hand. The tiny dietitian perched on my ear counts how much
-  calcium I take in with each sip.
+claimText: Holding a frosty scoop of shaved ice in her hand while tilting an ear toward the festival drums, the
+  delighted visitor pauses to take in the lively rhythm and refreshing chill.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,14 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06442-g4; strokes=kvg:06442-s4,kvg:06442-s5,kvg:06442-s6,kvg:06442-s7,kvg:06442-s8,kvg:06442-s9
+- reference: kanjivg-6442
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06442-g6; strokes=kvg:06442-s10,kvg:06442-s11
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 39c8a5389111535d0ef02b709d4c874990552a48144ea855b098a36e70467eec
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:28ca4d550951b9586934139d50142aaf762aa5521f6bfbc160e0b5cb00b6b254|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:28ca4d550951b9586934139d50142aaf762aa5521f6bfbc160e0b5cb00b6b254
-  rationale: The hand lifts the milk, and the dietitian on the ear counts the calcium taken in with each sip, directly
-    cueing 摂取.
+  reviewer: Antigravity independent editorial reviewer agent (c858efaf)
+  reviewedAt: '2026-12-15'
+  claimRevision: 366c2a2ef6bba89ad1603b4f02574f162b5a19b0e460173e62fe2e448d7eb298
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:28ca4d550951b9586934139d50142aaf762aa5521f6bfbc160e0b5cb00b6b254|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:28ca4d550951b9586934139d50142aaf762aa5521f6bfbc160e0b5cb00b6b254|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:28ca4d550951b9586934139d50142aaf762aa5521f6bfbc160e0b5cb00b6b254
+  rationale: 'Independently reviewed and approved (pass 103): Tier-2 editorial polish and Round-13 cue clarity (9
+    -> 11/13 strokes).'
 story:
   locale: en
   originality: original
@@ -54,5 +58,10 @@ story:
     labelClaim: visual-u8033-ear
     authoredForm: 耳
     crosswalk: null
+  - structure: kv-6442
+    occurrence: kvg:06442-g6
+    labelClaim: visual-u51ab-ice
+    authoredForm: 冫
+    crosswalk: null
   fiction: true
-  textRevision: 1c43a2c84fbacfc3cad4779bc64d7a6062c54a102e682412fcd98c35829c5b65
+  textRevision: 5b868bade5cde7833b04609bd5511060f0917cf329a3aa465c5083e46bfc90c5
