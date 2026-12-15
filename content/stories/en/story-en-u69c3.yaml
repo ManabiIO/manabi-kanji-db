@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 槃
   codepoint: U+69C3
-revision: 65690f660123c24cc5314307392643fd8c9319096d893da4ba0e524a313174cc
-localizedRevision: f8fd6176e63dbfa700d303a4da4934c1250898cf0ec969f876376052269a6041
+revision: 559f2f3e1ff42fe78f3a3aac21e93d2ace7e03fd1c24d945a642e745bee7e425
+localizedRevision: 8bb76d8803441a253f25b7d793eb86272ada9fac62cefdc309cfe3e4e1e0ba22
 status: approved
-claimText: The carpenter carves a tiny boat from a scrap of wood left over from our new wooden tub. It floats beside
-  the soap.
+claimText: Hollowed from a broad cedar tree trunk to serve as a sturdy soaking carrier, the wide cypress basin makes
+  a cozy tub.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,19 @@ evidence:
 - reference: kanjivg-69c3
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:069c3-g2; strokes=kvg:069c3-s1,kvg:069c3-s2,kvg:069c3-s3,kvg:069c3-s4,kvg:069c3-s5,kvg:069c3-s6
+  selector: kvg:069c3-g1; strokes=kvg:069c3-s1,kvg:069c3-s10,kvg:069c3-s2,kvg:069c3-s3,kvg:069c3-s4,kvg:069c3-s5,kvg:069c3-s6,kvg:069c3-s7,kvg:069c3-s8,kvg:069c3-s9
 - reference: kanjivg-69c3
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:069c3-g7; strokes=kvg:069c3-s11,kvg:069c3-s12,kvg:069c3-s13,kvg:069c3-s14
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
+  reviewer: Antigravity independent editorial reviewer agent (1ca96f64)
   reviewedAt: '2026-12-14'
-  claimRevision: 65690f660123c24cc5314307392643fd8c9319096d893da4ba0e524a313174cc
+  claimRevision: 559f2f3e1ff42fe78f3a3aac21e93d2ace7e03fd1c24d945a642e745bee7e425
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:89e4492131843d8e35465fb313ea847453d33f1769cbb59c6d1428365cadd9e3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:89e4492131843d8e35465fb313ea847453d33f1769cbb59c6d1428365cadd9e3
-  rationale: A tiny carved wooden boat floating beside soap in a new wooden tub clearly connects boat and wood/tree
-    to tub.
+  rationale: 'Independently reviewed and approved (pass 42): upgraded component cues (10/14 -> 14/14 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -45,9 +45,9 @@ story:
   targetSelector: character[literal='槃']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-69c3
-    occurrence: kvg:069c3-g2
-    labelClaim: visual-u821f-radical-cue
-    authoredForm: 舟
+    occurrence: kvg:069c3-g1
+    labelClaim: visual-u822c-carrier
+    authoredForm: 般
     crosswalk: null
   - structure: kv-69c3
     occurrence: kvg:069c3-g7
@@ -55,4 +55,4 @@ story:
     authoredForm: 木
     crosswalk: null
   fiction: true
-  textRevision: f8fd6176e63dbfa700d303a4da4934c1250898cf0ec969f876376052269a6041
+  textRevision: 8bb76d8803441a253f25b7d793eb86272ada9fac62cefdc309cfe3e4e1e0ba22

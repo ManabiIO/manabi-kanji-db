@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 戯
   codepoint: U+622F
-revision: 6f03bd42ddd3101661a0983cde08b3f05130495ab23346f7f6702679a42ce180
-localizedRevision: 3d0004ea2d80003ed4bebf0694d27c93f523a1492ea15987a07f9b5108b7ffa6
+revision: 9457ca63cbbfac4d08c78028ae3d3ac1e0d246e2789ad5b405f21e32ca1fbd89
+localizedRevision: d1fccb0e97075c10e2d41114d4b5c7c10e94e309e570d4ee245977836c1cf631
 status: approved
-claimText: A tiger cub plays with a toy spear, batting its blunt end back every time its brother pushes from the
-  other side.
+claimText: Jabbing a harmless prop spear into the empty void during a mock duel, the laughing actors revel in theatrical
+  play.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-622f
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0622f-g7; strokes=kvg:0622f-s12,kvg:0622f-s13,kvg:0622f-s14,kvg:0622f-s15
+  selector: kvg:0622f-g1; strokes=kvg:0622f-s1,kvg:0622f-s10,kvg:0622f-s11,kvg:0622f-s2,kvg:0622f-s3,kvg:0622f-s4,kvg:0622f-s5,kvg:0622f-s6,kvg:0622f-s7,kvg:0622f-s8,kvg:0622f-s9
 - reference: kanjivg-622f
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0622f-g2; strokes=kvg:0622f-s1,kvg:0622f-s2,kvg:0622f-s3,kvg:0622f-s4,kvg:0622f-s5,kvg:0622f-s6
+  selector: kvg:0622f-g7; strokes=kvg:0622f-s12,kvg:0622f-s13,kvg:0622f-s14,kvg:0622f-s15
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 6f03bd42ddd3101661a0983cde08b3f05130495ab23346f7f6702679a42ce180
+  reviewer: Antigravity independent editorial reviewer agent (500fae1c)
+  reviewedAt: '2026-12-14'
+  claimRevision: 9457ca63cbbfac4d08c78028ae3d3ac1e0d246e2789ad5b405f21e32ca1fbd89
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24f6b7897ea7eda574af60beff4cb396ffddf1975fde97e3f44c4e2a7392da3a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24f6b7897ea7eda574af60beff4cb396ffddf1975fde97e3f44c4e2a7392da3a
-  rationale: The tiger cub uses the toy spear in reciprocal play with its brother.
+  rationale: 'Independently reviewed and approved (pass 42): upgraded component cues (10/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='戯']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-622f
+    occurrence: kvg:0622f-g1
+    labelClaim: visual-u865a-void
+    authoredForm: 虚
+    crosswalk: null
+  - structure: kv-622f
     occurrence: kvg:0622f-g7
     labelClaim: visual-u6208-spear
     authoredForm: 戈
     crosswalk: null
-  - structure: kv-622f
-    occurrence: kvg:0622f-g2
-    labelClaim: visual-u864d-ka-radical
-    authoredForm: 虍
-    crosswalk: null
   fiction: true
-  textRevision: 3d0004ea2d80003ed4bebf0694d27c93f523a1492ea15987a07f9b5108b7ffa6
+  textRevision: d1fccb0e97075c10e2d41114d4b5c7c10e94e309e570d4ee245977836c1cf631

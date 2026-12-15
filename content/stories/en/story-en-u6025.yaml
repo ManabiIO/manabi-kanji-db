@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 急
   codepoint: U+6025
-revision: 315c16c081e7ceb6765a2fb1b1e0fc4fff551bbef38f5f2ebee782019b976103
-localizedRevision: 55b7434c156a4d69a28ba9377367490e626d39e4bf78c93219c2ed25e7ec1cab
+revision: b2a82df7a20c5e840806192f4d7fc953b5aebf512d915ee1f92acf131c1e22a5
+localizedRevision: 6c4c04f4c8fe661888194889c4a061eee78913b1d951b6b79d518a24045cbf2f
 status: approved
-claimText: The pig’s head rolls toward the open kitchen door. With her heart hammering, the cook hurries to catch
-  it before the guests see.
+claimText: When a roasted pig’s head slips off the butcher’s wrapping hook, the apprentice feels his heart pound
+  and rushes in a frantic hurry to catch it.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-6025
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:06025-g4; strokes=kvg:06025-s6,kvg:06025-s7,kvg:06025-s8,kvg:06025-s9
+  selector: kvg:06025-g2; strokes=kvg:06025-s1,kvg:06025-s2
 - reference: kanjivg-6025
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06025-g3; strokes=kvg:06025-s3,kvg:06025-s4,kvg:06025-s5
+- reference: kanjivg-6025
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06025-g4; strokes=kvg:06025-s6,kvg:06025-s7,kvg:06025-s8,kvg:06025-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer D
-  reviewedAt: '2026-12-03'
-  claimRevision: 315c16c081e7ceb6765a2fb1b1e0fc4fff551bbef38f5f2ebee782019b976103
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9aa0d0498fdbb592be8c632b5ca4afe5356a2011e6090ab492f73c3abd118e4e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9aa0d0498fdbb592be8c632b5ca4afe5356a2011e6090ab492f73c3abd118e4e
-  rationale: The rolling pig's head creates the deadline, and her hammering heart reinforces the need to hurry.
+  reviewer: Antigravity independent editorial reviewer agent (3e3c8b67)
+  reviewedAt: '2026-12-14'
+  claimRevision: b2a82df7a20c5e840806192f4d7fc953b5aebf512d915ee1f92acf131c1e22a5
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9aa0d0498fdbb592be8c632b5ca4afe5356a2011e6090ab492f73c3abd118e4e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9aa0d0498fdbb592be8c632b5ca4afe5356a2011e6090ab492f73c3abd118e4e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9aa0d0498fdbb592be8c632b5ca4afe5356a2011e6090ab492f73c3abd118e4e
+  rationale: 'Independently reviewed and approved (pass 38): upgraded component cues (7/9 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +49,23 @@ story:
   targetSelector: character[literal='急']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-6025
-    occurrence: kvg:06025-g4
-    labelClaim: visual-u5fc3-heart
-    authoredForm: 心
-    crosswalk: null
+    occurrence: kvg:06025-g2
+    labelClaim: visual-u52f9-stroke-cue
+    authoredForm: 勹
+    crosswalk:
+      fromCodepoint: U+2008A
+      toCodepoint: U+52F9
+      sourceAttribute: original
+      reference: kanjivg-6025
   - structure: kv-6025
     occurrence: kvg:06025-g3
     labelClaim: visual-u2e95-ka-radical
     authoredForm: ⺕
     crosswalk: null
+  - structure: kv-6025
+    occurrence: kvg:06025-g4
+    labelClaim: visual-u5fc3-heart
+    authoredForm: 心
+    crosswalk: null
   fiction: true
-  textRevision: 55b7434c156a4d69a28ba9377367490e626d39e4bf78c93219c2ed25e7ec1cab
+  textRevision: 6c4c04f4c8fe661888194889c4a061eee78913b1d951b6b79d518a24045cbf2f
