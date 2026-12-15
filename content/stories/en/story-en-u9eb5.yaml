@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 麵
   codepoint: U+9EB5
-revision: 2fe4a57d23b35ea9bb1fd28eced39b5664565a6ae8a6834fc1bac7304c15aa9d
-localizedRevision: c07d7bf5367c418c1bf086c8f7c2811a4c8c68817d0e87cbb5084cb323f9f3dc
+revision: 1f0ee11165b5fc41949898e3f78c584ef12c0f7d879ac0a382ebe72622a8466b
+localizedRevision: 737cb510a9a009e3ccea281f4a7f24912ef5f63aba3d8421048f9bd938c3d128
 status: approved
-claimText: Two people try to share one long noodle across the table. They keep slurping until each looks up to find
-  the other's face inches away.
+claimText: Dusting flour milled from golden wheat across his laughing face, the kitchen apprentice slices rolled
+  sheets of dough into long strips of fresh noodles.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,22 +25,19 @@ evidence:
 - reference: kanjivg-variant-9eb5
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09eb5-g5; strokes=kvg:09eb5-s2,kvg:09eb5-s3
+  selector: kvg:09eb5-g1; strokes=kvg:09eb5-s1,kvg:09eb5-s10,kvg:09eb5-s11,kvg:09eb5-s2,kvg:09eb5-s3,kvg:09eb5-s4,kvg:09eb5-s5,kvg:09eb5-s6,kvg:09eb5-s7,kvg:09eb5-s8,kvg:09eb5-s9
 - reference: kanjivg-variant-9eb5
   claimField: story.occurrences[1]
-  supportType: exact-component-occurrence
-  selector: kvg:09eb5-g6; strokes=kvg:09eb5-s4,kvg:09eb5-s5
-- reference: kanjivg-variant-9eb5
-  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:09eb5-g9; strokes=kvg:09eb5-s12,kvg:09eb5-s13,kvg:09eb5-s14,kvg:09eb5-s15,kvg:09eb5-s16,kvg:09eb5-s17,kvg:09eb5-s18,kvg:09eb5-s19,kvg:09eb5-s20
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-04'
-  claimRevision: 2fe4a57d23b35ea9bb1fd28eced39b5664565a6ae8a6834fc1bac7304c15aa9d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-priority-70a0b7ae:70a0b7ae0c18ceb5cb358274b029cce0234a43bc:1d9f528f573c4acc82577af5b5e9e7578e204ddf6c809dbf6fe6db0319bceccb|kanjivg-priority-70a0b7ae:70a0b7ae0c18ceb5cb358274b029cce0234a43bc:1d9f528f573c4acc82577af5b5e9e7578e204ddf6c809dbf6fe6db0319bceccb|kanjivg-priority-70a0b7ae:70a0b7ae0c18ceb5cb358274b029cce0234a43bc:1d9f528f573c4acc82577af5b5e9e7578e204ddf6c809dbf6fe6db0319bceccb
-  rationale: The two people visibly meet face to face as the shared noodle disappears between them.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-57 Reviewer Batch 1 (274531b6))
+  reviewedAt: '2026-12-15'
+  claimRevision: 1f0ee11165b5fc41949898e3f78c584ef12c0f7d879ac0a382ebe72622a8466b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-priority-70a0b7ae:70a0b7ae0c18ceb5cb358274b029cce0234a43bc:1d9f528f573c4acc82577af5b5e9e7578e204ddf6c809dbf6fe6db0319bceccb|kanjivg-priority-70a0b7ae:70a0b7ae0c18ceb5cb358274b029cce0234a43bc:1d9f528f573c4acc82577af5b5e9e7578e204ddf6c809dbf6fe6db0319bceccb
+  rationale: 'Independently reviewed and approved (pass 57): upgraded component cues (13/20 -> 20/20 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -48,14 +45,9 @@ story:
   targetSelector: character[literal='麵']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-9eb5
-    occurrence: kvg:09eb5-g5
-    labelClaim: visual-u4eba-person
-    authoredForm: 人
-    crosswalk: null
-  - structure: kv-9eb5
-    occurrence: kvg:09eb5-g6
-    labelClaim: visual-u4eba-person
-    authoredForm: 人
+    occurrence: kvg:09eb5-g1
+    labelClaim: visual-u9ea5-wheat
+    authoredForm: 麥
     crosswalk: null
   - structure: kv-9eb5
     occurrence: kvg:09eb5-g9
@@ -63,4 +55,4 @@ story:
     authoredForm: 面
     crosswalk: null
   fiction: true
-  textRevision: c07d7bf5367c418c1bf086c8f7c2811a4c8c68817d0e87cbb5084cb323f9f3dc
+  textRevision: 737cb510a9a009e3ccea281f4a7f24912ef5f63aba3d8421048f9bd938c3d128

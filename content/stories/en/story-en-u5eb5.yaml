@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 庵
   codepoint: U+5EB5
-revision: 4ecb17c151028a3d60dee7f7a4c25cb1351324a97b8790dd991dec10b9414d5e
-localizedRevision: cccc5975a73809d7aa229e60cb39a94c113c7bb8e108262030f2b78d847fc9e7
+revision: 3e68671d8c860ff92784f2879776167727b4fe1c20379acb3f111dcf52ea8c16
+localizedRevision: c8a2f09565d02317aed2441c579596d602d033ba08420195b4f3df23cc94300c
 status: approved
-claimText: The sun lights the tiny shelter before it reaches the road. Smoke from the hermitage is the only sign
-  of life on the hill.
+claimText: Beneath a big overhanging shelter whose window lattice shows a neat grid with a curled tail, the retired
+  poet lives quietly in his hillside hermitage.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-5eb5
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05eb5-g6; strokes=kvg:05eb5-s10,kvg:05eb5-s7,kvg:05eb5-s8,kvg:05eb5-s9
+  selector: kvg:05eb5-g4; strokes=kvg:05eb5-s4,kvg:05eb5-s5,kvg:05eb5-s6
+- reference: kanjivg-5eb5
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05eb5-g5; strokes=kvg:05eb5-s10,kvg:05eb5-s11,kvg:05eb5-s7,kvg:05eb5-s8,kvg:05eb5-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 4ecb17c151028a3d60dee7f7a4c25cb1351324a97b8790dd991dec10b9414d5e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b630ff3ae617dd5c31bf3a2b9256e3d428f33e9ebb0ca9f01dcf68f706f35334|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b630ff3ae617dd5c31bf3a2b9256e3d428f33e9ebb0ca9f01dcf68f706f35334
-  rationale: The sun reveals a solitary shelter whose smoke is the only local sign of life.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-57 Reviewer Batch 1 (274531b6))
+  reviewedAt: '2026-12-15'
+  claimRevision: 3e68671d8c860ff92784f2879776167727b4fe1c20379acb3f111dcf52ea8c16
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b630ff3ae617dd5c31bf3a2b9256e3d428f33e9ebb0ca9f01dcf68f706f35334|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b630ff3ae617dd5c31bf3a2b9256e3d428f33e9ebb0ca9f01dcf68f706f35334|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b630ff3ae617dd5c31bf3a2b9256e3d428f33e9ebb0ca9f01dcf68f706f35334
+  rationale: 'Independently reviewed and approved (pass 57): upgraded component cues (7/11 -> 11/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 广
     crosswalk: null
   - structure: kv-5eb5
-    occurrence: kvg:05eb5-g6
-    labelClaim: visual-u65e5-sun
-    authoredForm: 日
+    occurrence: kvg:05eb5-g4
+    labelClaim: visual-u5927-big
+    authoredForm: 大
+    crosswalk: null
+  - structure: kv-5eb5
+    occurrence: kvg:05eb5-g5
+    labelClaim: visual-u7535-grid-with-curled-tail
+    authoredForm: 电
     crosswalk: null
   fiction: true
-  textRevision: cccc5975a73809d7aa229e60cb39a94c113c7bb8e108262030f2b78d847fc9e7
+  textRevision: c8a2f09565d02317aed2441c579596d602d033ba08420195b4f3df23cc94300c

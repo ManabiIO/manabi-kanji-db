@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 型
   codepoint: U+578B
-revision: 38e4325cb966456db1f1ea7465975674806a1c588b6dc8b90968aab96b2b9ec5
-localizedRevision: 96aa655711e34e5d34ef7d96fe1e50c4d1cfe80a81f6d9396b8c210be25cbd98
+revision: cd47accbb118f9873f2ab886ea6531b06ed02105c65bc717472a7413828c1acc
+localizedRevision: c9f473e467acd472201bcdc02a84c8f5c8b639f7c9fa7cec98efb35a738cc44e
 status: approved
-claimText: Pressing a carved roof tile deep into packed, clay-rich soil, I trim the rim clean with a sharp knife.
-  Lifting the tile away leaves a crisp sunken mould ready to cast the next batch.
+claimText: Before the casters begin pouring bronze, the craftsman trims damp clay soil with a sharp knife to carve
+  a clean bell mould.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,25 +25,34 @@ evidence:
 - reference: kanjivg-578b
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0578b-g7; strokes=kvg:0578b-s5,kvg:0578b-s6
+  selector: kvg:0578b-g2; strokes=kvg:0578b-s1,kvg:0578b-s2,kvg:0578b-s3,kvg:0578b-s4
 - reference: kanjivg-578b
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0578b-g7; strokes=kvg:0578b-s5,kvg:0578b-s6
+- reference: kanjivg-578b
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:0578b-g8; strokes=kvg:0578b-s7,kvg:0578b-s8,kvg:0578b-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 3)
-  reviewedAt: '2026-12-14'
-  claimRevision: 38e4325cb966456db1f1ea7465975674806a1c588b6dc8b90968aab96b2b9ec5
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be1a2cfe132f2b1a2448e9af83f5ed72a9b3f5f0f910d0cbfdd7888757476a97|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be1a2cfe132f2b1a2448e9af83f5ed72a9b3f5f0f910d0cbfdd7888757476a97
-  rationale: 'Physically accurate and vivid: pressing a tile into clay-rich soil and trimming the rim with a knife
-    causally produces a sunken mould.'
+  reviewer: Antigravity independent editorial reviewer agent (Pass-57 Reviewer Batch 2 (3f11214e))
+  reviewedAt: '2026-12-15'
+  claimRevision: cd47accbb118f9873f2ab886ea6531b06ed02105c65bc717472a7413828c1acc
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be1a2cfe132f2b1a2448e9af83f5ed72a9b3f5f0f910d0cbfdd7888757476a97|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be1a2cfe132f2b1a2448e9af83f5ed72a9b3f5f0f910d0cbfdd7888757476a97|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be1a2cfe132f2b1a2448e9af83f5ed72a9b3f5f0f910d0cbfdd7888757476a97
+  rationale: 'Independently reviewed and approved (pass 57): upgraded component cues (5/9 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='型']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-578b
+    occurrence: kvg:0578b-g2
+    labelClaim: visual-u5f00-begin
+    authoredForm: 开
+    crosswalk: null
   - structure: kv-578b
     occurrence: kvg:0578b-g7
     labelClaim: visual-u5202-knife
@@ -55,4 +64,4 @@ story:
     authoredForm: 土
     crosswalk: null
   fiction: true
-  textRevision: 96aa655711e34e5d34ef7d96fe1e50c4d1cfe80a81f6d9396b8c210be25cbd98
+  textRevision: c9f473e467acd472201bcdc02a84c8f5c8b639f7c9fa7cec98efb35a738cc44e

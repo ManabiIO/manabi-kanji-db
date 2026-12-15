@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 荊
   codepoint: U+834A
-revision: fb3d433375a3248fc050646a8ad7d3f881f0678783ad7f2dd18e814f0e9b1ff1
-localizedRevision: d8f0759c1cddf0e168c5f747f1b64f3ec44afdfeb818457cb1bececfdebde90f
+revision: 5b353d8a4fc57ffc7e199c7f5003da8f7f5f0487b8202a4f63a6880f0eae46a8
+localizedRevision: 446bcb997438cdfccc2def604591c83049af678a287838def2cd39e391d25636
 status: approved
-claimText: I cross the dry grass in bare feet. A sharp prick makes me stop and pull a thorn from my heel.
+claimText: Just as the gardener prepares to begin clearing tangled hedge grass with his pruning knife, a hidden
+  bramble snags his sleeve on a needle-sharp thorn.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,19 @@ evidence:
 - reference: kanjivg-834a
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0834a-g4; strokes=kvg:0834a-s4,kvg:0834a-s5,kvg:0834a-s6
+  selector: kvg:0834a-g3; strokes=kvg:0834a-s4,kvg:0834a-s5,kvg:0834a-s6,kvg:0834a-s7
+- reference: kanjivg-834a
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0834a-g8; strokes=kvg:0834a-s8,kvg:0834a-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: fb3d433375a3248fc050646a8ad7d3f881f0678783ad7f2dd18e814f0e9b1ff1
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a6c2168c64b4a8a28a300fd98b725a0cf2fa127f96f202dc0a303a7b1c517fa0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a6c2168c64b4a8a28a300fd98b725a0cf2fa127f96f202dc0a303a7b1c517fa0
-  rationale: Grass and dryness set up the thorn prick, which makes the target immediately tangible.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-57 Reviewer Batch 2 (3f11214e))
+  reviewedAt: '2026-12-15'
+  claimRevision: 5b353d8a4fc57ffc7e199c7f5003da8f7f5f0487b8202a4f63a6880f0eae46a8
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a6c2168c64b4a8a28a300fd98b725a0cf2fa127f96f202dc0a303a7b1c517fa0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a6c2168c64b4a8a28a300fd98b725a0cf2fa127f96f202dc0a303a7b1c517fa0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a6c2168c64b4a8a28a300fd98b725a0cf2fa127f96f202dc0a303a7b1c517fa0
+  rationale: 'Independently reviewed and approved (pass 57): upgraded component cues (6/9 -> 9/9 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +54,14 @@ story:
     authoredForm: 艹
     crosswalk: null
   - structure: kv-834a
-    occurrence: kvg:0834a-g4
-    labelClaim: visual-u5e72-dry
-    authoredForm: 干
+    occurrence: kvg:0834a-g3
+    labelClaim: visual-u5f00-begin
+    authoredForm: 开
+    crosswalk: null
+  - structure: kv-834a
+    occurrence: kvg:0834a-g8
+    labelClaim: visual-u5202-knife
+    authoredForm: 刂
     crosswalk: null
   fiction: true
-  textRevision: d8f0759c1cddf0e168c5f747f1b64f3ec44afdfeb818457cb1bececfdebde90f
+  textRevision: 446bcb997438cdfccc2def604591c83049af678a287838def2cd39e391d25636

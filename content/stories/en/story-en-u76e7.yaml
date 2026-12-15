@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 盧
   codepoint: U+76E7
-revision: fb00d9f5ab0433b6213d0683363daabc72d3a9318f64e5c7d426d9aec7373aff
-localizedRevision: 62f12e080e363d2e9da6c216d8faa6b3952b99d25520da70770b91dd77bf299c
+revision: 54b05a6513260e25a8e24f8daf72f4f7abcdbac7f60fa6b4616546ee2301c3da
+localizedRevision: bd4f2b36e2ef2214459caf3eb17beb5d17160d99ebcfa3565981b8b8dd281e9f
 status: approved
-claimText: A single plate dries on the windowsill of the tiny hut beside the rice field. Only one farmer lives here.
+claimText: Spotting a prowling mountain tiger across the rice field, the woodsman hurries indoors, bolts the latch,
+  and finishes his steaming plate of rice inside his safe hut.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,24 +25,34 @@ evidence:
 - reference: kanjivg-76e7
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:076e7-g5; strokes=kvg:076e7-s10,kvg:076e7-s11,kvg:076e7-s7,kvg:076e7-s8,kvg:076e7-s9
+  selector: kvg:076e7-g1; strokes=kvg:076e7-s1,kvg:076e7-s2,kvg:076e7-s3,kvg:076e7-s4,kvg:076e7-s5,kvg:076e7-s6
 - reference: kanjivg-76e7
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:076e7-g5; strokes=kvg:076e7-s10,kvg:076e7-s11,kvg:076e7-s7,kvg:076e7-s8,kvg:076e7-s9
+- reference: kanjivg-76e7
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:076e7-g6; strokes=kvg:076e7-s12,kvg:076e7-s13,kvg:076e7-s14,kvg:076e7-s15,kvg:076e7-s16
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: fb00d9f5ab0433b6213d0683363daabc72d3a9318f64e5c7d426d9aec7373aff
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e88b47ef94412d1cf06016855c8edfb4ab1d56bfcbae5c8f4464186941563d83|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e88b47ef94412d1cf06016855c8edfb4ab1d56bfcbae5c8f4464186941563d83
-  rationale: The lone plate and rice field establish the scale and location of the small farmer's hut.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-57 Reviewer Batch 2 (3f11214e))
+  reviewedAt: '2026-12-15'
+  claimRevision: 54b05a6513260e25a8e24f8daf72f4f7abcdbac7f60fa6b4616546ee2301c3da
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e88b47ef94412d1cf06016855c8edfb4ab1d56bfcbae5c8f4464186941563d83|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e88b47ef94412d1cf06016855c8edfb4ab1d56bfcbae5c8f4464186941563d83|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e88b47ef94412d1cf06016855c8edfb4ab1d56bfcbae5c8f4464186941563d83
+  rationale: 'Independently reviewed and approved (pass 57): upgraded component cues (10/16 -> 16/16 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='盧']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-76e7
+    occurrence: kvg:076e7-g1
+    labelClaim: visual-u864d-ka-radical
+    authoredForm: 虍
+    crosswalk: null
   - structure: kv-76e7
     occurrence: kvg:076e7-g5
     labelClaim: visual-u7530-rice-field
@@ -53,4 +64,4 @@ story:
     authoredForm: 皿
     crosswalk: null
   fiction: true
-  textRevision: 62f12e080e363d2e9da6c216d8faa6b3952b99d25520da70770b91dd77bf299c
+  textRevision: bd4f2b36e2ef2214459caf3eb17beb5d17160d99ebcfa3565981b8b8dd281e9f

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 麩
   codepoint: U+9EA9
-revision: 14c4ca7e7a35ca8dbc1a1f2fef82d892203cae221811455cbc829bcb4ee1fdec
-localizedRevision: 5f4c4be7fdd51e13707f6a58e4c750c814012a4c6f7dd3df1396d86040e384c4
+revision: ed56cb07fa16531ed59fc51b4a02c7ec34b47d94904787a4828d507e717206c5
+localizedRevision: 198420d7ae5235b46efe038d755dd6b7e612e01ec32e46d4e77f9670c1a1ba91
 status: approved
-claimText: The person beside me drops a big piece of light wheat gluten into the soup. It floats like a little loaf
-  of bread.
+claimText: After kneading wheat dough and washing away the starch until springy gluten remains, the husband bakes
+  airy golden puffs of light wheat-gluten bread for miso soup.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,19 @@ evidence:
 - reference: kanjivg-9ea9
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09ea9-g5; strokes=kvg:09ea9-s2,kvg:09ea9-s3
+  selector: kvg:09ea9-g1; strokes=kvg:09ea9-s1,kvg:09ea9-s10,kvg:09ea9-s11,kvg:09ea9-s2,kvg:09ea9-s3,kvg:09ea9-s4,kvg:09ea9-s5,kvg:09ea9-s6,kvg:09ea9-s7,kvg:09ea9-s8,kvg:09ea9-s9
 - reference: kanjivg-9ea9
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09ea9-g10; strokes=kvg:09ea9-s13,kvg:09ea9-s14,kvg:09ea9-s15
+  selector: kvg:09ea9-g9; strokes=kvg:09ea9-s12,kvg:09ea9-s13,kvg:09ea9-s14,kvg:09ea9-s15
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: 14c4ca7e7a35ca8dbc1a1f2fef82d892203cae221811455cbc829bcb4ee1fdec
+  reviewer: Antigravity independent editorial reviewer agent (Pass-57 Reviewer Batch 2 (3f11214e))
+  reviewedAt: '2026-12-15'
+  claimRevision: ed56cb07fa16531ed59fc51b4a02c7ec34b47d94904787a4828d507e717206c5
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f25d50f7367b7ff21dcd6cf3981952a33c4f085fd43f8181e8dfbcd0caff6a81|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f25d50f7367b7ff21dcd6cf3981952a33c4f085fd43f8181e8dfbcd0caff6a81
-  rationale: A person dropping a big loaf-like piece of wheat gluten into soup retrieves light wheat-gluten bread
-    and avoids neighbor collisions.
+  rationale: 'Independently reviewed and approved (pass 57): upgraded component cues (5/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -45,14 +45,14 @@ story:
   targetSelector: character[literal='麩']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9ea9
-    occurrence: kvg:09ea9-g5
-    labelClaim: visual-u4eba-person
-    authoredForm: 人
+    occurrence: kvg:09ea9-g1
+    labelClaim: visual-u9ea5-wheat
+    authoredForm: 麥
     crosswalk: null
   - structure: kv-9ea9
-    occurrence: kvg:09ea9-g10
-    labelClaim: visual-u5927-big
-    authoredForm: 大
+    occurrence: kvg:09ea9-g9
+    labelClaim: visual-u592b-husband
+    authoredForm: 夫
     crosswalk: null
   fiction: true
-  textRevision: 5f4c4be7fdd51e13707f6a58e4c750c814012a4c6f7dd3df1396d86040e384c4
+  textRevision: 198420d7ae5235b46efe038d755dd6b7e612e01ec32e46d4e77f9670c1a1ba91

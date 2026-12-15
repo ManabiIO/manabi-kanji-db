@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 滞
   codepoint: U+6EDE
-revision: 86e69b468c42c3c133c8d2cefc881b3798fb72ec9d31e39cad150d4b7e51bb1d
-localizedRevision: acac96a36791f27c3d5ee9d94c9a319a96a2eca2ea48c9dc853c87be78c7c8e6
+revision: 7c38837098a565f22ff88c1d6537cc060dde5292a908b30562203058cc3176a7
+localizedRevision: a70dd7ef87fbcb8d1d227866382f735fb3d8ac209296c141456acd35fbf9d8d6
 status: approved
-claimText: Water stagnates in the gutter after a cloth blocks its end. A week later the puddle is still there and
-  has turned green.
+claimText: Blocked at the narrow sluice by a tangled wad of soaked cloth beneath a shallow cover of fallen planks
+  for thirty windless days, the canal water stops flowing and begins to stagnate.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-6ede
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06ede-g3; strokes=kvg:06ede-s4,kvg:06ede-s5,kvg:06ede-s6,kvg:06ede-s7,kvg:06ede-s8
+- reference: kanjivg-6ede
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06ede-g16; strokes=kvg:06ede-s10,kvg:06ede-s9
+- reference: kanjivg-6ede
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:06ede-g17; strokes=kvg:06ede-s11,kvg:06ede-s12,kvg:06ede-s13
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 86e69b468c42c3c133c8d2cefc881b3798fb72ec9d31e39cad150d4b7e51bb1d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f0a61f787c84825a911ae8087c32094fb2348856ebab201dc86b116ca30a630f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f0a61f787c84825a911ae8087c32094fb2348856ebab201dc86b116ca30a630f
-  rationale: The cloth blocks the exit so water remains visibly stagnant in the gutter for a week.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-60 Reviewer Batch 2 (f48a71db))
+  reviewedAt: '2026-12-15'
+  claimRevision: 7c38837098a565f22ff88c1d6537cc060dde5292a908b30562203058cc3176a7
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f0a61f787c84825a911ae8087c32094fb2348856ebab201dc86b116ca30a630f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f0a61f787c84825a911ae8087c32094fb2348856ebab201dc86b116ca30a630f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f0a61f787c84825a911ae8087c32094fb2348856ebab201dc86b116ca30a630f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f0a61f787c84825a911ae8087c32094fb2348856ebab201dc86b116ca30a630f
+  rationale: 'Independently reviewed and approved (pass 60): upgraded component cues (6/13 -> 13/13 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 氵
     crosswalk: null
   - structure: kv-6ede
+    occurrence: kvg:06ede-g3
+    labelClaim: visual-u4e17-thirty
+    authoredForm: 丗
+    crosswalk: null
+  - structure: kv-6ede
+    occurrence: kvg:06ede-g16
+    labelClaim: visual-u5196-stroke-cue
+    authoredForm: 冖
+    crosswalk: null
+  - structure: kv-6ede
     occurrence: kvg:06ede-g17
     labelClaim: visual-u5dfe-radical-cue
     authoredForm: 巾
     crosswalk: null
   fiction: true
-  textRevision: acac96a36791f27c3d5ee9d94c9a319a96a2eca2ea48c9dc853c87be78c7c8e6
+  textRevision: a70dd7ef87fbcb8d1d227866382f735fb3d8ac209296c141456acd35fbf9d8d6

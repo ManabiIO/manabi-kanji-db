@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 鵺
   codepoint: U+9D7A
-revision: 86cf9fbb08e82eb7c028f5b943ea685d050a4c2d6b5440a97d55471982b2ff3a
-localizedRevision: 795d1c8c3189929b2094f03e65c87a63b000bfc65ee9fe44b27c5cef9aa623ae
+revision: 332963a6120823c1a1447e2ea4f9cdd3a77662a4fd269ef551e33196b9aec7d7
+localizedRevision: 794263ea0a54377ecd244fc35b8e0bfff204ccf1255af53c331911dce296949c
 status: approved
-claimText: Every evening I hear a bird call from the palace roof. In the old tale, the creature making that sound
-  is a chimera with a monkey’s face and a snake for a tail.
+claimText: When an eerie thrush-like bird cry echoes over the palace roof in the dead of night, the trembling guards
+  whisper that a legendary serpent-tailed chimera lurks in a dark cloud.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-9d7a
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09d7a-g5; strokes=kvg:09d7a-s5,kvg:09d7a-s6,kvg:09d7a-s7
+  selector: kvg:09d7a-g1; strokes=kvg:09d7a-s1,kvg:09d7a-s2,kvg:09d7a-s3,kvg:09d7a-s4,kvg:09d7a-s5,kvg:09d7a-s6,kvg:09d7a-s7,kvg:09d7a-s8
 - reference: kanjivg-9d7a
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:09d7a-g6; strokes=kvg:09d7a-s10,kvg:09d7a-s11,kvg:09d7a-s12,kvg:09d7a-s13,kvg:09d7a-s14,kvg:09d7a-s15,kvg:09d7a-s16,kvg:09d7a-s17,kvg:09d7a-s18,kvg:09d7a-s19,kvg:09d7a-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 86cf9fbb08e82eb7c028f5b943ea685d050a4c2d6b5440a97d55471982b2ff3a
+  reviewer: Antigravity independent editorial reviewer agent (Pass-59 Reviewer Batch 1 (25849835))
+  reviewedAt: '2026-12-15'
+  claimRevision: 332963a6120823c1a1447e2ea4f9cdd3a77662a4fd269ef551e33196b9aec7d7
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2152b9ad3b739800fac87df77b1a6004686d3cfc52e900ba1034f3759eb845ae|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2152b9ad3b739800fac87df77b1a6004686d3cfc52e900ba1034f3759eb845ae
-  rationale: The evening bird call leads into the attested Japanese chimera with a monkey head and snake tail.
+  rationale: 'Independently reviewed and approved (pass 59): upgraded component cues (14/19 -> 19/19 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,9 +45,9 @@ story:
   targetSelector: character[literal='鵺']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-9d7a
-    occurrence: kvg:09d7a-g5
-    labelClaim: visual-u5915-evening
-    authoredForm: 夕
+    occurrence: kvg:09d7a-g1
+    labelClaim: visual-u591c-night
+    authoredForm: 夜
     crosswalk: null
   - structure: kv-9d7a
     occurrence: kvg:09d7a-g6
@@ -54,4 +55,4 @@ story:
     authoredForm: 鳥
     crosswalk: null
   fiction: true
-  textRevision: 795d1c8c3189929b2094f03e65c87a63b000bfc65ee9fe44b27c5cef9aa623ae
+  textRevision: 794263ea0a54377ecd244fc35b8e0bfff204ccf1255af53c331911dce296949c

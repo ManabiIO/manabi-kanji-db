@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 選
   codepoint: U+9078
-revision: 2338ed1980e50b88062ffca7b261021c59ab31a3ac2d946c9eb745995a644afe
-localizedRevision: f20f071f0fb9e0ac9ba860ddde5da858599140603815c66c7233775af2250c3f
+revision: 185716907e5313e83eba06b3f041cd190810aee381b58608bb1639d2536a1963
+localizedRevision: a5edecf344e29bf0b29081ffcf710b7bd8d8878c1ed48a0f6ec2e48d387de3ac
 status: approved
-claimText: At the shelter I walk past the cages, telling myself I can choose only one kitten. A paw hooks my sleeve
-  and settles it.
+claimText: Pausing at the fork on her morning walk where one trail leads southeast toward the sea and the other
+  climbs the ridge, she takes a moment to choose her route.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-9078
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09078-g8; strokes=kvg:09078-s13,kvg:09078-s14,kvg:09078-s15
+  selector: kvg:09078-g1; strokes=kvg:09078-s1,kvg:09078-s10,kvg:09078-s11,kvg:09078-s12,kvg:09078-s2,kvg:09078-s3,kvg:09078-s4,kvg:09078-s5,kvg:09078-s6,kvg:09078-s7,kvg:09078-s8,kvg:09078-s9
 - reference: kanjivg-9078
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09078-g3; strokes=kvg:09078-s1,kvg:09078-s2,kvg:09078-s3
+  selector: kvg:09078-g8; strokes=kvg:09078-s13,kvg:09078-s14,kvg:09078-s15
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 2338ed1980e50b88062ffca7b261021c59ab31a3ac2d946c9eb745995a644afe
+  reviewer: Antigravity independent editorial reviewer agent (Pass-56 Reviewer Batch 2 (77abf88a))
+  reviewedAt: '2026-12-15'
+  claimRevision: 185716907e5313e83eba06b3f041cd190810aee381b58608bb1639d2536a1963
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06dad3b1e7d02882b9d58be7859788b8684f17699e0b24d5af21abb5fd863c1f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06dad3b1e7d02882b9d58be7859788b8684f17699e0b24d5af21abb5fd863c1f
-  rationale: Walking past several cages while limiting oneself to one kitten gives choose a recognizable decision.
+  rationale: 'Independently reviewed and approved (pass 56): upgraded component cues (6/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='選']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-9078
+    occurrence: kvg:09078-g1
+    labelClaim: visual-u5dfd-southeast
+    authoredForm: 巽
+    crosswalk: null
+  - structure: kv-9078
     occurrence: kvg:09078-g8
     labelClaim: visual-u2ecc-walk
     authoredForm: ⻌
     crosswalk: null
-  - structure: kv-9078
-    occurrence: kvg:09078-g3
-    labelClaim: visual-u5df1-self
-    authoredForm: 己
-    crosswalk: null
   fiction: true
-  textRevision: f20f071f0fb9e0ac9ba860ddde5da858599140603815c66c7233775af2250c3f
+  textRevision: a5edecf344e29bf0b29081ffcf710b7bd8d8878c1ed48a0f6ec2e48d387de3ac

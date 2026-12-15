@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 群
   codepoint: U+7FA4
-revision: 6c579df7ebdf0a9f80e6386bd3460d52331adf3233cb7c2d1e39aa3832408dc3
-localizedRevision: 920fa4dd4ff8c19ebf09034b9c87fede22137c46060b205f8abc7d2491614172
+revision: 27df3db04f0d50574d49d3a0390a05724dd08bde18ca2bb4e39a69e194b0fc09
+localizedRevision: 7f334cba315f5b54d3c5ef0c83a3213601b0056d4a8a0a52be0de52fd97a2eac
 status: approved
-claimText: Every sheep opens its mouth at once when the gate opens. A whole flock bleats its way down the road.
+claimText: Calling “Hey, mister, latch the gate!” as twenty woolly sheep trot across the hillside lane, the shepherd
+  gathers his whole flock together.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,18 +25,19 @@ evidence:
 - reference: kanjivg-7fa4
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:07fa4-g8; strokes=kvg:07fa4-s10,kvg:07fa4-s11,kvg:07fa4-s12,kvg:07fa4-s13,kvg:07fa4-s8,kvg:07fa4-s9
+  selector: kvg:07fa4-g1; strokes=kvg:07fa4-s1,kvg:07fa4-s2,kvg:07fa4-s3,kvg:07fa4-s4,kvg:07fa4-s5,kvg:07fa4-s6,kvg:07fa4-s7
 - reference: kanjivg-7fa4
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:07fa4-g7; strokes=kvg:07fa4-s5,kvg:07fa4-s6,kvg:07fa4-s7
+  selector: kvg:07fa4-g8; strokes=kvg:07fa4-s10,kvg:07fa4-s11,kvg:07fa4-s12,kvg:07fa4-s13,kvg:07fa4-s8,kvg:07fa4-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 6c579df7ebdf0a9f80e6386bd3460d52331adf3233cb7c2d1e39aa3832408dc3
+  reviewer: Antigravity independent editorial reviewer agent (Pass-59 Reviewer Batch 2 (a89505c3))
+  reviewedAt: '2026-12-15'
+  claimRevision: 27df3db04f0d50574d49d3a0390a05724dd08bde18ca2bb4e39a69e194b0fc09
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:da45e82183f77cbda74f94738dc20e4e4552b604de7b8b71d024ed0b5a77e85d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:da45e82183f77cbda74f94738dc20e4e4552b604de7b8b71d024ed0b5a77e85d
-  rationale: The sheep all call as a unit and move through the gate as a flock.
+  rationale: 'Independently reviewed and approved (pass 59): upgraded component cues (9/13 -> 13/13 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -43,14 +45,14 @@ story:
   targetSelector: character[literal='群']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-7fa4
+    occurrence: kvg:07fa4-g1
+    labelClaim: visual-u541b-mister
+    authoredForm: 君
+    crosswalk: null
+  - structure: kv-7fa4
     occurrence: kvg:07fa4-g8
     labelClaim: visual-u7f8a-sheep
     authoredForm: 羊
     crosswalk: null
-  - structure: kv-7fa4
-    occurrence: kvg:07fa4-g7
-    labelClaim: visual-u53e3-mouth
-    authoredForm: 口
-    crosswalk: null
   fiction: true
-  textRevision: 920fa4dd4ff8c19ebf09034b9c87fede22137c46060b205f8abc7d2491614172
+  textRevision: 7f334cba315f5b54d3c5ef0c83a3213601b0056d4a8a0a52be0de52fd97a2eac

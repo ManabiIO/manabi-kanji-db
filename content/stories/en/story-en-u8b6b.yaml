@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 譫
   codepoint: U+8B6B
-revision: 5a90556c74a86b66d6e8b1f759d59bae931ec605905eb035fe1a2e64cb595f45
-localizedRevision: cb328d9847ef436752cccd6b4c26d9a200d08acaf28a02f28fc95568d07043bc
+revision: e504f48d284f70a2c8dc6f37c135a86ea62dc0cb6e6945ef1d259d0ff08c0e15
+localizedRevision: fa6e71308bee1bcfc0e2f9904afed518bf107762ec4519d97d3ffb40799fa21e
 status: approved
-claimText: One word follows another, but the words make no sense together. His fever has turned a request for water
-  into delirious talk of swimming to the moon.
+claimText: As the high fever spikes, one jumbled word tumbles after another in a verbose stream of restless, delirious
+  talk.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,15 @@ evidence:
 - reference: kanjivg-8b6b
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:08b6b-g5; strokes=kvg:08b6b-s14,kvg:08b6b-s15,kvg:08b6b-s16,kvg:08b6b-s17,kvg:08b6b-s18,kvg:08b6b-s19,kvg:08b6b-s20
+  selector: kvg:08b6b-g3; strokes=kvg:08b6b-s10,kvg:08b6b-s11,kvg:08b6b-s12,kvg:08b6b-s13,kvg:08b6b-s14,kvg:08b6b-s15,kvg:08b6b-s16,kvg:08b6b-s17,kvg:08b6b-s18,kvg:08b6b-s19,kvg:08b6b-s20,kvg:08b6b-s8,kvg:08b6b-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: 5a90556c74a86b66d6e8b1f759d59bae931ec605905eb035fe1a2e64cb595f45
+  reviewer: Antigravity independent editorial reviewer agent (Pass-58 Reviewer Batch 2 (630b8604))
+  reviewedAt: '2026-12-15'
+  claimRevision: e504f48d284f70a2c8dc6f37c135a86ea62dc0cb6e6945ef1d259d0ff08c0e15
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d7204fa541900c49808669738028331fe92a89855c2183d151439bb910a97ff2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d7204fa541900c49808669738028331fe92a89855c2183d151439bb910a97ff2
-  rationale: The two word cues give way to incoherent speech, and the fever disambiguates delirious talk.
+  rationale: 'Independently reviewed and approved (pass 58): upgraded component cues (14/20 -> 20/20 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +50,9 @@ story:
     authoredForm: 言
     crosswalk: null
   - structure: kv-8b6b
-    occurrence: kvg:08b6b-g5
-    labelClaim: visual-u8a00-word
-    authoredForm: 言
+    occurrence: kvg:08b6b-g3
+    labelClaim: visual-u8a79-verbose
+    authoredForm: 詹
     crosswalk: null
   fiction: true
-  textRevision: cb328d9847ef436752cccd6b4c26d9a200d08acaf28a02f28fc95568d07043bc
+  textRevision: fa6e71308bee1bcfc0e2f9904afed518bf107762ec4519d97d3ffb40799fa21e

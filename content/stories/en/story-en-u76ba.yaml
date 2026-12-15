@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 皺
   codepoint: U+76BA
-revision: 27829b88654ac0caba52eca90c056edc373b5a42eee1f7fbc32b559f60ccb913
-localizedRevision: 09ef9b300b2bfa4d265321f4864957ab989bb2f91bdc60998c8094fc9d60a681
+revision: 700bfd653d1c73c3817e502cb33f7f179b2fb0af6170c7b465fbeb467e43d968
+localizedRevision: 313e76eb8440a40656eed278ea3ed29a5fd8e5a9f69113c2374ac752aced2089
 status: approved
-claimText: I hang a wet glove on a curved hook. When I pull my hand out of its mate, the skin on my fingertips has
-  more wrinkles than the glove.
+claimText: After sixty summers pitching golden hay in bright sun, the farmer’s weathered skin creases into deep
+  smiling wrinkles around his eyes.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-76ba
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:076ba-g3; strokes=kvg:076ba-s1,kvg:076ba-s2
+  selector: kvg:076ba-g1; strokes=kvg:076ba-s1,kvg:076ba-s10,kvg:076ba-s2,kvg:076ba-s3,kvg:076ba-s4,kvg:076ba-s5,kvg:076ba-s6,kvg:076ba-s7,kvg:076ba-s8,kvg:076ba-s9
 - reference: kanjivg-76ba
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:076ba-g16; strokes=kvg:076ba-s11,kvg:076ba-s12,kvg:076ba-s13,kvg:076ba-s14,kvg:076ba-s15
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 27829b88654ac0caba52eca90c056edc373b5a42eee1f7fbc32b559f60ccb913
+  reviewer: Antigravity independent editorial reviewer agent (Pass-56 Reviewer Batch 1 (632844a8))
+  reviewedAt: '2026-12-15'
+  claimRevision: 700bfd653d1c73c3817e502cb33f7f179b2fb0af6170c7b465fbeb467e43d968
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06ac6f5aaf4aaf76d6931534cc745685bc6a7a0a1d19d22eaf884d1570e34bf0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06ac6f5aaf4aaf76d6931534cc745685bc6a7a0a1d19d22eaf884d1570e34bf0
-  rationale: The curved hook supports the wrinkled glove while the bare skin shows matching wrinkles.
+  rationale: 'Independently reviewed and approved (pass 56): upgraded component cues (7/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,9 +45,9 @@ story:
   targetSelector: character[literal='皺']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-76ba
-    occurrence: kvg:076ba-g3
-    labelClaim: visual-u52f9-stroke-cue
-    authoredForm: 勹
+    occurrence: kvg:076ba-g1
+    labelClaim: visual-u82bb-hay
+    authoredForm: 芻
     crosswalk: null
   - structure: kv-76ba
     occurrence: kvg:076ba-g16
@@ -54,4 +55,4 @@ story:
     authoredForm: 皮
     crosswalk: null
   fiction: true
-  textRevision: 09ef9b300b2bfa4d265321f4864957ab989bb2f91bdc60998c8094fc9d60a681
+  textRevision: 313e76eb8440a40656eed278ea3ed29a5fd8e5a9f69113c2374ac752aced2089
