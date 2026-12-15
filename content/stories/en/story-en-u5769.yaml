@@ -5,11 +5,11 @@ subject:
   type: character
   literal: 坩
   codepoint: U+5769
-revision: 3e1a41ed7c82b001968c88f7553447008b6df323185af7df7692c2e21de35875
-localizedRevision: ae6248c22284815b5ec790f311c2ba1f44a9653300e73b2b477eac04dc9c41d4
+revision: 811f7e9ae9c263b8989d9a33f94e7a4f52976f6692c1ceab0a3f75a6d9acc07f
+localizedRevision: 5451b366be7940386a91aa69248fe3c42b6d721fbba4d77b3ab702c2990e99cf
 status: approved
-claimText: Sweet steam curls from the heavy clay pot as spiced pears simmer over the embers. I wrap both hands in
-  towels to carry the earthenware pot to the table.
+claimText: Shaped from dense, clay-rich soil and fired thick, the earthenware pot fills the kitchen with sweet steam
+  as spiced pears simmer over glowing embers.
 targetLanguage: ja
 locale: en
 author:
@@ -25,15 +25,19 @@ evidence:
 - reference: kanjivg-5769
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:05769-g1; strokes=kvg:05769-s1,kvg:05769-s2,kvg:05769-s3
+- reference: kanjivg-5769
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:05769-g2; strokes=kvg:05769-s4,kvg:05769-s5,kvg:05769-s6,kvg:05769-s7,kvg:05769-s8
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (second pass)
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
   reviewedAt: '2026-12-14'
-  claimRevision: 3e1a41ed7c82b001968c88f7553447008b6df323185af7df7692c2e21de35875
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f55a78140a7f74f7d53e3927dcb6be243dd492eff0370dead54d92d61a60c8f4
-  rationale: Moves away from 甘’s honey jar to spiced pears releasing sweet steam, anchoring retrieval firmly on
-    carrying the heavy earthenware pot.
+  claimRevision: 811f7e9ae9c263b8989d9a33f94e7a4f52976f6692c1ceab0a3f75a6d9acc07f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f55a78140a7f74f7d53e3927dcb6be243dd492eff0370dead54d92d61a60c8f4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f55a78140a7f74f7d53e3927dcb6be243dd492eff0370dead54d92d61a60c8f4
+  rationale: Tight, evocative upgrade where clay-rich soil directly forms the earthenware pot and sweet steam highlights
+    its culinary use.
 story:
   locale: en
   originality: original
@@ -41,9 +45,14 @@ story:
   targetSelector: character[literal='坩']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-5769
+    occurrence: kvg:05769-g1
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
+  - structure: kv-5769
     occurrence: kvg:05769-g2
     labelClaim: visual-u7518-radical-cue
     authoredForm: 甘
     crosswalk: null
   fiction: true
-  textRevision: ae6248c22284815b5ec790f311c2ba1f44a9653300e73b2b477eac04dc9c41d4
+  textRevision: 5451b366be7940386a91aa69248fe3c42b6d721fbba4d77b3ab702c2990e99cf

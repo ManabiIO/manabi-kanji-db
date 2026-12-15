@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 珊
   codepoint: U+73CA
-revision: c0730761a2b307d3ffa022a04b8075112be49924feedf324dcbba7376cbff026
-localizedRevision: 25834616df31fdca7f8139bcd29dbfb0b0ce1d5fe3a987192eb369cc60522e00
+revision: 6c5988dffc007fc1bd62c2174d31e0661a9890fdcd51e7607db4d619a551c5ae
+localizedRevision: 1b00e3d970270e8bc01d210516e43757febb4035fd302599385107ee65488a0a
 status: approved
-claimText: The child folds her hands in front of the aquarium glass. Tiny fish disappear and reappear among the
-  long branches of red coral.
+claimText: Consulting an illustrated gemology tome to pair crimson coral with green jade in one court necklace,
+  the jeweler compares the branching reef specimen against the color plate.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-73ca
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:073ca-g4; strokes=kvg:073ca-s7,kvg:073ca-s8,kvg:073ca-s9
+  selector: kvg:073ca-g1; strokes=kvg:073ca-s1,kvg:073ca-s2,kvg:073ca-s3,kvg:073ca-s4
+- reference: kanjivg-73ca
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:073ca-g2; strokes=kvg:073ca-s5,kvg:073ca-s6,kvg:073ca-s7,kvg:073ca-s8,kvg:073ca-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: c0730761a2b307d3ffa022a04b8075112be49924feedf324dcbba7376cbff026
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3e27c8be71aadce16a58c01f0bd9fe53db71afa0cecb83018736b24ce266fdad
-  rationale: The child's folded hands stay still while fish repeatedly emerge from red coral.
+  reviewer: Antigravity independent editorial reviewer agent (pass 4)
+  reviewedAt: '2026-12-14'
+  claimRevision: 6c5988dffc007fc1bd62c2174d31e0661a9890fdcd51e7607db4d619a551c5ae
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3e27c8be71aadce16a58c01f0bd9fe53db71afa0cecb83018736b24ce266fdad|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3e27c8be71aadce16a58c01f0bd9fe53db71afa0cecb83018736b24ce266fdad
+  rationale: Completes the comparison against the tome's color plate and gives green jade a concrete pairing role
+    in the necklace design.
 story:
   locale: en
   originality: original
@@ -40,9 +45,18 @@ story:
   targetSelector: character[literal='珊']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-73ca
-    occurrence: kvg:073ca-g4
-    labelClaim: visual-u5efe-ka-radical
-    authoredForm: 廾
+    occurrence: kvg:073ca-g1
+    labelClaim: visual-u7389-jade
+    authoredForm: 玉
+    crosswalk:
+      fromCodepoint: U+738B
+      toCodepoint: U+7389
+      sourceAttribute: original
+      reference: kanjivg-73ca
+  - structure: kv-73ca
+    occurrence: kvg:073ca-g2
+    labelClaim: visual-u518a-tome
+    authoredForm: 冊
     crosswalk: null
   fiction: true
-  textRevision: 25834616df31fdca7f8139bcd29dbfb0b0ce1d5fe3a987192eb369cc60522e00
+  textRevision: 1b00e3d970270e8bc01d210516e43757febb4035fd302599385107ee65488a0a

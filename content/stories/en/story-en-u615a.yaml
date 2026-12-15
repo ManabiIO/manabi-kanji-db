@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 慚
   codepoint: U+615A
-revision: 5962ee0370e6f519f49e81adc7ef4001dd70d3897d08723cc866c56ece5dfeb2
-localizedRevision: 6baf898fb2e9b8cdb5cfa3d39e4700cba1cbd18e98549d6342ce78d1b8474ccc
+revision: e6bb9c1a3a3729946a7151c682198d67a1970eb635fd6ae88c74f43e27819fd1
+localizedRevision: 226bd4948a59d55a5adbabc9bf08bf3b775e70d2ee7592df9a2116ad27d185ff
 status: approved
-claimText: I feel ashamed when a neighbor shows me the dent in her car. I’d blamed my brother for the ball I kicked.
+claimText: When a stray swing of his firewood ax gouges the neighbor’s parked car and he blames his brother, guilt
+  stabs his heart, leaving him so deeply ashamed that he finally confesses.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,15 +25,23 @@ evidence:
 - reference: kanjivg-615a
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:0615a-g1; strokes=kvg:0615a-s1,kvg:0615a-s2,kvg:0615a-s3
+- reference: kanjivg-615a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:0615a-g3; strokes=kvg:0615a-s10,kvg:0615a-s4,kvg:0615a-s5,kvg:0615a-s6,kvg:0615a-s7,kvg:0615a-s8,kvg:0615a-s9
+- reference: kanjivg-615a
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0615a-g4; strokes=kvg:0615a-s11,kvg:0615a-s12,kvg:0615a-s13,kvg:0615a-s14
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
   reviewedAt: '2026-12-14'
-  claimRevision: 5962ee0370e6f519f49e81adc7ef4001dd70d3897d08723cc866c56ece5dfeb2
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2175f435917bb00d75477ab208dd32aead73243f4b1a8ead6cda71c058a4f83
-  rationale: Confronting a neighbor's dented car after blaming one's brother vividly uses the car cue to retrieve
-    'feel ashamed' without neighbor overlap.
+  claimRevision: e6bb9c1a3a3729946a7151c682198d67a1970eb635fd6ae88c74f43e27819fd1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2175f435917bb00d75477ab208dd32aead73243f4b1a8ead6cda71c058a4f83|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2175f435917bb00d75477ab208dd32aead73243f4b1a8ead6cda71c058a4f83|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2175f435917bb00d75477ab208dd32aead73243f4b1a8ead6cda71c058a4f83
+  rationale: Using guilt as the subject stabbing his heart removes the circular tautology, gives ax, car, and heart
+    concrete causal roles, and cleanly retrieves 'feel ashamed'.
 story:
   locale: en
   originality: original
@@ -40,9 +49,19 @@ story:
   targetSelector: character[literal='慚']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-615a
+    occurrence: kvg:0615a-g1
+    labelClaim: visual-u5fc3-heart
+    authoredForm: 忄
+    crosswalk: null
+  - structure: kv-615a
     occurrence: kvg:0615a-g3
     labelClaim: visual-u8eca-car
     authoredForm: 車
     crosswalk: null
+  - structure: kv-615a
+    occurrence: kvg:0615a-g4
+    labelClaim: visual-u65a4-ax
+    authoredForm: 斤
+    crosswalk: null
   fiction: true
-  textRevision: 6baf898fb2e9b8cdb5cfa3d39e4700cba1cbd18e98549d6342ce78d1b8474ccc
+  textRevision: 226bd4948a59d55a5adbabc9bf08bf3b775e70d2ee7592df9a2116ad27d185ff

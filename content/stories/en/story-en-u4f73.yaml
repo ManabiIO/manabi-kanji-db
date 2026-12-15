@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 佳
   codepoint: U+4F73
-revision: 5870d06ac0bda93cacb19a1ed6f64c458abf2c80dc99b9ba13d1d7dbcb247bba
-localizedRevision: a793b7970654b5db99b0fd87d16bed4525053d976b8e707df2e97348bb50e360
+revision: b4d07478e2b4e124013e7e38cd370183026ab5494da9469539058b04266f5c7b
+localizedRevision: 9ade143b0acd07ff25114a4297deb81967e4c3475a1f1aa2e9fa86170c0797c9
 status: approved
-claimText: A person stamps two 土 shapes, one above the other, on the winning vase. At this pottery fair that double
-  stamp marks excellent work.
+claimText: Inspecting a vase shaped from two distinct stacked layers of fine mineral soil—dark clay below, pale
+  clay above—a seasoned person on the judging panel marks the work as truly excellent.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-4f73
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:04f73-g2; strokes=kvg:04f73-s3,kvg:04f73-s4,kvg:04f73-s5,kvg:04f73-s6,kvg:04f73-s7,kvg:04f73-s8
+  selector: kvg:04f73-g3; strokes=kvg:04f73-s3,kvg:04f73-s4,kvg:04f73-s5
+- reference: kanjivg-4f73
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:04f73-g4; strokes=kvg:04f73-s6,kvg:04f73-s7,kvg:04f73-s8
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 5870d06ac0bda93cacb19a1ed6f64c458abf2c80dc99b9ba13d1d7dbcb247bba
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b84a95e10277657e5892c8b272e9af0623ec09f6cfc602508226a12254681cd4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b84a95e10277657e5892c8b272e9af0623ec09f6cfc602508226a12254681cd4
-  rationale: A person applies the two stacked forms to mark a piece judged excellent.
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
+  reviewedAt: '2026-12-14'
+  claimRevision: b4d07478e2b4e124013e7e38cd370183026ab5494da9469539058b04266f5c7b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b84a95e10277657e5892c8b272e9af0623ec09f6cfc602508226a12254681cd4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b84a95e10277657e5892c8b272e9af0623ec09f6cfc602508226a12254681cd4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b84a95e10277657e5892c8b272e9af0623ec09f6cfc602508226a12254681cd4
+  rationale: Replacing 'her person's craft' with a seasoned person on the judging panel inspecting a vase of two
+    distinct stacked layers of fine mineral soil reads smoothly and preserves all cues.
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 亻
     crosswalk: null
   - structure: kv-4f73
-    occurrence: kvg:04f73-g2
-    labelClaim: visual-u572d-stroke-cue
-    authoredForm: 圭
+    occurrence: kvg:04f73-g3
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
+  - structure: kv-4f73
+    occurrence: kvg:04f73-g4
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
     crosswalk: null
   fiction: true
-  textRevision: a793b7970654b5db99b0fd87d16bed4525053d976b8e707df2e97348bb50e360
+  textRevision: 9ade143b0acd07ff25114a4297deb81967e4c3475a1f1aa2e9fa86170c0797c9

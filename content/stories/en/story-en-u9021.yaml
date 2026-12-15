@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 逡
   codepoint: U+9021
-revision: 8c3d1bda8700d4134e9af10b6736142551015fbeb9bcff070b5632c9bafbfa12
-localizedRevision: a2ac696f5266e52069b23443b3375ff309c6375cbb95f0a21f5ee6e5184fce0e
+revision: 420530291b96185c78b053adb224817e4e8f40903e03650d751bd756e2ffd616
+localizedRevision: e8e329fe16320d98b8e6ae098ff7e5a8d682b5ab35616d380b96e66b12954ecd
 status: approved
-claimText: A dancer stands with crossed legs beneath a triangular sign. When the music begins, she starts to uncross
-  them and hesitates. The pianist repeats the opening notes so she can take her first step.
+claimText: Standing beneath a triangular stage sign with crossed legs, the nervous dancer hesitates and draws back
+  a half-step before finally beginning her walk across the stage.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjipedia-priority-0003238100-u9021
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:09021-g1; strokes=kvg:09021-s1,kvg:09021-s2,kvg:09021-s3,kvg:09021-s4,kvg:09021-s5,kvg:09021-s6,kvg:09021-s7
+- reference: kanjivg-9021
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09021-g9; strokes=kvg:09021-s10,kvg:09021-s11,kvg:09021-s8,kvg:09021-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root)
-  reviewedAt: '2026-12-03'
-  claimRevision: 8c3d1bda8700d4134e9af10b6736142551015fbeb9bcff070b5632c9bafbfa12
-  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:1ded045909544b2eb984f2d18778db566c601f1b29dba3d3b21a317c66866140|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:94f2e81cd7c2aa5a1757d4fc4f0a7530db2148ab5744c2340f07f4e5af19cae4
-  rationale: The dancer delays her first step beneath the triangular sign, visibly enacting hesitation.
+  reviewer: Antigravity independent editorial reviewer agent (pass 6)
+  reviewedAt: '2026-12-14'
+  claimRevision: 420530291b96185c78b053adb224817e4e8f40903e03650d751bd756e2ffd616
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:1ded045909544b2eb984f2d18778db566c601f1b29dba3d3b21a317c66866140|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:94f2e81cd7c2aa5a1757d4fc4f0a7530db2148ab5744c2340f07f4e5af19cae4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:94f2e81cd7c2aa5a1757d4fc4f0a7530db2148ab5744c2340f07f4e5af19cae4
+  rationale: Replaces the unidiomatic 'first walk forward', captures both 'hesitates' and 'draws back', and uses
+    the triangular sign, crossed legs, and walk cleanly.
 story:
   locale: en
   originality: original
@@ -44,5 +49,10 @@ story:
     labelClaim: visual-u590b-triangle-over-crossed-legs
     authoredForm: 夋
     crosswalk: null
+  - structure: kv-9021
+    occurrence: kvg:09021-g9
+    labelClaim: visual-u8fb6-walk
+    authoredForm: 辶
+    crosswalk: null
   fiction: true
-  textRevision: a2ac696f5266e52069b23443b3375ff309c6375cbb95f0a21f5ee6e5184fce0e
+  textRevision: e8e329fe16320d98b8e6ae098ff7e5a8d682b5ab35616d380b96e66b12954ecd

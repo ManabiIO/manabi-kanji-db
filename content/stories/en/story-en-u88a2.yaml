@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 袢
   codepoint: U+88A2
-revision: 88b0bf7ab1d68f344c31366718c0490ed76d1dbfaf8328638142dd6fb2c78bb1
-localizedRevision: ff060d337b12f622b2b023ca7264ed436a4b1b76664032b66d89c5cdd1e5ce53
+revision: 005d6f2df8405003249a7c807fe5876a6f42339bb48ab65675eba8cda349b60b
+localizedRevision: b19ee005803d34e1343089349e13ab85bc1102a9173619a4579e73df3689b31d
 status: approved
-claimText: My summer kimono weighs half as much as my lined winter one. I can feel the breeze through the sleeves.
+claimText: Weighing only half as much as lined winter clothing, this breezy unlined summer kimono lets cool evening
+  air drift right through the sleeves.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,14 +25,19 @@ evidence:
 - reference: kanjivg-88a2
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:088a2-g1; strokes=kvg:088a2-s1,kvg:088a2-s2,kvg:088a2-s3,kvg:088a2-s4,kvg:088a2-s5
+- reference: kanjivg-88a2
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:088a2-g2; strokes=kvg:088a2-s10,kvg:088a2-s6,kvg:088a2-s7,kvg:088a2-s8,kvg:088a2-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 88b0bf7ab1d68f344c31366718c0490ed76d1dbfaf8328638142dd6fb2c78bb1
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:84589c890742d3652d164a07dc5b3b01c4fa9281c7a9c60bd9d80059c96712bd
-  rationale: The difference in weight supplies a half cue while the airy sleeves identify the summer garment.
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
+  reviewedAt: '2026-12-14'
+  claimRevision: 005d6f2df8405003249a7c807fe5876a6f42339bb48ab65675eba8cda349b60b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:84589c890742d3652d164a07dc5b3b01c4fa9281c7a9c60bd9d80059c96712bd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:84589c890742d3652d164a07dc5b3b01c4fa9281c7a9c60bd9d80059c96712bd
+  rationale: Idiomatic and vivid, using both clothing and half as a natural weight contrast to retrieve summer kimono
+    with full stroke coverage.
 story:
   locale: en
   originality: original
@@ -39,9 +45,18 @@ story:
   targetSelector: character[literal='袢']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-88a2
+    occurrence: kvg:088a2-g1
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衣
+    crosswalk:
+      fromCodepoint: U+8864
+      toCodepoint: U+8863
+      sourceAttribute: original
+      reference: kanjivg-88a2
+  - structure: kv-88a2
     occurrence: kvg:088a2-g2
     labelClaim: visual-u534a-half
     authoredForm: 半
     crosswalk: null
   fiction: true
-  textRevision: ff060d337b12f622b2b023ca7264ed436a4b1b76664032b66d89c5cdd1e5ce53
+  textRevision: b19ee005803d34e1343089349e13ab85bc1102a9173619a4579e73df3689b31d

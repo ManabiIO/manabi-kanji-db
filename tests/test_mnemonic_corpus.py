@@ -45,10 +45,23 @@ class CorpusScreenTests(unittest.TestCase):
 
     def test_approved_english_stories_have_no_leaks_duplicates_or_stroke_overlaps(self):
         import hashlib
+        import re
         from pathlib import Path
         from kanjidb.yamlio import load
 
         root = Path(__file__).resolve().parents[1]
+        cjk_ideograph = re.compile(r"[\u4e00-\u9fff]")
+        retired_compound_labels = {
+            "visual-u571f-stroke-cue": "土",
+            "visual-u7af9-priority-drawing": "竹",
+            "visual-u738b-priority-drawing": "王",
+            "visual-u9149-priority-drawing": "酉",
+            "visual-u53c8-stroke-cue": "又",
+            "visual-u8fb6-priority-drawing": "辶",
+            "visual-u9577-priority-drawing": "長",
+            "visual-u572d-stroke-cue": None,
+            "visual-u4ea0-stroke-cue": "亠",
+        }
         seen = {}
         count = 0
         for path in sorted((root / "content/stories/en").glob("*.yaml")):
@@ -59,12 +72,17 @@ class CorpusScreenTests(unittest.TestCase):
             literal = claim["subject"]["literal"]
             text = claim["claimText"]
             self.assertNotIn(literal, text, f"answer-revealing story for {literal}")
+            self.assertIsNone(cjk_ideograph.search(text), f"untranslated kanji in English story for {literal}: {text}")
             digest = hashlib.sha256(text.encode("utf-8")).hexdigest()
             self.assertEqual(claim["localizedRevision"], digest, claim["id"])
             self.assertEqual(claim["story"]["textRevision"], digest, claim["id"])
             normalized = " ".join(text.casefold().split())
             self.assertNotIn(normalized, seen, f"duplicate story text: {literal} vs {seen.get(normalized)}")
             seen[normalized] = literal
+            for occ in claim["story"]["occurrences"]:
+                lid = occ["labelClaim"]
+                if lid in retired_compound_labels and literal != retired_compound_labels[lid]:
+                    self.fail(f"retired stroke-description label {lid} used on compound kanji {literal}")
             strokes = set()
             for item in claim["evidence"]:
                 if item["supportType"] == "exact-component-occurrence":

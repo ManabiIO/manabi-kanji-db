@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 箪
   codepoint: U+7BAA
-revision: 8e3e508cfcab9b85fda64918abdde1b152350116f7aa908944a546cfe2e369e8
-localizedRevision: 8d95b7fa4061ec99af8e4387995687e8d4297b93ef3f2603debda6a576c2b9b7
+revision: a9a7b7e8aa6d2561c0f5bcbca0c2c2679d16ce42a07b43301d34d07767881127
+localizedRevision: 2a1a3a6b7153da658e9de0c4d477ff6fa724378382c15fccc8d6b85e6b6ed6ed
 status: approved
-claimText: The traveler opens a single bamboo rice basket at the top of the hill. Its woven pattern keeps the hot
-  grains from sticking to the sides.
+claimText: At the summit rest stop, the traveler unties a single hand-woven bamboo rice basket whose breathable
+  weave keeps the warm rice fluffy and separate.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-7baa
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:07baa-g1; strokes=kvg:07baa-s1,kvg:07baa-s2,kvg:07baa-s3,kvg:07baa-s4,kvg:07baa-s5,kvg:07baa-s6
+- reference: kanjivg-7baa
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:07baa-g4; strokes=kvg:07baa-s10,kvg:07baa-s11,kvg:07baa-s12,kvg:07baa-s13,kvg:07baa-s14,kvg:07baa-s15,kvg:07baa-s7,kvg:07baa-s8,kvg:07baa-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 8e3e508cfcab9b85fda64918abdde1b152350116f7aa908944a546cfe2e369e8
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2eb91555f441140274e3f6f5bec99ce12da116abc143ad704773b966212c391c
-  rationale: The single bamboo container is used to carry and serve a specific rice meal.
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
+  reviewedAt: '2026-12-14'
+  claimRevision: a9a7b7e8aa6d2561c0f5bcbca0c2c2679d16ce42a07b43301d34d07767881127
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2eb91555f441140274e3f6f5bec99ce12da116abc143ad704773b966212c391c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2eb91555f441140274e3f6f5bec99ce12da116abc143ad704773b966212c391c
+  rationale: Natural, physically grounded upgrade to 15/15 stroke coverage that integrates 'single' and 'bamboo'
+    concretely and retrieves 'bamboo rice basket' cleanly.
 story:
   locale: en
   originality: original
@@ -40,9 +45,14 @@ story:
   targetSelector: character[literal='箪']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-7baa
+    occurrence: kvg:07baa-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
+  - structure: kv-7baa
     occurrence: kvg:07baa-g4
     labelClaim: visual-u5358-single
     authoredForm: 単
     crosswalk: null
   fiction: true
-  textRevision: 8d95b7fa4061ec99af8e4387995687e8d4297b93ef3f2603debda6a576c2b9b7
+  textRevision: 2a1a3a6b7153da658e9de0c4d477ff6fa724378382c15fccc8d6b85e6b6ed6ed

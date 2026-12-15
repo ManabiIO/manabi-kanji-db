@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 綸
   codepoint: U+7DB8
-revision: 275c00764a2a3543a6eecb764d3fcfdb484cfdcb209e818e4f0835f49a619bdc
-localizedRevision: a87957480de429f226a832f58fa9d0ea28584a305623d510d6473d25f1d70bc3
+revision: 750c918f10e16b9ef7c0ad79af544912592f9cade3329b0ba6fd2e3c7068196b
+localizedRevision: f31586b96e6c93e9ac2cdb1bce8aa53063b9455a8e837028f1cdbee47c3f1ad0
 status: approved
-claimText: A person in the front row pulls a loose thread from my costume. By the final bow it stretches halfway
-  across the stage.
+claimText: Consulting an ancient weaving tome propped beside her loom, a skilled person passes a shuttle of gleaming
+  thread along each taut horizontal line to weave lustrous royal silk cloth.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,22 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:07db8-g3; strokes=kvg:07db8-s7,kvg:07db8-s8
+- reference: kanjivg-7db8
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07db8-g5; strokes=kvg:07db8-s9
+- reference: kanjivg-7db8
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:07db8-g6; strokes=kvg:07db8-s10,kvg:07db8-s11,kvg:07db8-s12,kvg:07db8-s13,kvg:07db8-s14
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 275c00764a2a3543a6eecb764d3fcfdb484cfdcb209e818e4f0835f49a619bdc
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae7b6701932a38f86a28e7090d9330aa5e58764a5d8cdf1eb0c2b10e8cf14ff6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae7b6701932a38f86a28e7090d9330aa5e58764a5d8cdf1eb0c2b10e8cf14ff6
-  rationale: A person pulls a loose thread long enough to create a visual payoff at the final bow.
+  reviewer: Antigravity independent editorial reviewer agent (pass 4)
+  reviewedAt: '2026-12-14'
+  claimRevision: 750c918f10e16b9ef7c0ad79af544912592f9cade3329b0ba6fd2e3c7068196b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae7b6701932a38f86a28e7090d9330aa5e58764a5d8cdf1eb0c2b10e8cf14ff6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae7b6701932a38f86a28e7090d9330aa5e58764a5d8cdf1eb0c2b10e8cf14ff6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae7b6701932a38f86a28e7090d9330aa5e58764a5d8cdf1eb0c2b10e8cf14ff6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ae7b6701932a38f86a28e7090d9330aa5e58764a5d8cdf1eb0c2b10e8cf14ff6
+  rationale: Moves the horizontal stroke naturally onto the loom's weaving line, replaces 'spins' with 'weave,'
+    and gives all four cues coherent, causal roles.
 story:
   locale: en
   originality: original
@@ -53,5 +62,15 @@ story:
     labelClaim: visual-u4eba-person
     authoredForm: 人
     crosswalk: null
+  - structure: kv-7db8
+    occurrence: kvg:07db8-g5
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-7db8
+    occurrence: kvg:07db8-g6
+    labelClaim: visual-u518a-tome
+    authoredForm: 冊
+    crosswalk: null
   fiction: true
-  textRevision: a87957480de429f226a832f58fa9d0ea28584a305623d510d6473d25f1d70bc3
+  textRevision: f31586b96e6c93e9ac2cdb1bce8aa53063b9455a8e837028f1cdbee47c3f1ad0

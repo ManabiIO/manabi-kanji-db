@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 籐
   codepoint: U+7C50
-revision: f47a7be53b3e2f76e72ab4f4ae35769f5f971eabc2c3fede22912021a3cf937d
-localizedRevision: bdd151091b529f3e7e608f82aaf6f625570a7ff5030f903d4616d26dc02c54ff
+revision: b3ec862b623c37559c3467ac9a6b2a17c7c2cda6dbab8191c872ff2faad01ef1
+localizedRevision: 89ee2bb84cf8d946c00122dccb1a7e7290198f9bb3d7ae644870a3dc80a4160f
 status: approved
-claimText: A person weaving a chair soaks long strips of rattan in water. Now they bend easily around the seat.
+claimText: A novice weaver mistakes the pale strips for split bamboo at first, until an older person shows her how
+  soaking the flexible rattan strips in warm water lets them bend smoothly around a chair frame.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,24 +25,34 @@ evidence:
 - reference: kanjivg-7c50
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:07c50-g11; strokes=kvg:07c50-s15,kvg:07c50-s16
+  selector: kvg:07c50-g1; strokes=kvg:07c50-s1,kvg:07c50-s2,kvg:07c50-s3,kvg:07c50-s4,kvg:07c50-s5,kvg:07c50-s6
 - reference: kanjivg-7c50
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07c50-g11; strokes=kvg:07c50-s15,kvg:07c50-s16
+- reference: kanjivg-7c50
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:07c50-g12; strokes=kvg:07c50-s17,kvg:07c50-s18,kvg:07c50-s19,kvg:07c50-s20,kvg:07c50-s21
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: f47a7be53b3e2f76e72ab4f4ae35769f5f971eabc2c3fede22912021a3cf937d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d627f113ce26bcc6d7c38d50205a9715f7eaef9095b511ef16df004fabbfd1f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d627f113ce26bcc6d7c38d50205a9715f7eaef9095b511ef16df004fabbfd1f
-  rationale: A person softens the rattan in water and bends it into the chair seat, showing the material in use.
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
+  reviewedAt: '2026-12-14'
+  claimRevision: b3ec862b623c37559c3467ac9a6b2a17c7c2cda6dbab8191c872ff2faad01ef1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d627f113ce26bcc6d7c38d50205a9715f7eaef9095b511ef16df004fabbfd1f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d627f113ce26bcc6d7c38d50205a9715f7eaef9095b511ef16df004fabbfd1f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d627f113ce26bcc6d7c38d50205a9715f7eaef9095b511ef16df004fabbfd1f
+  rationale: Introducing a novice weaver corrected by an older person restores the 'person' cue naturally, eliminates
+    the implausible mistake and strip/vine shift, and links bamboo and warm water cleanly to rattan.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='籐']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-7c50
+    occurrence: kvg:07c50-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
   - structure: kv-7c50
     occurrence: kvg:07c50-g11
     labelClaim: visual-u4eba-person
@@ -53,4 +64,4 @@ story:
     authoredForm: 氺
     crosswalk: null
   fiction: true
-  textRevision: bdd151091b529f3e7e608f82aaf6f625570a7ff5030f903d4616d26dc02c54ff
+  textRevision: 89ee2bb84cf8d946c00122dccb1a7e7290198f9bb3d7ae644870a3dc80a4160f

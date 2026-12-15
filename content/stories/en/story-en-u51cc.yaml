@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 凌
   codepoint: U+51CC
-revision: a57d2b24d71d42bddb51dd0ed51a6ca1ae967539fad8cb027c3912385a9250b7
-localizedRevision: d1b00a170d9654849a3f74e1cc94f85425d3fd707f085787053f582d36ba5bdf
+revision: 367724bf51c5ccbd9f70e0c0fc264a424009cfed3cf4ac118f3617b66a733b95
+localizedRevision: 19044fdb13a2ea0a806e0370117f3eac43795a2d7915b601da6f4cf4780fa785
 status: approved
-claimText: I mark eight snowbound mornings on the door. Two slanting scratches cross off today's biscuits. The last
-  packet will tide us over until the road opens.
+claimText: With eight days of thick ice sealing the trail shut, the stranded hikers ration winter provisions stored
+  in a cellar dug into the frozen soil to tide themselves over until rescue arrives.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-51cc
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:051cc-g6; strokes=kvg:051cc-s3,kvg:051cc-s4,kvg:051cc-s5
+- reference: kanjivg-51cc
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:051cc-g7; strokes=kvg:051cc-s6,kvg:051cc-s7
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: a57d2b24d71d42bddb51dd0ed51a6ca1ae967539fad8cb027c3912385a9250b7
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bab4ff1e035ea20f6c84487e68069dc8409ab8d570d9f90f71aebde6b5b2b2b6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bab4ff1e035ea20f6c84487e68069dc8409ab8d570d9f90f71aebde6b5b2b2b6
-  rationale: The count of eight and the two slanting marks quantify the dwindling food that must last.
+  reviewer: Antigravity independent editorial reviewer agent (pass 4)
+  reviewedAt: '2026-12-14'
+  claimRevision: 367724bf51c5ccbd9f70e0c0fc264a424009cfed3cf4ac118f3617b66a733b95
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bab4ff1e035ea20f6c84487e68069dc8409ab8d570d9f90f71aebde6b5b2b2b6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bab4ff1e035ea20f6c84487e68069dc8409ab8d570d9f90f71aebde6b5b2b2b6|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bab4ff1e035ea20f6c84487e68069dc8409ab8d570d9f90f71aebde6b5b2b2b6
+  rationale: Placing winter provisions inside a cellar dug into the frozen soil fixes the physical muddle, and ice,
+    soil, and eight all play concrete causal roles in cleanly retrieving 'tide over.'
 story:
   locale: en
   originality: original
@@ -45,8 +50,13 @@ story:
   occurrences:
   - structure: kv-51cc
     occurrence: kvg:051cc-g1
-    labelClaim: visual-u51ab-stroke-cue
+    labelClaim: visual-u51ab-ice
     authoredForm: 冫
+    crosswalk: null
+  - structure: kv-51cc
+    occurrence: kvg:051cc-g6
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
     crosswalk: null
   - structure: kv-51cc
     occurrence: kvg:051cc-g7
@@ -54,4 +64,4 @@ story:
     authoredForm: 八
     crosswalk: null
   fiction: true
-  textRevision: d1b00a170d9654849a3f74e1cc94f85425d3fd707f085787053f582d36ba5bdf
+  textRevision: 19044fdb13a2ea0a806e0370117f3eac43795a2d7915b601da6f4cf4780fa785

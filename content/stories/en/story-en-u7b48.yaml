@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 筈
   codepoint: U+7B48
-revision: f636966fb758cf41d94404d3e0ef47f5a8f96fea49111a9de99844bb8d9354aa
-localizedRevision: fa0fb344725e2163f5684ef0f1a35899874b179e62290f11bed3e2b0904d8935
+revision: 2275ad9a2906aae5f0da8dada98fdd02bbbd80ee0f3456c2a44e5308555e05a1
+localizedRevision: 71ee23ebf724d8df9082b4edff7b6f63eb7fbaf22ca594193217c24a352ad363
 status: approved
-claimText: The ventriloquist opens the puppet's mouth for the finale. There should be a whistle now; when a squeak
-  comes out instead, even the puppet looks surprised.
+claimText: Blowing into the bamboo flute while tonguing the opening note, the musician frowns—a clear tone ought
+  to ring out, yet only a faint hiss escapes.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,15 +25,19 @@ evidence:
 - reference: kanjivg-7b48
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:07b48-g6; strokes=kvg:07b48-s10,kvg:07b48-s11,kvg:07b48-s12
+  selector: kvg:07b48-g1; strokes=kvg:07b48-s1,kvg:07b48-s2,kvg:07b48-s3,kvg:07b48-s4,kvg:07b48-s5,kvg:07b48-s6
+- reference: kanjivg-7b48
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07b48-g4; strokes=kvg:07b48-s10,kvg:07b48-s11,kvg:07b48-s12,kvg:07b48-s7,kvg:07b48-s8,kvg:07b48-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: f636966fb758cf41d94404d3e0ef47f5a8f96fea49111a9de99844bb8d9354aa
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:218770b61d93655d54e9ea3ad0ff183b671230c800be1cc785b710160fc268ef
-  rationale: A specific sound is due out of the puppet’s mouth at a known time, and the wrong sound dramatizes unmet
-    expectation.
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
+  reviewedAt: '2026-12-14'
+  claimRevision: 2275ad9a2906aae5f0da8dada98fdd02bbbd80ee0f3456c2a44e5308555e05a1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:218770b61d93655d54e9ea3ad0ff183b671230c800be1cc785b710160fc268ef|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:218770b61d93655d54e9ea3ad0ff183b671230c800be1cc785b710160fc268ef
+  rationale: Blowing into the bamboo flute while tonguing the opening note resolves the physical incoherence, cleanly
+    integrates both cues, and naturally retrieves 'ought'.
 story:
   locale: en
   originality: original
@@ -41,9 +45,14 @@ story:
   targetSelector: character[literal='筈']/reading_meaning/rmgroup[1]/meaning[4]
   occurrences:
   - structure: kv-7b48
-    occurrence: kvg:07b48-g6
-    labelClaim: visual-u53e3-mouth
-    authoredForm: 口
+    occurrence: kvg:07b48-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
+  - structure: kv-7b48
+    occurrence: kvg:07b48-g4
+    labelClaim: visual-u820c-tongue
+    authoredForm: 舌
     crosswalk: null
   fiction: true
-  textRevision: fa0fb344725e2163f5684ef0f1a35899874b179e62290f11bed3e2b0904d8935
+  textRevision: 71ee23ebf724d8df9082b4edff7b6f63eb7fbaf22ca594193217c24a352ad363

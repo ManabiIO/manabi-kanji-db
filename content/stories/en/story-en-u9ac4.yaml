@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 髄
   codepoint: U+9AC4
-revision: 1704b484dd8e7bd2c02423d9c45a4476f7f22e6b5aa221da337e01dde3428896
-localizedRevision: 95feef36475337ed8176c991085e086f77d2f1add75bf48a62e6b78cca6ddf04
+revision: fd5bde6717a004e9c6f05c85911d6eb6b9d958e4f5031a26d05403d5ed0ce15e
+localizedRevision: 245f086f00e7680de5b0053b3c8aa0ac5ff02722f7df2f1c35d4ef4f98323d80
 status: approved
-claimText: After a long walk, a hiker cracks a roasted bone at dinner and scoops out the soft marrow onto a piece
-  of bread.
+claimText: After a long mountain walk, the hungry hiker is relieved to have a roasted soup bone waiting at camp,
+  cracking it open to spoon out the rich marrow inside.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-9ac4
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09ac4-g7; strokes=kvg:09ac4-s17,kvg:09ac4-s18,kvg:09ac4-s19
+  selector: kvg:09ac4-g1; strokes=kvg:09ac4-s1,kvg:09ac4-s10,kvg:09ac4-s2,kvg:09ac4-s3,kvg:09ac4-s4,kvg:09ac4-s5,kvg:09ac4-s6,kvg:09ac4-s7,kvg:09ac4-s8,kvg:09ac4-s9
 - reference: kanjivg-9ac4
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09ac4-g1; strokes=kvg:09ac4-s1,kvg:09ac4-s10,kvg:09ac4-s2,kvg:09ac4-s3,kvg:09ac4-s4,kvg:09ac4-s5,kvg:09ac4-s6,kvg:09ac4-s7,kvg:09ac4-s8,kvg:09ac4-s9
+  selector: kvg:09ac4-g5; strokes=kvg:09ac4-s11,kvg:09ac4-s12,kvg:09ac4-s13,kvg:09ac4-s14,kvg:09ac4-s15,kvg:09ac4-s16
+- reference: kanjivg-9ac4
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09ac4-g7; strokes=kvg:09ac4-s17,kvg:09ac4-s18,kvg:09ac4-s19
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer D
-  reviewedAt: '2026-12-03'
-  claimRevision: 1704b484dd8e7bd2c02423d9c45a4476f7f22e6b5aa221da337e01dde3428896
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:61f62661877175cf5421367304c11e0de7e6ca68e3902e25b2876a542ee87b9e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:61f62661877175cf5421367304c11e0de7e6ca68e3902e25b2876a542ee87b9e
-  rationale: The walk leads to the hiker's dinner, and opening the bone reveals the soft marrow inside.
+  reviewer: Antigravity independent editorial reviewer agent (pass 4)
+  reviewedAt: '2026-12-14'
+  claimRevision: fd5bde6717a004e9c6f05c85911d6eb6b9d958e4f5031a26d05403d5ed0ce15e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:61f62661877175cf5421367304c11e0de7e6ca68e3902e25b2876a542ee87b9e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:61f62661877175cf5421367304c11e0de7e6ca68e3902e25b2876a542ee87b9e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:61f62661877175cf5421367304c11e0de7e6ca68e3902e25b2876a542ee87b9e
+  rationale: Natural, vivid upgrade to 19/19 coverage that causally integrates walk, have, and bone while aligning
+    cleanly with the pinned example 骨髄.
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='髄']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9ac4
-    occurrence: kvg:09ac4-g7
-    labelClaim: visual-u2ecc-walk
-    authoredForm: ⻌
-    crosswalk: null
-  - structure: kv-9ac4
     occurrence: kvg:09ac4-g1
     labelClaim: visual-u9aa8-radical-cue
     authoredForm: 骨
     crosswalk: null
+  - structure: kv-9ac4
+    occurrence: kvg:09ac4-g5
+    labelClaim: visual-u6709-have
+    authoredForm: 有
+    crosswalk: null
+  - structure: kv-9ac4
+    occurrence: kvg:09ac4-g7
+    labelClaim: visual-u2ecc-walk
+    authoredForm: ⻌
+    crosswalk: null
   fiction: true
-  textRevision: 95feef36475337ed8176c991085e086f77d2f1add75bf48a62e6b78cca6ddf04
+  textRevision: 245f086f00e7680de5b0053b3c8aa0ac5ff02722f7df2f1c35d4ef4f98323d80

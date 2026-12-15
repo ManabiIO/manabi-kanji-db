@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 箝
   codepoint: U+7B9D
-revision: 0a0e86803b826e4348ccda58f2fd5d0e330f55f8d1d3509eccf394b3299f6ce3
-localizedRevision: 965be50118d4ac2f8814883bb8b0953a4c621c24f4fd0977fc6c6f048ecec0d7
+revision: d577aa5bba9c9d577d4f990bae6da4150d78ff7e9a798c0bdcf98c24cafcae06
+localizedRevision: 16e9cf6aa9fc693c83776cd9fc750689f1b185508f8a48f0a76a95a0bc1f7623
 status: approved
-claimText: I cup the hollow chocolate egg in my hand and fit a tiny sweet into the opening.
+claimText: After filling the wooden mold with sweet chestnut paste, the confectioner uses one hand to wedge a split
+  bamboo peg snugly into the latch, clamping the halves shut so nothing slips loose.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,24 +25,34 @@ evidence:
 - reference: kanjivg-7b9d
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:07b9d-g5; strokes=kvg:07b9d-s7,kvg:07b9d-s8,kvg:07b9d-s9
+  selector: kvg:07b9d-g1; strokes=kvg:07b9d-s1,kvg:07b9d-s2,kvg:07b9d-s3,kvg:07b9d-s4,kvg:07b9d-s5,kvg:07b9d-s6
 - reference: kanjivg-7b9d
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07b9d-g5; strokes=kvg:07b9d-s7,kvg:07b9d-s8,kvg:07b9d-s9
+- reference: kanjivg-7b9d
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:07b9d-g6; strokes=kvg:07b9d-s10,kvg:07b9d-s11,kvg:07b9d-s12,kvg:07b9d-s13,kvg:07b9d-s14
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 0a0e86803b826e4348ccda58f2fd5d0e330f55f8d1d3509eccf394b3299f6ce3
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0645cd6f6f6a63829ab7138ba342b8e27de20f7015024f38636f010bd9661377|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0645cd6f6f6a63829ab7138ba342b8e27de20f7015024f38636f010bd9661377
-  rationale: The hand supports the hollow object while the sweet is fitted into its opening.
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
+  reviewedAt: '2026-12-14'
+  claimRevision: d577aa5bba9c9d577d4f990bae6da4150d78ff7e9a798c0bdcf98c24cafcae06
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0645cd6f6f6a63829ab7138ba342b8e27de20f7015024f38636f010bd9661377|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0645cd6f6f6a63829ab7138ba342b8e27de20f7015024f38636f010bd9661377|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0645cd6f6f6a63829ab7138ba342b8e27de20f7015024f38636f010bd9661377
+  rationale: Wedging a split bamboo peg into the mold's latch with one hand after filling it with sweet chestnut
+    paste makes the clamping action physically coherent and links all three cues causally.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='箝']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
+  - structure: kv-7b9d
+    occurrence: kvg:07b9d-g1
+    labelClaim: visual-u7af9-bamboo
+    authoredForm: 竹
+    crosswalk: null
   - structure: kv-7b9d
     occurrence: kvg:07b9d-g5
     labelClaim: visual-u624c-hand
@@ -53,4 +64,4 @@ story:
     authoredForm: 甘
     crosswalk: null
   fiction: true
-  textRevision: 965be50118d4ac2f8814883bb8b0953a4c621c24f4fd0977fc6c6f048ecec0d7
+  textRevision: 16e9cf6aa9fc693c83776cd9fc750689f1b185508f8a48f0a76a95a0bc1f7623

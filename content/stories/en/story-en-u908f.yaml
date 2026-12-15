@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 邏
   codepoint: U+908F
-revision: b9a15bbae69f709e88af6da669385c347e3a8597437d97fc80ff8b3e90387ea3
-localizedRevision: aa1c59169bc862e648db876ca8d66bf7077063b0272f598608cd7f1442ee1b79
+revision: 4d2b606eda9c893ad21afa6b7c0369bb73992096292e2217e715ed4953635f4f
+localizedRevision: 47bdd817dbaa608122927cf5019b5b641a2fba4e1f633f5327aa423f690f0798
 status: approved
-claimText: A small bird spots the net stretched between the trees. It has to go around the entire orchard to reach
-  its nest.
+claimText: On his morning patrol walk, the orchard guard goes around the perimeter checking the boundary net and
+  frees a small bird tangled in the mesh.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0908f-g5; strokes=kvg:0908f-s12,kvg:0908f-s13,kvg:0908f-s14,kvg:0908f-s15,kvg:0908f-s16,kvg:0908f-s17,kvg:0908f-s18,kvg:0908f-s19
+- reference: kanjivg-908f
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0908f-g7; strokes=kvg:0908f-s20,kvg:0908f-s21,kvg:0908f-s22,kvg:0908f-s23
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: b9a15bbae69f709e88af6da669385c347e3a8597437d97fc80ff8b3e90387ea3
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:360067430f09df6caa7eeb81f37d2e9aa254ab2522f0635e47853ee95b776cc8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:360067430f09df6caa7eeb81f37d2e9aa254ab2522f0635e47853ee95b776cc8
-  rationale: The net blocks the direct route and sends the small bird on a circuit around the orchard.
+  reviewer: Antigravity independent editorial reviewer agent (pass 6)
+  reviewedAt: '2026-12-14'
+  claimRevision: 4d2b606eda9c893ad21afa6b7c0369bb73992096292e2217e715ed4953635f4f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:360067430f09df6caa7eeb81f37d2e9aa254ab2522f0635e47853ee95b776cc8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:360067430f09df6caa7eeb81f37d2e9aa254ab2522f0635e47853ee95b776cc8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:360067430f09df6caa7eeb81f37d2e9aa254ab2522f0635e47853ee95b776cc8
+  rationale: Recasts the scene coherently around an orchard guard's morning patrol walk around the boundary net,
+    freeing a tangled small bird and cleanly retrieving 'go around / patrol'.
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u96b9-radical-cue
     authoredForm: 隹
     crosswalk: null
+  - structure: kv-908f
+    occurrence: kvg:0908f-g7
+    labelClaim: visual-u8fb6-walk
+    authoredForm: 辶
+    crosswalk: null
   fiction: true
-  textRevision: aa1c59169bc862e648db876ca8d66bf7077063b0272f598608cd7f1442ee1b79
+  textRevision: 47bdd817dbaa608122927cf5019b5b641a2fba4e1f633f5327aa423f690f0798

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 封
   codepoint: U+5C01
-revision: 90c437b6570f87979abda1d2bdb5d9b21b2c1ed7feddc00ee69297dae8ec1ba5
-localizedRevision: 97028ed253f468c6f4ca3a50f8773ff1e28193fffaf02f281aed024ac9964a54
+revision: 23abc365558390d18125b8d0262c2cc6fe93c2dec8064e85bc636316dc3e9e72
+localizedRevision: 5333a1095c91bf625a4751609f15eef0c11289910dce27aef2679179236dec11
 status: approved
-claimText: Two stacked 土 shapes are etched into a seal an inch across. Press it into hot wax at the edge of the
-  envelope.
+claimText: Pressing two layered pats of wet clay-rich soil—each barely an inch wide—over the tied cord of a wooden
+  dispatch box, the clerk stamps his crest to lock the official seal.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-5c01
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05c01-g1; strokes=kvg:05c01-s1,kvg:05c01-s2,kvg:05c01-s3,kvg:05c01-s4,kvg:05c01-s5,kvg:05c01-s6
+  selector: kvg:05c01-g2; strokes=kvg:05c01-s1,kvg:05c01-s2,kvg:05c01-s3
 - reference: kanjivg-5c01
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05c01-g3; strokes=kvg:05c01-s4,kvg:05c01-s5,kvg:05c01-s6
+- reference: kanjivg-5c01
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:05c01-g4; strokes=kvg:05c01-s7,kvg:05c01-s8,kvg:05c01-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: 90c437b6570f87979abda1d2bdb5d9b21b2c1ed7feddc00ee69297dae8ec1ba5
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0ba6df27a0c6407a723ad971d680bbc4a323832e73f73efe9152f75d74d4fbcc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0ba6df27a0c6407a723ad971d680bbc4a323832e73f73efe9152f75d74d4fbcc
-  rationale: Pressing a measured, etched object into wax shows the act and visible result of sealing.
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
+  reviewedAt: '2026-12-14'
+  claimRevision: 23abc365558390d18125b8d0262c2cc6fe93c2dec8064e85bc636316dc3e9e72
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0ba6df27a0c6407a723ad971d680bbc4a323832e73f73efe9152f75d74d4fbcc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0ba6df27a0c6407a723ad971d680bbc4a323832e73f73efe9152f75d74d4fbcc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0ba6df27a0c6407a723ad971d680bbc4a323832e73f73efe9152f75d74d4fbcc
+  rationale: Historically grounded and spotless English that replaces literal '土' with two layered, inch-wide clay-rich
+    soil pats directly forming the stamped seal.
 story:
   locale: en
   originality: original
@@ -44,9 +49,14 @@ story:
   targetSelector: character[literal='封']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5c01
-    occurrence: kvg:05c01-g1
-    labelClaim: visual-u572d-stroke-cue
-    authoredForm: 圭
+    occurrence: kvg:05c01-g2
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
+  - structure: kv-5c01
+    occurrence: kvg:05c01-g3
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
     crosswalk: null
   - structure: kv-5c01
     occurrence: kvg:05c01-g4
@@ -54,4 +64,4 @@ story:
     authoredForm: 寸
     crosswalk: null
   fiction: true
-  textRevision: 97028ed253f468c6f4ca3a50f8773ff1e28193fffaf02f281aed024ac9964a54
+  textRevision: 5333a1095c91bf625a4751609f15eef0c11289910dce27aef2679179236dec11

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 凜
   codepoint: U+51DC
-revision: 567df4c7fcfbcd58a71a333c6c1a2fc0e856cec3190e41c875e132c65ecaebf5
-localizedRevision: 2ee9326e7a6f633f7843fca63ea505fcd425bdd7d007c02734ce607341bd9044
+revision: 44c119e8d3fb91a19ac0ab4005d0f50558f3bdda9976014ff9e8db945dafcc58
+localizedRevision: 500312ca11a11f363b6eb0bb1c0e5f598f3cc9909c1b82a1b43633435fb89bf9
 status: approved
-claimText: The child opens her mouth to speak, but the cold makes her teeth chatter. Two little slanting puffs of
-  breath come out between the words.
+claimText: Frost and ice crust the harvested stalks of grain outside the barn; when the farmer opens his mouth to
+  call the workers, his breath plumes white in the severe cold.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:051dc-g9; strokes=kvg:051dc-s7,kvg:051dc-s8,kvg:051dc-s9
+- reference: kanjivg-51dc
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:051dc-g11; strokes=kvg:051dc-s11,kvg:051dc-s12,kvg:051dc-s13,kvg:051dc-s14,kvg:051dc-s15
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 567df4c7fcfbcd58a71a333c6c1a2fc0e856cec3190e41c875e132c65ecaebf5
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c036083fe14db80ab764b02fc409741c1057928faea9db93025a661c1b0fa5f8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c036083fe14db80ab764b02fc409741c1057928faea9db93025a661c1b0fa5f8
-  rationale: The cold is shown by slanting puffs emerging from the chattering mouth.
+  reviewer: Antigravity independent editorial reviewer agent (pass 4)
+  reviewedAt: '2026-12-14'
+  claimRevision: 44c119e8d3fb91a19ac0ab4005d0f50558f3bdda9976014ff9e8db945dafcc58
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c036083fe14db80ab764b02fc409741c1057928faea9db93025a661c1b0fa5f8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c036083fe14db80ab764b02fc409741c1057928faea9db93025a661c1b0fa5f8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c036083fe14db80ab764b02fc409741c1057928faea9db93025a661c1b0fa5f8
+  rationale: Vivid, cohesive scene that lifts coverage to 10/15 strokes by linking ice-crusted grain stalks and
+    white breath from the farmer's open mouth to severe cold.
 story:
   locale: en
   originality: original
@@ -45,7 +50,7 @@ story:
   occurrences:
   - structure: kv-51dc
     occurrence: kvg:051dc-g1
-    labelClaim: visual-u51ab-stroke-cue
+    labelClaim: visual-u51ab-ice
     authoredForm: 冫
     crosswalk: null
   - structure: kv-51dc
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-51dc
+    occurrence: kvg:051dc-g11
+    labelClaim: visual-u79be-grain
+    authoredForm: 禾
+    crosswalk: null
   fiction: true
-  textRevision: 2ee9326e7a6f633f7843fca63ea505fcd425bdd7d007c02734ce607341bd9044
+  textRevision: 500312ca11a11f363b6eb0bb1c0e5f598f3cc9909c1b82a1b43633435fb89bf9

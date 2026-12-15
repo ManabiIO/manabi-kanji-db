@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 凛
   codepoint: U+51DB
-revision: 6acd4eccb5236c8b66afd4420abf40dadcea958c9126a24854064a397b4772b3
-localizedRevision: 476fd51553532df3f0d92a970ce5dcd6e0b2c841bfca581f1e8c59b1c1f88cad
+revision: 29729e00cf71dc7c7bcca3af2c088d153dfdd2b968a6991648a5a9b06559a7dc
+localizedRevision: 3d18769da1beb014fdacc2e0a5a9c476695b760b638fa6db8ffbac2df7ad5b33
 status: approved
-claimText: Two short slanting icicles hang below the stone lion's mouth. The air is so cold that even the fountain
-  has stopped dripping.
+claimText: Water pouring from the stone lion’s mouth before the shrine altar freezes into thin daggers of ice, giving
+  the silent sanctuary an austere, biting cold.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:051db-g9; strokes=kvg:051db-s7,kvg:051db-s8,kvg:051db-s9
+- reference: kanjivg-51db
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:051db-g11; strokes=kvg:051db-s11,kvg:051db-s12,kvg:051db-s13,kvg:051db-s14,kvg:051db-s15
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 6acd4eccb5236c8b66afd4420abf40dadcea958c9126a24854064a397b4772b3
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dd9deff52888d1f8f8c78ee303697180c310078a85b6417c9f86bba12b07e07c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dd9deff52888d1f8f8c78ee303697180c310078a85b6417c9f86bba12b07e07c
-  rationale: The slanting icicles under the lion’s mouth show that the fountain has frozen.
+  reviewer: Antigravity independent editorial reviewer agent (pass 4)
+  reviewedAt: '2026-12-14'
+  claimRevision: 29729e00cf71dc7c7bcca3af2c088d153dfdd2b968a6991648a5a9b06559a7dc
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dd9deff52888d1f8f8c78ee303697180c310078a85b6417c9f86bba12b07e07c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dd9deff52888d1f8f8c78ee303697180c310078a85b6417c9f86bba12b07e07c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dd9deff52888d1f8f8c78ee303697180c310078a85b6417c9f86bba12b07e07c
+  rationale: Removes 'dignified' air and causally links water pouring from the stone lion's mouth before the shrine
+    altar freezing into ice with the sanctuary's austere, biting cold.
 story:
   locale: en
   originality: original
@@ -45,7 +50,7 @@ story:
   occurrences:
   - structure: kv-51db
     occurrence: kvg:051db-g1
-    labelClaim: visual-u51ab-stroke-cue
+    labelClaim: visual-u51ab-ice
     authoredForm: 冫
     crosswalk: null
   - structure: kv-51db
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-51db
+    occurrence: kvg:051db-g11
+    labelClaim: visual-u793a-ka-radical
+    authoredForm: 示
+    crosswalk: null
   fiction: true
-  textRevision: 476fd51553532df3f0d92a970ce5dcd6e0b2c841bfca581f1e8c59b1c1f88cad
+  textRevision: 3d18769da1beb014fdacc2e0a5a9c476695b760b638fa6db8ffbac2df7ad5b33

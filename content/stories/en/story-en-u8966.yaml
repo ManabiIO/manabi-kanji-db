@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 襦
   codepoint: U+8966
-revision: 459f203ecf351127bfd40b83fa5254e144ed41d0af3af04eccadabdc52356cad
-localizedRevision: 8c365a8d3ef5ae8a12d3903b23dec90f12c749e7be1b74e819d551afaf129bae
+revision: 49ba706c25b1a48e9dee5f2c273f224618f47a27825f439f5efc9eef3af8b1a4
+localizedRevision: 8791ae5d057899e892f87a13bd558458de142642c0db49063f712e6afe5d15fa
 status: approved
-claimText: Rain blows through the open bottom of the window frame. My kimono stays dry, but the underwear hanging
-  below it gets soaked.
+claimText: When sudden wind-driven rain blows under the eaves, my heavy outer clothing stays mostly dry, yet the
+  soft cotton underwear hung on the lower line gets soaked through.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-8966
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08966-g3; strokes=kvg:08966-s10,kvg:08966-s11,kvg:08966-s12,kvg:08966-s13,kvg:08966-s6,kvg:08966-s7,kvg:08966-s8,kvg:08966-s9
+  selector: kvg:08966-g1; strokes=kvg:08966-s1,kvg:08966-s2,kvg:08966-s3,kvg:08966-s4,kvg:08966-s5
 - reference: kanjivg-8966
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:08966-g7; strokes=kvg:08966-s16,kvg:08966-s17
+  selector: kvg:08966-g3; strokes=kvg:08966-s10,kvg:08966-s11,kvg:08966-s12,kvg:08966-s13,kvg:08966-s6,kvg:08966-s7,kvg:08966-s8,kvg:08966-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 459f203ecf351127bfd40b83fa5254e144ed41d0af3af04eccadabdc52356cad
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
+  reviewedAt: '2026-12-14'
+  claimRevision: 49ba706c25b1a48e9dee5f2c273f224618f47a27825f439f5efc9eef3af8b1a4
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c7e8fbae64a4bb62c87253024eac2ae64348064310e384152701f1f257c2ab94|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c7e8fbae64a4bb62c87253024eac2ae64348064310e384152701f1f257c2ab94
-  rationale: Rain and the bottom opening of the frame explain why only the hanging underclothes get wet.
+  rationale: Cleanly replaces the awkward open-bottom frame cue with a concrete rain-soaked contrast between heavy
+    outer clothing and underwear.
 story:
   locale: en
   originality: original
@@ -44,14 +45,18 @@ story:
   targetSelector: character[literal='襦']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-8966
+    occurrence: kvg:08966-g1
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衣
+    crosswalk:
+      fromCodepoint: U+8864
+      toCodepoint: U+8863
+      sourceAttribute: original
+      reference: kanjivg-8966
+  - structure: kv-8966
     occurrence: kvg:08966-g3
     labelClaim: visual-u96e8-radical-cue
     authoredForm: 雨
     crosswalk: null
-  - structure: kv-8966
-    occurrence: kvg:08966-g7
-    labelClaim: visual-u5182-stroke-cue
-    authoredForm: 冂
-    crosswalk: null
   fiction: true
-  textRevision: 8c365a8d3ef5ae8a12d3903b23dec90f12c749e7be1b74e819d551afaf129bae
+  textRevision: 8791ae5d057899e892f87a13bd558458de142642c0db49063f712e6afe5d15fa

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 愧
   codepoint: U+6127
-revision: 9f7b7755d3b1d0538e7e0e8b09462d3ce2e718f388a1317a378c551da55b34b2
-localizedRevision: 2f84bc5673c660224019ad5e8739ffe8d4e88949d9407ce479c67543ff9bfb6a
+revision: 474159f290b121bbe465b99c97feacda997d7f77933246bd4df6163278a87b3f
+localizedRevision: 1fc282e8088494601aab1376199ba41b3628f252d90873835950ac3731f170b9
 status: approved
-claimText: I feel ashamed when I see the trail of flattened seedlings across the rice field. The mud on my legs
-  gives me away.
+claimText: After his cruel lie comes to light, a taunting demon whispers in his heart, making him flush red and
+  feel deeply ashamed.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-6127
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:06127-g5; strokes=kvg:06127-s5,kvg:06127-s6,kvg:06127-s7,kvg:06127-s8,kvg:06127-s9
+  selector: kvg:06127-g1; strokes=kvg:06127-s1,kvg:06127-s2,kvg:06127-s3
 - reference: kanjivg-6127
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:06127-g7; strokes=kvg:06127-s10,kvg:06127-s11
+  selector: kvg:06127-g2; strokes=kvg:06127-s10,kvg:06127-s11,kvg:06127-s12,kvg:06127-s13,kvg:06127-s4,kvg:06127-s5,kvg:06127-s6,kvg:06127-s7,kvg:06127-s8,kvg:06127-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 9f7b7755d3b1d0538e7e0e8b09462d3ce2e718f388a1317a378c551da55b34b2
+  reviewer: Antigravity independent editorial reviewer agent (pass 5)
+  reviewedAt: '2026-12-14'
+  claimRevision: 474159f290b121bbe465b99c97feacda997d7f77933246bd4df6163278a87b3f
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bb73642e70016f4f558e9d49fa7f31190ce2bf16f2012142b1c53a663edff071|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bb73642e70016f4f558e9d49fa7f31190ce2bf16f2012142b1c53a663edff071
-  rationale: The legs leave evidence in the rice field, and being caught gives the shame a clear cause.
+  rationale: Recasting the cue as a taunting demon whispering directly in his heart removes the misplaced adjective
+    and weak filler while cleanly retrieving 'feel ashamed'.
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='愧']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-6127
-    occurrence: kvg:06127-g5
-    labelClaim: visual-u7530-rice-field
-    authoredForm: 田
+    occurrence: kvg:06127-g1
+    labelClaim: visual-u5fc3-heart
+    authoredForm: 忄
     crosswalk: null
   - structure: kv-6127
-    occurrence: kvg:06127-g7
-    labelClaim: visual-u513f-ka-radical
-    authoredForm: 儿
+    occurrence: kvg:06127-g2
+    labelClaim: visual-u9b3c-demon
+    authoredForm: 鬼
     crosswalk: null
   fiction: true
-  textRevision: 2f84bc5673c660224019ad5e8739ffe8d4e88949d9407ce479c67543ff9bfb6a
+  textRevision: 1fc282e8088494601aab1376199ba41b3628f252d90873835950ac3731f170b9
