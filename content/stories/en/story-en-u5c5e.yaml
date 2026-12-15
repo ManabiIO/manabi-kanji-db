@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 属
   codepoint: U+5C5E
-revision: a0e95c6a1f0efe0eaadd0ecdb1155816e18745f08d416802645c4bc5883cfb96
-localizedRevision: b261429c8a11c27721aef87278f87023f0b2895f15590c978da572e51aa26262
+revision: 1734ecc26b1f79464e0f8dd5dab24543fa70a1d522c4312f83a2b004fd8f1157
+localizedRevision: 6bc3e65ac206f110d500299f29b44145ad65537afabe6a776195b9a0293ec74a
 status: approved
-claimText: A frame open at the bottom props up the awning. The name along its top shows which shop the awning belongs
-  to.
+claimText: Beneath the museum awning, the curator guides her lens with a leftward sweep across a sorting frame open
+  at the bottom to confirm which genus the pinned insect specimens belong to.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,27 @@ evidence:
 - reference: kanjivg-5c5e
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05c5e-g3; strokes=kvg:05c5e-s4
+- reference: kanjivg-5c5e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05c5e-g6; strokes=kvg:05c5e-s8,kvg:05c5e-s9
+- reference: kanjivg-5c5e
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:05c5e-g4; strokes=kvg:05c5e-s5,kvg:05c5e-s6,kvg:05c5e-s7
+- reference: kanjivg-5c5e
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
+  selector: kvg:05c5e-g7; strokes=kvg:05c5e-s10,kvg:05c5e-s11,kvg:05c5e-s12
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: a0e95c6a1f0efe0eaadd0ecdb1155816e18745f08d416802645c4bc5883cfb96
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8faf98b28a3a7e9e58ad93c8d8d5eb3befb8ac00c0362215b1ddbbfd8d4c6a04|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8faf98b28a3a7e9e58ad93c8d8d5eb3befb8ac00c0362215b1ddbbfd8d4c6a04
-  rationale: A name on the frame answers exactly which shop the attached awning belongs to.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-64 Reviewer Batch 1 (734396b8))
+  reviewedAt: '2026-12-15'
+  claimRevision: 1734ecc26b1f79464e0f8dd5dab24543fa70a1d522c4312f83a2b004fd8f1157
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8faf98b28a3a7e9e58ad93c8d8d5eb3befb8ac00c0362215b1ddbbfd8d4c6a04|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8faf98b28a3a7e9e58ad93c8d8d5eb3befb8ac00c0362215b1ddbbfd8d4c6a04|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8faf98b28a3a7e9e58ad93c8d8d5eb3befb8ac00c0362215b1ddbbfd8d4c6a04|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8faf98b28a3a7e9e58ad93c8d8d5eb3befb8ac00c0362215b1ddbbfd8d4c6a04|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8faf98b28a3a7e9e58ad93c8d8d5eb3befb8ac00c0362215b1ddbbfd8d4c6a04
+  rationale: 'Independently reviewed and approved (pass 64): upgraded component cues (5 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +62,24 @@ story:
     authoredForm: 尸
     crosswalk: null
   - structure: kv-5c5e
+    occurrence: kvg:05c5e-g3
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
+  - structure: kv-5c5e
     occurrence: kvg:05c5e-g6
     labelClaim: visual-u5182-stroke-cue
     authoredForm: 冂
     crosswalk: null
+  - structure: kv-5c5e
+    occurrence: kvg:05c5e-g4
+    labelClaim: visual-u866b-radical-cue
+    authoredForm: 虫
+    crosswalk: null
+  - structure: kv-5c5e
+    occurrence: kvg:05c5e-g7
+    labelClaim: visual-u866b-radical-cue
+    authoredForm: 虫
+    crosswalk: null
   fiction: true
-  textRevision: b261429c8a11c27721aef87278f87023f0b2895f15590c978da572e51aa26262
+  textRevision: 6bc3e65ac206f110d500299f29b44145ad65537afabe6a776195b9a0293ec74a

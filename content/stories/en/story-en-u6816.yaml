@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 栖
   codepoint: U+6816
-revision: 8ad32b0f67eb42b6f12d3a406ddc421bac75d4a4c52b55533a39b9a588fb0050
-localizedRevision: 48f0876317ca26eaa82ce1177c584cb1b0c72b16e0d26fd04f5f1ef9914606f2
+revision: efbe056e02599140c32d99f6759ccb912a9c5ca864ae29a21cb5c7181acd8152
+localizedRevision: 02ecdae47bbf0e4ec072afa6599b0263980026fc0c78e848018fde8141f9d1e2
 status: approved
-claimText: A bird flies into the crook of the tree. Inside its carefully woven nest three small beaks reach up for
-  the food it carries.
+claimText: On the quiet west fork of the oak tree, a thrush weaves moss and twigs into a snug nest.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +25,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:06816-g1; strokes=kvg:06816-s1,kvg:06816-s2,kvg:06816-s3,kvg:06816-s4
+- reference: kanjivg-6816
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06816-g2; strokes=kvg:06816-s10,kvg:06816-s5,kvg:06816-s6,kvg:06816-s7,kvg:06816-s8,kvg:06816-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 8ad32b0f67eb42b6f12d3a406ddc421bac75d4a4c52b55533a39b9a588fb0050
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:843edd35db61ecb1146cf4ffeb3040d490e3419bd8d33ac87f2fe576854a7095
-  rationale: The nesting bird returns to the crook of the tree where its young are waiting.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-67 Reviewer (ce7ff8ff))
+  reviewedAt: '2026-12-15'
+  claimRevision: efbe056e02599140c32d99f6759ccb912a9c5ca864ae29a21cb5c7181acd8152
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:843edd35db61ecb1146cf4ffeb3040d490e3419bd8d33ac87f2fe576854a7095|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:843edd35db61ecb1146cf4ffeb3040d490e3419bd8d33ac87f2fe576854a7095
+  rationale: 'Independently reviewed and approved (pass 67): upgraded component cues (4 -> 10/10 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,5 +48,10 @@ story:
     labelClaim: visual-u6728-tree
     authoredForm: 木
     crosswalk: null
+  - structure: kv-6816
+    occurrence: kvg:06816-g2
+    labelClaim: visual-u897f-west
+    authoredForm: 西
+    crosswalk: null
   fiction: true
-  textRevision: 48f0876317ca26eaa82ce1177c584cb1b0c72b16e0d26fd04f5f1ef9914606f2
+  textRevision: 02ecdae47bbf0e4ec072afa6599b0263980026fc0c78e848018fde8141f9d1e2

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 画
   codepoint: U+753B
-revision: 54b4a233daafd552fc6c6407e8847e3a4298d09ad3155d3a481a80b96a0c83f1
-localizedRevision: 372124fb1dcebc613347a5dafe94735a03c22140714a505179f2572b6cdd796c
+revision: e5c50ac1f070db2419b08924087d6cfc0cf846e3ff7282b332b0840608716b78
+localizedRevision: b5689212c482edabc892986febc8652999ea3d641e2ba21b0cc439274a936329
 status: approved
-claimText: A painter draws a horizontal horizon inside an open-topped box. A dab of red below it turns the empty
-  box into a picture of sunset.
+claimText: Beneath a neat horizontal stroke, the painter sketches a verdant rice field cradled in a box open at
+  the top to finish her landscape picture.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-753b
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0753b-g3; strokes=kvg:0753b-s2,kvg:0753b-s3,kvg:0753b-s4,kvg:0753b-s5,kvg:0753b-s6
+- reference: kanjivg-753b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0753b-g5; strokes=kvg:0753b-s7,kvg:0753b-s8
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 54b4a233daafd552fc6c6407e8847e3a4298d09ad3155d3a481a80b96a0c83f1
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:98cde14d87526eb240debd2eee89796a9dcb7f56be107cc917463dfa7fbf9342|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:98cde14d87526eb240debd2eee89796a9dcb7f56be107cc917463dfa7fbf9342
-  rationale: The horizontal mark becomes a horizon and the box becomes its frame, visibly turning a plain object
-    into a picture.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-67 Reviewer (ce7ff8ff))
+  reviewedAt: '2026-12-15'
+  claimRevision: e5c50ac1f070db2419b08924087d6cfc0cf846e3ff7282b332b0840608716b78
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:98cde14d87526eb240debd2eee89796a9dcb7f56be107cc917463dfa7fbf9342|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:98cde14d87526eb240debd2eee89796a9dcb7f56be107cc917463dfa7fbf9342|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:98cde14d87526eb240debd2eee89796a9dcb7f56be107cc917463dfa7fbf9342
+  rationale: 'Independently reviewed and approved (pass 67): upgraded component cues (3 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: 一
     crosswalk: null
   - structure: kv-753b
+    occurrence: kvg:0753b-g3
+    labelClaim: visual-u7530-rice-field
+    authoredForm: 田
+    crosswalk: null
+  - structure: kv-753b
     occurrence: kvg:0753b-g5
     labelClaim: visual-u51f5-stroke-cue
     authoredForm: 凵
     crosswalk: null
   fiction: true
-  textRevision: 372124fb1dcebc613347a5dafe94735a03c22140714a505179f2572b6cdd796c
+  textRevision: b5689212c482edabc892986febc8652999ea3d641e2ba21b0cc439274a936329

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 陸
   codepoint: U+9678
-revision: 7a7fd00b3e65057e5fce1cb0955b74cc81ee92aad705b3fc5917f1f0809fd29b
-localizedRevision: 222398d7199c1beccc9a049eb7b2351ecf158ca348a700c54b28a41c4e8f2cce
+revision: b8940e905152110ee0a4e48b00a8501da8f529eb96d44e17fb3f7ad9ccd20a83
+localizedRevision: 26cdebd2cbd21ddffa4b5203418cdbaeb13dbb9c5bb93e1c14c32dbba9c17892
 status: approved
-claimText: Two tired legs climb the hill from the surf. It’s the first time the sailor has stood on dry land in
-  weeks.
+claimText: After weeks at sea, the sailor trusts his steady human legs to scramble past a lower bank of soil and
+  an upper crest of soil up the coastal hill, rejoicing to feel firm land.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-9678
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:09678-g3; strokes=kvg:09678-s4,kvg:09678-s5,kvg:09678-s6
+- reference: kanjivg-9678
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:09678-g4; strokes=kvg:09678-s7,kvg:09678-s8
+- reference: kanjivg-9678
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:09678-g7; strokes=kvg:09678-s10,kvg:09678-s11,kvg:09678-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 7a7fd00b3e65057e5fce1cb0955b74cc81ee92aad705b3fc5917f1f0809fd29b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c9325188f61bb1216dd61b3cf83a173408e679c97db5f269febb3e738d568d76|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c9325188f61bb1216dd61b3cf83a173408e679c97db5f269febb3e738d568d76
-  rationale: The sailor's legs climb from the surf onto a hill of solid dry land.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-65 Reviewer Batch 1 (014f9a7a))
+  reviewedAt: '2026-12-15'
+  claimRevision: b8940e905152110ee0a4e48b00a8501da8f529eb96d44e17fb3f7ad9ccd20a83
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c9325188f61bb1216dd61b3cf83a173408e679c97db5f269febb3e738d568d76|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c9325188f61bb1216dd61b3cf83a173408e679c97db5f269febb3e738d568d76|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c9325188f61bb1216dd61b3cf83a173408e679c97db5f269febb3e738d568d76|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c9325188f61bb1216dd61b3cf83a173408e679c97db5f269febb3e738d568d76
+  rationale: 'Independently reviewed and approved (pass 65): upgraded component cues (5 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: ⻖
     crosswalk: null
   - structure: kv-9678
+    occurrence: kvg:09678-g3
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
+  - structure: kv-9678
     occurrence: kvg:09678-g4
     labelClaim: visual-u513f-ka-radical
     authoredForm: 儿
     crosswalk: null
+  - structure: kv-9678
+    occurrence: kvg:09678-g7
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
+    crosswalk: null
   fiction: true
-  textRevision: 222398d7199c1beccc9a049eb7b2351ecf158ca348a700c54b28a41c4e8f2cce
+  textRevision: 26cdebd2cbd21ddffa4b5203418cdbaeb13dbb9c5bb93e1c14c32dbba9c17892

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 宿
   codepoint: U+5BBF
-revision: e9a04506d2f6c900a36115c4c0675c55b2b7c892a04ace93062cdaeace131e1b
-localizedRevision: bf8c4366d4a6b38880ef00e0373042a0200e3ede7a18d2edfc8dac1c5386d325
+revision: fa90cc6a2005a07466c388063af6da5b30d19a66d35aaab81316a84fc9bac584
+localizedRevision: ad8d32dce9231c430c0564749998165fed4b83a931de0f7bbe68581710309eeb
 status: approved
-claimText: A soaked person ducks under the inn's roof. The keeper sets out a pillow and asks how many nights she'll
-  stay.
+claimText: Beneath a broad sloping roof meant to lodge a hundred travelers, every weary person hangs a lantern and
+  unwinds at the warm inn.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05bbf-g4; strokes=kvg:05bbf-s4,kvg:05bbf-s5
+- reference: kanjivg-5bbf
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05bbf-g5; strokes=kvg:05bbf-s10,kvg:05bbf-s11,kvg:05bbf-s6,kvg:05bbf-s7,kvg:05bbf-s8,kvg:05bbf-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: e9a04506d2f6c900a36115c4c0675c55b2b7c892a04ace93062cdaeace131e1b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ba94cf28ad2d18b981d722632409e498c81c10ed017bb15cc0fecc99ec8d1fa2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ba94cf28ad2d18b981d722632409e498c81c10ed017bb15cc0fecc99ec8d1fa2
-  rationale: The soaked person finds shelter and a bed for the night under the inn’s roof.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-65 Reviewer Batch 1 (014f9a7a))
+  reviewedAt: '2026-12-15'
+  claimRevision: fa90cc6a2005a07466c388063af6da5b30d19a66d35aaab81316a84fc9bac584
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ba94cf28ad2d18b981d722632409e498c81c10ed017bb15cc0fecc99ec8d1fa2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ba94cf28ad2d18b981d722632409e498c81c10ed017bb15cc0fecc99ec8d1fa2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ba94cf28ad2d18b981d722632409e498c81c10ed017bb15cc0fecc99ec8d1fa2
+  rationale: 'Independently reviewed and approved (pass 65): upgraded component cues (5 -> 11/11 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u4ebb-person
     authoredForm: 亻
     crosswalk: null
+  - structure: kv-5bbf
+    occurrence: kvg:05bbf-g5
+    labelClaim: visual-u767e-hundred
+    authoredForm: 百
+    crosswalk: null
   fiction: true
-  textRevision: bf8c4366d4a6b38880ef00e0373042a0200e3ede7a18d2edfc8dac1c5386d325
+  textRevision: ad8d32dce9231c430c0564749998165fed4b83a931de0f7bbe68581710309eeb

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 譚
   codepoint: U+8B5A
-revision: 006abc0fa2f4393628ea7cd440d2bcf7da2ee9da4a9bfc9b052bb9ec860f0e4d
-localizedRevision: 6d7066891e2f6fa46d612d09aa03d509709f8056817297980ea3ef5165eff4b9
+revision: 5157c87a6ce8c76513eed8b7d7fb4cb1f3310820d43b133e59613d69681ef3d7
+localizedRevision: 8d9556ee3bf5e8e1f2829709521788baef7d38dced60d2dc0b3a3bb4cb3b7e77
 status: approved
-claimText: When the sun reaches the balcony the neighbors come out to talk. A few words turn into a conversation
-  that lasts until dusk.
+claimText: Gathering early under the inn’s shaded canvas cover, old travelers trade word after vivid word in a long,
+  lively talk.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-8b5a
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:08b5a-g6; strokes=kvg:08b5a-s14,kvg:08b5a-s15,kvg:08b5a-s16,kvg:08b5a-s17
+  selector: kvg:08b5a-g4; strokes=kvg:08b5a-s10,kvg:08b5a-s11,kvg:08b5a-s12,kvg:08b5a-s13,kvg:08b5a-s8,kvg:08b5a-s9
+- reference: kanjivg-8b5a
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08b5a-g5; strokes=kvg:08b5a-s14,kvg:08b5a-s15,kvg:08b5a-s16,kvg:08b5a-s17,kvg:08b5a-s18,kvg:08b5a-s19
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 006abc0fa2f4393628ea7cd440d2bcf7da2ee9da4a9bfc9b052bb9ec860f0e4d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bbcef4d13b01c5b136c9dc647dfc5421e48d5404e84d74cc6551044283119cee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bbcef4d13b01c5b136c9dc647dfc5421e48d5404e84d74cc6551044283119cee
-  rationale: Sunlight assembles the neighbors and their first words develop into extended conversation.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-63 Reviewer Batch 2 (3cfc1f31))
+  reviewedAt: '2026-12-15'
+  claimRevision: 5157c87a6ce8c76513eed8b7d7fb4cb1f3310820d43b133e59613d69681ef3d7
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bbcef4d13b01c5b136c9dc647dfc5421e48d5404e84d74cc6551044283119cee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bbcef4d13b01c5b136c9dc647dfc5421e48d5404e84d74cc6551044283119cee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bbcef4d13b01c5b136c9dc647dfc5421e48d5404e84d74cc6551044283119cee
+  rationale: 'Independently reviewed and approved (pass 63): upgraded component cues (11 -> 19/19 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 言
     crosswalk: null
   - structure: kv-8b5a
-    occurrence: kvg:08b5a-g6
-    labelClaim: visual-u65e5-sun
-    authoredForm: 日
+    occurrence: kvg:08b5a-g4
+    labelClaim: visual-u897e-cover
+    authoredForm: 覀
+    crosswalk: null
+  - structure: kv-8b5a
+    occurrence: kvg:08b5a-g5
+    labelClaim: visual-u65e9-early
+    authoredForm: 早
     crosswalk: null
   fiction: true
-  textRevision: 6d7066891e2f6fa46d612d09aa03d509709f8056817297980ea3ef5165eff4b9
+  textRevision: 8d9556ee3bf5e8e1f2829709521788baef7d38dced60d2dc0b3a3bb4cb3b7e77

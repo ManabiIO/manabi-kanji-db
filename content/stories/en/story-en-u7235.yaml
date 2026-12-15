@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 爵
   codepoint: U+7235
-revision: f189c152deb578ba3d72b27d54cd714d684cebf0a60ee410773b2e384c33b7c5
-localizedRevision: 089af8623c6889cd1c1822add6e5ee36727c0dc43bd6d698ce7c1e66c466e41a
+revision: 10f9420e2a19db26a97892b643be0b42df20d21cf10b1f66712dbd5fff7d5d85
+localizedRevision: 20e78f36a2dc0e580658a7ca84285a3c6135b106eaee7e45b24b7063d20ff41d
 status: approved
-claimText: A fisherman drags a royal scroll from his net. It names him baron of the island, down to the last inch
-  of shoreline.
+claimText: Carved at the estate boundary, a falcon’s claw gripping a woven net marks the heraldic crest of the baron
+  who governs every inch of the chartered manor.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,27 @@ evidence:
 - reference: kanjivg-7235
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:07235-g3; strokes=kvg:07235-s5,kvg:07235-s6,kvg:07235-s7,kvg:07235-s8,kvg:07235-s9
+  selector: kvg:07235-g1; strokes=kvg:07235-s1,kvg:07235-s2,kvg:07235-s3,kvg:07235-s4
 - reference: kanjivg-7235
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:07235-g3; strokes=kvg:07235-s5,kvg:07235-s6,kvg:07235-s7,kvg:07235-s8,kvg:07235-s9
+- reference: kanjivg-7235
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07235-g4; strokes=kvg:07235-s10,kvg:07235-s11,kvg:07235-s12,kvg:07235-s13,kvg:07235-s14
+- reference: kanjivg-7235
+  claimField: story.occurrences[3]
   supportType: exact-component-occurrence
   selector: kvg:07235-g5; strokes=kvg:07235-s15,kvg:07235-s16,kvg:07235-s17
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer B
-  reviewedAt: '2026-12-03'
-  claimRevision: f189c152deb578ba3d72b27d54cd714d684cebf0a60ee410773b2e384c33b7c5
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6befeb36f5006511c6ac78a93af83e10ac8c70212f17985e3cfe8d294be13b8c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6befeb36f5006511c6ac78a93af83e10ac8c70212f17985e3cfe8d294be13b8c
-  rationale: The net retrieves the scroll and the exact inch of shoreline clarifies the extent of the baron's grant.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-61 Reviewer Batch 1 (9ec942c2))
+  reviewedAt: '2026-12-15'
+  claimRevision: 10f9420e2a19db26a97892b643be0b42df20d21cf10b1f66712dbd5fff7d5d85
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6befeb36f5006511c6ac78a93af83e10ac8c70212f17985e3cfe8d294be13b8c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6befeb36f5006511c6ac78a93af83e10ac8c70212f17985e3cfe8d294be13b8c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6befeb36f5006511c6ac78a93af83e10ac8c70212f17985e3cfe8d294be13b8c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6befeb36f5006511c6ac78a93af83e10ac8c70212f17985e3cfe8d294be13b8c
+  rationale: 'Independently reviewed and approved (pass 61): upgraded component cues (8 -> 17/17 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,9 +53,19 @@ story:
   targetSelector: character[literal='爵']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-7235
+    occurrence: kvg:07235-g1
+    labelClaim: visual-u2ea4-ka-radical
+    authoredForm: ⺤
+    crosswalk: null
+  - structure: kv-7235
     occurrence: kvg:07235-g3
     labelClaim: visual-u7f52-net
     authoredForm: 罒
+    crosswalk: null
+  - structure: kv-7235
+    occurrence: kvg:07235-g4
+    labelClaim: visual-u826e-boundary
+    authoredForm: 艮
     crosswalk: null
   - structure: kv-7235
     occurrence: kvg:07235-g5
@@ -54,4 +73,4 @@ story:
     authoredForm: 寸
     crosswalk: null
   fiction: true
-  textRevision: 089af8623c6889cd1c1822add6e5ee36727c0dc43bd6d698ce7c1e66c466e41a
+  textRevision: 20e78f36a2dc0e580658a7ca84285a3c6135b106eaee7e45b24b7063d20ff41d

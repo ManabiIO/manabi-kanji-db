@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 刎
   codepoint: U+520E
-revision: b9751d8797485aadf059db53194f2e951688db7633a3cc5a7716f3650e6e3040
-localizedRevision: d2c81cc9b53cf6dc0ccc6804a1acc252eb254f9d4d6dab184f707138fd17d955
+revision: 929c27cc81fc625f503daab9ce7d2e36071a3184b5a4e08d50c345cdb478a4f1
+localizedRevision: 53c92746f147462d14f2323e38588fe4f5c20f6d03ebb2dd01d69f90b0165d9c
 status: approved
-claimText: A hook holds the paper dragon's costume in place. The actor's toy knife decapitates the paper figure
-  and its head drops straight into a basket.
+claimText: The stage manager warns the lead actor he must not miss his cue when swinging the prop knife to decapitate
+  the cardboard dummy.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-520e
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0520e-g2; strokes=kvg:0520e-s1,kvg:0520e-s2
+  selector: kvg:0520e-g1; strokes=kvg:0520e-s1,kvg:0520e-s2,kvg:0520e-s3,kvg:0520e-s4
 - reference: kanjivg-520e
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0520e-g3; strokes=kvg:0520e-s5,kvg:0520e-s6
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: b9751d8797485aadf059db53194f2e951688db7633a3cc5a7716f3650e6e3040
+  reviewer: Antigravity independent editorial reviewer agent (Pass-62 Reviewer Batch 1 (73c73654))
+  reviewedAt: '2026-12-15'
+  claimRevision: 929c27cc81fc625f503daab9ce7d2e36071a3184b5a4e08d50c345cdb478a4f1
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:219e628966f2829f7390e92367438adfa52596a5df538550cd52afe70708daf8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:219e628966f2829f7390e92367438adfa52596a5df538550cd52afe70708daf8
-  rationale: The hook and toy knife produce the paper dragon’s onstage loss of its head.
+  rationale: 'Independently reviewed and approved (pass 62): upgraded component cues (4 -> 6/6 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,9 +45,9 @@ story:
   targetSelector: character[literal='刎']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-520e
-    occurrence: kvg:0520e-g2
-    labelClaim: visual-u52f9-stroke-cue
-    authoredForm: 勹
+    occurrence: kvg:0520e-g1
+    labelClaim: visual-u52ff-must-not
+    authoredForm: 勿
     crosswalk: null
   - structure: kv-520e
     occurrence: kvg:0520e-g3
@@ -54,4 +55,4 @@ story:
     authoredForm: 刂
     crosswalk: null
   fiction: true
-  textRevision: d2c81cc9b53cf6dc0ccc6804a1acc252eb254f9d4d6dab184f707138fd17d955
+  textRevision: 53c92746f147462d14f2323e38588fe4f5c20f6d03ebb2dd01d69f90b0165d9c

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 邸
   codepoint: U+90B8
-revision: d489fd298f01bd10b154fae2240df126ce5a72f1ff4b2329b0a99e172b358efd
-localizedRevision: cfeb6d14382cc0b7d7ed05b394dbd45fcfa5d19017e6b6ffc9576e385652ffcf
+revision: 16810e5b3afdbed94bc90574d3adf326d84a72a6b4c9a8d571bdb664e8783443
+localizedRevision: 35d9a044ef3c18a57dd0c6692c823b89f8a8dce5869dac2c207171b0740903cd
 status: approved
-claimText: The carrier knows the family residence by its surname carved above the gate, the same name on half the
-  village's mail.
+claimText: In the quiet village quarter, the family’s surname stands engraved above a broad marble horizontal stroke
+  at the threshold of their grand residence.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-90b8
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:090b8-g4; strokes=kvg:090b8-s6,kvg:090b8-s7,kvg:090b8-s8
+  selector: kvg:090b8-g2; strokes=kvg:090b8-s1,kvg:090b8-s2,kvg:090b8-s3,kvg:090b8-s4
 - reference: kanjivg-90b8
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:090b8-g2; strokes=kvg:090b8-s1,kvg:090b8-s2,kvg:090b8-s3,kvg:090b8-s4
+  selector: kvg:090b8-g3; strokes=kvg:090b8-s5
+- reference: kanjivg-90b8
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:090b8-g4; strokes=kvg:090b8-s6,kvg:090b8-s7,kvg:090b8-s8
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: d489fd298f01bd10b154fae2240df126ce5a72f1ff4b2329b0a99e172b358efd
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:553d77ab09712d04c119c7f9ce697629f93d2d05799ecdf32bb0a4f676517d68|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:553d77ab09712d04c119c7f9ce697629f93d2d05799ecdf32bb0a4f676517d68
-  rationale: The surname identifies a family residence among the village’s other addresses.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-62 Reviewer Batch 1 (73c73654))
+  reviewedAt: '2026-12-15'
+  claimRevision: 16810e5b3afdbed94bc90574d3adf326d84a72a6b4c9a8d571bdb664e8783443
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:553d77ab09712d04c119c7f9ce697629f93d2d05799ecdf32bb0a4f676517d68|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:553d77ab09712d04c119c7f9ce697629f93d2d05799ecdf32bb0a4f676517d68|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:553d77ab09712d04c119c7f9ce697629f93d2d05799ecdf32bb0a4f676517d68
+  rationale: 'Independently reviewed and approved (pass 62): upgraded component cues (7 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='邸']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-90b8
-    occurrence: kvg:090b8-g4
-    labelClaim: visual-u2ecf-ka-radical
-    authoredForm: ⻏
-    crosswalk: null
-  - structure: kv-90b8
     occurrence: kvg:090b8-g2
     labelClaim: visual-u6c0f-surname
     authoredForm: 氏
     crosswalk: null
+  - structure: kv-90b8
+    occurrence: kvg:090b8-g3
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-90b8
+    occurrence: kvg:090b8-g4
+    labelClaim: visual-u2ecf-ka-radical
+    authoredForm: ⻏
+    crosswalk: null
   fiction: true
-  textRevision: cfeb6d14382cc0b7d7ed05b394dbd45fcfa5d19017e6b6ffc9576e385652ffcf
+  textRevision: 35d9a044ef3c18a57dd0c6692c823b89f8a8dce5869dac2c207171b0740903cd

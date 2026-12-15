@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 喧
   codepoint: U+55A7
-revision: edbfb7349d376e576455173f3ecc85aaf7171a6b9d4b6ece0c1ef35ba0b5fdd9
-localizedRevision: 8a245e505b86bb53bf11d4672a70b1975c3d7b30c34e347db7d6b166c558834b
+revision: 164ec14db29ec96a12f6eae3858385d6a8719aa9e02d141514ae6cc77a8ac709
+localizedRevision: f873579ff3ad0dae47f0b68d70b00c89e02f146c5ae00823a67904452dc4f651
 status: approved
-claimText: The roof rattles as a hundred mouths sing below it. On the street, even the neighbors hear the noisy
-  rehearsal.
+claimText: Under the wide market roof, vendors shout with open mouths across the whole span of the hall until the
+  arcade grows fiercely noisy.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:055a7-g3; strokes=kvg:055a7-s4,kvg:055a7-s5,kvg:055a7-s6
+- reference: kanjivg-55a7
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:055a7-g5; strokes=kvg:055a7-s10,kvg:055a7-s11,kvg:055a7-s12,kvg:055a7-s7,kvg:055a7-s8,kvg:055a7-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: edbfb7349d376e576455173f3ecc85aaf7171a6b9d4b6ece0c1ef35ba0b5fdd9
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4836887c22373a0a5b021919b747173776a0dcf0fb6dea3e86db2c181eb2181e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4836887c22373a0a5b021919b747173776a0dcf0fb6dea3e86db2c181eb2181e
-  rationale: All the mouths under the roof collectively make enough noise for neighbors on the street to notice.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-63 Reviewer Batch 2 (3cfc1f31))
+  reviewedAt: '2026-12-15'
+  claimRevision: 164ec14db29ec96a12f6eae3858385d6a8719aa9e02d141514ae6cc77a8ac709
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4836887c22373a0a5b021919b747173776a0dcf0fb6dea3e86db2c181eb2181e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4836887c22373a0a5b021919b747173776a0dcf0fb6dea3e86db2c181eb2181e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4836887c22373a0a5b021919b747173776a0dcf0fb6dea3e86db2c181eb2181e
+  rationale: 'Independently reviewed and approved (pass 63): upgraded component cues (6 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u5b80-roof
     authoredForm: 宀
     crosswalk: null
+  - structure: kv-55a7
+    occurrence: kvg:055a7-g5
+    labelClaim: visual-u4e98-span
+    authoredForm: 亘
+    crosswalk: null
   fiction: true
-  textRevision: 8a245e505b86bb53bf11d4672a70b1975c3d7b30c34e347db7d6b166c558834b
+  textRevision: f873579ff3ad0dae47f0b68d70b00c89e02f146c5ae00823a67904452dc4f651

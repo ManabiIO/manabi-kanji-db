@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 延
   codepoint: U+5EF6
-revision: ebd1e6abffc31ea0de1eda95704b9d374a4676badaf4c1541932bd167cc4d764
-localizedRevision: 75d69dfba32e5160ee134c86c59f7482f44548182e7f996e66a40a3636071d15
+revision: 6ea9162c8e41eb1e2ddb2904ae943d86d64544fb91f74b3e7375eb494ee839a1
+localizedRevision: 1d59b7744d4265109bdf911fdcd157892aff0a53694abe0f5bfa33d981fd2913
 status: approved
-claimText: A child keeps adding stops to the route because each one prolongs the ride. At the last stop, the conductor
-  lets her ring the bell herself.
+claimText: With the pacing correct, the soloist begins to stretch the final violin note softly across the hall to
+  prolong the hush.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +25,19 @@ evidence:
 - reference: kanjivg-5ef6
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05ef6-g3; strokes=kvg:05ef6-s2,kvg:05ef6-s3,kvg:05ef6-s4,kvg:05ef6-s5
+  selector: kvg:05ef6-g1; strokes=kvg:05ef6-s1,kvg:05ef6-s2,kvg:05ef6-s3,kvg:05ef6-s4,kvg:05ef6-s5
+- reference: kanjivg-5ef6
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05ef6-g5; strokes=kvg:05ef6-s6,kvg:05ef6-s7,kvg:05ef6-s8
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: ebd1e6abffc31ea0de1eda95704b9d374a4676badaf4c1541932bd167cc4d764
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7be1f701f3e4b2b2f41bb8d069f503c3bbb9066c5d765a66239165f91577f86a
-  rationale: Adding stops lengthens a route the child explicitly wants to prolong.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-63 Reviewer Batch 1 (0d22480d))
+  reviewedAt: '2026-12-15'
+  claimRevision: 6ea9162c8e41eb1e2ddb2904ae943d86d64544fb91f74b3e7375eb494ee839a1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7be1f701f3e4b2b2f41bb8d069f503c3bbb9066c5d765a66239165f91577f86a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7be1f701f3e4b2b2f41bb8d069f503c3bbb9066c5d765a66239165f91577f86a
+  rationale: 'Independently reviewed and approved (pass 63): upgraded component cues (4 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -40,9 +45,14 @@ story:
   targetSelector: character[literal='延']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5ef6
-    occurrence: kvg:05ef6-g3
-    labelClaim: visual-u6b62-radical-cue
-    authoredForm: 止
+    occurrence: kvg:05ef6-g1
+    labelClaim: visual-u6b63-correct
+    authoredForm: 正
+    crosswalk: null
+  - structure: kv-5ef6
+    occurrence: kvg:05ef6-g5
+    labelClaim: visual-u5ef4-ka-radical
+    authoredForm: 廴
     crosswalk: null
   fiction: true
-  textRevision: 75d69dfba32e5160ee134c86c59f7482f44548182e7f996e66a40a3636071d15
+  textRevision: 1d59b7744d4265109bdf911fdcd157892aff0a53694abe0f5bfa33d981fd2913

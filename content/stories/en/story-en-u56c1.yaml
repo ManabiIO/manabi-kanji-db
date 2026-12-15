@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 囁
   codepoint: U+56C1
-revision: 289eecce45599390bc6bead1b750c7150ab7ff4088a7a6a5405820fa0a23356d
-localizedRevision: 732dc4b79a17b37c8f1e376f727b232048d7893b1a82f5affab669115cdddfa6
+revision: a358b606ff95af4def7bfb106417caa520925f1610a87776321ea88ada5338a8
+localizedRevision: 2fc93b93d925ad2f3fd53aa6b1c0ede1f05786eedf61e294e04d91e310e4e4dc
 status: approved
-claimText: A mouth comes near my ear to whisper the answer. Nobody across the table hears it, even after I repeat
-  the number to myself.
+claimText: In the quiet parlor, leaning her mouth close across the bench, the storyteller watches an upper ear,
+  a front ear, and a rear ear tilt toward her to catch a hushed whisper.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,22 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:056c1-g3; strokes=kvg:056c1-s4,kvg:056c1-s5,kvg:056c1-s6,kvg:056c1-s7,kvg:056c1-s8,kvg:056c1-s9
+- reference: kanjivg-56c1
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:056c1-g5; strokes=kvg:056c1-s10,kvg:056c1-s11,kvg:056c1-s12,kvg:056c1-s13,kvg:056c1-s14,kvg:056c1-s15
+- reference: kanjivg-56c1
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:056c1-g6; strokes=kvg:056c1-s16,kvg:056c1-s17,kvg:056c1-s18,kvg:056c1-s19,kvg:056c1-s20,kvg:056c1-s21
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 289eecce45599390bc6bead1b750c7150ab7ff4088a7a6a5405820fa0a23356d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4653a9c507e3bfed27db9930527f926d2b8c4d9c518c9e160a8ae9cca8d55c3b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4653a9c507e3bfed27db9930527f926d2b8c4d9c518c9e160a8ae9cca8d55c3b
-  rationale: The mouth moves the answer directly to the ear while people only a short distance away hear nothing.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-66 Reviewer Batch 1 (9ccc73a5))
+  reviewedAt: '2026-12-15'
+  claimRevision: a358b606ff95af4def7bfb106417caa520925f1610a87776321ea88ada5338a8
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4653a9c507e3bfed27db9930527f926d2b8c4d9c518c9e160a8ae9cca8d55c3b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4653a9c507e3bfed27db9930527f926d2b8c4d9c518c9e160a8ae9cca8d55c3b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4653a9c507e3bfed27db9930527f926d2b8c4d9c518c9e160a8ae9cca8d55c3b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4653a9c507e3bfed27db9930527f926d2b8c4d9c518c9e160a8ae9cca8d55c3b
+  rationale: 'Independently reviewed and approved (pass 66): upgraded component cues (9 -> 21/21 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +62,15 @@ story:
     labelClaim: visual-u8033-ear
     authoredForm: 耳
     crosswalk: null
+  - structure: kv-56c1
+    occurrence: kvg:056c1-g5
+    labelClaim: visual-u8033-ear
+    authoredForm: 耳
+    crosswalk: null
+  - structure: kv-56c1
+    occurrence: kvg:056c1-g6
+    labelClaim: visual-u8033-ear
+    authoredForm: 耳
+    crosswalk: null
   fiction: true
-  textRevision: 732dc4b79a17b37c8f1e376f727b232048d7893b1a82f5affab669115cdddfa6
+  textRevision: 2fc93b93d925ad2f3fd53aa6b1c0ede1f05786eedf61e294e04d91e310e4e4dc

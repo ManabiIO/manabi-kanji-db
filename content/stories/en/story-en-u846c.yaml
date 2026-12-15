@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 葬
   codepoint: U+846C
-revision: 2314014aef5f74869aab1849638a4dc270b95c229b9215218a736bd61ce1383a
-localizedRevision: c3994d70395bd0c98d31ed7b903355f7252beca8ef5bb173f983d69ec6734020
+revision: ef7f4b5248ec2205396f1e6e9037b10d3542f30d55fc10f092749e0b65bcdbd2
+localizedRevision: a527c0278daf854461c5599ac3d8059381fb710451001ac6e63d0b9701e355b1
 status: approved
-claimText: We bury the robin beneath the grass at the edge of the garden. Everyone folds their hands while the youngest
-  lays a flower on top.
+claimText: In the quiet evening, mourners pause with folded hands beside a slate marker bearing a chalked horizontal
+  stroke and an antique bronze spoon as they prepare to bury the urn beneath uncut grass.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,27 @@ evidence:
 - reference: kanjivg-846c
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0846c-g5; strokes=kvg:0846c-s4
+- reference: kanjivg-846c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0846c-g6; strokes=kvg:0846c-s5,kvg:0846c-s6,kvg:0846c-s7
+- reference: kanjivg-846c
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:0846c-g7; strokes=kvg:0846c-s8,kvg:0846c-s9
+- reference: kanjivg-846c
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
   selector: kvg:0846c-g8; strokes=kvg:0846c-s10,kvg:0846c-s11,kvg:0846c-s12
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer D
-  reviewedAt: '2026-12-03'
-  claimRevision: 2314014aef5f74869aab1849638a4dc270b95c229b9215218a736bd61ce1383a
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cb25c99b0eb39a2adfa7bfaf69952e6f85e6db421dfb425b0be3e83d4262968e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cb25c99b0eb39a2adfa7bfaf69952e6f85e6db421dfb425b0be3e83d4262968e
-  rationale: The grass covers the buried bird, and the folded hands mark a burial rather than simply hiding it.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-65 Reviewer Batch 1 (014f9a7a))
+  reviewedAt: '2026-12-15'
+  claimRevision: ef7f4b5248ec2205396f1e6e9037b10d3542f30d55fc10f092749e0b65bcdbd2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cb25c99b0eb39a2adfa7bfaf69952e6f85e6db421dfb425b0be3e83d4262968e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cb25c99b0eb39a2adfa7bfaf69952e6f85e6db421dfb425b0be3e83d4262968e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cb25c99b0eb39a2adfa7bfaf69952e6f85e6db421dfb425b0be3e83d4262968e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cb25c99b0eb39a2adfa7bfaf69952e6f85e6db421dfb425b0be3e83d4262968e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cb25c99b0eb39a2adfa7bfaf69952e6f85e6db421dfb425b0be3e83d4262968e
+  rationale: 'Independently reviewed and approved (pass 65): upgraded component cues (6 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +62,24 @@ story:
     authoredForm: 艹
     crosswalk: null
   - structure: kv-846c
+    occurrence: kvg:0846c-g5
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-846c
+    occurrence: kvg:0846c-g6
+    labelClaim: visual-u5915-evening
+    authoredForm: 夕
+    crosswalk: null
+  - structure: kv-846c
+    occurrence: kvg:0846c-g7
+    labelClaim: visual-u5315-spoon
+    authoredForm: 匕
+    crosswalk: null
+  - structure: kv-846c
     occurrence: kvg:0846c-g8
     labelClaim: visual-u5efe-ka-radical
     authoredForm: 廾
     crosswalk: null
   fiction: true
-  textRevision: c3994d70395bd0c98d31ed7b903355f7252beca8ef5bb173f983d69ec6734020
+  textRevision: a527c0278daf854461c5599ac3d8059381fb710451001ac6e63d0b9701e355b1

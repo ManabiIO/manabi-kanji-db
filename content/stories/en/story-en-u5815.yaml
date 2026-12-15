@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 堕
   codepoint: U+5815
-revision: 46cb9c09ab2111712e936a3007b95cfc70c0903c59ab9d7bf2a2e750f403a4bf
-localizedRevision: fe37c16e49fa8c88eb18926548f3834df2d93b84286dd8a4db7b1705216c2dc4
+revision: bebc2971c0a89553e7850d83f152d61f1f9c7d2562e0b5373d49400ab143a509
+localizedRevision: 76a90450a551625d902b8792d88d12548945563798fc2222a254734e1bc1eeff
 status: approved
-claimText: Days of heavy rain strip loose soil from the steep hill until the neat terraced orchard collapses. Left
-  untended, the once-prized orchard degenerates into a muddy tangle of weeds.
+claimText: Neglected terraces on the steep hill now have crumbling embankments that collapse into loose soil as
+  the prized orchard starts to degenerate.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-5815
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05815-g3; strokes=kvg:05815-s4,kvg:05815-s5,kvg:05815-s6,kvg:05815-s7,kvg:05815-s8,kvg:05815-s9
+- reference: kanjivg-5815
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05815-g5; strokes=kvg:05815-s10,kvg:05815-s11,kvg:05815-s12
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 3)
-  reviewedAt: '2026-12-14'
-  claimRevision: 46cb9c09ab2111712e936a3007b95cfc70c0903c59ab9d7bf2a2e750f403a4bf
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d2accb9c10d335b272d09c158dc6ddf03252b328c2ab7fff26c084ef016bca9f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d2accb9c10d335b272d09c158dc6ddf03252b328c2ab7fff26c084ef016bca9f
-  rationale: Fixes the verb frame and orchard/garden mismatch, with rain stripping soil from the steep hill to causally
-    drive the orchard's collapse and degeneration.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-65 Reviewer Batch 1 (014f9a7a))
+  reviewedAt: '2026-12-15'
+  claimRevision: bebc2971c0a89553e7850d83f152d61f1f9c7d2562e0b5373d49400ab143a509
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d2accb9c10d335b272d09c158dc6ddf03252b328c2ab7fff26c084ef016bca9f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d2accb9c10d335b272d09c158dc6ddf03252b328c2ab7fff26c084ef016bca9f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d2accb9c10d335b272d09c158dc6ddf03252b328c2ab7fff26c084ef016bca9f
+  rationale: 'Independently reviewed and approved (pass 65): upgraded component cues (6 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: ⻖
     crosswalk: null
   - structure: kv-5815
+    occurrence: kvg:05815-g3
+    labelClaim: visual-u6709-have
+    authoredForm: 有
+    crosswalk: null
+  - structure: kv-5815
     occurrence: kvg:05815-g5
     labelClaim: visual-u571f-soil
     authoredForm: 土
     crosswalk: null
   fiction: true
-  textRevision: fe37c16e49fa8c88eb18926548f3834df2d93b84286dd8a4db7b1705216c2dc4
+  textRevision: 76a90450a551625d902b8792d88d12548945563798fc2222a254734e1bc1eeff

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 寡
   codepoint: U+5BE1
-revision: 1fafd3ee7b1b176b6bdf7ea831386464d07857f3c306d60d7f27d77b8b56a781
-localizedRevision: 32df193a6d54467be08db7f1105fe91555e0f0cd414f86db482b1c7d5c028ce6
+revision: 86f3b127397b8b3f65e908c017c2217988351d7e4922e30ea86e971f3b994bf4
+localizedRevision: 107256ad5a5018c72cc24ecd12aa82374d278369340ef3b340b74645aedcd1e7
 status: approved
-claimText: We divide the roof tiles between two sheds. So few are left for the second roof that the pigeons have
-  to huddle together.
+claimText: Baking for her quiet self beneath the cottage roof, the potter has no need to divide the remaining loaves
+  because so few guests gather at her bench.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-5be1
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05be1-g4; strokes=kvg:05be1-s10,kvg:05be1-s5,kvg:05be1-s6,kvg:05be1-s7,kvg:05be1-s8,kvg:05be1-s9
+- reference: kanjivg-5be1
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05be1-g6; strokes=kvg:05be1-s11,kvg:05be1-s12,kvg:05be1-s13,kvg:05be1-s14
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 1fafd3ee7b1b176b6bdf7ea831386464d07857f3c306d60d7f27d77b8b56a781
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1051c81e223c90724d3d4cd3619365725d2aecf42a9c83c5e19328a0169c11d7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1051c81e223c90724d3d4cd3619365725d2aecf42a9c83c5e19328a0169c11d7
-  rationale: Dividing the roof tiles leaves too few to cover the second shed, a shortfall the huddled pigeons make
-    visible.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-64 Reviewer Batch 1 (734396b8))
+  reviewedAt: '2026-12-15'
+  claimRevision: 86f3b127397b8b3f65e908c017c2217988351d7e4922e30ea86e971f3b994bf4
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1051c81e223c90724d3d4cd3619365725d2aecf42a9c83c5e19328a0169c11d7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1051c81e223c90724d3d4cd3619365725d2aecf42a9c83c5e19328a0169c11d7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1051c81e223c90724d3d4cd3619365725d2aecf42a9c83c5e19328a0169c11d7
+  rationale: 'Independently reviewed and approved (pass 64): upgraded component cues (7 -> 13/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: 宀
     crosswalk: null
   - structure: kv-5be1
+    occurrence: kvg:05be1-g4
+    labelClaim: visual-u81ea-radical-cue
+    authoredForm: 自
+    crosswalk: null
+  - structure: kv-5be1
     occurrence: kvg:05be1-g6
     labelClaim: visual-u5206-divide
     authoredForm: 分
     crosswalk: null
   fiction: true
-  textRevision: 32df193a6d54467be08db7f1105fe91555e0f0cd414f86db482b1c7d5c028ce6
+  textRevision: 107256ad5a5018c72cc24ecd12aa82374d278369340ef3b340b74645aedcd1e7

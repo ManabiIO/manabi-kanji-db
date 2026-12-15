@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 幹
   codepoint: U+5E79
-revision: 4f3c17f2a5c770508766bf96cc5264917f5a537b3dc79eef3de03fbdb5ddc0cd
-localizedRevision: 93dd4683709b211a0288a65d28896cba111e350c3b9891e19ec32ae1fc69f187
+revision: d916aab8858fff885cad60b350921c35d82e2b1f86a6e2d16e6761b3bb2f7132
+localizedRevision: 2769036680449b38107b9147f03efb8c3acda691121c5abfb73beebed105f16e
 status: approved
-claimText: A person taps the dry bark of a fallen tree trunk. It sounds hollow, and a squirrel peers out of one
-  end.
+claimText: Where the sun gleams between the crosses of the orchard trellis, a weary person leans against the dry,
+  furrowed bark of an ancient tree trunk.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author B
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,24 +25,34 @@ evidence:
 - reference: kanjivg-5e79
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05e79-g8; strokes=kvg:05e79-s10,kvg:05e79-s9
+  selector: kvg:05e79-g1; strokes=kvg:05e79-s1,kvg:05e79-s2,kvg:05e79-s3,kvg:05e79-s4,kvg:05e79-s5,kvg:05e79-s6,kvg:05e79-s7,kvg:05e79-s8
 - reference: kanjivg-5e79
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05e79-g8; strokes=kvg:05e79-s10,kvg:05e79-s9
+- reference: kanjivg-5e79
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:05e79-g9; strokes=kvg:05e79-s11,kvg:05e79-s12,kvg:05e79-s13
 review:
   state: approved
-  reviewer: OpenAI Codex (/root)
-  reviewedAt: '2026-12-03T21:39:27.736Z'
-  claimRevision: 4f3c17f2a5c770508766bf96cc5264917f5a537b3dc79eef3de03fbdb5ddc0cd
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9462d650d5585f13d46bfc8f71bc113bdbcbaf8b15d7d0fe2b9febe9b3067926|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9462d650d5585f13d46bfc8f71bc113bdbcbaf8b15d7d0fe2b9febe9b3067926
-  rationale: Tapping the dry tree trunk reveals the squirrel's hollow shelter.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-61 Reviewer Batch 2 (8ab594db))
+  reviewedAt: '2026-12-15'
+  claimRevision: d916aab8858fff885cad60b350921c35d82e2b1f86a6e2d16e6761b3bb2f7132
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9462d650d5585f13d46bfc8f71bc113bdbcbaf8b15d7d0fe2b9febe9b3067926|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9462d650d5585f13d46bfc8f71bc113bdbcbaf8b15d7d0fe2b9febe9b3067926|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9462d650d5585f13d46bfc8f71bc113bdbcbaf8b15d7d0fe2b9febe9b3067926
+  rationale: 'Independently reviewed and approved (pass 61): upgraded component cues (5 -> 13/13 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='幹']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-5e79
+    occurrence: kvg:05e79-g1
+    labelClaim: visual-u2099d-sun-between-crosses
+    authoredForm: 𠦝
+    crosswalk: null
   - structure: kv-5e79
     occurrence: kvg:05e79-g8
     labelClaim: visual-u4eba-person
@@ -54,4 +64,4 @@ story:
     authoredForm: 干
     crosswalk: null
   fiction: true
-  textRevision: 93dd4683709b211a0288a65d28896cba111e350c3b9891e19ec32ae1fc69f187
+  textRevision: 2769036680449b38107b9147f03efb8c3acda691121c5abfb73beebed105f16e

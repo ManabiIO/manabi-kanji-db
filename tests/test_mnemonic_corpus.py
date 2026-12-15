@@ -166,6 +166,41 @@ class CorpusScreenTests(unittest.TestCase):
         }
         self.assertEqual(unexpected, {}, f"unexpected duplicate English visual-name texts: {unexpected}")
 
+    def test_approved_english_stories_reference_approved_labels_and_avoid_compound_self_binding(self):
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        root = Path(__file__).resolve().parents[1]
+        approved_labels = {
+            claim["id"]
+            for path in sorted((root / "content/labels").glob("*.yaml"))
+            for claim in (load(path),)
+            if claim["status"] == "approved" and claim.get("locale") == "en" and claim.get("kind") == "visual-name"
+        }
+        allowed_root_self_bindings = set(
+            "一乙二人入八几刀力匕十卜又口土士夕大女子寸小尸山川工己巳巾弓心戸手斤日曰月木欠止毛氏水火父片牛王瓦生用田皮皿目示竹米糸缶羊耳肉臣臼舟良西身車金長門雨非面食"
+            "井尺巨巴才母玉甘由甲酉首"
+        )
+        missing_labels = []
+        unexpected_root_bindings = []
+        for path in sorted((root / "content/stories/en").glob("*.yaml")):
+            claim = load(path)
+            if claim["status"] != "approved":
+                continue
+            literal = claim["subject"]["literal"]
+            root_id = f"kvg:{ord(literal):05x}"
+            for occ in claim["story"]["occurrences"]:
+                if occ["labelClaim"] not in approved_labels:
+                    missing_labels.append((literal, occ["labelClaim"]))
+                if occ["occurrence"] == root_id and literal not in allowed_root_self_bindings:
+                    unexpected_root_bindings.append(literal)
+        self.assertEqual(missing_labels, [], f"stories referencing unapproved/missing visual labels: {missing_labels}")
+        self.assertEqual(
+            unexpected_root_bindings,
+            [],
+            f"unexpected root self-binding on stories outside frozen primitives: {unexpected_root_bindings}",
+        )
+
     def test_compare_visible_cues_only_to_the_same_groups_meaning(self):
         left, right = self.card["cues"]
         self.assertEqual((left["label"], left["meaningLabel"]), ("tree", "wood"))

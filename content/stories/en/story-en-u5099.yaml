@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 備
   codepoint: U+5099
-revision: 214da82828345eefa9bd8208d1c22ecfaed36b43669173f775f12bdf499bd157
-localizedRevision: eb590bff74414143338f57032ef9d046b1c139c7ebdd419b7c6f79e13f99aa77
+revision: 703263ba9b483df339014caaf5babada1c121d690f1c87bc720571e0af666089
+localizedRevision: 368ee5c8bb2c7a6b397721e55600c30ef9f746a370b10bbaa39c46074d72fa1f
 status: approved
-claimText: Before the barefoot climber sets out, I equip her with sandals woven from grass. She wiggles her toes
-  through the blades.
+claimText: Before setting out beneath the cliff through thick grass, every person packs spare rations for emergency
+  use so the expedition is ready to equip the whole outpost.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,14 +30,22 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05099-g3; strokes=kvg:05099-s3,kvg:05099-s4,kvg:05099-s5
+- reference: kanjivg-5099
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05099-g4; strokes=kvg:05099-s6,kvg:05099-s7
+- reference: kanjivg-5099
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:05099-g5; strokes=kvg:05099-s10,kvg:05099-s11,kvg:05099-s12,kvg:05099-s8,kvg:05099-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 214da82828345eefa9bd8208d1c22ecfaed36b43669173f775f12bdf499bd157
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:73e212febcbd007282ac65c11ae000c5469bb770a250c20e46d7081489cca339|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:73e212febcbd007282ac65c11ae000c5469bb770a250c20e46d7081489cca339
-  rationale: The barefoot climber receives grass sandals as equipment before setting out, so both cues enable the
-    preparation.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-64 Reviewer Batch 1 (734396b8))
+  reviewedAt: '2026-12-15'
+  claimRevision: 703263ba9b483df339014caaf5babada1c121d690f1c87bc720571e0af666089
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:73e212febcbd007282ac65c11ae000c5469bb770a250c20e46d7081489cca339|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:73e212febcbd007282ac65c11ae000c5469bb770a250c20e46d7081489cca339|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:73e212febcbd007282ac65c11ae000c5469bb770a250c20e46d7081489cca339|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:73e212febcbd007282ac65c11ae000c5469bb770a250c20e46d7081489cca339
+  rationale: 'Independently reviewed and approved (pass 64): upgraded component cues (5 -> 12/12 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -54,5 +62,15 @@ story:
     labelClaim: visual-u8279-grass
     authoredForm: 艹
     crosswalk: null
+  - structure: kv-5099
+    occurrence: kvg:05099-g4
+    labelClaim: visual-u5382-cliff
+    authoredForm: 厂
+    crosswalk: null
+  - structure: kv-5099
+    occurrence: kvg:05099-g5
+    labelClaim: visual-u7528-radical-cue
+    authoredForm: 用
+    crosswalk: null
   fiction: true
-  textRevision: eb590bff74414143338f57032ef9d046b1c139c7ebdd419b7c6f79e13f99aa77
+  textRevision: 368ee5c8bb2c7a6b397721e55600c30ef9f746a370b10bbaa39c46074d72fa1f

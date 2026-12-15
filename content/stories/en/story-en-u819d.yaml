@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 膝
   codepoint: U+819D
-revision: 8ab396eb1c1b1b713531e9d15ba22f557c7fead4b1776ca80d88221b6b5c4e7c
-localizedRevision: 31778a9b169914fb36bdf054cef8a283c290de3148fc85c7013fee7ddbc313f3
+revision: dc1cf1dee18d38e2973847c1132b8177f56fbc0651dbd1a2ae3565801c8231c5
+localizedRevision: 8d4f1f01a1e2577f0f1efd054a8194cc312614ebc2f71d6fc2c68fc914b65f84
 status: approved
-claimText: The climber strikes her knee against a tree branch. She rolls up her trouser leg to check whether the
-  flesh has bruised.
+claimText: Kneeling beside a mossy tree root to splash cool stream water over his bruised flesh, the hiker eases
+  his aching knee.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0819d-g3; strokes=kvg:0819d-s5,kvg:0819d-s6,kvg:0819d-s7,kvg:0819d-s8
+- reference: kanjivg-819d
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0819d-g4; strokes=kvg:0819d-s11,kvg:0819d-s12,kvg:0819d-s13,kvg:0819d-s14,kvg:0819d-s15
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer D
-  reviewedAt: '2026-12-03'
-  claimRevision: 8ab396eb1c1b1b713531e9d15ba22f557c7fead4b1776ca80d88221b6b5c4e7c
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:68f878cd429b8738dd405388c600c8e21e5772c83a43b597447ab4bb04193132|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:68f878cd429b8738dd405388c600c8e21e5772c83a43b597447ab4bb04193132
-  rationale: The tree branch strikes the knee and the exposed flesh makes the exact part of the leg clear.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-65 Reviewer Batch 2 (72d983ef))
+  reviewedAt: '2026-12-15'
+  claimRevision: dc1cf1dee18d38e2973847c1132b8177f56fbc0651dbd1a2ae3565801c8231c5
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:68f878cd429b8738dd405388c600c8e21e5772c83a43b597447ab4bb04193132|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:68f878cd429b8738dd405388c600c8e21e5772c83a43b597447ab4bb04193132|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:68f878cd429b8738dd405388c600c8e21e5772c83a43b597447ab4bb04193132
+  rationale: 'Independently reviewed and approved (pass 65): upgraded component cues (8 -> 13/15 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u6728-tree
     authoredForm: 木
     crosswalk: null
+  - structure: kv-819d
+    occurrence: kvg:0819d-g4
+    labelClaim: visual-u6c3a-ka-radical
+    authoredForm: 氺
+    crosswalk: null
   fiction: true
-  textRevision: 31778a9b169914fb36bdf054cef8a283c290de3148fc85c7013fee7ddbc313f3
+  textRevision: 8d4f1f01a1e2577f0f1efd054a8194cc312614ebc2f71d6fc2c68fc914b65f84

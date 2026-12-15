@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 隙
   codepoint: U+9699
-revision: e5d553f6b550d217b2410608081dcf34164ccf94d385e05e4dbf3cb7403a3c3b
-localizedRevision: 9408abc19098e0ef792e931c073e50da2c565d5a2c306a3605ec078eaae095b5
+revision: 5d8d03330143be464fefad0e81ad60a85d68a83a98c8cac7b572f63a2e064e79
+localizedRevision: 7011e1ab99c704d3b62faf5c2640972f5037a50fa7a984e5fb092fc3fad3a053
 status: approved
-claimText: A shaft of sun slips into a crevice in the hill. From below I can see one bright seam in the dark rock.
+claimText: Along the steep hill, a small shaft of sun slips past a small ledge into a narrow crevice.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,18 +24,27 @@ evidence:
 - reference: kanjivg-9699
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09699-g4; strokes=kvg:09699-s10,kvg:09699-s7,kvg:09699-s8,kvg:09699-s9
+  selector: kvg:09699-g1; strokes=kvg:09699-s1,kvg:09699-s2,kvg:09699-s3
 - reference: kanjivg-9699
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09699-g1; strokes=kvg:09699-s1,kvg:09699-s2,kvg:09699-s3
+  selector: kvg:09699-g3; strokes=kvg:09699-s4,kvg:09699-s5,kvg:09699-s6
+- reference: kanjivg-9699
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09699-g4; strokes=kvg:09699-s10,kvg:09699-s7,kvg:09699-s8,kvg:09699-s9
+- reference: kanjivg-9699
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:09699-g5; strokes=kvg:09699-s11,kvg:09699-s12,kvg:09699-s13
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer D
-  reviewedAt: '2026-12-03'
-  claimRevision: e5d553f6b550d217b2410608081dcf34164ccf94d385e05e4dbf3cb7403a3c3b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dad69eb8849ca20e1b00e2218976b1f351aabad56360834b9df2d792a0ac43a3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dad69eb8849ca20e1b00e2218976b1f351aabad56360834b9df2d792a0ac43a3
-  rationale: Sunlight enters through a single narrow cleft in the hill and picks out the crevice.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-64 Reviewer Batch 2 (80e35c6e))
+  reviewedAt: '2026-12-15'
+  claimRevision: 5d8d03330143be464fefad0e81ad60a85d68a83a98c8cac7b572f63a2e064e79
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dad69eb8849ca20e1b00e2218976b1f351aabad56360834b9df2d792a0ac43a3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dad69eb8849ca20e1b00e2218976b1f351aabad56360834b9df2d792a0ac43a3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dad69eb8849ca20e1b00e2218976b1f351aabad56360834b9df2d792a0ac43a3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:dad69eb8849ca20e1b00e2218976b1f351aabad56360834b9df2d792a0ac43a3
+  rationale: 'Independently reviewed and approved (pass 64): upgraded component cues (7 -> 13/13 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -43,14 +52,24 @@ story:
   targetSelector: character[literal='隙']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9699
+    occurrence: kvg:09699-g1
+    labelClaim: visual-u2ed6-ka-radical
+    authoredForm: ⻖
+    crosswalk: null
+  - structure: kv-9699
+    occurrence: kvg:09699-g3
+    labelClaim: visual-u5c0f-radical-cue
+    authoredForm: 小
+    crosswalk: null
+  - structure: kv-9699
     occurrence: kvg:09699-g4
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
   - structure: kv-9699
-    occurrence: kvg:09699-g1
-    labelClaim: visual-u2ed6-ka-radical
-    authoredForm: ⻖
+    occurrence: kvg:09699-g5
+    labelClaim: visual-u5c0f-radical-cue
+    authoredForm: 小
     crosswalk: null
   fiction: true
-  textRevision: 9408abc19098e0ef792e931c073e50da2c565d5a2c306a3605ec078eaae095b5
+  textRevision: 7011e1ab99c704d3b62faf5c2640972f5037a50fa7a984e5fb092fc3fad3a053

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 燃
   codepoint: U+71C3
-revision: 378eb73eb2da81a156eed3e9c1e2f0f8d1bceedabbbe121f803a541e887b8831
-localizedRevision: d0f8790305af8121df24688697b13090b45a46f82f5a64da401322cdcef93516
+revision: 74fcf6ce6c348448697ecab31dc054f247ce7d040e33b910e51ced0f78c41547
+localizedRevision: 3967046489de674cc169f869b685f2651a416460cfb6c7535dbd182bbb731839
 status: approved
-claimText: A dog barks whenever the fire burns through a log. The central timber gives way and a cloud of sparks
-  rises from underneath.
+claimText: A stray camp dog watches the roasting flesh as a crackling fire beside the grate and glowing embers of
+  fire beneath flare up and burn fiercely.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-71c3
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:071c3-g4; strokes=kvg:071c3-s5,kvg:071c3-s6,kvg:071c3-s7,kvg:071c3-s8
+- reference: kanjivg-71c3
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:071c3-g5; strokes=kvg:071c3-s10,kvg:071c3-s11,kvg:071c3-s12,kvg:071c3-s9
+- reference: kanjivg-71c3
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:071c3-g8; strokes=kvg:071c3-s13,kvg:071c3-s14,kvg:071c3-s15,kvg:071c3-s16
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 378eb73eb2da81a156eed3e9c1e2f0f8d1bceedabbbe121f803a541e887b8831
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:88579fc4ef13defa6260b7f3664311bb007073428fe5e9b64482fba249b29dc9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:88579fc4ef13defa6260b7f3664311bb007073428fe5e9b64482fba249b29dc9
-  rationale: The dog reacts every time the fire burns through a log and releases sparks.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-61 Reviewer Batch 1 (9ec942c2))
+  reviewedAt: '2026-12-15'
+  claimRevision: 74fcf6ce6c348448697ecab31dc054f247ce7d040e33b910e51ced0f78c41547
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:88579fc4ef13defa6260b7f3664311bb007073428fe5e9b64482fba249b29dc9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:88579fc4ef13defa6260b7f3664311bb007073428fe5e9b64482fba249b29dc9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:88579fc4ef13defa6260b7f3664311bb007073428fe5e9b64482fba249b29dc9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:88579fc4ef13defa6260b7f3664311bb007073428fe5e9b64482fba249b29dc9
+  rationale: 'Independently reviewed and approved (pass 61): upgraded component cues (8 -> 16/16 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 火
     crosswalk: null
   - structure: kv-71c3
+    occurrence: kvg:071c3-g4
+    labelClaim: visual-u6708-flesh
+    authoredForm: 月
+    crosswalk: null
+  - structure: kv-71c3
     occurrence: kvg:071c3-g5
     labelClaim: visual-u72ac-radical-cue
     authoredForm: 犬
     crosswalk: null
+  - structure: kv-71c3
+    occurrence: kvg:071c3-g8
+    labelClaim: visual-u706c-fire
+    authoredForm: 灬
+    crosswalk: null
   fiction: true
-  textRevision: d0f8790305af8121df24688697b13090b45a46f82f5a64da401322cdcef93516
+  textRevision: 3967046489de674cc169f869b685f2651a416460cfb6c7535dbd182bbb731839

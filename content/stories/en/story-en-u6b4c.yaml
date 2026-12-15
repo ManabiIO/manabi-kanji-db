@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 歌
   codepoint: U+6B4C
-revision: c4a59ff31ee9bfae19eab3c39aee9e11970f0d64361132f6eb2fcf9b510fc4b6
-localizedRevision: 2c0aea4710b4022b549457b90f0c036d11dcdb684497f3a54980e81d44b4b7ef
+revision: 75411970c71648254787cada913b7923da01f646086cad06157a1f75599dea74
+localizedRevision: d291720b5f3324285f50e8137381f91ee3604341f4823def24d6bef84188b31d
 status: approved
-claimText: The choir gets permission to sing again. The last singer catches herself halfway through a yawn and turns
-  it into a long note.
+claimText: After getting permission from the choirmaster and permission from the organist, the sleepy soloist stifles
+  a sudden yawn and leans forward to sing.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-6b4c
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:06b4c-g15; strokes=kvg:06b4c-s11,kvg:06b4c-s12,kvg:06b4c-s13,kvg:06b4c-s14
+  selector: kvg:06b4c-g3; strokes=kvg:06b4c-s1,kvg:06b4c-s2,kvg:06b4c-s3,kvg:06b4c-s4,kvg:06b4c-s5
 - reference: kanjivg-6b4c
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:06b4c-g3; strokes=kvg:06b4c-s1,kvg:06b4c-s2,kvg:06b4c-s3,kvg:06b4c-s4,kvg:06b4c-s5
+  selector: kvg:06b4c-g9; strokes=kvg:06b4c-s10,kvg:06b4c-s6,kvg:06b4c-s7,kvg:06b4c-s8,kvg:06b4c-s9
+- reference: kanjivg-6b4c
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06b4c-g15; strokes=kvg:06b4c-s11,kvg:06b4c-s12,kvg:06b4c-s13,kvg:06b4c-s14
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: c4a59ff31ee9bfae19eab3c39aee9e11970f0d64361132f6eb2fcf9b510fc4b6
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b967e47fe09040e4b13c6e4536c5f80edf128dd7023ef89fca7c557b742ddb34|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b967e47fe09040e4b13c6e4536c5f80edf128dd7023ef89fca7c557b742ddb34
-  rationale: Permission resumes the performance and one singer turns a yawn into a note.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-65 Reviewer Batch 1 (014f9a7a))
+  reviewedAt: '2026-12-15'
+  claimRevision: 75411970c71648254787cada913b7923da01f646086cad06157a1f75599dea74
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b967e47fe09040e4b13c6e4536c5f80edf128dd7023ef89fca7c557b742ddb34|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b967e47fe09040e4b13c6e4536c5f80edf128dd7023ef89fca7c557b742ddb34|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b967e47fe09040e4b13c6e4536c5f80edf128dd7023ef89fca7c557b742ddb34
+  rationale: 'Independently reviewed and approved (pass 65): upgraded component cues (9 -> 14/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='歌']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-6b4c
-    occurrence: kvg:06b4c-g15
-    labelClaim: visual-u6b20-ka-radical
-    authoredForm: 欠
-    crosswalk: null
-  - structure: kv-6b4c
     occurrence: kvg:06b4c-g3
     labelClaim: visual-u53ef-permission
     authoredForm: 可
     crosswalk: null
+  - structure: kv-6b4c
+    occurrence: kvg:06b4c-g9
+    labelClaim: visual-u53ef-permission
+    authoredForm: 可
+    crosswalk: null
+  - structure: kv-6b4c
+    occurrence: kvg:06b4c-g15
+    labelClaim: visual-u6b20-ka-radical
+    authoredForm: 欠
+    crosswalk: null
   fiction: true
-  textRevision: 2c0aea4710b4022b549457b90f0c036d11dcdb684497f3a54980e81d44b4b7ef
+  textRevision: d291720b5f3324285f50e8137381f91ee3604341f4823def24d6bef84188b31d

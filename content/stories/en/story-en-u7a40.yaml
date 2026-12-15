@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 穀
   codepoint: U+7A40
-revision: 443e39780acf8b2e7a9408bf95d6b4c3286980c98350027a051cc298ab6b49fa
-localizedRevision: 1f002474893701998a1695c978522d37929fff33b61d5df209fd834c64650d8f
+revision: 1b0f51c7da449a09fdf095e233b0f9b0d2f5670a5a3b46b36a84b6aff562f208
+localizedRevision: 550ba0996ff6e52b5e5a0da55d00172340d8d45493091a8b235f6e6afb4a8ff8
 status: approved
-claimText: A samurai sets out bowls of cooked rice, barley, and oats. Each kind of grain gets its own serving spoon
-  at the breakfast table.
+claimText: Setting aside his spear beneath a shallow cover, the retired samurai inspects bins of harvested grain
+  that supply the province’s staple cereals.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author B
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-7a40
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:07a40-g4; strokes=kvg:07a40-s4,kvg:07a40-s5
+- reference: kanjivg-7a40
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:07a40-g5; strokes=kvg:07a40-s10,kvg:07a40-s6,kvg:07a40-s7,kvg:07a40-s8,kvg:07a40-s9
+- reference: kanjivg-7a40
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:07a40-g8; strokes=kvg:07a40-s11,kvg:07a40-s12,kvg:07a40-s13,kvg:07a40-s14
 review:
   state: approved
-  reviewer: OpenAI Codex (/root)
-  reviewedAt: '2026-12-03T21:39:27.736Z'
-  claimRevision: 443e39780acf8b2e7a9408bf95d6b4c3286980c98350027a051cc298ab6b49fa
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ecbab0278a1e1350009e3a2eb22fd1ed9da6587384b79fb30cd7a486e880d0ed|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ecbab0278a1e1350009e3a2eb22fd1ed9da6587384b79fb30cd7a486e880d0ed
-  rationale: The samurai's separate bowls give three unmistakable examples of cereal grains.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-64 Reviewer Batch 2 (80e35c6e))
+  reviewedAt: '2026-12-15'
+  claimRevision: 1b0f51c7da449a09fdf095e233b0f9b0d2f5670a5a3b46b36a84b6aff562f208
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ecbab0278a1e1350009e3a2eb22fd1ed9da6587384b79fb30cd7a486e880d0ed|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ecbab0278a1e1350009e3a2eb22fd1ed9da6587384b79fb30cd7a486e880d0ed|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ecbab0278a1e1350009e3a2eb22fd1ed9da6587384b79fb30cd7a486e880d0ed|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ecbab0278a1e1350009e3a2eb22fd1ed9da6587384b79fb30cd7a486e880d0ed
+  rationale: 'Independently reviewed and approved (pass 64): upgraded component cues (8 -> 14/14 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +58,19 @@ story:
     authoredForm: 士
     crosswalk: null
   - structure: kv-7a40
+    occurrence: kvg:07a40-g4
+    labelClaim: visual-u5196-stroke-cue
+    authoredForm: 冖
+    crosswalk: null
+  - structure: kv-7a40
     occurrence: kvg:07a40-g5
     labelClaim: visual-u79be-grain
     authoredForm: 禾
     crosswalk: null
+  - structure: kv-7a40
+    occurrence: kvg:07a40-g8
+    labelClaim: visual-u6bb3-spear
+    authoredForm: 殳
+    crosswalk: null
   fiction: true
-  textRevision: 1f002474893701998a1695c978522d37929fff33b61d5df209fd834c64650d8f
+  textRevision: 550ba0996ff6e52b5e5a0da55d00172340d8d45493091a8b235f6e6afb4a8ff8

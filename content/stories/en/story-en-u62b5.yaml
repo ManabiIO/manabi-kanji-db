@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 抵
   codepoint: U+62B5
-revision: 4a09961e99df940ba199a60d9ed0b9bd49d14e6870c5a523bc34faa744136487
-localizedRevision: 73edc8e6eee7084e66de4b42554b6376166082a6c4516e62e909f7c47003e54e
+revision: 76378d22f4d0897e2289d426dc7dbbf5c7afd979dbba2b4636e2c5abe29739d9
+localizedRevision: 22e885da00bade7f20088850f238093f06373b2ac11478ade9943be221c3e7dd
 status: approved
-claimText: My hand grips the post with our surname on it. The flood tugs at the gate, but I resist long enough to
-  latch it.
+claimText: Bracing his hand along the broad horizontal stroke bar beneath the clan surname on the heavy door, the
+  watchman leans in to resist the crowd pressing from outside.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:062b5-g3; strokes=kvg:062b5-s4,kvg:062b5-s5,kvg:062b5-s6,kvg:062b5-s7
+- reference: kanjivg-62b5
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:062b5-g4; strokes=kvg:062b5-s8
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 4a09961e99df940ba199a60d9ed0b9bd49d14e6870c5a523bc34faa744136487
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9c6b7deeacd764863e93ffdbcafd11b516e9388a1a7e3daa6922c31077c8e853|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9c6b7deeacd764863e93ffdbcafd11b516e9388a1a7e3daa6922c31077c8e853
-  rationale: The hand grips the named post while the force of the flood pulls the gate away.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-62 Reviewer Batch 2 (7381c0b3))
+  reviewedAt: '2026-12-15'
+  claimRevision: 76378d22f4d0897e2289d426dc7dbbf5c7afd979dbba2b4636e2c5abe29739d9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9c6b7deeacd764863e93ffdbcafd11b516e9388a1a7e3daa6922c31077c8e853|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9c6b7deeacd764863e93ffdbcafd11b516e9388a1a7e3daa6922c31077c8e853|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9c6b7deeacd764863e93ffdbcafd11b516e9388a1a7e3daa6922c31077c8e853
+  rationale: 'Independently reviewed and approved (pass 62): upgraded component cues (7 -> 8/8 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -53,5 +58,10 @@ story:
     labelClaim: visual-u6c0f-surname
     authoredForm: 氏
     crosswalk: null
+  - structure: kv-62b5
+    occurrence: kvg:062b5-g4
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
   fiction: true
-  textRevision: 73edc8e6eee7084e66de4b42554b6376166082a6c4516e62e909f7c47003e54e
+  textRevision: 22e885da00bade7f20088850f238093f06373b2ac11478ade9943be221c3e7dd

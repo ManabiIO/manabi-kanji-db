@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 憤
   codepoint: U+61A4
-revision: e8e357aaeb6417dc0c98f90d7880526e1c2b647201ccfc5a2b870c447f237b4c
-localizedRevision: 06daf490a046ac309e37c547c3c5361189c7c85b78bcd2a607122d2568c32202
+revision: 0bbf86e55d3dcf878460b65c76da134cca2094bca8b061ed78a9b29f37f65189
+localizedRevision: 5bca82818ac012942f0a5b98ac55b7dca787e1b7a8dc17f4b3db25ab885195be
 status: approved
-claimText: My heart hardens when I see my shell on his prize ribbon. I resent him taking credit for the one I found.
+claimText: Forced to surrender ten precious cowrie shells with folded hands, the merchant hides anger in his heart
+  and begins to resent the greedy tax collector.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +29,23 @@ evidence:
 - reference: kanjivg-61a4
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:061a4-g4; strokes=kvg:061a4-s4,kvg:061a4-s5
+- reference: kanjivg-61a4
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:061a4-g5; strokes=kvg:061a4-s6,kvg:061a4-s7,kvg:061a4-s8
+- reference: kanjivg-61a4
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:061a4-g9; strokes=kvg:061a4-s10,kvg:061a4-s11,kvg:061a4-s12,kvg:061a4-s13,kvg:061a4-s14,kvg:061a4-s15,kvg:061a4-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: e8e357aaeb6417dc0c98f90d7880526e1c2b647201ccfc5a2b870c447f237b4c
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:166989cb891adc144e09f258b2667a58b0505b9ad332a605bbc1d5fea97a8071|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:166989cb891adc144e09f258b2667a58b0505b9ad332a605bbc1d5fea97a8071
-  rationale: The shell exposes the other person's false claim and gives the narrator a precise reason for resentment.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-65 Reviewer Batch 2 (72d983ef))
+  reviewedAt: '2026-12-15'
+  claimRevision: 0bbf86e55d3dcf878460b65c76da134cca2094bca8b061ed78a9b29f37f65189
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:166989cb891adc144e09f258b2667a58b0505b9ad332a605bbc1d5fea97a8071|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:166989cb891adc144e09f258b2667a58b0505b9ad332a605bbc1d5fea97a8071|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:166989cb891adc144e09f258b2667a58b0505b9ad332a605bbc1d5fea97a8071|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:166989cb891adc144e09f258b2667a58b0505b9ad332a605bbc1d5fea97a8071
+  rationale: 'Independently reviewed and approved (pass 65): upgraded component cues (10 -> 15/15 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -48,9 +58,19 @@ story:
     authoredForm: 忄
     crosswalk: null
   - structure: kv-61a4
+    occurrence: kvg:061a4-g4
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  - structure: kv-61a4
+    occurrence: kvg:061a4-g5
+    labelClaim: visual-u5efe-ka-radical
+    authoredForm: 廾
+    crosswalk: null
+  - structure: kv-61a4
     occurrence: kvg:061a4-g9
     labelClaim: visual-u8c9d-shell
     authoredForm: 貝
     crosswalk: null
   fiction: true
-  textRevision: 06daf490a046ac309e37c547c3c5361189c7c85b78bcd2a607122d2568c32202
+  textRevision: 5bca82818ac012942f0a5b98ac55b7dca787e1b7a8dc17f4b3db25ab885195be

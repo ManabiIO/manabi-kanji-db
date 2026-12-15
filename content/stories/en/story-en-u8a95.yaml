@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 誕
   codepoint: U+8A95
-revision: b0dc9989c6c9e9a90563116f5085570b3b9976d45ac4f8f5c2fef7acc082bdec
-localizedRevision: 2aa1fec4d1846457a3ff228a414bc73a82615c1ed50849fff80b636d0a5acae5
+revision: f1c85356c5a3e0d54a9c75074b30dbf31d7c68e2b251efa662f4feddaf9a0cf7
+localizedRevision: 043d1c81dd36f7dacd124cfef19a21e3bd062b46032a04dc8e4093fa0fe8ad0c
 status: approved
-claimText: The words “he’s been born” stop everyone in the hall. Even the nurse carrying their dinner trays pauses
-  to hear the news.
+claimText: Choosing every welcoming word so the blessing sounds correct, the elders watch the family line stretch
+  into a new generation as a baby is about to be born.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-8a95
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:08a95-g6; strokes=kvg:08a95-s10,kvg:08a95-s11,kvg:08a95-s12,kvg:08a95-s9
+  selector: kvg:08a95-g4; strokes=kvg:08a95-s10,kvg:08a95-s11,kvg:08a95-s12,kvg:08a95-s8,kvg:08a95-s9
+- reference: kanjivg-8a95
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08a95-g8; strokes=kvg:08a95-s13,kvg:08a95-s14,kvg:08a95-s15
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: b0dc9989c6c9e9a90563116f5085570b3b9976d45ac4f8f5c2fef7acc082bdec
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2476df03d6fdb8d08bc273747e63d01780996c377db82fb1788234849af28a35|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2476df03d6fdb8d08bc273747e63d01780996c377db82fb1788234849af28a35
-  rationale: The spoken birth announcement interrupts everyone in the hall.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-63 Reviewer Batch 1 (0d22480d))
+  reviewedAt: '2026-12-15'
+  claimRevision: f1c85356c5a3e0d54a9c75074b30dbf31d7c68e2b251efa662f4feddaf9a0cf7
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2476df03d6fdb8d08bc273747e63d01780996c377db82fb1788234849af28a35|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2476df03d6fdb8d08bc273747e63d01780996c377db82fb1788234849af28a35|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2476df03d6fdb8d08bc273747e63d01780996c377db82fb1788234849af28a35
+  rationale: 'Independently reviewed and approved (pass 63): upgraded component cues (11 -> 15/15 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 言
     crosswalk: null
   - structure: kv-8a95
-    occurrence: kvg:08a95-g6
-    labelClaim: visual-u6b62-radical-cue
-    authoredForm: 止
+    occurrence: kvg:08a95-g4
+    labelClaim: visual-u6b63-correct
+    authoredForm: 正
+    crosswalk: null
+  - structure: kv-8a95
+    occurrence: kvg:08a95-g8
+    labelClaim: visual-u5ef4-ka-radical
+    authoredForm: 廴
     crosswalk: null
   fiction: true
-  textRevision: 2aa1fec4d1846457a3ff228a414bc73a82615c1ed50849fff80b636d0a5acae5
+  textRevision: 043d1c81dd36f7dacd124cfef19a21e3bd062b46032a04dc8e4093fa0fe8ad0c
