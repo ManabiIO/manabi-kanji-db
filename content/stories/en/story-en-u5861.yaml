@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 塡
   codepoint: U+5861
-revision: 0486cfe68b0912ea049b750b7ebc0eaf20a0e21651552d26e1fe76c17d7fb2a6
-localizedRevision: 1b42b1a53d741f23a62f424ee3043bbc770f01b03bbf0b4de1abcdc173c41401
+revision: 5ccbdd13ad70f1c9c34b25f8ce961e3a64233528d1a561551d900bc464d5f3aa
+localizedRevision: afa24370938da48bbf7cd1e1ef095e740e85d1bd32a13ec204b04743154db5de
 status: approved
-claimText: A spoon rests on top of a tall box with two crossbars. Rain gets in through little holes in the wood.
-  I spoon up clay from the base of the cross beside it and fill in the holes.
+claimText: Eight scoops from a garden spoon pack dark soil into the sunken flowerbed while my eye checks the level
+  rim. Soon the whole hollow is filled in smooth.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-11'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -34,14 +34,18 @@ evidence:
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:05861-g5; strokes=kvg:05861-s10,kvg:05861-s6,kvg:05861-s7,kvg:05861-s8,kvg:05861-s9
+- reference: kanjivg-5861
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:05861-g7; strokes=kvg:05861-s12,kvg:05861-s13
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-11'
-  claimRevision: 0486cfe68b0912ea049b750b7ebc0eaf20a0e21651552d26e1fe76c17d7fb2a6
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa949176345295933f329b8056e82b2e38b4b8747ef192552c5540aabbeed9f1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa949176345295933f329b8056e82b2e38b4b8747ef192552c5540aabbeed9f1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa949176345295933f329b8056e82b2e38b4b8747ef192552c5540aabbeed9f1
-  rationale: A spoon above the barred box supplies clay to fill in the holes. The spoon distinguishes this spelling
-    from 填.
+  reviewer: Antigravity independent editorial reviewer agent (pass 2)
+  reviewedAt: '2026-12-14'
+  claimRevision: 5ccbdd13ad70f1c9c34b25f8ce961e3a64233528d1a561551d900bc464d5f3aa
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa949176345295933f329b8056e82b2e38b4b8747ef192552c5540aabbeed9f1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa949176345295933f329b8056e82b2e38b4b8747ef192552c5540aabbeed9f1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa949176345295933f329b8056e82b2e38b4b8747ef192552c5540aabbeed9f1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa949176345295933f329b8056e82b2e38b4b8747ef192552c5540aabbeed9f1
+  rationale: Eight garden-spoon scoops packing soil while an eye checks the rim causally bind all four cues and
+    cleanly retrieve fill in.
 story:
   locale: en
   originality: original
@@ -50,7 +54,7 @@ story:
   occurrences:
   - structure: kv-5861
     occurrence: kvg:05861-g1
-    labelClaim: visual-u571f-stroke-cue
+    labelClaim: visual-u571f-soil
     authoredForm: 土
     crosswalk: null
   - structure: kv-5861
@@ -60,8 +64,13 @@ story:
     crosswalk: null
   - structure: kv-5861
     occurrence: kvg:05861-g5
-    labelClaim: visual-u76ee-stroke-cue
+    labelClaim: visual-u76ee-eye
     authoredForm: 目
     crosswalk: null
+  - structure: kv-5861
+    occurrence: kvg:05861-g7
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
   fiction: true
-  textRevision: 1b42b1a53d741f23a62f424ee3043bbc770f01b03bbf0b4de1abcdc173c41401
+  textRevision: afa24370938da48bbf7cd1e1ef095e740e85d1bd32a13ec204b04743154db5de

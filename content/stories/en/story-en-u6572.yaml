@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 敲
   codepoint: U+6572
-revision: 1b89e1d321e69a3f4e90dbe6dbdd624b8f4086950d11acf551392b3c01e58b54
-localizedRevision: 90bd0734a954ca92ed07d6432d22fd83b9b6ad71e00baa8a62c8fb535430c2e8
+revision: 5228c9bd14234b0df2b61ad7c329f4869a23fe74c914b67e89f1bc2c64711a34
+localizedRevision: 12427e262bee54d9543d35d38aa2de9158078cee3a4b0ea5650984441a2b3c0b
 status: approved
-claimText: I strike the rim at the mouth of a glass. A high, clear note rings out.
+claimText: A bronze gong hangs high in the bell tower, just within reach of two crossed bamboo sticks bent at the
+  top like a striker. One firm swing delivers a crisp strike that echoes across the courtyard.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,14 +25,20 @@ evidence:
 - reference: kanjivg-6572
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:06572-g4; strokes=kvg:06572-s3,kvg:06572-s4,kvg:06572-s5
+  selector: kvg:06572-g1; strokes=kvg:06572-s1,kvg:06572-s10,kvg:06572-s2,kvg:06572-s3,kvg:06572-s4,kvg:06572-s5,kvg:06572-s6,kvg:06572-s7,kvg:06572-s8,kvg:06572-s9
+- reference: kanjivg-6572
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:06572-g10; strokes=kvg:06572-s13,kvg:06572-s14
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 1b89e1d321e69a3f4e90dbe6dbdd624b8f4086950d11acf551392b3c01e58b54
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2067fcc6e5188ca9cf137976b46adf3d933b4eb774e9a4ae24b2fe6989884b69
-  rationale: The glass mouth is the point struck, and the resulting note makes the action recognizable.
+  reviewer: Antigravity independent editorial reviewer agent (pass 2)
+  reviewedAt: '2026-12-14'
+  claimRevision: 5228c9bd14234b0df2b61ad7c329f4869a23fe74c914b67e89f1bc2c64711a34
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2067fcc6e5188ca9cf137976b46adf3d933b4eb774e9a4ae24b2fe6989884b69|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2067fcc6e5188ca9cf137976b46adf3d933b4eb774e9a4ae24b2fe6989884b69
+  rationale: 'Resolves the previous issue cleanly: 高 is explicitly cued as ''high'' (''hangs high'') and 又 is rendered
+    as a concrete physical object (''two crossed bamboo sticks bent at the top like a striker''). Both cues are
+    causal and coherent, and the story vividly retrieves ''strike''.'
 story:
   locale: en
   originality: original
@@ -39,9 +46,14 @@ story:
   targetSelector: character[literal='敲']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-6572
-    occurrence: kvg:06572-g4
-    labelClaim: visual-u53e3-mouth
-    authoredForm: 口
+    occurrence: kvg:06572-g1
+    labelClaim: visual-u9ad8-radical-cue
+    authoredForm: 高
+    crosswalk: null
+  - structure: kv-6572
+    occurrence: kvg:06572-g10
+    labelClaim: visual-u53c8-stroke-cue
+    authoredForm: 又
     crosswalk: null
   fiction: true
-  textRevision: 90bd0734a954ca92ed07d6432d22fd83b9b6ad71e00baa8a62c8fb535430c2e8
+  textRevision: 12427e262bee54d9543d35d38aa2de9158078cee3a4b0ea5650984441a2b3c0b

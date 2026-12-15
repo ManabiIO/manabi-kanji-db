@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 瞭
   codepoint: U+77AD
-revision: 05b8beb67f8ca53e78b827ed3b8825d3e613853377ed7429a9a92964dc94c4c9
-localizedRevision: e7d3c60a691e7d2e9f090faac5d4be9005dd662f3872a499dd313bbb4118ae78
+revision: 5c3ff00f1c31557abb42a7c34dd3f5247b69476dcdc34c118af1210902085c77
+localizedRevision: 5171b2b40867b7ec1f0903c0509601c222fd75af4e2e15536b2eb3034f51847d
 status: approved
-claimText: As the sun comes up, the view through the tall window with two crossbars turns clear. I can even read
-  the number on the far platform.
+claimText: Under a big morning sun, even small distant islands stand out crisply to the naked eye. After the storm,
+  the harbor air is completely clear.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
 - reference: kanjivg-77ad
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:077ad-g3; strokes=kvg:077ad-s6,kvg:077ad-s7,kvg:077ad-s8
+- reference: kanjivg-77ad
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:077ad-g4; strokes=kvg:077ad-s11,kvg:077ad-s12,kvg:077ad-s13,kvg:077ad-s14
+- reference: kanjivg-77ad
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:077ad-g5; strokes=kvg:077ad-s15,kvg:077ad-s16,kvg:077ad-s17
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 05b8beb67f8ca53e78b827ed3b8825d3e613853377ed7429a9a92964dc94c4c9
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8fd3264ba16f25bfcd68f85335c58c57a4c7b36a7369538900a22e4c6ea98a92|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8fd3264ba16f25bfcd68f85335c58c57a4c7b36a7369538900a22e4c6ea98a92
-  rationale: The rising sun makes the view through the two-bar window clear enough to read distant numbers.
+  reviewer: Antigravity independent editorial reviewer agent (pass 2)
+  reviewedAt: '2026-12-14'
+  claimRevision: 5c3ff00f1c31557abb42a7c34dd3f5247b69476dcdc34c118af1210902085c77
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8fd3264ba16f25bfcd68f85335c58c57a4c7b36a7369538900a22e4c6ea98a92|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8fd3264ba16f25bfcd68f85335c58c57a4c7b36a7369538900a22e4c6ea98a92|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8fd3264ba16f25bfcd68f85335c58c57a4c7b36a7369538900a22e4c6ea98a92|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8fd3264ba16f25bfcd68f85335c58c57a4c7b36a7369538900a22e4c6ea98a92
+  rationale: Big sun, small distant islands, and naked eye combine causally after a storm to create a crisp image
+    retrieving clear.
 story:
   locale: en
   originality: original
@@ -45,13 +54,23 @@ story:
   occurrences:
   - structure: kv-77ad
     occurrence: kvg:077ad-g1
-    labelClaim: visual-u76ee-stroke-cue
+    labelClaim: visual-u76ee-eye
     authoredForm: 目
+    crosswalk: null
+  - structure: kv-77ad
+    occurrence: kvg:077ad-g3
+    labelClaim: visual-u5927-big
+    authoredForm: 大
     crosswalk: null
   - structure: kv-77ad
     occurrence: kvg:077ad-g4
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
+  - structure: kv-77ad
+    occurrence: kvg:077ad-g5
+    labelClaim: visual-u5c0f-radical-cue
+    authoredForm: 小
+    crosswalk: null
   fiction: true
-  textRevision: e7d3c60a691e7d2e9f090faac5d4be9005dd662f3872a499dd313bbb4118ae78
+  textRevision: 5171b2b40867b7ec1f0903c0509601c222fd75af4e2e15536b2eb3034f51847d

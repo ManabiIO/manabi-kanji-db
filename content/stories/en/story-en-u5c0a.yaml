@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 尊
   codepoint: U+5C0A
-revision: ed48e621ab1315075fb3b0cca1ca4e4d3ad471ac94a798f5b0e8a72e33a26271
-localizedRevision: 9740daa1ce8d83c188627f27d282ee481fda8688601045016d0da6a13e855c09
+revision: 5407285489065cef3451293d8253712fec33bbde12f93bd373700bde8b1a28ce
+localizedRevision: ea5cc8f28c1f21d6ba368ea8c90b2d529091d880ebdd67d729706b8914fea844
 status: approved
-claimText: A curator raises the glass-lidded box an inch. The old teacher’s tools lie inside on two curved
-  supports. Her former pupils stop to bow before they look in.
+claimText: Eight guests bow deeply as the host sets a ceremonial sake jar on the altar, measuring every inch with
+  care. Everyone treats the master brewer as truly revered.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic author (/root/history_joyo)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-04'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,23 @@ evidence:
 - reference: kanjivg-5c0a
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05c0a-g9; strokes=kvg:05c0a-s10,kvg:05c0a-s11,kvg:05c0a-s12
+  selector: kvg:05c0a-g2; strokes=kvg:05c0a-s1,kvg:05c0a-s2
 - reference: kanjivg-5c0a
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05c0a-g5; strokes=kvg:05c0a-s3,kvg:05c0a-s4,kvg:05c0a-s5,kvg:05c0a-s6,kvg:05c0a-s7,kvg:05c0a-s8,kvg:05c0a-s9
+- reference: kanjivg-5c0a
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05c0a-g9; strokes=kvg:05c0a-s10,kvg:05c0a-s11,kvg:05c0a-s12
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic reviewer (/root/random_sample)
-  reviewedAt: '2026-12-04'
-  claimRevision: ed48e621ab1315075fb3b0cca1ca4e4d3ad471ac94a798f5b0e8a72e33a26271
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1f59455a46b75878229b6600a5505f740783176ca8dad300bdeccb3ee83b05b1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1f59455a46b75878229b6600a5505f740783176ca8dad300bdeccb3ee83b05b1
-  rationale: The Inch cue and the capped box with internal curves both match their selected groups. The
-    former students bowing to their teacher’s tools conveys that the teacher was revered.
+  reviewer: Antigravity independent editorial reviewer agent (pass 2)
+  reviewedAt: '2026-12-14'
+  claimRevision: 5407285489065cef3451293d8253712fec33bbde12f93bd373700bde8b1a28ce
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1f59455a46b75878229b6600a5505f740783176ca8dad300bdeccb3ee83b05b1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1f59455a46b75878229b6600a5505f740783176ca8dad300bdeccb3ee83b05b1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1f59455a46b75878229b6600a5505f740783176ca8dad300bdeccb3ee83b05b1
+  rationale: Reverent altar ceremony replaces the awkward box cue with sake jar alongside eight and inch, cleanly
+    retrieving revered.
 story:
   locale: en
   originality: original
@@ -45,14 +49,19 @@ story:
   targetSelector: character[literal='尊']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5c0a
+    occurrence: kvg:05c0a-g2
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
+  - structure: kv-5c0a
+    occurrence: kvg:05c0a-g5
+    labelClaim: visual-u9149-sake-jar
+    authoredForm: 酉
+    crosswalk: null
+  - structure: kv-5c0a
     occurrence: kvg:05c0a-g9
     labelClaim: visual-u5bf8-inch
     authoredForm: 寸
     crosswalk: null
-  - structure: kv-5c0a
-    occurrence: kvg:05c0a-g5
-    authoredForm: 酉
-    crosswalk: null
-    labelClaim: visual-u9149-priority-drawing
   fiction: true
-  textRevision: 9740daa1ce8d83c188627f27d282ee481fda8688601045016d0da6a13e855c09
+  textRevision: ea5cc8f28c1f21d6ba368ea8c90b2d529091d880ebdd67d729706b8914fea844
