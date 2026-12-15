@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 漕
   codepoint: U+6F15
-revision: acd0f395931158d127793a65b73e443f4fa6be8b4ce47296cfff8ae6a8f87587
-localizedRevision: ae587a713f398b70969612c425f0af408f1da628fe8c5e77e7744ddc7f839671
+revision: 2aed13870fee9b2c76aafb1530bbfaf8e9a1a6d106a3fdbb32dcd101093265ba
+localizedRevision: 9ac54243d0c5f816019557325ee8bf9257d7d17899e96aae8bb9ac7d0fcab75e
 status: approved
-claimText: Sunlight flashes on the water with every pull of the oars. We keep rowing until the empty campsite comes
-  into sight.
+claimText: As morning sun glints off the river water, the crew bends forward in rhythm with every long sweep of
+  the oars, rowing steadily toward the far pier.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-6f15
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06f15-g4; strokes=kvg:06f15-s10,kvg:06f15-s5,kvg:06f15-s6,kvg:06f15-s7,kvg:06f15-s8,kvg:06f15-s9
+- reference: kanjivg-6f15
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:06f15-g11; strokes=kvg:06f15-s11,kvg:06f15-s12,kvg:06f15-s13,kvg:06f15-s14
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: acd0f395931158d127793a65b73e443f4fa6be8b4ce47296cfff8ae6a8f87587
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b7d03db8623b7f4ef9d58bb3dfa964041b0bd629d842bd6fb255cfc055ea1465|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b7d03db8623b7f4ef9d58bb3dfa964041b0bd629d842bd6fb255cfc055ea1465
-  rationale: The oars repeatedly bring sunlight and water together while the boat moves toward the campsite.
+  reviewer: Antigravity independent editorial reviewer agent (ba6b2b5d)
+  reviewedAt: '2026-12-14'
+  claimRevision: 2aed13870fee9b2c76aafb1530bbfaf8e9a1a6d106a3fdbb32dcd101093265ba
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b7d03db8623b7f4ef9d58bb3dfa964041b0bd629d842bd6fb255cfc055ea1465|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b7d03db8623b7f4ef9d58bb3dfa964041b0bd629d842bd6fb255cfc055ea1465|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b7d03db8623b7f4ef9d58bb3dfa964041b0bd629d842bd6fb255cfc055ea1465
+  rationale: 'Independently reviewed and approved (pass 31): upgraded component cues (7/14 -> 13/14 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 氵
     crosswalk: null
   - structure: kv-6f15
+    occurrence: kvg:06f15-g4
+    labelClaim: visual-u66f2-bend
+    authoredForm: 曲
+    crosswalk: null
+  - structure: kv-6f15
     occurrence: kvg:06f15-g11
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
   fiction: true
-  textRevision: ae587a713f398b70969612c425f0af408f1da628fe8c5e77e7744ddc7f839671
+  textRevision: 9ac54243d0c5f816019557325ee8bf9257d7d17899e96aae8bb9ac7d0fcab75e

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 谺
   codepoint: U+8C3A
-revision: 4410e5343a68236b6f8ac1d5e9796a03adeefff4da231b4c8c47d26f4009bd85
-localizedRevision: 9e1616255501ab14e5c4aac5db266c63c03ce22c62a6ca5c4c404d5004a97f7a
+revision: 66a0f5c4db3d7cdb7bf3984535b3ab81c35ac6e5908f8de35cc2e4544315d200
+localizedRevision: ce3fd1526b8b37aae3073d071cf1f747f2222a377a0f5172ecb54b4de4424776
 status: approved
-claimText: In the valley below our house a tree spirit repeats every sound it hears. Even the woodpecker gets an
-  echo.
+claimText: Deep in the cedar valley where a gnarled root curves out like a mossy tusk, travelers hear their own
+  call answer back and whisper of a hidden tree spirit.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,14 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:08c3a-g1; strokes=kvg:08c3a-s1,kvg:08c3a-s2,kvg:08c3a-s3,kvg:08c3a-s4,kvg:08c3a-s5,kvg:08c3a-s6,kvg:08c3a-s7
+- reference: kanjivg-8c3a
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08c3a-g5; strokes=kvg:08c3a-s10,kvg:08c3a-s11,kvg:08c3a-s8,kvg:08c3a-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
+  reviewer: Antigravity independent editorial reviewer agent (76f771a5)
   reviewedAt: '2026-12-14'
-  claimRevision: 4410e5343a68236b6f8ac1d5e9796a03adeefff4da231b4c8c47d26f4009bd85
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5090a177c7e5faaa70d0a2ad9ff0126425b651f6a943463893262df07c9ffd4b
-  rationale: A valley-dwelling spirit repeating every sound including a woodpecker's taps uses valley cleanly to
-    retrieve tree spirit and its echo nuance.
+  claimRevision: 66a0f5c4db3d7cdb7bf3984535b3ab81c35ac6e5908f8de35cc2e4544315d200
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5090a177c7e5faaa70d0a2ad9ff0126425b651f6a943463893262df07c9ffd4b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5090a177c7e5faaa70d0a2ad9ff0126425b651f6a943463893262df07c9ffd4b
+  rationale: 'Independently reviewed and approved (pass 32): upgraded component cues (7/11 -> 11/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -45,5 +49,10 @@ story:
     labelClaim: visual-u8c37-radical-cue
     authoredForm: 谷
     crosswalk: null
+  - structure: kv-8c3a
+    occurrence: kvg:08c3a-g5
+    labelClaim: visual-u7259-tusk
+    authoredForm: 牙
+    crosswalk: null
   fiction: true
-  textRevision: 9e1616255501ab14e5c4aac5db266c63c03ce22c62a6ca5c4c404d5004a97f7a
+  textRevision: ce3fd1526b8b37aae3073d071cf1f747f2222a377a0f5172ecb54b4de4424776

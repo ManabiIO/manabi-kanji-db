@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 祟
   codepoint: U+795F
-revision: f495dacdda435f733d83fc56e24eb845b19d8a4761c98e3ff2993ba0f65f76ca
-localizedRevision: a1eb0d08a37efa11ca6a3c1a33490929af1a229def42b56ed04ea00fbe163418
+revision: 0839cb28c2369c005f5a0afbe6885ccd145771104fa8d07b3e0b795594d32819
+localizedRevision: a86b699d53f762621f27bab4356b1f25ee9afee663cccf7f72ac06a4a4d52d7c
 status: approved
-claimText: A ghost haunts the old altar on the mountain. Every night the same footprint appears in the ash before
-  sunrise.
+claimText: When a restless spirit slips through the dark shrine exit beyond the neglected altar, folklore warns
+  it will linger to haunt the careless.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-795f
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0795f-g4; strokes=kvg:0795f-s10,kvg:0795f-s6,kvg:0795f-s7,kvg:0795f-s8,kvg:0795f-s9
+  selector: kvg:0795f-g1; strokes=kvg:0795f-s1,kvg:0795f-s2,kvg:0795f-s3,kvg:0795f-s4,kvg:0795f-s5
 - reference: kanjivg-795f
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0795f-g2; strokes=kvg:0795f-s1,kvg:0795f-s2,kvg:0795f-s3
+  selector: kvg:0795f-g4; strokes=kvg:0795f-s10,kvg:0795f-s6,kvg:0795f-s7,kvg:0795f-s8,kvg:0795f-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: f495dacdda435f733d83fc56e24eb845b19d8a4761c98e3ff2993ba0f65f76ca
+  reviewer: Antigravity independent editorial reviewer agent (8de87bc1)
+  reviewedAt: '2026-12-14'
+  claimRevision: 0839cb28c2369c005f5a0afbe6885ccd145771104fa8d07b3e0b795594d32819
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:43d3d277ba9d95419eb2e2b9294aa5bd399140f18314003a9bb6c7bb57adeee2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:43d3d277ba9d95419eb2e2b9294aa5bd399140f18314003a9bb6c7bb57adeee2
-  rationale: The altar on the mountain repeatedly gains a ghost footprint overnight.
+  rationale: 'Independently reviewed and approved (pass 37): upgraded component cues (8/10 -> 10/10 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='祟']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-795f
+    occurrence: kvg:0795f-g1
+    labelClaim: visual-u51fa-exit
+    authoredForm: 出
+    crosswalk: null
+  - structure: kv-795f
     occurrence: kvg:0795f-g4
     labelClaim: visual-u793a-ka-radical
     authoredForm: 示
     crosswalk: null
-  - structure: kv-795f
-    occurrence: kvg:0795f-g2
-    labelClaim: visual-u5c71-radical-cue
-    authoredForm: 山
-    crosswalk: null
   fiction: true
-  textRevision: a1eb0d08a37efa11ca6a3c1a33490929af1a229def42b56ed04ea00fbe163418
+  textRevision: a86b699d53f762621f27bab4356b1f25ee9afee663cccf7f72ac06a4a4d52d7c

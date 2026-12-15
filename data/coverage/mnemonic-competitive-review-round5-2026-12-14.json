@@ -1,0 +1,47 @@
+{
+  "auditDate": "2026-12-14",
+  "round": 5,
+  "seed": "manabi-kanji-db-competitive-audit-round5-2026-12-14-pr70",
+  "database": "learner-pr70.sqlite",
+  "databaseSha256": "8cc04d672fb781afff851a980b2f829d21bedbe1b3d6429398c0319c6cc5aec6",
+  "excludedPriorRoundsCount": 120,
+  "sampleSize": 24,
+  "methodology": "Disjoint 24-character stratified random draw (10 joyo, 8 frequent non-joyo ranks 1-1000, 6 extended non-joyo ranks 1001-1500) excluding all 120 Round 1-4 characters. Independently benchmarked against public WaniKani, KanjiDamage, Kanshudo, and Kanji Koohii pedagogical principles (zero competitor story text, setups, or signature hooks copied).",
+  "summary": {
+    "retained": 11,
+    "refined": 13,
+    "joyoRetained": 5,
+    "joyoTotal": 10,
+    "keyPatterns": [
+      "Retention climbed to 11/24 (45.8%) across all cohorts, with every recent-pass upgrade in the draw (including 19/19 襞) retained as a benchmark.",
+      "Omitted approved-label subcomponents drove 12 of 13 refinements (倒 omits 刂; 枕 omits 儿; 摯 omits 幸/土/干/丶; 蒔 omits 日; 褄 omits ⺕; 撹 omits ⺍+冖; 漕 omits 曲; 瀞 omits 爭 [⺤+⺕+亅]; 蝗 omits 王 and drops 白 to 日; 堝 omits 冂; 鞋 omits 2x 土 of 圭; 放 omits 𠂉 of 攵).",
+      "Grade 3 top-160 Jōyō 界 targeted meaning[2] ('boundary') instead of meaning[1] ('world', 世界) and implied two rice fields on a single-田 glyph."
+    ]
+  },
+  "entries": [
+    {"stratum": "joyo", "character": "妙", "verdict": "retain", "strokeCoverage": "7/7 (100%)", "targetMeaning": "strange", "publicUrls": ["https://www.wanikani.com/kanji/妙", "https://www.kanshudo.com/kanji/妙", "https://kanji.koohii.com/study/kanji/妙"], "rationale": "Full 7/7 coverage binding 女 + 少 with vivid backward snow-footprint imagery."},
+    {"stratum": "joyo", "character": "界", "verdict": "refine", "strokeCoverage": "9/9 (100%)", "targetMeaning": "boundary -> world", "publicUrls": ["https://www.wanikani.com/kanji/界", "https://www.kanshudo.com/kanji/界", "https://kanji.koohii.com/study/kanji/界"], "rationale": "Targeted meaning[2] ('boundary') over meaning[1] ('world', 世界) and implied two rice fields for single 田.", "resolvedIn": "pass 31 (retargeted to meaning[1] 'world', 9/9 strokes)"},
+    {"stratum": "joyo", "character": "舎", "verdict": "retain", "strokeCoverage": "8/8 (100%)", "targetMeaning": "inn", "publicUrls": ["https://www.wanikani.com/kanji/舎", "https://www.kanshudo.com/kanji/舎", "https://kanji.koohii.com/study/kanji/舎"], "rationale": "Full 8/8 coverage binding 人 + 吉 in a natural rain-soaked traveler inn scene."},
+    {"stratum": "joyo", "character": "辛", "verdict": "retain", "strokeCoverage": "7/7 (100%)", "targetMeaning": "spicy", "publicUrls": ["https://www.wanikani.com/kanji/辛", "https://www.kanshudo.com/kanji/辛", "https://kanji.koohii.com/study/kanji/辛"], "rationale": "Full 7/7 coverage binding 立 + 十 with strong sensory recall for spicy."},
+    {"stratum": "joyo", "character": "倒", "verdict": "refine", "strokeCoverage": "8/10 (80%)", "targetMeaning": "collapse", "publicUrls": ["https://www.wanikani.com/kanji/倒", "https://www.kanshudo.com/kanji/倒", "https://kanji.koohii.com/study/kanji/倒"], "rationale": "Omits right-side 刂 ('knife'), mapping to 侄 rather than 倒.", "resolvedIn": "pass 31 (10/10 strokes)"},
+    {"stratum": "joyo", "character": "放", "verdict": "refine", "strokeCoverage": "6/8 (75%)", "targetMeaning": "release", "publicUrls": ["https://www.wanikani.com/kanji/放", "https://www.kanshudo.com/kanji/放", "https://kanji.koohii.com/study/kanji/放"], "rationale": "Omits 𠂉 ('slanted cap') top half of 攵 and uses mechanical marble-gate imagery.", "resolvedIn": "pass 31 (8/8 strokes)"},
+    {"stratum": "joyo", "character": "林", "verdict": "retain", "strokeCoverage": "8/8 (100%)", "targetMeaning": "grove", "publicUrls": ["https://www.wanikani.com/kanji/林", "https://www.kanshudo.com/kanji/林", "https://kanji.koohii.com/study/kanji/林"], "rationale": "Full 8/8 coverage binding 2x 木, ideally calibrated for Grade 1."},
+    {"stratum": "joyo", "character": "照", "verdict": "retain", "strokeCoverage": "13/13 (100%)", "targetMeaning": "illuminate", "publicUrls": ["https://www.wanikani.com/kanji/照", "https://www.kanshudo.com/kanji/照", "https://kanji.koohii.com/study/kanji/照"], "rationale": "Full 13/13 coverage binding 昭 above 灬 matching pinned example 照らす."},
+    {"stratum": "joyo", "character": "枕", "verdict": "refine", "strokeCoverage": "6/8 (75%)", "targetMeaning": "pillow", "publicUrls": ["https://www.wanikani.com/kanji/枕", "https://www.kanshudo.com/kanji/枕", "https://kanji.koohii.com/study/kanji/枕"], "rationale": "Omits 儿 ('human legs') cutting through 冖.", "resolvedIn": "pass 31 (8/8 strokes)"},
+    {"stratum": "joyo", "character": "摯", "verdict": "refine", "strokeCoverage": "6/15 (40%)", "targetMeaning": "seriousness", "publicUrls": ["https://www.kanshudo.com/kanji/摯", "https://kanji.koohii.com/study/kanji/摯"], "rationale": "Omits upper-left 幸 (土 + 干) and 丶 inside 丸.", "resolvedIn": "pass 31 (13/15 strokes)"},
+    {"stratum": "freq-1-1000", "character": "蒔", "verdict": "refine", "strokeCoverage": "9/13 (69%)", "targetMeaning": "sow (seeds)", "publicUrls": ["https://www.kanshudo.com/kanji/蒔", "https://kanji.koohii.com/study/kanji/蒔"], "rationale": "Omits 日 ('sun') inside 時.", "resolvedIn": "pass 31 (13/13 strokes)"},
+    {"stratum": "freq-1-1000", "character": "褄", "verdict": "refine", "strokeCoverage": "8/13 (62%)", "targetMeaning": "kimono front hem edges", "publicUrls": ["https://www.kanshudo.com/kanji/褄", "https://kanji.koohii.com/study/kanji/褄"], "rationale": "Omits ⺕ ('pig’s head') in upper 妻.", "resolvedIn": "pass 31 (11/13 strokes)"},
+    {"stratum": "freq-1-1000", "character": "撹", "verdict": "refine", "strokeCoverage": "10/15 (67%)", "targetMeaning": "throw into confusion", "publicUrls": ["https://www.kanshudo.com/kanji/撹", "https://kanji.koohii.com/study/kanji/撹"], "rationale": "Omits ⺍ ('katakana ツ shape') and 冖 ('shallow cover') crown of 覚.", "resolvedIn": "pass 31 (15/15 strokes)"},
+    {"stratum": "freq-1-1000", "character": "漕", "verdict": "refine", "strokeCoverage": "7/14 (50%)", "targetMeaning": "rowing", "publicUrls": ["https://www.kanshudo.com/kanji/漕", "https://kanji.koohii.com/study/kanji/漕"], "rationale": "Omits 曲 ('bend') inside 曹.", "resolvedIn": "pass 31 (13/14 strokes)"},
+    {"stratum": "freq-1-1000", "character": "睫", "verdict": "retain", "strokeCoverage": "8/13 (62%)", "targetMeaning": "eyelashes", "publicUrls": ["https://www.kanshudo.com/kanji/睫", "https://kanji.koohii.com/study/kanji/睫"], "rationale": "Exact structural ceiling (8/13) with vivid 目 + ⺕ recall for eyelashes."},
+    {"stratum": "freq-1-1000", "character": "襞", "verdict": "retain", "strokeCoverage": "19/19 (100%)", "targetMeaning": "pleat", "publicUrls": ["https://www.kanshudo.com/kanji/襞", "https://kanji.koohii.com/study/kanji/襞"], "rationale": "Pass-28 benchmark 19/19 tailor scene weaving all five visual cues effortlessly."},
+    {"stratum": "freq-1-1000", "character": "猾", "verdict": "retain", "strokeCoverage": "13/13 (100%)", "targetMeaning": "crafty", "publicUrls": ["https://www.kanshudo.com/kanji/猾", "https://kanji.koohii.com/study/kanji/猾"], "rationale": "Full 13/13 coverage binding ⺨ + 骨 with concrete trickster hook."},
+    {"stratum": "freq-1-1000", "character": "駁", "verdict": "retain", "strokeCoverage": "14/14 (100%)", "targetMeaning": "refutation", "publicUrls": ["https://www.kanshudo.com/kanji/駁", "https://kanji.koohii.com/study/kanji/駁"], "rationale": "Full 14/14 coverage binding 馬 + 爻 concretely."},
+    {"stratum": "freq-1001-1500", "character": "瀞", "verdict": "refine", "strokeCoverage": "11/19 (58%)", "targetMeaning": "pool in a river", "publicUrls": ["https://www.kanshudo.com/kanji/瀞", "https://kanji.koohii.com/study/kanji/瀞"], "rationale": "Omits 爭 (⺤ + ⺕ + 亅), colliding with 清.", "resolvedIn": "pass 31 (19/19 strokes)"},
+    {"stratum": "freq-1001-1500", "character": "粕", "verdict": "retain", "strokeCoverage": "11/11 (100%)", "targetMeaning": "waste", "publicUrls": ["https://www.kanshudo.com/kanji/粕", "https://kanji.koohii.com/study/kanji/粕"], "rationale": "Full 11/11 coverage grounded in real-world 酒粕."},
+    {"stratum": "freq-1001-1500", "character": "孟", "verdict": "retain", "strokeCoverage": "8/8 (100%)", "targetMeaning": "beginning", "publicUrls": ["https://www.kanshudo.com/kanji/孟", "https://kanji.koohii.com/study/kanji/孟"], "rationale": "Full 8/8 coverage binding 子 + 皿 cleanly."},
+    {"stratum": "freq-1001-1500", "character": "蝗", "verdict": "refine", "strokeCoverage": "10/15 (67%)", "targetMeaning": "locust", "publicUrls": ["https://www.kanshudo.com/kanji/蝗", "https://kanji.koohii.com/study/kanji/蝗"], "rationale": "Bound nested 日 instead of 白 and omitted 王 of 皇.", "resolvedIn": "pass 31 (15/15 strokes)"},
+    {"stratum": "freq-1001-1500", "character": "堝", "verdict": "refine", "strokeCoverage": "6/12 (50%)", "targetMeaning": "crucible", "publicUrls": ["https://www.kanshudo.com/kanji/堝", "https://kanji.koohii.com/study/kanji/堝"], "rationale": "Omits 冂 ('frame open at the bottom'), colliding with 吐, and uses technical jargon.", "resolvedIn": "pass 31 (8/12 strokes)"},
+    {"stratum": "freq-1001-1500", "character": "鞋", "verdict": "refine", "strokeCoverage": "9/15 (60%)", "targetMeaning": "straw sandals", "publicUrls": ["https://www.kanshudo.com/kanji/鞋", "https://kanji.koohii.com/study/kanji/鞋"], "rationale": "Omits 2x 土 of 圭 and risks false 十 cue via 'ten toes'.", "resolvedIn": "pass 31 (15/15 strokes)"}
+  ]
+}

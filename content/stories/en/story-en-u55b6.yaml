@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 営
   codepoint: U+55B6
-revision: f910a3f9ff74d35a747ecbf1121ba0fa0d7267f4968c945c92719e70c339f1df
-localizedRevision: 54b74974becb291090cb570d18b1fa257b5eec49022df33035860e937b30e505
+revision: 5fae39f830181ac83d2acfe5bef42f6bc616182e0f66c1bcf67d35afd11d5148
+localizedRevision: 0e2400883ff163bf46615ac9bd319f669112973625f694677133c8e3d35b03bf
 status: approved
-claimText: Under the bakery’s shallow awning, one mouth counts the customers waiting before dawn. The other announces
-  a new opening time. The twins run the business together.
+claimText: Beneath a neat shallow cover stamped with katakana ツ, the shopkeeper keeps a poised spine behind the
+  counter to conduct business briskly.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,23 +25,23 @@ evidence:
 - reference: kanjivg-55b6
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:055b6-g3; strokes=kvg:055b6-s4,kvg:055b6-s5
+  selector: kvg:055b6-g2; strokes=kvg:055b6-s1,kvg:055b6-s2,kvg:055b6-s3
 - reference: kanjivg-55b6
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:055b6-g5; strokes=kvg:055b6-s6,kvg:055b6-s7,kvg:055b6-s8
+  selector: kvg:055b6-g3; strokes=kvg:055b6-s4,kvg:055b6-s5
 - reference: kanjivg-55b6
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
-  selector: kvg:055b6-g8; strokes=kvg:055b6-s10,kvg:055b6-s11,kvg:055b6-s12
+  selector: kvg:055b6-g4; strokes=kvg:055b6-s10,kvg:055b6-s11,kvg:055b6-s12,kvg:055b6-s6,kvg:055b6-s7,kvg:055b6-s8,kvg:055b6-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: f910a3f9ff74d35a747ecbf1121ba0fa0d7267f4968c945c92719e70c339f1df
+  reviewer: Antigravity independent editorial reviewer agent (8de87bc1)
+  reviewedAt: '2026-12-14'
+  claimRevision: 5fae39f830181ac83d2acfe5bef42f6bc616182e0f66c1bcf67d35afd11d5148
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c8ffbe80873b9d8ebd3eee1033fae4e2e7be779aebca4ccb8d90941ebd2592ce|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c8ffbe80873b9d8ebd3eee1033fae4e2e7be779aebca4ccb8d90941ebd2592ce|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c8ffbe80873b9d8ebd3eee1033fae4e2e7be779aebca4ccb8d90941ebd2592ce
-  rationale: One twin counts the waiting customers and the other announces a new opening time. The two mouths show
-    a business decision under the awning, cueing 経営 and distinguishing the scene from 売.
+  rationale: 'Independently reviewed and approved (pass 37): upgraded component cues (8/12 -> 12/12 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,19 +49,19 @@ story:
   targetSelector: character[literal='営']/reading_meaning/rmgroup[1]/meaning[4]
   occurrences:
   - structure: kv-55b6
+    occurrence: kvg:055b6-g2
+    labelClaim: visual-u2e8d-ka-radical
+    authoredForm: ⺍
+    crosswalk: null
+  - structure: kv-55b6
     occurrence: kvg:055b6-g3
     labelClaim: visual-u5196-stroke-cue
     authoredForm: 冖
     crosswalk: null
   - structure: kv-55b6
-    occurrence: kvg:055b6-g5
-    labelClaim: visual-u53e3-mouth
-    authoredForm: 口
-    crosswalk: null
-  - structure: kv-55b6
-    occurrence: kvg:055b6-g8
-    labelClaim: visual-u53e3-mouth
-    authoredForm: 口
+    occurrence: kvg:055b6-g4
+    labelClaim: visual-u5442-spine
+    authoredForm: 呂
     crosswalk: null
   fiction: true
-  textRevision: 54b74974becb291090cb570d18b1fa257b5eec49022df33035860e937b30e505
+  textRevision: 0e2400883ff163bf46615ac9bd319f669112973625f694677133c8e3d35b03bf

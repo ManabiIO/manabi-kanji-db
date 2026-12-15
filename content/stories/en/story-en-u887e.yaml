@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 衾
   codepoint: U+887E
-revision: 6017812ca0044c5513c2bdc18607ac376a567e01f61189226653ab053f187fe9
-localizedRevision: d86d6129c1b06500ddfe4c6d529dbc5c54a366d8c6fd074e0332a0850c350d21
+revision: fe5f7f73750776c5601e34b7e2e68040b95c8b7a22a5bc68f990f7e7ad5bf111
+localizedRevision: 32171df7e5d4f3ce0833bafec41db20b6f5bd981caa022063da3c6b73a4039e0
 status: approved
-claimText: She wraps a quilt around the person shivering on the bench. Beneath the thick bedding, his damp clothing
-  starts to warm.
+claimText: With the midnight frost biting through the shutters, the shivering traveler needs her heaviest padded
+  clothing now to drape over herself as a warm quilt.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author I
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-887e
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0887e-g5; strokes=kvg:0887e-s10,kvg:0887e-s5,kvg:0887e-s6,kvg:0887e-s7,kvg:0887e-s8,kvg:0887e-s9
+  selector: kvg:0887e-g1; strokes=kvg:0887e-s1,kvg:0887e-s2,kvg:0887e-s3,kvg:0887e-s4
 - reference: kanjivg-887e
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0887e-g2; strokes=kvg:0887e-s1,kvg:0887e-s2
+  selector: kvg:0887e-g5; strokes=kvg:0887e-s10,kvg:0887e-s5,kvg:0887e-s6,kvg:0887e-s7,kvg:0887e-s8,kvg:0887e-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 6017812ca0044c5513c2bdc18607ac376a567e01f61189226653ab053f187fe9
+  reviewer: Antigravity independent editorial reviewer agent (ba1d8b39)
+  reviewedAt: '2026-12-14'
+  claimRevision: fe5f7f73750776c5601e34b7e2e68040b95c8b7a22a5bc68f990f7e7ad5bf111
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b61ae4c1334df9ab39fcdf9fe23aeb61e651d911c333db49d6fe281479bd6598|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b61ae4c1334df9ab39fcdf9fe23aeb61e651d911c333db49d6fe281479bd6598
-  rationale: A quilt warms a shivering person through damp clothing, demonstrating its function.
+  rationale: 'Independently reviewed and approved (pass 33): upgraded component cues (8/10 -> 10/10 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='衾']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-887e
+    occurrence: kvg:0887e-g1
+    labelClaim: visual-u4eca-now
+    authoredForm: 今
+    crosswalk: null
+  - structure: kv-887e
     occurrence: kvg:0887e-g5
     labelClaim: visual-u8863-radical-cue
     authoredForm: 衣
     crosswalk: null
-  - structure: kv-887e
-    occurrence: kvg:0887e-g2
-    labelClaim: visual-u4eba-person
-    authoredForm: 人
-    crosswalk: null
   fiction: true
-  textRevision: d86d6129c1b06500ddfe4c6d529dbc5c54a366d8c6fd074e0332a0850c350d21
+  textRevision: 32171df7e5d4f3ce0833bafec41db20b6f5bd981caa022063da3c6b73a4039e0

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 逸
   codepoint: U+9038
-revision: 20956d73dbe8a947dd91bdd20ee4e3ac598ea4bacdb637af7627f32be1e0e273
-localizedRevision: 50f26f86214d7a17130d909a51a15b9f2dfa3ccebbd679e866532584a6db2f76
+revision: f289cf90f616f5aa78f6657e0947b4fa611b5c064fa6897d7f38038d482e6e83
+localizedRevision: c045cd0e139ce0f9f989fd995da31c0e1b58c705691684ac180ce36d454c18bf
 status: approved
-claimText: My legs follow the pavement until the next bend. I deviate from my usual walk to see where the narrow
-  lane goes.
+claimText: Inventing an excuse to skip the marked trail during his brisk walk, the curious hiker starts to deviate
+  onto a quiet detour.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-9038
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09038-g7; strokes=kvg:09038-s10,kvg:09038-s11,kvg:09038-s9
+  selector: kvg:09038-g1; strokes=kvg:09038-s1,kvg:09038-s2,kvg:09038-s3,kvg:09038-s4,kvg:09038-s5,kvg:09038-s6,kvg:09038-s7,kvg:09038-s8
 - reference: kanjivg-9038
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09038-g4; strokes=kvg:09038-s7,kvg:09038-s8
+  selector: kvg:09038-g7; strokes=kvg:09038-s10,kvg:09038-s11,kvg:09038-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 20956d73dbe8a947dd91bdd20ee4e3ac598ea4bacdb637af7627f32be1e0e273
+  reviewer: Antigravity independent editorial reviewer agent (f0d11b40)
+  reviewedAt: '2026-12-14'
+  claimRevision: f289cf90f616f5aa78f6657e0947b4fa611b5c064fa6897d7f38038d482e6e83
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d966989e2221fb98fa73347474811467232e2a7a9bd17b1998b6fc541d046c7b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d966989e2221fb98fa73347474811467232e2a7a9bd17b1998b6fc541d046c7b
-  rationale: The narrator's legs leave the familiar walking route to explore a lane branching away from it.
+  rationale: 'Independently reviewed and approved (pass 37): upgraded component cues (5/11 -> 11/11 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +45,14 @@ story:
   targetSelector: character[literal='逸']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9038
+    occurrence: kvg:09038-g1
+    labelClaim: visual-u514d-excuse
+    authoredForm: 免
+    crosswalk: null
+  - structure: kv-9038
     occurrence: kvg:09038-g7
     labelClaim: visual-u2ecc-walk
     authoredForm: ⻌
     crosswalk: null
-  - structure: kv-9038
-    occurrence: kvg:09038-g4
-    labelClaim: visual-u513f-ka-radical
-    authoredForm: 儿
-    crosswalk: null
   fiction: true
-  textRevision: 50f26f86214d7a17130d909a51a15b9f2dfa3ccebbd679e866532584a6db2f76
+  textRevision: c045cd0e139ce0f9f989fd995da31c0e1b58c705691684ac180ce36d454c18bf
