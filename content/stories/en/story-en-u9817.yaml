@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 頗
   codepoint: U+9817
-revision: fec4d98ac47461ee185c6a313e42d4f954443a307ccc7200e080b2685eed3039
-localizedRevision: b3bde30bffe78e03231fd5f6eac34b88130894a96a738ca3ad055247f6515812
+revision: 0ce4e29fa5ec8bd0ec422b924bbbc596a464ab734b6c233f0ead6acf90d0fee3
+localizedRevision: f5c492e2490ab14ed5e9ffc5b6ac4b0e4f4c5f31def23d286afd6fe92ba1972d
 status: approved
-claimText: The skin of the peach feels exceedingly soft after the rough shell of the walnut. I keep stroking it
-  against my cheek.
+claimText: After hiking under desert wind all afternoon, the sunburned skin across my head stings exceedingly hard.
+  Rubbing cool aloe balm over my scalp barely eases the burn.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,15 @@ evidence:
 - reference: kanjivg-9817
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09817-g4; strokes=kvg:09817-s10,kvg:09817-s11,kvg:09817-s12,kvg:09817-s13,kvg:09817-s14,kvg:09817-s8,kvg:09817-s9
+  selector: kvg:09817-g2; strokes=kvg:09817-s10,kvg:09817-s11,kvg:09817-s12,kvg:09817-s13,kvg:09817-s14,kvg:09817-s6,kvg:09817-s7,kvg:09817-s8,kvg:09817-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: fec4d98ac47461ee185c6a313e42d4f954443a307ccc7200e080b2685eed3039
+  reviewer: Antigravity independent editorial reviewer agent (pass 2)
+  reviewedAt: '2026-12-14'
+  claimRevision: 0ce4e29fa5ec8bd0ec422b924bbbc596a464ab734b6c233f0ead6acf90d0fee3
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b6a0c2c717e6d5273e9acafd3076128aac688625b49c7a9331dbceb5a459bc32|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b6a0c2c717e6d5273e9acafd3076128aac688625b49c7a9331dbceb5a459bc32
-  rationale: The contrast between peach skin and walnut shell gives the intensity of the softness a physical test.
+  rationale: Resolves the weak retrieval, redundancy, and 'splash of lotion' issues. Both 皮 ('sunburned skin') and
+    頁 ('across my head') are causal and physically coherent, and 'stings exceedingly hard' strongly retrieves 'exceedingly'.
 story:
   locale: en
   originality: original
@@ -49,9 +50,9 @@ story:
     authoredForm: 皮
     crosswalk: null
   - structure: kv-9817
-    occurrence: kvg:09817-g4
-    labelClaim: visual-u8c9d-shell
-    authoredForm: 貝
+    occurrence: kvg:09817-g2
+    labelClaim: visual-u9801-head
+    authoredForm: 頁
     crosswalk: null
   fiction: true
-  textRevision: b3bde30bffe78e03231fd5f6eac34b88130894a96a738ca3ad055247f6515812
+  textRevision: f5c492e2490ab14ed5e9ffc5b6ac4b0e4f4c5f31def23d286afd6fe92ba1972d

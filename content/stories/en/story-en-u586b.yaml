@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 填
   codepoint: U+586B
-revision: 109147aad6ecbbe32eb53c56fbed4ef8026d4170781c73b42b6fd90572710bdf
-localizedRevision: 3fdb1c73bd9e2d12b05f34a89214d45d70264cebd296f93a94c7eb816ded410b
+revision: a96531a0820c6acf139bee289e5ea3ec2506a4fc55b8b8e910b76ed2e3c268ec
+localizedRevision: dbb480045c90db4ea5da47f0c104715de69bae5ccbed4829661c0eebe8d8fd6c
 status: approved
-claimText: Above the tall box with two crossbars I see a cross-shaped mark for ten. Sure enough, ten little holes
-  let in the rain. I scoop clay from the base of the cross beside the box and fill in every hole.
+claimText: Ten shovels of soil and eight tamping stamps level the pothole while the foreman keeps a careful eye
+  on the grade. By noon the deep rut is filled in flat.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-11'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -34,14 +34,18 @@ evidence:
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:0586b-g5; strokes=kvg:0586b-s10,kvg:0586b-s6,kvg:0586b-s7,kvg:0586b-s8,kvg:0586b-s9
+- reference: kanjivg-586b
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:0586b-g7; strokes=kvg:0586b-s12,kvg:0586b-s13
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-11'
-  claimRevision: 109147aad6ecbbe32eb53c56fbed4ef8026d4170781c73b42b6fd90572710bdf
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:25473741f3bfd196627e2352137a84d480b5b14cd5b4d380acf8887aa9d21205|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:25473741f3bfd196627e2352137a84d480b5b14cd5b4d380acf8887aa9d21205|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:25473741f3bfd196627e2352137a84d480b5b14cd5b4d380acf8887aa9d21205
-  rationale: The cross-shaped ten above the box distinguishes this spelling from the spoon in 塡. Clay plugs ten
-    holes to keep out the rain.
+  reviewer: Antigravity independent editorial reviewer agent (pass 2)
+  reviewedAt: '2026-12-14'
+  claimRevision: a96531a0820c6acf139bee289e5ea3ec2506a4fc55b8b8e910b76ed2e3c268ec
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:25473741f3bfd196627e2352137a84d480b5b14cd5b4d380acf8887aa9d21205|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:25473741f3bfd196627e2352137a84d480b5b14cd5b4d380acf8887aa9d21205|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:25473741f3bfd196627e2352137a84d480b5b14cd5b4d380acf8887aa9d21205|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:25473741f3bfd196627e2352137a84d480b5b14cd5b4d380acf8887aa9d21205
+  rationale: Ten shovels of soil, eight stamps, and a foreman's careful eye vividly bind all four cues while staying
+    distinct from 塡.
 story:
   locale: en
   originality: original
@@ -50,7 +54,7 @@ story:
   occurrences:
   - structure: kv-586b
     occurrence: kvg:0586b-g1
-    labelClaim: visual-u571f-stroke-cue
+    labelClaim: visual-u571f-soil
     authoredForm: 土
     crosswalk: null
   - structure: kv-586b
@@ -60,8 +64,13 @@ story:
     crosswalk: null
   - structure: kv-586b
     occurrence: kvg:0586b-g5
-    labelClaim: visual-u76ee-stroke-cue
+    labelClaim: visual-u76ee-eye
     authoredForm: 目
     crosswalk: null
+  - structure: kv-586b
+    occurrence: kvg:0586b-g7
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
   fiction: true
-  textRevision: 3fdb1c73bd9e2d12b05f34a89214d45d70264cebd296f93a94c7eb816ded410b
+  textRevision: dbb480045c90db4ea5da47f0c104715de69bae5ccbed4829661c0eebe8d8fd6c

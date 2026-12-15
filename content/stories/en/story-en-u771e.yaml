@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 眞
   codepoint: U+771E
-revision: 216bc1da622151f75e5e00b9f8d90033c1288b03b0f2d2fcacd02ae9498cd52e
-localizedRevision: 3f5886e5b890f171c056200fda316734751c880214f361286ec35b45412a341e
+revision: afd54b6b52890f7eb45b3d049617e408446b7138c2133fa64093c4758233b6b8
+localizedRevision: 1a430f0df8b12c0dd8a101fce0d0a2ef183220465fdf167f4fe7ed49718a0e58
 status: approved
-claimText: A detective lifts a spoon to the barred cupboard. Its reflected view shows who really hid the key and
-  reveals the truth about the locked door.
+claimText: Eight witnesses check the tarnished silver spoon with their own eyes under bright lamps. No forgery survives
+  that test—the hallmark proves the plain truth.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex reopened mnemonic author
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0771e-g3; strokes=kvg:0771e-s3,kvg:0771e-s4,kvg:0771e-s5,kvg:0771e-s6,kvg:0771e-s7
+- reference: kanjivg-771e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0771e-g4; strokes=kvg:0771e-s10,kvg:0771e-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root)
-  reviewedAt: '2026-12-03'
-  claimRevision: 216bc1da622151f75e5e00b9f8d90033c1288b03b0f2d2fcacd02ae9498cd52e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1faf28236fb1da0c5f0a403759fa360ae75009c721d9869d5429a22aa9b814cb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1faf28236fb1da0c5f0a403759fa360ae75009c721d9869d5429a22aa9b814cb
-  rationale: The spoon mirror gives a view inside the barred cupboard that exposes the truth.
+  reviewer: Antigravity independent editorial reviewer agent (pass 2)
+  reviewedAt: '2026-12-14'
+  claimRevision: afd54b6b52890f7eb45b3d049617e408446b7138c2133fa64093c4758233b6b8
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1faf28236fb1da0c5f0a403759fa360ae75009c721d9869d5429a22aa9b814cb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1faf28236fb1da0c5f0a403759fa360ae75009c721d9869d5429a22aa9b814cb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1faf28236fb1da0c5f0a403759fa360ae75009c721d9869d5429a22aa9b814cb
+  rationale: All three cues—eight, spoon, and eye—work causally in a sharp hallmark-inspection scene that cleanly
+    retrieves truth.
 story:
   locale: en
   originality: original
@@ -50,8 +55,13 @@ story:
     crosswalk: null
   - structure: kv-771e
     occurrence: kvg:0771e-g3
-    labelClaim: visual-u76ee-stroke-cue
+    labelClaim: visual-u76ee-eye
     authoredForm: 目
     crosswalk: null
+  - structure: kv-771e
+    occurrence: kvg:0771e-g4
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
   fiction: true
-  textRevision: 3f5886e5b890f171c056200fda316734751c880214f361286ec35b45412a341e
+  textRevision: 1a430f0df8b12c0dd8a101fce0d0a2ef183220465fdf167f4fe7ed49718a0e58

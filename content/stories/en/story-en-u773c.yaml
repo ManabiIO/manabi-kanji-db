@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 眼
   codepoint: U+773C
-revision: d395785d5d3d7d28953b9866a0c9534b43e7dc545cb023103e674cec01b6dff6
-localizedRevision: 05a400af6b56149acf2019715718c24e3bf263c9f1ca602ce0460cfaa2dbe3a2
+revision: ee9bf170da7f9e0ed4033e11749cba1979bc40d1a5d2412d3dcc1a3a9037c3be
+localizedRevision: c03b3e2c101e9e7e8f1ccb1c9d0c7f6aa07296a6e16474dc437ccfb330e888bc
 status: approved
-claimText: A model eyeball sits in the tall box with two crossbars. Turn the box and its round pupil seems to follow
-  you.
+claimText: Right inside the bony boundary of the socket sits a glistening, round eye. Gently rolling my gaze side
+  to side reminds me how smoothly the eyeball moves.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-14'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,18 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:0773c-g1; strokes=kvg:0773c-s1,kvg:0773c-s2,kvg:0773c-s3,kvg:0773c-s4,kvg:0773c-s5
+- reference: kanjivg-773c
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0773c-g2; strokes=kvg:0773c-s10,kvg:0773c-s11,kvg:0773c-s6,kvg:0773c-s7,kvg:0773c-s8,kvg:0773c-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/full_structure)
-  reviewedAt: '2026-12-03'
-  claimRevision: d395785d5d3d7d28953b9866a0c9534b43e7dc545cb023103e674cec01b6dff6
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6cd87a487d53813a4b84c2ee72e9faffbcff6bdc64e1d40b621e9b70f75c12f1
-  rationale: The shifting pupil of the model identifies a concrete eyeball within the barred box.
+  reviewer: Antigravity independent editorial reviewer agent (pass 2)
+  reviewedAt: '2026-12-14'
+  claimRevision: ee9bf170da7f9e0ed4033e11749cba1979bc40d1a5d2412d3dcc1a3a9037c3be
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6cd87a487d53813a4b84c2ee72e9faffbcff6bdc64e1d40b621e9b70f75c12f1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6cd87a487d53813a4b84c2ee72e9faffbcff6bdc64e1d40b621e9b70f75c12f1
+  rationale: Pairing eye with the bony boundary of the socket vividly grounds eyeball with full stroke coverage
+    and smooth physical coherence.
 story:
   locale: en
   originality: original
@@ -41,8 +46,13 @@ story:
   occurrences:
   - structure: kv-773c
     occurrence: kvg:0773c-g1
-    labelClaim: visual-u76ee-stroke-cue
+    labelClaim: visual-u76ee-eye
     authoredForm: 目
     crosswalk: null
+  - structure: kv-773c
+    occurrence: kvg:0773c-g2
+    labelClaim: visual-u826e-boundary
+    authoredForm: 艮
+    crosswalk: null
   fiction: true
-  textRevision: 05a400af6b56149acf2019715718c24e3bf263c9f1ca602ce0460cfaa2dbe3a2
+  textRevision: c03b3e2c101e9e7e8f1ccb1c9d0c7f6aa07296a6e16474dc437ccfb330e888bc
