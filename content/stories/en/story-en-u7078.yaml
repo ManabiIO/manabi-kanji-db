@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 灸
   codepoint: U+7078
-revision: 7e8b53dc3c726cceaf2e5b84d549aa79928e78cf5ce32056d5c8ad7f7126c75a
-localizedRevision: 9ea9fd43957a22d38cb22cbcfe9bb3ba0a791c730646410c989ce8fd2227c851
+revision: 8b42269ff9e7c3c26eb3117f37e97ec3de5e92a6a8cf582d642b1b943781a08e
+localizedRevision: 2f556def7f31bf1623a2cfdc45fd036644e4bb3c46612ef6dc2378bc361e001a
 status: approved
-claimText: The museum shows a replica of a moxa cautery holder. Its little hook lifts the smoking display cone safely
-  away from the painted figure.
+claimText: Lighting a tiny cone of dried mugwort with a glowing spark of fire so gentle heat lingers for a long
+  time above the aching shoulder, the healer performs moxa cautery.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex mnemonic draft author L2
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,19 @@ evidence:
 - reference: kanjivg-7078
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:07078-g2; strokes=kvg:07078-s1,kvg:07078-s2
+  selector: kvg:07078-g1; strokes=kvg:07078-s1,kvg:07078-s2,kvg:07078-s3
 - reference: kanjivg-7078
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:07078-g4; strokes=kvg:07078-s4,kvg:07078-s5,kvg:07078-s6,kvg:07078-s7
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 7e8b53dc3c726cceaf2e5b84d549aa79928e78cf5ce32056d5c8ad7f7126c75a
+  reviewer: Antigravity independent editorial reviewer agent (Pass-57 Reviewer Batch 1 (274531b6))
+  reviewedAt: '2026-12-15'
+  claimRevision: 8b42269ff9e7c3c26eb3117f37e97ec3de5e92a6a8cf582d642b1b943781a08e
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:07dd0f3a5f3487b4757abc907964b3a9f28d12406a0cd7eb4ec78cded4f5cf0f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:07dd0f3a5f3487b4757abc907964b3a9f28d12406a0cd7eb4ec78cded4f5cf0f
-  rationale: The hook handles the smoking display cone and the museum context identifies moxa cautery.
+  rationale: 'Independently reviewed and approved (pass 57): upgraded component cues (6/7 -> 7/7 strokes) and prose
+    clarity.'
 story:
   locale: en
   originality: original
@@ -44,9 +45,9 @@ story:
   targetSelector: character[literal='灸']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-7078
-    occurrence: kvg:07078-g2
-    labelClaim: visual-u52f9-stroke-cue
-    authoredForm: 𠂊
+    occurrence: kvg:07078-g1
+    labelClaim: visual-u4e45-long-time
+    authoredForm: 久
     crosswalk: null
   - structure: kv-7078
     occurrence: kvg:07078-g4
@@ -54,4 +55,4 @@ story:
     authoredForm: 火
     crosswalk: null
   fiction: true
-  textRevision: 9ea9fd43957a22d38cb22cbcfe9bb3ba0a791c730646410c989ce8fd2227c851
+  textRevision: 2f556def7f31bf1623a2cfdc45fd036644e4bb3c46612ef6dc2378bc361e001a

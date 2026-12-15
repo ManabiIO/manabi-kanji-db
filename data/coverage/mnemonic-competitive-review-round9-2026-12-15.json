@@ -1,0 +1,295 @@
+{
+  "auditDate": "2026-12-15",
+  "round": 9,
+  "seed": 2026121509,
+  "database": "learner-pr74.sqlite",
+  "databaseSha256": "a5dfbe091a80f53298f5d2cefe5012f4a45c15c9fb24d4f2f2568f46d6c06e10",
+  "excludedPriorRoundsCount": 216,
+  "sampleSize": 24,
+  "methodology": "Disjoint 24-character stratified random draw (10 joyo [5 joyo-g4-g6, 5 joyo-g8], 14 frequent non-joyo [10 freq-1-1000, 4 freq-1001-1500]; 11 recentPass=true) excluding all 216 Round 1-8 characters. Each entry was audited against its full KanjiVG structure in data/structures.yaml, approved visual-name claims and cue collisions across all 3,636 approved stories in learner-pr74.sqlite, KANJIDIC2/Kanjipedia senses, and public WaniKani, KanjiDamage, Kanshudo, and Kanji Koohii pedagogical standards (zero competitor text, setups, or signature hooks copied).",
+  "summary": {
+    "retained": 10,
+    "refined": 14,
+    "polished": 5,
+    "rewritten": 9,
+    "joyoRetained": 5,
+    "joyoTotal": 10,
+    "nonJoyoRetained": 5,
+    "nonJoyoTotal": 14,
+    "recentPassRetained": 8,
+    "recentPassTotal": 11,
+    "keyPatterns": [
+      "Overall retention is 10/24 (41.7%): Jōyō 5/10 (50.0%), frequent non-Jōyō 5/14 (35.7%), and recent editorial pass (recentPass=true) 8/11 (72.7%). Crucially, 8/8 (100.0%) full-coverage (100% stroke-bound) recent editorial-pass stories in the draw (審, 皇, 須, 沽, 溌, 痰, 竺, 魎) were retained, whereas 0/3 partial-coverage recent-pass stories (刑 83%, 桑 60%, 堺 83%) were retained.",
+      "Omitted bindable components with existing approved visual labels drove 8 of 9 rewrites (俺 omits 电; 桑 omits 2 of 3 又 siblings; 策 omits split 木 / approved 朿; 慟 omits 力 of 動; 灸 omits approved 久 and even omits 'fire' from prose; 煉 omits split 木 / approved 東; 蘆 omits both 虍 and 田 of 盧; 蜘 omits 口 / approved 知), while 麵 omits approved split 木 and 夂 inside unlabeled 11-stroke 麥.",
+      "Five exact cue-signature collisions with other approved stories were caused directly by omitted strokes: 俺 ('亻','大') collides with 俣; 刑 ('刂','干') collides with Jōyō Grade-5 刊; 煉 ('日','火') collides with 焔; and 蘆 ('皿','艹') collides with 蓋.",
+      "All five polishes are targeted refinements on otherwise solid scenes: 刑 (5/6, collides with 刊 because 2nd vertical of unlabeled 开 is unbound), 犯 (5/5, vivid forged-pardon scene omits the literal target word 'crime'), 堺 (10/12, strong Kanjipedia-grounded boundary scene omits bottom 丿+丨 of approved 介 / unlabeled 界), 晦 (11/11, cluttered with four false-radical distractors: mouth/口, old/古, white/白, stones/石), and 穹 (8/8, 'cave's mouth' introduces a false-口 distractor and spatial redundancy with 'wide hole')."
+    ],
+    "systemicSweepTargets": [
+      "Multi-又 and general 又 (cmp-u53c8) omissions: 41/138 non-self 又 kanji have uncovered 又 strokes, including 3 multi-又 derivatives binding only 1 of 3-4 siblings (桑 1/3 又, 啜 1/4 又, 綴 1/4 又).",
+      "电 (cmp-u7535, approved visual-u7535-grid-with-curled-tail): 6/8 derivatives uncovered (俺, 奄, 庵, 掩, 縄, 蝿).",
+      "朿 (cmp-u673f, approved visual-u673f-priority-drawing): 4/4 (100%) derivatives uncovered (刺, 棗, 棘, 策).",
+      "虍 (cmp-u864d, approved visual-u864d-ka-radical): 5/22 derivatives uncovered (劇, 濾, 盧, 蘆, 遽).",
+      "力 (cmp-u529b) & unlabeled 動 (cmp-u52d5): 4/53 力 kanji uncovered (働, 嬲, 慟, 湧) and 3/3 動 derivatives uncovered (働, 勲, 慟); adding an approved label for 動 or binding 力 fixes both Jōyō 働 and 慟.",
+      "Unlabeled 开 (cmp-u5f00): 3/6 derivatives uncovered (刑, 型, 荊), and 形/研 must awkwardly double-bind 干; adding a visual label for 开 cleanly resolves the 刑/刊 Jōyō collision and unlocks 型/荊.",
+      "久 (cmp-u4e45, approved visual-u4e45-long-time): 3/5 derivatives uncovered (柩, 灸, 畝).",
+      "Unlabeled traditional 麥 (cmp-u9ea5) / 來 (cmp-u4f86): 2/2 derivatives uncovered (麩, 麵); adding an approved wheat label for 麥 gives both clean 100% top-level bindings.",
+      "Remaining single-target approved-label omissions discovered: 東 (cmp-u6771, 1/8 uncovered: 煉), 知 (cmp-u77e5, 1/3 uncovered: 蜘), and 介 (cmp-u4ecb, 1/3 uncovered: 堺; or label Grade-3 界 cmp-u754c)."
+    ]
+  },
+  "entries": [
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g8",
+      "character": "俺",
+      "verdict": "rewrite",
+      "strokeCoverage": "5/10 (50%)",
+      "targetMeaning": "I",
+      "recentPass": false,
+      "rationale": "Binds only 亻 (person) + 大 (big), omitting the entire 5-stroke lower component 电 (kvg:04ffa-g4, approved visual-u7535-grid-with-curled-tail) in both bindings and prose, and colliding identically on ('亻','大') with 俣.",
+      "fixGuidance": "Bind kvg:04ffa-g1 (亻 person) + kvg:04ffa-g3 (大 big) + kvg:04ffa-g4 (电 grid with curled tail, visual-u7535-grid-with-curled-tail) for 10/10 (100%) in a concrete boastful first-person scene; no new label needed."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g8",
+      "character": "刑",
+      "verdict": "polish",
+      "strokeCoverage": "5/6 (83%)",
+      "targetMeaning": "punishment",
+      "recentPass": true,
+      "rationale": "Strong, vivid shrine-carving punishment scene, but binding only one 干 (kvg:05211-g2) + 刂 (kvg:05211-g6) leaves stroke 4 (kvg:05211-g4, the second upright of unlabeled 开 cmp-u5f00) unbound and invisible, causing an exact ('刂','干') cue collision with Jōyō Grade-5 刊.",
+      "fixGuidance": "Best fix: add an approved visual label for cmp-u5f00 (开, unlocking 刑/型/荊 and tightening 形/研) and bind kvg:05211-g1 (开) + kvg:05211-g6 (刂) for 6/6 (100%); alternatively bind both kvg:05211-g2 and kvg:05211-g4 to disambiguate from 刊."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g4-g6",
+      "character": "博",
+      "verdict": "retain",
+      "strokeCoverage": "12/12 (100%)",
+      "targetMeaning": "exposition",
+      "recentPass": false,
+      "rationale": "Full 12/12 coverage cleanly binding 十 (ten) + 甫 (for the first time) + 寸 (inch) in a charming, concrete miniature steam-engine scene that directly anchors exposition (博覧会/万博) with zero distractors."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g8",
+      "character": "審",
+      "verdict": "retain",
+      "strokeCoverage": "15/15 (100%)",
+      "targetMeaning": "trial",
+      "recentPass": true,
+      "rationale": "Full 15/15 coverage binding exact top-level 宀 (roof) + 番 (turn) in a crisp, authoritative courthouse scene that lands trial directly and cleanly."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g8",
+      "character": "桑",
+      "verdict": "rewrite",
+      "strokeCoverage": "6/10 (60%)",
+      "targetMeaning": "mulberry",
+      "recentPass": true,
+      "rationale": "Despite recentPass=true, binds only 1 of the 3 stacked 又 components (kvg:06851-g3) atop 木 (kvg:06851-g7), omitting kvg:06851-g5 and kvg:06851-g6 (4/10 strokes = 40%, already approved as visual-u53c8-again) and saying 'again' just once so the iconic triple-又 crown is invisible.",
+      "fixGuidance": "Bind all three 又 occurrences (kvg:06851-g3, kvg:06851-g5, kvg:06851-g6) + kvg:06851-g7 (木 tree) for 10/10 (100%), making the triple repetition ('again, again, and again') central to plucking mulberry leaves for silkworms."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g4-g6",
+      "character": "犯",
+      "verdict": "polish",
+      "strokeCoverage": "5/5 (100%)",
+      "targetMeaning": "crime",
+      "recentPass": false,
+      "rationale": "Full 5/5 coverage (⺨ beast + 㔾 seal) with a vivid forged-pardon paw-print scene, but the target meaning 'crime' never explicitly appears in the story, leaving learners to guess among forgery, fraud, pardon, or guilt.",
+      "fixGuidance": "Keep the exact 5/5 bindings and forged-pardon scene, and explicitly land the keyword 'crime' at the climax."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g4-g6",
+      "character": "皇",
+      "verdict": "retain",
+      "strokeCoverage": "9/9 (100%)",
+      "targetMeaning": "emperor",
+      "recentPass": true,
+      "rationale": "Full 9/9 coverage binding exact top-level 白 (white) + 王 (king) with clear spatial alignment ('stands atop... above every lesser king') and culturally authentic white ceremonial silk robe imagery directly anchoring emperor."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g4-g6",
+      "character": "策",
+      "verdict": "rewrite",
+      "strokeCoverage": "8/12 (67%)",
+      "targetMeaning": "plan",
+      "recentPass": false,
+      "rationale": "Binds only 竹 (bamboo) + 冂 (frame open at the bottom), omitting all 4 strokes of split 木 (kvg:07b56-g5 part=1 + kvg:07b56-g7 part=2) inside bottom 朿 (kvg:07b56-g4, 6 strokes), even though both 朿 (visual-u673f-priority-drawing: 'framed stem with splayed legs') and 木 (visual-u6728-tree) already have approved labels.",
+      "fixGuidance": "Bind kvg:07b56-g1 (竹 bamboo) + kvg:07b56-g4 (朿 framed stem with splayed legs) — or 竹 + 冂 + split 木 (g5, g7) — for 12/12 (100%); no new label needed."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g4-g6",
+      "character": "順",
+      "verdict": "retain",
+      "strokeCoverage": "12/12 (100%)",
+      "targetMeaning": "order",
+      "recentPass": false,
+      "rationale": "Full 12/12 coverage binding exact top-level 川 (river) + 頁 (head), subtly echoing 川's three strokes with three swimmers lining up in the river and vividly landing order (aligned with pinned example 順序)."
+    },
+    {
+      "stratum": "joyo",
+      "subStratum": "joyo-g8",
+      "character": "須",
+      "verdict": "retain",
+      "strokeCoverage": "12/12 (100%)",
+      "targetMeaning": "necessarily",
+      "recentPass": true,
+      "rationale": "Full 12/12 coverage binding exact top-level 彡 (short hair) + 頁 (head), smoothly bridging palace grooming etiquette to necessarily (必須) with clean, accurate prose."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "堺",
+      "verdict": "polish",
+      "strokeCoverage": "10/12 (83%)",
+      "targetMeaning": "Kanjipedia 堺 > 漢字一字 > 意味 > sense 1. Unnumbered meaning, separation of land parcels",
+      "recentPass": true,
+      "rationale": "Natural, realistic prose accurately landing Kanjipedia's 'separation of land parcels' (avoiding KANJIDIC2's misleading 'world'), but binding 人 (kvg:0583a-g5) leaves the bottom 2 strokes (kvg:0583a-g7 丿 + kvg:0583a-g8 丨) of 介 unbound and unvisualized even though 介 (kvg:0583a-g4, visual-u4ecb-shellfish) is already approved and used in 界 and 芥.",
+      "fixGuidance": "Either bind kvg:0583a-g1 (土) + kvg:0583a-g3 (田) + kvg:0583a-g4 (介 shellfish) for 12/12 (100%) consistent with 界/芥, or add an approved visual label for Grade-3 界 (cmp-u754c) to bind 土 + 界 for 12/12."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "慟",
+      "verdict": "rewrite",
+      "strokeCoverage": "12/14 (86%)",
+      "targetMeaning": "grieve",
+      "recentPass": false,
+      "rationale": "Binds only 忄 (heart) + 重 (heavy), omitting the entire rightmost radical 力 (kvg:0615f-g10, strength, visual-u529b-strength) that completes 動 (move), leaving 2 prominent strokes invisible in prose (mirroring the same 力-omission bug in Jōyō 働).",
+      "fixGuidance": "Bind kvg:0615f-g1 (忄 heart) + kvg:0615f-g3 (重 heavy) + kvg:0615f-g10 (力 strength) — or add an approved cmp-u52d5 (動 move) label unlocking 働/慟/勲 — for 14/14 (100%)."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "晦",
+      "verdict": "polish",
+      "strokeCoverage": "11/11 (100%)",
+      "targetMeaning": "dark",
+      "recentPass": false,
+      "rationale": "Full 11/11 coverage (日 sun + 毎 every) with a coherent dusk-tunnel scene capturing both KDIC senses ('dark' and 'disappear'), but packs four false-radical distractors into two short sentences: 'mouth' (口), 'old' (古), 'white' (白), and 'stones' (石).",
+      "fixGuidance": "Keep exact 11/11 bindings (日 + 毎) and the daily sunset-into-darkness hook, while removing the extraneous 'mouth', 'old', 'white', and 'stones' distractors."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "沽",
+      "verdict": "retain",
+      "strokeCoverage": "8/8 (100%)",
+      "targetMeaning": "price",
+      "recentPass": true,
+      "rationale": "Full 8/8 coverage binding exact top-level 氵 (water) + 古 (old) in a clean, concrete market scene where a peddler pours cool water into an old jug and chalks a fair price onto the rim."
+    },
+    {
+      "stratum": "freq-1001-1500",
+      "subStratum": "freq-1001-1500",
+      "character": "溌",
+      "verdict": "retain",
+      "strokeCoverage": "12/12 (100%)",
+      "targetMeaning": "lively",
+      "recentPass": true,
+      "rationale": "Full 12/12 coverage binding 氵 (water) + 癶 (outspread legs) + 二 (two) + 儿 (human legs) (since 発 is unlabeled) in an energetic summer-pond scene that motivates 'human legs' by contrasting frogs' outspread legs with a splashing child's legs, directly landing lively."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "灸",
+      "verdict": "rewrite",
+      "strokeCoverage": "6/7 (86%)",
+      "targetMeaning": "moxa cautery",
+      "recentPass": false,
+      "rationale": "Three compounding flaws: (1) binds only 2-stroke 𠂊 (wrapping hook) instead of already-approved 3-stroke top component 久 (kvg:07078-g1, visual-u4e45-long-time), omitting stroke 3 (㇏); (2) never mentions 'fire' in prose despite binding 火; and (3) relies on a flat, distanced 'museum replica' framing.",
+      "fixGuidance": "Bind kvg:07078-g1 (久 long time) + kvg:07078-g4 (火 fire) for 7/7 (100%) in a direct, concrete scene of moxa burning slowly with fire for a long time during moxa cautery."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "煉",
+      "verdict": "rewrite",
+      "strokeCoverage": "9/13 (69%)",
+      "targetMeaning": "refine metals",
+      "recentPass": false,
+      "rationale": "Binds only 火 (fire) + 日 (sun), omitting all 4 strokes of split 木 (kvg:07149-g3 part=1 + kvg:07149-g5 part=2) and failing to bind already-approved right-hand component 東 (kvg:07149-g2, 9 strokes in KanjiVG for the traditional 柬 form, visual-u6771-east), colliding identically on ('日','火') with 焔.",
+      "fixGuidance": "Bind kvg:07149-g1 (火 fire) + kvg:07149-g2 (東 east, visual-u6771-east) for 13/13 (100%), consistent with 練 and 錬; no new label needed."
+    },
+    {
+      "stratum": "freq-1001-1500",
+      "subStratum": "freq-1001-1500",
+      "character": "痰",
+      "verdict": "retain",
+      "strokeCoverage": "13/13 (100%)",
+      "targetMeaning": "phlegm",
+      "recentPass": true,
+      "rationale": "Full 13/13 coverage binding 疒 (sickness) + top 火 (fire) + bottom 火 (fire) (explicitly conveying vertical stacking via 'two coals of fire stacked inside') in a visceral winter-illness scene that lands phlegm cleanly."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "穹",
+      "verdict": "polish",
+      "strokeCoverage": "8/8 (100%)",
+      "targetMeaning": "sky",
+      "recentPass": false,
+      "rationale": "Full 8/8 coverage binding exact top-level 穴 (hole) + 弓 (archery bow) with an apt vaulted-sky image, but 'cave's mouth' introduces a false-口 distractor and awkward spatial redundancy with 'through a wide hole', while 'like the archer's bow beside me' feels contrived.",
+      "fixGuidance": "Keep exact 8/8 bindings (穴 + 弓), drop 'mouth' and the redundant 'beside me', and tighten around gazing up through a cavern ceiling hole at the vaulted sky arching like a drawn archery bow."
+    },
+    {
+      "stratum": "freq-1001-1500",
+      "subStratum": "freq-1001-1500",
+      "character": "竺",
+      "verdict": "retain",
+      "strokeCoverage": "8/8 (100%)",
+      "targetMeaning": "bamboo",
+      "recentPass": true,
+      "rationale": "Full 8/8 coverage binding exact top-level 竹 (bamboo) + 二 (two) in a crisp, concrete temple-traveler scene directly landing bamboo with two straight bamboo stalks."
+    },
+    {
+      "stratum": "freq-1001-1500",
+      "subStratum": "freq-1001-1500",
+      "character": "蘆",
+      "verdict": "rewrite",
+      "strokeCoverage": "8/19 (42%)",
+      "targetMeaning": "reed",
+      "recentPass": false,
+      "rationale": "Severe 58% stroke omission: binds only 艹 (grass, 3s) + 皿 (plate, 5s), omitting both 虍 (kvg:08606-g3, tiger, 6s, visual-u864d-ka-radical) and 田 (kvg:08606-g7, rice field, 5s, visual-u7530-rice-field) — 11 strokes with existing approved labels — and colliding identically on ('皿','艹') with 蓋.",
+      "fixGuidance": "Bind kvg:08606-g1 (艹 grass) + kvg:08606-g3 (虍 tiger) + kvg:08606-g7 (田 rice field) + kvg:08606-g8 (皿 plate) for 19/19 (100%); no new labels needed."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "蜘",
+      "verdict": "rewrite",
+      "strokeCoverage": "11/14 (79%)",
+      "targetMeaning": "spider",
+      "recentPass": false,
+      "rationale": "Binds only 虫 (insect) + 矢 (arrow), omitting 口 (kvg:08718-g9, mouth, 3s) and failing to bind already-approved Grade-2 right component 知 (kvg:08718-g5, know, 8s, visual-u77e5-know, already used cleanly in 痴 and 智); prose also omits 'insect' ('little creature') and introduces a false 'eight' (八).",
+      "fixGuidance": "Bind kvg:08718-g1 (虫 insect) + kvg:08718-g5 (知 know) for 14/14 (100%) in a clean spider-web scene; no new label needed."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "魎",
+      "verdict": "retain",
+      "strokeCoverage": "18/18 (100%)",
+      "targetMeaning": "spirits of trees and rocks",
+      "recentPass": true,
+      "rationale": "Full 18/18 coverage binding exact top-level 鬼 (ghost) + 兩 (both) in an atmospheric dusk-trail scene that accurately lands 'spirits of trees and rocks' (魑魅魍魎) while cleverly tying 'both' to boulders and ancient cedars."
+    },
+    {
+      "stratum": "freq-1-1000",
+      "subStratum": "freq-1-1000",
+      "character": "麵",
+      "verdict": "rewrite",
+      "strokeCoverage": "13/20 (65%)",
+      "targetMeaning": "noodles",
+      "recentPass": false,
+      "rationale": "Binds only the two inner 人 (4s) + 面 (face, 9s), omitting both approved split 木 (kvg:09eb5-g3 part=1 + kvg:09eb5-g7 part=2, 4s) and approved 夂 (kvg:09eb5-g8, late, 3s) — 7 bindable strokes (35%) — and leaving the iconic 11-stroke wheat radical 麥 (kvg:09eb5-g1, unlabeled cmp-u9ea5) completely absent.",
+      "fixGuidance": "Best systemic fix: add an approved visual label ('wheat') for cmp-u9ea5 (麥, unlocking 麵 and 麩) and bind kvg:09eb5-g1 (麥) + kvg:09eb5-g9 (面) for 20/20 (100%); alternatively bind split 木 (g3, g7) + 人 (g5, g6) + 夂 (g8) + 面 (g9) for 20/20."
+    }
+  ]
+}

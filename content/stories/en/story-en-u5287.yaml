@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 劇
   codepoint: U+5287
-revision: 13827c960202187653abccb2b339741eb18e06139229ee91d16e3c670bc26398
-localizedRevision: 7b05dcfa7b33d4c3ccaa8bf037cce04f2093352f1937f375b9b686c965c3804b
+revision: 93a731d921a237e9d0484e831215bc0e0558efbd700336cd4328518707555185
+localizedRevision: 577e9f544796f33d25cb0fb30d0b442b6de30da6ac6ee16af94bd79d653d3b8e
 status: approved
-claimText: In the school play, the pig waves a cardboard knife. The audience laughs when it folds right in half
-  against the stage curtain.
+claimText: When an actor costumed as a wild pig fends off a leaping striped tiger with a wooden stage knife, the
+  packed theater cheers the lively play.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,23 @@ evidence:
 - reference: kanjivg-5287
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05287-g7; strokes=kvg:05287-s14,kvg:05287-s15
+  selector: kvg:05287-g2; strokes=kvg:05287-s1,kvg:05287-s2,kvg:05287-s3,kvg:05287-s4,kvg:05287-s5,kvg:05287-s6
 - reference: kanjivg-5287
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05287-g6; strokes=kvg:05287-s10,kvg:05287-s11,kvg:05287-s12,kvg:05287-s13,kvg:05287-s7,kvg:05287-s8,kvg:05287-s9
+- reference: kanjivg-5287
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05287-g7; strokes=kvg:05287-s14,kvg:05287-s15
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer
-  reviewedAt: '2026-12-03'
-  claimRevision: 13827c960202187653abccb2b339741eb18e06139229ee91d16e3c670bc26398
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f881f82be4f8640c51a696941fa959df07496dbe8e665411ecdcdf72652d935|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f881f82be4f8640c51a696941fa959df07496dbe8e665411ecdcdf72652d935
-  rationale: The pig's folding cardboard knife and the audience's laughter place the action inside a play.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-57 Reviewer Batch 2 (3f11214e))
+  reviewedAt: '2026-12-15'
+  claimRevision: 93a731d921a237e9d0484e831215bc0e0558efbd700336cd4328518707555185
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f881f82be4f8640c51a696941fa959df07496dbe8e665411ecdcdf72652d935|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f881f82be4f8640c51a696941fa959df07496dbe8e665411ecdcdf72652d935|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0f881f82be4f8640c51a696941fa959df07496dbe8e665411ecdcdf72652d935
+  rationale: 'Independently reviewed and approved (pass 57): upgraded component cues (9/15 -> 15/15 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='劇']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-5287
-    occurrence: kvg:05287-g7
-    labelClaim: visual-u5202-knife
-    authoredForm: 刂
+    occurrence: kvg:05287-g2
+    labelClaim: visual-u864d-ka-radical
+    authoredForm: 虍
     crosswalk: null
   - structure: kv-5287
     occurrence: kvg:05287-g6
     labelClaim: visual-u8c55-pig
     authoredForm: 豕
     crosswalk: null
+  - structure: kv-5287
+    occurrence: kvg:05287-g7
+    labelClaim: visual-u5202-knife
+    authoredForm: 刂
+    crosswalk: null
   fiction: true
-  textRevision: 7b05dcfa7b33d4c3ccaa8bf037cce04f2093352f1937f375b9b686c965c3804b
+  textRevision: 577e9f544796f33d25cb0fb30d0b442b6de30da6ac6ee16af94bd79d653d3b8e

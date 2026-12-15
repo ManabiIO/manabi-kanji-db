@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 欅
   codepoint: U+6B05
-revision: de51e20dd828b5f44574c14d4b1e377725c2417c523ac8654b4e9df2acc59fba
-localizedRevision: ecc301b733291cbd47f86cad4211234f2899ecafb965229bfdeeaa56e3e48805
+revision: 6ed8cf638e0793ad4523e9b44b64357f70a3f286abcc3f1a0fcfd0cabc259836
+localizedRevision: e4eb047b0bfcaf4e2932b6339c259ceae824912334794048721afd6ad2d1d9f0
 status: approved
-claimText: I run my hand over the mottled bark of a zelkova tree. Its branches spread above me like an open fan.
+claimText: Villagers lend a hand to participate in planting a sapling along the shrine avenue, proud to raise a
+  majestic spreading zelkova tree.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,15 +29,19 @@ evidence:
 - reference: kanjivg-6b05
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06b05-g3; strokes=kvg:06b05-s10,kvg:06b05-s11,kvg:06b05-s12,kvg:06b05-s13,kvg:06b05-s14,kvg:06b05-s15,kvg:06b05-s16,kvg:06b05-s17,kvg:06b05-s5,kvg:06b05-s6,kvg:06b05-s7,kvg:06b05-s8,kvg:06b05-s9
+- reference: kanjivg-6b05
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:06b05-g9; strokes=kvg:06b05-s18,kvg:06b05-s19,kvg:06b05-s20,kvg:06b05-s21
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/reading_review)
-  reviewedAt: '2026-12-12'
-  claimRevision: de51e20dd828b5f44574c14d4b1e377725c2417c523ac8654b4e9df2acc59fba
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:926e0bbaee134a6a323652c27c7dbd600984c50564dae5ef5d7a8fffb4870da3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:926e0bbaee134a6a323652c27c7dbd600984c50564dae5ef5d7a8fffb4870da3
-  rationale: The hand touches the zelkova's mottled bark, while the fan-shaped spread gives the tree an additional
-    recognizable detail.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-59 Reviewer Batch 1 (25849835))
+  reviewedAt: '2026-12-15'
+  claimRevision: 6ed8cf638e0793ad4523e9b44b64357f70a3f286abcc3f1a0fcfd0cabc259836
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:926e0bbaee134a6a323652c27c7dbd600984c50564dae5ef5d7a8fffb4870da3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:926e0bbaee134a6a323652c27c7dbd600984c50564dae5ef5d7a8fffb4870da3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:926e0bbaee134a6a323652c27c7dbd600984c50564dae5ef5d7a8fffb4870da3
+  rationale: 'Independently reviewed and approved (pass 59): upgraded component cues (8/21 -> 21/21 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 木
     crosswalk: null
   - structure: kv-6b05
+    occurrence: kvg:06b05-g3
+    labelClaim: visual-u8207-participate-in
+    authoredForm: 與
+    crosswalk: null
+  - structure: kv-6b05
     occurrence: kvg:06b05-g9
     labelClaim: visual-u624b-radical-cue
     authoredForm: 手
     crosswalk: null
   fiction: true
-  textRevision: ecc301b733291cbd47f86cad4211234f2899ecafb965229bfdeeaa56e3e48805
+  textRevision: e4eb047b0bfcaf4e2932b6339c259ceae824912334794048721afd6ad2d1d9f0

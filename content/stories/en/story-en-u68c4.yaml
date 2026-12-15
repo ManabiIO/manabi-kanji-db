@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 棄
   codepoint: U+68C4
-revision: 1b5c470889ef95f182b098333367e14c17ce0dd40506ce71e87f8f0779f74cd6
-localizedRevision: fc41932be49f4a9c2ee98cc42d0b26b6e9db3215f04cd7f4ffa6e35bd6ee1625
+revision: cdff1a1eb376ab0e41202a57f65f4da423fbd6bca8085a8183fb2837d38a1d97
+localizedRevision: f80c8b1fd4420833bf6e6110881729577401acaef8fee80c38a2d14f2be7e24d
 status: approved
-claimText: A gardener uproots the tree in his private courtyard and discards it, lowering it roots-first into the
-  back of a rubbish truck.
+claimText: Setting her private wooden crate down beside the yard tree after thirty years in the attic, she lifts
+  the dusty lid to sort out cracked keepsakes and finally discard them.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,27 @@ evidence:
 - reference: kanjivg-68c4
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:068c4-g4; strokes=kvg:068c4-s3,kvg:068c4-s4
+  selector: kvg:068c4-g3; strokes=kvg:068c4-s1,kvg:068c4-s2
 - reference: kanjivg-68c4
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:068c4-g4; strokes=kvg:068c4-s3,kvg:068c4-s4
+- reference: kanjivg-68c4
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:068c4-g5; strokes=kvg:068c4-s5,kvg:068c4-s6,kvg:068c4-s7,kvg:068c4-s8,kvg:068c4-s9
+- reference: kanjivg-68c4
+  claimField: story.occurrences[3]
   supportType: exact-component-occurrence
   selector: kvg:068c4-g17; strokes=kvg:068c4-s10,kvg:068c4-s11,kvg:068c4-s12,kvg:068c4-s13
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer B
-  reviewedAt: '2026-12-03'
-  claimRevision: 1b5c470889ef95f182b098333367e14c17ce0dd40506ce71e87f8f0779f74cd6
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2723c3e81fa9104c4007621be17e24ad5b6b6cbd936f0beac9ec31e33f4c29f0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2723c3e81fa9104c4007621be17e24ad5b6b6cbd936f0beac9ec31e33f4c29f0
-  rationale: The private courtyard locates the tree that is physically discarded in the rubbish truck.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-60 Reviewer Batch 2 (f48a71db))
+  reviewedAt: '2026-12-15'
+  claimRevision: cdff1a1eb376ab0e41202a57f65f4da423fbd6bca8085a8183fb2837d38a1d97
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2723c3e81fa9104c4007621be17e24ad5b6b6cbd936f0beac9ec31e33f4c29f0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2723c3e81fa9104c4007621be17e24ad5b6b6cbd936f0beac9ec31e33f4c29f0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2723c3e81fa9104c4007621be17e24ad5b6b6cbd936f0beac9ec31e33f4c29f0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2723c3e81fa9104c4007621be17e24ad5b6b6cbd936f0beac9ec31e33f4c29f0
+  rationale: 'Independently reviewed and approved (pass 60): upgraded component cues (6/13 -> 13/13 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -44,9 +53,19 @@ story:
   targetSelector: character[literal='棄']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-68c4
+    occurrence: kvg:068c4-g3
+    labelClaim: visual-u4ea0-lid
+    authoredForm: 亠
+    crosswalk: null
+  - structure: kv-68c4
     occurrence: kvg:068c4-g4
     labelClaim: visual-u53b6-private
     authoredForm: 厶
+    crosswalk: null
+  - structure: kv-68c4
+    occurrence: kvg:068c4-g5
+    labelClaim: visual-u4e17-thirty
+    authoredForm: 丗
     crosswalk: null
   - structure: kv-68c4
     occurrence: kvg:068c4-g17
@@ -54,4 +73,4 @@ story:
     authoredForm: 木
     crosswalk: null
   fiction: true
-  textRevision: fc41932be49f4a9c2ee98cc42d0b26b6e9db3215f04cd7f4ffa6e35bd6ee1625
+  textRevision: f80c8b1fd4420833bf6e6110881729577401acaef8fee80c38a2d14f2be7e24d

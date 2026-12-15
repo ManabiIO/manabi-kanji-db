@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 遽
   codepoint: U+907D
-revision: c0bd16e298ed870115af744580a6644e618d6512b8ea3896d5491bc99caf1764
-localizedRevision: 4cc1accdea834723034b71970d11cda04abc6ce475a845a1959f6722bdb87f66
+revision: f1f27aa76abd17e900aed07de7575713c55e5aed4b126a39eaecb5381fe21446
+localizedRevision: aee361017307fd4bed0593c47c97485254e7415110b69b9a6a1dd1d5d2d8a0ca
 status: approved
-claimText: The moment thunder rumbles overhead, a startled pig abandons its lazy walk and bolts in sudden agitation
-  straight back toward the barn.
+claimText: Spotting a roaring tiger chasing a squealing wild pig across the forest trail, the traveler abandons
+  his quiet walk to hurry back down the ridge.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,25 +25,34 @@ evidence:
 - reference: kanjivg-907d
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0907d-g5; strokes=kvg:0907d-s10,kvg:0907d-s11,kvg:0907d-s12,kvg:0907d-s13,kvg:0907d-s7,kvg:0907d-s8,kvg:0907d-s9
+  selector: kvg:0907d-g2; strokes=kvg:0907d-s1,kvg:0907d-s2,kvg:0907d-s3,kvg:0907d-s4,kvg:0907d-s5,kvg:0907d-s6
 - reference: kanjivg-907d
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:0907d-g5; strokes=kvg:0907d-s10,kvg:0907d-s11,kvg:0907d-s12,kvg:0907d-s13,kvg:0907d-s7,kvg:0907d-s8,kvg:0907d-s9
+- reference: kanjivg-907d
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:0907d-g6; strokes=kvg:0907d-s14,kvg:0907d-s15,kvg:0907d-s16,kvg:0907d-s17
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 6)
-  reviewedAt: '2026-12-14'
-  claimRevision: c0bd16e298ed870115af744580a6644e618d6512b8ea3896d5491bc99caf1764
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1fe3f5fe6f58416d1e31ded71f30f3ebfed4fcd8a554a20d464a9d28034a1d4c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1fe3f5fe6f58416d1e31ded71f30f3ebfed4fcd8a554a20d464a9d28034a1d4c
-  rationale: Crisp, idiomatic English that uses the contrast between a lazy walk and bolting pig to cleanly retrieve
-    both hurried movement and sudden agitation.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-57 Reviewer Batch 2 (3f11214e))
+  reviewedAt: '2026-12-15'
+  claimRevision: f1f27aa76abd17e900aed07de7575713c55e5aed4b126a39eaecb5381fe21446
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1fe3f5fe6f58416d1e31ded71f30f3ebfed4fcd8a554a20d464a9d28034a1d4c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1fe3f5fe6f58416d1e31ded71f30f3ebfed4fcd8a554a20d464a9d28034a1d4c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1fe3f5fe6f58416d1e31ded71f30f3ebfed4fcd8a554a20d464a9d28034a1d4c
+  rationale: 'Independently reviewed and approved (pass 57): upgraded component cues (11/17 -> 17/17 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='遽']/reading_meaning/rmgroup[1]/meaning[4]
   occurrences:
+  - structure: kv-907d
+    occurrence: kvg:0907d-g2
+    labelClaim: visual-u864d-ka-radical
+    authoredForm: 虍
+    crosswalk: null
   - structure: kv-907d
     occurrence: kvg:0907d-g5
     labelClaim: visual-u8c55-pig
@@ -55,4 +64,4 @@ story:
     authoredForm: 辶
     crosswalk: null
   fiction: true
-  textRevision: 4cc1accdea834723034b71970d11cda04abc6ce475a845a1959f6722bdb87f66
+  textRevision: aee361017307fd4bed0593c47c97485254e7415110b69b9a6a1dd1d5d2d8a0ca

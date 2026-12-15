@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 俺
   codepoint: U+4FFA
-revision: 140574f3eb71276cd24796f9844e71a0e0f787ca6593698de7f695ded82ef35d
-localizedRevision: 9971e6fcd5bcd0a6a18349eb19e3a5455fc0873b27bb859c85c1e4af8d8193a7
+revision: 628b6e8f3f3f3cfafc2f37d23cedb53e0ae2e9c0d420ed796c3932d45975be9e
+localizedRevision: 2d86d5d802cc002af4d9dcd3b4e97694a1ddb22edef8cd10d3f14311499027c1
 status: approved
-claimText: The biggest person on our team claps his chest. “Who ate the last bun? I did!” There’s sugar all over
-  his shirt.
+claimText: Chalking a bold grid with a curled tail across the big courtyard sign, the swaggering person taps his
+  chest and boasts, “I drew that mark myself!”
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,14 +30,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:04ffa-g3; strokes=kvg:04ffa-s3,kvg:04ffa-s4,kvg:04ffa-s5
+- reference: kanjivg-4ffa
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:04ffa-g4; strokes=kvg:04ffa-s10,kvg:04ffa-s6,kvg:04ffa-s7,kvg:04ffa-s8,kvg:04ffa-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer I
-  reviewedAt: '2026-12-03'
-  claimRevision: 140574f3eb71276cd24796f9844e71a0e0f787ca6593698de7f695ded82ef35d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:258d1df03fe03e8a39e31ac7b80bce459b4c4ea6876d9eead105995fd51bde7e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:258d1df03fe03e8a39e31ac7b80bce459b4c4ea6876d9eead105995fd51bde7e
-  rationale: The largest person claims the bun himself in direct informal dialogue, and the sugar makes the claim
-    memorable.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-57 Reviewer Batch 1 (274531b6))
+  reviewedAt: '2026-12-15'
+  claimRevision: 628b6e8f3f3f3cfafc2f37d23cedb53e0ae2e9c0d420ed796c3932d45975be9e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:258d1df03fe03e8a39e31ac7b80bce459b4c4ea6876d9eead105995fd51bde7e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:258d1df03fe03e8a39e31ac7b80bce459b4c4ea6876d9eead105995fd51bde7e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:258d1df03fe03e8a39e31ac7b80bce459b4c4ea6876d9eead105995fd51bde7e
+  rationale: 'Independently reviewed and approved (pass 57): upgraded component cues (5/10 -> 10/10 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -54,5 +58,10 @@ story:
     labelClaim: visual-u5927-big
     authoredForm: 大
     crosswalk: null
+  - structure: kv-4ffa
+    occurrence: kvg:04ffa-g4
+    labelClaim: visual-u7535-grid-with-curled-tail
+    authoredForm: 电
+    crosswalk: null
   fiction: true
-  textRevision: 9971e6fcd5bcd0a6a18349eb19e3a5455fc0873b27bb859c85c1e4af8d8193a7
+  textRevision: 2d86d5d802cc002af4d9dcd3b4e97694a1ddb22edef8cd10d3f14311499027c1

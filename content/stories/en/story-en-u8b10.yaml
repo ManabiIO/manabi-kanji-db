@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 謐
   codepoint: U+8B10
-revision: 13d1cd8a20cda4ac15255bd13393010539a0473528c2b5fad89d770109c7dbe5
-localizedRevision: a000b7406c74eee4abc1192ee4d844f8c8de646c962590fb98d44193e8816f7e
+revision: aefee16bf0d1502007bc69743c4d40e00272a3b96d29b0358eaade391d94127d
+localizedRevision: 5a08509ae370fcb7b8c7f6f9677168af366b887e6b4475ce7377d1dca6bdcb7c
 status: approved
-claimText: The diner starts to say a word, then lays the plate down on folded cloth. The room stays quiet enough
-  to hear the clock.
+claimText: Setting down every porcelain plate gently so not a single clink or spoken word disturbs the tea room,
+  the host makes certain the gathering stays deeply quiet.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,19 @@ evidence:
 - reference: kanjivg-8b10
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:08b10-g4; strokes=kvg:08b10-s10,kvg:08b10-s11,kvg:08b10-s12,kvg:08b10-s8,kvg:08b10-s9
+- reference: kanjivg-8b10
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:08b10-g8; strokes=kvg:08b10-s13,kvg:08b10-s14,kvg:08b10-s15,kvg:08b10-s16,kvg:08b10-s17
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer D
-  reviewedAt: '2026-12-03'
-  claimRevision: 13d1cd8a20cda4ac15255bd13393010539a0473528c2b5fad89d770109c7dbe5
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:749c010feb162d5b7061c25f5d6e64ae43ab461219dd111a3912ee01cad5a9bf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:749c010feb162d5b7061c25f5d6e64ae43ab461219dd111a3912ee01cad5a9bf
-  rationale: The plate lands on cloth and the diner cuts off the spoken word, leaving the clock as the only sound.
+  reviewer: Antigravity independent editorial reviewer agent (Pass-55 Reviewer Batch 1 (bc644f1c))
+  reviewedAt: '2026-12-15'
+  claimRevision: aefee16bf0d1502007bc69743c4d40e00272a3b96d29b0358eaade391d94127d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:749c010feb162d5b7061c25f5d6e64ae43ab461219dd111a3912ee01cad5a9bf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:749c010feb162d5b7061c25f5d6e64ae43ab461219dd111a3912ee01cad5a9bf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:749c010feb162d5b7061c25f5d6e64ae43ab461219dd111a3912ee01cad5a9bf
+  rationale: 'Independently reviewed and approved (pass 55): upgraded component cues (12/17 -> 17/17 strokes) and
+    prose clarity.'
 story:
   locale: en
   originality: original
@@ -49,9 +54,14 @@ story:
     authoredForm: 言
     crosswalk: null
   - structure: kv-8b10
+    occurrence: kvg:08b10-g4
+    labelClaim: visual-u5fc5-certain
+    authoredForm: 必
+    crosswalk: null
+  - structure: kv-8b10
     occurrence: kvg:08b10-g8
     labelClaim: visual-u76bf-radical-cue
     authoredForm: 皿
     crosswalk: null
   fiction: true
-  textRevision: a000b7406c74eee4abc1192ee4d844f8c8de646c962590fb98d44193e8816f7e
+  textRevision: 5a08509ae370fcb7b8c7f6f9677168af366b887e6b4475ce7377d1dca6bdcb7c

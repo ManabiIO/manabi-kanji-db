@@ -125,6 +125,47 @@ class CorpusScreenTests(unittest.TestCase):
                     strokes.update(bound)
         self.assertGreaterEqual(count, 3636)
 
+    def test_approved_english_visual_names_have_no_new_duplicate_texts(self):
+        from collections import defaultdict
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        root = Path(__file__).resolve().parents[1]
+        allowed_shared_texts = {
+            "black",
+            "claw",
+            "dotted bars with splayed legs",
+            "fire",
+            "hand",
+            "head",
+            "high",
+            "i",
+            "knife",
+            "net",
+            "person",
+            "self",
+            "sheep",
+            "spear",
+            "stand",
+            "ticked box over three tails",
+            "tiger",
+            "tooth",
+            "village",
+            "walk",
+            "water",
+        }
+        by_text = defaultdict(list)
+        for path in sorted((root / "content/labels").glob("*.yaml")):
+            claim = load(path)
+            if claim["status"] != "approved" or claim.get("locale") != "en" or claim.get("kind") != "visual-name":
+                continue
+            by_text[claim["claimText"].strip().casefold()].append(claim["id"])
+        unexpected = {
+            txt: ids for txt, ids in by_text.items()
+            if len(ids) > 1 and txt not in allowed_shared_texts
+        }
+        self.assertEqual(unexpected, {}, f"unexpected duplicate English visual-name texts: {unexpected}")
+
     def test_compare_visible_cues_only_to_the_same_groups_meaning(self):
         left, right = self.card["cues"]
         self.assertEqual((left["label"], left["meaningLabel"]), ("tree", "wood"))
