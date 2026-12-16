@@ -300,7 +300,13 @@ class CorpusScreenTests(unittest.TestCase):
             if claim.get("status") == "approved" and claim.get("locale") == "en" and claim.get("kind") == "visual-name"
         }
         terminal_punct = re.compile(r'[.!?]["”\']?$')
-        meta_lang = re.compile(r"\b(?:kanji|radical|corner stroke|numerary adjunct|glyph|katakana)\b|[\u3040-\u30FF]", re.IGNORECASE)
+        meta_lang = re.compile(
+            r"\b(?:kanji|radical|corner stroke|numerary adjunct|glyph|katakana|"
+            r"horizontal stroke|vertical stroke|dot stroke|leftward sweep|shallow cover|"
+            r"wrapping hook|outer enclosure|box open at the top|frame open at the bottom|"
+            r"box open on the right|sun between crosses)\b|[\u3040-\u30FF]",
+            re.IGNORECASE,
+        )
         bad_punct = []
         too_short = []
         too_long = []
