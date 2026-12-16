@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 淡
   codepoint: U+6DE1
-revision: cb85f5229fd33a6834766f73aab7e4b68720bc02592ae53cc6a2746a5ef9924a
-localizedRevision: 7da27b47832f0aeae6be7e4e1a1c13b445b7486468c548efc4935420cae29eb5
+revision: 2408a75d15ca5fde29210e922b1f73691ef63d4941c299174c7d4e1b5158d788
+localizedRevision: 6ff902012814298841b30e2b53b37e3a60804a75379b536fe4e72155806c8ec9
 status: approved
-claimText: I see two fires, one on the bank and one in the water below. The real flames are scarlet. The ones rippling
-  underneath are pale pink.
+claimText: A bright lantern flame reflected across cool pond water softens into a delicate, pale shimmer.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,19 +28,14 @@ evidence:
 - reference: kanjivg-6de1
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:06de1-g3; strokes=kvg:06de1-s4,kvg:06de1-s5,kvg:06de1-s6,kvg:06de1-s7
-- reference: kanjivg-6de1
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:06de1-g4; strokes=kvg:06de1-s10,kvg:06de1-s11,kvg:06de1-s8,kvg:06de1-s9
+  selector: kvg:06de1-g2; strokes=kvg:06de1-s10,kvg:06de1-s11,kvg:06de1-s4,kvg:06de1-s5,kvg:06de1-s6,kvg:06de1-s7,kvg:06de1-s8,kvg:06de1-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: cb85f5229fd33a6834766f73aab7e4b68720bc02592ae53cc6a2746a5ef9924a
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16b1c38c6e57b271e778cb547eaa91f2c6ec74a3a252a39e8558f6e81e75e10a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16b1c38c6e57b271e778cb547eaa91f2c6ec74a3a252a39e8558f6e81e75e10a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16b1c38c6e57b271e778cb547eaa91f2c6ec74a3a252a39e8558f6e81e75e10a
-  rationale: One fire burns on the bank and the other appears below it in water. The contrast makes the paler color
-    of the reflection visible.
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass134-reviewer)
+  reviewedAt: '2026-12-16'
+  claimRevision: 2408a75d15ca5fde29210e922b1f73691ef63d4941c299174c7d4e1b5158d788
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16b1c38c6e57b271e778cb547eaa91f2c6ec74a3a252a39e8558f6e81e75e10a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16b1c38c6e57b271e778cb547eaa91f2c6ec74a3a252a39e8558f6e81e75e10a
+  rationale: 'Independently reviewed and approved (pass 134): Collapse 火+火 -> 炎.'
 story:
   locale: en
   originality: original
@@ -54,14 +48,9 @@ story:
     authoredForm: 氵
     crosswalk: null
   - structure: kv-6de1
-    occurrence: kvg:06de1-g3
-    labelClaim: visual-u706b-fire
-    authoredForm: 火
-    crosswalk: null
-  - structure: kv-6de1
-    occurrence: kvg:06de1-g4
-    labelClaim: visual-u706b-fire
-    authoredForm: 火
+    occurrence: kvg:06de1-g2
+    labelClaim: visual-u708e-flame
+    authoredForm: 炎
     crosswalk: null
   fiction: true
-  textRevision: 7da27b47832f0aeae6be7e4e1a1c13b445b7486468c548efc4935420cae29eb5
+  textRevision: 6ff902012814298841b30e2b53b37e3a60804a75379b536fe4e72155806c8ec9

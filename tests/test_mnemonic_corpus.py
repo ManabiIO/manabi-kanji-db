@@ -369,6 +369,9 @@ class CorpusScreenTests(unittest.TestCase):
             "white", "village", "villages", "villager", "villagers",
             "deer", "bean", "beans", "hill", "hills",
             "valley", "valleys", "dragon", "dragons", "tongue", "tongues",
+            "salt", "flute", "flutes", "frog", "frogs",
+            "turtle", "turtles", "melon", "melons", "tile", "tiles",
+            "cart", "carts",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -386,6 +389,8 @@ class CorpusScreenTests(unittest.TestCase):
             "villages": "village", "villager": "village", "villagers": "village",
             "beans": "bean", "hills": "hill", "valleys": "valley",
             "dragons": "dragon", "tongues": "tongue",
+            "flutes": "flute", "frogs": "frog", "turtles": "turtle",
+            "melons": "melon", "tiles": "tile", "carts": "cart",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -394,6 +399,7 @@ class CorpusScreenTests(unittest.TestCase):
             "児凰土娠幹徒戌掬昆曇栃梗棹殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩菱螺血襖謁谺轡酉銜雪雲顆風飯餅餉馬骨魎魑魚鳥黛"
             "寅槍柾矢箭射粒白駱村邑里"
             "鹿豆餡饅丘岡崗谷竜蛟辰龍舌"
+            "亀塩瓜笛蛙輜鹵"
         )
         multi_offenders = []
         single_offenders = []
