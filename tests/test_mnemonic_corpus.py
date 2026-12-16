@@ -267,6 +267,7 @@ class CorpusScreenTests(unittest.TestCase):
             "visual-u9577-priority-drawing",
             "visual-u8fb6-priority-drawing",
             "visual-u7f36-priority-drawing",
+            "visual-u5df3-closed-box-with-upturned-tail",
         }
         root = Path(__file__).resolve().parents[1]
         offenders = []
@@ -322,6 +323,59 @@ class CorpusScreenTests(unittest.TestCase):
         self.assertEqual(bad_punct, [], f"approved English stories missing terminal punctuation: {bad_punct}")
         self.assertEqual(too_short, [], f"approved English stories shorter than 10 words: {too_short}")
         self.assertEqual(negated_cues, [], f"approved English stories with negated 'without <cue>' framing: {negated_cues}")
+
+    def test_approved_english_stories_avoid_multi_false_radical_distractors(self):
+        import re
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        root = Path(__file__).resolve().parents[1]
+        label_texts = {
+            claim["id"]: claim["claimText"].strip().casefold()
+            for path in sorted((root / "content/labels").glob("*.yaml"))
+            for claim in (load(path),)
+            if claim.get("status") == "approved" and claim.get("locale") == "en" and claim.get("kind") == "visual-name"
+        }
+        high_risk = (
+            "hand", "hands", "water", "fire", "wood", "wooden", "metal", "gold", "golden",
+            "stone", "stones", "tree", "trees", "mouth", "eye", "eyes", "ear", "ears",
+            "foot", "feet", "child", "children", "dog", "dogs", "bird", "birds",
+            "rice", "sun", "moon", "rain", "thread", "cloth", "skin", "door", "gate",
+            "car", "boat", "knife", "mountain", "roof", "plate", "shell", "jade", "bone",
+            "blood", "horse", "cow", "sheep", "pig", "fish", "insect", "bamboo", "grass",
+            "flower", "king", "woman", "heart", "soil", "ice", "wind", "snow", "cloud",
+        )
+        norm_map = {
+            "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
+            "trees": "tree", "eyes": "eye", "ears": "ear", "feet": "foot",
+            "children": "child", "dogs": "dog", "birds": "bird",
+        }
+        pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
+        # Characters whose own target gloss inherently contains one or more words above
+        gloss_inherent = set("麓娠掬穂筧箪紬銜雲顆飯餅鳥")
+        offenders = []
+        for path in sorted((root / "content/stories/en").glob("*.yaml")):
+            claim = load(path)
+            if claim.get("status") != "approved" or claim.get("kind") != "mnemonic" or claim.get("locale") != "en":
+                continue
+            literal = claim["subject"]["literal"]
+            if literal in gloss_inherent:
+                continue
+            cues_txt = " ".join(label_texts[occ["labelClaim"]] for occ in claim["story"]["occurrences"])
+            found = set()
+            for match in pat.finditer(claim["claimText"]):
+                word = match.group(1).casefold()
+                root_word = norm_map.get(word, word)
+                if root_word in cues_txt or word in cues_txt:
+                    continue
+                if root_word == "wood" and "tree" in cues_txt:
+                    continue
+                if root_word == "gold" and "metal" in cues_txt:
+                    continue
+                found.add(root_word)
+            if len(found) >= 2:
+                offenders.append((literal, sorted(found)))
+        self.assertEqual(offenders, [], f"approved English stories with >=2 unbound high-risk false-radical words: {offenders}")
 
     def test_compare_visible_cues_only_to_the_same_groups_meaning(self):
         left, right = self.card["cues"]
