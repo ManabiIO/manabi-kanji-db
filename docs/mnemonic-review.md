@@ -990,3 +990,21 @@ Guided by Round 15's catch on Grade-1 `六` (`"wooden lid"`), a targeted scan ac
 - **Pass 109 (50 stories)**: all 50 remaining Grade 4–6 single-distractor cleanups (`佐`, `共`, `加`, `協`, `季`, `必`, `愛`, `折`, `景`, `束`, `熱`, `管`, `群`, `芸`, `菜`, `郡`, `阪`, `飯`, `仏`, `厚`, `因`, `囲`, `在`, `基`, `布`, `師`, `復`, `減`, `祖`, `禁`, `税`, `罪`, `規`, `豊`, `領`, `飼`, `仁`, `俵`, `優`, `党`, `刻`, `劇`, `奮`, `律`, `看`, `紅`, `補`, `警`, `貴`, `除`).
 
 All 6 overlapping pinned entries in `data/learner/mnemonic-examples.json` (`仁`, `党`, `束`, `親`, `農`, `領`) were updated alongside `MATCH_SHA256`, and `tests/test_mnemonic_corpus.py` further tightened the frozen gloss-inherent allowlist from `13` to `10` entries (removing `雲`, `飯`, and `鳥`).
+
+## December 16 Round-16 competitive audit & 100%-corpus zero-distractor, positive-cue, and hygiene completion wave (319 stories)
+
+A disjoint 24-character stratified random sample drawn from the post-PR #81 learner SQLite (`mnemonic-competitive-review-round16-2026-12-16.json`, excluding all 288 previously audited Round 1–15 characters) retained **15/24 (62.5%)** (`7/10` Jōyō, `8/14` non-Jōyō) while confirming `石`, `興`, and `帥` are already at KanjiVG's non-split structural binding ceiling and surfacing 8 actionable prose/distractor/negated-cue refinements (`石`, `帥`, `遥`, `悉`, `捧`, `瀑`, `寥`, `鑽`—bridging Kanjipedia sense 2 “boring into something” with KANJIDIC2's fire-drill gloss). [Round-16 sample, seed, and audit](../data/coverage/mnemonic-competitive-review-round16-2026-12-16.json)
+
+Guided by Round 16's catches on `寥` (negated `"no longer rise to soar"`) and single false-radical distractors (`遥`, `悉`, `捧`, `瀑`), corpus-wide scans across all **3,636** approved English stories identified and resolved **every remaining**:
+- negated bound cue (`14` stories corpus-wide),
+- unbound high-risk false-radical distractor across **100% of Grade-8 Jōyō** (`123` stories, completing **2,136 / 2,136 Jōyō kanji**) AND **100% of all non-Jōyō** (`170` stories, completing **3,636 / 3,636 stories corpus-wide**),
+- raw meta-language / stroke-speak (`民`, `桔`, `頂`) and `> 45`-word length outlier (`垣`, `芻`, `鹼`).
+
+All **319** replacement stories passed 16 independent read-only review batches across **Passes 110–118**:
+
+- **Pass 110 (21 stories)**: all 8 actionable Round-16 remediations (`石`, `帥`, `遥`, `悉`, `捧`, `瀑`, `寥`, `鑽`) plus all 13 other corpus-wide negated-cue stories (`望`, `暴`, `割`, `寡`, `捗`, `轄`, `露`, `淀`, `挽`, `稜`, `麒`, `倶`, `儘`).
+- **Passes 111–113 (122 stories)**: all remaining Grade-8 Jōyō single-distractor cleanups (`Pass 111`: 41, `Pass 112`: 41, `Pass 113`: 40), bringing **2,136 / 2,136 Jōyō kanji** to zero unbound high-risk false-radical distractors.
+- **Passes 114–117 (170 stories)**: all remaining non-Jōyō single-distractor cleanups (`Pass 114`: 43, `Pass 115`: 43, `Pass 116`: 43, `Pass 117`: 41), bringing **3,636 / 3,636 stories corpus-wide** to zero unbound high-risk false-radical distractors.
+- **Pass 118 (6 stories)**: final meta-language / stroke-speak and `> 45`-word length outlier sweep (`民`, `桔`, `頂`, `垣`, `芻`, `鹼`), leaving zero stories containing `kanji`/`radical`/`corner stroke` and all 3,636 stories at `10–45` words.
+
+All 14 overlapping pinned entries in `data/learner/mnemonic-examples.json` (`併`, `占`, `呈`, `囚`, `垣`, `堆`, `戒`, `捗`, `斑`, `斜`, `爽`, `碁`, `随`, `髄`) were updated alongside `MATCH_SHA256`, and `tests/test_mnemonic_corpus.py` now permanently enforces across all 3,636 approved English stories: (1) zero unbound high-risk false-radical words outside each character's own gloss-inherent meaning (shrinking the multi-word allowlist to `{"麓"}`), (2) zero direct negated-cue constructions (`without`/`no longer`/`never`/`cannot`/`can't`/`not to`), (3) zero raw meta-language (`kanji`, `radical`, `corner stroke`), and (4) crisp `10–45`-word bounds.

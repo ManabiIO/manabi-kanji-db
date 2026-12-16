@@ -295,8 +295,11 @@ class CorpusScreenTests(unittest.TestCase):
             if claim.get("status") == "approved" and claim.get("locale") == "en" and claim.get("kind") == "visual-name"
         }
         terminal_punct = re.compile(r'[.!?]["”\']?$')
+        meta_lang = re.compile(r"\b(?:kanji|radical|corner stroke)\b", re.IGNORECASE)
         bad_punct = []
         too_short = []
+        too_long = []
+        meta_hits = []
         negated_cues = []
 
         for path in sorted((root / "content/stories/en").glob("*.yaml")):
@@ -307,13 +310,19 @@ class CorpusScreenTests(unittest.TestCase):
             text = claim["claimText"].strip()
             if not terminal_punct.search(text):
                 bad_punct.append((literal, text))
-            if len(text.split()) < 10:
+            word_count = len(text.split())
+            if word_count < 10:
                 too_short.append((literal, text))
+            if word_count > 45:
+                too_long.append((literal, word_count, text))
+            if meta_lang.search(text):
+                meta_hits.append((literal, text))
             lowered = text.casefold()
             for occ in claim["story"]["occurrences"]:
                 cue = label_texts.get(occ["labelClaim"], "")
                 if cue and re.search(
-                    r"\bwithout\s+(?:a\s+|an\s+|the\s+|any\s+|his\s+|her\s+|their\s+|my\s+)?"
+                    r"\b(?:without|no longer|never|cannot|can't|not to)\s+"
+                    r"(?:a\s+|an\s+|the\s+|any\s+|his\s+|her\s+|their\s+|my\s+|single\s+)?"
                     + re.escape(cue)
                     + r"\b",
                     lowered,
@@ -322,7 +331,9 @@ class CorpusScreenTests(unittest.TestCase):
 
         self.assertEqual(bad_punct, [], f"approved English stories missing terminal punctuation: {bad_punct}")
         self.assertEqual(too_short, [], f"approved English stories shorter than 10 words: {too_short}")
-        self.assertEqual(negated_cues, [], f"approved English stories with negated 'without <cue>' framing: {negated_cues}")
+        self.assertEqual(too_long, [], f"approved English stories longer than 45 words: {too_long}")
+        self.assertEqual(meta_hits, [], f"approved English stories containing raw meta-language: {meta_hits}")
+        self.assertEqual(negated_cues, [], f"approved English stories with negated cue framing: {negated_cues}")
 
     def test_approved_english_stories_avoid_multi_false_radical_distractors(self):
         import re
@@ -351,16 +362,18 @@ class CorpusScreenTests(unittest.TestCase):
             "children": "child", "dogs": "dog", "birds": "bird",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
-        # Characters whose own target gloss inherently contains one or more words above
-        gloss_inherent = set("麓娠掬穂筧箪紬銜顆餅")
-        offenders = []
+        # Characters whose own target gloss inherently contains the matching word(s) above
+        multi_gloss_inherent = set("麓")
+        single_gloss_inherent = set(
+            "児凰土娠幹徒戌掬撥昆曇栃梗棹殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩菱螺血襖謁谺轡酉銜雪雲顆風飯餅餉馬骨魎魑魚鳥"
+        )
+        multi_offenders = []
+        single_offenders = []
         for path in sorted((root / "content/stories/en").glob("*.yaml")):
             claim = load(path)
             if claim.get("status") != "approved" or claim.get("kind") != "mnemonic" or claim.get("locale") != "en":
                 continue
             literal = claim["subject"]["literal"]
-            if literal in gloss_inherent:
-                continue
             cues_txt = " ".join(label_texts[occ["labelClaim"]] for occ in claim["story"]["occurrences"])
             found = set()
             for match in pat.finditer(claim["claimText"]):
@@ -373,9 +386,12 @@ class CorpusScreenTests(unittest.TestCase):
                 if root_word == "gold" and "metal" in cues_txt:
                     continue
                 found.add(root_word)
-            if len(found) >= 2:
-                offenders.append((literal, sorted(found)))
-        self.assertEqual(offenders, [], f"approved English stories with >=2 unbound high-risk false-radical words: {offenders}")
+            if len(found) >= 2 and literal not in multi_gloss_inherent:
+                multi_offenders.append((literal, sorted(found)))
+            elif len(found) == 1 and literal not in single_gloss_inherent:
+                single_offenders.append((literal, sorted(found)))
+        self.assertEqual(multi_offenders, [], f"approved English stories with >=2 unbound high-risk false-radical words: {multi_offenders}")
+        self.assertEqual(single_offenders, [], f"approved English stories with unbound high-risk false-radical word: {single_offenders}")
 
     def test_compare_visible_cues_only_to_the_same_groups_meaning(self):
         left, right = self.card["cues"]
