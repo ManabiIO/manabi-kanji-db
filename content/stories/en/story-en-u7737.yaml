@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 眷
   codepoint: U+7737
-revision: 1ae865254faf28c261548ef4e7a7546a174faeefa2720122a4e15f3b7c5b70bc
-localizedRevision: 8ee3ae77e120e8ba27e00bb9b760522266beeb05eab552e73bdb504b62ba68cd
+revision: 11719e5f01e628f27b337867f8109239da74c88fc996074439f5952ef7a38eda
+localizedRevision: 775a9796d98b64e02c3af539760ebffbb7db61f1defb3f9aa7feef73db963afb
 status: approved
-claimText: A fond person sits across the table, eyes crinkled in a warm smile as she watches her nephew sketch.
-  You can tell immediately how affectionately she regards him.
+claimText: Keeping a gentle eye on two playful kittens tumbling across the rug, the fond person smiles at the mischievous
+  rascals she cannot help but regard affectionately.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-15'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,23 @@ evidence:
 - reference: kanjivg-7737
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:07737-g6; strokes=kvg:07737-s10,kvg:07737-s11,kvg:07737-s7,kvg:07737-s8,kvg:07737-s9
+  selector: kvg:07737-g2; strokes=kvg:07737-s3,kvg:07737-s4
 - reference: kanjivg-7737
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:07737-g5; strokes=kvg:07737-s5,kvg:07737-s6
+- reference: kanjivg-7737
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07737-g6; strokes=kvg:07737-s10,kvg:07737-s11,kvg:07737-s7,kvg:07737-s8,kvg:07737-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 2)
-  reviewedAt: '2026-12-14'
-  claimRevision: 1ae865254faf28c261548ef4e7a7546a174faeefa2720122a4e15f3b7c5b70bc
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:438e93b192d756b1222ede03f46f7e3c3d9509831bf380c79d04eb0cc7ceee65|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:438e93b192d756b1222ede03f46f7e3c3d9509831bf380c79d04eb0cc7ceee65
-  rationale: Warm, concrete scene links person and crinkled eyes causally to affectionate regard, offering a clear
-    upgrade over the old crib story.
+  reviewer: Antigravity independent editorial reviewer agent (c858efaf)
+  reviewedAt: '2026-12-15'
+  claimRevision: 11719e5f01e628f27b337867f8109239da74c88fc996074439f5952ef7a38eda
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:438e93b192d756b1222ede03f46f7e3c3d9509831bf380c79d04eb0cc7ceee65|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:438e93b192d756b1222ede03f46f7e3c3d9509831bf380c79d04eb0cc7ceee65|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:438e93b192d756b1222ede03f46f7e3c3d9509831bf380c79d04eb0cc7ceee65
+  rationale: 'Independently reviewed and approved (pass 103): Tier-2 editorial polish and Round-13 cue clarity (7
+    -> 9/11 strokes).'
 story:
   locale: en
   originality: original
@@ -45,14 +49,19 @@ story:
   targetSelector: character[literal='眷']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-7737
-    occurrence: kvg:07737-g6
-    labelClaim: visual-u76ee-eye
-    authoredForm: 目
+    occurrence: kvg:07737-g2
+    labelClaim: visual-u4e8c-two
+    authoredForm: 二
     crosswalk: null
   - structure: kv-7737
     occurrence: kvg:07737-g5
     labelClaim: visual-u4eba-person
     authoredForm: 人
     crosswalk: null
+  - structure: kv-7737
+    occurrence: kvg:07737-g6
+    labelClaim: visual-u76ee-eye
+    authoredForm: 目
+    crosswalk: null
   fiction: true
-  textRevision: 8ee3ae77e120e8ba27e00bb9b760522266beeb05eab552e73bdb504b62ba68cd
+  textRevision: 775a9796d98b64e02c3af539760ebffbb7db61f1defb3f9aa7feef73db963afb
