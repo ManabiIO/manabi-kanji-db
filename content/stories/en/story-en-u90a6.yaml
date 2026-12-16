@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 邦
   codepoint: U+90A6
-revision: 2ec7fb73f97b24d3e0229918f08b65c83889a352b27285115a6c81fa12ac17eb
-localizedRevision: 496222c19cae582e55229b99d82bb6c9ab8de524c023c644eaeb64a4f30f8935
+revision: 783d307fcfa9a42321e56e4fc7e42eea68c3f0259af4948fae992bac1d2d8a81
+localizedRevision: fa0a8d8ea1705e1f95195ea4c199e16cfd385738de1ad86a06cfd960e97cbbae
 status: approved
-claimText: Linking three terraced districts around a historic village with a graceful leftward sweep on the map,
-  the cartographer outlines coastal Japan.
+claimText: Uniting every abundant coastal village into one thriving archipelago shapes the storied landscape of
+  Japan.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-15'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,23 +25,19 @@ evidence:
 - reference: kanjivg-90a6
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:090a6-g2; strokes=kvg:090a6-s1,kvg:090a6-s2,kvg:090a6-s3
+  selector: kvg:090a6-g1; strokes=kvg:090a6-s1,kvg:090a6-s2,kvg:090a6-s3,kvg:090a6-s4
 - reference: kanjivg-90a6
   claimField: story.occurrences[1]
-  supportType: exact-component-occurrence
-  selector: kvg:090a6-g7; strokes=kvg:090a6-s4
-- reference: kanjivg-90a6
-  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:090a6-g8; strokes=kvg:090a6-s5,kvg:090a6-s6,kvg:090a6-s7
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (9bd9d584)
-  reviewedAt: '2026-12-15'
-  claimRevision: 2ec7fb73f97b24d3e0229918f08b65c83889a352b27285115a6c81fa12ac17eb
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b11d85f0823849ce3d55c4234f6dade79685b8a075e26baa2ac73f0ca31999b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b11d85f0823849ce3d55c4234f6dade79685b8a075e26baa2ac73f0ca31999b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b11d85f0823849ce3d55c4234f6dade79685b8a075e26baa2ac73f0ca31999b4
-  rationale: 'Independently reviewed and approved (pass 74): upgraded component cues (3 -> 7/7 strokes) and prose
-    clarity.'
+  reviewer: Antigravity independent editorial reviewer agent (pass123-reviewer-b2)
+  reviewedAt: '2026-12-16'
+  claimRevision: 783d307fcfa9a42321e56e4fc7e42eea68c3f0259af4948fae992bac1d2d8a81
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b11d85f0823849ce3d55c4234f6dade79685b8a075e26baa2ac73f0ca31999b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b11d85f0823849ce3d55c4234f6dade79685b8a075e26baa2ac73f0ca31999b4
+  rationale: 'Independently reviewed and approved (pass 123): Collapses 三+丿 (leftward sweep) into existing 丰 (abundant).
+    (7 -> 7/7 strokes).'
 story:
   locale: en
   originality: original
@@ -49,14 +45,9 @@ story:
   targetSelector: character[literal='邦']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-90a6
-    occurrence: kvg:090a6-g2
-    labelClaim: visual-u4e09-three
-    authoredForm: 三
-    crosswalk: null
-  - structure: kv-90a6
-    occurrence: kvg:090a6-g7
-    labelClaim: visual-u4e3f-stroke-cue
-    authoredForm: 丿
+    occurrence: kvg:090a6-g1
+    labelClaim: visual-u4e30-abundant
+    authoredForm: 丰
     crosswalk: null
   - structure: kv-90a6
     occurrence: kvg:090a6-g8
@@ -64,4 +55,4 @@ story:
     authoredForm: ⻏
     crosswalk: null
   fiction: true
-  textRevision: 496222c19cae582e55229b99d82bb6c9ab8de524c023c644eaeb64a4f30f8935
+  textRevision: fa0a8d8ea1705e1f95195ea4c199e16cfd385738de1ad86a06cfd960e97cbbae

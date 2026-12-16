@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 渇
   codepoint: U+6E07
-revision: f0d8fc1b14fac5bb0ac8b05c2bdc9d793337c522a0434a9128eff06170319a4f
-localizedRevision: db0a1de9c26231f07df710a5ea75e88f9db785e9e92c4a761e0c591c9f7056de
+revision: abc54c9819333a188a30a4c121ae6b984b947be38538137815cbbd75f20a1333
+localizedRevision: 1f9cd1143c4453a7c3967ece209f4a0e8649708d022c85fbe9fcea873ee6637f
 status: approved
-claimText: A spoon hangs from a hook in the sun. I unhook it and dip it into the well. One spoonful of water only
-  makes my thirst worse.
+claimText: Asking why the shimmering oasis water stays miles ahead across the dunes only sharpens the desert traveler's
+  parched thirst.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,22 +29,15 @@ evidence:
 - reference: kanjivg-6e07
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:06e07-g3; strokes=kvg:06e07-s4,kvg:06e07-s5,kvg:06e07-s6,kvg:06e07-s7
-- reference: kanjivg-6e07
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:06e07-g5; strokes=kvg:06e07-s8,kvg:06e07-s9
-- reference: kanjivg-6e07
-  claimField: story.occurrences[3]
-  supportType: exact-component-occurrence
-  selector: kvg:06e07-g8; strokes=kvg:06e07-s10,kvg:06e07-s11
+  selector: kvg:06e07-g2; strokes=kvg:06e07-s10,kvg:06e07-s11,kvg:06e07-s4,kvg:06e07-s5,kvg:06e07-s6,kvg:06e07-s7,kvg:06e07-s8,kvg:06e07-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: f0d8fc1b14fac5bb0ac8b05c2bdc9d793337c522a0434a9128eff06170319a4f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bdd57145b1a9089674c01dd8de60b4c8f0106f231921ef412e6fe05b2b3cea0b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bdd57145b1a9089674c01dd8de60b4c8f0106f231921ef412e6fe05b2b3cea0b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bdd57145b1a9089674c01dd8de60b4c8f0106f231921ef412e6fe05b2b3cea0b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bdd57145b1a9089674c01dd8de60b4c8f0106f231921ef412e6fe05b2b3cea0b
-  rationale: A hook holds a spoon under the sun. A single spoonful of water cannot satisfy thirst.
+  reviewer: Antigravity independent editorial reviewer agent (pass123-reviewer-b2)
+  reviewedAt: '2026-12-16'
+  claimRevision: abc54c9819333a188a30a4c121ae6b984b947be38538137815cbbd75f20a1333
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bdd57145b1a9089674c01dd8de60b4c8f0106f231921ef412e6fe05b2b3cea0b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bdd57145b1a9089674c01dd8de60b4c8f0106f231921ef412e6fe05b2b3cea0b
+  rationale: 'Independently reviewed and approved (pass 123): Collapses 日+勹 (wrapping hook)+匕 into existing 曷 (why).
+    (11 -> 11/11 strokes).'
 story:
   locale: en
   originality: original
@@ -57,19 +50,9 @@ story:
     authoredForm: 氵
     crosswalk: null
   - structure: kv-6e07
-    occurrence: kvg:06e07-g3
-    labelClaim: visual-u65e5-sun
-    authoredForm: 日
-    crosswalk: null
-  - structure: kv-6e07
-    occurrence: kvg:06e07-g5
-    labelClaim: visual-u52f9-stroke-cue
-    authoredForm: 勹
-    crosswalk: null
-  - structure: kv-6e07
-    occurrence: kvg:06e07-g8
-    labelClaim: visual-u5315-spoon
-    authoredForm: 匕
+    occurrence: kvg:06e07-g2
+    labelClaim: visual-u66f7-why
+    authoredForm: 曷
     crosswalk: null
   fiction: true
-  textRevision: db0a1de9c26231f07df710a5ea75e88f9db785e9e92c4a761e0c591c9f7056de
+  textRevision: 1f9cd1143c4453a7c3967ece209f4a0e8649708d022c85fbe9fcea873ee6637f

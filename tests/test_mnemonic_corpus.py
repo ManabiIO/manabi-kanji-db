@@ -295,7 +295,7 @@ class CorpusScreenTests(unittest.TestCase):
             if claim.get("status") == "approved" and claim.get("locale") == "en" and claim.get("kind") == "visual-name"
         }
         terminal_punct = re.compile(r'[.!?]["”\']?$')
-        meta_lang = re.compile(r"\b(?:kanji|radical|corner stroke)\b", re.IGNORECASE)
+        meta_lang = re.compile(r"\b(?:kanji|radical|corner stroke|numerary adjunct|glyph)\b", re.IGNORECASE)
         bad_punct = []
         too_short = []
         too_long = []
@@ -359,6 +359,9 @@ class CorpusScreenTests(unittest.TestCase):
             "cloudy", "icy", "doorway", "doorways", "gateway", "gateways", "sunlit",
             "moonlit", "foothill", "foothills", "handful", "handfuls", "eyebrow",
             "eyebrows", "footprint", "footprints", "rooftop", "rooftops",
+            "flesh", "spear", "spears", "grain", "grains", "altar", "altars",
+            "cliff", "cliffs", "net", "nets", "arrow", "arrows", "tiger", "tigers",
+            "white", "village", "villages",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -371,12 +374,16 @@ class CorpusScreenTests(unittest.TestCase):
             "foothill": "foot", "foothills": "foot", "handful": "hand", "handfuls": "hand",
             "eyebrow": "eye", "eyebrows": "eye", "footprint": "foot", "footprints": "foot",
             "rooftop": "roof", "rooftops": "roof",
+            "spears": "spear", "grains": "grain", "altars": "altar",
+            "cliffs": "cliff", "nets": "net", "arrows": "arrow", "tigers": "tiger",
+            "villages": "village",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
         multi_gloss_inherent = set("麓")
         single_gloss_inherent = set(
-            "児凰土娠幹徒戌掬撥昆曇栃梗棹殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩菱螺血襖謁谺轡酉銜雪雲顆風飯餅餉馬骨魎魑魚鳥黛"
+            "児凰土娠幹徒戌掬昆曇栃梗棹殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩菱螺血襖謁谺轡酉銜雪雲顆風飯餅餉馬骨魎魑魚鳥黛"
+            "寅槍柾矢箭射粒白駱村邑里"
         )
         multi_offenders = []
         single_offenders = []
