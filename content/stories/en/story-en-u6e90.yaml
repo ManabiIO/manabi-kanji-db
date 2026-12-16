@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 源
   codepoint: U+6E90
-revision: cca5bf8cbfacb0cc7416572ab271c04731e22b0763381d0d68d30a6376f113eb
-localizedRevision: b323b83e1807a4a758878f4905fd586d771802b078907b10a40e87cb8c180fd8
+revision: 44c991259ceddf7e84a56c24f5193cf38e9c4bd07785d11a838408437e1b05a2
+localizedRevision: 907db67605468b3ee774715cbb805f61cafd45feac037a6807888b2bc099a48e
 status: approved
-claimText: I follow a river upstream to a white cliff. A small trickle of water comes out of a crack. Could this
-  really be the source of that whole river?
+claimText: Tracing a clear stream of cool water back to a bubbling alpine meadow trickle reveals the true source
+  of the entire lowland basin.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,22 +29,15 @@ evidence:
 - reference: kanjivg-6e90
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:06e90-g3; strokes=kvg:06e90-s4,kvg:06e90-s5
-- reference: kanjivg-6e90
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:06e90-g5; strokes=kvg:06e90-s10,kvg:06e90-s6,kvg:06e90-s7,kvg:06e90-s8,kvg:06e90-s9
-- reference: kanjivg-6e90
-  claimField: story.occurrences[3]
-  supportType: exact-component-occurrence
-  selector: kvg:06e90-g7; strokes=kvg:06e90-s11,kvg:06e90-s12,kvg:06e90-s13
+  selector: kvg:06e90-g2; strokes=kvg:06e90-s10,kvg:06e90-s11,kvg:06e90-s12,kvg:06e90-s13,kvg:06e90-s4,kvg:06e90-s5,kvg:06e90-s6,kvg:06e90-s7,kvg:06e90-s8,kvg:06e90-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent (/root/editor)
-  reviewedAt: '2026-12-12'
-  claimRevision: cca5bf8cbfacb0cc7416572ab271c04731e22b0763381d0d68d30a6376f113eb
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:122a4846a957b810cf01c5bafae5cbf1640cc4689d63f4235c3e75112496e968|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:122a4846a957b810cf01c5bafae5cbf1640cc4689d63f4235c3e75112496e968|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:122a4846a957b810cf01c5bafae5cbf1640cc4689d63f4235c3e75112496e968|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:122a4846a957b810cf01c5bafae5cbf1640cc4689d63f4235c3e75112496e968
-  rationale: Following a river back to a small trickle at a white cliff locates its source.
+  reviewer: Antigravity independent editorial reviewer agent (pass128-batch1-independent-reviewer)
+  reviewedAt: '2026-12-16'
+  claimRevision: 44c991259ceddf7e84a56c24f5193cf38e9c4bd07785d11a838408437e1b05a2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:122a4846a957b810cf01c5bafae5cbf1640cc4689d63f4235c3e75112496e968|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:122a4846a957b810cf01c5bafae5cbf1640cc4689d63f4235c3e75112496e968
+  rationale: 'Independently reviewed and approved (pass 128): Collapses 厂+白+小 into Grade-2 Joyo parent 原 (meadow).
+    (13 -> 13/13 strokes).'
 story:
   locale: en
   originality: original
@@ -57,19 +50,9 @@ story:
     authoredForm: 氵
     crosswalk: null
   - structure: kv-6e90
-    occurrence: kvg:06e90-g3
-    labelClaim: visual-u5382-cliff
-    authoredForm: 厂
-    crosswalk: null
-  - structure: kv-6e90
-    occurrence: kvg:06e90-g5
-    labelClaim: visual-u767d-white
-    authoredForm: 白
-    crosswalk: null
-  - structure: kv-6e90
-    occurrence: kvg:06e90-g7
-    labelClaim: visual-u5c0f-radical-cue
-    authoredForm: 小
+    occurrence: kvg:06e90-g2
+    labelClaim: visual-u539f-meadow
+    authoredForm: 原
     crosswalk: null
   fiction: true
-  textRevision: b323b83e1807a4a758878f4905fd586d771802b078907b10a40e87cb8c180fd8
+  textRevision: 907db67605468b3ee774715cbb805f61cafd45feac037a6807888b2bc099a48e

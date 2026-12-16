@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 棗
   codepoint: U+68D7
-revision: c5f4b5acdb64976760bbf3ae5aefed91054d3b62f1823a2e41b52081743ac4c3
-localizedRevision: 3fe7c8caba017230fcdf56074f9f66459db8ab131460b6c36443c59f4218e1d3
+revision: 2626798318bc32a69b1449bb7d5a7272ee5c79a63701cba150c55f9ca7c282b1
+localizedRevision: a596225d22561a36a6a8ce14629a92be8423e9c293422980f84890e6fe985115
 status: approved
-claimText: Two fruit trees lean toward each other. A red jujube falls from one and lands in a fork of the other.
+claimText: Reaching carefully past an upper branch thorn and a lower twin thorn on the orchard shrub rewards the
+  forager with a sweet ripe jujube.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,26 +25,19 @@ evidence:
 - reference: kanjivg-68d7
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:068d7-g2; strokes=kvg:068d7-s1
+  selector: kvg:068d7-g1; strokes=kvg:068d7-s1,kvg:068d7-s2,kvg:068d7-s3,kvg:068d7-s4,kvg:068d7-s5,kvg:068d7-s6
 - reference: kanjivg-68d7
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:068d7-g4; strokes=kvg:068d7-s4,kvg:068d7-s5,kvg:068d7-s6
-- reference: kanjivg-68d7
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:068d7-g6; strokes=kvg:068d7-s7
-- reference: kanjivg-68d7
-  claimField: story.occurrences[3]
-  supportType: exact-component-occurrence
-  selector: kvg:068d7-g8; strokes=kvg:068d7-s10,kvg:068d7-s11,kvg:068d7-s12
+  selector: kvg:068d7-g5; strokes=kvg:068d7-s10,kvg:068d7-s11,kvg:068d7-s12,kvg:068d7-s7,kvg:068d7-s8,kvg:068d7-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: c5f4b5acdb64976760bbf3ae5aefed91054d3b62f1823a2e41b52081743ac4c3
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:da003cb612e440300640bf1c5fda765136a621888fa3dde6ba1ee8986645e0f5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:da003cb612e440300640bf1c5fda765136a621888fa3dde6ba1ee8986645e0f5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:da003cb612e440300640bf1c5fda765136a621888fa3dde6ba1ee8986645e0f5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:da003cb612e440300640bf1c5fda765136a621888fa3dde6ba1ee8986645e0f5
-  rationale: Two leaning fruit trees catching a falling red jujube accurately map the two split tree shapes to jujube.
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass127-batch1-reviewer)
+  reviewedAt: '2026-12-16'
+  claimRevision: 2626798318bc32a69b1449bb7d5a7272ee5c79a63701cba150c55f9ca7c282b1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:da003cb612e440300640bf1c5fda765136a621888fa3dde6ba1ee8986645e0f5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:da003cb612e440300640bf1c5fda765136a621888fa3dde6ba1ee8986645e0f5
+  rationale: 'Independently reviewed and approved (pass 127): Collapses 4 partial 木 occurrences into 朿+朿 (''thorn'')
+    for +4 strokes -> 12/12 (100% bound!) on 棗! (8 -> 12/12 strokes).'
 story:
   locale: en
   originality: original
@@ -51,24 +45,14 @@ story:
   targetSelector: character[literal='棗']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-68d7
-    occurrence: kvg:068d7-g2
-    labelClaim: visual-u6728-tree
-    authoredForm: 木
+    occurrence: kvg:068d7-g1
+    labelClaim: visual-u673f-priority-drawing
+    authoredForm: 朿
     crosswalk: null
   - structure: kv-68d7
-    occurrence: kvg:068d7-g4
-    labelClaim: visual-u6728-tree
-    authoredForm: 木
-    crosswalk: null
-  - structure: kv-68d7
-    occurrence: kvg:068d7-g6
-    labelClaim: visual-u6728-tree
-    authoredForm: 木
-    crosswalk: null
-  - structure: kv-68d7
-    occurrence: kvg:068d7-g8
-    labelClaim: visual-u6728-tree
-    authoredForm: 木
+    occurrence: kvg:068d7-g5
+    labelClaim: visual-u673f-priority-drawing
+    authoredForm: 朿
     crosswalk: null
   fiction: true
-  textRevision: 3fe7c8caba017230fcdf56074f9f66459db8ab131460b6c36443c59f4218e1d3
+  textRevision: a596225d22561a36a6a8ce14629a92be8423e9c293422980f84890e6fe985115
