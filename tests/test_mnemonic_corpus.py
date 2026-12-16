@@ -270,6 +270,9 @@ class CorpusScreenTests(unittest.TestCase):
             "visual-u5df3-closed-box-with-upturned-tail",
             "visual-u4e42-stroke-cue",
             "visual-u43cd-triangle-over-moon",
+            "visual-u22189-two-dots-over-crossbars",
+            "visual-u21c2a-box-under-bent-roof",
+            "visual-u5917-crescent-and-bent-hook",
         }
         root = Path(__file__).resolve().parents[1]
         offenders = []
@@ -297,7 +300,7 @@ class CorpusScreenTests(unittest.TestCase):
             if claim.get("status") == "approved" and claim.get("locale") == "en" and claim.get("kind") == "visual-name"
         }
         terminal_punct = re.compile(r'[.!?]["”\']?$')
-        meta_lang = re.compile(r"\b(?:kanji|radical|corner stroke|numerary adjunct|glyph)\b", re.IGNORECASE)
+        meta_lang = re.compile(r"\b(?:kanji|radical|corner stroke|numerary adjunct|glyph|katakana)\b|[\u3040-\u30FF]", re.IGNORECASE)
         bad_punct = []
         too_short = []
         too_long = []
@@ -363,7 +366,9 @@ class CorpusScreenTests(unittest.TestCase):
             "eyebrows", "footprint", "footprints", "rooftop", "rooftops",
             "flesh", "spear", "spears", "grain", "grains", "altar", "altars",
             "cliff", "cliffs", "net", "nets", "arrow", "arrows", "tiger", "tigers",
-            "white", "village", "villages",
+            "white", "village", "villages", "villager", "villagers",
+            "deer", "bean", "beans", "hill", "hills",
+            "valley", "valleys", "dragon", "dragons", "tongue", "tongues",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -378,7 +383,9 @@ class CorpusScreenTests(unittest.TestCase):
             "rooftop": "roof", "rooftops": "roof",
             "spears": "spear", "grains": "grain", "altars": "altar",
             "cliffs": "cliff", "nets": "net", "arrows": "arrow", "tigers": "tiger",
-            "villages": "village",
+            "villages": "village", "villager": "village", "villagers": "village",
+            "beans": "bean", "hills": "hill", "valleys": "valley",
+            "dragons": "dragon", "tongues": "tongue",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -386,6 +393,7 @@ class CorpusScreenTests(unittest.TestCase):
         single_gloss_inherent = set(
             "児凰土娠幹徒戌掬昆曇栃梗棹殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩菱螺血襖謁谺轡酉銜雪雲顆風飯餅餉馬骨魎魑魚鳥黛"
             "寅槍柾矢箭射粒白駱村邑里"
+            "鹿豆餡饅丘岡崗谷竜蛟辰龍舌"
         )
         multi_offenders = []
         single_offenders = []
