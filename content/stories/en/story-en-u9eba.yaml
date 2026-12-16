@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 麺
   codepoint: U+9EBA
-revision: a93e39117c869b50c566028ed79b5c00a86e8f82e046c908c3ee2220f5e8327c
-localizedRevision: e198ff67dc8e7c385abee83e6a7a6fbf05d0de31c57069ba95ac5dcc392cc712
+revision: 3436b21bda20e9699f47a32e08913f575d8b5e76b31520d1646ff8ff584e5d26
+localizedRevision: 2a2c274791fd2547bee0a4a380bfe122659c4271678749fb6d474cb13a1b4e87
 status: approved
-claimText: Pulled late from the cedar three-rail fence where they dried, long ribbons of dough drop into the boiling
-  kettle and send fragrant steam up into the cook’s face—fresh handmade noodles.
+claimText: Kneading fresh wheat dough into springy ribbons and lifting them from the boiling kettle sends savory
+  steam straight up into the cook’s face—handmade noodles.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-15'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,23 +25,18 @@ evidence:
 - reference: kanjivg-9eba
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09eba-g2; strokes=kvg:09eba-s1,kvg:09eba-s2,kvg:09eba-s3,kvg:09eba-s4
+  selector: kvg:09eba-g1; strokes=kvg:09eba-s1,kvg:09eba-s2,kvg:09eba-s3,kvg:09eba-s4,kvg:09eba-s5,kvg:09eba-s6,kvg:09eba-s7
 - reference: kanjivg-9eba
   claimField: story.occurrences[1]
-  supportType: exact-component-occurrence
-  selector: kvg:09eba-g3; strokes=kvg:09eba-s5,kvg:09eba-s6,kvg:09eba-s7
-- reference: kanjivg-9eba
-  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:09eba-g4; strokes=kvg:09eba-s10,kvg:09eba-s11,kvg:09eba-s12,kvg:09eba-s13,kvg:09eba-s14,kvg:09eba-s15,kvg:09eba-s16,kvg:09eba-s8,kvg:09eba-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (a1975e92)
-  reviewedAt: '2026-12-15'
-  claimRevision: a93e39117c869b50c566028ed79b5c00a86e8f82e046c908c3ee2220f5e8327c
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e99d0fab3e749f55d0bf1247154dcc38cd7cd303f977098e78abdcca54c8ece|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e99d0fab3e749f55d0bf1247154dcc38cd7cd303f977098e78abdcca54c8ece|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e99d0fab3e749f55d0bf1247154dcc38cd7cd303f977098e78abdcca54c8ece
-  rationale: 'Independently reviewed and approved (pass 43): upgraded component cues (13/16 -> 16/16 strokes) and
-    prose clarity.'
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass146-reviewer)
+  reviewedAt: '2026-12-16'
+  claimRevision: 3436b21bda20e9699f47a32e08913f575d8b5e76b31520d1646ff8ff584e5d26
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e99d0fab3e749f55d0bf1247154dcc38cd7cd303f977098e78abdcca54c8ece|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e99d0fab3e749f55d0bf1247154dcc38cd7cd303f977098e78abdcca54c8ece
+  rationale: 'Independently reviewed and approved (pass 146): refined cues and prose for 麺 (noodles).'
 story:
   locale: en
   originality: original
@@ -49,19 +44,18 @@ story:
   targetSelector: character[literal='麺']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9eba
-    occurrence: kvg:09eba-g2
-    labelClaim: visual-u9fb6-three-rail-fence
-    authoredForm: 龶
-    crosswalk: null
-  - structure: kv-9eba
-    occurrence: kvg:09eba-g3
-    labelClaim: visual-u5902-late
-    authoredForm: 夂
-    crosswalk: null
+    occurrence: kvg:09eba-g1
+    labelClaim: visual-u9ea5-wheat
+    authoredForm: 麥
+    crosswalk:
+      fromCodepoint: U+9EA6
+      toCodepoint: U+9EA5
+      sourceAttribute: original
+      reference: kanjivg-9eba
   - structure: kv-9eba
     occurrence: kvg:09eba-g4
     labelClaim: visual-u9762-radical-cue
     authoredForm: 面
     crosswalk: null
   fiction: true
-  textRevision: e198ff67dc8e7c385abee83e6a7a6fbf05d0de31c57069ba95ac5dcc392cc712
+  textRevision: 2a2c274791fd2547bee0a4a380bfe122659c4271678749fb6d474cb13a1b4e87

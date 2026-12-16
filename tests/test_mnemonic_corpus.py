@@ -375,6 +375,9 @@ class CorpusScreenTests(unittest.TestCase):
             "black", "yellow", "drum", "drums", "feather", "feathers",
             "blue", "page", "pages", "tooth", "teeth", "leather", "hemp",
             "beard", "beards", "sword", "swords",
+            "horn", "horns", "nose", "noses", "neck", "necks", "hair", "hairs",
+            "jar", "jars", "body", "bodies", "forest", "forests", "field", "fields",
+            "millet", "mouse", "mice", "snake", "snakes",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -396,6 +399,9 @@ class CorpusScreenTests(unittest.TestCase):
             "melons": "melon", "tiles": "tile", "carts": "cart",
             "drums": "drum", "feathers": "feather",
             "pages": "page", "teeth": "tooth", "beards": "beard", "swords": "sword",
+            "horns": "horn", "noses": "nose", "necks": "neck", "hairs": "hair",
+            "jars": "jar", "bodies": "body", "forests": "forest", "fields": "field",
+            "mice": "mouse", "snakes": "snake",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -407,6 +413,7 @@ class CorpusScreenTests(unittest.TestCase):
             "亀塩瓜笛蛙輜鹵"
             "涅羽鳶黄黒"
             "佩刀剣歯蒼鋒鍔青革韋頁髯鬚麻"
+            "鼻頚頸首梳壷壺甕体腔森野粟黍鼠巳蛇"
         )
         multi_offenders = []
         single_offenders = []
