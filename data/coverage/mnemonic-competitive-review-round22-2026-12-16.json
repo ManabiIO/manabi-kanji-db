@@ -1,0 +1,271 @@
+{
+  "round": 22,
+  "date": "2026-12-16",
+  "seed": "round22-2026-12-16-pr87",
+  "excluded_count": 479,
+  "retained_count": 16,
+  "revised_count": 8,
+  "joyo_retained": "8/10",
+  "non_joyo_retained": "8/14",
+  "summary": "Round 22 retains 16/24 characters (8/10 Joyo, 8/14 non-Joyo), showing strong competitive prose on well-bound 2- and 3-part characters (志, 惜, 蘇, 嬪, 矩, 鼬) that stand cleanly beside WaniKani, Kanshudo, and top Koohii entries. The 8 revisions expose recurring structural and label-pipeline defects rather than baseline writing quality: fragmented Joyo parents (放 in 倣, 延 in 涎), duplicate split-component binding (匚 twice in 櫃), severe stroke under-binding (1/3 strokes in 也), stroke-speak labels leaking into prose ('vertical stroke', 'box open on the right', 'grid with curled tail', 'shallow cover'), a clunky dictionary-gloss label ('fuel used for sacrifices' in 燎), and one dry non-visual conjunction hook (粗).",
+  "entries": [
+    {
+      "character": "雪",
+      "tier": "kyoiku",
+      "target_meaning": "snow",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "清",
+      "tier": "kyoiku",
+      "target_meaning": "cleanse",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_target_lemma_drift: story lands on adjective 'clean' ('rinses away and the sleeve is clean') rather than exact verb 'cleanse', though the cleansing action is vivid and clear."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "志",
+      "tier": "kyoiku",
+      "target_meaning": "resolve",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "台",
+      "tier": "kyoiku",
+      "target_meaning": "a stand",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_upstream_gloss_article: target_meaning carries a leading indefinite article ('a stand'), handled cleanly in prose as 'the puppet's stand'."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "惜",
+      "tier": "joyo_g8",
+      "target_meaning": "regret",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "溝",
+      "tier": "joyo_g8",
+      "target_meaning": "gutter",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "粗",
+      "tier": "joyo_g8",
+      "target_meaning": "coarse",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "weak_nonvisual_cue_hook: 且 ('moreover') is buried as a dry semicolon transition ('; moreover,') with no visual or dramatic anchor, making it easy to forget.",
+        "textbook_explanatory_tone: reads like a food-science fact rather than a memorable scene, and grinding rice into flour weakens the causal link to 'coarse'."
+      ],
+      "recommendation": "Rewrite into a vivid character scene where 'moreover' is an emphatic, memorable verbal beat (e.g., a fussy chef/miller complaining over rough unpolished rice: 'Moreover, it's hopelessly coarse!'), keeping 米 ('rice') and 且 ('moreover') visually foregrounded."
+    },
+    {
+      "character": "踪",
+      "tier": "joyo_g8",
+      "target_meaning": "footprint",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "倣",
+      "tier": "joyo_g8",
+      "target_meaning": "imitate",
+      "verdict": "revise",
+      "score": 2,
+      "issues": [
+        "fragmented_joyo_parent: KanjiVG group kvg:05023-g2 is Grade 3 Joyo kanji 放 ('release'/'set free'), which is also the phonetic component, but is needlessly split into 方 ('direction') + 攵 ('strike').",
+        "confusing_position_metadata: splitting 放 causes both 亻 and 方 to carry position 'left'."
+      ],
+      "recommendation": "Add an approved visual label for Grade 3 Joyo parent 放 (e.g., 'release' or 'set free'), rebind 倣 to 亻 ('person') + 放 (kvg:05023-g2), and rewrite the story around a person imitating a master's release/casting motion."
+    },
+    {
+      "character": "痕",
+      "tier": "joyo_g8",
+      "target_meaning": "mark",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_competing_detail: pairing 'childhood sickness' with 'sunburn boundary' slightly mixes two skin causes, though the visual of a pale scar along a tan line remains clear."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "虔",
+      "tier": "non_joyo",
+      "target_meaning": "respect",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "也",
+      "tier": "non_joyo",
+      "target_meaning": "to be (classical)",
+      "verdict": "revise",
+      "score": 1,
+      "issues": [
+        "severe_stroke_underbinding: only 1/3 strokes bound (丨, kvg:04e5f-g1), leaving both 乙 (kvg:04e5f-g2) and the hooked first stroke completely unanchored.",
+        "stroke_speak_label: 'vertical stroke' is calligraphy meta-language rather than a concrete mnemonic image.",
+        "arbitrary_semantic_hook: a generic vertical stroke on a scroll gives no distinctive visual hook for the curved shape of 也."
+      ],
+      "recommendation": "Bind kvg:04e5f-g2 (乙, 'fishhook') alongside 丨 or adopt the existing concrete shape label for 也 ('curved trough', visual-u4e5f-curved-trough) without stroke-speak, and build a vivid image linking the hooked/curved form directly to classical 'to be'."
+    },
+    {
+      "character": "氈",
+      "tier": "non_joyo",
+      "target_meaning": "woollen cloth or rug",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_incidental_cue: 'at brisk dawn' is mildly atmospheric, though all 17/17 strokes are cleanly bound without stroke-speak or obscuring non-Joyo parent 亶."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "蘇",
+      "tier": "non_joyo",
+      "target_meaning": "revived",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "嬪",
+      "tier": "non_joyo",
+      "target_meaning": "bride",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "櫃",
+      "tier": "non_joyo",
+      "target_meaning": "chest",
+      "verdict": "revise",
+      "score": 2,
+      "issues": [
+        "duplicate_split_binding: KanjiVG splits 匚 into kvg:06ac3-g3 (part 1) and kvg:06ac3-g12 (part 2), causing 'box open on the right' to appear twice as two duplicate cues.",
+        "stroke_speak_meta_language: 'shaped like a box open on the right' embeds raw geometric stroke-speak (visual-u531a-stroke-cue) directly into the prose.",
+        "missed_parent_wrapper: KanjiVG group kvg:06ac3-g2 (匱) wraps 匚 + 貴 cleanly and would avoid split-part duplication if labeled, or 匚 needs deduplication plus a concrete label."
+      ],
+      "recommendation": "Either bind parent 匱 (kvg:06ac3-g2) with a concise concrete label (e.g., 'coffer') alongside 木 ('tree'), or deduplicate split 匚 into a single concrete cue (e.g., 'open crate' / 'hiding box') and remove the geometric phrasing 'shaped like a box open on the right'."
+    },
+    {
+      "character": "噌",
+      "tier": "non_joyo",
+      "target_meaning": null,
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "missing_exported_target_gloss: target_meaning is null in learner-pr87.sqlite because target_selector cites Kanjipedia sense 2 (味噌); the story itself vividly and accurately teaches 'miso' with 15/15 bound strokes."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "蝿",
+      "tier": "non_joyo",
+      "target_meaning": "fly",
+      "verdict": "revise",
+      "score": 2,
+      "issues": [
+        "stroke_speak_label: 电 (kvg:0877f-g5) uses stroke-speak label 'grid with curled tail' (visual-u7535-grid-with-curled-tail).",
+        "contorted_prose: awkward double em-dash construction ('—where one frayed strand bends into a curled tail— ... —a restless fly') exists solely to shoehorn the stroke-speak label."
+      ],
+      "recommendation": "Replace 'grid with curled tail' on 电/黾 with a vivid concrete visual label (e.g., 'electric coil', 'lightning bolt', or 'tadpole') and rewrite into one crisp, natural sentence uniting 虫 ('insect') and the right component directly to 'fly'."
+    },
+    {
+      "character": "矩",
+      "tier": "non_joyo",
+      "target_meaning": "carpenter's square",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_simile_cue: 'straight as an arrow' uses 矢 as a simile rather than a literal prop, though the visual of sighting a beam with a carpenter's square is vivid and memorable."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "鼬",
+      "tier": "non_joyo",
+      "target_meaning": "weasel",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "笥",
+      "tier": "non_joyo",
+      "target_meaning": "lunch box",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_incidental_radical_word: uses 'lifts the lid' (where 'lid' is the DB cue for 亠), though idiomatic in context and unlikely to mislead."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "燎",
+      "tier": "non_joyo",
+      "target_meaning": "bonfire",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "clunky_dictionary_gloss_label: 尞 uses a verbatim 4-word KANJIDIC2 gloss ('fuel used for sacrifices', visual-u5c1e-fuel-used-for-sacrifices) that reads stiffly in prose and gives no concise visual handle for this recurring component (寮, 僚, 療, 瞭).",
+        "semi_tautological_hook: 'setting fire to ... fuel used for sacrifices ... bonfire' nearly defines bonfire with its own synonym."
+      ],
+      "recommendation": "Shorten the visual label for 尞 from 'fuel used for sacrifices' to a crisp concrete image such as 'sacrificial pyre' or 'kindling pyre' (usable across the 尞 family), and tighten the story into a punchier scene linking 火 ('fire') + pyre to 'bonfire'."
+    },
+    {
+      "character": "涎",
+      "tier": "non_joyo",
+      "target_meaning": "saliva",
+      "verdict": "revise",
+      "score": 2,
+      "issues": [
+        "fragmented_joyo_parent: KanjiVG group kvg:06d8e-g2 is Grade 6 Joyo kanji 延 ('prolong'/'extend'), needlessly split into 正 ('correct') + 廴 ('to stretch').",
+        "visual_form_inaccuracy: binding inner component kvg:06d8e-g3 as 正 ('correct') misleads learners on stroke shape, since 延 begins with a slanted top stroke 丿 rather than a flat horizontal stroke.",
+        "weak_cue_integration: 'correct glaze' is forced filler for fragmented 正, and 氵 ('water') appears only as adjective 'watery'."
+      ],
+      "recommendation": "Add an approved visual label for Grade 6 Joyo parent 延 (e.g., 'prolong' or 'stretch out'), rebind 涎 to 氵 ('water') + 延 (kvg:06d8e-g2), and write a crisp scene where mouth-watering anticipation prolongs a dangling thread of saliva."
+    },
+    {
+      "character": "學",
+      "tier": "non_joyo",
+      "target_meaning": "learning",
+      "verdict": "revise",
+      "score": 2,
+      "issues": [
+        "stroke_speak_label: 冖 (kvg:05b78-g6) uses stroke-speak cue 'shallow cover' (visual-u5196-stroke-cue), awkwardly grafted onto 'schoolhouse eaves' shallow cover'.",
+        "mismatched_component_cue: 𦥑 (kvg:05b78-g5) is bound to 'mortar' (visual-u81fc-radical-cue for closed 臼) even though 𦥑 is open-bottomed flanking hands and already has dedicated label 'paired clasps' (visual-u26951-paired-clasps).",
+        "static_prop_stuffing: trellis, mortar, and shallow cover sit passively beside the child with no active causal hook tying them to 'learning'."
+      ],
+      "recommendation": "Rebind 𦥑 to 'paired clasps' (visual-u26951-paired-clasps) and replace 冖's 'shallow cover' with a concrete cue (e.g., 'roof awning' or 'crown'), then rewrite as an active scene—for instance, paired clasps holding a counting trellis under a school awning as a child masters learning (also noting its link to modern 学)."
+    }
+  ]
+}
