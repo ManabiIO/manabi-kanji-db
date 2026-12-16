@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 岳
   codepoint: U+5CB3
-revision: 6d310a5a81bd2185b4c14c8f12fa9528359b4d90f62774bea8691cda1ce6a075
-localizedRevision: e9b870a7f012d4d107fab828ff455c25de345b4afe9461b6852218540e5c2648
+revision: 354e350f38d089e56f42ae026c33a151edfa01638c300c6604361d422999a59d
+localizedRevision: bc28bfaceff23c1237fed6a7505dda11e3ab7deecc9c47199c4e15685bb3862d
 status: approved
-claimText: Planting a climbing ax beside a chalk horizontal stroke marking the summit cairn atop the steep mountain,
-  the mountaineer celebrates reaching the jagged peak.
+claimText: Climbing past a grassy hilltop all the way up the towering mountain, the mountaineer celebrates reaching
+  the jagged peak.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-15'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,23 +25,18 @@ evidence:
 - reference: kanjivg-5cb3
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05cb3-g2; strokes=kvg:05cb3-s1,kvg:05cb3-s2,kvg:05cb3-s3,kvg:05cb3-s4
+  selector: kvg:05cb3-g1; strokes=kvg:05cb3-s1,kvg:05cb3-s2,kvg:05cb3-s3,kvg:05cb3-s4,kvg:05cb3-s5
 - reference: kanjivg-5cb3
   claimField: story.occurrences[1]
-  supportType: exact-component-occurrence
-  selector: kvg:05cb3-g4; strokes=kvg:05cb3-s5
-- reference: kanjivg-5cb3
-  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:05cb3-g5; strokes=kvg:05cb3-s6,kvg:05cb3-s7,kvg:05cb3-s8
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-79 Reviewer Batch 2)
-  reviewedAt: '2026-12-15'
-  claimRevision: 6d310a5a81bd2185b4c14c8f12fa9528359b4d90f62774bea8691cda1ce6a075
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:877e69e3d6a7489828564ae44322b8887a67adbbe66ba9adf426fc8b675b599c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:877e69e3d6a7489828564ae44322b8887a67adbbe66ba9adf426fc8b675b599c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:877e69e3d6a7489828564ae44322b8887a67adbbe66ba9adf426fc8b675b599c
-  rationale: 'Independently reviewed and approved (pass 79): upgraded component cues (7 -> 8/8 strokes) and prose
-    clarity.'
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass141-reviewer)
+  reviewedAt: '2026-12-16'
+  claimRevision: 354e350f38d089e56f42ae026c33a151edfa01638c300c6604361d422999a59d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:877e69e3d6a7489828564ae44322b8887a67adbbe66ba9adf426fc8b675b599c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:877e69e3d6a7489828564ae44322b8887a67adbbe66ba9adf426fc8b675b599c
+  rationale: 'Independently reviewed and approved (pass 141): Collapse 斤+一 -> 丘 hilltop.'
 story:
   locale: en
   originality: original
@@ -49,14 +44,9 @@ story:
   targetSelector: character[literal='岳']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-5cb3
-    occurrence: kvg:05cb3-g2
-    labelClaim: visual-u65a4-ax
-    authoredForm: 斤
-    crosswalk: null
-  - structure: kv-5cb3
-    occurrence: kvg:05cb3-g4
-    labelClaim: visual-u4e00-stroke-cue
-    authoredForm: 一
+    occurrence: kvg:05cb3-g1
+    labelClaim: visual-u4e18-hilltop
+    authoredForm: 丘
     crosswalk: null
   - structure: kv-5cb3
     occurrence: kvg:05cb3-g5
@@ -64,4 +54,4 @@ story:
     authoredForm: 山
     crosswalk: null
   fiction: true
-  textRevision: e9b870a7f012d4d107fab828ff455c25de345b4afe9461b6852218540e5c2648
+  textRevision: bc28bfaceff23c1237fed6a7505dda11e3ab7deecc9c47199c4e15685bb3862d
