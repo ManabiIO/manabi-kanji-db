@@ -268,6 +268,8 @@ class CorpusScreenTests(unittest.TestCase):
             "visual-u8fb6-priority-drawing",
             "visual-u7f36-priority-drawing",
             "visual-u5df3-closed-box-with-upturned-tail",
+            "visual-u4e42-stroke-cue",
+            "visual-u43cd-triangle-over-moon",
         }
         root = Path(__file__).resolve().parents[1]
         offenders = []

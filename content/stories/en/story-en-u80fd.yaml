@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 能
   codepoint: U+80FD
-revision: 0599e2adf566720798798c1240e3b6404095ee002a51a1d8755fe3821e479d69
-localizedRevision: 80057318fc80bfc34f98bc3b27a35e4f0d8f90f54706bef01a3232d1fbf6fa9e
+revision: 3609f27539972b38752e32e49ca260c33d99f3cbde3d70adccc4eec4c6719330
+localizedRevision: 50f1be480e25bb6e37b996dc948138b2dcc7f52aa9d33330049632dfac9e43a3
 status: approved
-claimText: Beneath a café sign shaped like a triangle over a moon, the pastry chef balances glaze on a tasting spoon
-  and folds custard with a second spoon, showing effortless skill.
+claimText: In her private kitchen, basting tender flesh with a tasting spoon and plating the glaze with a second
+  serving spoon shows the chef's effortless skill.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-15'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,23 +25,27 @@ evidence:
 - reference: kanjivg-80fd
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:080fd-g1; strokes=kvg:080fd-s1,kvg:080fd-s2,kvg:080fd-s3,kvg:080fd-s4,kvg:080fd-s5,kvg:080fd-s6
+  selector: kvg:080fd-g2; strokes=kvg:080fd-s1,kvg:080fd-s2
 - reference: kanjivg-80fd
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:080fd-g5; strokes=kvg:080fd-s7,kvg:080fd-s8
+  selector: kvg:080fd-g3; strokes=kvg:080fd-s3,kvg:080fd-s4,kvg:080fd-s5,kvg:080fd-s6
 - reference: kanjivg-80fd
   claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:080fd-g5; strokes=kvg:080fd-s7,kvg:080fd-s8
+- reference: kanjivg-80fd
+  claimField: story.occurrences[3]
   supportType: exact-component-occurrence
   selector: kvg:080fd-g6; strokes=kvg:080fd-s10,kvg:080fd-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (Pass-65 Reviewer Batch 1 (014f9a7a))
-  reviewedAt: '2026-12-15'
-  claimRevision: 0599e2adf566720798798c1240e3b6404095ee002a51a1d8755fe3821e479d69
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1c8bf68ff9911748346598224070b0495e134f439660e296462c080223b27c2d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1c8bf68ff9911748346598224070b0495e134f439660e296462c080223b27c2d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1c8bf68ff9911748346598224070b0495e134f439660e296462c080223b27c2d
-  rationale: 'Independently reviewed and approved (pass 65): upgraded component cues (4 -> 10/10 strokes) and prose
-    clarity.'
+  reviewer: Antigravity independent editorial reviewer agent (pass128-batch1-independent-reviewer)
+  reviewedAt: '2026-12-16'
+  claimRevision: 3609f27539972b38752e32e49ca260c33d99f3cbde3d70adccc4eec4c6719330
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1c8bf68ff9911748346598224070b0495e134f439660e296462c080223b27c2d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1c8bf68ff9911748346598224070b0495e134f439660e296462c080223b27c2d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1c8bf68ff9911748346598224070b0495e134f439660e296462c080223b27c2d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1c8bf68ff9911748346598224070b0495e134f439660e296462c080223b27c2d
+  rationale: 'Independently reviewed and approved (pass 128): Replaces 䏍 (triangle over moon) with 厶+月 (flesh) on
+    能, retiring visual-u43cd-triangle-over-moon to 0 hosts! (10 -> 10/10 strokes).'
 story:
   locale: en
   originality: original
@@ -49,9 +53,14 @@ story:
   targetSelector: character[literal='能']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-80fd
-    occurrence: kvg:080fd-g1
-    labelClaim: visual-u43cd-triangle-over-moon
-    authoredForm: 䏍
+    occurrence: kvg:080fd-g2
+    labelClaim: visual-u53b6-private
+    authoredForm: 厶
+    crosswalk: null
+  - structure: kv-80fd
+    occurrence: kvg:080fd-g3
+    labelClaim: visual-u6708-flesh
+    authoredForm: 月
     crosswalk: null
   - structure: kv-80fd
     occurrence: kvg:080fd-g5
@@ -64,4 +73,4 @@ story:
     authoredForm: 匕
     crosswalk: null
   fiction: true
-  textRevision: 80057318fc80bfc34f98bc3b27a35e4f0d8f90f54706bef01a3232d1fbf6fa9e
+  textRevision: 50f1be480e25bb6e37b996dc948138b2dcc7f52aa9d33330049632dfac9e43a3
