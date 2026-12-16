@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 鬼
   codepoint: U+9B3C
-revision: 1a3a4c3b743d44a9af4e1c0842d6d7da37c3ac66bbc14beb74a4b2f70ccfb4fa
-localizedRevision: 262920ee08194bf4c3c829142c5cbff9304f87ddcaf81a4672707edb404cbad0
+revision: aaf1a1eae8d93a88513e46ad7a3b22e293a1b51814c422251481acba5744f208
+localizedRevision: 6263b9cc67a26d0e7c994b3188227ddb45bb165d799397a8c7c855f33198351e
 status: approved
-claimText: In my private rice field the scarecrow sprouts two human legs and runs after me. A single horn sweeps
-  left through its straw hat. It’s a red-faced devil!
+claimText: Slipping from a private back room on agile human legs, a grinning figure beneath a bristling tufted mask
+  leaps out like a mischievous devil.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic editor
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,27 +25,22 @@ evidence:
 - reference: kanjivg-9b3c
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09b3c-g2; strokes=kvg:09b3c-s1
+  selector: kvg:09b3c-g1; strokes=kvg:09b3c-s1,kvg:09b3c-s2,kvg:09b3c-s3,kvg:09b3c-s4,kvg:09b3c-s5,kvg:09b3c-s6
 - reference: kanjivg-9b3c
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09b3c-g3; strokes=kvg:09b3c-s2,kvg:09b3c-s3,kvg:09b3c-s4,kvg:09b3c-s5,kvg:09b3c-s6
-- reference: kanjivg-9b3c
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
   selector: kvg:09b3c-g5; strokes=kvg:09b3c-s7,kvg:09b3c-s8
 - reference: kanjivg-9b3c
-  claimField: story.occurrences[3]
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:09b3c-g9; strokes=kvg:09b3c-s10,kvg:09b3c-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: 1a3a4c3b743d44a9af4e1c0842d6d7da37c3ac66bbc14beb74a4b2f70ccfb4fa
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6e845e08ca2fb7588df1455f8bda9d69eb35a2e6008c4b832d614776ebe4eeb8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6e845e08ca2fb7588df1455f8bda9d69eb35a2e6008c4b832d614776ebe4eeb8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6e845e08ca2fb7588df1455f8bda9d69eb35a2e6008c4b832d614776ebe4eeb8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6e845e08ca2fb7588df1455f8bda9d69eb35a2e6008c4b832d614776ebe4eeb8
-  rationale: Corrects the meaning to devil and binds all ten strokes with a horned scarecrow chasing through a private
-    rice field.
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass146-reviewer)
+  reviewedAt: '2026-12-16'
+  claimRevision: aaf1a1eae8d93a88513e46ad7a3b22e293a1b51814c422251481acba5744f208
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6e845e08ca2fb7588df1455f8bda9d69eb35a2e6008c4b832d614776ebe4eeb8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6e845e08ca2fb7588df1455f8bda9d69eb35a2e6008c4b832d614776ebe4eeb8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6e845e08ca2fb7588df1455f8bda9d69eb35a2e6008c4b832d614776ebe4eeb8
+  rationale: 'Independently reviewed and approved (pass 146): refined cues and prose for 鬼 (devil).'
 story:
   locale: en
   originality: original
@@ -53,14 +48,9 @@ story:
   targetSelector: character[literal='鬼']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-9b3c
-    occurrence: kvg:09b3c-g2
-    labelClaim: visual-u4e3f-stroke-cue
-    authoredForm: 丿
-    crosswalk: null
-  - structure: kv-9b3c
-    occurrence: kvg:09b3c-g3
-    labelClaim: visual-u7530-rice-field
-    authoredForm: 田
+    occurrence: kvg:09b3c-g1
+    labelClaim: visual-u7536-tufted-mask
+    authoredForm: 甶
     crosswalk: null
   - structure: kv-9b3c
     occurrence: kvg:09b3c-g5
@@ -73,4 +63,4 @@ story:
     authoredForm: 厶
     crosswalk: null
   fiction: true
-  textRevision: 262920ee08194bf4c3c829142c5cbff9304f87ddcaf81a4672707edb404cbad0
+  textRevision: 6263b9cc67a26d0e7c994b3188227ddb45bb165d799397a8c7c855f33198351e

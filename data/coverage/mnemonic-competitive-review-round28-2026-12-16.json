@@ -1,0 +1,278 @@
+{
+  "round": 28,
+  "date": "2026-12-16",
+  "seed": "round28-2026-12-16-pr92",
+  "excluded_count": 663,
+  "retained_count": 13,
+  "revised_count": 11,
+  "joyo_retained": "5/10",
+  "non_joyo_retained": "8/14",
+  "summary": "Round 28 retains 13/24 sampled stories (5/10 Joyo, 8/14 non-Joyo), led by crisp, vivid, zero-distractor mnemonics in 柱 ('pillar'), 調, 賂, 畔 ('paddy ridge'), 荼, and 皺 (with legacy null target_meaning fields verified against KANJIDIC2/content/stories/en/ as 柱='pillar', 駒='pony', 畔='paddy ridge', and 貢='tribute'). The 11 revisions expose six clear, systematic quality gaps: (1) needless fragmentation of familiar Kyoiku/Joyo/approved KanjiVG parent components in 避 (fragments Joyo Grade 8 radical 辛—which already has approved visual-u8f9b-spicy—into 立+十 and bypasses phonetic parent 辟), 闊 (fragments Grade 2 Kyoiku 活 into 氵+舌), 螂 (fragments Joyo Grade 8 郎 into 良+⻏), 舘 (fragments 舍, traditional form of Grade 5 Kyoiku 舎, into 人+舌), and 鷹 (bypasses approved parent 雁 'wild goose'); (2) broken duplicate split-part binding of 广 ('shelter') across part 1 and part 2 in 鷹; (3) unbound defining stroke in 末 (4/5 strokes, leaving root stroke s1 unbound); (4) literal calligraphy stroke-speak in 画 ('horizontal stroke' for 一) and 凡 ('dot stroke' for 丶); (5) unbound high-risk Kangxi radical distractors in 芭 ('bowl', 'crimson'), 嶋 ('sea', 'headland', plus near-duplicate scene with 島), and 螂 ('sharp-eyed', 'green'); and (6) weak causal recall bridges in legacy 駒 (redundant horse+pony split with no link from horse+phrase to 'pony') and 芭.",
+  "entries": [
+    {
+      "character": "柱",
+      "tier": "kyoiku",
+      "target_meaning": "pillar",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "調",
+      "tier": "kyoiku",
+      "target_meaning": "investigate",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "末",
+      "tier": "kyoiku",
+      "target_meaning": "tip",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "unbound_stroke: only 4/5 strokes are bound (kvg:0672b-g1 木 covers s2–s5), leaving the defining extra-long top horizontal stroke kvg:0672b-s1—which sits directly on root kvg:0672b and distinguishes 末 from 木 and 未—completely unbound.",
+        "static_framing_and_prop_clutter: distances the image inside a textbook 'pruning guide' diagram and adds an unmotivated 'ribbon' (mildly string/糸-adjacent prop) rather than letting the oversized upper bar directly picture the utmost tip."
+      ],
+      "recommendation": "Bind root kvg:0672b holistically with a concrete pictographic visual cue (e.g., 'a tree with an extra-wide top bar') to achieve 5/5 stroke coverage since s1 has no child group in KanjiVG; drop the static 'pruning guide' and 'ribbon' props and directly show the tree's oversized upper bar stretching to its utmost 'tip' (clearly contrasting with 未 'not yet', whose top bar is still short)."
+    },
+    {
+      "character": "画",
+      "tier": "kyoiku",
+      "target_meaning": "picture",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "stroke_speak: binds 一 (kvg:0753b-g1) with literal calligraphy stroke-speak 'horizontal stroke' (visual-u4e00-stroke-cue) and echoes 'Below a crisp horizontal stroke along the top border' in the prose instead of a concrete physical object.",
+        "mixed_metaphor: blends literal drawing-instruction language ('horizontal stroke along the top border', 'painter frames') with an unrelated container prop ('shallow basin' for 凵), diluting the unified visual image of a framed landscape."
+      ],
+      "recommendation": "Replace the stroke-speak cue 'horizontal stroke' on 一 (kvg:0753b-g1) with a concrete physical primitive (such as 'top bar', 'beam', or 'ceiling') capping the U-shaped 'basin' (凵), so the 'rice field' (田) sits cleanly enclosed inside a capped wooden frame as a finished landscape 'picture'."
+    },
+    {
+      "character": "賂",
+      "tier": "joyo_secondary",
+      "target_meaning": "bribe",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "駒",
+      "tier": "joyo_secondary",
+      "target_meaning": "pony",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "weak_causal_link: there is no conceptual bridge from 'horse' (馬) + 'phrase' (句) to the verified target meaning 'pony' (KANJIDIC2 meaning[1]); the pony appears abruptly at the end tapping its hoof, leaving the learner just as likely to recall 'music', 'piano', or 'duet'.",
+        "redundant_actor_split: introduces both a 'horse' and a separate 'pony' in the same sentence, detaching the semantic radical 馬 from the target animal instead of explaining why this horse is specifically a small young pony."
+      ],
+      "recommendation": "Keep the optimal 2-chunk Kyoiku split (馬 'horse' + 句 'phrase') and verified target 'pony', but fuse the two cues causally into a single animal—for example, a miniature horse so young its whinny only manages one short musical 'phrase', instantly giving it away as a 'pony'."
+    },
+    {
+      "character": "避",
+      "tier": "joyo_secondary",
+      "target_meaning": "avoid",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "fragmented_joyo_radical_parent: needlessly fragments the Joyo Grade 8 radical parent 辛 (kvg:0907f-g6, Kangxi radical #160)—which already has an approved visual label visual-u8f9b-spicy ('spicy') used in 辟—into 立 ('stand') + 十 ('ten'), inflating 避 into a 5-chunk decomposition (尸 + 口 + 立 + 十 + ⻌).",
+        "bypassed_phonetic_parent: also bypasses the recurring KanjiVG phonetic parent 辟 (kvg:0907f-g1, phon: 辟, shared across 避, 壁, and 癖), forcing repeated 4-part re-encoding alongside the semantic radical."
+      ],
+      "recommendation": "At minimum, bind the existing approved Joyo label visual-u8f9b-spicy on 辛 (kvg:0907f-g6) instead of splitting into 立 + 十—or, ideally for family-wide parent economy across 避/壁/癖, create a concrete visual label for phonetic parent 辟 (kvg:0907f-g1, e.g., 'punish' or 'verdict') paired with ⻌ ('walk') for a crisp 2-chunk scene where someone detours on their walk to 'avoid' punishment."
+    },
+    {
+      "character": "凡",
+      "tier": "joyo_secondary",
+      "target_meaning": "ordinary",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "stroke_speak: binds 丶 (kvg:051e1-g3) with calligraphy stroke-speak 'dot stroke' (visual-u4e36-stroke-cue), breaking physical realism in the café scene ('a single stray dot stroke near the rim of the café table').",
+        "minor_spatial_inaccuracy: places the dot 'near the rim' of the table rather than centered underneath/inside the arch of 几."
+      ],
+      "recommendation": "Replace the stroke-speak cue 'dot stroke' on 丶 (kvg:051e1-g3) with a concrete visual primitive (such as 'drop' or 'dot'—e.g., a stray coffee drop or tack tucked right beneath the center of a café 'table' 几), preserving the clever secret-latch anti-climax that makes 'ordinary' memorable."
+    },
+    {
+      "character": "畔",
+      "tier": "joyo_secondary",
+      "target_meaning": "paddy ridge",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "貢",
+      "tier": "joyo_secondary",
+      "target_meaning": "tribute",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_distractor_and_paraphrase: introduces a mild boat-radical prop ('ships', 舟-adjacent) and paraphrases 'craft' (工) inside 'craftsperson', though the 2-chunk Kyoiku split (工 + 貝) is optimal and the carved-shell imagery vividly retrieves the verified KANJIDIC2 meaning[1] 'tribute'."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "螂",
+      "tier": "non_joyo",
+      "target_meaning": "mantis",
+      "verdict": "revise",
+      "score": 2,
+      "issues": [
+        "fragmented_joyo_parent: needlessly fragments the Joyo Grade 8 KanjiVG parent 郎 (kvg:08782-g5, 'son / young man', currently lacking a standalone visual label) into 良 ('good') + ⻏ ('village'), inflating a clean 2-chunk non-Joyo kanji (虫 + 郎) into 3 parts.",
+        "false_radical_distractors: injects unbound Kangxi-radical-adjacent descriptors 'sharp-eyed' (目 'eye') and 'green' (青 'blue/green') into the prose.",
+        "generic_prose: describing a beneficial garden bug that keeps crops free of pests is encyclopedic and could equally cue a ladybug, wasp, or spider rather than the iconic praying mantis."
+      ],
+      "recommendation": "Create and bind a concrete visual label for the Joyo Grade 8 parent 郎 (kvg:08782-g5, e.g., 'young man' or 'son') alongside 虫 ('insect') for a tight 2-chunk mnemonic; strip 'sharp-eyed' and 'green', and anchor 'mantis' through its unmistakable praying-forelegs posture confronting or mimicking a bowed young man."
+    },
+    {
+      "character": "嶋",
+      "tier": "non_joyo",
+      "target_meaning": "island",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "false_radical_distractors: injects the unbound high-risk Kangxi radical distractor 'sea' (海/氵) and embeds 'head' inside 'headland' (plus water-adjacent 'waves'), despite neither water nor head appearing in 嶋.",
+        "near_duplicate_sibling_scene: closely duplicates 島's approved story (a seabird circling a coastal mountain rising alone from the sea/waves) without distinguishing 嶋's left-right 山 + 鳥 layout from stacked 島, and closes with a clunky em-dash appositive."
+      ],
+      "recommendation": "Keep the clean 2-chunk Kyoiku split (山 'mountain' left + 鳥 'bird' right), remove 'sea', 'headland', and 'waves', and write a crisp scene distinct from 島 that reflects the side-by-side layout—e.g., a lone volcanic mountain rising beside a towering coastal bird colony forming a remote 'island'."
+    },
+    {
+      "character": "榜",
+      "tier": "non_joyo",
+      "target_meaning": "oar",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_component_dependency: relies on the 10-stroke non-Joyo phonetic parent 旁 ('side by side'), which has an approved visual label but no standalone mnemonic story yet, and targets KANJIDIC2 meaning[2] 'oar' rather than the 標榜 sense 'placard/name plate'; nevertheless, the 2-chunk 木 + 旁 twin-rowers scene is crisp, concrete, and highly memorable."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "荼",
+      "tier": "non_joyo",
+      "target_meaning": "a weed",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "芭",
+      "tier": "non_joyo",
+      "target_meaning": "banana",
+      "verdict": "revise",
+      "score": 2,
+      "issues": [
+        "false_radical_distractors: injects unbound high-risk Kangxi radical/color distractors 'bowl' (皿) and 'crimson' (direct synonym of high-risk radical 'red' 赤, after a previous edit merely swapped out 'yellow').",
+        "weak_causal_link: piling fruit into a patterned bowl on a picnic blanket over garden grass has no intrinsic tie to 'banana' (any fruit or snack would fit), wasting the natural visual match between curved bananas and the swirling 'comma-design' (巴)."
+      ],
+      "recommendation": "Keep the optimal 2-chunk split (艹 'grass' + 巴 'comma-design'), eliminate 'bowl', 'crimson', and picnic-blanket clutter, and link the cues directly to 'banana'—for example, bunches of curved 'bananas' curling in a spiral 'comma-design' beneath giant tropical 'grass' fronds."
+    },
+    {
+      "character": "牝",
+      "tier": "non_joyo",
+      "target_meaning": "female",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_framing_looseness: 'spoon' (匕) acts as a quirky comedic prop while the nursing calf supplies 'female', though the 2-chunk 牛 + 匕 scene is zero-distractor, charming, and immediately sticky."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "闊",
+      "tier": "non_joyo",
+      "target_meaning": "wide",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "fragmented_kyoiku_parent: needlessly fragments the Grade 2 Kyoiku KanjiVG parent 活 (kvg:095ca-g4, 'lively', currently lacking a standalone visual label) into 氵 ('water') + 舌 ('tongue'), inflating a clean 2-chunk non-Joyo kanji (門 + 活) into 3 parts.",
+        "strained_cue_metaphor: splitting 活 forces the awkward anatomical-geographic hybrid 'a rushing tongue of bay water'."
+      ],
+      "recommendation": "Create and bind a visual label for the Grade 2 Kyoiku parent 活 (kvg:095ca-g4, 'lively') alongside 門 (kvg:095ca-g1, 'gate'), condensing all 17 strokes into 2 familiar Kyoiku chunks—e.g., flinging a grand city 'gate' open so 'lively' crowds pour through abreast, showing how 'wide' the passage is."
+    },
+    {
+      "character": "皺",
+      "tier": "non_joyo",
+      "target_meaning": "wrinkles",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "柴",
+      "tier": "non_joyo",
+      "target_meaning": "firewood",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_abstract_cue: 'this' (此) is an abstract demonstrative that blends somewhat unobtrusively into dialogue ('Tie this dry bundle tight'), though the 2-chunk 此 + 木 camping image cleanly and naturally retrieves 'firewood'."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "斯",
+      "tier": "non_joyo",
+      "target_meaning": "thus",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_abstract_cue: 'that' (其) is an abstract demonstrative, though embedding it in a master carpenter's live ax demonstration ('Cleaving that gnarled pine knot... Always split a knot thus') makes the notoriously abstract target 'thus' concrete and memorable."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "鷹",
+      "tier": "non_joyo",
+      "target_meaning": "hawk",
+      "verdict": "revise",
+      "score": 2,
+      "issues": [
+        "duplicate_split_part_binding: binds 广 (visual-u5e7f-shelter, 'shelter') twice across KanjiVG's split parts kvg:09df9-g1 (part 1, s1) and kvg:09df9-g4 (part 2, s2–s3), emitting two identical 'shelter' cues while the prose mentions 'shelter' only once.",
+        "over_fragmentation_and_bypassed_parent: inflates the 24-stroke kanji into 5 cues (广 + 广 + 亻 + 隹 + 鳥), bypassing the KanjiVG parent 雁 (kvg:09df9-g2, strokes s2–s13)—which already has an approved visual label visual-u96c1-wild-goose ('wild goose') and standalone story in the DB.",
+        "near_synonym_and_bird_clutter: leans on raptor near-synonym 'falconry' alongside triple bird phrasing ('small bird', 'hunting bird', 'hawk')."
+      ],
+      "recommendation": "Eliminate the duplicate 广 ('shelter') split-part binding and drop 'falconry'. Bind the already-approved KanjiVG parent 雁 (kvg:09df9-g2, 'wild goose', covering 厂 + 亻 + 隹) + 鳥 (kvg:09df9-g8, 'bird') + a single concrete non-duplicate cue for the top dot s1 (kvg:09df9-g1)—reducing 5 chunks to 3 with a vivid predator-prey scene of a fierce 'bird' diving onto a 'wild goose' as a 'hawk' (or unify the split 广 cleanly into one cue without duplication)."
+    },
+    {
+      "character": "襖",
+      "tier": "non_joyo",
+      "target_meaning": "opaque sliding door",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_cue_overlap: uses the verb 'shelter' ('to shelter a room's quiet interior'), which mildly echoes the DB's visual label for 广 (a verb like 'insulate' or 'warm' would avoid any overlap), though the 2-chunk 衤 + 奥 imagery cleanly and accurately motivates 'opaque sliding door'."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "巳",
+      "tier": "non_joyo",
+      "target_meaning": "sign of the snake or serpent",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_prose_flatness: the closing sentence ('I point to the snake when someone asks for the sign of my birth year') is slightly plain, though the holistic 3/3 stroke visual cue ('a closed box with an upturned tail') concretely and accurately distinguishes closed-top 巳 from 己 and 已."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "舘",
+      "tier": "non_joyo",
+      "target_meaning": "mansion",
+      "verdict": "revise",
+      "score": 2,
+      "issues": [
+        "fragmented_kyoiku_parent: needlessly fragments the KanjiVG parent 舍 (kvg:08218-g1, traditional form of Grade 5 Kyoiku 舎 'inn / cottage', currently lacking a standalone visual label) into 人 ('person') + 舌 ('tongue'), inflating 舘 from 2 semantic chunks (舍 + 官) into 3 and discarding the direct architectural meaning of the left half.",
+        "flat_abstract_prose_and_sibling_echo: stacks generic adjectives ('eloquent', 'persuasive', 'grand', 'senior', 'stately') with no concrete visual action and echoes 館's phrasing ('senior bureaucrat ... stately ...')."
+      ],
+      "recommendation": "Create and bind a non-circular visual label for KanjiVG parent 舍 (kvg:08218-g1, e.g., 'cottage' or 'inn', traditional form of Grade 5 Kyoiku 舎) alongside 官 ('bureaucrat') for a crisp 2-chunk decomposition, and write a vivid architectural scene distinct from 館—such as a humble roadside 'inn'/'cottage' remodeled by a wealthy 'bureaucrat' into a sprawling 'mansion'."
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "round": 27,
+  "date": "2026-12-16",
+  "seed": "round27-2026-12-16-pr91",
+  "excluded_count": 639,
+  "retained_count": 17,
+  "revised_count": 7,
+  "joyo_retained": "7/10",
+  "non_joyo_retained": "10/14",
+  "summary": "Round 27 achieves 100% stroke binding across all 24 sampled characters and delivers strong, original visual storytelling in 17/24 entries (7/10 Joyo, 10/14 non-Joyo), led by standout scenes in 童, 泡, 渕, 顰, 轢, 巷, and 釦 (with 渕='pool of deep water' and 巷='a street or lane in town' verified against their Kanjipedia selectors in content/stories/en/). The 7 revisions expose four systematic, fixable patterns: (1) needless fragmentation of familiar Kyoiku/Joyo KanjiVG parent components—which currently lack standalone visual label files—in 麺 (麦), 馨 (香), 恕 (如), 侭 (尽), and 號 (虎), plus 5-chunk over-fragmentation of 瞬 (bypassing phonetic parent 舜 and Kangxi radical 舛 while nearly cloning 舜's story); (2) direct circular cueing in 號 (binding 号 as 'number' for target meaning 'number'); (3) calligraphy stroke-speak ('leftward sweep' in 鬼; 'shallow cover' compounding chunk bloat in 瞬, and noted as a minor clinical cue in 確); and (4) unbound high-risk Kangxi radical distractors ('horn', 'red', '-faced' in 鬼) and flat moralizing prose (恕).",
+  "entries": [
+    {
+      "character": "機",
+      "tier": "kyoiku",
+      "target_meaning": "machine",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_phrasing_stiffness: 'carved cedar tree gears' sounds slightly forced to preserve the exact cue 'tree' (natural wood/timber gears), though the interlocking loom mechanism vividly anchors 'machine' and binds both Joyo components (木 + 幾) cleanly."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "確",
+      "tier": "kyoiku",
+      "target_meaning": "confirm",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_stroke_cue_phrasing: 'shallow cover' (冖, visual-u5196-stroke-cue) is slightly clinical stroke-speak compared to a named physical lid/overhang, though it works concretely as a porch shelter and the bird-pecking-a-stone-grape reveal is highly memorable."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "仮",
+      "tier": "kyoiku",
+      "target_meaning": "temporary",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_cue_paraphrase: paraphrases the cue 'person' (亻) as 'shopkeeper' rather than echoing the exact cue label, though the human protagonist and sign-flipping 'reverse' action make 'temporary' crisp and immediately memorable."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "童",
+      "tier": "kyoiku",
+      "target_meaning": "child",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "泡",
+      "tier": "joyo_secondary",
+      "target_meaning": "bubbles",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "掌",
+      "tier": "joyo_secondary",
+      "target_meaning": "palm of hand",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_abstract_cue: 'esteem' (尚) is somewhat abstract as a visual primitive, though grounding it through a prized medal from a mentor integrates smoothly with 'hand' to cue 'palm of hand'."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "鬼",
+      "tier": "joyo_secondary",
+      "target_meaning": "devil",
+      "verdict": "revise",
+      "score": 2,
+      "issues": [
+        "stroke_speak: binds the top stroke 丿 (kvg:09b3c-g2) with calligraphy stroke-direction cue 'leftward sweep' ('sweeps left') instead of a concrete visual primitive or holistic radical pictograph.",
+        "false_radical_distractors: injects multiple unbound high-risk Kangxi radical nouns—'horn' (角), 'red' (赤), and '-faced' (面)—directly into the mnemonic prose, creating false component associations.",
+        "weak_component_cue: 'private' (厶) weakly visualizes the hooked lower-right tail/curl of 鬼 and leaves the scarecrow-to-devil reveal leaning on the unbound 'red-faced' and 'horn' distractors."
+      ],
+      "recommendation": "Eliminate 'leftward sweep' (丿) and all unbound Kangxi radical distractors ('horn', 'red', '-faced'). Either teach Kangxi radical #194 鬼 with a concrete visual primitive for the top tufted mask (甶) over human legs (儿) and a coiled hook/tail (厶)—or bind 鬼 holistically as a striking oni-mask pictograph—without referencing horns, red color, or faces."
+    },
+    {
+      "character": "麺",
+      "tier": "joyo_secondary",
+      "target_meaning": "noodles",
+      "verdict": "revise",
+      "score": 2,
+      "issues": [
+        "fragmented_kyoiku_parent: needlessly fragments the Grade 2 Kyoiku semantic radical 麦 (kvg:09eba-g1, 'wheat') into obscure sub-pieces 龶 ('three-rail fence') + 夂 ('late'), discarding the direct semantic link between wheat flour and noodles and inflating 2 familiar Kyoiku kanji (麦 + 面) into 3 parts.",
+        "contrived_scaffolding: drying noodles 'late' on a 'cedar three-rail fence' adds invented carpentry clutter and an em-dash gloss purely to accommodate the fragmented sub-cues."
+      ],
+      "recommendation": "Create and bind a visual label for the Grade 2 Kyoiku parent 麦 (kvg:09eba-g1, 'wheat') alongside 面 (kvg:09eba-g4, 'face')—covering all 16 strokes in 2 iconic Kyoiku chunks—and rewrite around steaming wheat-flour dough rising into a diner's face as fresh 'noodles'."
+    },
+    {
+      "character": "崇",
+      "tier": "joyo_secondary",
+      "target_meaning": "worship",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_prose_generality: 'misty sacred mountain' and 'ancient religion' are slightly stately/conventional rather than sharply specific, though both Kyoiku components (山 + 宗) unite naturally and accurately around 'worship'."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "瞬",
+      "tier": "joyo_secondary",
+      "target_meaning": "blink",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "over_fragmentation: splits an 18-stroke kanji into 5 separate cues (目 + ⺤ + 冖 + 夕 + 㐄), bypassing both the KanjiVG phonetic parent 舜 (kvg:077ac-g2, which already has an approved standalone story in the DB) and the Kangxi radical parent 舛 (kvg:077ac-g6).",
+        "near_duplicate_scene: nearly clones the standalone story for 舜 (kitten claw swiping under a porch/veranda's shallow cover at evening beside dancing clogs), causing cross-kanji interference.",
+        "stroke_cue_and_redundancy: relies on clinical stroke-speak 'shallow cover' (冖, visual-u5196-stroke-cue) and redundant 'evening dusk'."
+      ],
+      "recommendation": "Bind the KanjiVG phonetic parent 舜 (kvg:077ac-g2, e.g., 'rose of Sharon' or 'morning glory'—a fleeting blossom that opens and fades in the blink of an eye) alongside 目 ('eye') for a crisp 2-chunk mnemonic; or, if avoiding non-Joyo 舜 for a Joyo kanji, replace 'shallow cover' with a concrete physical cover, consolidate 舛 (kvg:077ac-g6), and write a distinct scene that does not duplicate 舜."
+    },
+    {
+      "character": "侭",
+      "tier": "non_joyo",
+      "target_meaning": "as it is",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "fragmented_joyo_parent: needlessly fragments the Joyo Grade 8 parent component 尽 (kvg:04fad-g2, 'exhaust / use up') into 尺 ('ruler') + 冫 ('ice'), inflating a clean 2-chunk non-Joyo kanji (亻 + 尽) into 3 parts even though learners tackling non-Joyo 侭 already know Joyo 尽.",
+        "weak_causal_link: measuring an ice sculpture with a ruler only loosely motivates leaving it 'as it is'."
+      ],
+      "recommendation": "Create and bind a visual label for the KanjiVG Joyo parent 尽 (kvg:04fad-g2, 'exhaust') alongside 亻 ('person') instead of splitting into 尺 + 冫, and craft a tight 2-chunk scene where a person who has exhausted every attempt to fix something finally leaves it 'as it is'."
+    },
+    {
+      "character": "挽",
+      "tier": "non_joyo",
+      "target_meaning": "turn (lathe)",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_specialized_gloss: targets the rarer KANJIDIC2 sense 'turn (lathe)' rather than the higher-frequency modern sense 'grind' (e.g., 挽き肉, コーヒーを挽く), and 'excuse' (免) acts as framing motivation, though the woodturning scene is concrete, vivid, and cleanly chunks 扌 + 免."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "渕",
+      "tier": "non_joyo",
+      "target_meaning": "pool of deep water",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "顰",
+      "tier": "non_joyo",
+      "target_meaning": "scowl",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "馨",
+      "tier": "non_joyo",
+      "target_meaning": "fragrant",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "fragmented_joyo_radical_parent: needlessly fragments the Joyo Grade 8 semantic radical 香 (kvg:099a8-g9, Kangxi radical #186) into 禾 ('grain') + 日 ('sun'), inflating chunk count from 3 (声 + 殳 + 香) to 4 and forcing the story to re-derive 香 inside a 20-stroke non-Joyo kanji."
+      ],
+      "recommendation": "Create and bind a non-circular concrete label for the Joyo radical parent 香 (kvg:099a8-g9, e.g., 'incense' rather than 'fragrance' to avoid circularity with 'fragrant') alongside 声 ('voice') and 殳 ('spear'), condensing the 20-stroke kanji into 3 vivid ceremonial chunks."
+    },
+    {
+      "character": "號",
+      "tier": "non_joyo",
+      "target_meaning": "number",
+      "verdict": "revise",
+      "score": 1,
+      "issues": [
+        "circular_cue: binds 号 (kvg:0865f-g1) with the exact label 'number' to teach target meaning 'number', collapsing cue and target into a single circular word at the end of the story.",
+        "fragmented_joyo_parent: needlessly fragments the Joyo Grade 8 parent 虎 (kvg:0865f-g5, 'tiger') into 虍 ('tiger') + 儿 ('human legs'), forcing an awkward 'costumed tiger mascot on agile human legs' workaround."
+      ],
+      "recommendation": "Create and bind the Joyo parent 虎 (kvg:0865f-g5, 'tiger') as a single chunk instead of 虍 + 儿, and remove the circular 'number' cue on 号—either re-cue 号 non-circularly (e.g., 'roar/call out', or decompose left 号 into 口 'mouth' + curved hook 丂) so a roaring tiger's mouth vividly encodes 'number' without reusing 'number' as a component cue."
+    },
+    {
+      "character": "窶",
+      "tier": "non_joyo",
+      "target_meaning": "emaciated",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_component_dependency: relies on prior familiarity with 11-stroke non-Joyo phonetic component 婁 as 'tie' (whose visual connection to stacked boxes over 女 is indirect), though the collapsed-mine rescue scene vividly grounds 'hole' and 'tie' to recall 'emaciated'."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "恕",
+      "tier": "non_joyo",
+      "target_meaning": "forgive",
+      "verdict": "revise",
+      "score": 2,
+      "issues": [
+        "fragmented_joyo_parent: needlessly fragments the Joyo Grade 8 parent 如 (kvg:06055-g1, 'likeness/like') into 女 ('woman') + 口 ('mouth'), inflating a clean 2-chunk non-Joyo kanji (如 + 心) into 3 parts and discarding the classic 'like-hearted' empathy hook.",
+        "flat_generic_prose: stacks abstract moralizing adjectives ('gentle', 'compassionate', 'generous', 'wise', 'repentant') with no concrete visual anchor, making 'forgive' easily confusable with 'kindness', 'pity', or 'comfort'."
+      ],
+      "recommendation": "Create and bind a visual label for the KanjiVG Joyo parent 如 (kvg:06055-g1, 'likeness') alongside 心 ('heart') instead of splitting into 女 + 口, and replace the generic platitudes with a sharp visual scene—such as seeing one's own likeness reflected inside an offender's heart and choosing to 'forgive'."
+    },
+    {
+      "character": "薇",
+      "tier": "non_joyo",
+      "target_meaning": "an edible fern",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_phrasing_stiffness: the em-dash appositive '—a prized dish of an edible fern' is slightly stilted to keep the exact KANJIDIC2 gloss verbatim, though the foraging-and-sautéing scene vividly unites 艹 ('grass') and Joyo 微 ('delicate')."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "轢",
+      "tier": "non_joyo",
+      "target_meaning": "run over",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "巷",
+      "tier": "non_joyo",
+      "target_meaning": "a street or lane in town",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "釦",
+      "tier": "non_joyo",
+      "target_meaning": "button",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "嵌",
+      "tier": "non_joyo",
+      "target_meaning": "inlay",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_framing_looseness: 'yawn' (欠) and 'sweet' (甘) serve as late-night workshop framing rather than directly driving the inlaying action, though all three Joyo components (山 + 甘 + 欠) are concrete, distinct, and vividly anchored."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "扼",
+      "tier": "non_joyo",
+      "target_meaning": "obstruct",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_cue_looseness: 'unlucky' (厄) is loosely attached as an adjective on 'carriage' (a mildly vehicle-adjacent prop) and halting a carriage with one hand stretches physical realism slightly, though the 2-chunk 扌 + 厄 scene cleanly retrieves 'obstruct'."
+      ],
+      "recommendation": null
+    }
+  ]
+}
