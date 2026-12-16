@@ -304,7 +304,7 @@ class CorpusScreenTests(unittest.TestCase):
             r"\b(?:kanji|radical|corner stroke|numerary adjunct|glyph|katakana|"
             r"horizontal stroke|vertical stroke|dot stroke|leftward sweep|shallow cover|"
             r"wrapping hook|outer enclosure|box open at the top|frame open at the bottom|"
-            r"box open on the right|sun between crosses)\b|[\u3040-\u30FF]",
+            r"box open on the right|sun between crosses|tilted frame with two marks inside)\b|[\u3040-\u30FF]",
             re.IGNORECASE,
         )
         bad_punct = []
@@ -345,6 +345,15 @@ class CorpusScreenTests(unittest.TestCase):
         self.assertEqual(too_long, [], f"approved English stories longer than 45 words: {too_long}")
         self.assertEqual(meta_hits, [], f"approved English stories containing raw meta-language: {meta_hits}")
         self.assertEqual(negated_cues, [], f"approved English stories with negated cue framing: {negated_cues}")
+        or_disjunction_labels = sorted({
+            (occ["labelClaim"], label_texts[occ["labelClaim"]])
+            for path in sorted((root / "content/stories/en").glob("*.yaml"))
+            for claim in (load(path),)
+            if claim.get("status") == "approved" and claim.get("kind") == "mnemonic" and claim.get("locale") == "en"
+            for occ in claim["story"]["occurrences"]
+            if " or " in label_texts.get(occ["labelClaim"], "")
+        })
+        self.assertEqual(or_disjunction_labels, [], f"active story visual labels containing raw ' or ' disjunctions: {or_disjunction_labels}")
 
     def test_approved_english_stories_avoid_multi_false_radical_distractors(self):
         import re
