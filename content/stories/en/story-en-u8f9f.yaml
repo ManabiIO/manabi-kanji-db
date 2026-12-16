@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 辟
   codepoint: U+8F9F
-revision: e777475d74b3b3f3f1de80f6c54ad2e0ea27dfb5cc425b9a67e96fdaafa3792b
-localizedRevision: c71c7363f9b3a42030f592dda2991301504c9ffc00445d3926375925b47f9493
+revision: f7a1d48b7f1f90887aadce19c93c9b10d4f8e582d2b8578348f132fd6945cd62
+localizedRevision: 9de252adc5316f47cc36bba75d9790612476343b966403925b88efb1b9f05eba
 status: approved
-claimText: Inside the magistrate’s courthouse shaped like a box under bent roof, the judge delivers a stern verdict
-  as biting as spicy pepper to punish the fraud.
+claimText: Seated beneath the courthouse awning, the magistrate opens his mouth to deliver a verdict as biting as
+  spicy pepper to punish the fraud.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-15'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,23 @@ evidence:
 - reference: kanjivg-8f9f
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08f9f-g1; strokes=kvg:08f9f-s1,kvg:08f9f-s2,kvg:08f9f-s3,kvg:08f9f-s4,kvg:08f9f-s5,kvg:08f9f-s6
+  selector: kvg:08f9f-g2; strokes=kvg:08f9f-s1,kvg:08f9f-s2,kvg:08f9f-s3
 - reference: kanjivg-8f9f
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08f9f-g4; strokes=kvg:08f9f-s4,kvg:08f9f-s5,kvg:08f9f-s6
+- reference: kanjivg-8f9f
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:08f9f-g5; strokes=kvg:08f9f-s10,kvg:08f9f-s11,kvg:08f9f-s12,kvg:08f9f-s13,kvg:08f9f-s7,kvg:08f9f-s8,kvg:08f9f-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (5e6bda25)
-  reviewedAt: '2026-12-15'
-  claimRevision: e777475d74b3b3f3f1de80f6c54ad2e0ea27dfb5cc425b9a67e96fdaafa3792b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58e3d594c7655a36797b3e6d66285b10ebe321043a5ab160b5531c42d4382074|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58e3d594c7655a36797b3e6d66285b10ebe321043a5ab160b5531c42d4382074
-  rationale: 'Independently reviewed and approved (pass 75): upgraded component cues (6 -> 13/13 strokes) and prose
-    clarity.'
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass130-reviewer)
+  reviewedAt: '2026-12-16'
+  claimRevision: f7a1d48b7f1f90887aadce19c93c9b10d4f8e582d2b8578348f132fd6945cd62
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58e3d594c7655a36797b3e6d66285b10ebe321043a5ab160b5531c42d4382074|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58e3d594c7655a36797b3e6d66285b10ebe321043a5ab160b5531c42d4382074|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58e3d594c7655a36797b3e6d66285b10ebe321043a5ab160b5531c42d4382074
+  rationale: 'Independently reviewed and approved (pass 130): Round-21 rewrite: retires visual-u21c2a-box-under-bent-roof
+    via 尸+口+辛 (13/13). (13 -> 13/13 strokes).'
 story:
   locale: en
   originality: original
@@ -45,9 +49,14 @@ story:
   targetSelector: character[literal='辟']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-8f9f
-    occurrence: kvg:08f9f-g1
-    labelClaim: visual-u21c2a-box-under-bent-roof
-    authoredForm: 𡰪
+    occurrence: kvg:08f9f-g2
+    labelClaim: visual-u5c38-ka-radical
+    authoredForm: 尸
+    crosswalk: null
+  - structure: kv-8f9f
+    occurrence: kvg:08f9f-g4
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
     crosswalk: null
   - structure: kv-8f9f
     occurrence: kvg:08f9f-g5
@@ -55,4 +64,4 @@ story:
     authoredForm: 辛
     crosswalk: null
   fiction: true
-  textRevision: c71c7363f9b3a42030f592dda2991301504c9ffc00445d3926375925b47f9493
+  textRevision: 9de252adc5316f47cc36bba75d9790612476343b966403925b88efb1b9f05eba

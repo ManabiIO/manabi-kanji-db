@@ -5,23 +5,23 @@ subject:
   type: character
   literal: 幸
   codepoint: U+5E78
-revision: 90abcdf608213c78a63090d4bda6cec00a3ba18394388777a4be37233ea38a75
-localizedRevision: cd38024c20a7e10dc512134cb241f7161d749b90ac368a3ce904b20cd3713761
+revision: f57a1b842baba1ea61fac87b7074e30f3b37c55b600246a7264f06913b64f43c
+localizedRevision: 827b1951b609ad83a6a1c75fb5e8761869b465815950d492ee71835fc2c3e7ca
 status: approved
-claimText: Two lucky dots above crossbars mark the winning slip I pull from a buried jar in the garden soil. Finding
-  the hidden prize feels like pure good fortune.
+claimText: Ten sprigs of fragrant herbs sprouting lushly from rich garden soil bring the weary farmer sudden, radiant
+  happiness.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='幸']/reading_meaning/rmgroup[1]/meaning[3]
+  selector: character[literal='幸']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-5e78
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,20 +29,28 @@ evidence:
 - reference: kanjivg-5e78
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05e78-g2; strokes=kvg:05e78-s4,kvg:05e78-s5,kvg:05e78-s6,kvg:05e78-s7,kvg:05e78-s8
+  selector: kvg:05e78-g3; strokes=kvg:05e78-s4,kvg:05e78-s5
+- reference: kanjivg-5e78
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05e78-g5; strokes=kvg:05e78-s6
+- reference: kanjivg-5e78
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:05e78-g6; strokes=kvg:05e78-s7,kvg:05e78-s8
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (pass 3)
-  reviewedAt: '2026-12-14'
-  claimRevision: 90abcdf608213c78a63090d4bda6cec00a3ba18394388777a4be37233ea38a75
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06f578d7b84c06776c0933651ab276c22907b3e2d45f8ce78dd8b4ecd8ddc07d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06f578d7b84c06776c0933651ab276c22907b3e2d45f8ce78dd8b4ecd8ddc07d
-  rationale: Clearly retrieves 'fortune' and concretely incorporates both 'two dots over crossbars' and 'soil' (a
-    buried prize jar in garden soil), improving smoothly over oldText.
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass130-reviewer)
+  reviewedAt: '2026-12-16'
+  claimRevision: f57a1b842baba1ea61fac87b7074e30f3b37c55b600246a7264f06913b64f43c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06f578d7b84c06776c0933651ab276c22907b3e2d45f8ce78dd8b4ecd8ddc07d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06f578d7b84c06776c0933651ab276c22907b3e2d45f8ce78dd8b4ecd8ddc07d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06f578d7b84c06776c0933651ab276c22907b3e2d45f8ce78dd8b4ecd8ddc07d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06f578d7b84c06776c0933651ab276c22907b3e2d45f8ce78dd8b4ecd8ddc07d
+  rationale: 'Independently reviewed and approved (pass 130): Round-21 rewrite: replaces visual-u22189-two-dots-over-crossbars
+    with paired 䒑 (''herbs'') + 十 (''ten'') and targets primary meaning[1] ''happiness''. (8 -> 8/8 strokes).'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='幸']/reading_meaning/rmgroup[1]/meaning[3]
+  targetSelector: character[literal='幸']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5e78
     occurrence: kvg:05e78-g1
@@ -50,9 +58,19 @@ story:
     authoredForm: 土
     crosswalk: null
   - structure: kv-5e78
-    occurrence: kvg:05e78-g2
-    labelClaim: visual-u22189-two-dots-over-crossbars
-    authoredForm: 𢆉
+    occurrence: kvg:05e78-g3
+    labelClaim: visual-u4491-herbs
+    authoredForm: 䒑
+    crosswalk: null
+  - structure: kv-5e78
+    occurrence: kvg:05e78-g5
+    labelClaim: visual-u4491-herbs
+    authoredForm: 䒑
+    crosswalk: null
+  - structure: kv-5e78
+    occurrence: kvg:05e78-g6
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
     crosswalk: null
   fiction: true
-  textRevision: cd38024c20a7e10dc512134cb241f7161d749b90ac368a3ce904b20cd3713761
+  textRevision: 827b1951b609ad83a6a1c75fb5e8761869b465815950d492ee71835fc2c3e7ca
