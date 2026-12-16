@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 曾
   codepoint: U+66FE
-revision: 675d5632bb7cad927b0f1017e7e359a6198581e4b6819ddd60040a499b4d9336
-localizedRevision: bbacd5d8216dc49c7dcc263c141a952bbb0517c3d6d7d1a4b60ea1e88ba431b5
+revision: 859d57b4a9515fa3dd2b7536ed8e96bb36f50d18383bf54a24451ed6f694031f
+localizedRevision: 5f20526630ff2dcb22cff818cf0b873a6ec9bd0600502b91672cecc477043dbe
 status: approved
-claimText: The sun lights a disused rice field behind the museum. A photograph shows its former life as a lively
-  terrace crowded with harvesters.
+claimText: Warm sun lights eight terraced plots of a disused rice field behind the museum, showing what was formerly
+  a bustling autumn farm.
 targetLanguage: ja
 locale: en
 author:
-  name: Codex reopened mnemonic author
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,24 +25,33 @@ evidence:
 - reference: kanjivg-66fe
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:066fe-g5; strokes=kvg:066fe-s3,kvg:066fe-s4,kvg:066fe-s5,kvg:066fe-s6,kvg:066fe-s7,kvg:066fe-s8
+  selector: kvg:066fe-g2; strokes=kvg:066fe-s1,kvg:066fe-s2
 - reference: kanjivg-66fe
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:066fe-g5; strokes=kvg:066fe-s3,kvg:066fe-s4,kvg:066fe-s5,kvg:066fe-s6,kvg:066fe-s7,kvg:066fe-s8
+- reference: kanjivg-66fe
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:066fe-g6; strokes=kvg:066fe-s10,kvg:066fe-s11,kvg:066fe-s12,kvg:066fe-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root)
-  reviewedAt: '2026-12-03'
-  claimRevision: 675d5632bb7cad927b0f1017e7e359a6198581e4b6819ddd60040a499b4d9336
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e99872fae79e91fc8ec408dda04fbacc345640d6e4e1e328b251904899b48b3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e99872fae79e91fc8ec408dda04fbacc345640d6e4e1e328b251904899b48b3
-  rationale: The sunlit abandoned terrace and its busy archival photograph make formerly a visible change over time.
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass136-reviewer)
+  reviewedAt: '2026-12-16'
+  claimRevision: 859d57b4a9515fa3dd2b7536ed8e96bb36f50d18383bf54a24451ed6f694031f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e99872fae79e91fc8ec408dda04fbacc345640d6e4e1e328b251904899b48b3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e99872fae79e91fc8ec408dda04fbacc345640d6e4e1e328b251904899b48b3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e99872fae79e91fc8ec408dda04fbacc345640d6e4e1e328b251904899b48b3
+  rationale: 'Independently reviewed and approved (pass 136): +2 strokes (10/12 -> 12/12) binding 八 eight.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='曾']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
+  - structure: kv-66fe
+    occurrence: kvg:066fe-g2
+    labelClaim: visual-u516b-eight
+    authoredForm: 八
+    crosswalk: null
   - structure: kv-66fe
     occurrence: kvg:066fe-g5
     labelClaim: visual-u7530-rice-field
@@ -54,4 +63,4 @@ story:
     authoredForm: 日
     crosswalk: null
   fiction: true
-  textRevision: bbacd5d8216dc49c7dcc263c141a952bbb0517c3d6d7d1a4b60ea1e88ba431b5
+  textRevision: 5f20526630ff2dcb22cff818cf0b873a6ec9bd0600502b91672cecc477043dbe
