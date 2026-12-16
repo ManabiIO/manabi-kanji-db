@@ -389,6 +389,11 @@ class CorpusScreenTests(unittest.TestCase):
             "rib", "ribs", "sand", "shield", "shields", "smoke",
             "claw", "claws", "halberd", "halberds", "meat",
             "crow", "crows", "thunder", "spirit", "spirits",
+            "ax", "axes", "broom", "brooms", "demon", "demons", "ghost", "ghosts",
+            "spoon", "spoons", "wheat", "nun", "nuns", "pheasant", "pheasants", "samurai",
+            "army", "armies", "badger", "badgers", "comet", "comets", "mortar", "mortars",
+            "soldier", "soldiers", "armor", "ladle", "ladles", "incense",
+            "emperor", "emperors", "warrior", "warriors", "rabbit", "rabbits",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -416,6 +421,10 @@ class CorpusScreenTests(unittest.TestCase):
             "books": "book", "eggs": "egg", "fruits": "fruit", "stars": "star",
             "ribs": "rib", "shields": "shield", "claws": "claw", "halberds": "halberd",
             "crows": "crow", "spirits": "spirit",
+            "axes": "ax", "brooms": "broom", "demons": "demon", "ghosts": "ghost",
+            "spoons": "spoon", "nuns": "nun", "pheasants": "pheasant", "armies": "army",
+            "badgers": "badger", "comets": "comet", "mortars": "mortar", "soldiers": "soldier",
+            "ladles": "ladle", "emperors": "emperor", "warriors": "warrior", "rabbits": "rabbit",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -430,6 +439,7 @@ class CorpusScreenTests(unittest.TestCase):
             "鼻頚頸首梳壷壺甕体腔森野粟黍鼠巳蛇"
             "丹瓊赤"
             "卵嗾宍幀庇星沙烏煙爪盾砂綴肋蛋矛雷霆霊霹靂魍鴉"
+            "尼雉侍軍狢彗兵鎧帝皇璽武戎兎卯"
         )
         multi_offenders = []
         single_offenders = []

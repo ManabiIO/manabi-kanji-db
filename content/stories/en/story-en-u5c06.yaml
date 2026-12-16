@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 将
   codepoint: U+5C06
-revision: dd8ed058986435c1a6baae8b70263470e90133b6df9d43f8fdbe58d4b540a978
-localizedRevision: 03bbdbfd337dd54b265429a783e613c2ac8b3cf5ec50330dd8451c5cf4d84b42
+revision: 8b0fdf25131b2757e78bcc7f1aacf510eede166e9a02007ca49be368ae0a0a4c
+localizedRevision: 17bb48c0196a7b9859e5539865e14ffb999d7ca7a3c37047e2cf59f760909715
 status: approved
-claimText: The lobster commander moves his claw one inch to the left over the map. His whole regiment shifts toward
-  the bridge.
+claimText: Leaning over a map spread across his camp bed frame, the crab-like commander shifts a painted marker
+  one inch with his claw, ordering the troops to advance.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +25,22 @@ evidence:
 - reference: kanjivg-5c06
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05c06-g4; strokes=kvg:05c06-s10,kvg:05c06-s8,kvg:05c06-s9
+  selector: kvg:05c06-g1; strokes=kvg:05c06-s1,kvg:05c06-s2,kvg:05c06-s3
 - reference: kanjivg-5c06
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05c06-g3; strokes=kvg:05c06-s4,kvg:05c06-s5,kvg:05c06-s6,kvg:05c06-s7
+- reference: kanjivg-5c06
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05c06-g4; strokes=kvg:05c06-s10,kvg:05c06-s8,kvg:05c06-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer D
-  reviewedAt: '2026-12-03'
-  claimRevision: dd8ed058986435c1a6baae8b70263470e90133b6df9d43f8fdbe58d4b540a978
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16beb75248b3e48a4b4f5c1ca273d6b23da7558e60552aff94dd8834c7bd3642|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16beb75248b3e48a4b4f5c1ca273d6b23da7558e60552aff94dd8834c7bd3642
-  rationale: The commander moves his claw across the map and the troops respond, turning the inch into an order.
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass161-reviewer)
+  reviewedAt: '2026-12-16'
+  claimRevision: 8b0fdf25131b2757e78bcc7f1aacf510eede166e9a02007ca49be368ae0a0a4c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16beb75248b3e48a4b4f5c1ca273d6b23da7558e60552aff94dd8834c7bd3642|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16beb75248b3e48a4b4f5c1ca273d6b23da7558e60552aff94dd8834c7bd3642|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16beb75248b3e48a4b4f5c1ca273d6b23da7558e60552aff94dd8834c7bd3642
+  rationale: 'Independently reviewed and approved (pass 161): refined cues and prose for 将.'
 story:
   locale: en
   originality: original
@@ -44,14 +48,19 @@ story:
   targetSelector: character[literal='将']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-5c06
-    occurrence: kvg:05c06-g4
-    labelClaim: visual-u5bf8-inch
-    authoredForm: 寸
+    occurrence: kvg:05c06-g1
+    labelClaim: visual-u2ea6-bed-frame
+    authoredForm: ⺦
     crosswalk: null
   - structure: kv-5c06
     occurrence: kvg:05c06-g3
     labelClaim: visual-u2ea4-ka-radical
     authoredForm: ⺤
     crosswalk: null
+  - structure: kv-5c06
+    occurrence: kvg:05c06-g4
+    labelClaim: visual-u5bf8-inch
+    authoredForm: 寸
+    crosswalk: null
   fiction: true
-  textRevision: 03bbdbfd337dd54b265429a783e613c2ac8b3cf5ec50330dd8451c5cf4d84b42
+  textRevision: 17bb48c0196a7b9859e5539865e14ffb999d7ca7a3c37047e2cf59f760909715
