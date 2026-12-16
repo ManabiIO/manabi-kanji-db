@@ -378,6 +378,7 @@ class CorpusScreenTests(unittest.TestCase):
             "horn", "horns", "nose", "noses", "neck", "necks", "hair", "hairs",
             "jar", "jars", "body", "bodies", "forest", "forests", "field", "fields",
             "millet", "mouse", "mice", "snake", "snakes",
+            "red", "silk",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -414,6 +415,7 @@ class CorpusScreenTests(unittest.TestCase):
             "涅羽鳶黄黒"
             "佩刀剣歯蒼鋒鍔青革韋頁髯鬚麻"
             "鼻頚頸首梳壷壺甕体腔森野粟黍鼠巳蛇"
+            "丹瓊赤"
         )
         multi_offenders = []
         single_offenders = []
@@ -432,6 +434,8 @@ class CorpusScreenTests(unittest.TestCase):
                 if root_word == "wood" and "tree" in cues_txt:
                     continue
                 if root_word == "gold" and "metal" in cues_txt:
+                    continue
+                if root_word == "silk" and "thread" in cues_txt:
                     continue
                 found.add(root_word)
             if len(found) >= 2 and literal not in multi_gloss_inherent:
