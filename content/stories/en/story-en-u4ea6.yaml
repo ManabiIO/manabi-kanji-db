@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 亦
   codepoint: U+4EA6
-revision: 11eb86dca34e834e991edc29ca93bdcfff8472762fe4281825fcf5acd363f78b
-localizedRevision: e4b1652dc98f8330b5bb6328fc212e23517e33964b4f5d4009fc8f9651d27d75
+revision: e376e7cf44f7a0ec0cf6068207bfec4f410150103c7a7e5265bc2dce24ae72ea
+localizedRevision: 1d4624562cdc760048f39836b78046bf001f68905775c5209eaf5a603ecbe3f0
 status: approved
-claimText: Practicing her signature flourish on fresh linen parchment, the calligrapher repeats a crisp leftward
-  sweep beside a tall hooked vertical stroke once again until every curve matches.
+claimText: Lifting the inkbox lid to practice her signature flourish, the calligrapher repeats a crisp leftward
+  sweep beside a hooked vertical stroke once again until every curve matches.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-15'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,25 +25,34 @@ evidence:
 - reference: kanjivg-4ea6
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:04ea6-g3; strokes=kvg:04ea6-s3
+  selector: kvg:04ea6-g1; strokes=kvg:04ea6-s1,kvg:04ea6-s2
 - reference: kanjivg-4ea6
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04ea6-g3; strokes=kvg:04ea6-s3
+- reference: kanjivg-4ea6
+  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:04ea6-g4; strokes=kvg:04ea6-s4
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (afa7605e)
-  reviewedAt: '2026-12-15'
-  claimRevision: 11eb86dca34e834e991edc29ca93bdcfff8472762fe4281825fcf5acd363f78b
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f52619e7fe43865b5270b5d4deb3c85335ff5bdf843ca71829825e1ad769b2ba|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f52619e7fe43865b5270b5d4deb3c85335ff5bdf843ca71829825e1ad769b2ba
-  rationale: 'Independently reviewed and approved (pass 98): Tier-2 editorial polish and Round-13 cue clarity (2
-    -> 2/6 strokes).'
+  reviewer: Antigravity independent editorial reviewer agent (editorial-reviewer-pass119-b2 / 84b1566d)
+  reviewedAt: '2026-12-16'
+  claimRevision: e376e7cf44f7a0ec0cf6068207bfec4f410150103c7a7e5265bc2dce24ae72ea
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f52619e7fe43865b5270b5d4deb3c85335ff5bdf843ca71829825e1ad769b2ba|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f52619e7fe43865b5270b5d4deb3c85335ff5bdf843ca71829825e1ad769b2ba|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f52619e7fe43865b5270b5d4deb3c85335ff5bdf843ca71829825e1ad769b2ba
+  rationale: 'Independently reviewed and approved (pass 119): Round-17, parent-component stroke-closure & derivative-distractor
+    elimination (2 -> 4/6 strokes).'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='亦']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
+  - structure: kv-4ea6
+    occurrence: kvg:04ea6-g1
+    labelClaim: visual-u4ea0-lid
+    authoredForm: 亠
+    crosswalk: null
   - structure: kv-4ea6
     occurrence: kvg:04ea6-g3
     labelClaim: visual-u4e3f-stroke-cue
@@ -55,4 +64,4 @@ story:
     authoredForm: 亅
     crosswalk: null
   fiction: true
-  textRevision: e4b1652dc98f8330b5bb6328fc212e23517e33964b4f5d4009fc8f9651d27d75
+  textRevision: 1d4624562cdc760048f39836b78046bf001f68905775c5209eaf5a603ecbe3f0

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 叢
   codepoint: U+53E2
-revision: 6f929df5a28436e7baa39e1caba8d3b5c320c2902943f6a4f863de499c72c22e
-localizedRevision: 5b393b9df71ab90216c6c57d52c9669205f1da77e88ffa5669f93fdc3239183b
+revision: c0307c1df5b2a17b70de7be01372f74426b21e1fcfa44b1b9d2e61151b782ed2
+localizedRevision: d1b83fed9875d21b37429ee20dd5fff86198e612eaa5afd85f73cf5401306788
 status: approved
-claimText: Pressing an attentive ear close to rustling crickets before jotting a quick dot stroke on her field map
-  marks the exact hideout inside a dense clump of bushes.
+claimText: Marking one quick dot stroke on her map where a stray sheep vanished, the shepherd reaches in to take
+  the fleece snagged on a dense clump of bushes.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-15'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,19 @@ evidence:
 - reference: kanjivg-53e2
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:053e2-g6; strokes=kvg:053e2-s11,kvg:053e2-s12,kvg:053e2-s13,kvg:053e2-s14,kvg:053e2-s15,kvg:053e2-s16
+  selector: kvg:053e2-g3; strokes=kvg:053e2-s10,kvg:053e2-s6,kvg:053e2-s7,kvg:053e2-s8,kvg:053e2-s9
+- reference: kanjivg-53e2
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:053e2-g5; strokes=kvg:053e2-s11,kvg:053e2-s12,kvg:053e2-s13,kvg:053e2-s14,kvg:053e2-s15,kvg:053e2-s16,kvg:053e2-s17,kvg:053e2-s18
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (afa7605e)
-  reviewedAt: '2026-12-15'
-  claimRevision: 6f929df5a28436e7baa39e1caba8d3b5c320c2902943f6a4f863de499c72c22e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:252e89a14b53218e90521083810fb8f50ea8c31b5ab7717314574de2f071c8ee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:252e89a14b53218e90521083810fb8f50ea8c31b5ab7717314574de2f071c8ee
-  rationale: 'Independently reviewed and approved (pass 98): Tier-2 editorial polish and Round-13 cue clarity (7
-    -> 7/18 strokes).'
+  reviewer: Antigravity independent editorial reviewer agent (editorial-reviewer-pass119-b1 / ac4d3bdd)
+  reviewedAt: '2026-12-16'
+  claimRevision: c0307c1df5b2a17b70de7be01372f74426b21e1fcfa44b1b9d2e61151b782ed2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:252e89a14b53218e90521083810fb8f50ea8c31b5ab7717314574de2f071c8ee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:252e89a14b53218e90521083810fb8f50ea8c31b5ab7717314574de2f071c8ee|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:252e89a14b53218e90521083810fb8f50ea8c31b5ab7717314574de2f071c8ee
+  rationale: 'Independently reviewed and approved (pass 119): Round-17, parent-component stroke-closure & derivative-distractor
+    elimination (7 -> 14/18 strokes).'
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     authoredForm: 丶
     crosswalk: null
   - structure: kv-53e2
-    occurrence: kvg:053e2-g6
-    labelClaim: visual-u8033-ear
-    authoredForm: 耳
+    occurrence: kvg:053e2-g3
+    labelClaim: visual-u7f8a-sheep
+    authoredForm: 羊
+    crosswalk: null
+  - structure: kv-53e2
+    occurrence: kvg:053e2-g5
+    labelClaim: visual-u53d6-take
+    authoredForm: 取
     crosswalk: null
   fiction: true
-  textRevision: 5b393b9df71ab90216c6c57d52c9669205f1da77e88ffa5669f93fdc3239183b
+  textRevision: d1b83fed9875d21b37429ee20dd5fff86198e612eaa5afd85f73cf5401306788
