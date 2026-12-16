@@ -352,7 +352,7 @@ class CorpusScreenTests(unittest.TestCase):
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains one or more words above
-        gloss_inherent = set("麓娠掬穂筧箪紬銜雲顆飯餅鳥")
+        gloss_inherent = set("麓娠掬穂筧箪紬銜顆餅")
         offenders = []
         for path in sorted((root / "content/stories/en").glob("*.yaml")):
             claim = load(path)
