@@ -5,11 +5,11 @@ subject:
   type: character
   literal: 彙
   codepoint: U+5F59
-revision: 89286f1532d6548d7cf123faf521e86bba664075e34390031a99eb0d51fa35bc
-localizedRevision: aba3559a1d67159bf38b86274c4657d36cf8a6087ef6f466ab165ac66b8d73ed
+revision: 3ab552f8f8bd3e293611a6d22170d98d64f69576e15408e5ee879266018828a2
+localizedRevision: fc6a097cc52c70e62435800425c22d144b5ae085c68b1a29e78ea7898f01250f
 status: approved
-claimText: The orchard keeper hurries to collect every fallen fruit and stack the whole harvest beneath a shaded
-  sorting canopy before cheeky squirrels can raid it.
+claimText: Before a hungry hedgehog pokes its twitching snout beneath the orchard canopy, the keeper hurries to
+  collect every fallen fruit.
 targetLanguage: ja
 locale: en
 author:
@@ -25,18 +25,22 @@ evidence:
 - reference: kanjivg-5f59
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05f59-g4; strokes=kvg:05f59-s10,kvg:05f59-s11,kvg:05f59-s12,kvg:05f59-s13,kvg:05f59-s6,kvg:05f59-s7,kvg:05f59-s8,kvg:05f59-s9
+  selector: kvg:05f59-g1; strokes=kvg:05f59-s1,kvg:05f59-s2,kvg:05f59-s3
 - reference: kanjivg-5f59
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05f59-g3; strokes=kvg:05f59-s4,kvg:05f59-s5
+- reference: kanjivg-5f59
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05f59-g4; strokes=kvg:05f59-s10,kvg:05f59-s11,kvg:05f59-s12,kvg:05f59-s13,kvg:05f59-s6,kvg:05f59-s7,kvg:05f59-s8,kvg:05f59-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (independent-pass152-reviewer)
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass160-reviewer)
   reviewedAt: '2026-12-16'
-  claimRevision: 89286f1532d6548d7cf123faf521e86bba664075e34390031a99eb0d51fa35bc
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:922224bbc6729245f160e7a7c7e4192d8c7289851151e9908ce2d6f300ac70c0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:922224bbc6729245f160e7a7c7e4192d8c7289851151e9908ce2d6f300ac70c0
-  rationale: 'Independently reviewed and approved (pass 152): refined cues and prose for 彙 (collect).'
+  claimRevision: 3ab552f8f8bd3e293611a6d22170d98d64f69576e15408e5ee879266018828a2
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:922224bbc6729245f160e7a7c7e4192d8c7289851151e9908ce2d6f300ac70c0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:922224bbc6729245f160e7a7c7e4192d8c7289851151e9908ce2d6f300ac70c0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:922224bbc6729245f160e7a7c7e4192d8c7289851151e9908ce2d6f300ac70c0
+  rationale: 'Independently reviewed and approved (pass 160): refined cues and prose for 彙.'
 story:
   locale: en
   originality: original
@@ -44,14 +48,19 @@ story:
   targetSelector: character[literal='彙']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-5f59
-    occurrence: kvg:05f59-g4
-    labelClaim: visual-u679c-fruit
-    authoredForm: 果
+    occurrence: kvg:05f59-g1
+    labelClaim: visual-u5f51-snout
+    authoredForm: 彑
     crosswalk: null
   - structure: kv-5f59
     occurrence: kvg:05f59-g3
     labelClaim: visual-u5196-stroke-cue
     authoredForm: 冖
     crosswalk: null
+  - structure: kv-5f59
+    occurrence: kvg:05f59-g4
+    labelClaim: visual-u679c-fruit
+    authoredForm: 果
+    crosswalk: null
   fiction: true
-  textRevision: aba3559a1d67159bf38b86274c4657d36cf8a6087ef6f466ab165ac66b8d73ed
+  textRevision: fc6a097cc52c70e62435800425c22d144b5ae085c68b1a29e78ea7898f01250f
