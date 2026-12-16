@@ -355,17 +355,28 @@ class CorpusScreenTests(unittest.TestCase):
             "car", "boat", "knife", "mountain", "roof", "plate", "shell", "jade", "bone",
             "blood", "horse", "cow", "sheep", "pig", "fish", "insect", "bamboo", "grass",
             "flower", "king", "woman", "heart", "soil", "ice", "wind", "snow", "cloud",
+            "roofed", "wooded", "watery", "fiery", "stony", "snowy", "windy", "rainy",
+            "cloudy", "icy", "doorway", "doorways", "gateway", "gateways", "sunlit",
+            "moonlit", "foothill", "foothills", "handful", "handfuls", "eyebrow",
+            "eyebrows", "footprint", "footprints", "rooftop", "rooftops",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
             "trees": "tree", "eyes": "eye", "ears": "ear", "feet": "foot",
             "children": "child", "dogs": "dog", "birds": "bird",
+            "roofed": "roof", "wooded": "tree", "watery": "water", "fiery": "fire",
+            "stony": "stone", "snowy": "snow", "windy": "wind", "rainy": "rain",
+            "cloudy": "cloud", "icy": "ice", "doorway": "door", "doorways": "door",
+            "gateway": "gate", "gateways": "gate", "sunlit": "sun", "moonlit": "moon",
+            "foothill": "foot", "foothills": "foot", "handful": "hand", "handfuls": "hand",
+            "eyebrow": "eye", "eyebrows": "eye", "footprint": "foot", "footprints": "foot",
+            "rooftop": "roof", "rooftops": "roof",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
         multi_gloss_inherent = set("麓")
         single_gloss_inherent = set(
-            "児凰土娠幹徒戌掬撥昆曇栃梗棹殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩菱螺血襖謁谺轡酉銜雪雲顆風飯餅餉馬骨魎魑魚鳥"
+            "児凰土娠幹徒戌掬撥昆曇栃梗棹殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩菱螺血襖謁谺轡酉銜雪雲顆風飯餅餉馬骨魎魑魚鳥黛"
         )
         multi_offenders = []
         single_offenders = []
