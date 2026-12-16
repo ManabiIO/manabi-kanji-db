@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 列
   codepoint: U+5217
-revision: 14090579edb81c72c3bbeeb90cedc3ab2d64438479ce08fcde1f011af52f5cdf
-localizedRevision: 63459b497c8e2dc383e09a2f2fd930f93df59f8cc60e5c1e95e0494aef12153b
+revision: 51aa30ba476f9054a99f9732c14e3ff76fcfe72c1a7cd3d660f1bbe2f688ebfe
+localizedRevision: e9496848f90d0c4c7ff183cc4d51dda0aafedbd25716ef2e9ad6621e307369e0
 status: approved
-claimText: Arranging each kitchen knife neatly beside a painted horizontal stroke on the counter every evening aligns
-  the cutlery in a crisp row.
+claimText: Setting each polished carving knife beside an excavated bare bone on the museum table aligns every specimen
+  in a crisp row.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-15'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,23 +25,19 @@ evidence:
 - reference: kanjivg-5217
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05217-g2; strokes=kvg:05217-s1
+  selector: kvg:05217-g1; strokes=kvg:05217-s1,kvg:05217-s2,kvg:05217-s3,kvg:05217-s4
 - reference: kanjivg-5217
   claimField: story.occurrences[1]
-  supportType: exact-component-occurrence
-  selector: kvg:05217-g3; strokes=kvg:05217-s2,kvg:05217-s3,kvg:05217-s4
-- reference: kanjivg-5217
-  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:05217-g4; strokes=kvg:05217-s5,kvg:05217-s6
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-87 Reviewer Batch 2)
-  reviewedAt: '2026-12-15'
-  claimRevision: 14090579edb81c72c3bbeeb90cedc3ab2d64438479ce08fcde1f011af52f5cdf
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7ee1b01fbfea4301df141279ad6e95eb5acf762266046dbbc5f4e96b606dd54a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7ee1b01fbfea4301df141279ad6e95eb5acf762266046dbbc5f4e96b606dd54a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7ee1b01fbfea4301df141279ad6e95eb5acf762266046dbbc5f4e96b606dd54a
-  rationale: 'Independently reviewed and approved (pass 87): upgraded component cues (5 -> 6/6 strokes) and prose
-    clarity.'
+  reviewer: Antigravity independent editorial reviewer agent (pass123-reviewer-b1)
+  reviewedAt: '2026-12-16'
+  claimRevision: 51aa30ba476f9054a99f9732c14e3ff76fcfe72c1a7cd3d660f1bbe2f688ebfe
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7ee1b01fbfea4301df141279ad6e95eb5acf762266046dbbc5f4e96b606dd54a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7ee1b01fbfea4301df141279ad6e95eb5acf762266046dbbc5f4e96b606dd54a
+  rationale: 'Independently reviewed and approved (pass 123): Collapses 一 (horizontal stroke)+夕 into existing 歹
+    (bare bone). (6 -> 6/6 strokes).'
 story:
   locale: en
   originality: original
@@ -49,14 +45,9 @@ story:
   targetSelector: character[literal='列']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-5217
-    occurrence: kvg:05217-g2
-    labelClaim: visual-u4e00-stroke-cue
-    authoredForm: 一
-    crosswalk: null
-  - structure: kv-5217
-    occurrence: kvg:05217-g3
-    labelClaim: visual-u5915-evening
-    authoredForm: 夕
+    occurrence: kvg:05217-g1
+    labelClaim: visual-u6b79-bare-bone
+    authoredForm: 歹
     crosswalk: null
   - structure: kv-5217
     occurrence: kvg:05217-g4
@@ -64,4 +55,4 @@ story:
     authoredForm: 刂
     crosswalk: null
   fiction: true
-  textRevision: 63459b497c8e2dc383e09a2f2fd930f93df59f8cc60e5c1e95e0494aef12153b
+  textRevision: e9496848f90d0c4c7ff183cc4d51dda0aafedbd25716ef2e9ad6621e307369e0
