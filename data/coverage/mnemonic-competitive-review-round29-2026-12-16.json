@@ -1,0 +1,275 @@
+{
+  "round": 29,
+  "date": "2026-12-16",
+  "seed": "round29-2026-12-16-pr93",
+  "excluded_count": 687,
+  "retained_count": 16,
+  "revised_count": 8,
+  "joyo_retained": "8/10",
+  "non_joyo_retained": "8/14",
+  "summary": "Round 29 retains 16/24 sampled stories (8/10 Joyo, 8/14 non-Joyo), anchored by crisp, zero-distractor, parent-economical mnemonics in 税, 脊, 桁, 窮 (where keeping the 3-chunk all-Kyoiku split 穴+身+弓 is pedagogically superior to introducing the single-use non-Joyo parent 躬), 腥, 徊, and 訊. For 瑞, where target_meaning was null in the sample extractor due to a legacy Kanjipedia selector (kanjipedia-priority-0003772800-u745e, 'Meaning ①, auspicious sign, example 瑞雲'), the verified target meaning is 'auspicious sign' (pedagogically stronger than KANJIDIC2's lone narrow gloss 'congratulations'). The 8 revisions expose six systematic quality gaps: (1) needless fragmentation of familiar Kyoiku/standalone KanjiVG parents in 握 (fragments Grade 3 Kyoiku phonetic parent 屋 'shop/roof' into 尸+至 while leaking 'shop' in prose) and 檎 (fragments Jinmeiyo parent 禽—which already has an approved standalone story 'bird' in story-en-u79bd.yaml—into 人+non-standalone 离); (2) duplicate split-part bindings in 銜 (binds 行 'to go' twice across part 1 g1 and part 2 g7 while mentioning 'to go' once and missing the enclosure layout) and 褻 (binds 衣 'clothing' twice across part 1 g1 and part 2 g16 with conflicting position:'top' metadata on both g1 and g4 埶); (3) unbound defining stroke coverage in 曳 (5/6 strokes, leaving the iconic piercing curved hook kvg:066f3-g2 丨 s5 completely unbound); (4) literal calligraphy stroke-speak in 合 ('horizontal stroke' on 一 with physically backward cork motion) and 曳 ('leftward sweep' on 丿); (5) unbound false-radical distractors in 瑞 ('Winter', 'clouds', 'cold', 'rainbow') and 檎 ('ruby'); and (6) static museum-chronicle framing, tautological cue stuffing ('envoy person', 'council committee'), and a weak causal bridge to 'ancient Japan' in 倭.",
+  "entries": [
+    {
+      "character": "税",
+      "tier": "kyoiku",
+      "target_meaning": "tax",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "部",
+      "tier": "kyoiku",
+      "target_meaning": "section",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_figurative_cue_and_dependency: uses 'to spit out' (咅, an approved 11-kanji phonetic family label without a standalone story) somewhat figuratively ('stops to spit out the new boundary decree'), though the optimal 2-chunk 咅 + ⻏ village-boundary scene cleanly and memorably retrieves 'section'."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "合",
+      "tier": "kyoiku",
+      "target_meaning": "fit",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "stroke_speak: binds 一 (kvg:05408-g3) with literal calligraphy stroke-speak 'horizontal stroke' (visual-u4e00-stroke-cue) and embeds it verbatim in the prose ('Sliding a cork in a level horizontal stroke'), breaking concrete physical realism.",
+        "spatial_and_physical_mismatch: corks push downward rather than in a horizontal stroke, squandering the classic top-down pictographic alignment of 合 where 人 + 一 forms a peaked lid/bar sealing directly over the vessel's 'mouth' (口)."
+      ],
+      "recommendation": "Replace the calligraphy stroke-speak cue 'horizontal stroke' on 一 (kvg:05408-g3) with a concrete physical primitive (such as 'flat lid', 'bar', or 'one') and match the top-to-bottom spatial stacking—e.g., a 'person' (人) pressing 'one' flat rim/lid (一) straight down onto a jar's 'mouth' (口) until the two halves make an exact airtight 'fit' (preserving 6/6 strokes)."
+    },
+    {
+      "character": "備",
+      "tier": "kyoiku",
+      "target_meaning": "equip",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_spatial_inversion: writes 'beneath the cliff through thick grass' even though 艹 ('grass') sits above 厂 ('cliff') with 用 ('use') tucked underneath; however, the 4-chunk decomposition (亻 + 艹 + 厂 + 用, 12/12 strokes, since kvg:05099-g2 is an unnamed non-character group) is zero-distractor and clearly motivates 'equip'."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "脊",
+      "tier": "joyo_secondary",
+      "target_meaning": "spine",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "握",
+      "tier": "joyo_secondary",
+      "target_meaning": "grip",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "fragmented_kyoiku_parent: needlessly fragments the Grade 3 Kyoiku phonetic parent 屋 (kvg:063e1-g2, phon: 屋, shared across 握/渥/幄/齷, which already has an approved standalone story targeting 'shop') into 尸 ('awning') + 至 ('arrive'), inflating a clean 2-chunk kanji (扌 + 屋) into 3 parts while even leaking 'shop' directly in the prose ('under the shop awning').",
+        "minor_prop_clutter: adds cloth-adjacent 'canvas' straps inside a somewhat pedestrian parcel-delivery scene."
+      ],
+      "recommendation": "Create and bind an approved visual label for the Grade 3 Kyoiku phonetic parent 屋 (kvg:063e1-g2, e.g., 'shop' matching its standalone story or 'roof') alongside 扌 ('hand') to condense all 12 strokes into 2 familiar Kyoiku chunks; drop the 尸+至 split and 'canvas' prop for a punchy 2-chunk scene where a 'hand' clamps tightly onto a 'shop' latch or awning pole with an unshakable 'grip'."
+    },
+    {
+      "character": "盆",
+      "tier": "joyo_secondary",
+      "target_meaning": "tray",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_incidental_numerals: includes incidental numbers 'three' and 'one' (mild 三/一 echoes) and an extra 'folded napkins' prop, though the optimal 2-chunk Kyoiku split (分 + 皿, 9/9 strokes) creates a crisp, concrete café scene that vividly retrieves 'tray'."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "桁",
+      "tier": "joyo_secondary",
+      "target_meaning": "beam",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "窮",
+      "tier": "joyo_secondary",
+      "target_meaning": "cornered",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "杯",
+      "tier": "joyo_secondary",
+      "target_meaning": "toast",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_narrow_target_and_associative_bridge: targets KANJIDIC2 meaning[4] 'toast' rather than the primary everyday sense 'cup / counter for cupfuls' (though the prose helpfully anchors 'lacquered cup'), and the link from 'negative' (不) to 'toast' is slightly associative, yet the 2-chunk Kyoiku split (木 + 不, 8/8 strokes) is zero-distractor and concrete."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "腥",
+      "tier": "non_joyo",
+      "target_meaning": "smelling of fish",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "曳",
+      "tier": "non_joyo",
+      "target_meaning": "pull",
+      "verdict": "revise",
+      "score": 2,
+      "issues": [
+        "unbound_stroke: only 5/6 strokes are bound, leaving the defining central curved hook kvg:066f3-g2 (丨, stroke s5—the very stroke that pierces down through 日 and hooks upward on the right) completely unbound.",
+        "stroke_speak: binds 丿 (kvg:066f3-g3) with literal calligraphy stroke-speak 'leftward sweep' (visual-u4e3f-stroke-cue) and embeds it verbatim in the prose ('in one broad leftward sweep').",
+        "weak_pictographic_bridge: treats 日 as an ambient 'blazing sun' backdrop instead of leveraging the concrete silhouette of a dragged box/crate pierced by a hooked tow-line."
+      ],
+      "recommendation": "Achieve full 6/6 stroke coverage by either binding root kvg:066f3 holistically with a concrete pictographic visual cue (e.g., 'a dragged crate pierced by a hooked tow-line and trailing lash') or binding all three KanjiVG groups (g1 日 + g2 丨 + g3 丿) with concrete physical primitives instead of calligraphy stroke-speak ('leftward sweep' / 'vertical stroke'), directly picturing the crew using the hooked cable to 'pull' the sled."
+    },
+    {
+      "character": "緋",
+      "tier": "non_joyo",
+      "target_meaning": "scarlet",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_synonym_color_echo: 'crimson vat' acts as a mild near-synonym crutch / 赤-adjacent color echo (and 'blazing' mildly hints at 火), though semantically motivated by the target 'scarlet', and the optimal 2-chunk Kyoiku split (糸 + 非, 14/14 strokes) forms a lively, memorable dyer's-mistake story."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "徊",
+      "tier": "non_joyo",
+      "target_meaning": "wandering",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "筧",
+      "tier": "non_joyo",
+      "target_meaning": "waterpipe",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_prop_echoes_and_appositive: adds unbound radical/cue-adjacent props 'cold' (冫), 'basin' (exact DB visual cue for 凵 and 皿-adjacent), and 'pond' (氵) alongside target-motivated 'stream', and appends a redundant em-dash appositive repeating 'bamboo' twice ('bamboo trough ... —an elevated bamboo waterpipe'), though the optimal 2-chunk Grade 1 split (竹 + 見, 13/13 strokes) creates a genuinely memorable open-trough visual."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "訊",
+      "tier": "non_joyo",
+      "target_meaning": "question",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "銜",
+      "tier": "non_joyo",
+      "target_meaning": "horse's bit",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "duplicate_split_part_binding: binds 行 (visual-u884c-ka-radical, 'to go') twice across KanjiVG's split enclosure parts kvg:0929c-g1 (part 1, left 彳) and kvg:0929c-g7 (part 2, right 亍), emitting two identical 'to go' cues while the prose mentions 'to go' only once.",
+        "missed_enclosure_spatial_link_and_tacked_ending: fails to anchor the striking spatial layout where 金 ('metal') sits wedged right between the two split halves of 行, and appends the target meaning via a clunky em-dash appositive ('—a well-fitted horse’s bit')."
+      ],
+      "recommendation": "Eliminate the duplicate 'to go' cue emission by unifying split-part 行 (g1 + g7) into a single enclosing cue (or binding left 彳 'step' and the right side distinctly if per-occurrence bindings are required), drop the em-dash appositive, and mirror the enclosure layout directly: a smooth bar of 'metal' (金) held between the two framing sides of 'to go' (行) steers the mount forward as a \"horse's bit\"."
+    },
+    {
+      "character": "鞘",
+      "tier": "non_joyo",
+      "target_meaning": "sheath",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_occurrence_order_and_blade_overlap: story.occurrences lists right-hand kvg:09798-g5 (肖) ahead of left-hand kvg:09798-g1 (革) out of stroke/reading order, and 'blade' mildly echoes 刀 (though intrinsic to 'sheath'), while the optimal 2-chunk Joyo split (革 + 肖, 16/16 strokes) delivers a crisp, concrete two-sentence mnemonic."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "褻",
+      "tier": "non_joyo",
+      "target_meaning": "filthy",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "duplicate_split_part_binding: binds 衣 (visual-u8863-radical-cue, 'clothing') twice across KanjiVG's split enclosure parts kvg:0893b-g1 (part 1, top 亠) and kvg:0893b-g16 (part 2, bottom 𧘇), emitting two identical 'clothing' cues in the cue strip (with conflicting position:'top' metadata on both g1 衣 and g4 埶).",
+        "non_standalone_complex_cue_and_loose_link: relies on the obscure 11-stroke non-Joyo component 埶 ('art', which has an approved family label across 勢/熱/藝 but no standalone story), and loosely jumps from 'studio art' to 'grease, soot, and grime' ('soot' also mildly echoing 火/黒)."
+      ],
+      "recommendation": "Eliminate the duplicate split-part 衣 ('clothing') cue emission by unifying split 衣 (g1 + g16) into a single enclosing 'clothing' cue wrapping around 埶 ('art') (or distinguishing top 亠 'lid' from bottom clothing if per-occurrence bindings are required), remove 'soot'/'grease', and tighten the causal scene so messy studio 'art' spills right inside the layers of his 'clothing' until it turns utterly 'filthy'."
+    },
+    {
+      "character": "瑞",
+      "tier": "non_joyo",
+      "target_meaning": "auspicious sign",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "false_radical_distractors: injects multiple unbound weather, season, and ice-adjacent distractors—'Winter', 'clouds' (雨/雲, echoing the Kanjipedia example 瑞雲 rather than any component in 瑞), 'cold' (冫/寒), and 'rainbow'—into a 王 + 山 + 而 kanji.",
+        "clunky_appositive_and_abstract_cue: appends the verified target via a tacked-on em-dash appositive ('—an unmistakable auspicious sign') alongside the abstract conjunction cue 'and yet' (而).",
+        "legacy_unmapped_target_selector: story-en-u745e.yaml uses a legacy Kanjipedia citation selector (kanjipedia-priority-0003772800-u745e, 'Meaning ①, auspicious sign, example 瑞雲') that produces target_meaning: null in KANJIDIC2 extractors (note: 'auspicious sign' is pedagogically far stronger than KANJIDIC2's lone gloss 'congratulations' and should be preserved via a cleanly mapped target field)."
+      ],
+      "recommendation": "Preserve the verified target meaning 'auspicious sign' (fixing the extractor metadata mapping so it no longer resolves to null), strip all unbound weather/season/ice distractors ('Winter', 'clouds', 'cold', 'rainbow') and the em-dash appositive, and rebuild a clean 王 ('king') + 山 ('mountain') + 而 ('and yet') scene—e.g., a fierce tremor rocks the barren 'mountain', 'and yet' the 'king's' royal standard stays upright on the crest, hailed as an 'auspicious sign'."
+    },
+    {
+      "character": "倭",
+      "tier": "non_joyo",
+      "target_meaning": "ancient Japan",
+      "verdict": "revise",
+      "score": 2,
+      "issues": [
+        "static_distanced_framing: distances the scene behind a dry textbook/plaque wrapper ('On a museum chronicle depicting ... scholars trace customs of...') instead of presenting a live, vivid visual action.",
+        "weak_causal_link: an envoy addressing a committee has zero concrete visual or historical anchor to 'ancient Japan' as opposed to Rome, Athens, or any modern assembly.",
+        "awkward_cue_stuffing: forces clunky tautological noun compounds ('envoy person', 'council committee') just to wedge both cues into prose."
+      ],
+      "recommendation": "Keep the optimal 2-chunk Kyoiku split (亻 'person' + 委 'committee'), drop the static 'museum chronicle'/'scholars trace' frame and tautologies ('envoy person', 'council committee'), and write a direct, memorable scene uniquely anchored to 'ancient Japan'—for example, a bronze-era envoys' 'committee' bowing before a single shamanic 'person' ruling the early islands of 'ancient Japan'."
+    },
+    {
+      "character": "誹",
+      "tier": "non_joyo",
+      "target_meaning": "slander",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_wordiness_and_pluralization: runs slightly long (30 words) with an em-dash twist and pluralizes cue 'word' to 'words' (matching meaningLabel), though the optimal 2-chunk Kyoiku split (言 + 非, 15/15 strokes) delivers a vivid, zero-distractor narrative cleanly retrieving 'slander'."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "檎",
+      "tier": "non_joyo",
+      "target_meaning": "apple",
+      "verdict": "revise",
+      "score": 2,
+      "issues": [
+        "bypassed_standalone_parent: needlessly fragments KanjiVG parent 禽 (kvg:06a8e-g2, Grade 9 Jinmeiyo, recurring in 擒, which already has an approved standalone story targeting 'bird' in story-en-u79bd.yaml) into 人 ('person') + non-standalone 离 ('rare beast'), inflating 17 strokes from 2 chunks (木 + 禽) into 3.",
+        "false_radical_distractor: injects the unbound gem/red color distractor 'ruby' ('crisp ruby apple'), echoing both 玉 ('jade/jewel') and 赤 ('red').",
+        "weak_causal_link: watching a rare beast nibble windfalls while a person plucks orchard fruit could equally cue pear, peach, or plum rather than specifically 'apple'."
+      ],
+      "recommendation": "Create and bind a concrete visual label for the existing standalone Jinmeiyo parent 禽 (kvg:06a8e-g2, e.g., 'wild bird' or 'fowl', matching story-en-u79bd.yaml without colliding with 鳥 'bird') alongside 木 ('tree') to condense all 17 strokes into 2 chunks; drop the unbound 'ruby' distractor and anchor 'apple' sharply—e.g., a hungry 'wild bird' perched on an orchard 'tree' pecking crunchy bites straight out of a hanging 'apple'."
+    },
+    {
+      "character": "檜",
+      "tier": "non_joyo",
+      "target_meaning": "Japanese cypress",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_atmospheric_echoes: embeds 'green' inside 'evergreen' and includes mild scenic adjectives 'misty' (雨/氵-adjacent) and 'fragrant' (香-adjacent) in slightly encyclopedic 'Where ... they prize' phrasing, though the optimal 2-chunk split (木 + 會, 17/17 strokes) is clearly distinct from sibling 桧 and accurately anchors 'Japanese cypress' through shrine carpentry."
+      ],
+      "recommendation": null
+    }
+  ]
+}
