@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 教
   codepoint: U+6559
-revision: 80341fd0d20dc31d971f623fd1570c48b4726068f4354d1e9f4ebd1d58f4be99
-localizedRevision: 86711943f2c4463c542288c34a0a14ce4c1b229f2648fb34c9008054e07cfddd
+revision: 47366f471b3a4622ff2d6824f2ae6b20682520e5a248b4dc9669c33e9e6c8369
+localizedRevision: 911538b5b68dc9aaced34c99ad0ff95755ed45b46d8a055944744624f3d47665
 status: approved
-claimText: Letting his pointer strike softly on the chalkboard to guide a curious child, the patient old man loves
-  to teach.
+claimText: Tapping a gentle strike on the lectern while sharing a classic fable of filial piety, the patient tutor
+  loves to teach.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,23 +25,18 @@ evidence:
 - reference: kanjivg-6559
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:06559-g2; strokes=kvg:06559-s1,kvg:06559-s2,kvg:06559-s3,kvg:06559-s4
+  selector: kvg:06559-g1; strokes=kvg:06559-s1,kvg:06559-s2,kvg:06559-s3,kvg:06559-s4,kvg:06559-s5,kvg:06559-s6,kvg:06559-s7
 - reference: kanjivg-6559
   claimField: story.occurrences[1]
-  supportType: exact-component-occurrence
-  selector: kvg:06559-g4; strokes=kvg:06559-s5,kvg:06559-s6,kvg:06559-s7
-- reference: kanjivg-6559
-  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:06559-g5; strokes=kvg:06559-s10,kvg:06559-s11,kvg:06559-s8,kvg:06559-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (df371a84)
-  reviewedAt: '2026-12-14'
-  claimRevision: 80341fd0d20dc31d971f623fd1570c48b4726068f4354d1e9f4ebd1d58f4be99
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab2a7bbc05b7f360a3da715013455aefa6159a805b2ad0354847175634338e4f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab2a7bbc05b7f360a3da715013455aefa6159a805b2ad0354847175634338e4f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab2a7bbc05b7f360a3da715013455aefa6159a805b2ad0354847175634338e4f
-  rationale: 'Independently reviewed and approved (pass 39): upgraded component cues (9/11 -> 11/11 strokes) and
-    prose clarity.'
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass141-reviewer)
+  reviewedAt: '2026-12-16'
+  claimRevision: 47366f471b3a4622ff2d6824f2ae6b20682520e5a248b4dc9669c33e9e6c8369
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab2a7bbc05b7f360a3da715013455aefa6159a805b2ad0354847175634338e4f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ab2a7bbc05b7f360a3da715013455aefa6159a805b2ad0354847175634338e4f
+  rationale: 'Independently reviewed and approved (pass 141): Collapse 耂+子 -> 孝 filial piety.'
 story:
   locale: en
   originality: original
@@ -49,14 +44,9 @@ story:
   targetSelector: character[literal='教']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-6559
-    occurrence: kvg:06559-g2
-    labelClaim: visual-u8001-old-man
-    authoredForm: 耂
-    crosswalk: null
-  - structure: kv-6559
-    occurrence: kvg:06559-g4
-    labelClaim: visual-u5b50-child
-    authoredForm: 子
+    occurrence: kvg:06559-g1
+    labelClaim: visual-u5b5d-filial-piety
+    authoredForm: 孝
     crosswalk: null
   - structure: kv-6559
     occurrence: kvg:06559-g5
@@ -64,4 +54,4 @@ story:
     authoredForm: 攵
     crosswalk: null
   fiction: true
-  textRevision: 86711943f2c4463c542288c34a0a14ce4c1b229f2648fb34c9008054e07cfddd
+  textRevision: 911538b5b68dc9aaced34c99ad0ff95755ed45b46d8a055944744624f3d47665

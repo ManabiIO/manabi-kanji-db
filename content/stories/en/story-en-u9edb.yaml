@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 黛
   codepoint: U+9EDB
-revision: 97bbbfa5be0f4f4c67aeb7697eb18711ecafd228bdfb7b9efb8517a9bd339cea
-localizedRevision: 555ca9ba384a86cb448cfbf42826b6287854bd6cdb00544047cbec8904c4928f
+revision: 0a0a307af32bc4017ce85eba2cb98d47ec3d18a2c3a4b6e3edb5c6a9a71effb0
+localizedRevision: 172767640600f9cc327198ce4aed4192d5e73c249b681203b3fe180389e68676
 status: approved
-claimText: Dipping a cosmetic stylus tapered like a miniature javelin into velvety black pigment, the backstage
-  artist shades the noble person's brow arches into graceful blackened eyebrows.
+claimText: Using velvety black pigment to replace faded theatrical makeup, the artist brushes graceful blackened
+  eyebrows across the performer's forehead.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-15'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,23 +25,18 @@ evidence:
 - reference: kanjivg-9edb
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09edb-g2; strokes=kvg:09edb-s1,kvg:09edb-s2
+  selector: kvg:09edb-g1; strokes=kvg:09edb-s1,kvg:09edb-s2,kvg:09edb-s3,kvg:09edb-s4,kvg:09edb-s5
 - reference: kanjivg-9edb
   claimField: story.occurrences[1]
-  supportType: exact-component-occurrence
-  selector: kvg:09edb-g3; strokes=kvg:09edb-s3,kvg:09edb-s4,kvg:09edb-s5
-- reference: kanjivg-9edb
-  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:09edb-g5; strokes=kvg:09edb-s10,kvg:09edb-s11,kvg:09edb-s12,kvg:09edb-s13,kvg:09edb-s14,kvg:09edb-s15,kvg:09edb-s16,kvg:09edb-s6,kvg:09edb-s7,kvg:09edb-s8,kvg:09edb-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (Antigravity Independent Pass-88 Reviewer Batch 1)
-  reviewedAt: '2026-12-15'
-  claimRevision: 97bbbfa5be0f4f4c67aeb7697eb18711ecafd228bdfb7b9efb8517a9bd339cea
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:32d899804eaa64189c776401e1ecf631589b8583401fd3e7a833b20c63b10f73|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:32d899804eaa64189c776401e1ecf631589b8583401fd3e7a833b20c63b10f73|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:32d899804eaa64189c776401e1ecf631589b8583401fd3e7a833b20c63b10f73
-  rationale: 'Independently reviewed and approved (pass 88): upgraded component cues (13 -> 16/16 strokes) and prose
-    clarity.'
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass141-reviewer)
+  reviewedAt: '2026-12-16'
+  claimRevision: 0a0a307af32bc4017ce85eba2cb98d47ec3d18a2c3a4b6e3edb5c6a9a71effb0
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:32d899804eaa64189c776401e1ecf631589b8583401fd3e7a833b20c63b10f73|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:32d899804eaa64189c776401e1ecf631589b8583401fd3e7a833b20c63b10f73
+  rationale: 'Independently reviewed and approved (pass 141): Collapse 亻+弋 -> 代 replace.'
 story:
   locale: en
   originality: original
@@ -49,14 +44,9 @@ story:
   targetSelector: character[literal='黛']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9edb
-    occurrence: kvg:09edb-g2
-    labelClaim: visual-u4ebb-person
-    authoredForm: 亻
-    crosswalk: null
-  - structure: kv-9edb
-    occurrence: kvg:09edb-g3
-    labelClaim: visual-u5f0b-ka-radical
-    authoredForm: 弋
+    occurrence: kvg:09edb-g1
+    labelClaim: visual-u4ee3-replace
+    authoredForm: 代
     crosswalk: null
   - structure: kv-9edb
     occurrence: kvg:09edb-g5
@@ -64,4 +54,4 @@ story:
     authoredForm: 黒
     crosswalk: null
   fiction: true
-  textRevision: 555ca9ba384a86cb448cfbf42826b6287854bd6cdb00544047cbec8904c4928f
+  textRevision: 172767640600f9cc327198ce4aed4192d5e73c249b681203b3fe180389e68676
