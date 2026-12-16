@@ -1,0 +1,271 @@
+{
+  "round": 30,
+  "date": "2026-12-16",
+  "seed": "round30-2026-12-16-pr93",
+  "excluded_count": 711,
+  "retained_count": 17,
+  "revised_count": 7,
+  "joyo_retained": "8/10",
+  "non_joyo_retained": "9/14",
+  "summary": "Round 30 retains 17/24 sampled stories (8/10 Joyo, 9/14 non-Joyo), anchored by crisp, parent-economical, zero-distractor mnemonics in 味, 顔, 慰, 枷, 錆, 貶, and 擂 (plus optimal chunking in 寛, 菌, and 箍 where single-use/zero-use non-standalone parents 莧, 囷, and 匝 are rightly left unchunked). For the two null-target entries from legacy selectors, 花 (story-en-u82b1.yaml, targetReference: kanjidic2-identity-snapshot, meaning[1]) cleanly verifies to 'flower' and is retained, whereas 寸 (story-en-u5bf8.yaml, targetReference: kanjipedia-priority-0003811900-u5bf8) targets the clunky 4-word encyclopedic gloss 'historical Japanese length units' while offering zero pictographic anchor for its atomic 3-stroke shape. The 7 revisions expose five systematic quality gaps: (1) needless fragmentation of familiar Kyoiku/standalone KanjiVG parents in 慮 (fragments Grade 2 Kyoiku parent 思 'think'—freq 132, 7 kanji, approved standalone story story-en-u601d.yaml—into 田+心), 瑛 (fragments Grade 4 Kyoiku parent 英 'hero'—freq 430, 3 kanji, approved standalone story story-en-u82f1.yaml—into 艹+央), and 鸚 (fragments recurring 5-kanji standalone parent 嬰 'baby'—approved story-en-u5b30.yaml—into 貝+貝+女 while also miscounting two shells as generic 'shell beads'); (2) circular cue-equals-target collapse in 軀 (binds 身 to 'body' for target 'body' with a single collapsed mention and a generic 'market ward' template duplicating sibling 躯); (3) circular black-box atomic cueing and dry textbook framing in 寸; (4) split-part kamae enclosure duplication paired with missed cradling spatial geometry and awkward mixed-metaphor prose in 胤 (unlike 菌, 箍, and 國, whose pass-142/145 prose cleanly anchors their KanjiVG split-part enclosures); and (5) incomplete distractor cleanup in 朦 (retaining unbound 'autumn', 'canyon', 'ridge', and 'misty' after pass 125 removed 'cliff').",
+  "entries": [
+    {
+      "character": "味",
+      "tier": "kyoiku",
+      "target_meaning": "taste",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "花",
+      "tier": "kyoiku",
+      "target_meaning": "flower",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "legacy_target_reference_and_minor_fluff: story-en-u82b1.yaml uses legacy targetReference kanjidic2-identity-snapshot (resolving to target_meaning: null in extractors despite an exact meaning[1] 'flower' selector), and pads the prose with mild unbound setting/sensory fluff ('At midnight' 夜-adjacent, 'blade' 刀-adjacent, 'smelled like peppermint'), though the optimal 2-chunk Kyoiku split (艹 + 化, 7/7 strokes) concisely and memorably retrieves 'flower'."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "寸",
+      "tier": "kyoiku",
+      "target_meaning": "historical Japanese length units",
+      "verdict": "revise",
+      "score": 2,
+      "issues": [
+        "circular_black_box_atomic_cue: binds atomic 3-stroke root 寸 (kvg:05bf8) only to its own near-synonym 'inch' (visual-u5bf8-inch) with zero pictographic explanation of the 3-stroke shape (classically a wrist/hand cross with a dot marking the pulse one thumb-width below the palm), leaving learners with no visual recall hook.",
+        "clunky_target_gloss_and_legacy_selector: targets a 4-word encyclopedic Kanjipedia phrase ('historical Japanese length units', via legacy kanjipedia-priority-0003811900-u5bf8 that resolves to target_meaning: null in KANJIDIC2 extractors) instead of a crisp flashcard gloss such as KANJIDIC2 meaning[1] 'measurement'.",
+        "dry_textbook_framing: 'introduces apprentices to historical Japanese length units' reads like a museum caption rather than a concrete visual mnemonic."
+      ],
+      "recommendation": "Remap targetReference/targetSelector to KANJIDIC2 meaning[1] 'measurement' (eliminating the null extractor result and 4-word gloss), replace the circular 'inch' black-box cue on kvg:05bf8 with a concrete pictographic visual cue describing the 3-stroke shape (e.g., a notched measuring stick or wrist-and-pulse mark with a single tick dot), and rewrite as a vivid, direct scene anchoring that exact mark to a precise unit of 'measurement'."
+    },
+    {
+      "character": "顔",
+      "tier": "kyoiku",
+      "target_meaning": "face",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "呪",
+      "tier": "joyo_secondary",
+      "target_meaning": "spell",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_adjective_echo_and_length: includes mild 古-adjacent 'ancient' and runs slightly wordy (24 words) with reversed cue order ('elder brother' before 'mouth'), though the optimal 2-chunk Kyoiku split (口 + 兄, 8/8 strokes) creates a vivid, zero-clutter sibling scene that strongly retrieves 'spell'."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "慮",
+      "tier": "joyo_secondary",
+      "target_meaning": "consider",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "fragmented_kyoiku_parent: needlessly fragments Grade 2 Kyoiku KanjiVG parent 思 (kvg:0616e-g4, freq 132, recurring in 7 kanji 偲慮濾腮鑢顋鰓, which already has an approved standalone story targeting 'think' in story-en-u601d.yaml) into 田 ('rice field') + 心 ('heart'), inflating a crisp 2-chunk kanji (虍 + 思, 15/15 strokes) into 3 parts where 'rice field' is semantically irrelevant noise.",
+        "minor_extra_cast_distractor: adds an unbound 'lone elder' (老/長-adjacent) character instead of using a direct, tighter subject."
+      ],
+      "recommendation": "Create and bind an approved visual label for the Grade 2 Kyoiku parent 思 (kvg:0616e-g4, 'think', matching story-en-u601d.yaml) alongside 虍 (kvg:0616e-g1, 'tiger') to condense all 15 strokes into 2 iconic chunks; drop 'rice field', 'heart', and 'lone elder' for a tight causal scene—e.g., spotting a crouching 'tiger' (虍) along the trail makes you pause to 'think' (思) through every move and carefully 'consider' the safest path."
+    },
+    {
+      "character": "殖",
+      "tier": "joyo_secondary",
+      "target_meaning": "increase",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_setting_echoes: includes mild 古-adjacent 'old' ('old bare bone') and agricultural backdrop words ('crops', 'farm', 'furrow'), though the optimal 2-chunk split (歹 + 直, 12/12 strokes) uses a clever, physically grounded bone-meal fertilizer scene that clearly motivates 'increase'."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "菌",
+      "tier": "joyo_secondary",
+      "target_meaning": "fungus",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_split_part_enclosure_and_spatial_preposition: binds KanjiVG split enclosure 囗 ('courtyard') twice across part 1 (kvg:083cc-g3) and part 2 (kvg:083cc-g7) to achieve 11/11 stroke coverage under the current schema (emitting duplicate 'courtyard' cues in the raw cue strip), and places 艹 'beside' rather than above the courtyard; however, leaving non-standalone zero-reuse phon 囷 unchunked is optimal, and the damp granary-courtyard prose cleanly mirrors 禾 inside 囗 to vividly retrieve 'fungus'."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "慰",
+      "tier": "joyo_secondary",
+      "target_meaning": "comfort",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "寛",
+      "tier": "joyo_secondary",
+      "target_meaning": "tolerant",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_spatial_order: introduces cues bottom-to-top ('see' -> 'grass' -> 'roof') and places grass 'near' rather than tucked beneath the roof, though keeping the all-Kyoiku 3-chunk split (宀 + 艹 + 見, 13/13 strokes, rightly avoiding single-use non-standalone 莧) creates a charming, zero-distractor landlord vignette that cleanly retrieves 'tolerant'."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "軀",
+      "tier": "non_joyo",
+      "target_meaning": "body",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "circular_cue_equals_target: binds left radical 身 (kvg:08ec0-g1) to visual-u8eab-ka-radical ('body') when the target meaning is also 'body', collapsing cue and target into a single word at the end of the sentence ('...sturdy, muscular body') with no independent mention of 身 in the prose.",
+        "weak_causal_bridge_and_sibling_duplication: hauling crates across a 'market ward' has only a generic link to physical 'body' and closely duplicates sibling 躯's 'coastal market district' exercise template."
+      ],
+      "recommendation": "Keep the optimal 2-chunk split (身 + 區, 18/18 strokes), break the circular 'body' -> 'body' collision by binding 身 (kvg:08ec0-g1) to a distinct non-circular visual cue matching its own standalone Grade 3 story (e.g., 'person', 'somebody', or 'torso'), and craft a fresher causal scene distinct from sibling 躯—e.g., a tailor measuring a visiting 'person' (身) in the festival 'ward' (區) to fit ceremonial armor over their whole 'body'."
+    },
+    {
+      "character": "枷",
+      "tier": "non_joyo",
+      "target_meaning": "shackles",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "嗚",
+      "tier": "non_joyo",
+      "target_meaning": "weep",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_length_and_setting_words: runs slightly long (28 words) with reversed cue order ('crow' before 'mouth') and minor incidental setting nouns ('empty', 'outside', 'shop', 'old'), though the optimal 2-chunk split (口 + 烏, 13/13 strokes) delivers an emotionally poignant, unforgettable scene that effortlessly retrieves 'weep'."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "錆",
+      "tier": "non_joyo",
+      "target_meaning": "rust",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "燵",
+      "tier": "non_joyo",
+      "target_meaning": "foot warmer",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_season_echoes_and_loose_cue_link: uses target-motivated temperature/season words ('winter' 冬-adjacent, 'chilly' 冷/寒-adjacent) and connects 'accomplished' (達) only via an 'Even an accomplished...' contrast, though the optimal 2-chunk Kyoiku split (火 + 達, 17/17 strokes) creates a cozy, concrete kotatsu image cleanly retrieving 'foot warmer'."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "胤",
+      "tier": "non_joyo",
+      "target_meaning": "offspring",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "duplicate_split_part_and_missed_kamae_layout: binds split enclosure 儿 ('human legs') twice across part 1 (kvg:080e4-g1, left 丿) and part 2 (kvg:080e4-g6, right 乙) while completely ignoring the striking kamae framing where the two strokes of 儿 cradle 幺 ('short thread') + 月 ('flesh') between them.",
+        "clunky_mixed_metaphor_and_wordiness: 'living short thread of shared flesh' is an awkward, abstract mixed metaphor paired with redundant family/lineage padding ('family's ... toddlers ... carry the lineage onward as cherished offspring', 25 words)."
+      ],
+      "recommendation": "Keep the 3 visual primitives (儿 'human legs' framing 幺 'short thread' over 月 'flesh', 9/9 strokes; deduplicating split-part 儿 in UI/cue emission where supported), drop the abstract 'living short thread of shared flesh' phrasing and redundant 'family'/'lineage' padding, and mirror the kamae spatial geometry directly—e.g., a parent's cradling 'human legs' (儿) wrap around a newborn tied by a 'short thread' (幺) of umbilical cord to their own 'flesh' (月), welcoming their new 'offspring'."
+    },
+    {
+      "character": "箍",
+      "tier": "non_joyo",
+      "target_meaning": "barrel hoop",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_split_part_enclosure_and_spatial_looseness: binds KanjiVG split enclosure 匚 ('open crate') twice across part 1 (kvg:07b8d-g7) and part 2 (kvg:07b8d-g9) for 14/14 stroke coverage (emitting duplicate 'open crate' cues in the raw cue strip), and ties 'cloth' to 'hand' rather than tucked inside 'open crate'; however, keeping 匚 + 巾 over single-use non-standalone 匝 is pedagogically sound, and the concise 20-word cooper scene authentically anchors split-bamboo 'barrel hoop'."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "國",
+      "tier": "non_joyo",
+      "target_meaning": "country",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_split_part_enclosure_and_padding: binds KanjiVG split enclosure 囗 ('courtyard') twice across part 1 (kvg:0570b-g1) and part 2 (kvg:0570b-g12) for 11/11 stroke coverage (emitting duplicate 'courtyard' cues in the raw cue strip) and includes mild padding ('while border guards stand watch', 'one'), though the optimal 2-concept split (囗 + 或) cleanly anchors the enclosure layout and clearly distinguishes traditional 國 from shinjitai 国."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "鸚",
+      "tier": "non_joyo",
+      "target_meaning": "parrot",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "bypassed_standalone_parent: needlessly fragments recurring 5-kanji KanjiVG parent 嬰 (kvg:09e1a-g1, shared across 嚶櫻瓔纓鸚, which already has an approved standalone story targeting 'baby' in story-en-u5b30.yaml) into 貝 + 貝 + 女, inflating a 28-stroke kanji from 2 effortless chunks (嬰 + 鳥) into 4.",
+        "uncounted_duplicate_cue_and_appositive: binds 貝 ('shell') twice (kvg:09e1a-g3 left and kvg:09e1a-g6 right) yet obscures the exact pair under generic plural 'shell beads' on a necklace, and appends the target via a clunky em-dash appositive ('—a lively parrot')."
+      ],
+      "recommendation": "Create and bind an approved visual label for the recurring 5-kanji standalone parent 嬰 (kvg:09e1a-g1, 'baby', matching story-en-u5b30.yaml) alongside 鳥 (kvg:09e1a-g10, 'bird') to collapse all 28 strokes into 2 chunks; drop the em-dash appositive and build a crisp scene where a brightly plumed 'bird' (鳥) babbles and mimics every syllable like a chattering 'baby' (嬰), revealing a cheeky 'parrot' (or, if ever keeping 貝+貝+女, explicitly count two shells rather than a bead necklace)."
+    },
+    {
+      "character": "貶",
+      "tier": "non_joyo",
+      "target_meaning": "belittle",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "鵺",
+      "tier": "non_joyo",
+      "target_meaning": "chimera",
+      "verdict": "retain",
+      "score": 4,
+      "issues": [
+        "minor_cue_overlap_and_length: includes 'courtyard' (exact DB visual cue for unbound 囗) and mild atmospheric 'misty' (雨/氵-adjacent) in a slightly wordy 27-word sentence, though the optimal 2-chunk Grade 2 split (夜 + 鳥, 19/19 strokes) leverages authentic nue folklore to bridge 'night' + 'bird' memorably to 'chimera'."
+      ],
+      "recommendation": null
+    },
+    {
+      "character": "擂",
+      "tier": "non_joyo",
+      "target_meaning": "grind",
+      "verdict": "retain",
+      "score": 5,
+      "issues": [],
+      "recommendation": null
+    },
+    {
+      "character": "朦",
+      "tier": "non_joyo",
+      "target_meaning": "dim",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "false_radical_distractors: incomplete pass-125 distractor cleanup removed 'cliff' (厂) but left multiple unbound season, terrain, and weather distractors—'autumn' (exact Grade 2 kanji 秋), 'canyon' (谷-adjacent), 'ridge' (山-adjacent), and 'misty' (雨/霧-adjacent)—in a 月 ('moon', classical radical 74) + 蒙 ('ignorance') kanji.",
+        "wordy_reverse_order_and_loose_bridge: runs long (27 words) with reversed cue order ('ignorance' before 'moon') and attaches 'ignorance of the hidden canyon bend ahead' loosely as scenic filler rather than tightening the causal link between 'moon' and 'ignorance'."
+      ],
+      "recommendation": "Keep the optimal 2-chunk split (月 'moon' + 蒙 'ignorance', 17/17 strokes), strip all unbound terrain/season/weather distractors ('autumn', 'canyon', 'ridge', 'misty'), and tighten into a crisp left-to-right scene—e.g., when a low 'moon' (月) slips behind thick eaves, the room falls into such 'ignorance' (蒙) of faces and corners that you can barely read by the 'dim' light."
+    },
+    {
+      "character": "瑛",
+      "tier": "non_joyo",
+      "target_meaning": "sparkle of jewelry",
+      "verdict": "revise",
+      "score": 3,
+      "issues": [
+        "fragmented_kyoiku_parent: needlessly fragments Grade 4 Kyoiku KanjiVG parent 英 (kvg:0745b-g2, freq 430, recurring in 瑛暎霙, which already has an approved standalone story targeting 'hero' in story-en-u82f1.yaml) into 艹 ('grass') + 央 ('center'), inflating a clean 2-chunk Kyoiku kanji (王/玉 + 英, 12/12 strokes) into 3 parts where 'grass' is extraneous noise.",
+        "wordy_appositive_and_minor_echoes: runs long (29 words) with a tacked-on em-dash appositive ('—giving away its hiding spot with the sudden sparkle of jewelry') plus mild unbound echoes ('dewy' 氵-adjacent, 'bright ray' 明/光-adjacent)."
+      ],
+      "recommendation": "Create and bind an approved visual label for the Grade 4 Kyoiku parent 英 (kvg:0745b-g2, 'hero', matching story-en-u82f1.yaml) alongside 王/玉 (kvg:0745b-g1, 'jade') to condense all 12 strokes into 2 familiar Kyoiku chunks; strip 'grass', 'dewy', 'bright ray', and the em-dash appositive for a punchy scene—e.g., the polished 'jade' (玉) clasp pinned to the returning 'hero's' (英) cloak catches the chandelier with the unmistakable 'sparkle of jewelry'."
+    }
+  ]
+}
