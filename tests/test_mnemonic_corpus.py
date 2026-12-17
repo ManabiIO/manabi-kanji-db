@@ -619,6 +619,7 @@ class CorpusScreenTests(unittest.TestCase):
             "adds", "well", "wells", "good",
             "meeting", "meetings", "baby", "babies", "decide", "decides", "night", "nights",
             "friend", "announce", "announces",
+            "middle", "arms", "fast", "next", "fit", "fits", "true",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -846,6 +847,7 @@ class CorpusScreenTests(unittest.TestCase):
             "strides": "stride", "voices": "voice", "names": "name", "adds": "add", "wells": "well",
             "meetings": "meeting", "babies": "baby", "decides": "decide", "nights": "night", "friends": "friend",
             "announces": "announce",
+            "fits": "fit",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -878,6 +880,7 @@ class CorpusScreenTests(unittest.TestCase):
             "尺會榊測覿逅邂量"
             "井加吉名声宜桔称穣良駿"
             "会催友告夜嬰宣徹朋決逢"
+            "合拱次真箝聡"
         )
         multi_offenders = []
         single_offenders = []
