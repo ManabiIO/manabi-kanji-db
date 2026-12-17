@@ -644,6 +644,7 @@ class CorpusScreenTests(unittest.TestCase):
             "three", "magistrate", "magistrates",
             "hard", "full",
             "hillside", "line", "lines", "lined", "lining",
+            "wild", "official", "officials",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -897,10 +898,11 @@ class CorpusScreenTests(unittest.TestCase):
             "courtyards": "courtyard",
             "magistrates": "magistrate",
             "hillside": "hill", "lines": "line", "lined": "line", "lining": "line",
+            "officials": "official",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
-        multi_gloss_inherent = set("麓谺魎魑魍斗棹膳螺璽梗万腔萬誅夭謁餉慌菩湘祥廷拱儲幀紆")
+        multi_gloss_inherent = set("麓谺魎魑魍斗棹膳螺璽梗万腔萬誅夭謁餉慌菩湘祥廷拱儲幀紆尹")
         single_gloss_inherent = set(
             "児凰土娠幹徒戌掬昆栃殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花血襖谺轡酉銜雪雲顆風飯餅馬骨魎魑魚鳥黛"
             "寅槍柾矢箭粒白駱村邑里"
@@ -920,7 +922,7 @@ class CorpusScreenTests(unittest.TestCase):
             "七儀億典区医唐姑将尉帥式徽昭標母百禊郡"
             "乞享写務孝容属御念恭抄括搦敬欽歳結維縛虔謄願齢"
             "尊敢早炎焔焰色芻靖"
-            "乗亞位単却尹往想疾級署行貴退"
+            "乗亞位単却往想疾級署行貴退"
             "耐要"
             "信公知祭系蝿蠅識飛"
             "供勾因奉已従扈捧攣故既沿献穿褒誉貫辿随"
@@ -951,6 +953,7 @@ class CorpusScreenTests(unittest.TestCase):
             "三鼎"
             "抗満硬"
             "並線裏裡"
+            "吏宦曹柘葡雁鴨鴻"
         )
         multi_offenders = []
         single_offenders = []
