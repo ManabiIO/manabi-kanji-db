@@ -1,0 +1,453 @@
+{
+  "round": 42,
+  "date": "2026-12-17",
+  "excluded_count": 853,
+  "retained_count": 11,
+  "revised_count": 13,
+  "joyo_retained": "5/10",
+  "non_joyo_retained": "6/14",
+  "mean_score": 3.5,
+  "joyo_mean_score": 3.7,
+  "non_joyo_mean_score": 3.36,
+  "missed_joyo_parent_collapses": 1,
+  "five_of_five_characters": [
+    "歓",
+    "冶",
+    "沱"
+  ],
+  "summary": "Independent Round-42 strict competitive audit on 24 unseen kanji (10 Joyo + 14 Jinmeiyo/non-Joyo, post-Pass-204; 11/24 = 45.8% kept, 5/10 Joyo kept, 6/14 non-Joyo kept, mean 3.50, three 5/5 stories: 歓, 冶, 沱). Uncovered 1 missed clean Grade-2 Joyo parent collapse on 掴 (国, kvg:063b4-g2, currently lacking an approved visual-name label; 栽's 土 is blocked by nested split-part 戈 and is not a clean collapse), severe 4/10 under-binding on 烏 (leaving partial/variant Grade-2 鳥 kvg:070cf-g1 unbound), 3 live guard gaps in test_mnemonic_corpus.py (singular 'notebook' on 栞 alongside guarded 'notebooks', 'spirited' on 惹 alongside guarded 'spirit'/'spirits', and 'craftsperson' embedding 202-use 'person' on 空), plus DB visual-name / Kangxi-radical distractor pileups across 栽, 豊, 魂, 菜, 囂, 叭, 姜, and 韋.",
+  "revised_characters": [
+    "栽",
+    "空",
+    "豊",
+    "魂",
+    "菜",
+    "囂",
+    "栞",
+    "叭",
+    "姜",
+    "韋",
+    "烏",
+    "掴",
+    "惹"
+  ],
+  "retained_characters": [
+    "歓",
+    "路",
+    "拷",
+    "冶",
+    "追",
+    "箕",
+    "疹",
+    "舅",
+    "沱",
+    "釧",
+    "婉"
+  ],
+  "items": [
+    {
+      "character": "栽",
+      "kanji": "栽",
+      "grade": 8,
+      "isJoyo": true,
+      "targetGloss": "planting",
+      "gloss": "planting",
+      "cues": [
+        ["十", "ten"],
+        ["戈", "spear"],
+        ["木", "tree"],
+        ["戈", "spear"]
+      ],
+      "story": "After using an iron spear to mark ten even spots along the straight nursery row, the gardener begins planting young cherry trees in the loamy bed.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Optimal 10/10 binding (Grade-1 土 kvg:0683d-g2 cannot collapse cleanly because it encloses split-part 戈 part=1 s3, which must pair with 戈 part=2 s8-s10 as on 裁/載/哉/戴/截), but packs five active DB visual-name distractors into 26 words: 'using' (用, 6 uses), 'straight' (直, 5 uses), 'begins' (开, 3 uses), 'young' (若, 3 uses), and 'row' (並, 1 use), plus 'bed' (bed frame 丬) and 'iron' echoes.",
+      "recommendedFix": "Keep the 10/10 十+paired 戈+木 binding, strip all five DB visual-name hits ('using', 'straight', 'begins', 'young', 'row') plus 'bed'/'iron', and tighten the causal scene (e.g., 'Jabbing a bronze spear into ten spaced trenches along the orchard slope, the gardener finishes planting fresh cherry trees.')."
+    },
+    {
+      "character": "歓",
+      "kanji": "歓",
+      "grade": 8,
+      "isJoyo": true,
+      "targetGloss": "joy",
+      "gloss": "joy",
+      "cues": [
+        ["𠂉", "slanted cap"],
+        ["隹", "small bird"],
+        ["欠", "yawn"]
+      ],
+      "story": "When a singing small bird flutters beneath the host's festive slanted cap, his sleepy yawn breaks into cheers of pure joy.",
+      "score": 5,
+      "verdict": "keep",
+      "notes": "Publication-grade 14/15 maximal KanjiVG binding (s3 is ungrouped directly inside unnamed g1), visually faithful to slanted-cap-over-small-bird + yawn, vivid and natural 21-word causal scene, and zero DB visual-name or false-radical distractors."
+    },
+    {
+      "character": "路",
+      "kanji": "路",
+      "grade": 3,
+      "isJoyo": true,
+      "targetGloss": "route",
+      "gloss": "route",
+      "cues": [
+        ["各", "each"],
+        ["足", "foot"]
+      ],
+      "story": "Each footstep leaves a different print on the map. Follow the trail of muddy feet and you’ll find the route through the maze.",
+      "score": 4,
+      "verdict": "keep",
+      "notes": "Memorable, natural 13/13 scene with clean Grade-1 足 + Grade-4 各 split and zero concrete false-radical distractors; minor non-concrete DB-label touches ('you' 爾 [3 uses], 'Follow' 從 [1 use]), 'step' inside bound compound 'footstep', and slight quirk of footsteps leaving prints 'on the map' keep it at 4."
+    },
+    {
+      "character": "拷",
+      "kanji": "拷",
+      "grade": 8,
+      "isJoyo": true,
+      "targetGloss": "torture",
+      "gloss": "torture",
+      "cues": [
+        ["扌", "hand"],
+        ["考", "consider"]
+      ],
+      "story": "Pressing a harsh hand on the prisoner to force him to consider confessing inflicts brutal judicial torture.",
+      "score": 4,
+      "verdict": "keep",
+      "notes": "Crisp 17-word 9/9 scene with clean Grade-2 考 collapse and accurate 拷問 interrogation bridge uniting hand + consider -> torture; only a faint 1-use 'prisoner' (獄) touch and slightly formal phrasing keep it from 5/5."
+    },
+    {
+      "character": "空",
+      "kanji": "空",
+      "grade": 1,
+      "isJoyo": true,
+      "targetGloss": "empty",
+      "gloss": "empty",
+      "cues": [
+        ["穴", "hole"],
+        ["工", "craft"]
+      ],
+      "story": "Lowering a lantern into a dark hole, the craftsperson reveals an empty vaulted chamber painted pale azure.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Clean 8/8 Grade-1 split, but embeds 202-use Kangxi-radical 'person' (人/亻) inside compound 'craftsperson' (live compound guard gap alongside guarded 'person'/'persons'), adds 'dark' (冥, 1 use), leaves 'craft' (工) non-causal to 'empty', and awkwardly smuggles in 'sky' via unmotivated 'painted pale azure' inside a dark hole.",
+      "recommendedFix": "Drop 'craftsperson' (add to compound guard for 'person'), 'dark' (冥), and the unmotivated 'painted pale azure' flourish, and make craft (工) causally hollow out the hole (穴) so it is empty (e.g., 'With patient craft, the mason carves out a deep hole in the cliff until the chamber stands completely empty.')."
+    },
+    {
+      "character": "冶",
+      "kanji": "冶",
+      "grade": 8,
+      "isJoyo": true,
+      "targetGloss": "smelting",
+      "gloss": "smelting",
+      "cues": [
+        ["冫", "ice"],
+        ["台", "podium"]
+      ],
+      "story": "Like solid ice liquefying over an intense furnace blaze, heated ore pours cleanly into a mold resting on the foundry podium during smelting.",
+      "score": 5,
+      "verdict": "keep",
+      "notes": "Publication-grade 7/7 scene with clean Grade-2 台 collapse, etymologically grounded ice-liquefying -> smelting bridge, vivid foundry imagery, natural prose, and zero standalone DB visual-name or false-radical distractors."
+    },
+    {
+      "character": "豊",
+      "kanji": "豊",
+      "grade": 5,
+      "isJoyo": true,
+      "targetGloss": "bountiful",
+      "gloss": "bountiful",
+      "cues": [
+        ["曲", "bend"],
+        ["豆", "bean"]
+      ],
+      "story": "Plump heavy pods make the climbing bean vines bend nearly to the ground—a joyful promise that this autumn's harvest will be truly bountiful.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Clean 13/13 split and vivid bending-bean-vine metaphor, but packs five active DB visual-name distractors onto a core Grade-5 kanji: 'that' (其, 10 uses), 'heavy' (重, 8 uses), 'this' (此, 6 uses), 'autumn's' (秋, 3 uses, flagged in Rounds 39 & 41), and 'Plump' (太, 2 uses, flagged in Rounds 39 & 41).",
+      "recommendedFix": "Preserve the loaded bending-bean-vine metaphor while stripping all five DB visual-name hits ('Plump' 太, 'heavy' 重, 'that' 其, 'this' 此, 'autumn's' 秋) (e.g., 'Swollen pods make the climbing bean vines bend low over the furrow—a cheerful sign of a truly bountiful harvest.')."
+    },
+    {
+      "character": "追",
+      "kanji": "追",
+      "grade": 3,
+      "isJoyo": true,
+      "targetGloss": "chase",
+      "gloss": "chase",
+      "cues": [
+        ["𠂤", "pile up"],
+        ["⻌", "walk"]
+      ],
+      "story": "During his brisk walk beside the bakery, the apprentice spots a cheeky raccoon snatch a warm bun from the batch the baker starts to pile up on a tray, and sprints to chase it off.",
+      "score": 4,
+      "verdict": "keep",
+      "notes": "Lively, memorable 9/9 scene with clean 2-cue split and zero unbound DB visual-name distractors; at 35 words the nested clause ('from the batch the baker starts to pile up on a tray') is slightly winding, keeping it at a solid 4."
+    },
+    {
+      "character": "魂",
+      "kanji": "魂",
+      "grade": 8,
+      "isJoyo": true,
+      "targetGloss": "soul",
+      "gloss": "soul",
+      "cues": [
+        ["云", "say"],
+        ["鬼", "ghost"]
+      ],
+      "story": "A ghost can say my name in my grandfather’s voice. Then it tells me a secret only he knew. His soul has come to visit.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Clean 14/14 split and touching premise, but packs six active DB visual-name distractors into 25 words: 'grandfather’s' (embeds 5-use Kangxi radical 'father' 父), 'tells' (告, 5 uses), 'name' (名, 3 uses), 'knew' (知, 3 uses), 'voice' (声, 1 use), and 'come' (来, 1 use).",
+      "recommendedFix": "Preserve the poignant speaking-ghost premise while removing all six DB visual-name hits ('grandfather's' 父, 'name' 名, 'voice' 声, 'tells' 告, 'knew' 知, 'come' 来) (e.g., 'When a gentle ghost appears at dusk to say a lullaby only our late elder remembered, I realize his soul lingers nearby.')."
+    },
+    {
+      "character": "菜",
+      "kanji": "菜",
+      "grade": 4,
+      "isJoyo": true,
+      "targetGloss": "vegetable",
+      "gloss": "vegetable",
+      "cues": [
+        ["艹", "grass"],
+        ["采", "dice"]
+      ],
+      "story": "At the garden picnic, friends roll painted dice across the soft grass to pick which crisp vegetable goes into the soup pot next.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Clean 11/11 Grade-8 采 collapse, but introduces four active DB visual-name distractors on a core Grade-4 kanji—'next' (次, 6 uses), concrete 'friends' (朋 3 uses / 友 2 uses), and 'which' (孰, 2 uses)—plus 'garden' (echoes 12-use 'garden plot' 甫) and a slightly arbitrary picnic-game link.",
+      "recommendedFix": "Strip 'friends' (朋/友), 'which' (孰), 'next' (次), and 'garden' (甫) while keeping the playful grass+dice->vegetable image crisp (e.g., 'Picnickers toss lucky dice across the lush grass to choose a crisp vegetable for the simmering broth.')."
+    },
+    {
+      "character": "箕",
+      "kanji": "箕",
+      "grade": 9,
+      "isJoyo": false,
+      "targetGloss": "winnowing",
+      "gloss": "winnowing",
+      "cues": [
+        ["竹", "bamboo"],
+        ["其", "that"]
+      ],
+      "story": "Tossing harvested oats into the breeze with that shallow woven bamboo scoop separates the chaff cleanly—an afternoon of steady winnowing.",
+      "score": 4,
+      "verdict": "keep",
+      "notes": "Authentic, tactile 14/14 agricultural scene depicting an actual woven bamboo 箕 winnowing scoop with clean 2-cue split and exact gloss fit; minor 'separates' (釆, 6 uses) and buried 'afternoon' ('noon' 午, 4 uses) touches keep it at 4."
+    },
+    {
+      "character": "疹",
+      "kanji": "疹",
+      "grade": null,
+      "isJoyo": false,
+      "targetGloss": "Kanjipedia 疹 > 漢字一字 > 意味 > sense 1. Unnumbered meaning, eruptions on the skin; examples 発疹 and 湿疹",
+      "gloss": "rash",
+      "cues": [
+        ["疒", "sickness"],
+        ["彡", "short hair"]
+      ],
+      "story": "Parting the feverish patient's short hair along the nape during a mild viral sickness, the clinic nurse spots the telltale measles rash.",
+      "score": 4,
+      "verdict": "keep",
+      "notes": "Vivid, natural 22-word clinical scene matching both the Kanjipedia skin-eruption sense and KANJIDIC 'measles' gloss, with maximal 8/10 KanjiVG binding (s6-s7 are ungrouped inside unnamed g2) and zero standalone DB visual-name hits; slightly observational 'short hair' link and 8/10 KanjiVG ceiling keep it at 4."
+    },
+    {
+      "character": "舅",
+      "kanji": "舅",
+      "grade": null,
+      "isJoyo": false,
+      "targetGloss": "father-in-law",
+      "gloss": "father-in-law",
+      "cues": [
+        ["臼", "mortar"],
+        ["男", "male"]
+      ],
+      "story": "Pounding festive mochi at the oak mortar, the jovial senior male of the groom’s family welcomes the bride as her father-in-law.",
+      "score": 4,
+      "verdict": "keep",
+      "notes": "Warm, culturally authentic 13/13 scene with clean Grade-8 臼 + Grade-1 男 split and zero unbound DB visual-name hits ('father' is inherent in 'father-in-law'); 'mortar' is scenic rather than strictly causal (with mild 'oak' wood echo), keeping it at a strong 4."
+    },
+    {
+      "character": "囂",
+      "kanji": "囂",
+      "grade": null,
+      "isJoyo": false,
+      "targetGloss": "noisy",
+      "gloss": "noisy",
+      "cues": [
+        ["口", "mouth"],
+        ["口", "mouth"],
+        ["頁", "head"],
+        ["口", "mouth"],
+        ["口", "mouth"]
+      ],
+      "story": "In the narrow two-story bazaar alley, two shouting mouths lean from upper balconies above his aching head while two more yell from low stalls below, making the market unbearably noisy.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Clever 21/21 spatial geometry matching all four mouths around the head, but repeats 30-use DB visual-name 'two' (二) three times ('two-story', 'two shouting mouths', 'two more') alongside concrete 'market' (市, 3 uses), 'above' (上, 3 uses), and 'below' (下, 2 uses).",
+      "recommendedFix": "Preserve the 2-over-head-over-2 spatial layout while replacing all three instances of 'two' (二) plus 'market' (市), 'above' (上), and 'below' (下) (e.g., 'In a cramped bazaar alley, a pair of shouting mouths lean from overhanging balconies past his aching head while another pair yell from cramped stalls underneath, making the din unbearably noisy.')."
+    },
+    {
+      "character": "栞",
+      "kanji": "栞",
+      "grade": 9,
+      "isJoyo": false,
+      "targetGloss": "bookmark",
+      "gloss": "bookmark",
+      "cues": [
+        ["干", "dry"],
+        ["干", "dry"],
+        ["木", "tree"]
+      ],
+      "story": "Pressing a pair of dry autumn leaves from a maple tree flat inside a notebook turns them into a cherished bookmark.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Charming 10/10 pressed-leaves conceit (幵 has no visual label), but introduces five active DB visual-name distractors: 'notebook' (embeds guarded 'book' 本—live singular guard gap in test_mnemonic_corpus.py, which guards plural 'notebooks' but omits singular 'notebook'), 'turns' (番, 8 uses), 'inside' (内, 4 uses), 'autumn' (秋, 3 uses), and 'flat' (平, 3 uses).",
+      "recommendedFix": "Drop 'notebook' (and add singular 'notebook' -> 'book' to high_risk alongside 'notebooks'), 'turns' (番), 'inside' (内), 'autumn' (秋), and 'flat' (平) while keeping the pressed-leaves bookmark scene (e.g., 'Pressing a pair of crisp dry leaves from a maple tree snugly between parchment sheets crafts a cherished bookmark.')."
+    },
+    {
+      "character": "沱",
+      "kanji": "沱",
+      "grade": null,
+      "isJoyo": false,
+      "targetGloss": "flowing of tears",
+      "gloss": "flowing of tears",
+      "cues": [
+        ["氵", "water"],
+        ["它", "other"]
+      ],
+      "story": "As glistening water spills down one cheek and then the other, the grieving poet writes of an unstoppable flowing of tears.",
+      "score": 5,
+      "verdict": "keep",
+      "notes": "Publication-grade 8/8 scene that turns the difficult abstract cue 'other' (它) into an effortless, poetic, visually exact pair ('one cheek and then the other') causally tied to 'flowing of tears', with zero DB visual-name or false-radical distractors."
+    },
+    {
+      "character": "釧",
+      "kanji": "釧",
+      "grade": 9,
+      "isJoyo": false,
+      "targetGloss": "bracelet",
+      "gloss": "bracelet",
+      "cues": [
+        ["金", "metal"],
+        ["川", "river"]
+      ],
+      "story": "I plunge my arm into the river and feel a cold metal ring slide onto my wrist. I’ve found my lost bracelet.",
+      "score": 4,
+      "verdict": "keep",
+      "notes": "Ultra-vivid, tactile 11/11 sensory scene with clean Grade-1 金 + 川 split and zero concrete false-radical distractors; minor first-person 'I' (吾, 3 uses) and 'arm' (1-use 'arms' 戉) touches keep it at a strong 4."
+    },
+    {
+      "character": "叭",
+      "kanji": "叭",
+      "grade": null,
+      "isJoyo": false,
+      "targetGloss": "open",
+      "gloss": "open",
+      "cues": [
+        ["口", "mouth"],
+        ["八", "eight"]
+      ],
+      "story": "Eight singers open their mouths together. The conductor waits a whole beat before letting a sound out.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Crisp 5/5 choir premise with clean Grade-1 口 + 八 split, but packs four active DB visual-name distractors into 17 words: 'together' (共, 11 uses), Grade-1 concrete/sensory 'sound' (音, 9 uses), 'before' (前, 4 uses), and 'whole' (全, 2 uses).",
+      "recommendedFix": "Preserve the eight-singers premise while dropping 'together' (共), 'sound' (音), 'before' (前), and 'whole' (全) (e.g., 'Eight choir singers open their mouths in unison, holding their breath until the conductor signals the opening note.')."
+    },
+    {
+      "character": "姜",
+      "kanji": "姜",
+      "grade": null,
+      "isJoyo": false,
+      "targetGloss": "ginger",
+      "gloss": "ginger",
+      "cues": [
+        ["羊", "sheep"],
+        ["女", "woman"]
+      ],
+      "story": "A woman grates fresh ginger for tea. Her sheep sniffs the spicy root, sneezes, and dives muzzle-first into the wool basket.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Hilarious, memorable 9/9 scene with clean Grade-3 羊 + Grade-1 女 split, but introduces visually confusable Kangxi-radical distractor 'spicy' (辛, 7 uses—shares stacked-bars-over-stem shape with bound 羊!) plus Grade-1 'first' (先, 3 uses) in 'muzzle-first'.",
+      "recommendedFix": "Keep the sneezing-sheep comedy while swapping confusable 'spicy' (辛) and 'muzzle-first' ('first' 先) (e.g., 'A woman grates fresh ginger for tea; her sheep sniffs the pungent root, sneezes, and buries its muzzle deep in the fleece basket.')."
+    },
+    {
+      "character": "韋",
+      "kanji": "韋",
+      "grade": null,
+      "isJoyo": false,
+      "targetGloss": "tanned leather radical (no. 178)",
+      "gloss": "tanned leather",
+      "cues": [
+        ["口", "mouth"]
+      ],
+      "story": "I squeeze the mouth of the pouch shut. The tanned leather is so soft and supple that I can fold it into my palm.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Maximal 3/10 (30%) KanjiVG sub-component binding (g1 s1-s3 and g2 s7-s10 lack element tags; Kangxi radical 178 韋 is not in allowed_root_self_bindings), leaves 70% of strokes visually unanchored, and carries three active DB visual-name distractors: 'that' (其, 10 uses), 'fold' (折, 3 uses, flagged in Rounds 40 & 41), and doubled 'I' (吾, 3 uses), plus 'palm' (手 echo).",
+      "recommendedFix": "Drop 'that' (其), 'fold' (折), 'I' (吾), and 'palm' while vividly anchoring the drawstring mouth inside the supple tanned leather satchel (e.g., 'Cinching the tight mouth of a supple tanned leather satchel lets the traveler tuck it neatly inside a pocket.')."
+    },
+    {
+      "character": "烏",
+      "kanji": "烏",
+      "grade": 9,
+      "isJoyo": false,
+      "targetGloss": "crow",
+      "gloss": "crow",
+      "cues": [
+        ["灬", "fire"]
+      ],
+      "story": "A glossy ebony crow lets out a hoarse caw as it hops boldly beside the crackling embers, stealing dropped scraps straight from the edge of the glowing fire.",
+      "score": 2,
+      "verdict": "revise",
+      "notes": "Severely under-bound at 4/10 strokes (40%): binds only 灬 ('fire') and leaves 6/10 strokes—including KanjiVG kvg:070cf-g1 (element='鳥', Grade-2 Joyo, partial='true', variant='true', spanning all 10/10 strokes, parallel to 99 approved stories like 島 binding partial='true' groups)—unbound, forcing an arbitrary crow-beside-fire link. Also carries 34-use Kangxi-radical 'dropped' (丶) and 5-use 'straight' (直).",
+      "recommendedFix": "Upgrade binding from 4/10 灬 ('fire') to 10/10 kvg:070cf-g1 (鳥 'bird', partial='true', variant='true'), drop 'dropped' (丶) and 'straight' (直), and craft the iconic 'glossy jet-black bird whose eye vanishes into pitch-dark plumage—a crow' mnemonic."
+    },
+    {
+      "character": "掴",
+      "kanji": "掴",
+      "grade": null,
+      "isJoyo": false,
+      "targetGloss": "grasp",
+      "gloss": "grasp",
+      "cues": [
+        ["扌", "hand"],
+        ["囗", "courtyard"],
+        ["玉", "jade"],
+        ["囗", "courtyard"]
+      ],
+      "story": "Stepping into the quiet gallery courtyard, the jeweler reaches one swift hand across the velvet tray to close his fingers in a firm grasp around the carved jade ring.",
+      "score": 2,
+      "verdict": "revise",
+      "notes": "Missed clean Grade-2 Joyo parent collapse: KanjiVG kvg:063b4-g2 is exact, non-partial, non-variant 国 (8/8 right-side strokes), currently split into 3 occurrences (囗 part=1 + 玉 + 囗 part=2) only because 国 lacks an approved visual-name label (adding visual-u56fd-country also collapses 椢). Also treats 'courtyard' as non-causal wallpaper, is wordy (29 words), and carries 27-use Kangxi-radical 'Stepping' (彳) and 'reaches' (及, 4 uses).",
+      "recommendedFix": "Create approved Grade-2 Joyo visual-name label visual-u56fd-country ('country') for 国, collapse 掴 from 4 occurrences / 3 cues to 2 cues (扌 'hand' + 国 'country', 11/11 strokes), drop 'Stepping' (彳) and 'reaches' (及), and write a crisp hand+country->grasp scene (e.g., 'An ambitious ruler clenches a conquering hand over the frontier map, determined to hold the entire country in his grasp.')."
+    },
+    {
+      "character": "婉",
+      "kanji": "婉",
+      "grade": null,
+      "isJoyo": false,
+      "targetGloss": "graceful",
+      "gloss": "graceful",
+      "cues": [
+        ["女", "woman"],
+        ["宛", "address"]
+      ],
+      "story": "Inscribing a neat calligraphy address on the invitation fan, the poised woman moves with serene, graceful elegance.",
+      "score": 4,
+      "verdict": "keep",
+      "notes": "Refined, cohesive 17-word 11/11 scene with clean Grade-8 宛 collapse and natural woman+address->graceful bridge; sole minor 3-use verb 'moves' (動) keeps it at 4."
+    },
+    {
+      "character": "惹",
+      "kanji": "惹",
+      "grade": 9,
+      "isJoyo": false,
+      "targetGloss": "attract",
+      "gloss": "attract",
+      "cues": [
+        ["若", "young"],
+        ["心", "heart"]
+      ],
+      "story": "A spirited young musician's heartfelt melody warms every listener's heart and is sure to attract a cheering crowd.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Clean 12/12 Grade-6 若 collapse, but introduces unbound Kangxi-radical distractor 'spirited' (气 'spirit', 4 uses—live guard gap in test_mnemonic_corpus.py, which guards 'spirit'/'spirits' but omits 'spirited'), Grade-2 'every' (毎, 7 uses), 'musician's' ('music' 樂, 3 uses), and redundant 'heartfelt ... heart' doubling.",
+      "recommendedFix": "Drop 'spirited' (add 'spirited' -> 'spirit' to high_risk), 'every' (毎), and 'musician's' (樂), and fix the 'heartfelt ... heart' repetition (e.g., 'A talented young violinist plays a tender melody that melts each listener's heart and is sure to attract a cheering crowd.')."
+    }
+  ]
+}
