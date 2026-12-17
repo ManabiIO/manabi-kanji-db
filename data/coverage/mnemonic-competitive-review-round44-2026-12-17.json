@@ -1,0 +1,584 @@
+{
+  "round": 44,
+  "date": "2026-12-17",
+  "base_commit": "e073bd80",
+  "prior_excluded_count": 902,
+  "summary": {
+    "total": 24,
+    "kept": 8,
+    "revise": 16,
+    "keep_rate": 0.3333,
+    "mean_score": 3.5417,
+    "joyo_total": 10,
+    "joyo_kept": 3,
+    "joyo_keep_rate": 0.3,
+    "joyo_mean_score": 3.4,
+    "five_star_kanji": [
+      "際",
+      "刎",
+      "樽",
+      "粥",
+      "你"
+    ],
+    "missed_joyo_collapses": [],
+    "guard_gaps": [
+      {
+        "term": "plating/plated",
+        "base_label": "plate",
+        "forms": ["皿"],
+        "kind": "missing_inflection_of_guarded_term",
+        "caught_in": ["能"],
+        "corpus_unbound_count": 1
+      },
+      {
+        "term": "mistaken/mistaking",
+        "base_label": "mistake",
+        "forms": ["非"],
+        "kind": "missing_inflection_of_guarded_term",
+        "caught_in": ["蝦"],
+        "corpus_unbound_count": 2
+      },
+      {
+        "term": "walking/walked",
+        "base_label": "walk",
+        "forms": ["辶", "⻌"],
+        "kind": "missing_inflection_of_guarded_term",
+        "caught_in": ["謗"],
+        "corpus_unbound_count": 8
+      },
+      {
+        "term": "courtyard/courtyards",
+        "base_label": "courtyard",
+        "forms": ["囗"],
+        "kind": "unguarded_active_visual_label",
+        "caught_in": ["彷"],
+        "corpus_unbound_count": 68
+      },
+      {
+        "term": "drop/drops",
+        "base_label": "drop",
+        "forms": ["丶"],
+        "kind": "unguarded_active_visual_label",
+        "caught_in": ["臥"],
+        "corpus_unbound_count": 52
+      },
+      {
+        "term": "step/steps",
+        "base_label": "step",
+        "forms": ["彳"],
+        "kind": "unguarded_active_visual_label",
+        "caught_in": ["臥"],
+        "corpus_unbound_count": 67
+      },
+      {
+        "term": "blade/blades",
+        "base_label": "blade",
+        "forms": ["刃"],
+        "kind": "unguarded_active_visual_label",
+        "caught_in": ["鋭"],
+        "corpus_unbound_count": 18
+      },
+      {
+        "term": "old",
+        "base_label": "old",
+        "forms": ["古"],
+        "kind": "unguarded_active_visual_label",
+        "caught_in": ["鋭"],
+        "corpus_unbound_count": 19
+      },
+      {
+        "term": "market/markets",
+        "base_label": "market",
+        "forms": ["市"],
+        "kind": "unguarded_active_visual_label",
+        "caught_in": ["庶"],
+        "corpus_unbound_count": 25
+      },
+      {
+        "term": "three",
+        "base_label": "three",
+        "forms": ["三"],
+        "kind": "unguarded_active_visual_label",
+        "caught_in": ["斤"],
+        "corpus_unbound_count": 22
+      },
+      {
+        "term": "sweet",
+        "base_label": "sweet",
+        "forms": ["甘"],
+        "kind": "unguarded_active_visual_label",
+        "caught_in": ["茉"],
+        "corpus_unbound_count": 11
+      },
+      {
+        "term": "stem/stems",
+        "base_label": "stem",
+        "forms": ["啇"],
+        "kind": "unguarded_active_visual_label",
+        "caught_in": ["茉"],
+        "corpus_unbound_count": 16
+      },
+      {
+        "term": "branch/branches",
+        "base_label": "branch",
+        "forms": ["𠂢"],
+        "kind": "unguarded_active_visual_label",
+        "caught_in": ["攫"],
+        "corpus_unbound_count": 25
+      },
+      {
+        "term": "guest/guests",
+        "base_label": "guest",
+        "forms": ["賓"],
+        "kind": "unguarded_active_visual_label",
+        "caught_in": ["堂"],
+        "corpus_unbound_count": 34
+      },
+      {
+        "term": "lane/lanes",
+        "base_label": "lane",
+        "forms": ["巷"],
+        "kind": "unguarded_active_visual_label",
+        "caught_in": ["彷"],
+        "corpus_unbound_count": 33
+      },
+      {
+        "term": "volume/volumes",
+        "base_label": "volume",
+        "forms": ["卷"],
+        "kind": "unguarded_active_visual_label",
+        "caught_in": ["耐"],
+        "corpus_unbound_count": 3
+      },
+      {
+        "term": "heavy",
+        "base_label": "heavy",
+        "forms": ["重"],
+        "kind": "unguarded_active_visual_label",
+        "caught_in": ["耐"],
+        "corpus_unbound_count": 75
+      },
+      {
+        "term": "shade/shades",
+        "base_label": "shade",
+        "forms": ["陰"],
+        "kind": "unguarded_active_visual_label",
+        "caught_in": ["槻"],
+        "corpus_unbound_count": 36
+      },
+      {
+        "term": "not a single ... <cue>",
+        "base_label": "negated_cues regex gap",
+        "forms": ["言"],
+        "kind": "negated_cue_framing_gap",
+        "caught_in": ["謐"],
+        "corpus_unbound_count": null
+      }
+    ]
+  },
+  "items": [
+    {
+      "kanji": "鋭",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["金 (metal)", "兌 (exchange)"],
+      "strengths": [
+        "100% stroke coverage (15/15) with clean 2-part collapse.",
+        "Vivid chef-cleaver-slicing-paper visual lands 'sharp' memorably."
+      ],
+      "issues": [
+        "High-confusion false-radical distractor 'blade' (active visual-name label for 刃) in a sharpness/metal kanji risks confusing 鋭 with 刃/剣.",
+        "Unbound active visual-name label 'old' (古, 13 corpus uses).",
+        "Mild redundancy in 'Trading in ... in exchange for'."
+      ],
+      "suggested_fix_direction": "Replace 'dull old cleaver' and 'blade' with non-distractor cutlery wording and trim 'Trading in ... in exchange for'."
+    },
+    {
+      "kanji": "際",
+      "grade": 5,
+      "is_joyo": true,
+      "score": 5,
+      "verdict": "keep",
+      "cues": ["⻖ (hill)", "祭 (ritual)"],
+      "strengths": [
+        "100% stroke coverage (14/14) cleanly collapsed onto Jōyō parent 祭.",
+        "Tight (20 words), atmospheric solstice-torch scene makes 'hill' + 'ritual' -> 'edge' effortless to visualize.",
+        "Zero concrete false-radical distractors."
+      ],
+      "issues": [],
+      "suggested_fix_direction": null
+    },
+    {
+      "kanji": "耐",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["而 (and yet)", "寸 (inch)"],
+      "strengths": [
+        "100% stroke coverage (9/9) with natural integration of abstract cue 'and yet' alongside concrete 'inch'.",
+        "Cleverly evokes both '-proof' and 'enduring'."
+      ],
+      "issues": [
+        "Three unguarded active visual-name labels appear unbound: 'heavy' (重, 8 uses), 'full' (畐, 9 uses), and 'volumes' (卷 = volume).",
+        "Ending '—proof of their quiet, enduring resilience' is slightly padded and tautological ('enduring resilience')."
+      ],
+      "suggested_fix_direction": "Swap 'heavy ... full ... stacked volumes' for leak-free concrete weight and end crisply on 'enduring' without abstract padding."
+    },
+    {
+      "kanji": "庶",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["广 (shelter)", "廿 (twenty)", "灬 (fire)"],
+      "strengths": [
+        "100% stroke coverage (11/11) with optimal 3-part decomposition (no Jōyō parent available).",
+        "Warm, human, etymologically resonant scene tying 'shelter', 'twenty', and 'fire' to 'commoner'."
+      ],
+      "issues": [
+        "Concrete false-radical distractor 'market' (市, active visual-name label) directly modifies 'shelter' (广), inviting learners to imagine 市 inside 广.",
+        "'hearth' sits visually/phonetically close to guarded radical 'heart' (心), and 'every' (毎) appears unbound."
+      ],
+      "suggested_fix_direction": "Change 'market shelter' to 'communal shelter' or 'roadside shelter' and 'hearth fire' to 'cooking fire' or 'coal fire' while keeping the warm broth-sharing scene."
+    },
+    {
+      "kanji": "斤",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["斤 (ax)"],
+      "strengths": [
+        "Smart pedagogical target selection ('counter for loaves of bread', the primary modern Japanese learner usage) bridging cleanly from primitive cue 'ax'.",
+        "100% stroke coverage (4/4), allowed root self-binding primitive."
+      ],
+      "issues": [
+        "Unbound active visual-name labels 'three' (三, 10 uses, repeated twice) and 'whole' (全) risk suggesting extra components in a 4-stroke primitive.",
+        "Choppy three-sentence phrasing repeats 'ax', 'slip', 'three', and 'loaf/loaves' unnecessarily.",
+        "'sandwich bread' narrows the gloss awkwardly and never lands 'counter' cleanly as a noun."
+      ],
+      "suggested_fix_direction": "Condense into one punchy, concrete bakery sentence (without 'three'/'whole'/'handles') where stamping a tiny ax mark on a bakery tally serves as the counter for loaves of bread."
+    },
+    {
+      "kanji": "窃",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["穴 (hole)", "切 (cut)"],
+      "strengths": [
+        "100% stroke coverage (9/9) cleanly collapsed onto Jōyō parent 切.",
+        "Direct, memorable burglar scene connecting 'hole' + 'cut' to 'steal'."
+      ],
+      "issues": [
+        "Jarring, nonsensical collocation 'vault canvas' (vaults are steel/concrete, not canvas).",
+        "Reversed chronological sequence ('Slipping through a hidden hole ... after making a neat cut' puts entry before cutting).",
+        "Unbound active visual-name label 'inside' (内, 4 uses)."
+      ],
+      "suggested_fix_direction": "Order chronologically with a real cuttable barrier (e.g., making a neat cut to carve a hidden hole in the gallery tarp/tent, the burglar slips in to steal the jewels) and drop 'inside'."
+    },
+    {
+      "kanji": "能",
+      "grade": 5,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["厶 (private)", "月 (flesh)", "匕 (spoon)", "匕 (spoon)"],
+      "strengths": [
+        "100% stroke coverage (10/10) with optimal 4-part structure (䏍 retired, right side unnamed in KanjiVG).",
+        "Deftly distinguishes both duplicated 'spoon' cues ('tasting spoon' and 'second serving spoon') inside a unified culinary scene."
+      ],
+      "issues": [
+        "Clear permanent-guard inflection gap: 'plating' (verb form of guarded active radical 'plate' 皿, 21 uses — literally the only unbound 'plating/plated' story in the entire 3,636-kanji corpus).",
+        "Unbound active visual-name label 'tender' (柔, 2 uses)."
+      ],
+      "suggested_fix_direction": "Replace 'plating the glaze' with 'drizzling the glaze' and swap 'tender flesh' to 'seared flesh'; add 'plating'/'plated' to the permanent guard."
+    },
+    {
+      "kanji": "旨",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["匕 (spoon)", "日 (sun)"],
+      "strengths": [
+        "100% stroke coverage (6/6) with clean 2-part structure.",
+        "Concise (17 words), sensory contrast ('amber sun warmth' vs 'chilled sorbet') that lands cleanly on 'delicious'.",
+        "Zero false-radical distractors ('delicious' is target-inherent)."
+      ],
+      "issues": [
+        "Minor: 'swirls amber sun warmth' is slightly figurative rather than hyper-concrete, keeping it a strong 4 rather than 5."
+      ],
+      "suggested_fix_direction": null
+    },
+    {
+      "kanji": "蔽",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["艹 (grass)", "敝 (worn-out)"],
+      "strengths": [
+        "100% stroke coverage (15/15) with clean 2-part collapse.",
+        "Concrete, realistic overgrown-post imagery makes 'grass' + 'worn-out' -> 'cover' effortless.",
+        "Zero high-risk distractors ('cover' is target-inherent)."
+      ],
+      "issues": [
+        "Minor: 'shoots up' uses verb inflection of 1-use label 'shoot' (射), and 'grass ... dense weeds' mildly doubles vegetation imagery."
+      ],
+      "suggested_fix_direction": null
+    },
+    {
+      "kanji": "堂",
+      "grade": 5,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["尚 (esteem)", "土 (soil)"],
+      "strengths": [
+        "100% stroke coverage (11/11) cleanly collapsed onto Jōyō parent 尚.",
+        "Stately civic setting naturally links 'soil' + 'esteem' to 'hall'."
+      ],
+      "issues": [
+        "Unbound concrete active visual-name label 'guest' (賓) plus 'wide' (曼, 6 uses), 'raised' (育), and 'every' (毎).",
+        "'timber' introduces wood imagery (木) into a wood-less kanji (尚+土).",
+        "Buries the target meaning 'hall' mid-clause instead of landing cleanly on it."
+      ],
+      "suggested_fix_direction": "Remove 'timber', 'guest', 'wide', and 'raised' and land directly on 'civic hall'."
+    },
+    {
+      "kanji": "肛",
+      "grade": null,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["月 (flesh)", "工 (craft)"],
+      "strengths": [
+        "100% stroke coverage (7/7) with clean 2-part structure.",
+        "Tasteful, witty, memorable medical-sculptor angle avoids juvenile crudeness while making 'craft' + 'flesh' -> 'anus' stick effortlessly.",
+        "Zero concrete false-radical distractors."
+      ],
+      "issues": [
+        "Minor: slightly wordy at 25 words ('meticulous anatomical craft ... accurately depict')."
+      ],
+      "suggested_fix_direction": null
+    },
+    {
+      "kanji": "刎",
+      "grade": null,
+      "is_joyo": false,
+      "score": 5,
+      "verdict": "keep",
+      "cues": ["勿 (must not)", "刂 (knife)"],
+      "strengths": [
+        "100% stroke coverage (6/6) with clean 2-part structure.",
+        "Playful, concrete stage-rehearsal scene turns abstract 'must not' + 'knife' into an unforgettable, classroom-safe hook for 'decapitate'.",
+        "Zero false-radical distractors."
+      ],
+      "issues": [],
+      "suggested_fix_direction": null
+    },
+    {
+      "kanji": "攫",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["扌 (hand)", "目 (eye)", "目 (eye)", "隹 (small bird)", "又 (again)"],
+      "strengths": [
+        "100% stroke coverage (23/23) with optimal 5-part decomposition.",
+        "Masterful, gripping chronological narrative weaving all 5 cues into one coherent scene."
+      ],
+      "issues": [
+        "Unbound concrete active visual-name distractor 'branch' (𠂢, 2 uses) in a dense 23-stroke kanji.",
+        "Minor: 'first' (先) appears unbound and 'chick' echoes 'small bird'."
+      ],
+      "suggested_fix_direction": "Swap 'perched on a branch' to 'perched on a bough/ledge' and 'on his first swipe' to 'on his initial swipe' (already addressed in Pass 218)."
+    },
+    {
+      "kanji": "樽",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 5,
+      "verdict": "keep",
+      "cues": ["木 (tree)", "尊 (revered)"],
+      "strengths": [
+        "100% stroke coverage (16/16) cleanly collapsed onto Jōyō parent 尊.",
+        "Tight (18 words), sensory, culturally authentic cedar-stave sake barrel scene.",
+        "Zero concrete false-radical distractors."
+      ],
+      "issues": [],
+      "suggested_fix_direction": null
+    },
+    {
+      "kanji": "臥",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["人 (person)", "臣 (retainer)"],
+      "strengths": [
+        "100% stroke coverage (9/9) with clean 2-part structure.",
+        "Historically fitting feudal-humility scene links 'retainer' and 'person' to 'lie prostrate'."
+      ],
+      "issues": [
+        "Two major high-frequency unguarded active visual-name radical leaks in one sentence: 'steps' (彳 = step, 27 uses) and 'drops' (丶 = drop, 34 uses).",
+        "Three additional unbound active labels: 'visiting' (參), 'utmost' (最), and 'past' (去, 6 uses).",
+        "Awkwardly splits one referent across 'visiting envoy' and 'honored person', and buries 'lie prostrate' mid-sentence."
+      ],
+      "suggested_fix_direction": "Unify the referent into 'honored person', replace 'drops low' and 'steps gracefully past', and land directly on 'lie prostrate'."
+    },
+    {
+      "kanji": "謗",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["言 (word)", "旁 (side by side)"],
+      "strengths": [
+        "100% stroke coverage (17/17) cleanly collapsed onto Jōyō parent 旁.",
+        "Sharp, concrete social scenario linking 'side by side' + 'word' to 'slander'."
+      ],
+      "issues": [
+        "Glaring guard-gap distractor leak as the very first word: 'Walking' (inflection of guarded high-frequency radical 'walk' 辶/⻌, 78 uses).",
+        "Mild echo in 'with a rival ... that rival’s reputation'."
+      ],
+      "suggested_fix_direction": "Replace 'Walking side by side' with 'Sitting side by side', swap the second 'rival’s' to 'their', and add 'walking'/'walked' to the permanent guard."
+    },
+    {
+      "kanji": "茉",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["艹 (grass)", "末 (tip)"],
+      "strengths": [
+        "100% stroke coverage (8/8) cleanly collapsed onto Jōyō parent 末.",
+        "Evocative botanical perfume imagery lands squarely on 'jasmine'."
+      ],
+      "issues": [
+        "Two concrete unguarded active visual-name leaks: 'Sweet' (甘, 10 uses, opening word) and 'stem' (啇, 6 uses, concrete plant part right beside 'grass').",
+        "Also uses unbound 'opening' (昜, 9 uses) and 'above' (上, 3 uses)."
+      ],
+      "suggested_fix_direction": "Replace with leak-free wording: 'Fragrant pale blossoms unfurling at the slender tip of a climbing vine over garden grass release the unmistakable perfume of jasmine.'"
+    },
+    {
+      "kanji": "蝦",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["虫 (insect)", "叚 (false)"],
+      "strengths": [
+        "100% stroke coverage (15/15) with clean 2-part collapse.",
+        "Gorgeous, razor-sharp tide-pool imagery ('flicks its fanned tail and darts backward—a translucent pink shrimp') — otherwise a 5-star card."
+      ],
+      "issues": [
+        "Permanent-guard inflection gap as the opening word: 'Mistaken' (inflection of guarded label 'mistake' 非 — 1 of only 2 unbound 'mistaken/mistaking' stories corpus-wide).",
+        "Unbound active visual-name label 'first' (先, 3 uses)."
+      ],
+      "suggested_fix_direction": "Swap 'Mistaken at first glance' to 'Confused at a glance' while keeping the tide-pool imagery intact; add 'mistaken'/'mistaking' to the permanent guard."
+    },
+    {
+      "kanji": "彷",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["方 (direction)", "彳 (step)"],
+      "strengths": [
+        "100% stroke coverage (7/7) with clean 2-part structure.",
+        "Clever spinning-compass-needle image ties 'step' + 'direction' seamlessly to 'wander'."
+      ],
+      "issues": [
+        "Major unguarded concrete radical leak: 'courtyards' (囗 = courtyard, 36 corpus uses!) right at the memorable final word.",
+        "Additional concrete unbound active visual-name noun 'lanes' (巷 = lane), plus 'Following' (從) and 'settles' (就)."
+      ],
+      "suggested_fix_direction": "Replace 'Following each unhurried step ... settles ... unfamiliar lanes and quiet courtyards' with leak-free nouns (alleys and quiet plazas)."
+    },
+    {
+      "kanji": "齬",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["齒 (tooth)", "吾 (I)"],
+      "strengths": [
+        "100% stroke coverage (22/22) with clean 2-part structure.",
+        "Makes the abstract pronoun cue 'I' (吾) physical by having the speaker point at themselves."
+      ],
+      "issues": [
+        "Stiff, unnatural dialogue ('That’s me—I am the one with irregular teeth') and odd premise.",
+        "Heavy pronoun clutter ('I ... myself ... me—I') and unbound active labels 'say' (云, 8 uses), 'straight' (直, 5 uses), plus 'myself' echoing guarded 'self' (己)."
+      ],
+      "suggested_fix_direction": "Ground 'I' + 'tooth' in a natural first-person scene without stiff dialogue or 'say'/'straight'/'myself'."
+    },
+    {
+      "kanji": "謐",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["言 (word)", "必 (certain)", "皿 (plate)"],
+      "strengths": [
+        "100% stroke coverage (17/17) with optimal 3-part structure.",
+        "Serene, cohesive tea-room setting."
+      ],
+      "issues": [
+        "Sneaky negated-cue framing: 'so not a single clink or spoken word disturbs the tea room' makes bound cue 'word' (言) ABSENT from the scene while slipping past the automated negated_cues regex.",
+        "Unbound active visual-name labels 'single' (単/單, 7 uses) and 'every' (毎)."
+      ],
+      "suggested_fix_direction": "Frame 'word' (言) positively and expand the negated_cues regex to catch 'not a (?:single )?... <cue>'."
+    },
+    {
+      "kanji": "槻",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["木 (tree)", "規 (standard)"],
+      "strengths": [
+        "100% stroke coverage (15/15) cleanly collapsed onto Jōyō parent 規."
+      ],
+      "issues": [
+        "Generic, interchangeable phrasing with zero Zelkova-specific visual hook.",
+        "Echoes 'tree' twice ('hardwood tree ... Zelkova tree').",
+        "Unbound active visual-name labels 'shades' (陰 = shade) and 'prized' (賞 = prize)."
+      ],
+      "suggested_fix_direction": "Eliminate the 'tree ... tree' echo and 'shades'/'prized', and add a distinctive Zelkova (keyaki) visual detail—e.g., its iconic fan-shaped crown and shrine-pillar grain setting the craft standard."
+    },
+    {
+      "kanji": "粥",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 5,
+      "verdict": "keep",
+      "cues": ["弓 (archery bow)", "米 (rice)", "弓 (archery bow)"],
+      "strengths": [
+        "100% stroke coverage (12/12) with optimal 3-part structure.",
+        "Superb geometric fidelity to the actual glyph symmetry (弓-米-弓).",
+        "Zero concrete false-radical distractors; warm, concrete recall of 'rice gruel'."
+      ],
+      "issues": [],
+      "suggested_fix_direction": null
+    },
+    {
+      "kanji": "你",
+      "grade": null,
+      "is_joyo": false,
+      "score": 5,
+      "verdict": "keep",
+      "cues": ["亻 (person)", "尔 (tassel)"],
+      "strengths": [
+        "100% stroke coverage (7/7) with clean 2-part structure.",
+        "Snappy, funny, culturally grounded Mandarin-teacher visual that lands 'you!' with instant recall.",
+        "Zero false-radical distractors ('you' is target-inherent)."
+      ],
+      "issues": [],
+      "suggested_fix_direction": null
+    }
+  ]
+}
