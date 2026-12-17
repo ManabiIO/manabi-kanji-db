@@ -626,6 +626,7 @@ class CorpusScreenTests(unittest.TestCase):
             "rush", "rushes", "stern", "level", "levels", "delicate",
             "temple", "temples", "instant", "build", "builds", "imperial",
             "dawn", "dawns", "light", "lights", "basin", "basins",
+            "hall", "halls", "tip", "tips", "season", "seasons",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -861,6 +862,7 @@ class CorpusScreenTests(unittest.TestCase):
             "rushes": "rush", "levels": "level",
             "temples": "temple", "builds": "build",
             "dawns": "dawn", "lights": "light", "basins": "basin",
+            "halls": "hall", "tips": "tip", "seasons": "season",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -900,6 +902,7 @@ class CorpusScreenTests(unittest.TestCase):
             "坦夷微"
             "刹勅即寺建朕構築詔詣"
             "光旦曙炯燭麩"
+            "堂季末殿節"
         )
         multi_offenders = []
         single_offenders = []
