@@ -599,6 +599,9 @@ class CorpusScreenTests(unittest.TestCase):
             "age", "ages", "belong", "belongs", "copy", "copies", "task", "tasks",
             "letters", "flame", "flames", "revered", "early", "hay", "peaceful", "ward",
             "wards", "color", "colors", "daring", "granary", "granaries",
+            "everything", "farmers", "precious", "proclaim", "proclaims", "rank", "ranks", "retreat",
+            "retreats", "signature", "signatures", "simple", "thought", "thoughts", "journey", "journeys",
+            "rapidly", "ride", "rides",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -811,6 +814,8 @@ class CorpusScreenTests(unittest.TestCase):
             "wishes": "wish", "enters": "enter", "ages": "age", "belongs": "belong", "copies": "copy",
             "tasks": "task",
             "flames": "flame", "wards": "ward", "colors": "color", "granaries": "granary",
+            "proclaims": "proclaim", "ranks": "rank", "retreats": "retreat", "signatures": "signature", "thoughts": "thought",
+            "journeys": "journey", "rides": "ride",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -834,6 +839,7 @@ class CorpusScreenTests(unittest.TestCase):
             "七儀億典区医唐姑将尉帥式徽昭標母百禊郡"
             "乞享写務孝容属御念恭抄括搦敬欽歳結維縛虔謄願齢"
             "尊敢早炎焔焰色芻靖"
+            "乗亞位単却尹往想疾級署行貴退"
         )
         multi_offenders = []
         single_offenders = []
