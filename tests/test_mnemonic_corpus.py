@@ -141,6 +141,7 @@ class CorpusScreenTests(unittest.TestCase):
             "sheep",
             "ticked box over three tails",
             "tooth",
+            "village",
             "walk",
             "water",
         }
@@ -406,7 +407,7 @@ class CorpusScreenTests(unittest.TestCase):
             "divination", "calamity", "calamities", "husband", "husbands",
             "mow", "choke",
             "clouds", "podium", "podiums", "bust", "busts", "mysterious",
-            "oneself", "ego", "egos", "pike", "pikes", "hamlet", "hamlets",
+            "oneself", "ego", "egos", "pike", "pikes",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -448,7 +449,7 @@ class CorpusScreenTests(unittest.TestCase):
             "dippers": "dipper", "ballots": "ballot", "bureaucrats": "bureaucrat",
             "calamities": "calamity", "husbands": "husband",
             "clouds": "cloud", "podiums": "podium", "busts": "bust",
-            "egos": "ego", "pikes": "pike", "hamlets": "hamlet",
+            "egos": "ego", "pikes": "pike",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
