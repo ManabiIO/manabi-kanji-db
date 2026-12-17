@@ -5,7 +5,7 @@ subject:
   type: character
   literal: 込
   codepoint: U+8FBC
-revision: 7f966c450de64cdf375944964c37fabc3f798dd6203ac013480f509ee770a72c
+revision: c004143774ecde96a9bc885da58d7502535576f83799b50e233c1f8b824dddad
 localizedRevision: faf0ce11b326a295dd4c638120848718e9d61baf0e9bf0645134c5f0bef06ef1
 status: approved
 claimText: I walk up to the train and try to enter. The carriage is so crowded that there isn’t room for my umbrella.
@@ -24,18 +24,19 @@ evidence:
 - reference: kanjivg-8fbc
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08fbc-g2; strokes=kvg:08fbc-s3,kvg:08fbc-s4,kvg:08fbc-s5
+  selector: kvg:08fbc-g1; strokes=kvg:08fbc-s1,kvg:08fbc-s2
 - reference: kanjivg-8fbc
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:08fbc-g1; strokes=kvg:08fbc-s1,kvg:08fbc-s2
+  selector: kvg:08fbc-g2; strokes=kvg:08fbc-s3,kvg:08fbc-s4,kvg:08fbc-s5
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer D
-  reviewedAt: '2026-12-03'
-  claimRevision: 7f966c450de64cdf375944964c37fabc3f798dd6203ac013480f509ee770a72c
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass333-reviewer)
+  reviewedAt: '2026-12-17'
+  claimRevision: c004143774ecde96a9bc885da58d7502535576f83799b50e233c1f8b824dddad
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb9998d777352a3fd0cdf436c9ddafca8ea3f3fae2120520128c9cb997de5fd1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb9998d777352a3fd0cdf436c9ddafca8ea3f3fae2120520128c9cb997de5fd1
-  rationale: Walking up and trying to enter exposes how crowded the carriage is.
+  rationale: Independently reviewed and approved (pass 333 — 100% corpus-wide ascending KanjiVG stroke-order normalization
+    of story.occurrences & evidence) on 込.
 story:
   locale: en
   originality: original
@@ -43,14 +44,14 @@ story:
   targetSelector: character[literal='込']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-8fbc
-    occurrence: kvg:08fbc-g2
-    labelClaim: visual-u2ecc-walk
-    authoredForm: ⻌
-    crosswalk: null
-  - structure: kv-8fbc
     occurrence: kvg:08fbc-g1
     labelClaim: visual-u5165-radical-cue
     authoredForm: 入
+    crosswalk: null
+  - structure: kv-8fbc
+    occurrence: kvg:08fbc-g2
+    labelClaim: visual-u2ecc-walk
+    authoredForm: ⻌
     crosswalk: null
   fiction: true
   textRevision: faf0ce11b326a295dd4c638120848718e9d61baf0e9bf0645134c5f0bef06ef1

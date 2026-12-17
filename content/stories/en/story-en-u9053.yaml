@@ -5,10 +5,10 @@ subject:
   type: character
   literal: 道
   codepoint: U+9053
-revision: 12bccc7fe213e5fd4c666fcc0e0766bc1dfaf3580c90dbebea9792a851d3b84f
-localizedRevision: 2c8eacef0d969bc53946a698198135ea87ad5f2e5aa3223f6f98e8df93cf1f7d
+revision: 2c7a3eb765000d55a985df70d6a13b60966565787b32a73323b585f9c818945d
+localizedRevision: 1ce2acc93214d50dd5bfdc09bb18f8e539ecd44502110a3540107924a9b07142
 status: approved
-claimText: Flanked by a carved marble bust at each plaza, the cobbled road-way draws pedestrians on a brisk walk
+claimText: Flanked by carved marble busts at key plazas, the cobbled road-way draws pedestrians on a brisk walk
   to the museum.
 targetLanguage: ja
 locale: en
@@ -25,25 +25,30 @@ evidence:
 - reference: kanjivg-9053
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09053-g4; strokes=kvg:09053-s10,kvg:09053-s11,kvg:09053-s12
+  selector: kvg:09053-g1; strokes=kvg:09053-s1,kvg:09053-s2,kvg:09053-s3,kvg:09053-s4,kvg:09053-s5,kvg:09053-s6,kvg:09053-s7,kvg:09053-s8,kvg:09053-s9
 - reference: kanjivg-9053
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09053-g1; strokes=kvg:09053-s1,kvg:09053-s2,kvg:09053-s3,kvg:09053-s4,kvg:09053-s5,kvg:09053-s6,kvg:09053-s7,kvg:09053-s8,kvg:09053-s9
+  selector: kvg:09053-g4; strokes=kvg:09053-s10,kvg:09053-s11,kvg:09053-s12
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (independent-pass258-reviewer)
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass333-reviewer)
   reviewedAt: '2026-12-17'
-  claimRevision: 12bccc7fe213e5fd4c666fcc0e0766bc1dfaf3580c90dbebea9792a851d3b84f
+  claimRevision: 2c7a3eb765000d55a985df70d6a13b60966565787b32a73323b585f9c818945d
   sourceRevision: kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:826fd1adbf301491c5c726fedb4d3dec4089760dd40a6824c83403f0c4b86418|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:826fd1adbf301491c5c726fedb4d3dec4089760dd40a6824c83403f0c4b86418
-  rationale: 'Independently reviewed and approved (pass 258): locks visitor/round (+6 words -> 1,467 single + 143
-    multi-word = 1,610 guard) on 道.'
+  rationale: Independently reviewed and approved (pass 333 — 100% corpus-wide ascending KanjiVG stroke-order normalization
+    of story.occurrences & evidence) on 道.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-identity-snapshot
   targetSelector: character[literal='道']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
+  - structure: kv-9053
+    occurrence: kvg:09053-g1
+    labelClaim: visual-u9996-head
+    authoredForm: 首
+    crosswalk: null
   - structure: kv-9053
     occurrence: kvg:09053-g4
     labelClaim: visual-u2ecc-walk
@@ -53,10 +58,5 @@ story:
       toCodepoint: U+8FB6
       sourceAttribute: original
       reference: kanjivg-9053
-  - structure: kv-9053
-    occurrence: kvg:09053-g1
-    labelClaim: visual-u9996-head
-    authoredForm: 首
-    crosswalk: null
   fiction: true
-  textRevision: 2c8eacef0d969bc53946a698198135ea87ad5f2e5aa3223f6f98e8df93cf1f7d
+  textRevision: 1ce2acc93214d50dd5bfdc09bb18f8e539ecd44502110a3540107924a9b07142
