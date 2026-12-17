@@ -385,6 +385,10 @@ class CorpusScreenTests(unittest.TestCase):
             "jar", "jars", "body", "bodies", "forest", "forests", "field", "fields",
             "millet", "mouse", "mice", "snake", "snakes",
             "red", "silk",
+            "book", "books", "egg", "eggs", "fruit", "fruits", "star", "stars",
+            "rib", "ribs", "sand", "shield", "shields", "smoke",
+            "claw", "claws", "halberd", "halberds", "meat",
+            "crow", "crows", "thunder", "spirit", "spirits",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -409,10 +413,13 @@ class CorpusScreenTests(unittest.TestCase):
             "horns": "horn", "noses": "nose", "necks": "neck", "hairs": "hair",
             "jars": "jar", "bodies": "body", "forests": "forest", "fields": "field",
             "mice": "mouse", "snakes": "snake",
+            "books": "book", "eggs": "egg", "fruits": "fruit", "stars": "star",
+            "ribs": "rib", "shields": "shield", "claws": "claw", "halberds": "halberd",
+            "crows": "crow", "spirits": "spirit",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
-        multi_gloss_inherent = set("麓")
+        multi_gloss_inherent = set("麓谺魎魑")
         single_gloss_inherent = set(
             "児凰土娠幹徒戌掬昆曇栃梗棹殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩菱螺血襖謁谺轡酉銜雪雲顆風飯餅餉馬骨魎魑魚鳥黛"
             "寅槍柾矢箭射粒白駱村邑里"
@@ -422,6 +429,7 @@ class CorpusScreenTests(unittest.TestCase):
             "佩刀剣歯蒼鋒鍔青革韋頁髯鬚麻"
             "鼻頚頸首梳壷壺甕体腔森野粟黍鼠巳蛇"
             "丹瓊赤"
+            "卵嗾宍幀庇星沙烏煙爪盾砂綴肋蛋矛雷霆霊霹靂魍鴉"
         )
         multi_offenders = []
         single_offenders = []

@@ -5,11 +5,11 @@ subject:
   type: character
   literal: 剣
   codepoint: U+5263
-revision: 3ecc45f42b49996b1d5e2e149db7de385638233a223e34cb5890c46f596760c3
-localizedRevision: 143c146cb3e2fe36866878bf56c961b3ffbe4b826ded41e3c8986677b2a73014
+revision: 53e39f62f8c0de28f880f98b4409c6e24cdefd52d8e3caed010ab9958c708888
+localizedRevision: 677cf2864594ccd0401d0be8990d15b52c2d193a9ecf4e821aa637b1938def16
 status: approved
-claimText: Facing a rival person across the arena's brass dividing bar with a fierce shout from his mouth, a proud
-  person trades a utility knife for a gleaming battle sword.
+claimText: Before a hushed arena assembly, the champion sets aside his short knife and draws a gleaming ceremonial
+  sword.
 targetLanguage: ja
 locale: en
 author:
@@ -25,30 +25,18 @@ evidence:
 - reference: kanjivg-5263
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05263-g2; strokes=kvg:05263-s1,kvg:05263-s2
+  selector: kvg:05263-g1; strokes=kvg:05263-s1,kvg:05263-s2,kvg:05263-s3,kvg:05263-s4,kvg:05263-s5,kvg:05263-s6,kvg:05263-s7,kvg:05263-s8
 - reference: kanjivg-5263
   claimField: story.occurrences[1]
-  supportType: exact-component-occurrence
-  selector: kvg:05263-g4; strokes=kvg:05263-s3
-- reference: kanjivg-5263
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:05263-g5; strokes=kvg:05263-s4,kvg:05263-s5,kvg:05263-s6
-- reference: kanjivg-5263
-  claimField: story.occurrences[3]
-  supportType: exact-component-occurrence
-  selector: kvg:05263-g6; strokes=kvg:05263-s7,kvg:05263-s8
-- reference: kanjivg-5263
-  claimField: story.occurrences[4]
   supportType: exact-component-occurrence
   selector: kvg:05263-g7; strokes=kvg:05263-s10,kvg:05263-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (independent-pass155-part1-reviewer)
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass158-reviewer)
   reviewedAt: '2026-12-16'
-  claimRevision: 3ecc45f42b49996b1d5e2e149db7de385638233a223e34cb5890c46f596760c3
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f0e818f5565ea7d1db0cc5edf89538206f433c6bbd64f7c0d639215a1832e510|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f0e818f5565ea7d1db0cc5edf89538206f433c6bbd64f7c0d639215a1832e510|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f0e818f5565ea7d1db0cc5edf89538206f433c6bbd64f7c0d639215a1832e510|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f0e818f5565ea7d1db0cc5edf89538206f433c6bbd64f7c0d639215a1832e510|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f0e818f5565ea7d1db0cc5edf89538206f433c6bbd64f7c0d639215a1832e510
-  rationale: 'Independently reviewed and approved (pass 155): refined cues and prose for 剣.'
+  claimRevision: 53e39f62f8c0de28f880f98b4409c6e24cdefd52d8e3caed010ab9958c708888
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f0e818f5565ea7d1db0cc5edf89538206f433c6bbd64f7c0d639215a1832e510|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f0e818f5565ea7d1db0cc5edf89538206f433c6bbd64f7c0d639215a1832e510
+  rationale: 'Independently reviewed and approved (pass 158): refined cues and prose for 剣.'
 story:
   locale: en
   originality: original
@@ -56,29 +44,18 @@ story:
   targetSelector: character[literal='剣']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-5263
-    occurrence: kvg:05263-g2
-    labelClaim: visual-u4eba-person
-    authoredForm: 人
-    crosswalk: null
-  - structure: kv-5263
-    occurrence: kvg:05263-g4
-    labelClaim: visual-u4e00-stroke-cue
-    authoredForm: 一
-    crosswalk: null
-  - structure: kv-5263
-    occurrence: kvg:05263-g5
-    labelClaim: visual-u53e3-mouth
-    authoredForm: 口
-    crosswalk: null
-  - structure: kv-5263
-    occurrence: kvg:05263-g6
-    labelClaim: visual-u4eba-person
-    authoredForm: 人
-    crosswalk: null
+    occurrence: kvg:05263-g1
+    labelClaim: visual-u50c9-assembly
+    authoredForm: 僉
+    crosswalk:
+      fromCodepoint: U+3452
+      toCodepoint: U+50C9
+      sourceAttribute: original
+      reference: kanjivg-5263
   - structure: kv-5263
     occurrence: kvg:05263-g7
     labelClaim: visual-u5202-knife
     authoredForm: 刂
     crosswalk: null
   fiction: true
-  textRevision: 143c146cb3e2fe36866878bf56c961b3ffbe4b826ded41e3c8986677b2a73014
+  textRevision: 677cf2864594ccd0401d0be8990d15b52c2d193a9ecf4e821aa637b1938def16
