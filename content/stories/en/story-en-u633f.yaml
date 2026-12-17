@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 挿
   codepoint: U+633F
-revision: 2b8beae14110e7a07828d85bac16621a8804efadba81e1142523ce4bfee8c1c4
-localizedRevision: 1f1f5f3d3c894fc7d26f14fa15233a5b89e01d6886b5199acc1f2ee445debc7a
+revision: b8466013e13563e2176c70f7a374f27c90966d7186f57187e32473115757db15
+localizedRevision: 1ad0a798915f5b678366111eb889ee3c63a99798b471cc98d48e1740fbbdec1c
 status: approved
-claimText: With one careful hand, the garden keeper inserts a slender peg into the dial face so the bright sun casts
-  a crisp shadow across every hour.
+claimText: With a steady hand beneath the sun, the gardener starts to insert a thousand slender bulbs neatly across
+  the terraced beds.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-15'
+  recordedAt: '2026-12-17'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,23 @@ evidence:
 - reference: kanjivg-633f
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:0633f-g3; strokes=kvg:0633f-s4
+- reference: kanjivg-633f
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:0633f-g6; strokes=kvg:0633f-s6,kvg:0633f-s7,kvg:0633f-s8,kvg:0633f-s9
+- reference: kanjivg-633f
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:0633f-g7; strokes=kvg:0633f-s10
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (e7e07685)
-  reviewedAt: '2026-12-15'
-  claimRevision: 2b8beae14110e7a07828d85bac16621a8804efadba81e1142523ce4bfee8c1c4
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5fb2b887893297269b3b65df6c2b3f70cce4994b4b6a147706eacbb1ce90c35c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5fb2b887893297269b3b65df6c2b3f70cce4994b4b6a147706eacbb1ce90c35c
-  rationale: 'Independently reviewed and approved (pass 100): Tier-2 editorial polish and Round-13 cue clarity (7
-    -> 7/10 strokes).'
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass204-reviewer)
+  reviewedAt: '2026-12-17'
+  claimRevision: b8466013e13563e2176c70f7a374f27c90966d7186f57187e32473115757db15
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5fb2b887893297269b3b65df6c2b3f70cce4994b4b6a147706eacbb1ce90c35c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5fb2b887893297269b3b65df6c2b3f70cce4994b4b6a147706eacbb1ce90c35c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5fb2b887893297269b3b65df6c2b3f70cce4994b4b6a147706eacbb1ce90c35c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5fb2b887893297269b3b65df6c2b3f70cce4994b4b6a147706eacbb1ce90c35c
+  rationale: 'Independently reviewed and approved (pass 204): upgrades stroke coverage on 挿 via complete disjoint
+    KanjiVG component binding.'
 story:
   locale: en
   originality: original
@@ -50,9 +58,19 @@ story:
     authoredForm: 扌
     crosswalk: null
   - structure: kv-633f
+    occurrence: kvg:0633f-g3
+    labelClaim: visual-u5343-thousand
+    authoredForm: 千
+    crosswalk: null
+  - structure: kv-633f
     occurrence: kvg:0633f-g6
     labelClaim: visual-u65e5-sun
     authoredForm: 日
     crosswalk: null
+  - structure: kv-633f
+    occurrence: kvg:0633f-g7
+    labelClaim: visual-u5343-thousand
+    authoredForm: 千
+    crosswalk: null
   fiction: true
-  textRevision: 1f1f5f3d3c894fc7d26f14fa15233a5b89e01d6886b5199acc1f2ee445debc7a
+  textRevision: 1ad0a798915f5b678366111eb889ee3c63a99798b471cc98d48e1740fbbdec1c
