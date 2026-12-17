@@ -645,6 +645,7 @@ class CorpusScreenTests(unittest.TestCase):
             "hard", "full",
             "hillside", "line", "lines", "lined", "lining",
             "wild", "official", "officials",
+            "flat", "flats", "morning", "mornings",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -899,6 +900,7 @@ class CorpusScreenTests(unittest.TestCase):
             "magistrates": "magistrate",
             "hillside": "hill", "lines": "line", "lined": "line", "lining": "line",
             "officials": "official",
+            "flats": "flat", "mornings": "morning",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -954,6 +956,7 @@ class CorpusScreenTests(unittest.TestCase):
             "抗満硬"
             "並線裏裡"
             "吏宦曹柘葡雁鴨鴻"
+            "平扁朝枚璧"
         )
         multi_offenders = []
         single_offenders = []
