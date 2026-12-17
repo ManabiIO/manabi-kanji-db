@@ -646,6 +646,7 @@ class CorpusScreenTests(unittest.TestCase):
             "hillside", "line", "lines", "lined", "lining",
             "wild", "official", "officials",
             "flat", "flats", "morning", "mornings",
+            "far", "because",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -957,6 +958,7 @@ class CorpusScreenTests(unittest.TestCase):
             "並線裏裡"
             "吏宦曹柘葡雁鴨鴻"
             "平扁朝枚璧"
+            "迄遙"
         )
         multi_offenders = []
         single_offenders = []
