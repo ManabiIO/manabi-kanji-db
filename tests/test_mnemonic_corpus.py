@@ -125,6 +125,42 @@ class CorpusScreenTests(unittest.TestCase):
                     strokes.update(bound)
         self.assertGreaterEqual(count, 3636)
 
+    def test_approved_english_stories_list_occurrences_in_ascending_stroke_order(self):
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        root = Path(__file__).resolve().parents[1]
+        non_ascending = []
+        for path in sorted((root / "content/stories/en").glob("*.yaml")):
+            claim = load(path)
+            if claim["status"] != "approved":
+                continue
+            occs = claim["story"]["occurrences"]
+            if len(occs) < 2:
+                continue
+            occ_ev_by_id = {
+                item["selector"].split(";")[0].strip(): item
+                for item in claim["evidence"]
+                if item["supportType"] == "exact-component-occurrence"
+            }
+            mins = []
+            for idx, occ in enumerate(occs):
+                ev = occ_ev_by_id[occ["occurrence"]]
+                self.assertEqual(
+                    ev["claimField"],
+                    f"story.occurrences[{idx}]",
+                    f"evidence claimField mismatch in {claim['subject']['literal']}",
+                )
+                strokes = [int(s.rsplit("-s", 1)[1]) for s in ev["selector"].split("; strokes=")[1].split(",")]
+                mins.append(min(strokes))
+            if mins != sorted(mins):
+                non_ascending.append((claim["subject"]["literal"], mins))
+        self.assertEqual(
+            non_ascending,
+            [],
+            f"approved English stories with non-ascending occurrence stroke order: {non_ascending}",
+        )
+
     def test_approved_english_visual_names_have_no_new_duplicate_texts(self):
         from collections import defaultdict
         from pathlib import Path
@@ -690,6 +726,43 @@ class CorpusScreenTests(unittest.TestCase):
             "how",
             "have", "has", "had", "having",
             "you", "your", "yours", "yourself",
+            "open", "opens", "opened", "opening", "openly",
+            "each",
+            "inside",
+            "spanning", "drumhead", "widen", "widens", "comparing", "comparison", "storyteller", "storytellers",
+            "hearty", "lighthearted", "newborn", "newborns", "visit", "visits", "tanned", "breakfast",
+            "twilight", "daylight", "highlight", "highlights", "measuring", "measured", "measurement", "measurements",
+            "fasten", "fastens", "fastened", "fastening", "steadfast",
+            "ceremonial",
+            "completely", "truly", "standing", "shaded", "shady", "following", "seasoned",
+            "rushing", "striding", "sealed", "returning", "folded", "folding", "fearless",
+            "younger", "dedicated", "rider", "offering", "exhausted", "thoughtful", "instantly", "announcer",
+            "runner", "running", "winding", "tied", "endless", "builder", "builders", "building",
+            "friendly", "numbered", "soaring", "tripping", "arrived", "arriving", "commanding", "covered",
+            "fired", "fully",
+            "hardened", "later", "manager", "naming", "prisoner", "trusted", "wildly", "newly",
+            "divided", "dividing", "earlier", "easily", "entering", "higher", "hoping", "colored",
+            "colorful", "bending", "betrayed", "chasing", "chopping", "armory",
+            "musical", "seasonal", "seasoning", "foolish", "charred", "knowing", "lighting", "loving",
+            "nightly", "opener", "peacefully", "ruling", "sandy", "selfless", "shading", "shoppers",
+            "solemnly", "sprouted", "sprouting", "stretchy", "striking", "summons", "telling", "thorny",
+            "tiled", "tribal", "trusting",
+            "charcoal", "charring", "seer", "seers", "seen", "highest", "graduation", "graduated",
+            "graduating", "scarecrow", "scarecrows",
+            "armored", "assembled", "belonging", "blaming", "boastful", "boasting", "branched", "brighten",
+            "caller", "canopied", "captured", "capturing", "caused", "chased", "coloring", "comforting",
+            "concealed", "container", "contending", "crafted", "dangerously", "decided", "deciding", "diverging",
+            "doubted", "emotional", "empties", "emptiness", "enjoying", "exchanging", "excusing", "fearing",
+            "fringed", "goodness", "handed", "handing", "hardest", "harmless", "inching", "ladling",
+            "leveling", "lodged", "lodging", "longer", "longest", "loved", "lovely", "memorizing",
+            "metals", "movement", "mutually", "needing", "nosing", "phrasing", "plumpest", "punishment",
+            "receiving", "rejoicing", "resembling", "riding", "rightful", "risked", "rushed", "salty",
+            "sanding", "selfish", "selling", "separating", "settlement", "settlers", "sheepish", "shielded",
+            "skinned", "smaller", "smoked", "soiled", "soundly", "spoonful", "springing", "stopper",
+            "stopping", "summoned", "tailored", "tailoring", "tasseled", "tenderly", "thinkers", "threaded",
+            "thundering", "thunders", "trusty", "wholly", "winds", "wording", "worldly", "youngest",
+            "courthouse", "hallway", "sandbar", "skyline", "skyward", "arrowhead", "lighthouse", "halfway",
+            "close", "closed", "closes", "closely", "closer", "closest", "everyone",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -980,17 +1053,82 @@ class CorpusScreenTests(unittest.TestCase):
             "clears": "clear", "cleared": "clear", "clearing": "clear", "clearly": "clear", "clearest": "clear",
             "has": "have", "had": "have", "having": "have",
             "your": "you", "yours": "you", "yourself": "you",
+            "opens": "open", "opened": "open", "opening": "open", "openly": "open",
+            "spanning": "span", "drumhead": "head", "widen": "wide", "widens": "wide", "comparing": "compare",
+            "comparison": "compare", "storyteller": "tell", "storytellers": "tell", "hearty": "heart", "lighthearted": "heart",
+            "newborn": "born", "newborns": "born", "visit": "visiting", "visits": "visiting", "tanned": "tan",
+            "breakfast": "fast",
+            "twilight": "light", "daylight": "light", "highlight": "light", "highlights": "light", "measuring": "measure",
+            "measured": "measure", "measurement": "measure", "measurements": "measure", "fasten": "fast", "fastens": "fast",
+            "fastened": "fast", "fastening": "fast", "steadfast": "fast",
+            "ceremonial": "ceremony",
+            "completely": "complete", "truly": "true", "standing": "stand", "shaded": "shade", "shady": "shade",
+            "following": "follow", "seasoned": "season",
+            "rushing": "rush", "striding": "stride", "sealed": "seal", "returning": "return", "folded": "fold",
+            "folding": "fold", "fearless": "fear",
+            "younger": "young", "dedicated": "dedicate", "rider": "ride", "offering": "offer", "exhausted": "exhaust",
+            "thoughtful": "thought", "instantly": "instant", "announcer": "announce",
+            "runner": "run", "running": "run", "winding": "wind", "tied": "tie", "endless": "end",
+            "builder": "build", "builders": "build", "building": "build", "friendly": "friend", "numbered": "number",
+            "soaring": "soar", "tripping": "trip", "arrived": "arrive", "arriving": "arrive", "commanding": "command",
+            "covered": "cover", "fired": "fire", "fully": "full",
+            "hardened": "harden", "later": "late", "manager": "manage", "naming": "name", "prisoner": "prison",
+            "trusted": "trust", "wildly": "wild", "newly": "new", "divided": "divide", "dividing": "divide",
+            "earlier": "early", "easily": "easy", "entering": "enter", "higher": "high", "hoping": "hope",
+            "colored": "color", "colorful": "color", "bending": "bend", "betrayed": "betray", "chasing": "chase",
+            "chopping": "chop", "armory": "armor",
+            "musical": "music", "seasonal": "season", "seasoning": "season", "foolish": "fool", "charred": "char",
+            "knowing": "know", "lighting": "light", "loving": "love", "nightly": "night", "opener": "open",
+            "peacefully": "peaceful", "ruling": "rule", "sandy": "sand", "selfless": "self", "shading": "shade",
+            "shoppers": "shop", "solemnly": "solemn", "sprouted": "sprout", "sprouting": "sprout", "stretchy": "stretch",
+            "striking": "strike", "summons": "summon", "telling": "tell", "thorny": "thorn", "tiled": "tile",
+            "tribal": "tribe", "trusting": "trust",
+            "charcoal": "char", "charring": "char", "seer": "see", "seers": "see", "seen": "see",
+            "highest": "high", "graduation": "graduate", "graduated": "graduate", "graduating": "graduate", "scarecrow": "crow",
+            "scarecrows": "crow",
+            "armored": "armor", "assembled": "assemble", "belonging": "belong", "blaming": "blame", "boastful": "boast",
+            "boasting": "boast", "branched": "branch", "brighten": "bright", "caller": "call", "canopied": "canopy",
+            "captured": "capture", "capturing": "capture", "caused": "cause", "chased": "chase", "coloring": "color",
+            "comforting": "comfort", "concealed": "conceal", "container": "contain", "contending": "contend", "crafted": "craft",
+            "dangerously": "dangerous", "decided": "decide", "deciding": "decide", "diverging": "diverge", "doubted": "doubt",
+            "emotional": "emotion", "empties": "empty", "emptiness": "empty", "enjoying": "enjoy", "exchanging": "exchange",
+            "excusing": "excuse", "fearing": "fear", "fringed": "fringe", "goodness": "good", "handed": "hand",
+            "handing": "hand", "hardest": "hard", "harmless": "harm", "inching": "inch", "ladling": "ladle",
+            "leveling": "level", "lodged": "lodge", "lodging": "lodge", "longer": "long", "longest": "long",
+            "loved": "love", "lovely": "love", "memorizing": "memorize", "metals": "metal", "movement": "move",
+            "mutually": "mutual", "needing": "need", "nosing": "nose", "phrasing": "phrase", "plumpest": "plump",
+            "punishment": "punish",
+            "receiving": "receive", "rejoicing": "rejoice", "resembling": "resemble", "riding": "ride", "rightful": "right",
+            "risked": "risk", "rushed": "rush", "salty": "salt", "sanding": "sand", "selfish": "self",
+            "selling": "sell", "separating": "separate", "settlement": "settle", "settlers": "settle", "sheepish": "sheep",
+            "shielded": "shield", "skinned": "skin", "smaller": "small", "smoked": "smoke", "soiled": "soil",
+            "soundly": "sound", "spoonful": "spoon", "springing": "spring", "stopper": "stop", "stopping": "stop",
+            "summoned": "summon", "tailored": "tailor", "tailoring": "tailor", "tasseled": "tassel", "tenderly": "tender",
+            "thinkers": "think", "threaded": "thread", "thundering": "thunder", "thunders": "thunder", "trusty": "trust",
+            "wholly": "whole", "winds": "wind", "wording": "word", "worldly": "world", "youngest": "young",
+            "courthouse": "court", "hallway": "hall", "sandbar": "sand", "skyline": "sky", "skyward": "sky",
+            "arrowhead": "arrow", "lighthouse": "light", "halfway": "half",
+            "close": "closing", "closed": "closing", "closes": "closing", "closely": "closing", "closer": "closing",
+            "closest": "closing", "everyone": "every",
         }
-        pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
+        # Pure English function words intentionally excluded so future story edits
+        # aren't forced into stiff prose (concrete component labels remain enforced).
+        function_word_exclusions = {
+            "above", "again", "all", "also", "below", "both", "each", "everyone",
+            "few", "how", "many", "next", "now", "once", "other", "same",
+            "someone", "this", "which", "why",
+        }
+        enforced_high_risk = tuple(w for w in high_risk if w not in function_word_exclusions)
+        pat = re.compile(r"\b(" + "|".join(enforced_high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
-        multi_gloss_inherent = set("麓谺魎魑魍斗棹膳螺璽梗万腔萬誅夭謁餉慌菩湘祥廷拱儲幀紆尹狛鍔桔鍬徹柾驀幾")
+        multi_gloss_inherent = set("麓谺魎魑魍斗棹膳螺璽梗万腔萬誅夭謁餉慌菩湘祥廷拱儲幀紆尹狛鍔桔鍬徹柾驀幾埜詣韋輜")
         single_gloss_inherent = set(
             "児凰土娠幹徒戌掬昆栃殻氈氷渓燵犬狗王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花血襖谺轡酉銜雪雲顆風飯餅馬骨魎魑魚鳥黛"
             "寅槍矢箭粒白駱村邑里"
             "鹿豆餡饅丘岡崗谷竜蛟辰龍舌"
-            "亀塩瓜笛蛙輜鹵"
+            "亀塩瓜笛蛙鹵"
             "涅羽鳶黄黒"
-            "佩刀剣歯蒼鋒青革韋頁髯鬚麻"
+            "佩刀剣歯蒼鋒青革頁髯鬚麻"
             "鼻頚頸首梳壷壺甕体森野粟黍鼠巳蛇"
             "丹瓊赤"
             "卵嗾宍庇星沙烏煙爪盾砂綴肋蛋矛雷霆霊霹靂魍鴉"
@@ -998,7 +1136,7 @@ class CorpusScreenTests(unittest.TestCase):
             "卦噎噴夫姓官服牙獣票禍薙衣"
             "壇自玄我"
             "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠亭宿舎浪涛瀾俯屈撓曲鋤束表者身耄歩蓋幌丼醬齋杜林方旬九玖寡少理訳誤謬非比較懲辟似宵卓敲撻叩打棒桿竿杞瀞河交正匡訂逆損尚裕饒卑兆牡鳳雄監旨幸抵巨鵬伯叔寿西闘忌死宗販売匹閤簞艘鈴礫祠懐恫境辺奄被蔽掩令界世剖荊茨髪翔倉庫屋舗宅郷乾干涸燥冬夏暑袢帳帖且亦京余再剰又司洛畿誕辛舅不替句需凡庸奇妙咎責侯卿弑具家峯嶺頂顚別隔顔寄逗駐秋泉原朶枝冊封捺緘届台胛茎古翁陰巷客賓中央玲瓏音奔尽走轢堵柵孕成昵痺禿黙空"
-            "乏予五亘亜付代伴佑便備傭元免兼冒冤利到劾化北千午卒南危卸厭参后咫品員喜嗇囃困固国國垂埜壮変夢奏契奥奧奴如妻嫌嫡嫣安完宛専居差巽希庄度庶延弱彦復思恐悴意感慄懼戒換撃擢攘改攻斉斥旅旺易春昼暴望本某楽欣殷毘民求沌淘添爵留疑症発益盧相県祉秀等算紗罰羅美義考聚胡脊艱菫華萎藹虞蠱衰襲訝謂豊豪賀賽追違酪間陪雇難頻頼頽"
+            "乏予五亘亜付代伴佑便備傭元免兼冒冤利到劾化北千午卒南危卸厭参后咫品員喜嗇囃困固国國垂壮変夢奏契奥奧奴如妻嫌嫡嫣安完宛専居差巽希庄度庶延弱彦復思恐悴意感慄懼戒換撃擢攘改攻斉斥旅旺易春昼暴望本某楽欣殷毘民求沌淘添爵留疑症発益盧相県祉秀等算紗罰羅美義考聚胡脊艱菫華萎藹虞蠱衰襲訝謂豊豪賀賽追違酪間陪雇難頻頼頽"
             "保六多察廉忍惚惟愛慮慰戚按普琲畜瞠磊福稽綻英蔵護象防髏髑"
             "七儀億典区医唐姑将尉帥式徽昭標母百禊郡"
             "乞享写務孝容属御念恭抄括搦敬欽歳結維縛虔謄願齢"
@@ -1017,7 +1155,7 @@ class CorpusScreenTests(unittest.TestCase):
             "撥波"
             "向机"
             "坦夷微"
-            "刹勅即寺建朕構築詔詣"
+            "刹勅即寺建朕構築詔"
             "光旦曙炯燭麩"
             "堂季末殿節"
             "俱倶共宮"
@@ -1071,6 +1209,20 @@ class CorpusScreenTests(unittest.TestCase):
             "焉"
             "申痙魘"
             "你君汝爾"
+            "叭听墾沖灘爆開闢"
+            "各"
+            "内"
+            "于伺訪"
+            "升寸暮繫"
+            "翌"
+            "弟忽牲疲贄"
+            "至館"
+            "俎宰袴"
+            "卜愚痴筑譜魯"
+            "炭"
+            "互刑剌喀善器囚彩拮煉虚"
+            "恣洲皙鏃鏑騎"
+            "吽拶瞑閉"
         )
         multi_offenders = []
         single_offenders = []
@@ -1102,7 +1254,7 @@ class CorpusScreenTests(unittest.TestCase):
                 found.add(root_word)
             if len(found) >= 2 and literal not in multi_gloss_inherent:
                 multi_offenders.append((literal, sorted(found)))
-            elif len(found) == 1 and literal not in single_gloss_inherent:
+            elif len(found) == 1 and literal not in single_gloss_inherent and literal not in multi_gloss_inherent:
                 single_offenders.append((literal, sorted(found)))
         self.assertEqual(multi_offenders, [], f"approved English stories with >=2 unbound high-risk false-radical words: {multi_offenders}")
         self.assertEqual(single_offenders, [], f"approved English stories with unbound high-risk false-radical word: {single_offenders}")

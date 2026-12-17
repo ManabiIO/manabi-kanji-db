@@ -1,0 +1,545 @@
+{
+  "round": 51,
+  "date": "2026-12-17",
+  "base_commit": "post-pass308 (~1,809 guard; audited against pr117-work d430d1a0 + Passes 300–309)",
+  "seed": 2026121751,
+  "prior_excluded_count": 1069,
+  "summary": {
+    "total": 24,
+    "kept": 10,
+    "revise": 14,
+    "keep_rate": 0.417,
+    "mean_score": 3.38,
+    "joyo_total": 12,
+    "joyo_kept": 5,
+    "joyo_keep_rate": 0.417,
+    "joyo_mean_score": 3.5,
+    "non_joyo_total": 12,
+    "non_joyo_kept": 5,
+    "non_joyo_keep_rate": 0.417,
+    "non_joyo_mean_score": 3.25,
+    "five_star_kanji": [
+      "危",
+      "缶",
+      "崗"
+    ],
+    "missed_joyo_collapses": [],
+    "stroke_order_mismatches": [],
+    "partial_stroke_coverage": [
+      "侯 (7/9 strokes; untagged KanjiVG kvg:04faf-g3 s3–s4 has no element/label)",
+      "黍 (10/12 strokes; untagged KanjiVG kvg:09ecd-g1 s6–s7 has no element/label)"
+    ],
+    "guard_gaps": [
+      "ceremonial (adjectival derivative of permanently guarded Grade 3 Jōyō ceremony = 式, 3 stories; 45 unbound stories corpus-wide — leaked in 侯, 隔)",
+      "twilight / daylight / highlights (transparent compounds of permanently guarded Grade 2 Jōyō light = 光, 7 stories; 23 unbound stories corpus-wide, 21 for twilight — leaked in 蛍, 洛)",
+      "breakfast / fasten / fastens / fastened / fastening / steadfast (compounds/derivatives of permanently guarded Hyōgai fast = 亟, 1 story; 20 unbound stories corpus-wide, 5 for breakfast — leaked in 黍)",
+      "measuring / measured / measurement (inflections/derivatives of permanently guarded Grade 8 Jōyō measure = 丈, 2 stories; 16 unbound stories corpus-wide, 12 for measuring — leaked in 矮)",
+      "tanned (past-participle inflection of permanently guarded Hyōgai tan = 冉, 2 stories, also echoing multi-word tanned leather = 韋; 9 unbound stories corpus-wide — leaked in 皮)",
+      "visit / visits (base lemma of permanently guarded Grade 4 Jōyō visiting = 参 and Grade 3 visitor = 客; 9 unbound stories corpus-wide — leaked in 噂)",
+      "newborn (double-root transparent compound of permanently guarded Grade 1 Jōyō born = 生, 10 stories, 7 unbound; and unguarded Grade 2 Jōyō new = 新, 2 stories, 8 unbound — leaked in 姓)",
+      "hearty / lighthearted (derivatives of permanently guarded Grade 2 Jōyō Kangxi radical 61 heart = 心/忄, 140 stories; 6 unbound stories corpus-wide, 5 for hearty — leaked in 黍)",
+      "storyteller / storytellers (transparent compound of permanently guarded Grade 5 Jōyō tell = 告, 5 stories; 6 unbound stories corpus-wide — leaked in 噺)",
+      "comparing / comparison (inflection/derivative of permanently guarded Grade 5 Jōyō Kangxi radical 81 compare = 比, 10 stories; 5 unbound stories corpus-wide — leaked in 矮)",
+      "widen / widens (verbal derivatives of permanently guarded Hyōgai wide = 曼, 6 stories; 4 unbound stories corpus-wide — leaked in 嚇)",
+      "drumhead (double-root transparent compound of permanently guarded Kangxi radical 181 head = 頁, 33 stories, 41 unbound across -head compounds, and guarded drum = 鼓; 2 unbound stories corpus-wide — leaked in 皮)",
+      "spanning (present-participle inflection of permanently guarded Grade 9 Jinmeiyō span = 亘, 4 stories; 2 unbound stories corpus-wide — leaked in 洛)",
+      "that (unguarded Grade 9 Jinmeiyō 其, 10 stories; 175 unbound stories corpus-wide — leaked in 隔, noted in 傳)",
+      "before (unguarded Grade 2 Jōyō 前, 4 stories; 126 unbound stories corpus-wide — leaked in 噺, 矮, 謂)",
+      "I (unguarded Grade 9 Jinmeiyō 吾, 3 stories; 118 unbound stories corpus-wide — leaked in 黍)",
+      "inside (unguarded Grade 2 Jōyō 内, 4 stories; 115 unbound stories corpus-wide — leaked in 謂)",
+      "open / opens / opening / openly (active label 昜, 9 stories; 89 unbound stories corpus-wide; locked in Pass 309 right after sample cut — leaked in 浪, 噺)",
+      "new / newly / newest / newborn (unguarded Grade 2 Jōyō 新, 2 stories; 28 unbound stories corpus-wide — leaked in 銚, 姓)"
+    ]
+  },
+  "items": [
+    {
+      "kanji": "侯",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "亻=person",
+        "矢=arrow"
+      ],
+      "strengths": [
+        "Optimal 2-cue split in ascending stroke order (亻 s1..2, 矢 s5..9; kvg:04faf-g2 has no element).",
+        "Dignified feudal-envoys visual cleanly linking person + arrow onto 'lord' ('lord' is target-gloss-inherent)."
+      ],
+      "issues": [
+        "Transparent adjectival derivative leak of permanently guarded Grade 3 Jōyō 'ceremony' (式, 3 stories) via 'ceremonial' (45 unbound stories corpus-wide).",
+        "Structural note: 7/9 stroke coverage (untagged KanjiVG kvg:04faf-g3 s3..4 has no element/approved label).",
+        "Participial opener ('Accepting ...')."
+      ],
+      "suggested_fix_direction": "Drop 'ceremonial' and lead with active-voice envoys (21w).",
+      "new_text": "Envoys kneel to present a quiver of fletched arrows to the proud person who governs the fief as its feudal lord."
+    },
+    {
+      "kanji": "危",
+      "grade": 6,
+      "is_joyo": true,
+      "score": 5,
+      "verdict": "keep",
+      "cues": [
+        "勹=sling",
+        "厄=unlucky"
+      ],
+      "strengths": [
+        "100% stroke coverage (6/6) in ascending stroke order with optimal 2-cue split (勹 + 厄).",
+        "Ultra-tight, visceral 16-word danger scene uniting frayed rope 'sling' + 'unlucky' squall over a chasm onto 'dangerous' ('dangerous' is target-gloss-inherent).",
+        "Zero permanent-guard, morphological, or unbound active-label distractor leaks."
+      ],
+      "issues": [],
+      "suggested_fix_direction": "None—benchmark 5-star Jōyō card."
+    },
+    {
+      "kanji": "嚇",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "口=mouth",
+        "赤=red",
+        "赤=red"
+      ],
+      "strengths": [
+        "100% stroke coverage (17/17) in ascending stroke order with optimal 3-cue split (parent kvg:05687-g2 = 赫 is non-Jōyō with no approved label).",
+        "Vivid, theatrical scene cleverly rendering repeated 'red' + 'red' ('cheeks flushing red' and 'brow blazing red') alongside 'mouth' onto 'threaten'."
+      ],
+      "issues": [
+        "Verbal derivative leak of permanently guarded Hyōgai 'wide' (曼, 6 stories; wide/wider/widest locked in Pass 294) via 'widens' (4 unbound stories corpus-wide across widen/widens)."
+      ],
+      "suggested_fix_direction": "Replace 'widens his mouth to bellow' with leak-free visceral phrasing (22w).",
+      "new_text": "With cheeks flushing red and brow blazing red, the cornered rogue snarls from a gaping mouth to threaten rivals off the ramparts."
+    },
+    {
+      "kanji": "培",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "土=soil",
+        "咅=spit out"
+      ],
+      "strengths": [
+        "100% stroke coverage (11/11) in ascending stroke order with optimal 2-cue split (土 + 咅).",
+        "Memorable, earthy causal link turning an unusual cue ('spit out' plum seeds into warm 'soil') directly onto 'cultivate'.",
+        "Zero permanent-guard, morphological, or unbound active-label distractor leaks."
+      ],
+      "issues": [
+        "Minor style note: participial opener ('Kneeling ...') and slight 25-word padding ('warm loam soil', 'faithfully')."
+      ],
+      "suggested_fix_direction": "Keep as-is."
+    },
+    {
+      "kanji": "妬",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "女=woman",
+        "石=stone"
+      ],
+      "strengths": [
+        "100% stroke coverage (8/8) in ascending stroke order with optimal 2-cue split (女 + 石).",
+        "Clean active-voice opener uniting 'woman' + 'stone' onto 'jealous' with zero permanent-guard, morphological, or active-label leaks."
+      ],
+      "issues": [
+        "Minor style note: slightly padded 27-word trailing clause ('lingering along the cove hours after the crowd leaves') and modest stakes for a beach stone."
+      ],
+      "suggested_fix_direction": "Keep as-is."
+    },
+    {
+      "kanji": "姓",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "女=woman",
+        "生=born"
+      ],
+      "strengths": [
+        "100% stroke coverage (8/8) in ascending stroke order with optimal 2-cue split (女 + 生).",
+        "Warm, intuitive maternal hook tying 'woman' + 'born' onto 'surname' ('surname' is target-gloss-inherent)."
+      ],
+      "issues": [
+        "Double-root transparent compound leak via 'newborn’s': compounds unguarded Grade 2 Jōyō 'new' (新, 2 stories; 28 unbound corpus-wide) with permanently guarded Grade 1 Jōyō 'born' (生, 10 stories; 7 unbound for newborn).",
+        "Awkward lexical echo ('born ... newborn’s') and slightly abstract ending ('uniting successive generations under a shared family heritage')."
+      ],
+      "suggested_fix_direction": "Replace 'newborn’s' with 'infant’s' and tighten the closing image (19w).",
+      "new_text": "A proud woman inks the surname she was born with onto her infant’s crib tag, binding kin across generations."
+    },
+    {
+      "kanji": "楷",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "木=tree",
+        "皆=everything"
+      ],
+      "strengths": [
+        "100% stroke coverage (13/13) in ascending stroke order with optimal 2-cue split (木 + 皆).",
+        "Clever, concrete woodblock-printing metaphor tying cherry 'tree' + 'everything' matching mark for mark onto 'square character style'.",
+        "Zero permanent-guard, morphological, or active-label distractor leaks."
+      ],
+      "issues": [
+        "Minor style note: dense 28-word sentence with participial opener ('Carving ...') and formal diction ('exemplar', 'smooth-planed')."
+      ],
+      "suggested_fix_direction": "Keep as-is."
+    },
+    {
+      "kanji": "浪",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "氵=water",
+        "良=good"
+      ],
+      "strengths": [
+        "100% stroke coverage (10/10) in ascending stroke order with optimal 2-cue split (氵 + 良).",
+        "Energetic, visual surfing scene naturally uniting 'water' + 'good' onto 'waves' ('waves' is target-gloss-inherent)."
+      ],
+      "issues": [
+        "Leaks active visual-name label 'open' (昜, 9 stories; 89 unbound stories corpus-wide; locked in Pass 309) as removable modifier ('open ocean water').",
+        "Participial opener ('Scanning ...')."
+      ],
+      "suggested_fix_direction": "Drop 'open' and lead in crisp active voice (21w).",
+      "new_text": "Surfers scan the ocean water for a good swell and paddle out as steep, rolling waves curl cleanly toward the beach."
+    },
+    {
+      "kanji": "皮",
+      "grade": 3,
+      "is_joyo": true,
+      "score": 2,
+      "verdict": "revise",
+      "cues": [
+        "皮=skin"
+      ],
+      "strengths": [
+        "100% stroke coverage (5/5) via approved root self-binding (kvg:076ae, Grade 3 Jōyō Kangxi radical 107 in allowed_root_self_bindings).",
+        "Tactile peeling visual that resonates with the archaic hide-peeling form of the character."
+      ],
+      "issues": [
+        "Double-root transparent compound leak via 'drumhead': compounds permanently guarded Kangxi radical 181 'head' (頁, 33 stories; 41 unbound across -head compounds) and permanently guarded 'drum' (鼓; 2 unbound for drumhead).",
+        "Past-participle inflection leak of permanently guarded Hyōgai 'tan' (冉, 2 stories; 9 unbound corpus-wide) via 'tanned', which also echoes multi-word 'tanned leather' (韋).",
+        "Gerund-subject opener ('Catching ... and peeling ... reveals ...') on a core Grade 3 kanji."
+      ],
+      "suggested_fix_direction": "Cast an active craftsperson, drop 'drumhead' and 'tanned', and keep the tactile peeling image leak-free (21w).",
+      "new_text": "A cobbler grips the curled edge of a raw pelt and peels it gently back, feeling the supple toughness of skin."
+    },
+    {
+      "kanji": "缶",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 5,
+      "verdict": "keep",
+      "cues": [
+        "缶=butter churn"
+      ],
+      "strengths": [
+        "100% stroke coverage (6/6) via approved root self-binding (kvg:07f36, Grade 8 Jōyō Kangxi radical 121 in allowed_root_self_bindings).",
+        "Playful, instantly memorable 18-word visual effortlessly transforming 'butter churn' into a pantry-sized 'tin can' packed with peaches.",
+        "Zero permanent-guard, morphological, or unbound active-label distractor leaks."
+      ],
+      "issues": [],
+      "suggested_fix_direction": "None—benchmark 5-star Jōyō card."
+    },
+    {
+      "kanji": "蛍",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "⺍=three sparks",
+        "冖=canopy",
+        "虫=insect"
+      ],
+      "strengths": [
+        "100% stroke coverage (11/11) in ascending stroke order with optimal 3-cue split (kvg:086cd-g1 has no element).",
+        "Luminous dusk imagery cleanly uniting 'three sparks' + 'canopy' + 'insect' onto 'firefly' ('firefly' is target-gloss-inherent)."
+      ],
+      "issues": [
+        "Transparent compound leak of permanently guarded Grade 2 Jōyō 'light' (光, 7 stories) via 'twilight' (21 unbound stories corpus-wide; 23 across -light compounds).",
+        "'twilight' is also redundant right after 'at dusk', and the sentence opens with a participial phrase ('Flitting ...')."
+      ],
+      "suggested_fix_direction": "Eliminate redundant 'twilight' and tighten into active voice (21w).",
+      "new_text": "Beneath a leafy hedge canopy at dusk, a tiny insect flashes three sparks of amber glow and glides by—a vivid firefly."
+    },
+    {
+      "kanji": "隔",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "⻖=hill",
+        "鬲=tripod"
+      ],
+      "strengths": [
+        "100% stroke coverage (13/13) in ascending stroke order with optimal 2-cue split (⻖ + 鬲).",
+        "Concrete 19-word clan-boundary scene cleanly uniting 'tripod' + 'hill' onto 'separate' ('separate' is target-gloss-inherent)."
+      ],
+      "issues": [
+        "Adjectival derivative leak of permanently guarded Grade 3 Jōyō 'ceremony' (式, 3 stories) via 'ceremonial' (45 unbound stories corpus-wide).",
+        "Leaks unguarded Grade 9 Jinmeiyō active visual-name label 'that' (其, 10 stories; 175 unbound corpus-wide).",
+        "Participial opener ('Placing ...')."
+      ],
+      "suggested_fix_direction": "Drop 'ceremonial' and 'that' in crisp active voice (18w).",
+      "new_text": "Rival clans mount a bronze tripod atop the steep hill ridge, marking the border to separate their pastures."
+    },
+    {
+      "kanji": "傳",
+      "grade": 10,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "亻=person",
+        "專=specialty"
+      ],
+      "strengths": [
+        "100% stroke coverage (13/13) in ascending stroke order with optimal 2-cue split (亻 + 專).",
+        "Warm, concrete kiln-and-apprentice scene cleanly bridging 'person' + 'specialty' onto 'transmit'.",
+        "Zero permanent-guard or morphological cognate leaks."
+      ],
+      "issues": [
+        "Minor guard/style notes: leaks unguarded Grade 9 Jinmeiyō active label 'that' (其, 10 stories), and is slightly wordy at 27w with a participial opener."
+      ],
+      "suggested_fix_direction": "Keep as-is; optionally drop 'that' if adding 其 ('that') to the permanent guard."
+    },
+    {
+      "kanji": "噂",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "口=mouth",
+        "尊=revered"
+      ],
+      "strengths": [
+        "100% stroke coverage (15/15) in ascending stroke order with optimal 2-cue split (口 + 尊).",
+        "Atmospheric parlor-gossip scene naturally bridging 'mouth' + 'revered' onto 'rumor'."
+      ],
+      "issues": [
+        "Base-lemma leak of permanently guarded Grade 4 Jōyō 'visiting' (参) and Grade 3 Jōyō 'visitor' (客) via 'visit' (9 unbound stories corpus-wide across visit/visits).",
+        "Passive participial opener ('Whispered from mouth to mouth ...')."
+      ],
+      "suggested_fix_direction": "Replace 'visit' and recast in smooth active voice (21w).",
+      "new_text": "Idle chatter about a revered statesman’s secret tryst passes from mouth to mouth across the parlor, swelling into a buzzing rumor."
+    },
+    {
+      "kanji": "噺",
+      "grade": null,
+      "is_joyo": false,
+      "score": 2,
+      "verdict": "revise",
+      "cues": [
+        "口=mouth",
+        "新=new"
+      ],
+      "strengths": [
+        "100% stroke coverage (16/16) in ascending stroke order with optimal 2-cue split (口 + 新).",
+        "Culturally apt rakugo-stage framing uniting 'mouth' + 'new' onto kokuji 'talk'."
+      ],
+      "issues": [
+        "3-leak cluster: transparent compound 'storyteller' leaks permanently guarded Grade 5 Jōyō 'tell' (告, 5 stories; 6 unbound across storyteller/storytellers); 'opens' inflects active label 'open' (昜, 9 stories; locked Pass 309); and 'before' leaks unguarded Grade 2 Jōyō 'before' (前, 4 stories; 126 unbound).",
+        "Participial opener ('Sitting ...') and hyphenated 'brand-new' slightly obscures the standalone 'new' cue."
+      ],
+      "suggested_fix_direction": "Eliminate 'storyteller', 'opens', and 'before' while preserving the vivid rakugo cushion-and-lantern image (21w).",
+      "new_text": "On a cushion beneath a paper lantern, the comic leans in, his mouth spinning a clever new gag—a witty stage talk."
+    },
+    {
+      "kanji": "崗",
+      "grade": null,
+      "is_joyo": false,
+      "score": 5,
+      "verdict": "keep",
+      "cues": [
+        "山=mountain",
+        "岡=knoll"
+      ],
+      "strengths": [
+        "100% stroke coverage (11/11) in ascending stroke order with optimal 2-cue split (山 + 岡).",
+        "Picturesque, active-voice 23-word picnic scene making a near-synonym stack ('mountain' + 'knoll' -> 'hill') concrete and memorable ('hill' is target-gloss-inherent).",
+        "Zero permanent-guard, morphological, or unbound active-label distractor leaks."
+      ],
+      "issues": [],
+      "suggested_fix_direction": "None—benchmark 5-star Hyōgai card."
+    },
+    {
+      "kanji": "捏",
+      "grade": null,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "扌=hand",
+        "日=sun",
+        "土=soil"
+      ],
+      "strengths": [
+        "100% stroke coverage (10/10) in ascending stroke order with optimal 3-cue split (kvg:0634f-g2 has no element or approved label).",
+        "Tactile, coherent pottery vignette weaving all three cues ('hand', 'sun', 'soil') naturally onto 'knead'.",
+        "Zero permanent-guard, morphological, or active-label distractor leaks."
+      ],
+      "issues": [
+        "Minor style note: participial opener ('Shaping ...') creates a slight modifier pileup ('warmed in the gentle sun with a steady hand')."
+      ],
+      "suggested_fix_direction": "Keep as-is."
+    },
+    {
+      "kanji": "洛",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "氵=water",
+        "各=each"
+      ],
+      "strengths": [
+        "100% stroke coverage (9/9) in ascending stroke order with optimal 2-cue split (氵 + 各).",
+        "Evocative lantern-lit canal scene smoothly uniting 'each' + 'water' onto 'Kyoto'."
+      ],
+      "issues": [
+        "Double permanent-guard leak: present-participle inflection 'spanning' leaks permanently guarded Grade 9 Jinmeiyō 'span' (亘, 4 stories; 2 unbound corpus-wide), and transparent compound 'twilight' leaks permanently guarded Grade 2 Jōyō 'light' (光, 7 stories; 21 unbound for twilight).",
+        "Also uses permanently guarded Grade 2 'capital' (京, 7 stories)—whitelisted via KANJIDIC2 meaning[2] ('the capital'), though target_selector is meaning[1] ('Kyoto')."
+      ],
+      "suggested_fix_direction": "Replace 'spanning', 'twilight', and 'capital' while preserving the glowing Kyoto canal garland (23w).",
+      "new_text": "Each vaulted bridge over Kyoto’s sparkling canal water gleams with a warm lantern at dusk, draping the historic alleys in a glowing garland."
+    },
+    {
+      "kanji": "濱",
+      "grade": null,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "氵=water",
+        "賓=guest"
+      ],
+      "strengths": [
+        "100% stroke coverage (17/17) in ascending stroke order with optimal 2-cue split (氵 + 賓).",
+        "Crisp, sunny 18-word coastal vignette smoothly uniting 'guest' + 'water' onto 'beach'.",
+        "Zero permanent-guard, morphological, or unbound active-label distractor leaks."
+      ],
+      "issues": [
+        "Minor style note: participial opener ('Welcoming ...')."
+      ],
+      "suggested_fix_direction": "Keep as-is."
+    },
+    {
+      "kanji": "矮",
+      "grade": null,
+      "is_joyo": false,
+      "score": 2,
+      "verdict": "revise",
+      "cues": [
+        "矢=arrow",
+        "委=committee"
+      ],
+      "strengths": [
+        "100% stroke coverage (13/13) in ascending stroke order with optimal 2-cue split (矢 + 委).",
+        "Playful, memorable archery-recruit vignette uniting 'arrow' + 'committee' onto 'short'."
+      ],
+      "issues": [
+        "3-leak cluster: present-participle inflection 'comparing' leaks permanently guarded Grade 5 Jōyō Kangxi radical 81 'compare' (比, 10 stories; 5 unbound across comparing/comparison); 'measuring' leaks permanently guarded Grade 8 Jōyō 'measure' (丈, 2 stories; 16 unbound across measuring/measured/measurement); and 'before' leaks unguarded Grade 2 Jōyō 'before' (前, 4 stories; 126 unbound)."
+      ],
+      "suggested_fix_direction": "Remove all three leaks ('comparing', 'measuring', 'before') while keeping the lighthearted recruit humor (18w).",
+      "new_text": "Holding a fletched arrow beside her shoulders for the archery committee, the grinning recruit jokes about being short."
+    },
+    {
+      "kanji": "謂",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "言=word",
+        "胃=stomach"
+      ],
+      "strengths": [
+        "100% stroke coverage (16/16) in ascending stroke order with optimal 2-cue split (言 + 胃).",
+        "Clever 'digesting clues in his stomach' metaphor uniting 'stomach' + 'word' onto 'origin' ('origin' is target-gloss-inherent)."
+      ],
+      "issues": [
+        "Double Grade-2 Jōyō active-label leak: 'inside' (内, 4 stories; 115 unbound corpus-wide) and 'before' (前, 4 stories; 126 unbound corpus-wide).",
+        "Participial opener ('Digesting ...')."
+      ],
+      "suggested_fix_direction": "Eliminate 'inside' and 'before' and cast the historian as active subject (19w).",
+      "new_text": "The historian digests scattered clues in his rumbling stomach, then utters a lone word pinpointing the proverb’s exact origin."
+    },
+    {
+      "kanji": "銚",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "金=metal",
+        "兆=omen"
+      ],
+      "strengths": [
+        "100% stroke coverage (14/14) in ascending stroke order with optimal 2-cue split (金 + 兆).",
+        "Crisp, festive 17-word pouring image uniting 'omen' + 'metal' onto 'sake bottle'."
+      ],
+      "issues": [
+        "Leaks unguarded Grade 2 Jōyō active visual-name label 'new' (新, 2 stories; 28 unbound corpus-wide across new/newly/newest/newborn) via 'New Year'.",
+        "Also 'lucky' morphologically echoes permanently guarded 'unlucky' (厄) and active multi-word 'good luck' (吉)."
+      ],
+      "suggested_fix_direction": "Replace 'lucky New Year' with a leak-free banquet setting (18w).",
+      "new_text": "Cheering a rosy omen at the banquet, hosts pour steaming festive liquor from a tapered metal sake bottle."
+    },
+    {
+      "kanji": "鏖",
+      "grade": null,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "鹿=deer",
+        "金=metal"
+      ],
+      "strengths": [
+        "100% stroke coverage (19/19) in ascending stroke order with optimal 2-cue split (鹿 + 金).",
+        "Concise, somber 21-word active-voice memorial scene cleanly incorporating 'metal' + 'deer' onto 'massacre'.",
+        "Zero permanent-guard, morphological, or unbound active-label distractor leaks."
+      ],
+      "issues": [
+        "Minor pedagogical note: placing the plaque 'beside the deer park' is somewhat atmospheric rather than causally integral to 'massacre'."
+      ],
+      "suggested_fix_direction": "Keep as-is."
+    },
+    {
+      "kanji": "黍",
+      "grade": null,
+      "is_joyo": false,
+      "score": 2,
+      "verdict": "revise",
+      "cues": [
+        "禾=grain",
+        "氺=water"
+      ],
+      "strengths": [
+        "Ascending stroke order (禾 s1..5, 氺 s8..12; kvg:09ecd-g1 has no element).",
+        "Warm, appetizing porridge image directly linking 'grain' + 'water' onto 'millet' ('millet' is target-gloss-inherent)."
+      ],
+      "issues": [
+        "3-leak cluster: adjectival derivative 'hearty' leaks permanently guarded Grade 2 Jōyō Kangxi radical 61 'heart' (心/忄, 140 stories; 6 unbound across hearty/lighthearted); transparent compound 'breakfast' leaks permanently guarded Hyōgai 'fast' (亟, 1 story; 20 unbound across breakfast/fasten/steadfast); and first-person 'I' leaks unguarded Grade 9 Jinmeiyō 'I' (吾, 3 stories; 118 unbound).",
+        "Structural note: 10/12 stroke coverage (untagged KanjiVG kvg:09ecd-g1 s6..7 has no element/approved label)."
+      ],
+      "suggested_fix_direction": "Recast in third person and eliminate 'hearty', 'breakfast', and 'I' while keeping the steaming porridge image (22w).",
+      "new_text": "The cook stirs a scoop of tiny amber grain into boiling water until the millet swells into a steaming bowl of porridge."
+    }
+  ]
+}
