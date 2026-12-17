@@ -1,0 +1,387 @@
+{
+  "round": 43,
+  "date": "2026-12-17",
+  "base_commit": "00d415b0",
+  "prior_excluded_count": 878,
+  "summary": {
+    "total": 24,
+    "kept": 13,
+    "revise": 11,
+    "keep_rate": 0.5417,
+    "mean_score": 3.83,
+    "joyo_total": 10,
+    "joyo_kept": 4,
+    "joyo_keep_rate": 0.4,
+    "joyo_mean_score": 3.7,
+    "five_star_kanji": [
+      "如",
+      "推",
+      "厳",
+      "霰",
+      "翡",
+      "柘",
+      "搏"
+    ],
+    "missed_joyo_collapses": [
+      {
+        "kanji": "吼",
+        "occurrence": "kvg:0543c-g2",
+        "parent_form": "孔",
+        "parent_grade": 8,
+        "proposed_label": "cavity",
+        "selector": "character[literal='孔']/reading_meaning/rmgroup[1]/meaning[1]",
+        "replaces_cues": [
+          "子 (child)",
+          "乙 (fishhook)"
+        ],
+        "cue_delta": -1,
+        "notes": "孔 is Jōyō grade 8 and its meaning[1] ('cavity') is free (穴 holds 'hole'). Collapsing 子+乙 onto 孔 trims 吼 from 3 cues to 2 (mouth + cavity) while keeping 7/7 (100%) stroke coverage."
+      }
+    ],
+    "guard_gaps": [
+      {
+        "word": "autumn / autumns",
+        "component": "秋 (visual-u79cb-autumn)",
+        "r43_kanji": ["堆"],
+        "corpus_unbound_count": 27,
+        "notes": "Concrete seasonal visual-name label; direct peer of locked winter (Pass 208) and summer (Pass 209)."
+      },
+      {
+        "word": "face / faces",
+        "component": "面 (visual-u9762-radical-cue)",
+        "r43_kanji": ["晶"],
+        "corpus_unbound_count": 16,
+        "notes": "Active Kangxi radical #176 label leaking via 'polished faces'."
+      },
+      {
+        "word": "branch / branches",
+        "component": "𠂢 (visual-u200a2-to-branch)",
+        "r43_kanji": ["廃"],
+        "corpus_unbound_count": 27,
+        "notes": "Active concrete visual-name label leaking via 'rural branch station'."
+      },
+      {
+        "word": "deserted",
+        "component": "冋 (visual-u518b-desert)",
+        "r43_kanji": ["廃"],
+        "corpus_unbound_count": 1,
+        "notes": "Inflected form of already-guarded 'desert'/'deserts' slipping past high_risk."
+      },
+      {
+        "word": "timetable / timetables",
+        "component": "几 (table)",
+        "r43_kanji": ["廃"],
+        "corpus_unbound_count": 1,
+        "notes": "Compound embedding already-guarded 'table'/'tables'."
+      },
+      {
+        "word": "hairline / hairlines",
+        "component": "毛 (visual-u6bdb-radical-cue)",
+        "r43_kanji": ["泌"],
+        "corpus_unbound_count": 6,
+        "notes": "Compound embedding already-guarded Kangxi radical 'hair'."
+      },
+      {
+        "word": "house / houses / bathhouse / smokehouse",
+        "component": "家 (visual-u5bb6-house) & 熏 (smoke)",
+        "r43_kanji": ["浸", "宍"],
+        "corpus_unbound_count": 11,
+        "notes": "Active visual-name 'house' leaks via 'bathhouse' (浸) and 'smokehouse' (宍); 'smokehouse' also embeds already-guarded 'smoke' (1 unbound corpus hit)."
+      },
+      {
+        "word": "summit / summits",
+        "component": "尭 (visual-u5c2d-high)",
+        "r43_kanji": ["箪"],
+        "corpus_unbound_count": 10,
+        "notes": "Active geographic visual-name label leaking via 'summit rest stop'."
+      },
+      {
+        "word": "stop / stops",
+        "component": "止 (visual-u6b62-radical-cue)",
+        "r43_kanji": ["箪"],
+        "corpus_unbound_count": 15,
+        "notes": "Active Kangxi radical #77 label (16 active story bindings) leaking via 'rest stop'."
+      },
+      {
+        "word": "separate / separates",
+        "component": "釆 (visual-u91c6-radical-cue)",
+        "r43_kanji": ["箪"],
+        "corpus_unbound_count": 10,
+        "notes": "Active Kangxi radical #165 label leaking via 'fluffy and separate'."
+      },
+      {
+        "word": "meadow / meadows",
+        "component": "原 (visual-u539f-meadow)",
+        "r43_kanji": ["藉"],
+        "corpus_unbound_count": 25,
+        "notes": "Active concrete geographic visual-name label leaking via 'meadow grass'."
+      }
+    ]
+  },
+  "items": [
+    {
+      "kanji": "堆",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["土 (soil)", "隹 (small bird)"],
+      "strengths": "Clean 2-cue binding (11/11 strokes) with concrete, vivid backyard compost scene that lands 'piled high' naturally.",
+      "issues": "Unbound concrete visual-name distractor 'autumn' (秋, visual-u79cb-autumn), a seasonal guard gap right alongside recently locked winter/summer.",
+      "suggested_fix_direction": "Replace 'autumn leaves' with 'dry leaves' or 'dark mulch' so no unbound seasonal radical leaks, and add autumn/autumns to the permanent guard."
+    },
+    {
+      "kanji": "晶",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["日 (sun)", "日 (sun)", "日 (sun)"],
+      "strengths": "Exact 12/12 stroke coverage on the three suns; directly maps triplicated 日 to gleaming reflections on a crystal.",
+      "issues": "Unbound Kangxi radical #176 distractor 'faces' (面, visual-u9762-radical-cue); lexical echo 'faceted ... faces' and duplicate 'three ... three' in one sentence; 'skylight' also embeds active label 'light' (光).",
+      "suggested_fix_direction": "Replace 'polished faces' with 'beveled planes' or 'angled facets', remove the earlier 'faceted' and duplicate 'three', and swap 'skylight' for 'overhead glass' or 'bright pane'."
+    },
+    {
+      "kanji": "省",
+      "grade": 4,
+      "is_joyo": true,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["少 (few)", "目 (eye)"],
+      "strengths": "Clean 2-cue Jōyō decomposition (9/9 strokes), zero distractor leaks, concrete household scene naturally linking a watchful eye and few lamps to 'conserve'.",
+      "issues": "None blocking; 'through frosty months' is mild seasonal color rather than an unforgettable hook, keeping it at 4 rather than 5.",
+      "suggested_fix_direction": "No change needed."
+    },
+    {
+      "kanji": "如",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 5,
+      "verdict": "keep",
+      "cues": ["女 (woman)", "口 (mouth)"],
+      "strengths": "Crisp, unforgettable painterly micro-story (6/6 strokes, zero distractors): one final dab at the corner of the woman's mouth brings her crooked smile and likeness to life.",
+      "issues": "None.",
+      "suggested_fix_direction": "No change needed."
+    },
+    {
+      "kanji": "廃",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["广 (shelter)", "発 (departure)"],
+      "strengths": "Clean 2-cue Jōyō collapse (12/12 strokes) with a poignant, evocative abandoned-station scene that lands 'obsolete' effortlessly.",
+      "issues": "Three false-radical distractor leaks: unbound 'branch' (visual-u200a2-to-branch), inflected 'deserted' (guarded 'desert' 冋), and compound 'timetables' (guarded 'table' 几).",
+      "suggested_fix_direction": "Preserve the abandoned-platform hook while scrubbing all three leaks—e.g., replace 'deserted' with 'empty', 'timetables' with 'schedules', and 'rural branch station' with 'rural rail depot'."
+    },
+    {
+      "kanji": "推",
+      "grade": 6,
+      "is_joyo": true,
+      "score": 5,
+      "verdict": "keep",
+      "cues": ["扌 (hand)", "隹 (small bird)"],
+      "strengths": "Standout detective micro-scene (11/11 strokes, zero distractors): open cage plus a tuft of down clinging to your hand at the latch makes the abstract verb 'infer' instantly concrete and memorable.",
+      "issues": "None.",
+      "suggested_fix_direction": "No change needed."
+    },
+    {
+      "kanji": "泌",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["氵 (water)", "必 (certain)"],
+      "strengths": "Clean 2-cue binding (8/8 strokes) with a physically grounded cellar-seepage image connecting water + certain to 'ooze'.",
+      "issues": "Compound distractor 'hairline' embeds guarded Kangxi radical 'hair' (毛); minor echo 'groundwater ... clear water' and slightly wordy opening.",
+      "suggested_fix_direction": "Replace 'hairline crack' with 'narrow mortar seam' or 'tiny mortar fissure', drop the duplicate 'groundwater' echo, and tighten the sentence; add hairline/hairlines to the permanent guard."
+    },
+    {
+      "kanji": "厳",
+      "grade": 6,
+      "is_joyo": true,
+      "score": 5,
+      "verdict": "keep",
+      "cues": ["⺍ (three sparks)", "厂 (cliff)", "敢 (daring)"],
+      "strengths": "Optimal 3-cue decomposition (17/17 strokes, 敢 already collapsed), zero distractor leaks, cinematic coastal rescue drill where cliff, three flare sparks, and daring recruits fuse seamlessly into 'strictness'.",
+      "issues": "None.",
+      "suggested_fix_direction": "No change needed."
+    },
+    {
+      "kanji": "慣",
+      "grade": 5,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["忄 (heart)", "貫 (pierce)"],
+      "strengths": "Clean 2-cue Jōyō binding (14/14 strokes, 貫 already collapsed) and zero false-radical leaks.",
+      "issues": "Generic abstract filler ('steady patience', 'unfamiliar routines', 'daily cadence') with no concrete visual scene, plus a strained metaphor ('routines pierce cleanly into your heart' feels painful rather than accustomed).",
+      "suggested_fix_direction": "Ground the scene in a concrete, repeatable physical craft or daily ritual where something pierces through or sinks straight to the heart until the practitioner effortlessly gets used to it."
+    },
+    {
+      "kanji": "浸",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["氵 (water)", "⺕ (pig’s head)", "冖 (canopy)", "又 (again)"],
+      "strengths": "Full 10/10 stroke binding (no Jōyō parent exists for ⺕+冖+又) and coherent warm-bath setting for 'soak'.",
+      "issues": "Compound distractor 'bathhouse’s' embeds active visual-name 'house' (家); 'decorated with a carved pig’s head emblem' is a passive decorative-plaque crutch rather than integrating the pig's head actively.",
+      "suggested_fix_direction": "Drop 'bathhouse' (e.g., 'steaming outdoor tub') and make the pig's head physically functional (e.g., hot water pouring from a bronze pig's head nozzle beneath the cedar canopy as the traveler sinks in again for a soak)."
+    },
+    {
+      "kanji": "膂",
+      "grade": null,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["旅 (trip)", "月 (flesh)"],
+      "strengths": "Clean 2-cue binding (14/14 strokes), zero unbound radical leaks ('backbone' is target-gloss-inherent), and tactile alpine-pack physicality tying trip + flesh directly to 'backbone'.",
+      "issues": "None blocking.",
+      "suggested_fix_direction": "No change needed."
+    },
+    {
+      "kanji": "轍",
+      "grade": null,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["車 (car)", "育 (raise)", "攵 (strike)"],
+      "strengths": "Full 19/19 stroke binding (育+攵 has no Jōyō parent since 徹 includes 彳), zero distractor leaks, concrete mechanical scene where striking rims raise clay ridges to form a 'wheel track'.",
+      "issues": "'cargo car' is slightly stiff beside rims/axle on a muddy trail, keeping it at 4 rather than 5.",
+      "suggested_fix_direction": "No change needed."
+    },
+    {
+      "kanji": "霰",
+      "grade": null,
+      "is_joyo": false,
+      "score": 5,
+      "verdict": "keep",
+      "cues": ["雨 (rain)", "散 (disperse)"],
+      "strengths": "Clean 2-cue binding (20/20 strokes), zero unbound distractors ('hailstones' is target-gloss-inherent), crisp audiovisual detail ('rattling pellets that bounce and disperse across the veranda').",
+      "issues": "None.",
+      "suggested_fix_direction": "No change needed."
+    },
+    {
+      "kanji": "翡",
+      "grade": null,
+      "is_joyo": false,
+      "score": 5,
+      "verdict": "keep",
+      "cues": ["非 (mistake)", "羽 (feather)"],
+      "strengths": "Clean 2-cue binding (14/14 strokes), zero unbound distractors ('kingfisher' is target-gloss-inherent), charming perceptual double-take that turns abstract 'mistake' into a vivid creekside bird sighting.",
+      "issues": "None.",
+      "suggested_fix_direction": "No change needed."
+    },
+    {
+      "kanji": "柘",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 5,
+      "verdict": "keep",
+      "cues": ["木 (tree)", "石 (stone)"],
+      "strengths": "Tight 19-word sensory gem (9/9 strokes, zero distractors): purple berry stains on a flat stone immediately reveal the wild mulberry tree overhead.",
+      "issues": "None.",
+      "suggested_fix_direction": "No change needed."
+    },
+    {
+      "kanji": "或",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["戈 (spear)", "口 (mouth)", "一 (bar)", "戈 (spear)"],
+      "strengths": "Cleanly pairs split 戈 parts around 口 and 一 (8/8 strokes) and converts the hard abstract function word 'or' into a crisp border-sentry ultimatum.",
+      "issues": "None blocking (minor note: 'retreat' overlaps active verbal label 退, though not a concrete radical noun).",
+      "suggested_fix_direction": "No change needed."
+    },
+    {
+      "kanji": "箪",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["竹 (bamboo)", "単 (single)"],
+      "strengths": "Clean 2-cue Jōyō decomposition (15/15 strokes) with a clear trailside meal premise.",
+      "issues": "Three unbound active visual-name distractors ('summit' 尭, 'stop' 止, 'separate' 釆), a gratuitous second unbound 'rice' (米) outside the target gloss 'bamboo rice basket', and awkward lexical echo 'woven ... weave'.",
+      "suggested_fix_direction": "Rewrite tightly without summit/stop/separate, repeated rice, or woven/weave—e.g., untying a single braided bamboo rice basket on a mossy ledge whose breathable wicker keeps the steamed meal warm and fluffy."
+    },
+    {
+      "kanji": "宍",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["宀 (roof)", "六 (six)"],
+      "strengths": "Clean 2-cue binding (7/7 strokes) with a vivid, compact venison-curing scene that lands 'meat' directly.",
+      "issues": "Compound distractor 'smokehouse' embeds both already-guarded 'smoke' (熏) and active visual-name 'house' (家).",
+      "suggested_fix_direction": "Replace 'smokehouse roof' with 'curing-shed roof' or 'raftered larder roof', and add smokehouse/smokehouses (plus house/houses/bathhouse) to the permanent guard."
+    },
+    {
+      "kanji": "忖",
+      "grade": null,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["忄 (heart)", "寸 (inch)"],
+      "strengths": "Clean 2-cue binding (6/6 strokes), etymologically faithful ('measuring a rival's heart inch by careful inch'), tight 19-word phrasing that lands the abstract meaning 'conjecture' smoothly.",
+      "issues": "None blocking.",
+      "suggested_fix_direction": "No change needed."
+    },
+    {
+      "kanji": "搏",
+      "grade": null,
+      "is_joyo": false,
+      "score": 5,
+      "verdict": "keep",
+      "cues": ["扌 (hand)", "尃 (announce)"],
+      "strengths": "Clean 2-cue binding (13/13 strokes), zero concrete distractors, kinetic wrestling-ring moment that fuses the tough phonetic cue 'announce' with 'hand' to land 'seize' in one punchy beat.",
+      "issues": "None.",
+      "suggested_fix_direction": "No change needed."
+    },
+    {
+      "kanji": "淳",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["氵 (water)", "享 (enjoy)"],
+      "strengths": "Clean 2-cue binding (11/11 strokes), zero distractor leaks, concrete alpine-brook scene linking enjoying crisp water straight from the stream to 'pure'.",
+      "issues": "'wonderfully' is slightly soft phrasing, keeping it at 4 rather than 5.",
+      "suggested_fix_direction": "No change needed."
+    },
+    {
+      "kanji": "藉",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["艹 (grass)", "耒 (plough)", "昔 (long ago)"],
+      "strengths": "Optimal 3-cue binding (17/17 strokes; no Jōyō parent for 耤) and rich, tactile craft scene weaving all three cues organically into 'carpet'.",
+      "issues": "Unbound concrete geographic visual-name distractor 'meadow' (原, visual-u539f-meadow; 25 unbound corpus stories).",
+      "suggested_fix_direction": "Cut 'meadow' (e.g., 'harvested blades of grass' or 'reaped grass') while preserving the strong weavers-and-plough scene, and add meadow/meadows to the permanent guard."
+    },
+    {
+      "kanji": "囊",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["衣 (clothing)", "口 (mouth)", "冖 (canopy)", "口 (mouth)", "口 (mouth)", "衣 (clothing)"],
+      "strengths": "Cleanly pairs split 衣 parts with 冖 and all three 口 cues (16/22 strokes bound; the remaining 6 strokes s5 and s14–s18 live on unnamed KanjiVG wrapper groups g1/g5 with form='' and cannot be cleanly bound to named components); zero false-radical leaks.",
+      "issues": "Mechanical cue-checklist phrasing ('through a top mouth, an inner mouth, and a side mouth')—real sacks do not have three mouths—and 'Beneath a wagon’s canopy' is merely bolted on as backdrop.",
+      "suggested_fix_direction": "Give the three mouths a physically vivid, memorable role tied directly to the sack, clothing, and canopy (e.g., three stitched-mouth pouches or drawstring-mouth pockets lined with spare clothing beneath a rain-proof wagon canopy)."
+    },
+    {
+      "kanji": "吼",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["口 (mouth)", "子 (child)", "乙 (fishhook)"],
+      "strengths": "Vivid bear-by-the-creek prose with zero concrete radical leaks.",
+      "issues": "Missed Jōyō parent collapse: KanjiVG group kvg:0543c-g2 is 孔 (Jōyō grade 8, KANJIDIC2 meaning[1] 'cavity'), currently split into 子 (child) + 乙 (fishhook), forcing a convoluted plot instead of a tight 2-cue scene.",
+      "suggested_fix_direction": "Approve visual-u5b54-cavity ('cavity') for 孔, collapse kvg:0543c-g3 (子) + kvg:0543c-g4 (乙) onto kvg:0543c-g2 (孔), and rewrite 吼 cleanly around mouth + cavity -> roar (preserving 7/7 stroke coverage with -1 cue)."
+    }
+  ]
+}
