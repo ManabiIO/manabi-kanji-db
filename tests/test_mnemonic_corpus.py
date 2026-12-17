@@ -513,6 +513,21 @@ class CorpusScreenTests(unittest.TestCase):
             "winter", "winters",
             "summer", "summers",
             "craftsperson", "notebook", "spirited",
+            "bar", "bars", "again", "born", "director", "directors", "spicy",
+            "surplus", "surpluses", "capital", "capitals", "ruler", "rulers", "also",
+            "whereupon", "disobedient", "doubtful", "exit", "exits", "juvenile", "juveniles",
+            "possibly", "void", "voids", "ability", "abilities", "benefit", "benefits",
+            "dedicate", "dedicates", "ignorance", "mister", "misters", "nothingness",
+            "rat", "rats", "tenacious", "uncommon", "unlucky", "verbose", "accomplished",
+            "ban", "bans", "betray", "betrays", "contend", "contends", "contrary",
+            "disperse", "disperses", "exhaust", "exhausts", "forever", "harm", "harms",
+            "herbs", "melancholy", "outstanding", "rendezvous", "responsibility", "responsibilities",
+            "senility", "softening", "tan", "tans", "thirty", "thirties", "tribe", "tribes",
+            "tripod", "tripods", "virtuous", "curriculum", "curriculums", "desire", "desires",
+            "fowl", "fowls", "guidepost", "guideposts", "marquis", "marquises", "mixed",
+            "pills", "prudence", "quantity", "quantities", "regiment", "regiments",
+            "renowned", "somebody", "sorcerer", "sorcerers", "system", "systems",
+            "turmoil", "tyrannize", "tyrannizes",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -656,6 +671,18 @@ class CorpusScreenTests(unittest.TestCase):
             "winters": "winter",
             "summers": "summer",
             "craftsperson": "person", "notebook": "book", "spirited": "spirit",
+            "bars": "bar", "directors": "director", "surpluses": "surplus",
+            "capitals": "capital", "rulers": "ruler",
+            "exits": "exit", "juveniles": "juvenile", "voids": "void",
+            "abilities": "ability", "benefits": "benefit", "dedicates": "dedicate",
+            "misters": "mister", "rats": "rat", "bans": "ban", "betrays": "betray",
+            "contends": "contend", "disperses": "disperse", "exhausts": "exhaust",
+            "harms": "harm", "responsibilities": "responsibility", "tans": "tan",
+            "thirties": "thirty", "tribes": "tribe", "tripods": "tripod",
+            "curriculums": "curriculum", "desires": "desire", "fowls": "fowl",
+            "guideposts": "guidepost", "marquises": "marquis", "quantities": "quantity",
+            "regiments": "regiment", "sorcerers": "sorcerer", "systems": "system",
+            "tyrannizes": "tyrannize",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -673,7 +700,7 @@ class CorpusScreenTests(unittest.TestCase):
             "尼雉侍軍狢彗兵鎧帝皇璽武戎兎卯魔"
             "卦噎噴夫姓官服牙獣票禍薙衣"
             "壇自玄我"
-            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠亭宿舎浪涛瀾俯屈撓紆曲鋤束表者身耄歩蓋幌丼醬齋杜林方万旬萬九玖寡少理訳誤謬非比較懲辟似宵卓敲撻叩打棒桿竿湘杞瀞河交正匡訂逆損尚裕饒卑祥兆牡鳳雄監旨幸抵巨鵬伯叔寿西闘忌誅夭死宗販売匹閤簞艘鈴礫祠懐恫境辺奄被蔽掩令界世剖荊茨慌髪翔倉庫屋舗宅郷乾干涸燥冬夏暑袢帳帖"
+            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠亭宿舎浪涛瀾俯屈撓紆曲鋤束表者身耄歩蓋幌丼醬齋杜林方万旬萬九玖寡少理訳誤謬非比較懲辟似宵卓敲撻叩打棒桿竿湘杞瀞河交正匡訂逆損尚裕饒卑祥兆牡鳳雄監旨幸抵巨鵬伯叔寿西闘忌誅夭死宗販売匹閤簞艘鈴礫祠懐恫境辺奄被蔽掩令界世剖荊茨慌髪翔倉庫屋舗宅郷乾干涸燥冬夏暑袢帳帖且亦京余再剰又司洛畿誕辛"
         )
         multi_offenders = []
         single_offenders = []
