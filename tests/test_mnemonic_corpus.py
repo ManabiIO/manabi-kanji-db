@@ -466,6 +466,21 @@ class CorpusScreenTests(unittest.TestCase):
             "summon", "sunbeam", "sunbeams", "sunlight", "tome", "treetop", "treetops", "twenty",
             "waterfall", "waterfront", "waterproof", "waterway", "waterways", "whirlwind",
             "windmill", "windstorm", "windswept", "woodland", "woodlands",
+            "anthill", "ashes", "backdoor", "backbone", "barehanded", "bellflower",
+            "bellflowers", "birdcage", "birdsong", "blackbird", "bloodshed", "bloodstained",
+            "bloodstream", "bloody", "bluebird", "bonfire", "bonfires", "boxwood", "bulldog",
+            "catfish", "cauliflower", "cheekbone", "collarbone", "courageous", "cowbell",
+            "cowboy", "cowhide", "cowshed", "dockhand", "dockhands", "doghouse", "doorknob",
+            "doorknobs", "doorsteps", "driftwood", "earlobe", "earlobes", "earplugs", "earshot",
+            "eyeball", "eyeballs", "eyeglass", "eyeglasses", "eyelashes", "eyewitness",
+            "firearm", "firearms", "firefighter", "firefighters", "fireplace", "fishbowl",
+            "fishnet", "fishpond", "floodgate", "floodgates", "flowerbed", "flowerpot",
+            "flowerpots", "footfall", "footfalls", "footloose", "footstep", "footstool",
+            "freshwater", "gemstones", "grandchild", "grandchildren", "headlong",
+            "headquarters", "kingdom", "kingfisher", "lidded", "mountaineer", "scenery",
+            "silkworm", "silky", "snowbound", "songbird", "stomach", "stomachs", "stoneware",
+            "sunflower", "sunflowers", "toothed", "watchdog", "wildfire", "wildfires",
+            "wildflower", "wildflowers", "woodcutter",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -550,6 +565,31 @@ class CorpusScreenTests(unittest.TestCase):
             "waterproof": "water", "waterway": "water", "waterways": "water", "whirlwind": "wind",
             "windmill": "wind", "windstorm": "wind", "windswept": "wind", "woodland": "tree",
             "woodlands": "tree",
+            "anthill": "hill", "backdoor": "door", "backbone": "bone", "barehanded": "hand",
+            "bellflower": "flower", "bellflowers": "flower", "birdcage": "bird",
+            "birdsong": "bird", "blackbird": "bird", "bloodshed": "blood",
+            "bloodstained": "blood", "bloodstream": "blood", "bloody": "blood",
+            "bluebird": "bird", "bonfire": "fire", "bonfires": "fire", "boxwood": "tree",
+            "bulldog": "dog", "catfish": "fish", "cauliflower": "flower", "cheekbone": "bone",
+            "collarbone": "bone", "courageous": "courage", "cowbell": "cow", "cowboy": "cow",
+            "cowhide": "cow", "cowshed": "cow", "dockhand": "hand", "dockhands": "hand",
+            "doghouse": "dog", "doorknob": "door", "doorknobs": "door", "doorsteps": "door",
+            "driftwood": "tree", "earlobe": "ear", "earlobes": "ear", "earplugs": "ear",
+            "earshot": "ear", "eyeball": "eye", "eyeballs": "eye", "eyeglass": "eye",
+            "eyeglasses": "eye", "eyelashes": "eye", "eyewitness": "eye", "firearm": "fire",
+            "firearms": "fire", "firefighter": "fire", "firefighters": "fire",
+            "fireplace": "fire", "fishbowl": "fish", "fishnet": "fish", "fishpond": "fish",
+            "floodgate": "gate", "floodgates": "gate", "flowerbed": "flower",
+            "flowerpot": "flower", "flowerpots": "flower", "footfall": "foot",
+            "footfalls": "foot", "footloose": "foot", "footstep": "foot", "footstool": "foot",
+            "freshwater": "water", "gemstones": "stone", "grandchildren": "grandchild",
+            "headlong": "head", "headquarters": "head", "kingdom": "king",
+            "kingfisher": "king", "lidded": "lid", "mountaineer": "mountain",
+            "silkworm": "silk", "silky": "silk", "snowbound": "snow", "songbird": "bird",
+            "stomachs": "stomach", "stoneware": "stone", "sunflower": "sun",
+            "sunflowers": "sun", "toothed": "tooth", "watchdog": "dog", "wildfire": "fire",
+            "wildfires": "fire", "wildflower": "flower", "wildflowers": "flower",
+            "woodcutter": "tree",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -567,7 +607,7 @@ class CorpusScreenTests(unittest.TestCase):
             "尼雉侍軍狢彗兵鎧帝皇璽武戎兎卯魔"
             "卦噎噴夫姓官斗服牙獣票禍薙衣"
             "壇自玄我"
-            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝"
+            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎"
         )
         multi_offenders = []
         single_offenders = []
