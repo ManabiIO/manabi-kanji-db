@@ -667,6 +667,7 @@ class CorpusScreenTests(unittest.TestCase):
             "rise", "rises", "rose", "risen", "rising",
             "two",
             "right", "rights",
+            "single",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
