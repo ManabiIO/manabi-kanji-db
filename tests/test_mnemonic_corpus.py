@@ -442,7 +442,7 @@ class CorpusScreenTests(unittest.TestCase):
             "hearts", "horses", "indoor", "indoors", "insects", "kings", "knives",
             "mountains", "mouths", "outdoor", "outdoors", "pigs", "plates",
             "riverbank", "rivers", "riverside", "roofs", "shells", "thunderous",
-            "uphill", "women",
+            "uphill", "women", "courage",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -521,7 +521,7 @@ class CorpusScreenTests(unittest.TestCase):
             "尼雉侍軍狢彗兵鎧帝皇璽武戎兎卯魔"
             "卦噎噴夫姓官斗服牙獣票禍薙衣"
             "壇自玄我"
-            "芽萌陽篝薪蛍虹欄柴蚤"
+            "芽萌陽篝薪蛍虹欄柴蚤勇胆"
         )
         multi_offenders = []
         single_offenders = []
