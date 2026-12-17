@@ -686,6 +686,7 @@ class CorpusScreenTests(unittest.TestCase):
             "straight", "straighten", "straightens", "straightened", "straightening",
             "begin", "begins", "began", "begun", "beginning",
             "heavy", "heavier", "heaviest", "heavily",
+            "clear", "clears", "cleared", "clearing", "clearly", "clearest",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -973,6 +974,7 @@ class CorpusScreenTests(unittest.TestCase):
             "straighten": "straight", "straightens": "straight", "straightened": "straight", "straightening": "straight",
             "begins": "begin", "began": "begin", "begun": "begin", "beginning": "begin",
             "heavier": "heavy", "heaviest": "heavy", "heavily": "heavy",
+            "clears": "clear", "cleared": "clear", "clearing": "clear", "clearly": "clear", "clearest": "clear",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -1060,6 +1062,7 @@ class CorpusScreenTests(unittest.TestCase):
             "矯"
             "始孟肇"
             "重"
+            "亮冴彰拓晃晰晴曖澄瞭"
         )
         multi_offenders = []
         single_offenders = []
