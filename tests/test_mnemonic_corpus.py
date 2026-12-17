@@ -1114,9 +1114,9 @@ class CorpusScreenTests(unittest.TestCase):
         # Pure English function words intentionally excluded so future story edits
         # aren't forced into stiff prose (concrete component labels remain enforced).
         function_word_exclusions = {
-            "above", "again", "all", "also", "below", "both", "each", "everyone",
-            "few", "how", "many", "next", "now", "once", "other", "same",
-            "someone", "this", "which", "why",
+            "above", "again", "all", "already", "also", "because", "below", "both",
+            "each", "everyone", "everything", "few", "how", "later", "many", "next",
+            "now", "once", "other", "same", "somebody", "someone", "this", "which", "why",
         }
         enforced_high_risk = tuple(w for w in high_risk if w not in function_word_exclusions)
         pat = re.compile(r"\b(" + "|".join(enforced_high_risk) + r")\b", re.IGNORECASE)
