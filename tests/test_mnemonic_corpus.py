@@ -132,25 +132,15 @@ class CorpusScreenTests(unittest.TestCase):
 
         root = Path(__file__).resolve().parents[1]
         allowed_shared_texts = {
-            "black",
             "claw",
-            "dotted bars with splayed legs",
             "fire",
             "hand",
-            "head",
-            "high",
-            "i",
             "knife",
             "net",
             "person",
-            "self",
             "sheep",
-            "spear",
-            "stand",
             "ticked box over three tails",
-            "tiger",
             "tooth",
-            "village",
             "walk",
             "water",
         }
@@ -403,6 +393,20 @@ class CorpusScreenTests(unittest.TestCase):
             "army", "armies", "badger", "badgers", "comet", "comets", "mortar", "mortars",
             "soldier", "soldiers", "armor", "ladle", "ladles", "incense",
             "emperor", "emperors", "warrior", "warriors", "rabbit", "rabbits",
+            "barb", "barbs", "circuit", "circuits", "fishhook", "fishhooks",
+            "heavens", "javelin", "javelins", "locket", "lockets",
+            "oracle", "oracles", "phosphorus", "sickness",
+            "strider", "striders", "trestle", "trestles", "yawn", "yawns",
+            "fringe", "fringes", "ramp", "ramps", "sling", "slings",
+            "inch", "inches", "tassel", "tassels", "spout", "spouts",
+            "trellis", "trellises", "stairs", "canopy", "canopies",
+            "clothing", "strength", "beast", "beasts",
+            "retainer", "retainers", "surname", "surnames", "tusk", "tusks",
+            "dipper", "dippers", "ballot", "ballots", "bureaucrat", "bureaucrats",
+            "divination", "calamity", "calamities", "husband", "husbands",
+            "mow", "choke",
+            "clouds", "podium", "podiums", "bust", "busts", "mysterious",
+            "oneself", "ego", "egos", "pike", "pikes", "hamlet", "hamlets",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -434,6 +438,17 @@ class CorpusScreenTests(unittest.TestCase):
             "spoons": "spoon", "nuns": "nun", "pheasants": "pheasant", "armies": "army",
             "badgers": "badger", "comets": "comet", "mortars": "mortar", "soldiers": "soldier",
             "ladles": "ladle", "emperors": "emperor", "warriors": "warrior", "rabbits": "rabbit",
+            "barbs": "barb", "circuits": "circuit", "fishhooks": "fishhook",
+            "javelins": "javelin", "lockets": "locket", "oracles": "oracle",
+            "striders": "strider", "trestles": "trestle", "yawns": "yawn",
+            "fringes": "fringe", "ramps": "ramp", "slings": "sling",
+            "inches": "inch", "tassels": "tassel", "spouts": "spout",
+            "trellises": "trellis", "canopies": "canopy", "beasts": "beast",
+            "retainers": "retainer", "surnames": "surname", "tusks": "tusk",
+            "dippers": "dipper", "ballots": "ballot", "bureaucrats": "bureaucrat",
+            "calamities": "calamity", "husbands": "husband",
+            "clouds": "cloud", "podiums": "podium", "busts": "bust",
+            "egos": "ego", "pikes": "pike", "hamlets": "hamlet",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -449,6 +464,8 @@ class CorpusScreenTests(unittest.TestCase):
             "丹瓊赤"
             "卵嗾宍幀庇星沙烏煙爪盾砂綴肋蛋矛雷霆霊霹靂魍鴉"
             "尼雉侍軍狢彗兵鎧帝皇璽武戎兎卯魔"
+            "卦噎噴夫姓官斗服牙獣票禍薙衣"
+            "壇自玄我"
         )
         multi_offenders = []
         single_offenders = []
