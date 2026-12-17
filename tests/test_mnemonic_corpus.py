@@ -495,6 +495,17 @@ class CorpusScreenTests(unittest.TestCase):
             "compare", "compares", "evening", "evenings", "few", "mistake", "mistakes",
             "nine", "punish", "punishes", "reason", "reasons", "resemble", "resembles",
             "table", "tables", "ten",
+            "abundant", "chieftain", "chieftains", "correct", "corrects", "craft", "crafts",
+            "damage", "damages", "dawdle", "dawdles", "death", "deaths", "delicious",
+            "esteem", "esteems", "fight", "fights", "gigantic", "happiness", "longevity",
+            "lowly", "male", "males", "mingle", "mingles", "omen", "omens",
+            "oversee", "oversees", "pole", "poles", "religion", "religions", "resist", "resists",
+            "reverse", "reverses", "river", "sell", "sells", "strike", "strikes",
+            "talent", "talents", "uncle", "uncles", "west",
+            "boundaries", "boundary", "command", "commands", "conceal", "conceals",
+            "cover", "covers", "divide", "divides", "permission", "permissions",
+            "small", "someone", "thorn", "thorns", "world", "worlds",
+            "feathered", "head", "heads",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -620,12 +631,23 @@ class CorpusScreenTests(unittest.TestCase):
             "compares": "compare", "evenings": "evening", "mistakes": "mistake",
             "punishes": "punish", "reasons": "reason", "resembles": "resemble",
             "tables": "table",
+            "chieftains": "chieftain", "corrects": "correct", "crafts": "craft",
+            "damages": "damage", "dawdles": "dawdle", "deaths": "death",
+            "esteems": "esteem", "fights": "fight", "males": "male",
+            "mingles": "mingle", "omens": "omen", "oversees": "oversee",
+            "poles": "pole", "religions": "religion", "resists": "resist",
+            "reverses": "reverse", "sells": "sell", "strikes": "strike",
+            "talents": "talent", "uncles": "uncle",
+            "boundaries": "boundary", "commands": "command", "conceals": "conceal",
+            "covers": "cover", "divides": "divide", "permissions": "permission",
+            "thorns": "thorn", "worlds": "world",
+            "feathered": "feather", "heads": "head",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
-        multi_gloss_inherent = set("麓谺魎魑魍斗")
+        multi_gloss_inherent = set("麓谺魎魑魍斗棹膳螺")
         single_gloss_inherent = set(
-            "児凰土娠幹徒戌掬昆栃梗棹殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩螺血襖謁谺轡酉銜雪雲顆風飯餅餉馬骨魎魑魚鳥黛"
+            "児凰土娠幹徒戌掬昆栃梗殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩血襖謁谺轡酉銜雪雲顆風飯餅餉馬骨魎魑魚鳥黛"
             "寅槍柾矢箭粒白駱村邑里"
             "鹿豆餡饅丘岡崗谷竜蛟辰龍舌"
             "亀塩瓜笛蛙輜鹵"
@@ -637,16 +659,23 @@ class CorpusScreenTests(unittest.TestCase):
             "尼雉侍軍狢彗兵鎧帝皇璽武戎兎卯魔"
             "卦噎噴夫姓官服牙獣票禍薙衣"
             "壇自玄我"
-            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠亭宿舎浪涛瀾俯屈撓紆曲鋤束表者身耄歩蓋幌丼醬齋杜林方万旬萬九玖寡少理訳誤謬非比較懲辟似宵卓膳"
+            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠亭宿舎浪涛瀾俯屈撓紆曲鋤束表者身耄歩蓋幌丼醬齋杜林方万旬萬九玖寡少理訳誤謬非比較懲辟似宵卓敲撻叩打棒桿竿湘杞瀞河交正匡訂逆損尚裕饒卑祥兆牡鳳雄監旨幸抵巨鵬伯叔寿西闘忌誅夭死宗販売匹閤簞艘鈴礫祠懐恫境辺奄被蔽掩令界世剖荊茨慌髪"
         )
         multi_offenders = []
         single_offenders = []
+        approved_stories = []
+        active_multi_word = set()
         for path in sorted((root / "content/stories/en").glob("*.yaml")):
             claim = load(path)
             if claim.get("status") != "approved" or claim.get("kind") != "mnemonic" or claim.get("locale") != "en":
                 continue
             literal = claim["subject"]["literal"]
-            cues_txt = " ".join(label_texts[occ["labelClaim"]] for occ in claim["story"]["occurrences"])
+            cue_list = [label_texts[occ["labelClaim"]] for occ in claim["story"]["occurrences"]]
+            for cue in cue_list:
+                if " " in cue:
+                    active_multi_word.add(cue)
+            cues_txt = " ".join(cue_list)
+            approved_stories.append((literal, set(cue_list), claim["claimText"]))
             found = set()
             for match in pat.finditer(claim["claimText"]):
                 word = match.group(1).casefold()
@@ -666,6 +695,29 @@ class CorpusScreenTests(unittest.TestCase):
                 single_offenders.append((literal, sorted(found)))
         self.assertEqual(multi_offenders, [], f"approved English stories with >=2 unbound high-risk false-radical words: {multi_offenders}")
         self.assertEqual(single_offenders, [], f"approved English stories with unbound high-risk false-radical word: {single_offenders}")
+        # Permanent zero-unbound-multi-word-active-label guard across all active multi-word visual labels (143+ phrases).
+        mw_gloss_inherent = {
+            ("而", "and yet"), ("兄", "elder brother"), ("吉", "good luck"), ("蜀", "green caterpillar"),
+            ("郷", "home town"), ("湯", "hot water"), ("幾", "how many"), ("袁", "long kimono"),
+            ("久", "long time"), ("悠", "long time"), ("升", "measuring box"), ("尉", "military officer"),
+            ("勿", "must not"), ("莫", "must not"), ("未", "not yet"), ("翁", "old man"),
+            ("積", "pile up"), ("蘊", "pile up"), ("奏", "play music"), ("戌", "sign of the dog"),
+            ("卯", "sign of the hare"), ("亥", "sign of the hog"), ("丑", "sign of the ox"),
+            ("巳", "sign of the snake"), ("寅", "sign of the tiger"), ("連", "take along"),
+            ("韋", "tanned leather"), ("万", "ten thousand"), ("萬", "ten thousand"),
+            ("旬", "ten-day period"), ("雁", "wild goose"), ("鴻", "wild goose"), ("弟", "younger brother"),
+        }
+        mw_pat = re.compile(
+            r"\b(" + "|".join(re.escape(lbl) for lbl in sorted(active_multi_word, key=len, reverse=True)) + r")\b",
+            re.IGNORECASE,
+        )
+        mw_offenders = []
+        for literal, cue_set, text in approved_stories:
+            for match in mw_pat.finditer(text):
+                phrase = match.group(1).casefold()
+                if phrase not in cue_set and (literal, phrase) not in mw_gloss_inherent:
+                    mw_offenders.append((literal, phrase))
+        self.assertEqual(mw_offenders, [], f"approved English stories with unbound multi-word active visual labels: {mw_offenders}")
 
     def test_compare_visible_cues_only_to_the_same_groups_meaning(self):
         left, right = self.card["cues"]

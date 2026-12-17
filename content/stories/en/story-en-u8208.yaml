@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 興
   codepoint: U+8208
-revision: cb3801c8085931b837cc50bba7f7bbe226490d33537fb73c244d6134a3f1974c
-localizedRevision: f650b381d3154708271cf0b1b19e795926ea7414fa789d9597d65b83757c32d6
+revision: 1d5144c16aff99682765f4560e5b6d1b01227911ce54e2038516dcb3c4a9cd6c
+localizedRevision: bfc91860cdf29da023f4a1aa5dcad00459eca6b0bb43980dae793cc607683568
 status: approved
-claimText: Eight lively puppets dressed in the exact same striped costume tumble onto the booth stage to entertain
-  the cheering crowd.
+claimText: Unfastening paired clasps on the trunk lets eight puppets dressed in the same striped costume tumble
+  onto the stage to entertain the cheering crowd.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-15'
+  recordedAt: '2026-12-17'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,27 @@ evidence:
 - reference: kanjivg-8208
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08208-g3; strokes=kvg:08208-s10,kvg:08208-s5,kvg:08208-s6,kvg:08208-s7,kvg:08208-s8,kvg:08208-s9
+  selector: kvg:08208-g2; strokes=kvg:08208-s1,kvg:08208-s2,kvg:08208-s3,kvg:08208-s4
 - reference: kanjivg-8208
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08208-g3; strokes=kvg:08208-s10,kvg:08208-s5,kvg:08208-s6,kvg:08208-s7,kvg:08208-s8,kvg:08208-s9
+- reference: kanjivg-8208
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08208-g7; strokes=kvg:08208-s11,kvg:08208-s12,kvg:08208-s13
+- reference: kanjivg-8208
+  claimField: story.occurrences[3]
   supportType: exact-component-occurrence
   selector: kvg:08208-g8; strokes=kvg:08208-s15,kvg:08208-s16
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (e62ce568)
-  reviewedAt: '2026-12-15'
-  claimRevision: cb3801c8085931b837cc50bba7f7bbe226490d33537fb73c244d6134a3f1974c
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a27aabd06cecb71f223e8aa2a13f5be7e392d2b0565e6655c93d07ef8eaae010|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a27aabd06cecb71f223e8aa2a13f5be7e392d2b0565e6655c93d07ef8eaae010
-  rationale: 'Independently reviewed and approved (pass 96): Tier-2 editorial polish and Round-13 cue clarity (8
-    -> 8/16 strokes).'
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass204-reviewer)
+  reviewedAt: '2026-12-17'
+  claimRevision: 1d5144c16aff99682765f4560e5b6d1b01227911ce54e2038516dcb3c4a9cd6c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a27aabd06cecb71f223e8aa2a13f5be7e392d2b0565e6655c93d07ef8eaae010|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a27aabd06cecb71f223e8aa2a13f5be7e392d2b0565e6655c93d07ef8eaae010|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a27aabd06cecb71f223e8aa2a13f5be7e392d2b0565e6655c93d07ef8eaae010|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a27aabd06cecb71f223e8aa2a13f5be7e392d2b0565e6655c93d07ef8eaae010
+  rationale: 'Independently reviewed and approved (pass 204): upgrades stroke coverage on 興 via complete disjoint
+    KanjiVG component binding.'
 story:
   locale: en
   originality: original
@@ -45,9 +53,19 @@ story:
   targetSelector: character[literal='興']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-8208
+    occurrence: kvg:08208-g2
+    labelClaim: visual-u26951-paired-clasps
+    authoredForm: 𦥑
+    crosswalk: null
+  - structure: kv-8208
     occurrence: kvg:08208-g3
     labelClaim: visual-u540c-same
     authoredForm: 同
+    crosswalk: null
+  - structure: kv-8208
+    occurrence: kvg:08208-g7
+    labelClaim: visual-u26951-paired-clasps
+    authoredForm: 𦥑
     crosswalk: null
   - structure: kv-8208
     occurrence: kvg:08208-g8
@@ -55,4 +73,4 @@ story:
     authoredForm: 八
     crosswalk: null
   fiction: true
-  textRevision: f650b381d3154708271cf0b1b19e795926ea7414fa789d9597d65b83757c32d6
+  textRevision: bfc91860cdf29da023f4a1aa5dcad00459eca6b0bb43980dae793cc607683568
