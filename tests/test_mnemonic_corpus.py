@@ -641,12 +641,19 @@ class CorpusScreenTests(unittest.TestCase):
         )
         multi_offenders = []
         single_offenders = []
+        approved_stories = []
+        active_multi_word = set()
         for path in sorted((root / "content/stories/en").glob("*.yaml")):
             claim = load(path)
             if claim.get("status") != "approved" or claim.get("kind") != "mnemonic" or claim.get("locale") != "en":
                 continue
             literal = claim["subject"]["literal"]
-            cues_txt = " ".join(label_texts[occ["labelClaim"]] for occ in claim["story"]["occurrences"])
+            cue_list = [label_texts[occ["labelClaim"]] for occ in claim["story"]["occurrences"]]
+            for cue in cue_list:
+                if " " in cue:
+                    active_multi_word.add(cue)
+            cues_txt = " ".join(cue_list)
+            approved_stories.append((literal, set(cue_list), claim["claimText"]))
             found = set()
             for match in pat.finditer(claim["claimText"]):
                 word = match.group(1).casefold()
@@ -666,6 +673,29 @@ class CorpusScreenTests(unittest.TestCase):
                 single_offenders.append((literal, sorted(found)))
         self.assertEqual(multi_offenders, [], f"approved English stories with >=2 unbound high-risk false-radical words: {multi_offenders}")
         self.assertEqual(single_offenders, [], f"approved English stories with unbound high-risk false-radical word: {single_offenders}")
+        # Permanent zero-unbound-multi-word-active-label guard across all active multi-word visual labels (143+ phrases).
+        mw_gloss_inherent = {
+            ("而", "and yet"), ("兄", "elder brother"), ("吉", "good luck"), ("蜀", "green caterpillar"),
+            ("郷", "home town"), ("湯", "hot water"), ("幾", "how many"), ("袁", "long kimono"),
+            ("久", "long time"), ("悠", "long time"), ("升", "measuring box"), ("尉", "military officer"),
+            ("勿", "must not"), ("莫", "must not"), ("未", "not yet"), ("翁", "old man"),
+            ("積", "pile up"), ("蘊", "pile up"), ("奏", "play music"), ("戌", "sign of the dog"),
+            ("卯", "sign of the hare"), ("亥", "sign of the hog"), ("丑", "sign of the ox"),
+            ("巳", "sign of the snake"), ("寅", "sign of the tiger"), ("連", "take along"),
+            ("韋", "tanned leather"), ("万", "ten thousand"), ("萬", "ten thousand"),
+            ("旬", "ten-day period"), ("雁", "wild goose"), ("鴻", "wild goose"), ("弟", "younger brother"),
+        }
+        mw_pat = re.compile(
+            r"\b(" + "|".join(re.escape(lbl) for lbl in sorted(active_multi_word, key=len, reverse=True)) + r")\b",
+            re.IGNORECASE,
+        )
+        mw_offenders = []
+        for literal, cue_set, text in approved_stories:
+            for match in mw_pat.finditer(text):
+                phrase = match.group(1).casefold()
+                if phrase not in cue_set and (literal, phrase) not in mw_gloss_inherent:
+                    mw_offenders.append((literal, phrase))
+        self.assertEqual(mw_offenders, [], f"approved English stories with unbound multi-word active visual labels: {mw_offenders}")
 
     def test_compare_visible_cues_only_to_the_same_groups_meaning(self):
         left, right = self.card["cues"]
