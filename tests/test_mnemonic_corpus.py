@@ -669,6 +669,9 @@ class CorpusScreenTests(unittest.TestCase):
             "right", "rights",
             "single",
             "use", "uses", "used", "using",
+            "breastplate", "breastplates", "drooping", "drooped", "respected", "respecting", "respectful", "teller",
+            "tellers", "centered", "centering", "runoff", "runoffs", "bundled", "bundling", "lightly",
+            "midline",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -944,6 +947,10 @@ class CorpusScreenTests(unittest.TestCase):
             "rises": "rise", "rose": "rise", "risen": "rise", "rising": "rise",
             "rights": "right",
             "uses": "use", "used": "use", "using": "use",
+            "breastplate": "plate", "breastplates": "plate", "drooping": "droop", "drooped": "droop", "respected": "respect",
+            "respecting": "respect", "respectful": "respect", "teller": "tell", "tellers": "tell", "centered": "center",
+            "centering": "center", "runoff": "run", "runoffs": "run", "bundled": "bundle", "bundling": "bundle",
+            "lightly": "light", "midline": "line",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -1018,6 +1025,7 @@ class CorpusScreenTests(unittest.TestCase):
             "二坪"
             "右是"
             "使慣馴"
+            "軽"
         )
         multi_offenders = []
         single_offenders = []

@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 砂
   codepoint: U+7802
-revision: ac683a6635f184840baef43a09e4a3826f9a22d130d8cb959a410430f3fd9fc2
-localizedRevision: 098f489d110dc0119f189194beeecfef9b451280aa7e4b5a41dc08c9a1d0fdb2
+revision: 42198c92d8ce573cbf274909c68dec62d46168304b567eb6027e939e11d03d9b
+localizedRevision: 32f376286c18c1f7c030d433c7db9913f5ed6481b625c0beb126fda03116fd3e
 status: approved
-claimText: A few stones remain in the sieve. All the fine sand has slipped through and heaped itself on the floor
-  beneath.
+claimText: Only a few stones remain in the sieve while the fine sand slips through and heaps up on the floor beneath.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-17'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,18 +24,19 @@ evidence:
 - reference: kanjivg-7802
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:07802-g3; strokes=kvg:07802-s6,kvg:07802-s7,kvg:07802-s8,kvg:07802-s9
+  selector: kvg:07802-g1; strokes=kvg:07802-s1,kvg:07802-s2,kvg:07802-s3,kvg:07802-s4,kvg:07802-s5
 - reference: kanjivg-7802
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:07802-g1; strokes=kvg:07802-s1,kvg:07802-s2,kvg:07802-s3,kvg:07802-s4,kvg:07802-s5
+  selector: kvg:07802-g3; strokes=kvg:07802-s6,kvg:07802-s7,kvg:07802-s8,kvg:07802-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer D
-  reviewedAt: '2026-12-03'
-  claimRevision: ac683a6635f184840baef43a09e4a3826f9a22d130d8cb959a410430f3fd9fc2
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass290-reviewer)
+  reviewedAt: '2026-12-17'
+  claimRevision: 42198c92d8ce573cbf274909c68dec62d46168304b567eb6027e939e11d03d9b
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:22f893859cf539982d8b86f8068583f5c947fa3859d6b86ca5db85c9a26aeb23|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:22f893859cf539982d8b86f8068583f5c947fa3859d6b86ca5db85c9a26aeb23
-  rationale: Only a few stones remain above, and the much finer sand collects beneath the sieve.
+  rationale: 'Independently reviewed and approved (pass 290): Round-50 remediation + 附/怜/砂 occurrence alignment
+    + 9 Round-50 guard-leak families (+17 words -> 1,754 guard) on 砂.'
 story:
   locale: en
   originality: original
@@ -44,14 +44,14 @@ story:
   targetSelector: character[literal='砂']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-7802
-    occurrence: kvg:07802-g3
-    labelClaim: visual-u5c11-few
-    authoredForm: 少
-    crosswalk: null
-  - structure: kv-7802
     occurrence: kvg:07802-g1
     labelClaim: visual-u77f3-radical-cue
     authoredForm: 石
     crosswalk: null
+  - structure: kv-7802
+    occurrence: kvg:07802-g3
+    labelClaim: visual-u5c11-few
+    authoredForm: 少
+    crosswalk: null
   fiction: true
-  textRevision: 098f489d110dc0119f189194beeecfef9b451280aa7e4b5a41dc08c9a1d0fdb2
+  textRevision: 32f376286c18c1f7c030d433c7db9913f5ed6481b625c0beb126fda03116fd3e
