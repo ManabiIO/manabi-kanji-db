@@ -678,6 +678,7 @@ class CorpusScreenTests(unittest.TestCase):
             "wide", "wider", "widest",
             "past",
             "take", "takes", "took", "taken", "taking",
+            "all",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -962,7 +963,7 @@ class CorpusScreenTests(unittest.TestCase):
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
-        multi_gloss_inherent = set("麓谺魎魑魍斗棹膳螺璽梗万腔萬誅夭謁餉慌菩湘祥廷拱儲幀紆尹狛鍔桔鍬")
+        multi_gloss_inherent = set("麓谺魎魑魍斗棹膳螺璽梗万腔萬誅夭謁餉慌菩湘祥廷拱儲幀紆尹狛鍔桔鍬徹")
         single_gloss_inherent = set(
             "児凰土娠幹徒戌掬昆栃殻氈氷渓燵犬狗王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花血襖谺轡酉銜雪雲顆風飯餅馬骨魎魑魚鳥黛"
             "寅槍柾矢箭粒白駱村邑里"
@@ -990,7 +991,7 @@ class CorpusScreenTests(unittest.TestCase):
             "今半受失戴戻支返還"
             "尺會榊測覿逅邂量"
             "井加吉名声宜称穣良駿"
-            "会催友告夜嬰宣徹朋決逢"
+            "会催友告夜嬰宣朋決逢"
             "合次真箝聡"
             "云堺曰言遠遥遼"
             "撥波"
@@ -1038,6 +1039,7 @@ class CorpusScreenTests(unittest.TestCase):
             "此"
             "弘恢曼浩茫闊"
             "就摂脱連"
+            "全咸悉惣揃渾皆"
         )
         multi_offenders = []
         single_offenders = []
