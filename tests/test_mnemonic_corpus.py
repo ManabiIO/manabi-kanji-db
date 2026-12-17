@@ -613,6 +613,8 @@ class CorpusScreenTests(unittest.TestCase):
             "skewer", "skewers", "province", "provinces", "standard", "standards", "court", "courts",
             "support", "supports", "now", "receive", "receives", "lose", "loses", "return",
             "returns", "half", "halves",
+            "path", "paths", "pennant", "pennants", "why", "sacred", "measure", "measures",
+            "meet", "meets",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -836,12 +838,13 @@ class CorpusScreenTests(unittest.TestCase):
             "resolves": "resolve", "seedlings": "seedling", "rules": "rule", "stewards": "steward", "skewers": "skewer",
             "provinces": "province", "standards": "standard", "courts": "court",
             "supports": "support", "receives": "receive", "loses": "lose", "returns": "return", "halves": "half",
+            "paths": "path", "pennants": "pennant", "measures": "measure", "meets": "meet",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
-        multi_gloss_inherent = set("麓谺魎魑魍斗棹膳螺璽梗万腔萬誅夭謁餉慌")
+        multi_gloss_inherent = set("麓谺魎魑魍斗棹膳螺璽梗万腔萬誅夭謁餉慌菩")
         single_gloss_inherent = set(
-            "児凰土娠幹徒戌掬昆栃殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩血襖谺轡酉銜雪雲顆風飯餅馬骨魎魑魚鳥黛"
+            "児凰土娠幹徒戌掬昆栃殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花血襖谺轡酉銜雪雲顆風飯餅馬骨魎魑魚鳥黛"
             "寅槍柾矢箭粒白駱村邑里"
             "鹿豆餡饅丘岡崗谷竜蛟辰龍舌"
             "亀塩瓜笛蛙輜鹵"
@@ -865,6 +868,7 @@ class CorpusScreenTests(unittest.TestCase):
             "供勾因奉已従扈捧攣故既沿献穿褒誉貫辿随"
             "串制則州廷志苗規"
             "今半受失戴戻支返還"
+            "尺會榊測覿逅邂量"
         )
         multi_offenders = []
         single_offenders = []
