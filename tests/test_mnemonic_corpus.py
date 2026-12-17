@@ -437,7 +437,7 @@ class CorpusScreenTests(unittest.TestCase):
             "barefoot", "footsteps", "footbridge", "footpath", "underfoot",
             "limestone", "milestone", "headstone",
             "trailhead", "headland", "headline", "hilltop",
-            "homestead", "homesteads",
+            "homestead", "homesteads", "flea", "fleas",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -490,14 +490,14 @@ class CorpusScreenTests(unittest.TestCase):
             "barefoot": "foot", "footsteps": "foot", "footbridge": "foot", "footpath": "foot", "underfoot": "foot",
             "limestone": "stone", "milestone": "stone", "headstone": "stone",
             "trailhead": "head", "headland": "head", "headline": "head", "hilltop": "hill",
-            "homesteads": "homestead",
+            "homesteads": "homestead", "fleas": "flea",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
         multi_gloss_inherent = set("麓谺魎魑")
         single_gloss_inherent = set(
             "児凰土娠幹徒戌掬昆曇栃梗棹殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩菱螺血襖謁谺轡酉銜雪雲顆風飯餅餉馬骨魎魑魚鳥黛"
-            "寅槍柾矢箭射粒白駱村邑里"
+            "寅槍柾矢箭粒白駱村邑里"
             "鹿豆餡饅丘岡崗谷竜蛟辰龍舌"
             "亀塩瓜笛蛙輜鹵"
             "涅羽鳶黄黒"
@@ -508,7 +508,7 @@ class CorpusScreenTests(unittest.TestCase):
             "尼雉侍軍狢彗兵鎧帝皇璽武戎兎卯魔"
             "卦噎噴夫姓官斗服牙獣票禍薙衣"
             "壇自玄我"
-            "芽萌陽篝薪蛍虹欄柴"
+            "芽萌陽篝薪蛍虹欄柴蚤"
         )
         multi_offenders = []
         single_offenders = []
