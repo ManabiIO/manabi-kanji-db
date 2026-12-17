@@ -133,7 +133,6 @@ class CorpusScreenTests(unittest.TestCase):
         root = Path(__file__).resolve().parents[1]
         allowed_shared_texts = {
             "claw",
-            "country",
             "fire",
             "hand",
             "knife",
