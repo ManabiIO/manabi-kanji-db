@@ -495,6 +495,13 @@ class CorpusScreenTests(unittest.TestCase):
             "compare", "compares", "evening", "evenings", "few", "mistake", "mistakes",
             "nine", "punish", "punishes", "reason", "reasons", "resemble", "resembles",
             "table", "tables", "ten",
+            "abundant", "chieftain", "chieftains", "correct", "corrects", "craft", "crafts",
+            "damage", "damages", "dawdle", "dawdles", "death", "deaths", "delicious",
+            "esteem", "esteems", "fight", "fights", "gigantic", "happiness", "longevity",
+            "lowly", "male", "males", "mingle", "mingles", "omen", "omens",
+            "oversee", "oversees", "pole", "poles", "religion", "religions", "resist", "resists",
+            "reverse", "reverses", "river", "sell", "sells", "strike", "strikes",
+            "talent", "talents", "uncle", "uncles", "west",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -620,12 +627,19 @@ class CorpusScreenTests(unittest.TestCase):
             "compares": "compare", "evenings": "evening", "mistakes": "mistake",
             "punishes": "punish", "reasons": "reason", "resembles": "resemble",
             "tables": "table",
+            "chieftains": "chieftain", "corrects": "correct", "crafts": "craft",
+            "damages": "damage", "dawdles": "dawdle", "deaths": "death",
+            "esteems": "esteem", "fights": "fight", "males": "male",
+            "mingles": "mingle", "omens": "omen", "oversees": "oversee",
+            "poles": "pole", "religions": "religion", "resists": "resist",
+            "reverses": "reverse", "sells": "sell", "strikes": "strike",
+            "talents": "talent", "uncles": "uncle",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
-        multi_gloss_inherent = set("麓谺魎魑魍斗")
+        multi_gloss_inherent = set("麓谺魎魑魍斗棹")
         single_gloss_inherent = set(
-            "児凰土娠幹徒戌掬昆栃梗棹殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩螺血襖謁谺轡酉銜雪雲顆風飯餅餉馬骨魎魑魚鳥黛"
+            "児凰土娠幹徒戌掬昆栃梗殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩螺血襖謁谺轡酉銜雪雲顆風飯餅餉馬骨魎魑魚鳥黛"
             "寅槍柾矢箭粒白駱村邑里"
             "鹿豆餡饅丘岡崗谷竜蛟辰龍舌"
             "亀塩瓜笛蛙輜鹵"
@@ -637,7 +651,7 @@ class CorpusScreenTests(unittest.TestCase):
             "尼雉侍軍狢彗兵鎧帝皇璽武戎兎卯魔"
             "卦噎噴夫姓官服牙獣票禍薙衣"
             "壇自玄我"
-            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠亭宿舎浪涛瀾俯屈撓紆曲鋤束表者身耄歩蓋幌丼醬齋杜林方万旬萬九玖寡少理訳誤謬非比較懲辟似宵卓膳"
+            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠亭宿舎浪涛瀾俯屈撓紆曲鋤束表者身耄歩蓋幌丼醬齋杜林方万旬萬九玖寡少理訳誤謬非比較懲辟似宵卓膳敲撻叩打棒桿竿湘杞瀞河交正匡訂逆損尚裕饒卑祥兆牡鳳雄監旨幸抵巨鵬伯叔寿西闘忌誅夭死宗販売"
         )
         multi_offenders = []
         single_offenders = []
