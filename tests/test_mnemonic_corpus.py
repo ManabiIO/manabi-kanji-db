@@ -611,6 +611,8 @@ class CorpusScreenTests(unittest.TestCase):
             "follows", "offer", "offers", "pierce", "pierces", "praise", "praises",
             "resolve", "resolves", "seedling", "seedlings", "rule", "rules", "steward", "stewards",
             "skewer", "skewers", "province", "provinces", "standard", "standards", "court", "courts",
+            "support", "supports", "now", "receive", "receives", "lose", "loses", "return",
+            "returns", "half", "halves",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -833,10 +835,11 @@ class CorpusScreenTests(unittest.TestCase):
             "praises": "praise",
             "resolves": "resolve", "seedlings": "seedling", "rules": "rule", "stewards": "steward", "skewers": "skewer",
             "provinces": "province", "standards": "standard", "courts": "court",
+            "supports": "support", "receives": "receive", "loses": "lose", "returns": "return", "halves": "half",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
-        multi_gloss_inherent = set("麓谺魎魑魍斗棹膳螺璽梗万腔萬誅夭謁餉")
+        multi_gloss_inherent = set("麓谺魎魑魍斗棹膳螺璽梗万腔萬誅夭謁餉慌")
         single_gloss_inherent = set(
             "児凰土娠幹徒戌掬昆栃殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩血襖谺轡酉銜雪雲顆風飯餅馬骨魎魑魚鳥黛"
             "寅槍柾矢箭粒白駱村邑里"
@@ -850,7 +853,7 @@ class CorpusScreenTests(unittest.TestCase):
             "尼雉侍軍狢彗兵鎧帝皇武戎兎卯魔"
             "卦噎噴夫姓官服牙獣票禍薙衣"
             "壇自玄我"
-            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠亭宿舎浪涛瀾俯屈撓紆曲鋤束表者身耄歩蓋幌丼醬齋杜林方旬九玖寡少理訳誤謬非比較懲辟似宵卓敲撻叩打棒桿竿湘杞瀞河交正匡訂逆損尚裕饒卑祥兆牡鳳雄監旨幸抵巨鵬伯叔寿西闘忌死宗販売匹閤簞艘鈴礫祠懐恫境辺奄被蔽掩令界世剖荊茨慌髪翔倉庫屋舗宅郷乾干涸燥冬夏暑袢帳帖且亦京余再剰又司洛畿誕辛舅不替句需凡庸奇妙咎責侯卿弑具家峯嶺頂顚別隔顔寄逗駐秋泉原朶枝冊封捺緘届台胛鍬茎古翁陰巷客賓中央玲瓏音奔尽走轢堵柵孕成昵痺禿黙空"
+            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠亭宿舎浪涛瀾俯屈撓紆曲鋤束表者身耄歩蓋幌丼醬齋杜林方旬九玖寡少理訳誤謬非比較懲辟似宵卓敲撻叩打棒桿竿湘杞瀞河交正匡訂逆損尚裕饒卑祥兆牡鳳雄監旨幸抵巨鵬伯叔寿西闘忌死宗販売匹閤簞艘鈴礫祠懐恫境辺奄被蔽掩令界世剖荊茨髪翔倉庫屋舗宅郷乾干涸燥冬夏暑袢帳帖且亦京余再剰又司洛畿誕辛舅不替句需凡庸奇妙咎責侯卿弑具家峯嶺頂顚別隔顔寄逗駐秋泉原朶枝冊封捺緘届台胛鍬茎古翁陰巷客賓中央玲瓏音奔尽走轢堵柵孕成昵痺禿黙空"
             "乏予五亘亜付代伴佑便備傭儲元免兼冒冤利到劾化北千午卒南危卸厭参后咫品員喜嗇囃困固国國垂埜壮変夢奏契奥奧奴如妻嫌嫡嫣安完宛専居差巽希庄度庶延弱彦復思恐悴意感慄懼戒換撃擢攘改攻斉斥旅旺易春昼暴望本某楽欣殷毘民求沌淘添爵留疑症発益盧相県祉秀等算紗罰羅美義考聚胡脊艱菫華萎藹虞蠱衰襲訝謂豊豪賀賽追違酪間陪雇難頻頼頽"
             "保六多察幾廉忍惚惟愛慮慰戚按普琲畜瞠磊福稽綻英蔵護象防髏髑"
             "七儀億典区医唐姑将尉帥式徽昭標母百禊郡"
@@ -861,6 +864,7 @@ class CorpusScreenTests(unittest.TestCase):
             "信公知祭系蝿蠅識飛"
             "供勾因奉已従扈捧攣故既沿献穿褒誉貫辿随"
             "串制則州廷志苗規"
+            "今半受失戴戻支返還"
         )
         multi_offenders = []
         single_offenders = []
