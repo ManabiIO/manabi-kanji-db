@@ -635,6 +635,7 @@ class CorpusScreenTests(unittest.TestCase):
             "scroll", "scrolls", "scrolled", "scrolling", "end", "ends", "ended", "ending",
             "go", "goes", "going",
             "same", "tender", "lively",
+            "visitor", "visitors", "round", "rounds", "rounded", "rounding",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -878,6 +879,7 @@ class CorpusScreenTests(unittest.TestCase):
             "managing": "manage", "moves": "move", "moved": "move", "moving": "move",
             "scrolls": "scroll", "scrolled": "scroll", "scrolling": "scroll", "ends": "end", "ended": "end",
             "ending": "end", "goes": "go", "going": "go",
+            "visitors": "visitor", "rounds": "round", "rounded": "round", "rounding": "round",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -924,6 +926,7 @@ class CorpusScreenTests(unittest.TestCase):
             "動撼"
             "亨仲媒幅廻斡碁竟過遡邏饐驀"
             "同活溌疇"
+            "丸円回"
         )
         multi_offenders = []
         single_offenders = []
