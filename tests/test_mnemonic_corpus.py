@@ -602,6 +602,8 @@ class CorpusScreenTests(unittest.TestCase):
             "everything", "farmers", "precious", "proclaim", "proclaims", "rank", "ranks", "retreat",
             "retreats", "signature", "signatures", "simple", "thought", "thoughts", "journey", "journeys",
             "rapidly", "ride", "rides",
+            "teahouse", "teahouses", "housekeeping", "craftsman", "craftsmen", "dried", "enduring", "audience",
+            "audiences", "need", "needs", "needed",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -816,12 +818,14 @@ class CorpusScreenTests(unittest.TestCase):
             "flames": "flame", "wards": "ward", "colors": "color", "granaries": "granary",
             "proclaims": "proclaim", "ranks": "rank", "retreats": "retreat", "signatures": "signature", "thoughts": "thought",
             "journeys": "journey", "rides": "ride",
+            "teahouse": "house", "teahouses": "house", "housekeeping": "house", "craftsman": "craft", "craftsmen": "craft",
+            "dried": "dry", "enduring": "endure", "audiences": "audience", "needs": "need", "needed": "need",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
-        multi_gloss_inherent = set("麓谺魎魑魍斗棹膳螺璽梗万腔萬誅夭")
+        multi_gloss_inherent = set("麓谺魎魑魍斗棹膳螺璽梗万腔萬誅夭謁餉")
         single_gloss_inherent = set(
-            "児凰土娠幹徒戌掬昆栃殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩血襖謁谺轡酉銜雪雲顆風飯餅餉馬骨魎魑魚鳥黛"
+            "児凰土娠幹徒戌掬昆栃殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩血襖谺轡酉銜雪雲顆風飯餅馬骨魎魑魚鳥黛"
             "寅槍柾矢箭粒白駱村邑里"
             "鹿豆餡饅丘岡崗谷竜蛟辰龍舌"
             "亀塩瓜笛蛙輜鹵"
@@ -840,6 +844,7 @@ class CorpusScreenTests(unittest.TestCase):
             "乞享写務孝容属御念恭抄括搦敬欽歳結維縛虔謄願齢"
             "尊敢早炎焔焰色芻靖"
             "乗亞位単却尹往想疾級署行貴退"
+            "耐要"
         )
         multi_offenders = []
         single_offenders = []
@@ -866,7 +871,7 @@ class CorpusScreenTests(unittest.TestCase):
                     continue
                 if root_word == "gold" and "metal" in cues_txt:
                     continue
-                if root_word == "silk" and "thread" in cues_txt:
+                if root_word == "silk" and "thread" in cue_list:
                     continue
                 found.add(root_word)
             if len(found) >= 2 and literal not in multi_gloss_inherent:

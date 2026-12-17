@@ -1,0 +1,537 @@
+{
+  "round": 46,
+  "date": "2026-12-17",
+  "base_commit": "post-pass235",
+  "prior_excluded_count": 950,
+  "summary": {
+    "total": 24,
+    "kept": 11,
+    "revise": 13,
+    "keep_rate": 0.4583,
+    "mean_score": 3.625,
+    "joyo_total": 10,
+    "joyo_kept": 6,
+    "joyo_keep_rate": 0.6,
+    "joyo_mean_score": 3.8,
+    "five_star_kanji": [
+      "妄",
+      "故",
+      "葵",
+      "芹"
+    ],
+    "missed_joyo_collapses": [
+      "癇: kvg:07647-g3 (門=gate) + kvg:07647-g6 (日=sun, wrapping 月 in KanjiVG) can collapse onto kvg:07647-g2 (閒, original=間, Grade 2 Jōyō) via original crosswalk to visual-u9593-interval ('interval'), reducing 3 cues to 2 (17/17 strokes) and resolving the KanjiVG 月-vs-日 glyph mismatch."
+    ],
+    "guard_gaps": [
+      "teahouse / housekeeping (transparent compounds of already-guarded house = 家, Grade 2 Jōyō, 2 stories — leaked in 築, 予)",
+      "craftsman (transparent compound of already-guarded craft = 工, Kangxi radical 48, Grade 2 Jōyō, 20 stories — leaked in 玻)",
+      "dried (past-participle inflection of already-guarded dry = 干, Kangxi radical 51, Grade 6 Jōyō, 16 stories — leaked in 凌)",
+      "enduring (present-participle inflection of already-guarded endure = 忍, Grade 8 Jōyō, 1 story — leaked in 痩)",
+      "silk exemption leak on 幺 ('short thread') — test_mnemonic_corpus.py globally excuses 'silk' whenever 'thread' appears in cues, allowing 'silk' (糸, Kangxi radical 120) to slip into 幻",
+      "drop / dropping (丶, Kangxi radical 3, 30 stories — leaked in 欣)",
+      "turn / turns (番, Grade 2 Jōyō, 8 stories — leaked in 鹼, 欣)",
+      "light (光, Grade 2 Jōyō, 7 stories — leaked in 玻)",
+      "every / everyday (毎, Grade 2 Jōyō, 7 stories — compound leak in 袈)",
+      "wide (曼, 6 stories — leaked in 欣)",
+      "once (曽, Grade 8 Jōyō, 6 stories — leaked in 玻)",
+      "inside (内, Grade 2 Jōyō, 4 stories — leaked in 聞)",
+      "before (前, Grade 2 Jōyō, 4 stories — leaked in 鹼)",
+      "night / overnight (夜, Grade 2 Jōyō, 3 stories — compound leak in 予)",
+      "clear / clears (冏, 3 stories — leaked in 玻)",
+      "early / earlier (早, Grade 1 Jōyō, 3 stories — leaked in 彦)",
+      "name (名, Grade 1 Jōyō, 3 stories — leaked in 袈)",
+      "tip / tipping (末, Grade 4 Jōyō, 3 stories — leaked in 予)",
+      "begin / begins (开, 3 stories — leaked in 欣)",
+      "yield / yields (屈, Grade 8 Jōyō, 3 stories — leaked in 槌)",
+      "audience (謁, Grade 8 Jōyō, 2 stories — leaked in 幻)",
+      "bright (奐, 2 stories — leaked in 玻)",
+      "new / news (新, Grade 2 Jōyō, 2 stories — leaked in 築, 欣)",
+      "whole (全, Grade 3 Jōyō, 2 stories — leaked in 欣)",
+      "thought / thoughtful (思, Grade 2 Jōyō, 2 stories — derivative in 談)",
+      "hard (堅, Grade 8 Jōyō, 2 stories — compound leak in hardwood on 槌, where hardwood was excused via wood/tree)",
+      "season / seasoned (節, Grade 4 Jōyō, 1 story — derivative in 築)",
+      "need / needed (要, Grade 4 Jōyō, 1 story — leaked in 構)",
+      "rise / rising (襄, 1 story — leaked in 凸)"
+    ]
+  },
+  "items": [
+    {
+      "kanji": "築",
+      "grade": 5,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "竹=bamboo",
+        "工=craft",
+        "凡=ordinary",
+        "木=tree"
+      ],
+      "strengths": [
+        "100% stroke coverage (16/16) with structurally optimal 4-cue split (parent 筑 is Grade 9 Jinmeiyō with no active visual label).",
+        "Natural 20-word carpentry scene integrating all four cues cleanly onto 'build'."
+      ],
+      "issues": [
+        "Compound leak of permanently guarded 'house' (家, Grade 2 Jōyō, 2 stories) inside 'teahouse' (parallel to already-guarded 'bathhouse'/'smokehouse').",
+        "Leaks unguarded Grade 2 Jōyō active label 'new' (新, 2 stories) as removable filler and 'seasoned' (derived from Grade 4 'season' = 節, 1 story).",
+        "Flat shopping-list opening ('Combining ordinary bamboo scaffolding, disciplined craft, and seasoned cedar tree beams, the crew works steadily...') lacks a crisp visual action for a flagship Grade 5 Jōyō kanji."
+      ],
+      "suggested_fix_direction": "Replace 'teahouse' with a house-free structure (e.g., 'pavilion' or 'tea parlor'), cut 'new' and 'seasoned', and recast into crisp active voice where crew craft turns ordinary bamboo scaffolding and rough cedar tree beams into a sturdy building."
+    },
+    {
+      "kanji": "妄",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 5,
+      "verdict": "keep",
+      "cues": [
+        "亡=perish",
+        "女=woman"
+      ],
+      "strengths": [
+        "100% stroke coverage (6/6) with clean 2-cue top-level split.",
+        "Unforgettable, cinematic character vignette (an eccentric woman still donning velvet robes to sign royal decrees on her porch years after her empire perished) that nails 'delusion' with memorable punch.",
+        "Zero permanent-guard or active-label distractor leaks; crisp 23-word rhythm."
+      ],
+      "issues": [],
+      "suggested_fix_direction": "None—benchmark 5-star card."
+    },
+    {
+      "kanji": "痩",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "疒=sickness",
+        "叟=old person"
+      ],
+      "strengths": [
+        "100% stroke coverage (12/12) cleanly collapsed onto 叟.",
+        "Concise 16-word sentence directly linking 'sickness' and 'old person' to 'get thin'."
+      ],
+      "issues": [
+        "Leaks 'Enduring', an unguarded -ing inflection of permanently guarded 'endure' (忍, Grade 8 Jōyō, 1 story).",
+        "Adjective-stacked, generic clinical telling ('a stubborn lingering sickness, the stoic old person skips meals and starts to get thin') lacks a concrete visual hook (e.g., loose collar or tightened belt notches)."
+      ],
+      "suggested_fix_direction": "Drop 'Enduring' and the redundant 'stubborn lingering'/'stoic' adjectives; replace with a sharp sensory image (e.g., an old person battling a winter sickness pushes away soup bowls and cinches another belt notch as they get thin)."
+    },
+    {
+      "kanji": "幻",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "幺=short thread"
+      ],
+      "strengths": [
+        "Vivid stage-magician image that concretely bridges 'short thread' to 'illusion'."
+      ],
+      "issues": [
+        "Incomplete stroke coverage (3/4, 75%): the distinctive right-hand hooked stroke (kvg:05e7b-s4 / kvg:05e7b-g2) is unbound AND unrepresented in the prose, leaving learners with no visual cue distinguishing 幻 from 幺.",
+        "Leaks unguarded Grade 8 Jōyō concrete noun active label 'audience' (謁, 2 stories).",
+        "Introduces permanently guarded Kangxi radical 120 'silk' (糸)—bypassing the corpus test only via the global 'thread' exemption, even though the bound cue here is 幺 ('short thread'), not 糸."
+      ],
+      "suggested_fix_direction": "Replace 'audience' with 'crowd' or 'onlookers', drop 'puff of silk' (use 'puff of mist' or 'vanishes midair'), and weave a visual hook for the hooked right-hand stroke (or add a component visual label for kvg:05e7b-g2 to close coverage to 4/4)."
+    },
+    {
+      "kanji": "凸",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "一=bar",
+        "凵=basin"
+      ],
+      "strengths": [
+        "Tactile, memorable baking visual (laying a flat bar across a basin of rising dough to reveal a bulging convex dome) that makes the geometric term immediately intuitive.",
+        "Zero permanent-guard leaks; tight 20-word prose."
+      ],
+      "issues": [
+        "Incomplete stroke coverage (3/5, 60%): KanjiVG leaves the protruding top strokes kvg:051f8-s2 and s3 directly on the root node kvg:051f8 rather than in sub-groups, limiting bindable strokes.",
+        "Minor polish/guard note: 'rising' touches unguarded active label 'rise' (襄, 1 story), and 'swelling convex dome bulging' is slightly pleonastic."
+      ],
+      "suggested_fix_direction": "Keep as-is; optionally trim 'swelling ... bulging' and replace 'rising' with 'proofing' if adding 襄 ('rise') to the guard."
+    },
+    {
+      "kanji": "予",
+      "grade": 3,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "マ=visor",
+        "了=complete"
+      ],
+      "strengths": [
+        "100% stroke coverage (4/4) with clean 2-cue top-level split.",
+        "Concise 18-word sentence hitting 'beforehand' verbatim."
+      ],
+      "issues": [
+        "Leaks two transparent compound distractors in one short sentence: 'housekeeping' (contains permanently guarded 'house' = 家, Grade 2 Jōyō) and 'overnight' (contains unguarded Grade 2 Jōyō 'night' = 夜, 3 stories).",
+        "Leaks 'Tipping', an inflection of unguarded Grade 4 Jōyō active label 'tip' (末, 3 stories).",
+        "Weak causal bridge for a high-utility Grade 3 Jōyō kanji: casually tipping a visor after cleaning doesn't logically explain how the suite gets stocked beforehand."
+      ],
+      "suggested_fix_direction": "Build a direct causal link between 'visor', 'complete', and 'beforehand'—e.g., an architect or chef lowering a protective visor to complete every prep check beforehand—eliminating 'Tipping', 'housekeeping', and 'overnight'."
+    },
+    {
+      "kanji": "聞",
+      "grade": 2,
+      "is_joyo": true,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "門=gate",
+        "耳=ear"
+      ],
+      "strengths": [
+        "100% stroke coverage (14/14) with clean 2-cue top-level split.",
+        "Iconic, effortless 14-word Grade 2 visual directly fusing 'ear' + 'gate' into 'hear' with zero fluff."
+      ],
+      "issues": [
+        "Minor guard/style note: leaks unguarded Grade 2 Jōyō active label 'inside' (内, 4 stories), which is trivially removable; uses past tense ('pressed') rather than the corpus-standard vivid present."
+      ],
+      "suggested_fix_direction": "Keep as-is; if adding 内 ('inside') to the permanent guard, polish to present tense and drop 'inside' (e.g., 'A girl presses her ear against the courtyard gate to hear the orchestra rehearsing.')."
+    },
+    {
+      "kanji": "談",
+      "grade": 3,
+      "is_joyo": true,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "言=word",
+        "炎=flame"
+      ],
+      "strengths": [
+        "100% stroke coverage (15/15) cleanly collapsed onto 炎.",
+        "Warm, atmospheric, concrete 17-word campfire scene naturally bridging 'flame' + 'words' to 'discuss'.",
+        "Zero permanent-guard leaks."
+      ],
+      "issues": [
+        "Minor polish/guard note: 'thoughtful' is derived from unguarded Grade 2 Jōyō active label 'thought' (思, 2 stories) and slightly filler before 'words'; straight apostrophe in \"tomorrow's\"."
+      ],
+      "suggested_fix_direction": "Keep as-is; optionally swap 'thoughtful words' -> 'quiet words' or 'candid words' if guarding 思 ('thought')."
+    },
+    {
+      "kanji": "構",
+      "grade": 5,
+      "is_joyo": true,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "木=tree",
+        "冓=put together"
+      ],
+      "strengths": [
+        "100% stroke coverage (14/14) cleanly collapsed onto 冓.",
+        "Authentic, concrete timber-framing carpentry scene directly uniting 'tree' + 'put together' into 'build'.",
+        "Zero permanent-guard leaks; crisp 20-word rhythm."
+      ],
+      "issues": [
+        "Minor guard/tightness note: 'needed' is an inflection of unguarded Grade 4 Jōyō active label 'need' (要, 1 story) and easily cut ('put together sturdy framing to build an arched bridge')."
+      ],
+      "suggested_fix_direction": "Keep as-is; optionally trim 'the sturdy framing needed to build' -> 'sturdy framing to build'."
+    },
+    {
+      "kanji": "故",
+      "grade": 5,
+      "is_joyo": true,
+      "score": 5,
+      "verdict": "keep",
+      "cues": [
+        "古=old",
+        "攵=strike"
+      ],
+      "strengths": [
+        "100% stroke coverage (9/9) with clean 2-cue top-level split.",
+        "Razor-sharp forensic visual (tracing a fresh fracture back to an old lightning strike on an oak beam) that makes the abstract Grade 5 concept 'cause' (as in 事故/故障) effortlessly concrete and memorable.",
+        "Zero permanent-guard or standalone active-label leaks; crisp 21-word cadence."
+      ],
+      "issues": [],
+      "suggested_fix_direction": "None—benchmark 5-star card."
+    },
+    {
+      "kanji": "葵",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 5,
+      "verdict": "keep",
+      "cues": [
+        "艹=grass",
+        "癶=outspread legs",
+        "天=heavens"
+      ],
+      "strengths": [
+        "100% stroke coverage (12/12) with optimal 3-cue split (parent 癸 is non-Jōyō with no label).",
+        "Graceful, unforgettable 20-word scene that effortlessly synthesizes a tough 3-cue set and anchors the signature botanical feature of a hollyhock (a towering pink floral stalk reaching skyward).",
+        "Zero permanent-guard or active-label distractor leaks."
+      ],
+      "issues": [],
+      "suggested_fix_direction": "None—benchmark 5-star card."
+    },
+    {
+      "kanji": "諺",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "言=word",
+        "彦=lad"
+      ],
+      "strengths": [
+        "100% stroke coverage (16/16) cleanly collapsed onto 彦.",
+        "Zero permanent-guard or active-label leaks; short 16-word length."
+      ],
+      "issues": [
+        "Abstract, textbook-definition telling ('recites a pithy word of practical wisdom passed down as a timeless proverb') with zero concrete setting or sensory hook.",
+        "Awkward singular 'a pithy word' (proverbs are sayings/words, not a single word)."
+      ],
+      "suggested_fix_direction": "Ground the scene in a concrete visual moment—e.g., a cheeky lad repeating his grandmother's blunt words of warning across the supper table, quoting an old folk proverb—using plural 'words' and cutting abstract fillers ('practical wisdom', 'timeless')."
+    },
+    {
+      "kanji": "凌",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "冫=ice",
+        "夌=dawdle"
+      ],
+      "strengths": [
+        "100% stroke coverage (10/10) cleanly collapsed onto 夌.",
+        "Vivid winter-rationing scenario that concretely explains 'tide over'."
+      ],
+      "issues": [
+        "Leaks 'dried', an unguarded past-participle inflection of permanently guarded Kangxi radical 51 'dry' (干, Grade 6 Jōyō, 16 stories).",
+        "Clumsy double-subordinator opening ('While rivals dawdle as thick ice clogs the rugged pass') grafts an unrelated 'rivals dawdle' subplot onto the caretaker's rationing scene."
+      ],
+      "suggested_fix_direction": "Swap 'dried provisions' to 'salted provisions' or 'stored rations' (removing 'dried') and make 'dawdle' integral to the same protagonist/group (e.g., refusing to dawdle when ice seals the pass, the caretaker rations stored provisions to tide over the stranded crew until thaw)."
+    },
+    {
+      "kanji": "玻",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "王=jade",
+        "皮=skin"
+      ],
+      "strengths": [
+        "100% stroke coverage (9/9) with clean 2-cue top-level split.",
+        "Tactile glassmaking concept connecting 'jade' + 'skin' to 'glass'."
+      ],
+      "issues": [
+        "Severe cluster of five active-label/compound leaks: 'craftsman' (compound of permanently guarded Kangxi 48 'craft' = 工, 20 stories), 'light' (光, Grade 2 Jōyō, 7 stories), 'once' (曽, Grade 8 Jōyō, 6 stories), 'clears' (clear = 冏, 3 stories), and 'bright' (奐, 2 stories).",
+        "Wordy 27-word semicolon sentence with circular target repetition ('jade-green glass vessel ... through the smooth glass') that spoils the reveal in clause 1."
+      ],
+      "suggested_fix_direction": "Tighten to ~18–20 crisp words using 'blower' or 'artisan' (not 'craftsman'), mention 'glass' only once at the payoff, and cut 'once', 'clears', 'bright', and 'light' (e.g., 'Buffing the hazy outer skin off a jade-tinted goblet leaves the polished vessel gleaming like crystal glass.')."
+    },
+    {
+      "kanji": "鹼",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "鹵=salt",
+        "僉=assembly"
+      ],
+      "strengths": [
+        "100% stroke coverage (24/24) cleanly collapsed onto 僉.",
+        "Accurate, memorable litmus-test laboratory scene connecting 'salt' + 'assembly' directly to 'alkaline'."
+      ],
+      "issues": [
+        "Leaks two unguarded Grade 2 Jōyō active visual-name labels: 'Before' (前, 4 stories) and 'turns' (番, 8 stories).",
+        "Brief garden-path ambiguity in 'Before the chemistry assembly' (initially parses temporally as 'prior to' rather than spatially as 'in front of')."
+      ],
+      "suggested_fix_direction": "Replace 'Before the chemistry assembly' with 'Facing the chemistry assembly' and change 'that turns indigo' to 'until the strip shifts indigo', keeping the great lab visual while removing both Grade 2 leaks and the garden-path opening."
+    },
+    {
+      "kanji": "縒",
+      "grade": null,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "糸=thread",
+        "差=difference"
+      ],
+      "strengths": [
+        "100% stroke coverage (16/16) cleanly collapsed onto 差.",
+        "Concise 17-word textile visual directly fusing 'thread' + 'difference' into 'twist'.",
+        "Zero permanent-guard or active-label distractor leaks."
+      ],
+      "issues": [
+        "Minor polish note: 'makes a dramatic difference in tension' is slightly abstract phrasing compared to contrasting loose limp strands against a taut twist."
+      ],
+      "suggested_fix_direction": "Keep as-is."
+    },
+    {
+      "kanji": "鮒",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "魚=fish",
+        "付=attach"
+      ],
+      "strengths": [
+        "100% stroke coverage (16/16) cleanly collapsed onto 付.",
+        "Zero permanent-guard or active-label distractor leaks; accurately names the species ('crucian carp')."
+      ],
+      "issues": [
+        "Strained physical and causal logic: an angler cannot watch a bait pellet attach to a fish's lip underwater, nor does sticky bait on a lip prove he has 'landed' a crucian carp specifically.",
+        "Clunky 24-word gerund-subject sentence ('Watching a sticky bait pellet attach ... signals to the patient angler he has landed...')."
+      ],
+      "suggested_fix_direction": "Recast into crisp active voice with a physically sensible 'attach' + 'fish' -> 'carp' image (e.g., a plump pond fish refuses to let go, attaching itself to the dough bait as the angler nets a glistening crucian carp, or an angler attaching a tiny bronze tag to a crucian carp)."
+    },
+    {
+      "kanji": "癇",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "疒=sickness",
+        "門=gate",
+        "日=sun"
+      ],
+      "strengths": [
+        "100% stroke coverage (17/17).",
+        "Relatable, emotionally vivid sickroom scene linking confinement and glare to 'irritable'."
+      ],
+      "issues": [
+        "Missed Grade 2 Jōyō parent collapse: kvg:07647-g2 is 閒 (original='間'), so collapsing 門+日 onto kvg:07647-g2 via original crosswalk to visual-u9593-interval ('interval') reduces 3 cues cleanly to 2 (疒=sickness + 間=interval, 17/17 strokes) and eliminates the KanjiVG glyph mismatch where kvg:07647-g6 ('日', variant=true) actually wraps kvg:07647-g7 ('月', moon).",
+        "Redundant echo in 'in the sickroom by a nagging sickness'.",
+        "Tangled 25-word participial subject ('Cooped up ... while glare ... slips ... keeps the restless patient irritable')."
+      ],
+      "suggested_fix_direction": "Collapse kvg:07647-g3 (門) + kvg:07647-g6 (日) onto kvg:07647-g2 via original=間 crosswalk ('interval') and rewrite into crisp active voice (e.g., enduring a feverish sickness with scarcely an interval of quiet leaves the restless patient snappy and irritable), removing the 'sickroom...sickness' echo."
+    },
+    {
+      "kanji": "彦",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "立=stand",
+        "彡=short hair"
+      ],
+      "strengths": [
+        "Charming, memorable growth-chart vignette naturally linking 'short hair' and 'stand' to 'lad'."
+      ],
+      "issues": [
+        "Incomplete stroke coverage (8/9, 88.9%): kvg:05f66-g3 (厂 part 2, stroke s6—the sweeping diagonal overhang under 立 that learners frequently omit) is unbound even though visual-u5382-cliff ('cliff') exists and does not overlap 立 (s1–s5) or 彡 (s7–s9).",
+        "Leaks 'earlier', the comparative form of unguarded Grade 1 Jōyō active label 'early' (早, 3 stories).",
+        "Minor surface collision: 'barber' visually embeds permanently guarded 'barb' (亅, Kangxi radical 6, 8 stories) and 'bar' (一)."
+      ],
+      "suggested_fix_direction": "Bind kvg:05f66-g3 (厂 part 2 = 'cliff') to close stroke coverage to 9/9, replace 'earlier' with 'previous', and swap 'barber' to 'trim' (e.g., a brisk lad with tidy short hair standing tall atop a breezy cliff, or beside a cliffside trail post)."
+    },
+    {
+      "kanji": "芹",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 5,
+      "verdict": "keep",
+      "cues": [
+        "艹=grass",
+        "斤=ax"
+      ],
+      "strengths": [
+        "100% stroke coverage (7/7) with clean 2-cue top-level split.",
+        "Hilarious, crisp 17-word kitchen slapstick (a clumsy apprentice swinging a bulky ax to mince delicate garnish grass) that makes 'parsley' (specifically Japanese parsley, せり) instantly unforgettable.",
+        "Zero permanent-guard or active-label distractor leaks."
+      ],
+      "issues": [],
+      "suggested_fix_direction": "None—benchmark 5-star card."
+    },
+    {
+      "kanji": "袈",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "加=add",
+        "衣=clothing"
+      ],
+      "strengths": [
+        "100% stroke coverage (11/11) with clean 2-cue top-level split.",
+        "Correctly anchors the modern Buddhist monk's robe (kesa / 袈裟) meaning from Kanjipedia rather than KANJIDIC's obscure 'coarse camlet'."
+      ],
+      "issues": [
+        "Meta-talk / philological exposition in the second clause ('whose name preserves an ancient Sanskrit transcription') breaks the visual scene to recite dictionary metadata.",
+        "Leaks unguarded Grade 1 Jōyō active label 'name' (名, 3 stories) and compound 'everyday' containing Grade 2 Jōyō 'every' (毎, 7 stories).",
+        "Generic habitual framing ('When monks add..., they wear...') instead of a single vivid moment."
+      ],
+      "suggested_fix_direction": "Drop 'everyday', 'name', and the meta-talk 'Sanskrit transcription' clause; show a single vivid temple moment where a novice monk adds a saffron patchwork mantle over simple robes—the kesa Buddhist garment whose sound echoes old Sanskrit chants."
+    },
+    {
+      "kanji": "欣",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "斤=ax",
+        "欠=yawn"
+      ],
+      "strengths": [
+        "100% stroke coverage (8/8) with clean 2-cue top-level split.",
+        "Lively emotional pivot from 'ax' and 'yawn' into 'rejoice'."
+      ],
+      "issues": [
+        "Heavy cluster of six unguarded active visual-name leaks in 26 words: 'Dropping' (Kangxi radical 3 'drop' = 丶, 30 stories), 'turns' (Grade 2 Jōyō 'turn' = 番, 8 stories), 'wide' (曼, 6 stories), 'begins' (begin = 开, 3 stories), 'whole' (Grade 3 Jōyō = 全, 2 stories), and 'news' (derived from Grade 2 'new' = 新, 2 stories).",
+        "Repetitive and incongruous framing: repeats 'camper' / 'camp' in one sentence, and a recreational 'camper' celebrating 'sudden news of victory' feels mismatched."
+      ],
+      "suggested_fix_direction": "Recast to ~18–20 words with a fitting protagonist (e.g., a weary woodsman or scout setting down his ax mid-yawn as victory bells ring out, bursting into cheers to rejoice), eliminating 'Dropping', 'news', 'turns', 'wide', 'whole', and 'begins'."
+    },
+    {
+      "kanji": "槌",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "木=tree",
+        "追=chase"
+      ],
+      "strengths": [
+        "100% stroke coverage (14/14) cleanly collapsed onto 追.",
+        "Authentically detailed cooperage scene creatively bridging felled 'tree' + 'chase' (driving hoops down barrel staves) to 'mallet'.",
+        "Zero permanent-guard violations ('wood' in 'hardwood' is excused via 'tree')."
+      ],
+      "issues": [
+        "Minor guard/syntax note: leaks unguarded Grade 8 Jōyō active label 'yields' (屈, 3 stories) and 'hard' inside 'hardwood' (堅, 2 stories); slightly heavy 23-word gerund-subject phrasing ('Carving ... yields ...')."
+      ],
+      "suggested_fix_direction": "Keep as-is; optionally recast into active voice using 'dense oak block' and dropping 'yields' if adding 屈 ('yield') and 堅 ('hard') to the guard."
+    },
+    {
+      "kanji": "裡",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "里=homestead",
+        "衤=clothing"
+      ],
+      "strengths": [
+        "100% stroke coverage (12/12) with clean 2-cue top-level split.",
+        "Crisp, vivid 17-word visual reveal (turning plain garment outward to flash a crimson lining—capturing traditional uramasari aesthetics).",
+        "Zero permanent-guard or unbound active-label distractor leaks ('lining' is the target gloss)."
+      ],
+      "issues": [
+        "Minor stylistic note: calling the garment 'festive homestead clothing' slightly undercuts the contrast with 'plain outer hem' at the end, and 'homestead clothing' is mildly unusual phrasing."
+      ],
+      "suggested_fix_direction": "Keep as-is; optionally replace 'festive homestead clothing' with 'humble homestead clothing' to sharpen the contrast with the crimson lining."
+    }
+  ]
+}
