@@ -594,6 +594,9 @@ class CorpusScreenTests(unittest.TestCase):
             "ceremony", "ceremonies", "commander", "commanders", "leader", "leaders", "doctor", "doctors",
             "officer", "officers", "prison", "prisons", "lodge", "lodges", "crossroads", "china",
             "shining",
+            "respect", "respects", "enjoy", "enjoys", "parallel", "tie", "ties", "beg",
+            "begs", "contain", "contains", "wish", "wishes", "enter", "enters", "fighting",
+            "age", "ages", "belong", "belongs", "copy", "copies", "task", "tasks",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -802,6 +805,9 @@ class CorpusScreenTests(unittest.TestCase):
             "districts": "district", "hundreds": "hundred", "mothers": "mother", "wives": "wife", "sovereigns": "sovereign",
             "signposts": "signpost", "carriers": "carrier", "badges": "badge", "ceremonies": "ceremony", "commanders": "commander",
             "leaders": "leader", "doctors": "doctor", "officers": "officer", "prisons": "prison", "lodges": "lodge",
+            "respects": "respect", "enjoys": "enjoy", "ties": "tie", "begs": "beg", "contains": "contain",
+            "wishes": "wish", "enters": "enter", "ages": "age", "belongs": "belong", "copies": "copy",
+            "tasks": "task",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -823,6 +829,7 @@ class CorpusScreenTests(unittest.TestCase):
             "乏予五亘亜付代伴佑便備傭儲元免兼冒冤利到劾化北千午卒南危卸厭参后咫品員喜嗇囃困固国國垂埜壮変夢奏契奥奧奴如妻嫌嫡嫣安完宛専居差巽希庄度庶延弱彦復思恐悴意感慄懼戒換撃擢攘改攻斉斥旅旺易春昼暴望本某楽欣殷毘民求沌淘添爵留疑症発益盧相県祉秀等算紗罰羅美義考聚胡脊艱菫華萎藹虞蠱衰襲訝謂豊豪賀賽追違酪間陪雇難頻頼頽"
             "保六多察幾廉忍惚惟愛慮慰戚按普琲畜瞠磊福稽綻英蔵護象防髏髑"
             "七儀億典区医唐姑将尉帥式徽昭標母百禊郡"
+            "乞享写務孝容属御念恭抄括搦敬欽歳結維縛虔謄願齢"
         )
         multi_offenders = []
         single_offenders = []
