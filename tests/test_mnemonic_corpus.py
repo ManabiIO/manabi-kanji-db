@@ -681,6 +681,7 @@ class CorpusScreenTests(unittest.TestCase):
             "all",
             "dark", "darker", "darkest", "darkness",
             "bright", "brighter", "brightest", "brightly",
+            "above",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -1046,6 +1047,7 @@ class CorpusScreenTests(unittest.TestCase):
             "全咸悉惣揃渾皆"
             "冥昧晦暗杳濛蒙闇黎"
             "昌明"
+            "上"
         )
         multi_offenders = []
         single_offenders = []
