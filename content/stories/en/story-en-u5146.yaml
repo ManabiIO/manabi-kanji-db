@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 兆
   codepoint: U+5146
-revision: add29a0a0922fe3b50c6ceda8b3edf87f5476cf1d358b5cb622cb7e7a6ccba86
-localizedRevision: e0ff84aa2b98c9fadfff2166c4e412c300bfad6c4548040d1aab4d9887542663
+revision: 73d208997b928ce7a27b3da5509c8472d2574846a3cf7d17a10ed91592cbe0d9
+localizedRevision: 6d2a3e7f67eaf6ea6090e58b22589f1612196c1fdc5a78f040a7259170ea81af
 status: approved
-claimText: Hairline cracks spidering across the harbor ice serve as an unmistakable omen of the coming spring thaw.
+claimText: Jagged cracks racing across harbor ice beneath a scout’s braced human legs serve as an unmistakable omen
+  of a sudden thaw.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-17'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,15 +25,23 @@ evidence:
 - reference: kanjivg-5146
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
+  selector: kvg:05146-g1; strokes=kvg:05146-s1
+- reference: kanjivg-5146
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
   selector: kvg:05146-g3; strokes=kvg:05146-s2,kvg:05146-s3
+- reference: kanjivg-5146
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05146-g7; strokes=kvg:05146-s4
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (Pass-10 Re-Reviewer (93b21951))
-  reviewedAt: '2026-12-14'
-  claimRevision: add29a0a0922fe3b50c6ceda8b3edf87f5476cf1d358b5cb622cb7e7a6ccba86
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d4cd4e22aa27c98662781e18a1c9a0d669c3557eaf3034de02142bd352268ec
-  rationale: 'Independently reviewed and approved (pass 10): upgraded component cues (2/6 -> 2/6 strokes) and prose
-    clarity.'
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass203-reviewer)
+  reviewedAt: '2026-12-17'
+  claimRevision: 73d208997b928ce7a27b3da5509c8472d2574846a3cf7d17a10ed91592cbe0d9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d4cd4e22aa27c98662781e18a1c9a0d669c3557eaf3034de02142bd352268ec|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d4cd4e22aa27c98662781e18a1c9a0d669c3557eaf3034de02142bd352268ec|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2d4cd4e22aa27c98662781e18a1c9a0d669c3557eaf3034de02142bd352268ec
+  rationale: 'Independently reviewed and approved (pass 203): Round-41 remediation and feathered/head guard hardening
+    on 兆 (706 single + 143 multi-word guard).'
 story:
   locale: en
   originality: original
@@ -40,9 +49,19 @@ story:
   targetSelector: character[literal='兆']/reading_meaning/rmgroup[1]/meaning[5]
   occurrences:
   - structure: kv-5146
+    occurrence: kvg:05146-g1
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
+    crosswalk: null
+  - structure: kv-5146
     occurrence: kvg:05146-g3
     labelClaim: visual-u51ab-ice
     authoredForm: 冫
     crosswalk: null
+  - structure: kv-5146
+    occurrence: kvg:05146-g7
+    labelClaim: visual-u513f-ka-radical
+    authoredForm: 儿
+    crosswalk: null
   fiction: true
-  textRevision: e0ff84aa2b98c9fadfff2166c4e412c300bfad6c4548040d1aab4d9887542663
+  textRevision: 6d2a3e7f67eaf6ea6090e58b22589f1612196c1fdc5a78f040a7259170ea81af

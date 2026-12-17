@@ -1,0 +1,448 @@
+{
+  "round": 41,
+  "date": "2026-12-17",
+  "excluded_count": 829,
+  "retained_count": 10,
+  "revised_count": 14,
+  "joyo_retained": "3/10",
+  "non_joyo_retained": "7/14",
+  "mean_score": 3.33,
+  "joyo_mean_score": 3.3,
+  "non_joyo_mean_score": 3.36,
+  "missed_joyo_parent_collapses": 0,
+  "five_of_five_characters": [
+    "猶"
+  ],
+  "summary": "Independent Round-41 strict competitive audit on 24 unseen kanji (10 Joyo + 14 Jinmeiyo/non-Joyo, post-Pass-199; 10/24 = 41.7% kept, 3/10 Joyo kept, 7/14 non-Joyo kept, 0/24 missed Joyo parent collapses, one 5/5 story: 猶). Uncovered 14 revise stories driven primarily by DB visual-name / Kangxi radical distractors (including confusable 秋 'autumn' on 禾-radical 穣, 5-6 label pileups on 世/劾/吞, and non-causal wallpaper on 咳), severe under-binding on 兆 (2/6 strokes; complete split-part 儿 'human legs' unbound), inverted container geometry on 匣, broken hook physics on 小, and two live guard gaps in test_mnemonic_corpus.py ('feathered' on 俟 and bare 'head' on 篤).",
+  "revised_characters": [
+    "篤",
+    "兆",
+    "小",
+    "外",
+    "世",
+    "飛",
+    "劾",
+    "匣",
+    "撒",
+    "咳",
+    "帷",
+    "吞",
+    "俟",
+    "穣"
+  ],
+  "retained_characters": [
+    "旦",
+    "猶",
+    "寂",
+    "渾",
+    "絨",
+    "汝",
+    "蠣",
+    "鵡",
+    "歎",
+    "翔"
+  ],
+  "items": [
+    {
+      "character": "篤",
+      "kanji": "篤",
+      "grade": 8,
+      "isJoyo": true,
+      "targetGloss": "serious",
+      "gloss": "serious",
+      "cues": [
+        ["竹", "bamboo"],
+        ["馬", "horse"]
+      ],
+      "story": "My horse always comes running when I tap the bamboo rail. Today he can barely lift his head. The vet says his illness is serious.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "16/16 strokes, clean 2-cue Joyo split, touching vignette, but contains active Kangxi-radical DB visual-name distractors 'head' (頁, 33 uses; bare 'head' is a guard gap in test_mnemonic_corpus.py) and 'running' (走, 8 uses), plus minor 'comes'/'says'/'I' and incidental 'bamboo rail' linkage.",
+      "recommendedFix": "Drop 'head' (頁), 'running' (走), 'comes', and 'says', and tighten bamboo's link to the horse's grave condition (e.g., a horse leaning weakly against its bamboo stall, refusing even fresh bamboo shoots while the vet warns its illness is serious)."
+    },
+    {
+      "character": "旦",
+      "kanji": "旦",
+      "grade": 8,
+      "isJoyo": true,
+      "targetGloss": "dawn",
+      "gloss": "dawn",
+      "cues": [
+        ["日", "sun"],
+        ["一", "bar"]
+      ],
+      "story": "Just above the flat harbor bar, the glowing sun rises over the tide at dawn.",
+      "score": 4,
+      "verdict": "keep",
+      "notes": "Crisp 5/5 visually isomorphic sunrise scene ('sun' over 'bar' -> 'dawn') with zero concrete false-radical distractors; minor non-concrete DB-label touches ('above' 上, 'flat' 平, 'rises' 襄) keep it at 4 rather than 5."
+    },
+    {
+      "character": "猶",
+      "kanji": "猶",
+      "grade": 8,
+      "isJoyo": true,
+      "targetGloss": "still",
+      "gloss": "still",
+      "cues": [
+        ["⺨", "beast"],
+        ["酋", "chieftain"]
+      ],
+      "story": "Decades after the tribal chieftain vanished, his loyal hunting beast still waits faithfully beside the mossy cairn.",
+      "score": 5,
+      "verdict": "keep",
+      "notes": "Publication-grade 12/12 Hachiko-style emotional hook with clean 2-cue split, natural prose, exact temporal 'still' sense, and zero DB visual-name or false-radical distractors."
+    },
+    {
+      "character": "兆",
+      "kanji": "兆",
+      "grade": 4,
+      "isJoyo": true,
+      "targetGloss": "omen",
+      "gloss": "omen",
+      "cues": [
+        ["冫", "ice"]
+      ],
+      "story": "Hairline cracks spidering across the harbor ice serve as an unmistakable omen of the coming spring thaw.",
+      "score": 2,
+      "verdict": "revise",
+      "notes": "Severely under-bound at 2/6 strokes (33.3%): leaves complete split-part KanjiVG radical 儿 ('human legs', kvg:05146-g1 part=1 s1 + kvg:05146-g7 part=2 s4) unbound (0 missed Joyo collapses, but binding 儿 raises coverage to 4/6; s5-s6 are ungrouped). Also contains DB visual-name distractors 'spring' (泉, flagged in Round 39), 'Hairline' (hair 毛 + line 列), and 'coming' (来).",
+      "recommendedFix": "Bind paired split-part 儿 ('human legs', g1+g7) alongside 冫 ('ice', g3) for 4/6 stroke coverage, drop 'spring', 'hairline', and 'coming', and tie cracks racing across harbor ice beneath a scout's human legs to a chilling omen."
+    },
+    {
+      "character": "小",
+      "kanji": "小",
+      "grade": 1,
+      "isJoyo": true,
+      "targetGloss": "small",
+      "gloss": "small",
+      "cues": [
+        ["小", "small"]
+      ],
+      "story": "Two crumbs fall on either side of the long central hook. The squirrel tries to hang one there for dinner, but it’s so small it slips straight through.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Frozen 3/3 primitive, but introduces three active DB visual-name distractors—'Two' (二, 30 uses), 'long' (長, 6 uses), and 'straight' (直, 5 uses)—plus 'one' (一), borderline stroke-speak ('long central hook'), and incoherent hook physics (a crumb 'slips straight through' a hook).",
+      "recommendedFix": "Drop 'two' (二), 'long' (長), 'straight' (直), and 'one', eliminate stroke-speak and broken hook physics, and craft a clean Grade-1 visual scene (e.g., a squirrel pinching a speck of crumb so tiny it barely rests on a claw—impossibly small)."
+    },
+    {
+      "character": "外",
+      "kanji": "外",
+      "grade": 2,
+      "isJoyo": true,
+      "targetGloss": "outside",
+      "gloss": "outside",
+      "cues": [
+        ["夕", "evening"],
+        ["卜", "oracle"]
+      ],
+      "story": "As cool evening settles over the alley, the street oracle sets up a folding lantern stall outside the shuttered shops.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Atmospheric 5/5 scene with strong evening+oracle->outside bridge, but carries three dispensable DB visual-name distractors on a core Grade-2 kanji: 'folding' (折, flagged in Round 40), concrete building noun 'shops' (屋), and 'settles' (就).",
+      "recommendedFix": "Drop 'settles' (就), 'folding' (折), and 'shops' (屋) while preserving the evening street-oracle curb scene (e.g., 'When cool evening chills the alley, the street oracle lights a lantern stall outside the locked shutters.')."
+    },
+    {
+      "character": "寂",
+      "kanji": "寂",
+      "grade": 8,
+      "isJoyo": true,
+      "targetGloss": "loneliness",
+      "gloss": "loneliness",
+      "cues": [
+        ["宀", "roof"],
+        ["叔", "uncle"]
+      ],
+      "story": "Sitting beneath a silent roof after his visiting uncle departs at dusk, the boy feels a quiet ache of loneliness.",
+      "score": 4,
+      "verdict": "keep",
+      "notes": "Poignant, natural 11/11 scene with clean Grade-8 叔 collapse and tight causal bridge; only a faint 1-use archaic DB-label touch ('visiting' 參) keeps it from 5/5."
+    },
+    {
+      "character": "世",
+      "kanji": "世",
+      "grade": 3,
+      "isJoyo": true,
+      "targetGloss": "world",
+      "gloss": "world",
+      "cues": [
+        ["廿", "twenty"]
+      ],
+      "story": "After visiting twenty distant ports across the oceans, the young navigator returns home amazed by how vast the world is.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Maximal 4/5 KanjiVG binding (s5 is ungrouped direct child of root), but packs six DB visual-name distractors into one 20-word sentence on a core Grade-3 kanji: 'visiting' (參), 'distant' (夐), 'young' (若), 'returns' (戻), concrete 'home' (宅), and 'how' (焉), with a somewhat generic 'twenty ports' causal link.",
+      "recommendedFix": "Strip all six DB visual-name hits ('visiting', 'distant', 'young', 'returns', 'home', 'how') and sharpen the twenty->world bridge (e.g., 'Crossing twenty borders across continents and oceans, the traveler marvels at the sheer sweep of the world.')."
+    },
+    {
+      "character": "飛",
+      "kanji": "飛",
+      "grade": 4,
+      "isJoyo": true,
+      "targetGloss": "fly",
+      "gloss": "fly",
+      "cues": [
+        ["升", "measuring box"]
+      ],
+      "story": "Lifting a lightweight measuring box strapped to twin paper wings into the brisk autumn breeze lets the contraption soar and fly.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Maximal 4/9 KanjiVG binding (s1-s3 and s8-s9 are ungrouped direct children of root), but contains active DB visual-name distractors 'autumn' (秋, flagged twice in Round 39) and 'soar' (翏, 5 uses; also tautological in 'soar and fly') plus clunky gerund-subject phrasing ('Lifting ... lets the contraption soar and fly') and compound 'lightweight' (light 光 + eight 八).",
+      "recommendedFix": "Drop 'autumn' (秋), 'soar' (翏), and 'lightweight', and rewrite in crisp active voice where strapped glider wings lift a balsa measuring box into a brisk breeze so it starts to fly."
+    },
+    {
+      "character": "劾",
+      "kanji": "劾",
+      "grade": 8,
+      "isJoyo": true,
+      "targetGloss": "criminal investigation",
+      "gloss": "criminal investigation",
+      "cues": [
+        ["亥", "sign of the hog"],
+        ["力", "strength"]
+      ],
+      "story": "Using his full strength to pry open a smuggler’s sealed warehouse crate stamped with the sign of the hog, the inspector uncovers stolen coin and opens a formal criminal investigation.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Clean 8/8 binding and solid detective premise, but cluttered (30 words) with five distinct active DB visual-name distractors—19-use Kangxi radical 'sealed' (卩), concrete 'warehouse' (倉, 5 uses), 'full' (畐, 9 uses), doubled 'open'/'opens' (昜, 9 uses), and 'Using' (用, 6 uses)—plus echoes of 'crate'/'coin'.",
+      "recommendedFix": "Strip all five DB visual-name distractors ('using', 'full', 'open'/'opens', 'sealed', 'warehouse') and tighten into a punchy scene where a detective uses brute strength to wrench apart a smuggler's locked chest branded with the sign of the hog, launching a criminal investigation."
+    },
+    {
+      "character": "渾",
+      "kanji": "渾",
+      "grade": 9,
+      "isJoyo": false,
+      "targetGloss": "all",
+      "gloss": "all",
+      "cues": [
+        ["氵", "water"],
+        ["軍", "army"]
+      ],
+      "story": "When sudden flood water swamps the camp, the army rallies immediately, pouring all its effort into hauling all the supply wagons clear.",
+      "score": 4,
+      "verdict": "keep",
+      "notes": "Energetic, intuitive 12/12 scene with clean Grade-4 軍 collapse and authentic 渾身 resonance; minor 'clear' (冏, 3 uses) and slight 'all...all' repetition keep it at 4."
+    },
+    {
+      "character": "絨",
+      "kanji": "絨",
+      "grade": null,
+      "isJoyo": false,
+      "targetGloss": "wool cloth",
+      "gloss": "wool cloth",
+      "cues": [
+        ["糸", "thread"],
+        ["戈", "spear"],
+        ["十", "ten"],
+        ["戈", "spear"]
+      ],
+      "story": "Beating ten dense layers of spun fleece thread tight enough to turn aside a spear weaves thick, warm wool cloth.",
+      "score": 4,
+      "verdict": "keep",
+      "notes": "Clever, tactile 12/12 weaving bridge where all three cues (complete split-part 戈 'spear' + 十 'ten' + 糸 'thread'; 戎 has no visual label) are causally essential; sole minor DB-label touch 'turn' (番, 8 uses, in 'turn aside') keeps it from 5/5."
+    },
+    {
+      "character": "匣",
+      "kanji": "匣",
+      "grade": null,
+      "isJoyo": false,
+      "targetGloss": "box",
+      "gloss": "box",
+      "cues": [
+        ["匚", "open crate"],
+        ["匚", "open crate"],
+        ["甲", "armor"]
+      ],
+      "story": "Tipping a lacquered open crate sideways lets the miniature suit of armor glide gently into its fitted display box.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Clean 7/7 Grade-8 甲 + split-part 匚 binding, but inverts the glyph's kamae enclosure geometry by pouring armor OUT of an 'open crate' INTO a separate 'display box' (匚 itself encloses 甲 as the box). Also awkward ('lacquered open crate') with three DB visual-name hits: 'Tipping' (末), 'fitted' (合, 9 uses), and 'display' (呈).",
+      "recommendedFix": "Align with the kamae enclosure so the open crate itself becomes the protective box housing the armor, and drop 'tipping' (末), 'fitted' (合), and 'display' (呈) (e.g., 'Tucking polished armor snugly inside a sturdy open crate turns the frame into a protective storage box.')."
+    },
+    {
+      "character": "撒",
+      "kanji": "撒",
+      "grade": 9,
+      "isJoyo": false,
+      "targetGloss": "scatter",
+      "gloss": "scatter",
+      "cues": [
+        ["扌", "hand"],
+        ["散", "disperse"]
+      ],
+      "story": "Sweeping her open hand in a wide arc to disperse barley across the freshly raked garden bed, the farmer works steadily to scatter the seed evenly.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Clean 15/15 Grade-4 散 collapse, but pairs two high-frequency active DB visual-name distractors right together ('open' 昜 [9 uses] + 'wide' 曼 [6 uses], both flagged in Rounds 39-40) alongside bloated, flat phrasing ('works steadily to scatter the seed evenly').",
+      "recommendedFix": "Drop 'open' (昜) and 'wide' (曼) plus 'garden'/'bed' echoes and tighten into a crisp sowing image (e.g., 'Swinging her hand in a brisk arc to disperse clover across the tilled furrow lets the farmer scatter every kernel evenly.')."
+    },
+    {
+      "character": "汝",
+      "kanji": "汝",
+      "grade": 9,
+      "isJoyo": false,
+      "targetGloss": "you",
+      "gloss": "you",
+      "cues": [
+        ["氵", "water"],
+        ["女", "woman"]
+      ],
+      "story": "A woman leans over the water and asks, “Who took my hat?” The reflection points straight back at her: “You!”",
+      "score": 4,
+      "verdict": "keep",
+      "notes": "Standout, genuinely funny and ultra-memorable 6/6 mirror-gag bridge for a hard phonetic kanji, with zero concrete false radicals; minor verb/adverb DB-label touches ('took' 取, 'straight' 直) keep it at 4 rather than 5."
+    },
+    {
+      "character": "蠣",
+      "kanji": "蠣",
+      "grade": null,
+      "isJoyo": false,
+      "targetGloss": "oyster",
+      "gloss": "oyster",
+      "cues": [
+        ["虫", "insect"],
+        ["厂", "cliff"],
+        ["萬", "ten thousand"]
+      ],
+      "story": "A coastal insect scurries across a tide-washed cliff encrusted with ten thousand craggy barnacles and peeks into a cracked hinge at a briny oyster.",
+      "score": 4,
+      "verdict": "keep",
+      "notes": "Rich, tactile 20/20 coastal imagery with clean 3-cue binding and zero DB visual-name or false-radical distractors; 'insect' merely peeking at the oyster is slightly observational rather than tightly causal, placing it at a strong 4."
+    },
+    {
+      "character": "鵡",
+      "kanji": "鵡",
+      "grade": null,
+      "isJoyo": false,
+      "targetGloss": "cockatoo",
+      "gloss": "cockatoo",
+      "cues": [
+        ["武", "warrior"],
+        ["鳥", "bird"]
+      ],
+      "story": "Strutting with its tall crest raised like a proud warrior’s helmet, the lively talking bird squawks cheerfully—a bold cockatoo.",
+      "score": 4,
+      "verdict": "keep",
+      "notes": "Vivid, instantly visualizable 19/19 helmet-crest bridge with clean Grade-5 武 + Grade-2 鳥 collapse and zero concrete false radicals; minor non-concrete adjective/verb DB-label touches ('tall' 喬, 'raised' 育, 'lively' 活) keep it at 4."
+    },
+    {
+      "character": "咳",
+      "kanji": "咳",
+      "grade": null,
+      "isJoyo": false,
+      "targetGloss": "cough",
+      "gloss": "cough",
+      "cues": [
+        ["口", "mouth"],
+        ["亥", "sign of the hog"]
+      ],
+      "story": "Stepping into the chilly night air beneath a lantern-lit plaque carved with the sign of the hog, the traveler covers his mouth as a dry tickle brings on a sharp cough.",
+      "score": 2,
+      "verdict": "revise",
+      "notes": "Clean 9/9 binding, but 'sign of the hog' is pure non-causal wallpaper (chilly night air causes the cough, not the plaque) and the sprawling 30-word sentence drags in four active DB visual-name distractors including three Kangxi radicals: 'Stepping' (彳, 27 uses), 'dry' (干, 19 uses), 'covers' (襾, 11 uses), and 'night' (夜, 3 uses), plus 'air'.",
+      "recommendedFix": "Drop 'stepping' (彳), 'night' (夜), 'air', 'covers' (襾), and 'dry' (干), and make the sign of the hog causally trigger the cough (e.g., 'Acrid incense smoke drifting from a roadside shrine carved with the sign of the hog stings the traveler’s mouth into a sudden cough.')."
+    },
+    {
+      "character": "帷",
+      "kanji": "帷",
+      "grade": null,
+      "isJoyo": false,
+      "targetGloss": "curtain",
+      "gloss": "curtain",
+      "cues": [
+        ["巾", "cloth"],
+        ["隹", "small bird"]
+      ],
+      "story": "A small bird pecks the loop until the cloth drops. It falls as a curtain across the birdhouse opening and hides the nest from view.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Cute, active 11/11 causal bridge, but contains DB visual-name distractors 'drops' (丶, 34 uses), 'opening' (昜, 9 uses, flagged in Round 39), and compound 'birdhouse' ('house' 家), plus awkward back-to-back verbal redundancy ('cloth drops. It falls').",
+      "recommendedFix": "Drop 'drops' (丶), 'opening' (昜), and 'birdhouse' (家) and remove the 'drops/falls' repetition (e.g., 'A small bird tugs a cord until the woven cloth drapes down like a curtain across the coop entrance, shielding its nest from view.')."
+    },
+    {
+      "character": "歎",
+      "kanji": "歎",
+      "grade": 9,
+      "isJoyo": false,
+      "targetGloss": "grief",
+      "gloss": "grief",
+      "cues": [
+        ["艹", "grass"],
+        ["口", "mouth"],
+        ["夫", "husband"],
+        ["欠", "yawn"]
+      ],
+      "story": "Kneeling beside overgrown grass as a weary yawn catches in his dry mouth, the bereaved husband sighs in deep grief.",
+      "score": 4,
+      "verdict": "keep",
+      "notes": "Cohesive, emotionally grounded 14/15 synthesis (s4 is an ungrouped direct child of unnamed g1 in KanjiVG) uniting all four cues cleanly in 19 words; sole DB-label touch 'dry' (干, 19 uses; easily polished to 'parched') keeps it at 4."
+    },
+    {
+      "character": "吞",
+      "kanji": "吞",
+      "grade": 9,
+      "isJoyo": false,
+      "targetGloss": "swallow",
+      "gloss": "swallow",
+      "cues": [
+        ["夭", "calamity"],
+        ["口", "mouth"]
+      ],
+      "story": "Fearing a theatrical calamity when the giant sea serpent opens its vast mouth, the audience gasps as it manages to swallow the stage prop whole.",
+      "score": 2,
+      "verdict": "revise",
+      "notes": "Clean 7/7 binding, but muddled plot ('theatrical calamity ... sea serpent ... stage prop') weakens the visceral stakes of calamity+mouth->swallow, and packs five distinct DB visual-name distractors into 25 words: 'Fearing' (畏), 'opens' (昜, 9 uses), 'audience' (謁), 'manages' (処), and 'whole' (全).",
+      "recommendedFix": "Strip all five DB visual-name distractors ('fearing', 'opens', 'audience', 'manages', 'whole') and replace the muddled stage-prop conceit with a direct, visceral scene where a looming calamity strikes as a colossal serpent unhinges its cavernous mouth to swallow a skiff."
+    },
+    {
+      "character": "翔",
+      "kanji": "翔",
+      "grade": 9,
+      "isJoyo": false,
+      "targetGloss": "soar",
+      "gloss": "soar",
+      "cues": [
+        ["羊", "sheep"],
+        ["羽", "feather"]
+      ],
+      "story": "The sheep grows broad feather fans and glides upward to soar on the crisp breeze as its shepherd spots soft wool floating aloft.",
+      "score": 4,
+      "verdict": "keep",
+      "notes": "Whimsical, highly memorable 12/12 flying-sheep image with clean Grade-3 羊 + Grade-2 羽 split and zero concrete false radicals; minor 2-use 'broad' (広) and slight 'glides upward to soar' wordiness keep it at 4."
+    },
+    {
+      "character": "俟",
+      "kanji": "俟",
+      "grade": null,
+      "isJoyo": false,
+      "targetGloss": "wait",
+      "gloss": "wait",
+      "cues": [
+        ["亻", "person"],
+        ["厶", "private"],
+        ["矢", "arrow"]
+      ],
+      "story": "Holding a feathered arrow beside the private archery range, one patient person pauses by the lane to wait for the target signal.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Clean 9/9 binding (矣 has no visual label) and solid core scene, but introduces unbound Kangxi-radical distractor 'feathered' (羽, 13 uses—live guard gap in test_mnemonic_corpus.py, which guards 'feather'/'feathers' but not 'feathered') plus 'lane' (巷, flagged in Round 40) and 'archery'/'one' echoes.",
+      "recommendedFix": "Drop 'feathered' (羽, and add 'feathered' to the permanent high_risk guard), 'lane' (巷), and 'archery'/'one' (e.g., 'Holding a notched arrow beside a private shooting range, a patient person pauses at the marker to wait for the target signal.')."
+    },
+    {
+      "character": "穣",
+      "kanji": "穣",
+      "grade": 9,
+      "isJoyo": false,
+      "targetGloss": "good crops",
+      "gloss": "good crops",
+      "cues": [
+        ["禾", "grain"],
+        ["㐮", "steward"]
+      ],
+      "story": "Inspecting amber acres of plump grain before the autumn feast, the proud steward celebrates a bumper harvest of good crops.",
+      "score": 3,
+      "verdict": "revise",
+      "notes": "Clean 18/18 binding and clear bridge, but introduces three Grade-2 DB visual-name distractors—most critically 'autumn' (秋, flagged twice in Round 39, which shares the exact 禾 'grain' radical and risks direct kanji confusion!), plus 'plump' (太, flagged in Round 39) and 'before' (前).",
+      "recommendedFix": "Drop confusable 'autumn' (秋), 'plump' (太), and 'before' (前) (e.g., 'Inspecting lush amber acres of ripened grain ahead of the harvest banquet, the proud steward celebrates a bumper yield of good crops.')."
+    }
+  ]
+}
