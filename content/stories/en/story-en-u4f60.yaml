@@ -5,16 +5,17 @@ subject:
   type: character
   literal: 你
   codepoint: U+4F60
-revision: 1303b69fb3c47b3a90c634161b49a6408d8731d773ebdf6ea0852ca6fedd415f
-localizedRevision: 61c7554fd993bf81fc6673c55ee143ee9fe93a304280045ec094d8472cd48c0a
+revision: 7ec1c082e0f7da7ccad52e07a954a1b25b2e58ab393efdbcd14d34ccba216fe9
+localizedRevision: ff432629dd60ca3744b7c708508eb27bea7c9648c014254c0f4c37b6d9325217
 status: approved
-claimText: In Mandarin class the teacher points at the person beside me and says “nǐ.” This time she means you.
+claimText: Spotting the lone person wearing a swinging crimson tassel across the room, the Mandarin teacher points
+  directly at them and shouts “you!”
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,14 +26,17 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:04f60-g1; strokes=kvg:04f60-s1,kvg:04f60-s2
+- reference: kanjivg-variant-4f60
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04f60-g2; strokes=kvg:04f60-s3,kvg:04f60-s4,kvg:04f60-s5,kvg:04f60-s6,kvg:04f60-s7
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: 1303b69fb3c47b3a90c634161b49a6408d8731d773ebdf6ea0852ca6fedd415f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-manabi-adaptations:2026-12-12:d276971d2b289b474f713f43a928b8e01cd8e236aa660ffac3a7ba340714e814
-  rationale: A Mandarin teacher pointing at the person beside the speaker and saying 'ni' memorably retrieves 'you'
-    and contrasts with person-radical neighbors.
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass161-reviewer)
+  reviewedAt: '2026-12-16'
+  claimRevision: 7ec1c082e0f7da7ccad52e07a954a1b25b2e58ab393efdbcd14d34ccba216fe9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-manabi-adaptations:2026-12-12:d276971d2b289b474f713f43a928b8e01cd8e236aa660ffac3a7ba340714e814|kanjivg-manabi-adaptations:2026-12-12:d276971d2b289b474f713f43a928b8e01cd8e236aa660ffac3a7ba340714e814
+  rationale: 'Independently reviewed and approved (pass 161): refined cues and prose for 你.'
 story:
   locale: en
   originality: original
@@ -44,5 +48,10 @@ story:
     labelClaim: visual-u4ebb-person
     authoredForm: 亻
     crosswalk: null
+  - structure: kv-4f60
+    occurrence: kvg:04f60-g2
+    labelClaim: visual-u5c14-tassel
+    authoredForm: 尔
+    crosswalk: null
   fiction: true
-  textRevision: 61c7554fd993bf81fc6673c55ee143ee9fe93a304280045ec094d8472cd48c0a
+  textRevision: ff432629dd60ca3744b7c708508eb27bea7c9648c014254c0f4c37b6d9325217

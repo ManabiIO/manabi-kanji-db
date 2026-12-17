@@ -304,7 +304,7 @@ class CorpusScreenTests(unittest.TestCase):
             r"\b(?:kanji|radical|corner stroke|numerary adjunct|glyph|katakana|"
             r"horizontal stroke|vertical stroke|dot stroke|leftward sweep|shallow cover|"
             r"wrapping hook|outer enclosure|box open at the top|frame open at the bottom|"
-            r"box open on the right|sun between crosses)\b|[\u3040-\u30FF]",
+            r"box open on the right|sun between crosses|tilted frame with two marks inside)\b|[\u3040-\u30FF]",
             re.IGNORECASE,
         )
         bad_punct = []
@@ -345,6 +345,15 @@ class CorpusScreenTests(unittest.TestCase):
         self.assertEqual(too_long, [], f"approved English stories longer than 45 words: {too_long}")
         self.assertEqual(meta_hits, [], f"approved English stories containing raw meta-language: {meta_hits}")
         self.assertEqual(negated_cues, [], f"approved English stories with negated cue framing: {negated_cues}")
+        or_disjunction_labels = sorted({
+            (occ["labelClaim"], label_texts[occ["labelClaim"]])
+            for path in sorted((root / "content/stories/en").glob("*.yaml"))
+            for claim in (load(path),)
+            if claim.get("status") == "approved" and claim.get("kind") == "mnemonic" and claim.get("locale") == "en"
+            for occ in claim["story"]["occurrences"]
+            if " or " in label_texts.get(occ["labelClaim"], "")
+        })
+        self.assertEqual(or_disjunction_labels, [], f"active story visual labels containing raw ' or ' disjunctions: {or_disjunction_labels}")
 
     def test_approved_english_stories_avoid_multi_false_radical_distractors(self):
         import re
@@ -389,6 +398,11 @@ class CorpusScreenTests(unittest.TestCase):
             "rib", "ribs", "sand", "shield", "shields", "smoke",
             "claw", "claws", "halberd", "halberds", "meat",
             "crow", "crows", "thunder", "spirit", "spirits",
+            "ax", "axes", "broom", "brooms", "demon", "demons", "ghost", "ghosts",
+            "spoon", "spoons", "wheat", "nun", "nuns", "pheasant", "pheasants", "samurai",
+            "army", "armies", "badger", "badgers", "comet", "comets", "mortar", "mortars",
+            "soldier", "soldiers", "armor", "ladle", "ladles", "incense",
+            "emperor", "emperors", "warrior", "warriors", "rabbit", "rabbits",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -416,6 +430,10 @@ class CorpusScreenTests(unittest.TestCase):
             "books": "book", "eggs": "egg", "fruits": "fruit", "stars": "star",
             "ribs": "rib", "shields": "shield", "claws": "claw", "halberds": "halberd",
             "crows": "crow", "spirits": "spirit",
+            "axes": "ax", "brooms": "broom", "demons": "demon", "ghosts": "ghost",
+            "spoons": "spoon", "nuns": "nun", "pheasants": "pheasant", "armies": "army",
+            "badgers": "badger", "comets": "comet", "mortars": "mortar", "soldiers": "soldier",
+            "ladles": "ladle", "emperors": "emperor", "warriors": "warrior", "rabbits": "rabbit",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -430,6 +448,7 @@ class CorpusScreenTests(unittest.TestCase):
             "鼻頚頸首梳壷壺甕体腔森野粟黍鼠巳蛇"
             "丹瓊赤"
             "卵嗾宍幀庇星沙烏煙爪盾砂綴肋蛋矛雷霆霊霹靂魍鴉"
+            "尼雉侍軍狢彗兵鎧帝皇璽武戎兎卯魔"
         )
         multi_offenders = []
         single_offenders = []

@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 馳
   codepoint: U+99B3
-revision: 13ac8dc5c0ad73072dce8d2d18bf5adc3036d448d58ba75355c08d8a6eccf9ef
-localizedRevision: c31f550b8dd4d89b28656185da5820eb99499e4221569d89301627a3d33a1ad8
+revision: 957a5088f2fb0a57b60c89ae69b6764ec3ac233ac85d526e25c8175681f84a32
+localizedRevision: 507a1106b777d0f1c770efc93f8523bfef748694d1a3f55397ed8558245aa08f
 status: approved
-claimText: The horse breaks into a gallop. For an instant all four hooves clear the puddle and even its reflection
-  seems airborne.
+claimText: Startled by a sudden splash from a roadside spout, the skittish horse breaks into a swift gallop down
+  the lane.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex (/root)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -26,13 +26,17 @@ evidence:
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:099b3-g1; strokes=kvg:099b3-s1,kvg:099b3-s10,kvg:099b3-s2,kvg:099b3-s3,kvg:099b3-s4,kvg:099b3-s5,kvg:099b3-s6,kvg:099b3-s7,kvg:099b3-s8,kvg:099b3-s9
+- reference: kanjivg-99b3
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:099b3-g3; strokes=kvg:099b3-s11,kvg:099b3-s12,kvg:099b3-s13
 review:
   state: approved
-  reviewer: OpenAI Codex independent mnemonic review (/root/origins_b)
-  reviewedAt: '2026-12-03'
-  claimRevision: 13ac8dc5c0ad73072dce8d2d18bf5adc3036d448d58ba75355c08d8a6eccf9ef
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:318eff9156f1b6978646806656910f0c22f472ac499e2f3c346c26bf32587bf2
-  rationale: The horse’s airborne instant marks the gallop.
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass161-reviewer)
+  reviewedAt: '2026-12-16'
+  claimRevision: 957a5088f2fb0a57b60c89ae69b6764ec3ac233ac85d526e25c8175681f84a32
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:318eff9156f1b6978646806656910f0c22f472ac499e2f3c346c26bf32587bf2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:318eff9156f1b6978646806656910f0c22f472ac499e2f3c346c26bf32587bf2
+  rationale: 'Independently reviewed and approved (pass 161): refined cues and prose for 馳.'
 story:
   locale: en
   originality: original
@@ -44,5 +48,10 @@ story:
     labelClaim: visual-u99ac-horse
     authoredForm: 馬
     crosswalk: null
+  - structure: kv-99b3
+    occurrence: kvg:099b3-g3
+    labelClaim: visual-u4e5f-spout
+    authoredForm: 也
+    crosswalk: null
   fiction: true
-  textRevision: c31f550b8dd4d89b28656185da5820eb99499e4221569d89301627a3d33a1ad8
+  textRevision: 507a1106b777d0f1c770efc93f8523bfef748694d1a3f55397ed8558245aa08f
