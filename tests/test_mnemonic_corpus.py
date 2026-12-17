@@ -482,6 +482,7 @@ class CorpusScreenTests(unittest.TestCase):
             "sunflower", "sunflowers", "toothed", "watchdog", "wildfire", "wildfires",
             "wildflower", "wildflowers", "woodcutter",
             "cottage", "cottages", "pit", "pits", "scarlet",
+            "desert", "deserts", "hole", "holes", "shelter", "sheltered", "shelters",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -592,6 +593,7 @@ class CorpusScreenTests(unittest.TestCase):
             "wildfires": "fire", "wildflower": "flower", "wildflowers": "flower",
             "woodcutter": "tree",
             "cottages": "cottage", "pits": "pit",
+            "deserts": "desert", "holes": "hole", "sheltered": "shelter", "shelters": "shelter",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -609,7 +611,7 @@ class CorpusScreenTests(unittest.TestCase):
             "尼雉侍軍狢彗兵鎧帝皇璽武戎兎卯魔"
             "卦噎噴夫姓官斗服牙獣票禍薙衣"
             "壇自玄我"
-            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋"
+            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠"
         )
         multi_offenders = []
         single_offenders = []
