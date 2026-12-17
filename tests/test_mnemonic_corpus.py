@@ -665,6 +665,7 @@ class CorpusScreenTests(unittest.TestCase):
             "give", "gives", "gave", "given", "giving",
             "raise", "raises", "raised", "raising",
             "rise", "rises", "rose", "risen", "rising",
+            "two",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -1009,6 +1010,7 @@ class CorpusScreenTests(unittest.TestCase):
             "与呉産諦"
             "挙育"
             "勃旭昂昇立舜薔"
+            "二坪"
         )
         multi_offenders = []
         single_offenders = []
