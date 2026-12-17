@@ -557,6 +557,53 @@ class CorpusScreenTests(unittest.TestCase):
             "center", "centers", "sound", "sounds",
             "run", "runs", "fence", "fences", "become", "becomes",
             "empty", "display", "displays",
+            "accompany", "accompanies", "address", "addresses", "arrival", "arrivals", "art", "asia",
+            "assemble", "assembles", "assist", "assists", "astray", "attach", "attaches", "attack",
+            "attacks", "baron", "barons", "beauty", "beauties", "beforehand", "bountiful", "calculate",
+            "calculates", "cavity", "cavities", "certain", "change", "changes", "chaos", "char",
+            "chars", "chase", "chases", "chop", "chops", "commandment", "commandments", "committee",
+            "committees", "commoner", "commoners", "completion", "completions", "concurrently", "congratulations", "convenience",
+            "conveniences", "country", "countries", "criminal", "criminals", "cub", "cubs", "curiosity",
+            "dangerous", "decline", "declines", "degrees", "departure", "departures", "descendants", "detain",
+            "detains", "dice", "dices", "difference", "differences", "difficult", "dislike", "dislikes",
+            "doubt", "doubts", "dream", "dreams", "droop", "droops", "easy", "emotion",
+            "emotions", "empress", "empresses", "equal", "equip", "equips", "excel", "excels",
+            "excuse", "excuses", "expert", "experts", "false", "fear", "fears", "five",
+            "flourishing", "foreign", "gauze", "goods", "graduate", "graduates", "great", "guy",
+            "guys", "harden", "hardens", "hire", "hires", "hope", "hopes", "hut",
+            "huts", "idea", "ideas", "interior", "interval", "intervals", "justice", "justices",
+            "lad", "lads", "lamb", "lambs", "likeness", "likenesses", "member", "members",
+            "miserly", "music", "mutual", "noon", "north", "origin", "origins", "outburst",
+            "outbursts", "overpowering", "participate", "participates", "penalty", "penalties", "people", "pledge",
+            "pledges", "prefecture", "prefectures", "products", "profit", "profits", "prolong", "prolongs",
+            "quandary", "quandaries", "reject", "rejects", "rejoice", "rejoices", "relax", "relaxes",
+            "relaxed", "repeatedly", "replace", "replaces", "request", "requests", "reside", "resides",
+            "resume", "resumes", "risk", "risks", "robust", "scarce", "select", "selects",
+            "son", "sons", "south", "southeast", "span", "spans", "specialty", "specialties",
+            "spine", "spines", "splendor", "springtime", "substitute", "substitutes", "symptom", "symptoms",
+            "think", "thinks", "thousand", "trip", "trips", "villain", "villains", "violet",
+            "violets", "visor", "visors", "weak", "welfare", "wholesale", "wife",
+            "many", "protect", "protects", "six", "stare", "stares", "unravel", "unravels",
+            "awaken", "awakens", "bargain", "bargains", "bestow", "bestows", "blessing", "blessings",
+            "coffer", "coffers", "comfort", "comforts", "consider", "considers", "diverge", "diverges",
+            "elephant", "elephants", "endure", "endures", "guess", "guesses", "hero", "heroes",
+            "livestock", "love", "loves", "memorize", "memorizes", "prophecy", "prophecies", "relatives",
+            "skull", "skulls", "storehouse", "storehouses", "stunned", "universal", "utmost",
+            "district", "districts", "seven", "hundred", "hundreds", "mother", "mothers", "wives",
+            "sovereign", "sovereigns", "signpost", "signposts", "carrier", "carriers", "badge", "badges",
+            "ceremony", "ceremonies", "commander", "commanders", "leader", "leaders", "doctor", "doctors",
+            "officer", "officers", "prison", "prisons", "lodge", "lodges", "crossroads", "china",
+            "shining",
+            "respect", "respects", "enjoy", "enjoys", "parallel", "tie", "ties", "beg",
+            "begs", "contain", "contains", "wish", "wishes", "enter", "enters", "fighting",
+            "age", "ages", "belong", "belongs", "copy", "copies", "task", "tasks",
+            "letters", "flame", "flames", "revered", "early", "hay", "peaceful", "ward",
+            "wards", "color", "colors", "daring", "granary", "granaries",
+            "everything", "farmers", "precious", "proclaim", "proclaims", "rank", "ranks", "retreat",
+            "retreats", "signature", "signatures", "simple", "thought", "thoughts", "journey", "journeys",
+            "rapidly", "ride", "rides",
+            "teahouse", "teahouses", "housekeeping", "craftsman", "craftsmen", "dried", "enduring", "audience",
+            "audiences", "need", "needs", "needed",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -741,24 +788,63 @@ class CorpusScreenTests(unittest.TestCase):
             "boasts": "boast", "centers": "center", "sounds": "sound",
             "runs": "run", "fences": "fence", "becomes": "become",
             "displays": "display",
+            "accompanies": "accompany", "addresses": "address", "arrivals": "arrival", "assembles": "assemble", "assists": "assist",
+            "attaches": "attach", "attacks": "attack", "barons": "baron", "beauties": "beauty", "calculates": "calculate",
+            "cavities": "cavity", "changes": "change", "chars": "char", "chases": "chase", "chops": "chop",
+            "commandments": "commandment", "committees": "committee", "commoners": "commoner", "completions": "completion", "conveniences": "convenience",
+            "countries": "country", "criminals": "criminal", "cubs": "cub", "declines": "decline", "departures": "departure",
+            "detains": "detain", "dices": "dice", "differences": "difference", "dislikes": "dislike", "doubts": "doubt",
+            "dreams": "dream", "droops": "droop", "emotions": "emotion", "empresses": "empress", "equips": "equip",
+            "excels": "excel", "excuses": "excuse", "experts": "expert", "fears": "fear", "graduates": "graduate",
+            "guys": "guy", "hardens": "harden", "hires": "hire", "hopes": "hope", "huts": "hut",
+            "ideas": "idea", "intervals": "interval", "justices": "justice", "lads": "lad", "lambs": "lamb",
+            "likenesses": "likeness", "members": "member", "origins": "origin", "outbursts": "outburst", "participates": "participate",
+            "penalties": "penalty", "pledges": "pledge", "prefectures": "prefecture", "profits": "profit", "prolongs": "prolong",
+            "quandaries": "quandary", "rejects": "reject", "rejoices": "rejoice", "relaxes": "relax", "replaces": "replace",
+            "requests": "request", "resides": "reside", "resumes": "resume", "risks": "risk", "selects": "select",
+            "sons": "son", "spans": "span", "specialties": "specialty", "spines": "spine", "substitutes": "substitute",
+            "symptoms": "symptom", "thinks": "think", "trips": "trip", "villains": "villain", "violets": "violet",
+            "visors": "visor",
+            "protects": "protect", "stares": "stare", "unravels": "unravel", "awakens": "awaken", "bargains": "bargain",
+            "bestows": "bestow", "blessings": "blessing", "coffers": "coffer", "comforts": "comfort", "considers": "consider",
+            "diverges": "diverge", "elephants": "elephant", "endures": "endure", "guesses": "guess", "heroes": "hero",
+            "loves": "love", "memorizes": "memorize", "prophecies": "prophecy", "skulls": "skull", "storehouses": "storehouse",
+            "districts": "district", "hundreds": "hundred", "mothers": "mother", "wives": "wife", "sovereigns": "sovereign",
+            "signposts": "signpost", "carriers": "carrier", "badges": "badge", "ceremonies": "ceremony", "commanders": "commander",
+            "leaders": "leader", "doctors": "doctor", "officers": "officer", "prisons": "prison", "lodges": "lodge",
+            "respects": "respect", "enjoys": "enjoy", "ties": "tie", "begs": "beg", "contains": "contain",
+            "wishes": "wish", "enters": "enter", "ages": "age", "belongs": "belong", "copies": "copy",
+            "tasks": "task",
+            "flames": "flame", "wards": "ward", "colors": "color", "granaries": "granary",
+            "proclaims": "proclaim", "ranks": "rank", "retreats": "retreat", "signatures": "signature", "thoughts": "thought",
+            "journeys": "journey", "rides": "ride",
+            "teahouse": "house", "teahouses": "house", "housekeeping": "house", "craftsman": "craft", "craftsmen": "craft",
+            "dried": "dry", "enduring": "endure", "audiences": "audience", "needs": "need", "needed": "need",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
-        multi_gloss_inherent = set("麓谺魎魑魍斗棹膳螺璽梗")
+        multi_gloss_inherent = set("麓谺魎魑魍斗棹膳螺璽梗万腔萬誅夭謁餉")
         single_gloss_inherent = set(
-            "児凰土娠幹徒戌掬昆栃殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩血襖謁谺轡酉銜雪雲顆風飯餅餉馬骨魎魑魚鳥黛"
+            "児凰土娠幹徒戌掬昆栃殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩血襖谺轡酉銜雪雲顆風飯餅馬骨魎魑魚鳥黛"
             "寅槍柾矢箭粒白駱村邑里"
             "鹿豆餡饅丘岡崗谷竜蛟辰龍舌"
             "亀塩瓜笛蛙輜鹵"
             "涅羽鳶黄黒"
             "佩刀剣歯蒼鋒鍔青革韋頁髯鬚麻"
-            "鼻頚頸首梳壷壺甕体腔森野粟黍鼠巳蛇"
+            "鼻頚頸首梳壷壺甕体森野粟黍鼠巳蛇"
             "丹瓊赤"
             "卵嗾宍幀庇星沙烏煙爪盾砂綴肋蛋矛雷霆霊霹靂魍鴉"
             "尼雉侍軍狢彗兵鎧帝皇武戎兎卯魔"
             "卦噎噴夫姓官服牙獣票禍薙衣"
             "壇自玄我"
-            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠亭宿舎浪涛瀾俯屈撓紆曲鋤束表者身耄歩蓋幌丼醬齋杜林方万旬萬九玖寡少理訳誤謬非比較懲辟似宵卓敲撻叩打棒桿竿湘杞瀞河交正匡訂逆損尚裕饒卑祥兆牡鳳雄監旨幸抵巨鵬伯叔寿西闘忌誅夭死宗販売匹閤簞艘鈴礫祠懐恫境辺奄被蔽掩令界世剖荊茨慌髪翔倉庫屋舗宅郷乾干涸燥冬夏暑袢帳帖且亦京余再剰又司洛畿誕辛舅不替句需凡庸奇妙咎責侯卿弑具家峯嶺頂顚別隔顔寄逗駐秋泉原朶枝冊封捺緘届台胛鍬茎古翁陰巷客賓中央玲瓏音奔尽走轢堵柵孕成昵痺禿黙空"
+            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠亭宿舎浪涛瀾俯屈撓紆曲鋤束表者身耄歩蓋幌丼醬齋杜林方旬九玖寡少理訳誤謬非比較懲辟似宵卓敲撻叩打棒桿竿湘杞瀞河交正匡訂逆損尚裕饒卑祥兆牡鳳雄監旨幸抵巨鵬伯叔寿西闘忌死宗販売匹閤簞艘鈴礫祠懐恫境辺奄被蔽掩令界世剖荊茨慌髪翔倉庫屋舗宅郷乾干涸燥冬夏暑袢帳帖且亦京余再剰又司洛畿誕辛舅不替句需凡庸奇妙咎責侯卿弑具家峯嶺頂顚別隔顔寄逗駐秋泉原朶枝冊封捺緘届台胛鍬茎古翁陰巷客賓中央玲瓏音奔尽走轢堵柵孕成昵痺禿黙空"
+            "乏予五亘亜付代伴佑便備傭儲元免兼冒冤利到劾化北千午卒南危卸厭参后咫品員喜嗇囃困固国國垂埜壮変夢奏契奥奧奴如妻嫌嫡嫣安完宛専居差巽希庄度庶延弱彦復思恐悴意感慄懼戒換撃擢攘改攻斉斥旅旺易春昼暴望本某楽欣殷毘民求沌淘添爵留疑症発益盧相県祉秀等算紗罰羅美義考聚胡脊艱菫華萎藹虞蠱衰襲訝謂豊豪賀賽追違酪間陪雇難頻頼頽"
+            "保六多察幾廉忍惚惟愛慮慰戚按普琲畜瞠磊福稽綻英蔵護象防髏髑"
+            "七儀億典区医唐姑将尉帥式徽昭標母百禊郡"
+            "乞享写務孝容属御念恭抄括搦敬欽歳結維縛虔謄願齢"
+            "尊敢早炎焔焰色芻靖"
+            "乗亞位単却尹往想疾級署行貴退"
+            "耐要"
         )
         multi_offenders = []
         single_offenders = []
@@ -785,7 +871,7 @@ class CorpusScreenTests(unittest.TestCase):
                     continue
                 if root_word == "gold" and "metal" in cues_txt:
                     continue
-                if root_word == "silk" and "thread" in cues_txt:
+                if root_word == "silk" and "thread" in cue_list:
                     continue
                 found.add(root_word)
             if len(found) >= 2 and literal not in multi_gloss_inherent:
