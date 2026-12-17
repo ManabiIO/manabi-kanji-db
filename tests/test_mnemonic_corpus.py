@@ -672,6 +672,7 @@ class CorpusScreenTests(unittest.TestCase):
             "breastplate", "breastplates", "drooping", "drooped", "respected", "respecting", "respectful", "teller",
             "tellers", "centered", "centering", "runoff", "runoffs", "bundled", "bundling", "lightly",
             "midline",
+            "whole",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
