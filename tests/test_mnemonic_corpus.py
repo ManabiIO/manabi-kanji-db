@@ -107,6 +107,9 @@ class CorpusScreenTests(unittest.TestCase):
             self.assertIsNone(meta_talk.search(text), f"meta-talk in story for {literal}: {text}")
             self.assertNotIn(literal, text, f"answer-revealing story for {literal}")
             self.assertIsNone(cjk_ideograph.search(text), f"untranslated kanji in English story for {literal}: {text}")
+            if literal not in ("休", "語"):
+                self.assertNotIn("'", text, f"straight single quote in story for {literal}")
+                self.assertNotIn('"', text, f"straight double quote in story for {literal}")
             digest = hashlib.sha256(text.encode("utf-8")).hexdigest()
             self.assertEqual(claim["localizedRevision"], digest, claim["id"])
             self.assertEqual(claim["story"]["textRevision"], digest, claim["id"])
@@ -124,6 +127,49 @@ class CorpusScreenTests(unittest.TestCase):
                     self.assertFalse(strokes & bound, f"overlapping strokes in {literal}: {strokes & bound}")
                     strokes.update(bound)
         self.assertGreaterEqual(count, 3636)
+
+    def test_grade1_english_stories_mention_cues_in_ascending_stroke_order(self):
+        import gzip
+        import re
+        import xml.etree.ElementTree as ET
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        root = Path(__file__).resolve().parents[1]
+        grade1 = set()
+        with gzip.open(root / "sources/kanjidic2-2026-332.xml.gz", "rb") as handle:
+            for _, elem in ET.iterparse(handle, events=("end",)):
+                if elem.tag == "character":
+                    if elem.findtext("misc/grade") == "1":
+                        grade1.add(elem.findtext("literal"))
+                    elem.clear()
+        labels = {}
+        for path in (root / "content/labels").glob("*.yaml"):
+            claim = load(path)
+            if claim.get("status") == "approved" and claim.get("locale") == "en" and claim.get("kind") == "visual-name":
+                labels[claim["id"]] = claim["claimText"].strip().casefold()
+        out_of_order = []
+        for path in sorted((root / "content/stories/en").glob("*.yaml")):
+            claim = load(path)
+            if claim.get("status") != "approved" or claim.get("kind") != "mnemonic":
+                continue
+            literal = claim["subject"]["literal"]
+            if literal not in grade1 or literal == "休":
+                continue
+            cues = [labels[occ["labelClaim"]] for occ in claim["story"]["occurrences"]]
+            if len(cues) < 2 or len(set(cues)) < len(cues):
+                continue
+            low = claim["claimText"].casefold()
+            matches = [re.search(r"\b" + re.escape(cue), low) for cue in cues]
+            if all(matches):
+                positions = [m.start() for m in matches]
+                if positions != sorted(positions):
+                    out_of_order.append((literal, cues))
+        self.assertEqual(
+            out_of_order,
+            [],
+            f"Grade-1 English stories mentioning cues out of ascending stroke order: {out_of_order}",
+        )
 
     def test_approved_english_stories_list_occurrences_in_ascending_stroke_order(self):
         from pathlib import Path

@@ -7,7 +7,10 @@ import yaml
 from yaml.events import AliasEvent
 
 
-class StrictSafeLoader(yaml.SafeLoader):
+_BaseSafeLoader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+
+
+class StrictSafeLoader(_BaseSafeLoader):
     """Safe YAML loader that rejects duplicate keys and non-string mapping keys."""
 
     def construct_mapping(self, node: yaml.MappingNode, deep: bool = False) -> dict[str, Any]:
@@ -42,7 +45,7 @@ class StrictSafeLoader(yaml.SafeLoader):
 
 def loads(text: str, *, path: Path | None = None) -> Any:
     try:
-        for event in yaml.parse(text, Loader=yaml.SafeLoader):
+        for event in yaml.parse(text, Loader=_BaseSafeLoader):
             if isinstance(event, AliasEvent):
                 raise ValueError("YAML aliases are not allowed")
         return yaml.load(text, Loader=StrictSafeLoader)
