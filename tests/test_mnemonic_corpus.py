@@ -364,6 +364,15 @@ class CorpusScreenTests(unittest.TestCase):
             if re.match(r"^be\s+", label_texts.get(occ["labelClaim"], ""))
         })
         self.assertEqual(passive_be_labels, [], f"active story visual labels starting with passive 'be ': {passive_be_labels}")
+        infinitive_to_labels = sorted({
+            (occ["labelClaim"], label_texts[occ["labelClaim"]])
+            for path in sorted((root / "content/stories/en").glob("*.yaml"))
+            for claim in (load(path),)
+            if claim.get("status") == "approved" and claim.get("kind") == "mnemonic" and claim.get("locale") == "en"
+            for occ in claim["story"]["occurrences"]
+            if re.match(r"^to\s+", label_texts.get(occ["labelClaim"], ""))
+        })
+        self.assertEqual(infinitive_to_labels, [], f"active story visual labels starting with infinitive 'to ': {infinitive_to_labels}")
 
     def test_approved_english_stories_avoid_multi_false_radical_distractors(self):
         import re
