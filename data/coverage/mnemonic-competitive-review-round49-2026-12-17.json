@@ -1,0 +1,453 @@
+{
+  "round": 49,
+  "date": "2026-12-17",
+  "base_commit": "c9c53fa3 (post-pass267, 1,650 guard)",
+  "seed": 2026121749,
+  "prior_excluded_count": 983,
+  "summary": {
+    "total": 24,
+    "kept": 12,
+    "revise": 12,
+    "keep_rate": 0.5,
+    "mean_score": 3.58,
+    "joyo_total": 12,
+    "joyo_kept": 8,
+    "joyo_keep_rate": 0.667,
+    "joyo_mean_score": 3.75,
+    "non_joyo_total": 12,
+    "non_joyo_kept": 4,
+    "non_joyo_keep_rate": 0.333,
+    "non_joyo_mean_score": 3.42,
+    "five_star_kanji": [
+      "皓",
+      "嫡",
+      "奴",
+      "魔"
+    ],
+    "missed_joyo_collapses": [],
+    "guard_gaps": [
+      "step / steps / stepped / stepping (unguarded Kangxi radical 60 彳, 27 stories; 49 unbound stories corpus-wide — leaked in 畏)",
+      "prized (past-participle/adjective inflection of permanently guarded Grade 5 Jōyō prize = 賞, 1 story; 42 unbound stories corpus-wide — leaked in 鬩)",
+      "farmer (singular root of permanently guarded Grade 3 Jōyō farmers = 農, 3 stories; 33 unbound stories corpus-wide — leaked in 畏)",
+      "arch / arches / arched / arching (root of permanently guarded Kangxi radical 13 archway = 冂, 17 stories; 18 unbound stories corpus-wide — leaked in 姻, 媚)",
+      "loft / lofts (noun root of permanently guarded lofty = 卬, 2 stories; 9 unbound stories corpus-wide — noted in 棲)",
+      "protective / protected / protecting (derivatives of permanently guarded Grade 5 Jōyō protect = 保, 2 stories; 8 unbound stories corpus-wide — leaked in 肋)",
+      "runaway / runaways (transparent compound of permanently guarded Kangxi radical 156 run = 走, Grade 2 Jōyō, 8 stories; 7 unbound stories corpus-wide — leaked in 象)",
+      "happy / happily (cognate of permanently guarded Grade 3 Jōyō happiness = 幸, 5 stories; 5 unbound stories corpus-wide — leaked in 姻)",
+      "that (其, Grade 9 Jinmeiyō, 10 stories; 184 unbound stories — leaked in 藪, 隼)",
+      "before (前, Grade 2 Jōyō, 4 stories, also root of guarded beforehand = 予; 129 unbound stories — leaked in 隼)",
+      "inside (内, Grade 2 Jōyō, 4 stories; 116 unbound stories — leaked in 団)",
+      "long / lifelong (長, Kangxi radical 168, Grade 2 Jōyō, 6 stories; 78 unbound stories — leaked in 姻)",
+      "bright / brightly (奐, 2 stories; 61 unbound stories — noted in 鳥)",
+      "how (焉, 1 story; 57 unbound stories — leaked in 媚)",
+      "wide / wider / widest (曼, 6 stories; 52 unbound stories — leaked in 象)",
+      "raise / raises / raised / raising (育, Grade 3 Jōyō, 3 stories; 38 unbound stories — noted in 撃)",
+      "whole (全, Grade 3 Jōyō, 2 stories; 37 unbound stories — leaked in 団)",
+      "this (此, Grade 9 Jinmeiyō, 6 stories; 36 unbound stories — noted in 雄)",
+      "fill / fills / filled / filling (充, Grade 8 Jōyō, 2 stories; 30 unbound stories — noted in 升)",
+      "both (兩, 5 stories; 24 unbound stories — leaked in 姻)"
+    ]
+  },
+  "items": [
+    {
+      "kanji": "団",
+      "grade": 5,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["囗=courtyard", "寸=inch", "囗=courtyard"],
+      "strengths": [
+        "100% stroke coverage (6/6) with KanjiVG-mandated paired split binding for 囗 (kvg:056e3-g1 part=1 + kvg:056e3-g3 part=2) surrounding 寸.",
+        "Relatable, concrete tourist-photograph visual cleanly tying courtyard + inch onto 'group'."
+      ],
+      "issues": [
+        "Leaks two unguarded Jōyō active visual-name labels: Grade 2 'inside' (内, 4 stories) and Grade 3 'whole' (全, 2 stories).",
+        "Participial opener ('Packed ...') softens active voice slightly; 'close' is also a homograph of permanently guarded 'closing' (封, 1 story)."
+      ],
+      "suggested_fix_direction": "Eliminate 'inside', 'whole', and 'close' in crisp active voice (21w): \"The tour group huddles elbow to elbow across the cramped courtyard, leaving barely an inch between jackets for a crisp snapshot.\""
+    },
+    {
+      "kanji": "駕",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["加=add", "馬=horse"],
+      "strengths": [
+        "100% stroke coverage (15/15) with clean 2-cue top-level split (加 + 馬).",
+        "Clear practical logic connecting add + horse to 'hitch up an animal', with zero exact active-label leaks."
+      ],
+      "issues": [
+        "Wordiest card in the sample at 31 words, dragging through a heavy subordinate opener ('When the loaded cargo sledge stalls along the steep slope...').",
+        "Lexical redundancies ('loaded' + 'cargo' + 'load'; 'sturdy' + 'strong', where 'strong' echoes guarded Grade 1 'strength' = 力), and splits the target gloss 'hitch up an animal'."
+      ],
+      "suggested_fix_direction": "Tighten to 21 crisp words removing all load/strength redundancies while preserving the exact target gloss: \"To budge the stalled sled on a steep ridge, the teamster must add a sturdy horse and hitch up an animal.\""
+    },
+    {
+      "kanji": "肋",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["月=flesh", "力=strength"],
+      "strengths": [
+        "100% stroke coverage (6/6) with clean 2-cue top-level split (月 orig=肉 + 力).",
+        "Athletic context logically grounds flesh + strength onto 'rib'."
+      ],
+      "issues": [
+        "Derivational leak of permanently guarded Grade 5 Jōyō 'protect' (保, 2 stories) via 'protective'.",
+        "Gerund-subject framing ('Testing ... lets ...') and slightly unidiomatic/counterintuitive phrasing ('Testing the athlete’s bruised chest flesh with firm strength'—a trainer probes a sore rib gently, not with firm strength)."
+      ],
+      "suggested_fix_direction": "Remove 'protective' and anchor 'strength' naturally onto the rib's structural role bracing the torso's flesh (20w): \"Curving beneath the torso’s flesh, a sturdy rib lends the cage-like strength bracing the athlete’s chest against a fierce tackle.\""
+    },
+    {
+      "kanji": "鳥",
+      "grade": 2,
+      "is_joyo": true,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["灬=fire"],
+      "strengths": [
+        "KanjiVG bindable ceiling (4/11 strokes; kvg:09ce5 has only kvg:09ce5-g1 灬 as a child group and is outside allowed_root_self_bindings).",
+        "Vivid, kinetic 24-word active-voice hearth scene placing glowing sparks beneath the bird's talons to mirror bottom 灬 ('fire').",
+        "Zero permanent-guard or Jōyō active-label leaks."
+      ],
+      "issues": [
+        "Minor guard note: leaks unguarded Hyōgai active label 'bright' (奐, 2 stories) as removable filler ('bright wings')."
+      ],
+      "suggested_fix_direction": "Keep as-is; optionally swap 'bright' -> 'glossy' if adding 奐 ('bright') to the guard."
+    },
+    {
+      "kanji": "皓",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 5,
+      "verdict": "keep",
+      "cues": ["白=white", "告=tell"],
+      "strengths": [
+        "100% stroke coverage (12/12) with clean 2-cue top-level split (白 + 告).",
+        "Luminous, natural 19-word landscape visual ('dazzling glare on the chalk bluffs') that smoothly unites cue/target 'white' with 'tell'.",
+        "Zero permanent-guard or unbound active-label distractor leaks."
+      ],
+      "issues": [],
+      "suggested_fix_direction": "None—benchmark 5-star Jinmeiyō card."
+    },
+    {
+      "kanji": "雄",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["隹=small bird", "厷=forearm"],
+      "strengths": [
+        "100% stroke coverage (12/12) with clean 2-cue top-level split (厷 + 隹).",
+        "Vivid 19-word falconry/ornithology visual directly uniting 'forearm' + 'small bird' onto 'male' via bright dominant plumage.",
+        "Zero permanent-guard or Jōyō active-label leaks."
+      ],
+      "issues": [
+        "Minor guard/YAML notes: leaks unguarded Jinmeiyō determiner 'this' (此, 6 stories), and YAML occurrences list right-side kvg:096c4-g4 before left-side kvg:096c4-g1."
+      ],
+      "suggested_fix_direction": "Keep as-is; optionally swap 'this' -> 'a' and reorder occurrences g1 then g4 in a routine polish pass."
+    },
+    {
+      "kanji": "眩",
+      "grade": null,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["目=eye", "玄=mysterious"],
+      "strengths": [
+        "100% stroke coverage (10/10) with clean 2-cue top-level split (目 + 玄).",
+        "Immediately visceral, relatable 23-word optical-illusion image directly uniting 'mysterious' + 'eye' onto 'dizzy'.",
+        "Zero permanent-guard or Jōyō active-label leaks."
+      ],
+      "issues": [
+        "Minor guard/style note: first-person 'I' leaks unguarded Jinmeiyō active label 'I' (吾, 3 stories), and uses a gerund-subject opener ('Gazing ... makes ...')."
+      ],
+      "suggested_fix_direction": "Keep as-is."
+    },
+    {
+      "kanji": "嫡",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 5,
+      "verdict": "keep",
+      "cues": ["女=woman", "啇=stem"],
+      "strengths": [
+        "100% stroke coverage (14/14) with clean 2-cue top-level split (女 + 啇).",
+        "Clever genealogical bridge using 'stem' ('stem of the noble dynasty') to connect woman + stem naturally onto 'legitimate wife' in 21 stately words.",
+        "Zero permanent-guard or unbound active-label distractor leaks."
+      ],
+      "issues": [],
+      "suggested_fix_direction": "None—benchmark 5-star Jōyō card."
+    },
+    {
+      "kanji": "象",
+      "grade": 5,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["𠂊=sling", "豕=pig"],
+      "strengths": [
+        "KanjiVG bindable ceiling (9/12 strokes; kvg:08c61-g2 has no element).",
+        "Playful circus imagery making good use of the unusual sling + pig pair for 'elephant'."
+      ],
+      "issues": [
+        "Compound leak of permanently guarded Kangxi radical 156 'run' (走, Grade 2 Jōyō, 8 stories) inside 'runaway'.",
+        "Leaks unguarded active visual-name label 'wide' (曼, 6 stories) as filler ('wide cargo sling').",
+        "Participial opener + weak copular payoff ('the helpful giant is a clever elephant')."
+      ],
+      "suggested_fix_direction": "Remove 'runaway' and 'wide' and cast the elephant as the active subject using its trunk (21w): \"With its trunk looping a canvas sling around a squealing pig, the circus elephant hoists the stray gently into the ring.\""
+    },
+    {
+      "kanji": "奴",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 5,
+      "verdict": "keep",
+      "cues": ["女=woman", "又=again"],
+      "strengths": [
+        "100% stroke coverage (5/5) with clean 2-cue top-level split (女 + 又).",
+        "Punchy, humorous 20-word vignette with natural spoken dialogue ('What an obnoxious guy!') that nails the exact colloquial/pejorative nuance of Japanese 奴.",
+        "Zero permanent-guard or unbound single-word active-label leaks."
+      ],
+      "issues": [],
+      "suggested_fix_direction": "None—benchmark 5-star Jōyō card."
+    },
+    {
+      "kanji": "藪",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["艹=grass", "婁=tie", "攵=strike"],
+      "strengths": [
+        "100% stroke coverage (18/18) with optimal 3-cue split (parent 數 has no approved visual label).",
+        "Tactile, authentic trail scene logically uniting grass + tie + strike onto 'thicket'."
+      ],
+      "issues": [
+        "Leaks unguarded high-frequency active label 'that' (其, Grade 9 Jinmeiyō, 10 stories).",
+        "Wordy at 28 words with mild clutter ('strike aside tough stalks with a stick to push through the dense thicket')."
+      ],
+      "suggested_fix_direction": "Drop 'that' and 'with a stick to push' into a tighter 21-word active sentence: \"Tangled grass and prickly brambles tie up the hikers’ boots, forcing them to strike aside tough vines through the dense thicket.\""
+    },
+    {
+      "kanji": "畏",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 2,
+      "verdict": "revise",
+      "cues": ["田=rice field", "一=bar"],
+      "strengths": [
+        "KanjiVG bindable ceiling (6/9 strokes; kvg:0754f-g2 has no element).",
+        "Concrete rural-hazard scenario logically uniting a sagging sluice bar + flooded rice field onto 'be apprehensive'."
+      ],
+      "issues": [
+        "Singular-root leak of permanently guarded Grade 3 Jōyō 'farmers' (農, 3 stories) via 'farmer'.",
+        "Inflection leak of unguarded 27-story Kangxi radical 60 'step' (彳) via 'steps'—a major false-radical distraction on a Grade 8 Jōyō card.",
+        "Participial opener ('Noticing ...') softens active voice."
+      ],
+      "suggested_fix_direction": "Eliminate both 'farmer' and 'steps' in crisp active voice (19w): \"When a rusted sluice bar buckles beside the flooded rice field, the grower halts on the dike, deeply apprehensive.\""
+    },
+    {
+      "kanji": "魔",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 5,
+      "verdict": "keep",
+      "cues": ["麻=hemp", "鬼=ghost"],
+      "strengths": [
+        "100% stroke coverage (21/21) with clean 2-cue top-level split (麻 + 鬼).",
+        "Cinematic, gothic, ultra-tight 16-word visual transforming a ghost parting a hemp curtain into a snarling 'demon'.",
+        "Zero permanent-guard or unbound active-label distractor leaks."
+      ],
+      "issues": [],
+      "suggested_fix_direction": "None—benchmark 5-star Jōyō card."
+    },
+    {
+      "kanji": "鬩",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["鬥=fighting", "兒=cub"],
+      "strengths": [
+        "100% stroke coverage (18/18) with clean 2-cue top-level split (鬥 + 兒).",
+        "Lively, memorable neighbor-dispute image uniting fighting + cub onto 'quarrel'."
+      ],
+      "issues": [
+        "Past-participle/adjective inflection leak of permanently guarded Grade 5 Jōyō 'prize' (賞, 1 story) via 'prized'.",
+        "Slightly clunky noun stack 'loud yard quarrel' (and 'yard' echoes permanently guarded 'courtyard' = 囗, 36 stories)."
+      ],
+      "suggested_fix_direction": "Remove 'prized' and 'yard' in crisp active voice (20w): \"Rival neighbors start fighting over who gets to adopt the stray cub, erupting into a noisy quarrel across the hedge.\""
+    },
+    {
+      "kanji": "撃",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["車=car", "殳=pike", "手=hand"],
+      "strengths": [
+        "100% stroke coverage (15/15) with optimal 3-cue split (kvg:06483-g1 has no element).",
+        "Dynamic 22-word chariot-battle visual cleanly integrating car + pike + hand onto 'attack'.",
+        "Zero permanent-guard leaks."
+      ],
+      "issues": [
+        "Minor guard/style note: 'raised' inflects unguarded Grade 3 Jōyō 'raise' (育, 3 stories), and 'spoked war car' is slightly stylized to accommodate the 'car' cue."
+      ],
+      "suggested_fix_direction": "Keep as-is; optionally swap 'raised' -> 'lifted' if adding 育 ('raise') to the guard."
+    },
+    {
+      "kanji": "媚",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["女=woman", "眉=eyebrow"],
+      "strengths": [
+        "100% stroke coverage (12/12) with clean 2-cue top-level split (女 + 眉).",
+        "Apt salon/patron social setting connecting woman + eyebrow to 'flatter'."
+      ],
+      "issues": [
+        "Unidiomatic truncated ending ('senses how to flatter' leaves transitive verb 'flatter' hanging without an object and feels abstract).",
+        "Odd collocation 'charming eyebrow'; 'Arching' echoes permanently guarded Kangxi radical 13 'archway' (冂, 17 stories); leaks unguarded 'how' (焉, 1 story)."
+      ],
+      "suggested_fix_direction": "Give 'flatter' a natural transitive object and remove 'Arching' and 'how' (19w): \"With a playful eyebrow quirk and warm applause for the patron’s portrait, the witty woman seeks to flatter him.\""
+    },
+    {
+      "kanji": "蹂",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["足=foot", "柔=tender"],
+      "strengths": [
+        "100% stroke coverage (16/16) with clean 2-cue top-level split (足 + 柔).",
+        "Concrete orchard-blossom visual linking foot + tender to 'step on', with zero permanent-guard or unbound active-label leaks."
+      ],
+      "issues": [
+        "Temporal/logical contradiction and clunky filler: the intruder is already 'Stomping carelessly ... across tender orchard blossoms', yet the closing clause switches to future tense ('fails to notice the petals he will step on') solely to tack 'step on' onto the end."
+      ],
+      "suggested_fix_direction": "Resolve the tense mismatch in one crisp 20-word present-tense active sentence: \"Straying off the gravel border, a clumsy intruder lets his muddy foot crush and step on the tender orchard blossoms.\""
+    },
+    {
+      "kanji": "詛",
+      "grade": null,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["言=word", "且=moreover"],
+      "strengths": [
+        "100% stroke coverage (12/12) with clean 2-cue top-level split (言 + 且).",
+        "Dramatic, seamless 22-word integration of the awkward conjunction cue 'moreover' alongside 'word' onto 'curse'.",
+        "Zero permanent-guard or unbound single-word active-label leaks."
+      ],
+      "issues": [
+        "Minor style note: participial opener ('Spitting ...') and mild echo of multi-word 'spit out' (咅, 8 stories)."
+      ],
+      "suggested_fix_direction": "Keep as-is."
+    },
+    {
+      "kanji": "鉱",
+      "grade": 5,
+      "is_joyo": true,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["金=metal", "広=broad"],
+      "strengths": [
+        "100% stroke coverage (13/13) with clean 2-cue top-level split (金 + 広).",
+        "Tactile, authentic 19-word mining vignette cleanly binding 'broad' + 'metal' onto 'ore'.",
+        "Zero permanent-guard or unbound active-label distractor leaks."
+      ],
+      "issues": [
+        "Minor style note: participial opener ('Excavating ...') and mild pleonasm in 'copper metal'."
+      ],
+      "suggested_fix_direction": "Keep as-is."
+    },
+    {
+      "kanji": "棲",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["木=tree", "妻=wife"],
+      "strengths": [
+        "100% stroke coverage (12/12) with clean 2-cue top-level split (木 + 妻).",
+        "Warm, picturesque 21-word active-voice treehouse scene uniting 'tree' + 'wife' onto 'dwell'.",
+        "Zero exact permanent-guard or Jōyō active-label leaks."
+      ],
+      "issues": [
+        "Minor guard note: 'loft' is the noun root of permanently guarded 'lofty' (卬, 2 stories), though semantically distinct in context."
+      ],
+      "suggested_fix_direction": "Keep as-is; optionally swap 'loft' -> 'cabin' if adding 'loft' to the guard."
+    },
+    {
+      "kanji": "隼",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["十=ten", "隹=small bird"],
+      "strengths": [
+        "100% stroke coverage (10/10) with clean 2-cue top-level split (隹 top + 十 bottom).",
+        "Kinetic, vivid nature visual uniting ten small birds scattering from a diving 'falcon'."
+      ],
+      "issues": [
+        "Packs two unguarded active visual-name leaks into the closing clause: Grade 2 Jōyō 'before' (前, 4 stories — also root of permanently guarded 'beforehand' = 予, Grade 3) and high-frequency 'that' (其, 10 stories).",
+        "YAML occurrences list bottom kvg:096bc-g3 (十) before top kvg:096bc-g1 (隹)."
+      ],
+      "suggested_fix_direction": "Eliminate 'that' and 'before' in one crisp 21-word active sentence (and reorder occurrences g1 then g3): \"A sleek falcon tucks its wings and dives down at ten startled small birds bursting from the hedgerow, scattering the flock.\""
+    },
+    {
+      "kanji": "姻",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 2,
+      "verdict": "revise",
+      "cues": ["女=woman", "因=cause"],
+      "strengths": [
+        "100% stroke coverage (9/9) with clean 2-cue top-level split (女 + 因)."
+      ],
+      "issues": [
+        "Severe 4-leak cluster in just 17 words: cognate of permanently guarded Grade 3 Jōyō 'happiness' (幸, 5 stories) via 'happy'; root of permanently guarded Kangxi radical 13 'archway' (冂, 17 stories) via 'arch'; exact unguarded active label 'both' (兩, 5 stories); and compound of unguarded Grade 2 Kangxi radical 168 'long' (長, 6 stories) inside 'lifelong'.",
+        "Abstract, tautological greeting-card phrasing ('joyful ... celebrates ... happy cause ... festive') lacks a concrete visual hook for 'cause' -> 'matrimony'."
+      ],
+      "suggested_fix_direction": "Clear all four leaks and ground the wedding scene in vivid Japanese imagery (20w): \"Sharing bridal sake cups beneath pink cherry blossoms, the poised woman celebrates the noble cause uniting rival clans in matrimony.\""
+    },
+    {
+      "kanji": "萌",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["艹=grass", "明=radiant"],
+      "strengths": [
+        "100% stroke coverage (11/11) with clean 2-cue top-level split (艹 + 明).",
+        "Clean seasonal imagery uniting grass + radiant onto 'sprout' with zero permanent-guard or unbound active-label leaks."
+      ],
+      "issues": [
+        "Dangling/clunky gerund-subject syntax: 'Basking in radiant warmth after a frost coaxes fresh sprigs of grass...' leaves 'Basking' with no logical subject (it is the warmth itself, not 'basking', that coaxes the grass).",
+        "Mildly redundant ending 'burst forth and sprout'."
+      ],
+      "suggested_fix_direction": "Make 'radiant warmth' the crisp active subject and remove the redundancy (20w): \"After a bitter frost, radiant warmth coaxes fresh sprigs of green grass to uncurl from the damp loam and sprout.\""
+    },
+    {
+      "kanji": "升",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["丿=ramp", "廾=folded hands"],
+      "strengths": [
+        "100% stroke coverage (4/4) with clean 2-cue top-level split (丿 + 廾).",
+        "Tactile, culturally authentic 21-word mill scene (skimming a lacquer masu) smoothly bridging 'ramp' + 'folded hands' onto 'measuring box'.",
+        "Zero permanent-guard leaks."
+      ],
+      "issues": [
+        "Minor guard note: 'fills' inflects unguarded Grade 8 Jōyō active label 'fill' (充, 2 stories)."
+      ],
+      "suggested_fix_direction": "Keep as-is; optionally swap 'fills' -> 'brims' or 'levels' if adding 充 ('fill') to the guard."
+    }
+  ]
+}
