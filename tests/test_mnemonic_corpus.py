@@ -589,6 +589,11 @@ class CorpusScreenTests(unittest.TestCase):
             "elephant", "elephants", "endure", "endures", "guess", "guesses", "hero", "heroes",
             "livestock", "love", "loves", "memorize", "memorizes", "prophecy", "prophecies", "relatives",
             "skull", "skulls", "storehouse", "storehouses", "stunned", "universal", "utmost",
+            "district", "districts", "seven", "hundred", "hundreds", "mother", "mothers", "wives",
+            "sovereign", "sovereigns", "signpost", "signposts", "carrier", "carriers", "badge", "badges",
+            "ceremony", "ceremonies", "commander", "commanders", "leader", "leaders", "doctor", "doctors",
+            "officer", "officers", "prison", "prisons", "lodge", "lodges", "crossroads", "china",
+            "shining",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -794,6 +799,9 @@ class CorpusScreenTests(unittest.TestCase):
             "bestows": "bestow", "blessings": "blessing", "coffers": "coffer", "comforts": "comfort", "considers": "consider",
             "diverges": "diverge", "elephants": "elephant", "endures": "endure", "guesses": "guess", "heroes": "hero",
             "loves": "love", "memorizes": "memorize", "prophecies": "prophecy", "skulls": "skull", "storehouses": "storehouse",
+            "districts": "district", "hundreds": "hundred", "mothers": "mother", "wives": "wife", "sovereigns": "sovereign",
+            "signposts": "signpost", "carriers": "carrier", "badges": "badge", "ceremonies": "ceremony", "commanders": "commander",
+            "leaders": "leader", "doctors": "doctor", "officers": "officer", "prisons": "prison", "lodges": "lodge",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -814,6 +822,7 @@ class CorpusScreenTests(unittest.TestCase):
             "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠亭宿舎浪涛瀾俯屈撓紆曲鋤束表者身耄歩蓋幌丼醬齋杜林方旬九玖寡少理訳誤謬非比較懲辟似宵卓敲撻叩打棒桿竿湘杞瀞河交正匡訂逆損尚裕饒卑祥兆牡鳳雄監旨幸抵巨鵬伯叔寿西闘忌夭死宗販売匹閤簞艘鈴礫祠懐恫境辺奄被蔽掩令界世剖荊茨慌髪翔倉庫屋舗宅郷乾干涸燥冬夏暑袢帳帖且亦京余再剰又司洛畿誕辛舅不替句需凡庸奇妙咎責侯卿弑具家峯嶺頂顚別隔顔寄逗駐秋泉原朶枝冊封捺緘届台胛鍬茎古翁陰巷客賓中央玲瓏音奔尽走轢堵柵孕成昵痺禿黙空"
             "乏予五亘亜付代伴佑便備傭儲元免兼冒冤利到劾化北千午卒南危卸厭参后咫品員喜嗇囃困固国國垂埜壮変夢奏契奥奧奴如妻嫌嫡嫣安完宛専居差巽希庄度庶延弱彦復思恐悴意感慄懼戒換撃擢攘改攻斉斥旅旺易春昼暴望本某楽欣殷毘民求沌淘添爵留疑症発益盧相県祉秀等算紗罰羅美義考聚胡脊艱菫華萎藹虞蠱衰襲訝謂豊豪賀賽追違酪間陪雇難頻頼頽"
             "保六多察幾廉忍惚惟愛慮慰戚按普琲畜瞠磊福稽綻英蔵護象防髏髑"
+            "七儀億典区医唐姑将尉帥式徽昭標母百禊郡"
         )
         multi_offenders = []
         single_offenders = []
