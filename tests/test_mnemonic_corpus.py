@@ -438,6 +438,11 @@ class CorpusScreenTests(unittest.TestCase):
             "limestone", "milestone", "headstone",
             "trailhead", "headland", "headline", "hilltop",
             "homestead", "homesteads", "flea", "fleas",
+            "boats", "bones", "cars", "cows", "doors", "downhill", "flowers", "gates",
+            "hearts", "horses", "indoor", "indoors", "insects", "kings", "knives",
+            "mountains", "mouths", "outdoor", "outdoors", "pigs", "plates",
+            "riverbank", "rivers", "riverside", "roofs", "shells", "thunderous",
+            "uphill", "women",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -491,10 +496,18 @@ class CorpusScreenTests(unittest.TestCase):
             "limestone": "stone", "milestone": "stone", "headstone": "stone",
             "trailhead": "head", "headland": "head", "headline": "head", "hilltop": "hill",
             "homesteads": "homestead", "fleas": "flea",
+            "boats": "boat", "bones": "bone", "cars": "car", "cows": "cow",
+            "doors": "door", "downhill": "hill", "flowers": "flower", "gates": "gate",
+            "hearts": "heart", "horses": "horse", "indoor": "door", "indoors": "door",
+            "insects": "insect", "kings": "king", "knives": "knife", "mountains": "mountain",
+            "mouths": "mouth", "outdoor": "door", "outdoors": "door", "pigs": "pig",
+            "plates": "plate", "riverbank": "river", "rivers": "river", "riverside": "river",
+            "roofs": "roof", "shells": "shell", "thunderous": "thunder", "uphill": "hill",
+            "women": "woman",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
-        multi_gloss_inherent = set("麓谺魎魑")
+        multi_gloss_inherent = set("麓谺魎魑魍")
         single_gloss_inherent = set(
             "児凰土娠幹徒戌掬昆曇栃梗棹殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩菱螺血襖謁谺轡酉銜雪雲顆風飯餅餉馬骨魎魑魚鳥黛"
             "寅槍柾矢箭粒白駱村邑里"
