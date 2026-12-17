@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 輿
   codepoint: U+8F3F
-revision: 59554dca25564a6729eb0163b114e673d7ebe76025d03ac2f4e553ae473e5693
-localizedRevision: c89d616e2a6839516afd8febb7f9eb14e90ad37c0ee3e9b3f2ea9a99c1b5e2d9
+revision: 986658487596d948d03f379f3b07eb0748a2ba55eaf1893d0d6afa8760be2f41
+localizedRevision: 8e082e30aa617376e9c0a676410552ac8e739d55bf7a5f7f6006f62f2be9ee43
 status: approved
-claimText: Eight sturdy bearers hoist the curtained palanquin onto their shoulders and stride briskly past a stalled
-  car blocking the narrow cobbled lane.
+claimText: With a carved mortar cradling the royal car on twin shafts, eight synchronized bearers hoist the curtained
+  palanquin down the avenue.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-15'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,30 @@ evidence:
 - reference: kanjivg-8f3f
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08f3f-g3; strokes=kvg:08f3f-s10,kvg:08f3f-s11,kvg:08f3f-s5,kvg:08f3f-s6,kvg:08f3f-s7,kvg:08f3f-s8,kvg:08f3f-s9
+  selector: kvg:08f3f-g2; strokes=kvg:08f3f-s1,kvg:08f3f-s2,kvg:08f3f-s3
 - reference: kanjivg-8f3f
   claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:08f3f-g3; strokes=kvg:08f3f-s10,kvg:08f3f-s11,kvg:08f3f-s5,kvg:08f3f-s6,kvg:08f3f-s7,kvg:08f3f-s8,kvg:08f3f-s9
+- reference: kanjivg-8f3f
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08f3f-g4; strokes=kvg:08f3f-s12,kvg:08f3f-s13
+- reference: kanjivg-8f3f
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:08f3f-g5; strokes=kvg:08f3f-s15
+- reference: kanjivg-8f3f
+  claimField: story.occurrences[4]
   supportType: exact-component-occurrence
   selector: kvg:08f3f-g6; strokes=kvg:08f3f-s16,kvg:08f3f-s17
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (8d2f01f5)
-  reviewedAt: '2026-12-15'
-  claimRevision: 59554dca25564a6729eb0163b114e673d7ebe76025d03ac2f4e553ae473e5693
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9b489e92fa912b749b8eb259b7105d111aa019af076f131fd032e14b0f603634|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9b489e92fa912b749b8eb259b7105d111aa019af076f131fd032e14b0f603634
-  rationale: 'Independently reviewed and approved (pass 101): Tier-2 editorial polish and Round-13 cue clarity (9
-    -> 9/17 strokes).'
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass175-reviewer)
+  reviewedAt: '2026-12-16'
+  claimRevision: 986658487596d948d03f379f3b07eb0748a2ba55eaf1893d0d6afa8760be2f41
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9b489e92fa912b749b8eb259b7105d111aa019af076f131fd032e14b0f603634|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9b489e92fa912b749b8eb259b7105d111aa019af076f131fd032e14b0f603634|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9b489e92fa912b749b8eb259b7105d111aa019af076f131fd032e14b0f603634|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9b489e92fa912b749b8eb259b7105d111aa019af076f131fd032e14b0f603634|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9b489e92fa912b749b8eb259b7105d111aa019af076f131fd032e14b0f603634
+  rationale: 'Independently reviewed and approved (pass 175): refined cues and prose for 輿.'
 story:
   locale: en
   originality: original
@@ -45,9 +56,24 @@ story:
   targetSelector: character[literal='輿']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-8f3f
+    occurrence: kvg:08f3f-g2
+    labelClaim: visual-u81fc-radical-cue
+    authoredForm: 臼
+    crosswalk: null
+  - structure: kv-8f3f
     occurrence: kvg:08f3f-g3
     labelClaim: visual-u8eca-car
     authoredForm: 車
+    crosswalk: null
+  - structure: kv-8f3f
+    occurrence: kvg:08f3f-g4
+    labelClaim: visual-u81fc-radical-cue
+    authoredForm: 臼
+    crosswalk: null
+  - structure: kv-8f3f
+    occurrence: kvg:08f3f-g5
+    labelClaim: visual-u81fc-radical-cue
+    authoredForm: 臼
     crosswalk: null
   - structure: kv-8f3f
     occurrence: kvg:08f3f-g6
@@ -55,4 +81,4 @@ story:
     authoredForm: 八
     crosswalk: null
   fiction: true
-  textRevision: c89d616e2a6839516afd8febb7f9eb14e90ad37c0ee3e9b3f2ea9a99c1b5e2d9
+  textRevision: 8e082e30aa617376e9c0a676410552ac8e739d55bf7a5f7f6006f62f2be9ee43

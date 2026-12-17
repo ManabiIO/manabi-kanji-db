@@ -345,6 +345,24 @@ class CorpusScreenTests(unittest.TestCase):
             if " or " in label_texts.get(occ["labelClaim"], "")
         })
         self.assertEqual(or_disjunction_labels, [], f"active story visual labels containing raw ' or ' disjunctions: {or_disjunction_labels}")
+        leading_article_labels = sorted({
+            (occ["labelClaim"], label_texts[occ["labelClaim"]])
+            for path in sorted((root / "content/stories/en").glob("*.yaml"))
+            for claim in (load(path),)
+            if claim.get("status") == "approved" and claim.get("kind") == "mnemonic" and claim.get("locale") == "en"
+            for occ in claim["story"]["occurrences"]
+            if re.match(r"^(?:a|an|the)\s+", label_texts.get(occ["labelClaim"], ""))
+        })
+        self.assertEqual(leading_article_labels, [], f"active story visual labels starting with leading articles: {leading_article_labels}")
+        passive_be_labels = sorted({
+            (occ["labelClaim"], label_texts[occ["labelClaim"]])
+            for path in sorted((root / "content/stories/en").glob("*.yaml"))
+            for claim in (load(path),)
+            if claim.get("status") == "approved" and claim.get("kind") == "mnemonic" and claim.get("locale") == "en"
+            for occ in claim["story"]["occurrences"]
+            if re.match(r"^be\s+", label_texts.get(occ["labelClaim"], ""))
+        })
+        self.assertEqual(passive_be_labels, [], f"active story visual labels starting with passive 'be ': {passive_be_labels}")
 
     def test_approved_english_stories_avoid_multi_false_radical_distractors(self):
         import re
@@ -408,6 +426,16 @@ class CorpusScreenTests(unittest.TestCase):
             "mow", "choke",
             "clouds", "podium", "podiums", "bust", "busts", "mysterious",
             "oneself", "ego", "egos", "pike", "pikes",
+            "sprout", "sprouts", "snout", "snouts", "radiant",
+            "fishing", "fisherman", "fishermen", "fishmonger",
+            "sunrise", "sunset", "sunburn", "sunshine",
+            "campfire", "firewood", "firefly",
+            "raindrop", "raindrops", "rainbow",
+            "cloudless", "doorstep", "earring",
+            "handrail", "handmade", "blacksmith", "flagstones",
+            "barefoot", "footsteps", "footbridge", "footpath", "underfoot",
+            "limestone", "milestone", "headstone",
+            "trailhead", "headland", "headline", "hilltop",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -450,6 +478,16 @@ class CorpusScreenTests(unittest.TestCase):
             "calamities": "calamity", "husbands": "husband",
             "clouds": "cloud", "podiums": "podium", "busts": "bust",
             "egos": "ego", "pikes": "pike",
+            "sprouts": "sprout", "snouts": "snout",
+            "fishing": "fish", "fisherman": "fish", "fishermen": "fish", "fishmonger": "fish",
+            "sunrise": "sun", "sunset": "sun", "sunburn": "sun", "sunshine": "sun",
+            "campfire": "fire", "firewood": "fire", "firefly": "fire",
+            "raindrop": "rain", "raindrops": "rain", "rainbow": "rain",
+            "cloudless": "cloud", "doorstep": "door", "earring": "ear",
+            "handrail": "hand", "handmade": "hand", "blacksmith": "black", "flagstones": "stone",
+            "barefoot": "foot", "footsteps": "foot", "footbridge": "foot", "footpath": "foot", "underfoot": "foot",
+            "limestone": "stone", "milestone": "stone", "headstone": "stone",
+            "trailhead": "head", "headland": "head", "headline": "head", "hilltop": "hill",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -467,6 +505,7 @@ class CorpusScreenTests(unittest.TestCase):
             "尼雉侍軍狢彗兵鎧帝皇璽武戎兎卯魔"
             "卦噎噴夫姓官斗服牙獣票禍薙衣"
             "壇自玄我"
+            "芽萌陽篝薪蛍虹欄柴"
         )
         multi_offenders = []
         single_offenders = []
