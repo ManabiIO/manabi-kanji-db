@@ -448,7 +448,7 @@ class CorpusScreenTests(unittest.TestCase):
             "鼻頚頸首梳壷壺甕体腔森野粟黍鼠巳蛇"
             "丹瓊赤"
             "卵嗾宍幀庇星沙烏煙爪盾砂綴肋蛋矛雷霆霊霹靂魍鴉"
-            "尼雉侍軍狢彗兵鎧帝皇璽武戎兎卯"
+            "尼雉侍軍狢彗兵鎧帝皇璽武戎兎卯魔"
         )
         multi_offenders = []
         single_offenders = []
