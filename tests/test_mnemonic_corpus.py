@@ -677,6 +677,7 @@ class CorpusScreenTests(unittest.TestCase):
             "this",
             "wide", "wider", "widest",
             "past",
+            "take", "takes", "took", "taken", "taking",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -957,6 +958,7 @@ class CorpusScreenTests(unittest.TestCase):
             "centering": "center", "runoff": "run", "runoffs": "run", "bundled": "bundle", "bundling": "bundle",
             "lightly": "light", "midline": "line",
             "wider": "wide", "widest": "wide",
+            "takes": "take", "took": "take", "taken": "take", "taking": "take",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -1035,6 +1037,7 @@ class CorpusScreenTests(unittest.TestCase):
             "久悠憧袁長"
             "此"
             "弘恢曼浩茫闊"
+            "就摂脱連"
         )
         multi_offenders = []
         single_offenders = []
