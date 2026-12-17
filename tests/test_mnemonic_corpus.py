@@ -492,6 +492,9 @@ class CorpusScreenTests(unittest.TestCase):
             "awning", "awnings", "big", "direction", "directions", "food", "foods",
             "grove", "groves", "lid", "lids", "moreover", "person", "persons",
             "private", "self", "walk", "walks", "word", "words",
+            "compare", "compares", "evening", "evenings", "few", "mistake", "mistakes",
+            "nine", "punish", "punishes", "reason", "reasons", "resemble", "resembles",
+            "table", "tables", "ten",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -614,6 +617,9 @@ class CorpusScreenTests(unittest.TestCase):
             "awnings": "awning", "directions": "direction", "foods": "food",
             "groves": "grove", "lids": "lid", "persons": "person",
             "walks": "walk", "words": "word",
+            "compares": "compare", "evenings": "evening", "mistakes": "mistake",
+            "punishes": "punish", "reasons": "reason", "resembles": "resemble",
+            "tables": "table",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -631,7 +637,7 @@ class CorpusScreenTests(unittest.TestCase):
             "尼雉侍軍狢彗兵鎧帝皇璽武戎兎卯魔"
             "卦噎噴夫姓官服牙獣票禍薙衣"
             "壇自玄我"
-            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠亭宿舎浪涛瀾俯屈撓紆曲鋤束表者身耄歩蓋幌丼醬齋杜林方"
+            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠亭宿舎浪涛瀾俯屈撓紆曲鋤束表者身耄歩蓋幌丼醬齋杜林方万旬萬九玖寡少理訳誤謬非比較懲辟似宵卓膳"
         )
         multi_offenders = []
         single_offenders = []
