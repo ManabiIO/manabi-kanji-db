@@ -452,6 +452,20 @@ class CorpusScreenTests(unittest.TestCase):
             "mountains", "mouths", "outdoor", "outdoors", "pigs", "plates",
             "riverbank", "rivers", "riverside", "roofs", "shells", "thunderous",
             "uphill", "women", "courage",
+            "ascend", "barracks", "battlefield", "battlefields", "bookshelf", "bookshelves",
+            "bookshop", "borough", "cloudburst", "cobblestone", "cobblestones", "dollar",
+            "doorbell", "doorframe", "doorman", "doormat", "eardrum", "earpiece", "earrings",
+            "east", "eight", "eyelash", "eyelid", "eyelids", "eyesight", "firelight", "fireworks",
+            "gatekeeper", "gatepost", "gateposts", "goldfish", "grassland", "grasslands", "grassy",
+            "gravestone", "handkerchief", "handshake", "handwoven", "handwriting", "headache",
+            "headgear", "headlamp", "headwind", "heartache", "heartbeat", "heartfelt", "hillsides",
+            "horseback", "horseman", "horsemen", "horseshoe", "knoll", "moonlight", "mountainous",
+            "mountainside", "notebooks", "overcast", "perish", "plough", "raincoat", "rainfall",
+            "rainstorm", "riverbanks", "riverbed", "riversides", "sandstone", "shellfish", "smoky",
+            "snowfall", "snowflake", "snowflakes", "snowstorm", "starfish", "starry", "stonework",
+            "summon", "sunbeam", "sunbeams", "sunlight", "tome", "treetop", "treetops", "twenty",
+            "waterfall", "waterfront", "waterproof", "waterway", "waterways", "whirlwind",
+            "windmill", "windstorm", "windswept", "woodland", "woodlands",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -513,6 +527,29 @@ class CorpusScreenTests(unittest.TestCase):
             "plates": "plate", "riverbank": "river", "rivers": "river", "riverside": "river",
             "roofs": "roof", "shells": "shell", "thunderous": "thunder", "uphill": "hill",
             "women": "woman",
+            "battlefield": "field", "battlefields": "field", "bookshelf": "book",
+            "bookshelves": "book", "bookshop": "book", "cloudburst": "cloud",
+            "cobblestone": "stone", "cobblestones": "stone", "doorbell": "door",
+            "doorframe": "door", "doorman": "door", "doormat": "door", "eardrum": "ear",
+            "earpiece": "ear", "earrings": "ear", "eyelash": "eye", "eyelid": "eye",
+            "eyelids": "eye", "eyesight": "eye", "firelight": "fire", "fireworks": "fire",
+            "gatekeeper": "gate", "gatepost": "gate", "gateposts": "gate", "goldfish": "fish",
+            "grassland": "grass", "grasslands": "grass", "grassy": "grass", "gravestone": "stone",
+            "handkerchief": "hand", "handshake": "hand", "handwoven": "hand",
+            "handwriting": "hand", "headache": "head", "headgear": "head", "headlamp": "head",
+            "headwind": "head", "heartache": "heart", "heartbeat": "heart", "heartfelt": "heart",
+            "hillsides": "hill", "horseback": "horse", "horseman": "horse", "horsemen": "horse",
+            "horseshoe": "horse", "moonlight": "moon", "mountainous": "mountain",
+            "mountainside": "mountain", "notebooks": "book", "overcast": "cloud",
+            "raincoat": "rain", "rainfall": "rain", "rainstorm": "rain", "riverbanks": "river",
+            "riverbed": "river", "riversides": "river", "sandstone": "stone", "shellfish": "fish",
+            "smoky": "smoke", "snowfall": "snow", "snowflake": "snow", "snowflakes": "snow",
+            "snowstorm": "snow", "starfish": "fish", "starry": "star", "stonework": "stone",
+            "sunbeam": "sun", "sunbeams": "sun", "sunlight": "sun", "treetop": "tree",
+            "treetops": "tree", "waterfall": "water", "waterfront": "water",
+            "waterproof": "water", "waterway": "water", "waterways": "water", "whirlwind": "wind",
+            "windmill": "wind", "windstorm": "wind", "windswept": "wind", "woodland": "tree",
+            "woodlands": "tree",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -530,7 +567,7 @@ class CorpusScreenTests(unittest.TestCase):
             "尼雉侍軍狢彗兵鎧帝皇璽武戎兎卯魔"
             "卦噎噴夫姓官斗服牙獣票禍薙衣"
             "壇自玄我"
-            "芽萌陽篝薪蛍虹欄柴蚤勇胆"
+            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝"
         )
         multi_offenders = []
         single_offenders = []
