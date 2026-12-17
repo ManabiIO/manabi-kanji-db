@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 箋
   codepoint: U+7B8B
-revision: 216b15f24a2e16e4815a0501b49bc281b14d890d4011ad4c22668f87a1e73b6c
-localizedRevision: c1ec74d6c386bf299bc1b0f9faf2b71cdaef45cf8b98a7e1e44ce52b3157cffa
+revision: 0e3cd7effde6168cbbe12b6cc9b15b39efc702d14be7a41d8e6d5e7033146c1b
+localizedRevision: 6fa54b0ff0a1faffe8dedf83765d1d242cd92ab318fedc000b93259a66e556f9
 status: approved
-claimText: I pull two tiny spears out of a bamboo roll, one above the other. Inside is a sheet of letter paper,
-  still blank. It’s my turn to write.
+claimText: Carefully trimming away damp damage from cured bamboo pulp produces crisp sheets of calligraphy note
+  paper.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic editor
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-16'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,19 +29,15 @@ evidence:
 - reference: kanjivg-7b8b
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:07b8b-g5; strokes=kvg:07b8b-s10,kvg:07b8b-s7,kvg:07b8b-s8,kvg:07b8b-s9
-- reference: kanjivg-7b8b
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:07b8b-g10; strokes=kvg:07b8b-s11,kvg:07b8b-s12,kvg:07b8b-s13,kvg:07b8b-s14
+  selector: kvg:07b8b-g4; strokes=kvg:07b8b-s10,kvg:07b8b-s11,kvg:07b8b-s12,kvg:07b8b-s13,kvg:07b8b-s14,kvg:07b8b-s7,kvg:07b8b-s8,kvg:07b8b-s9
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent
-  reviewedAt: '2026-12-14'
-  claimRevision: 216b15f24a2e16e4815a0501b49bc281b14d890d4011ad4c22668f87a1e73b6c
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1832e9e6dd2438f377d9880ac2d9e82ea8cbc49021b64c1eecfcbc0af5e9f3b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1832e9e6dd2438f377d9880ac2d9e82ea8cbc49021b64c1eecfcbc0af5e9f3b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1832e9e6dd2438f377d9880ac2d9e82ea8cbc49021b64c1eecfcbc0af5e9f3b0
-  rationale: Two stacked spears pinning blank letter paper in a bamboo roll accurately count both 戈 cues and fit
-    便箋.
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass188-reviewer)
+  reviewedAt: '2026-12-16'
+  claimRevision: 0e3cd7effde6168cbbe12b6cc9b15b39efc702d14be7a41d8e6d5e7033146c1b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1832e9e6dd2438f377d9880ac2d9e82ea8cbc49021b64c1eecfcbc0af5e9f3b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1832e9e6dd2438f377d9880ac2d9e82ea8cbc49021b64c1eecfcbc0af5e9f3b0
+  rationale: 'Independently reviewed and approved (pass 188): collapses 3-cue Joyo 箋 onto existing approved parent
+    label.'
 story:
   locale: en
   originality: original
@@ -54,14 +50,9 @@ story:
     authoredForm: 竹
     crosswalk: null
   - structure: kv-7b8b
-    occurrence: kvg:07b8b-g5
-    labelClaim: visual-u6208-spear
-    authoredForm: 戈
-    crosswalk: null
-  - structure: kv-7b8b
-    occurrence: kvg:07b8b-g10
-    labelClaim: visual-u6208-spear
-    authoredForm: 戈
+    occurrence: kvg:07b8b-g4
+    labelClaim: visual-u6214-damage
+    authoredForm: 戔
     crosswalk: null
   fiction: true
-  textRevision: c1ec74d6c386bf299bc1b0f9faf2b71cdaef45cf8b98a7e1e44ce52b3157cffa
+  textRevision: 6fa54b0ff0a1faffe8dedf83765d1d242cd92ab318fedc000b93259a66e556f9
