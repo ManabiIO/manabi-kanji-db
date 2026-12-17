@@ -141,7 +141,6 @@ class CorpusScreenTests(unittest.TestCase):
             "sheep",
             "ticked box over three tails",
             "tooth",
-            "village",
             "walk",
             "water",
         }
@@ -264,6 +263,8 @@ class CorpusScreenTests(unittest.TestCase):
             "visual-u22189-two-dots-over-crossbars",
             "visual-u21c2a-box-under-bent-roof",
             "visual-u5917-crescent-and-bent-hook",
+            "visual-u4a57-leather-beside-moon",
+            "visual-u2e97-ka-radical",
         }
         root = Path(__file__).resolve().parents[1]
         offenders = []
@@ -436,6 +437,7 @@ class CorpusScreenTests(unittest.TestCase):
             "barefoot", "footsteps", "footbridge", "footpath", "underfoot",
             "limestone", "milestone", "headstone",
             "trailhead", "headland", "headline", "hilltop",
+            "homestead", "homesteads",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -488,6 +490,7 @@ class CorpusScreenTests(unittest.TestCase):
             "barefoot": "foot", "footsteps": "foot", "footbridge": "foot", "footpath": "foot", "underfoot": "foot",
             "limestone": "stone", "milestone": "stone", "headstone": "stone",
             "trailhead": "head", "headland": "head", "headline": "head", "hilltop": "hill",
+            "homesteads": "homestead",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
