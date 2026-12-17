@@ -1,0 +1,523 @@
+{
+  "round": 45,
+  "date": "2026-12-17",
+  "base_commit": "ed4f2ad8",
+  "prior_excluded_count": 926,
+  "summary": {
+    "total": 24,
+    "kept": 11,
+    "revise": 13,
+    "keep_rate": 0.4583,
+    "mean_score": 3.625,
+    "joyo_total": 10,
+    "joyo_kept": 2,
+    "joyo_keep_rate": 0.2,
+    "joyo_mean_score": 3.3,
+    "five_star_kanji": [
+      "煙",
+      "淘",
+      "恃",
+      "蜻"
+    ],
+    "missed_joyo_collapses": [],
+    "guard_gaps": [
+      "sound (音, Kangxi radical 180, 9 stories — leaked in 狽)",
+      "run / runs (走, Kangxi radical 156, 8 stories — leaked in 裂, 狽)",
+      "step / stepping (彳, Kangxi radical 60, 27 stories — leaked in 埜)",
+      "stretch (廴, Kangxi radical 54, 4 stories — leaked in 埜)",
+      "market (市, Grade 2 Jōyō, 3 stories — leaked in 庸)",
+      "lane / lanes (巷, concrete noun, 1 story — leaked in 傍, 榎)",
+      "shade (陰, concrete noun, 1 story — leaked in 榎)",
+      "fence (屏, concrete noun, 1 story — leaked in 埜)",
+      "center (央, Grade 3 Jōyō, 2 stories — leaked in 睛)",
+      "empty (空, Grade 1 Jōyō, 2 stories — leaked in 寓, 噓)",
+      "boast / boasts (夸, 4 stories — leaked in 噓)",
+      "broad (広, Grade 2 Jōyō, 2 stories — leaked in 榎, 埜)",
+      "single (単, Grade 4 Jōyō, 7 stories — leaked in 槽)",
+      "open (昜, 9 stories — leaked in 賊)",
+      "turn / turns (番, Grade 2 Jōyō, 8 stories — leaked in 寓)",
+      "full (畐, 9 stories — leaked in 勒)",
+      "clear (冏, 3 stories) & fill / fills (充, 2 stories — leaked in 江)",
+      "display (呈, 2 stories — leaked in 殆)",
+      "night / midnight (夜, Grade 2 Jōyō, 3 stories — compound leak in 賊)",
+      "stranger (morphological variant of already-guarded strange = 奇, 6 stories — leaked in 哨)"
+    ]
+  },
+  "items": [
+    {
+      "kanji": "江",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "氵=water",
+        "工=craft"
+      ],
+      "strengths": [
+        "100% stroke coverage (6/6) with clean 2-cue top-level split.",
+        "Lands verbatim on the target meaning 'inlet'."
+      ],
+      "issues": [
+        "Over-engineered clay-diorama conceit ('scale-model craft project ... curved scoop into modeling clay') feels indirect and fussy for a high-utility Jōyō kanji.",
+        "Slightly awkward trailing pronoun reference ('the narrow coastal inlet it carves', where 'it' reaches back to 'curved scoop').",
+        "Leaks two unguarded active visual-name labels: 'clear' (冏, 3 stories) and 'fills' (充, 2 stories)."
+      ],
+      "suggested_fix_direction": "Replace the clay-model conceit with a direct, vivid coastal scene where skilled craft (engineering/boatbuilding/stonework) shapes a real tidal inlet fed by sea water, avoiding 'clear' and 'fills'."
+    },
+    {
+      "kanji": "賊",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "貝=shell",
+        "戈=spear (part 1)",
+        "十=ten",
+        "戈=spear (part 2)"
+      ],
+      "strengths": [
+        "100% stroke coverage (13/13); correctly binds both split parts of 戈 plus 十 (parent 戎 is non-Jōyō with no label).",
+        "Energetic heist scene with historically resonant cowrie-shell treasure."
+      ],
+      "issues": [
+        "Unnatural guard-dodge collocation 'vault shutter' (vaults have doors/locks, not shutters; prying a vault with a spear feels physically off).",
+        "Four-word noun stack ('ten prized cowrie shell treasures') buries the 'shell' cue.",
+        "Leaks unguarded active labels 'open' (昜, 9 stories), 'prized' (賞, 1 story), and compound 'midnight' containing 'night' (夜, 3 stories)."
+      ],
+      "suggested_fix_direction": "Replace 'Prying open the vault shutter' with a physically natural target (e.g., prying up an iron coffer clasp or storeroom latch), streamline 'ten cowrie-shell coins', and drop 'open', 'prized', and 'midnight'."
+    },
+    {
+      "kanji": "槽",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "木=tree",
+        "曹=official"
+      ],
+      "strengths": [
+        "100% stroke coverage (15/15) cleanly collapsed onto 曹.",
+        "Concrete, historically grounded, vivid visual scene connecting hollowed tree + excise official directly to a fermenting brewing vat."
+      ],
+      "issues": [
+        "Minor polish/guard note: 'single' (単, Grade 4 Jōyō, 7 stories) is removable filler ('carved from a seasoned tree' is just as clear); 'seasoned' mildly touches 'season' (節, 1 story)."
+      ],
+      "suggested_fix_direction": "Keep as-is; optionally drop 'single' if adding 単 ('single') to the permanent guard."
+    },
+    {
+      "kanji": "傍",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "亻=person",
+        "旁=side by side"
+      ],
+      "strengths": [
+        "100% stroke coverage (12/12) cleanly collapsed onto 旁.",
+        "Strong visual contrast between neighbors passing buckets and someone lingering idly at the curb."
+      ],
+      "issues": [
+        "Leaks unbound concrete noun active visual-name label 'lane' (巷, 1 story).",
+        "Slight triple-noun clutter around the protagonist ('one quiet person lingers side by side with another idler ... —a detached bystander') with an em-dash gloss tack-on."
+      ],
+      "suggested_fix_direction": "Swap 'down the lane' to 'along the curb' or 'down the alley' (check guards) and tighten the second clause so 'person' and 'side by side' land cleanly on 'bystander' without needing both 'another idler' and an em-dash tack-on."
+    },
+    {
+      "kanji": "刀",
+      "grade": 2,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "刀=knife"
+      ],
+      "strengths": [
+        "100% stroke coverage (2/2) as a frozen root primitive.",
+        "Directly bridges visual cue 'knife' to target meaning 'sword'."
+      ],
+      "issues": [
+        "Syntactically knotted opening participial chain ('Forged from the curved steel of a humble camp knife drawn out for dueling') blurs whether the knife or the steel is drawn out—too wordy and awkward for a flagship Grade 2 2-stroke kanji.",
+        "Leaks unguarded Grade 4 Jōyō active label 'becomes' (成, 3 stories)."
+      ],
+      "suggested_fix_direction": "Rewrite into a single crisp, iconic active-voice sentence showing a curved camp knife hammered/lengthened into a gleaming dueling sword, dropping 'becomes'."
+    },
+    {
+      "kanji": "煙",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 5,
+      "verdict": "keep",
+      "cues": [
+        "火=fire",
+        "覀=cover",
+        "土=soil"
+      ],
+      "strengths": [
+        "100% stroke coverage (13/13) with optimal 3-cue split (parent 垔 is obscure non-Jōyō).",
+        "Masterclass causal visual scene: banking a kiln fire with loose soil under a snug dome cover physically smothers the flames into a slow ribbon of gray smoke.",
+        "Zero false-radical distractor leaks; tight 21-word rhythm."
+      ],
+      "issues": [],
+      "suggested_fix_direction": "None—benchmark 5-star card."
+    },
+    {
+      "kanji": "裂",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "列=line",
+        "衣=clothing"
+      ],
+      "strengths": [
+        "100% stroke coverage (12/12) cleanly collapsed onto 列.",
+        "Tactile, memorable image of a row of nails snagging a dancer's clothing stitch by stitch."
+      ],
+      "issues": [
+        "Garden-path homograph ambiguity: 'The tear runs down...' immediately cues teardrop ('runs down [the cheek]') before 'the sleeve' forces a re-parse.",
+        "Leaks unguarded Kangxi radical 156 active label 'runs' (走, Grade 2 Jōyō, 8 stories)."
+      ],
+      "suggested_fix_direction": "Change 'The tear runs down the sleeve' to 'A jagged tear rips down the sleeve' (or 'unzips down the sleeve')—fixes both the teardrop homograph and the 走 ('run') leak in one stroke."
+    },
+    {
+      "kanji": "庸",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "广=shelter",
+        "⺕=pig’s head",
+        "用=use"
+      ],
+      "strengths": [
+        "100% stroke coverage (11/11) with optimal 3-cue split (no parent element over ⺕+用)."
+      ],
+      "issues": [
+        "Leaks unbound Grade 2 Jōyō concrete noun active label 'market' (市, 3 stories) right beside 'shelter' (广, visually confusable with 市).",
+        "Treats 'pig’s head' as an arbitrary decorative sign with zero causal connection to 'plain bowls' or 'ordinary'.",
+        "Pads the ending with generic telling ('—nothing fancy, just reliable and ordinary')."
+      ],
+      "suggested_fix_direction": "Remove 'market', give 'pig’s head' a concrete functional role inside the shelter (e.g., an everyday butcher's shelter scraping a pig's head with plain tools for routine daily use), and cut the telling em-dash gloss."
+    },
+    {
+      "kanji": "整",
+      "grade": 3,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "束=bundle",
+        "攵=strike",
+        "正=correct"
+      ],
+      "strengths": [
+        "100% stroke coverage (16/16) with optimal 3-cue split (parent 敕 is obscure non-Jōyō).",
+        "Clever, tactile core image: tapping a messy mail bundle sharply against a counter to square its edges before slotting it."
+      ],
+      "issues": [
+        "Overwritten as a breathless 30-word single-sentence gerund pileup ('Giving ... to align ... before filing ... lets the clerk neatly organize ...')—sluggish for a high-frequency Grade 3 Jōyō kanji.",
+        "Minor filler ('against the polished counter', 'neatly') and three unguarded active labels ('each' = 各 [13 stories], 'before' = 前 [4 stories], 'giving' = 呉 [3 stories])."
+      ],
+      "suggested_fix_direction": "Recast into crisp active voice (18–22 words), e.g., the clerk gives a messy mail bundle one brisk strike on the counter to align it, slots it in the correct pigeonhole, and neatly organizes the rack—eliminating 'giving', 'each', and 'before'."
+    },
+    {
+      "kanji": "狩",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "⺨=beast",
+        "守=guard"
+      ],
+      "strengths": [
+        "100% stroke coverage (9/9) with clean 2-cue collapse onto 守.",
+        "Zero false-radical distractor leaks."
+      ],
+      "issues": [
+        "Circular target-word echo: uses 'hunting' ('trained hunting beast') in the opening to set up 'hunt' ('daybreak hunt') at the end.",
+        "Weak cue-to-meaning bridge: keeping a beast 'on alert guard beside the brush' reads like sentry watch rather than explaining how beast + guard produces 'hunt'."
+      ],
+      "suggested_fix_direction": "Eliminate 'hunting' and build a real causal link between 'guard' and 'hunt' (e.g., keeping a fierce beast under tight guard on a leash until trackers loose it to begin the dawn hunt, or stalking a horned beast guarding its thicket)."
+    },
+    {
+      "kanji": "罅",
+      "grade": null,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "缶=earthen jar",
+        "虍=tiger",
+        "乎=question mark"
+      ],
+      "strengths": [
+        "100% stroke coverage (17/17) with optimal 3-cue split.",
+        "Unforgettable, playful visual integrating a difficult 3-cue set: a startled tiger batting an earthen jar until a question-mark-shaped crack opens a leaking fissure.",
+        "Zero false-radical distractor leaks."
+      ],
+      "issues": [
+        "Very slight collocation stiffness in 'splitting a leaking fissure' ('opening' or 'leaving a leaking fissure' would be slightly smoother)."
+      ],
+      "suggested_fix_direction": "Keep as-is (optional micro-polish: 'splitting' -> 'leaving')."
+    },
+    {
+      "kanji": "狽",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "貝=shell",
+        "⺨=beast"
+      ],
+      "strengths": [
+        "100% stroke coverage (10/10) with clean 2-cue split.",
+        "Charming, concrete slapstick scene that makes the unusual meaning 'be flurried' genuinely memorable."
+      ],
+      "issues": [
+        "Leaks TWO high-frequency unbound Kangxi-radical active visual-name labels in a single clause: 'sound' (音, Kangxi 180, Grade 1 Jōyō, 9 stories) and 'runs' (走, Kangxi 156, Grade 2 Jōyō, 8 stories)."
+      ],
+      "suggested_fix_direction": "Replace 'Flurried by the sound, it runs in circles' with 'Flurried by the sharp snap, it spins in circles'—keeps the exact charm while removing both Kangxi-radical leaks."
+    },
+    {
+      "kanji": "淘",
+      "grade": null,
+      "is_joyo": false,
+      "score": 5,
+      "verdict": "keep",
+      "cues": [
+        "氵=water",
+        "勹=sling",
+        "缶=earthen jar"
+      ],
+      "strengths": [
+        "100% stroke coverage (11/11) with optimal 3-cue split (no Jōyō parent).",
+        "Etymologically and visually brilliant panning scene: an earthen jar cradled in a rope sling under rinsing water washes away silt to select only the densest nuggets (capturing 淘汰 perfectly).",
+        "Zero concrete distractor leaks; crisp 23-word prose."
+      ],
+      "issues": [],
+      "suggested_fix_direction": "None—benchmark 5-star card."
+    },
+    {
+      "kanji": "恃",
+      "grade": null,
+      "is_joyo": false,
+      "score": 5,
+      "verdict": "keep",
+      "cues": [
+        "忄=heart",
+        "寺=temple"
+      ],
+      "strengths": [
+        "100% stroke coverage (9/9) with clean 2-cue split.",
+        "Emotionally vivid, concrete high-stakes scene (alpine blizzard) where 'heart' and 'temple' naturally fuse into 'depend on'.",
+        "Zero concrete distractor leaks; natural 24-word cadence."
+      ],
+      "issues": [],
+      "suggested_fix_direction": "None—benchmark 5-star card."
+    },
+    {
+      "kanji": "蜻",
+      "grade": null,
+      "is_joyo": false,
+      "score": 5,
+      "verdict": "keep",
+      "cues": [
+        "虫=insect",
+        "青=blue"
+      ],
+      "strengths": [
+        "100% stroke coverage (14/14) with clean 2-cue split.",
+        "Crisp, vivid, effortless two-sentence pond vignette where 'blue' + 'insect' lands naturally on the four-winged 'dragonfly'.",
+        "Zero concrete distractor leaks."
+      ],
+      "issues": [],
+      "suggested_fix_direction": "None—benchmark 5-star card."
+    },
+    {
+      "kanji": "勒",
+      "grade": null,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "革=leather",
+        "力=strength"
+      ],
+      "strengths": [
+        "100% stroke coverage (11/11) with clean 2-cue split.",
+        "Direct, physically grounded equestrian action cleanly bridging braided leather + strength to 'halter and bit' while deftly avoiding guarded 'horse'."
+      ],
+      "issues": [
+        "Minor note: 'full' (畐, 9 stories) is an unguarded active label and slight filler before 'strength'; straight apostrophe in \"mount's\" differs from curly apostrophes elsewhere."
+      ],
+      "suggested_fix_direction": "Keep as-is; optionally tighten 'with full strength' -> 'with raw strength' if guarding 畐 ('full')."
+    },
+    {
+      "kanji": "榎",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "木=tree",
+        "夏=summer"
+      ],
+      "strengths": [
+        "100% stroke coverage (14/14) with clean 2-cue split reflecting the kokuji origin (summer + tree)."
+      ],
+      "issues": [
+        "Weak target landing: nothing in the scene distinguishes 'hackberry' from an oak, elm, or maple—it merely asserts 'the stately roadside tree is a hackberry'.",
+        "Clusters three unguarded active visual-name labels in 18 words: 'broad' (広, Grade 2 Jōyō, 2 stories), 'shade' (陰, concrete noun, 1 story), and 'lanes' (巷, concrete noun, 1 story)."
+      ],
+      "suggested_fix_direction": "Add a distinguishing visual/sensory hook for 'hackberry' (e.g., rough gray bark or sweet purple berries ripening under summer foliage along a milepost trail) and eliminate 'broad', 'shade', and 'lanes'."
+    },
+    {
+      "kanji": "埜",
+      "grade": 10,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "林=grove",
+        "土=soil"
+      ],
+      "strengths": [
+        "100% stroke coverage (11/11) cleanly collapsed onto 林 + 土.",
+        "Appealing visual transition from shadowy cedar grove out onto warm soil and expansive open country."
+      ],
+      "issues": [
+        "Packs four unguarded active visual-name words including two Kangxi radicals: 'fence' (屏, concrete noun, 1 story), 'stretch' (廴, Kangxi 54, 4 stories), 'broad' (広, Grade 2 Jōyō, 2 stories), and 'Stepping' (from 'step' = 彳, Kangxi 60, 27 stories).",
+        "Negated phantom detail ('with no fence in sight') introduces an absent object and inflates the sentence to 27 words."
+      ],
+      "suggested_fix_direction": "Tighten to ~18–20 words starting with 'Emerging from the shadowy cedar grove onto warm, unbroken soil, I gaze across miles of rolling open country.'—removes all four leaks and the negated 'no fence' filler."
+    },
+    {
+      "kanji": "殆",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "歹=bare bone",
+        "台=podium"
+      ],
+      "strengths": [
+        "100% stroke coverage (9/9) with clean 2-cue split.",
+        "High-stakes, kinetic museum-save scene that makes the abstract adverb 'almost' effortlessly concrete and memorable."
+      ],
+      "issues": [
+        "Minor note: 'display' (呈, 2 stories) is an unguarded active label and easily removable ('museum podium')."
+      ],
+      "suggested_fix_direction": "Keep as-is; optionally drop 'display' if adding 呈 ('display') to the permanent guard."
+    },
+    {
+      "kanji": "寓",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "宀=roof",
+        "禺=long-tailed monkey"
+      ],
+      "strengths": [
+        "100% stroke coverage (12/12) with clean 2-cue split.",
+        "Atmospheric, concrete monsoon scene naturally fusing roof + wandering long-tailed monkey into 'temporary abode'."
+      ],
+      "issues": [
+        "Minor note: uses unguarded Jōyō active labels 'empty' (空, Grade 1, 2 stories) and 'turns' (番, Grade 2, 8 stories)."
+      ],
+      "suggested_fix_direction": "Keep as-is; optionally swap 'turns the empty shed into' -> 'claims the vacant shed as' if adding 空/番 to the permanent guard."
+    },
+    {
+      "kanji": "噓",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "口=mouth",
+        "虚=void"
+      ],
+      "strengths": [
+        "100% stroke coverage (15/15) cleanly collapsed onto 虚.",
+        "Correctly targets the modern learner meaning 'lie'."
+      ],
+      "issues": [
+        "Generic habitual 'Whenever...' exposition instead of a single vivid scene.",
+        "Abstract metaphor ('an echoing void of proof') fails to give 'void' a concrete visual picture.",
+        "Leaks two unguarded active visual-name labels: 'empty' (空, Grade 1 Jōyō, 2 stories) and 'boasts' (夸, 4 stories)."
+      ],
+      "suggested_fix_direction": "Make 'void' literally visual (e.g., when a suspect's mouth opens to spin an alibi, a dark echoing void yawns behind his teeth—exposing the blatant lie), cutting 'Whenever', 'empty', and 'boasts'."
+    },
+    {
+      "kanji": "于",
+      "grade": null,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "二=two",
+        "亅=barb"
+      ],
+      "strengths": [
+        "100% stroke coverage (3/3) with clean 2-cue split.",
+        "Concrete, scholarly indigo-dyeing visual (alluding to Xunzi's 青出於藍而青于藍 cited in Kanjipedia) that naturally hits both 'from' and the Kanjipedia 'comparison' function.",
+        "Zero false-radical distractor leaks."
+      ],
+      "issues": [
+        "Minor note: 'comparison' is a morphological cognate of guarded 'compare' (比), though justified here because Kanjipedia's target selector explicitly specifies the comparison function; learners seeing only KANJIDIC ['going', 'from'] will rely on 'from' in the opening clause."
+      ],
+      "suggested_fix_direction": "Keep as-is."
+    },
+    {
+      "kanji": "哨",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": [
+        "口=mouth",
+        "肖=resemble"
+      ],
+      "strengths": [
+        "100% stroke coverage (10/10) with clean 2-cue split.",
+        "Punchy, dramatic 18-word vignette contrasting statue-like stillness ('resembles') with a sudden barked 'Halt!' ('mouth')—effortless recall for 'sentinel'."
+      ],
+      "issues": [
+        "Minor note: 'stranger' is morphologically derived from already-guarded 'strange' (奇, 6 stories); 'intruder' would be both cleaner and more vivid for a sentinel."
+      ],
+      "suggested_fix_direction": "Keep as-is; optionally change 'stranger' -> 'intruder' if expanding the 'strange' guard to include 'stranger'."
+    },
+    {
+      "kanji": "睛",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": [
+        "目=eye",
+        "青=blue"
+      ],
+      "strengths": [
+        "100% stroke coverage (13/13) with clean 2-cue split.",
+        "Husky's striking blue iris framing a jet-black pupil is a strong starting visual."
+      ],
+      "issues": [
+        "Clunky near-adjacent repetition: \"of the husky's eye, making the pupil of the eye contrast starkly\" repeats 'eye' robotically just to insert the dictionary phrase.",
+        "Flat, static ending ('making the pupil of the eye contrast starkly') lacks a kinetic hook.",
+        "Leaks unguarded Grade 3 Jōyō active visual-name label 'center' (央, 2 stories)."
+      ],
+      "suggested_fix_direction": "Eliminate 'center' and the double-'eye' echo—e.g., focus on a husky's icy blue iris narrowing in the glare until the jet-black pupil of the eye shrinks to a pinpoint (or draw on the iconic dragon-painting 画竜点睛 image)."
+    }
+  ]
+}
