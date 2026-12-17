@@ -550,6 +550,7 @@ class CorpusScreenTests(unittest.TestCase):
             "blade", "blades", "stand", "stands",
             "old", "stem", "stems",
             "shade", "shades",
+            "market", "markets",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -727,6 +728,7 @@ class CorpusScreenTests(unittest.TestCase):
             "blades": "blade", "stands": "stand",
             "stems": "stem",
             "shades": "shade",
+            "markets": "market",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
