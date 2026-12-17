@@ -489,6 +489,9 @@ class CorpusScreenTests(unittest.TestCase):
             "archway", "archways", "bundle", "bundles", "chart", "charts",
             "goldsmith", "goldmine", "marigold", "grasshopper", "grasshoppers",
             "hardwood", "plywood", "redwood", "seawater", "saltwater", "groundwater",
+            "awning", "awnings", "big", "direction", "directions", "food", "foods",
+            "grove", "groves", "lid", "lids", "moreover", "person", "persons",
+            "private", "self", "walk", "walks", "word", "words",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -608,10 +611,13 @@ class CorpusScreenTests(unittest.TestCase):
             "grasshopper": "grass", "grasshoppers": "grass",
             "hardwood": "tree", "plywood": "tree", "redwood": "tree",
             "seawater": "water", "saltwater": "water", "groundwater": "water",
+            "awnings": "awning", "directions": "direction", "foods": "food",
+            "groves": "grove", "lids": "lid", "persons": "person",
+            "walks": "walk", "words": "word",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
-        multi_gloss_inherent = set("麓谺魎魑魍")
+        multi_gloss_inherent = set("麓谺魎魑魍斗")
         single_gloss_inherent = set(
             "児凰土娠幹徒戌掬昆栃梗棹殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩螺血襖謁谺轡酉銜雪雲顆風飯餅餉馬骨魎魑魚鳥黛"
             "寅槍柾矢箭粒白駱村邑里"
@@ -623,9 +629,9 @@ class CorpusScreenTests(unittest.TestCase):
             "丹瓊赤"
             "卵嗾宍幀庇星沙烏煙爪盾砂綴肋蛋矛雷霆霊霹靂魍鴉"
             "尼雉侍軍狢彗兵鎧帝皇璽武戎兎卯魔"
-            "卦噎噴夫姓官斗服牙獣票禍薙衣"
+            "卦噎噴夫姓官服牙獣票禍薙衣"
             "壇自玄我"
-            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠亭宿舎浪涛瀾俯屈撓紆曲鋤束表"
+            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠亭宿舎浪涛瀾俯屈撓紆曲鋤束表者身耄歩蓋幌丼醬齋杜林方"
         )
         multi_offenders = []
         single_offenders = []
