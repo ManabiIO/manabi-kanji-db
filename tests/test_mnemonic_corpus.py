@@ -639,6 +639,7 @@ class CorpusScreenTests(unittest.TestCase):
             "bullseye", "bullseyes", "polearm", "polearms", "overnight", "bearded", "shines", "shine",
             "shone", "miser", "misers",
             "see", "sees", "saw", "seeing", "settle", "settles", "settled", "settling",
+            "other", "others",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -888,6 +889,7 @@ class CorpusScreenTests(unittest.TestCase):
             "misers": "miserly",
             "sees": "see", "saw": "see", "seeing": "see", "settles": "settle", "settled": "settle",
             "settling": "settle",
+            "others": "other",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -937,6 +939,7 @@ class CorpusScreenTests(unittest.TestCase):
             "丸円回"
             "泊輝"
             "見鋸"
+            "魁"
         )
         multi_offenders = []
         single_offenders = []
