@@ -1,0 +1,460 @@
+{
+  "round": 48,
+  "date": "2026-12-17",
+  "base_commit": "post-pass255",
+  "prior_excluded_count": 1217,
+  "summary": {
+    "total": 24,
+    "kept": 11,
+    "revise": 13,
+    "keep_rate": 0.458,
+    "mean_score": 3.54,
+    "joyo_total": 12,
+    "joyo_kept": 4,
+    "joyo_keep_rate": 0.333,
+    "joyo_mean_score": 3.33,
+    "non_joyo_total": 12,
+    "non_joyo_kept": 7,
+    "non_joyo_keep_rate": 0.583,
+    "non_joyo_mean_score": 3.75,
+    "five_star_kanji": [
+      "唾",
+      "咄",
+      "跨"
+    ],
+    "missed_joyo_collapses": [
+      "亘: kvg:04e98-g1 (二 part=1, s1) + kvg:04e98-g4 (日, s2–s5) + kvg:04e98-g5 (二 part=2, s6) collapses cleanly onto kvg:04e98-g2 (一=bar, visual-u4e00-stroke-cue, 63 stories, s1) + kvg:04e98-g3 (旦=dawn, Grade 8 Jōyō, visual-u65e6-dawn, 11 stories, s2–s6), cutting 3 cues (with confusing doubled 'two') to 2 Jōyō cues, maintaining 6/6 strokes (100%), zero part attrs, and zero cue-set collisions."
+    ],
+    "guard_gaps": [
+      "courtyard (exact unguarded Kangxi radical 31 囗, 36 stories, AND compound of permanently guarded court = 廷, 5 stories — leaked in 円)",
+      "bullseye (transparent compound of permanently guarded Kangxi radical 109 eye = 目, Grade 1 Jōyō, 48 stories — leaked in 的)",
+      "myself (transparent compound of permanently guarded Kangxi radical 49 self = 己, Grade 6 Jōyō, 16 stories — leaked in 頒)",
+      "polearm (double compound of permanently guarded Kangxi radical 2 pole = 丨, 27 stories, + singular root of permanently guarded arms = 戉 — leaked in 戟)",
+      "overnight (transparent compound of permanently guarded Grade 2 Jōyō night = 夜, 3 stories — leaked in 澱)",
+      "bearded (adjective inflection of permanently guarded Kangxi radical 190 beard/beards = 髟 — leaked in 麦)",
+      "shines (3rd-person inflection of permanently guarded shining = 昭, Grade 3 Jōyō — leaked in 温)",
+      "miser (noun root of permanently guarded miserly = 嗇 — leaked in 貪)",
+      "two (二, Kangxi radical 7, Grade 1 Jōyō, 30 stories — leaked in 頒)",
+      "go (行, Grade 1 Jōyō, 15 stories — leaked in 蕎; locked in Pass 256)",
+      "that (其, Grade 9 Jinmeiyō, 10 stories — leaked in 鮮)",
+      "round (回, Grade 2 Jōyō, 8 stories — leaked in 的; locked in Pass 258)",
+      "same (同, Grade 2 Jōyō, 7 stories — leaked in 梅; locked in Pass 257)",
+      "both (兩/両, Grade 3 Jōyō, 5 stories — leaked in 温, 鮮)",
+      "tall (喬, Grade 9 Jinmeiyō, 5 stories — leaked in 戟)",
+      "stretchy / stretch (廴, Kangxi radical 54, 4 stories — leaked in 膀)",
+      "above (上, Grade 1 Jōyō, 3 stories — leaked in 蕎, 麦)",
+      "morning (朝, Grade 2 Jōyō, 3 stories — leaked in 鮮)",
+      "far (堯, 3 stories — leaked in 梵)",
+      "settles / settle (就, Grade 6 Jōyō, 2 stories — leaked in 温, 澱)",
+      "renewed / new (新, Grade 2 Jōyō, 2 stories — leaked in 執)",
+      "dark (冥, Grade 8 Jōyō, 1 story — leaked in 澱)"
+    ]
+  },
+  "items": [
+    {
+      "kanji": "梅",
+      "grade": 4,
+      "is_joyo": true,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["木=tree", "毎=every"],
+      "strengths": [
+        "100% stroke coverage (10/10) with clean 2-cue top-level split.",
+        "Vivid, sensory 19-word orchard scene directly uniting 'every' + 'tree' onto 'plums'.",
+        "Zero permanent-guard leaks."
+      ],
+      "issues": [
+        "Minor guard/style note: leaks unguarded Grade 2 Jōyō active label 'same' (同, 7 stories; locked in Pass 257) as removable filler ('the same orchard tree')."
+      ],
+      "suggested_fix_direction": "Keep as-is; 'same' removed in Pass 257."
+    },
+    {
+      "kanji": "温",
+      "grade": 3,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["氵=water", "日=sun", "皿=plate"],
+      "strengths": [
+        "100% stroke coverage (12/12) with pedagogically optimal 3-cue decomposition (parent 昷 is Hyōgai with no visual label).",
+        "Charming, memorable feline visual naturally linking sun + plate + water to 'warm'."
+      ],
+      "issues": [
+        "Inflection leak of permanently guarded 'shining' (昭, Grade 3 Jōyō) via 'shines'.",
+        "Leaks two unguarded Jōyō active labels: Grade 3 'both' (兩, 5 stories) and Grade 6 'settles' ('settle' = 就, 2 stories).",
+        "Slightly wordy (25w) with repeated 'water' and 'paw'/'paws'."
+      ],
+      "suggested_fix_direction": "Replace 'shines', 'settles', and 'both' while keeping the cat-and-plate imagery in one crisp 21-word active sentence: \"The sun heats a shallow ceramic plate of water until a drowsy tabby tucks its paws into the cozy, warm puddle.\""
+    },
+    {
+      "kanji": "的",
+      "grade": 4,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["白=white", "勺=ladle"],
+      "strengths": [
+        "100% stroke coverage (8/8) with clean 2-cue top-level split.",
+        "Concrete archery visual linking a white circle traced with a ladle directly to 'target'."
+      ],
+      "issues": [
+        "Compound leak of permanently guarded Kangxi radical 109 'eye' (目, Grade 1 Jōyō, 48 stories) inside 'bullseye'.",
+        "Leaks unguarded Grade 2 Jōyō active label 'round' (回, 8 stories; locked in Pass 258) as redundant filler ('round soup ladle').",
+        "Participial opener ('Painting ...') softens active voice."
+      ],
+      "suggested_fix_direction": "Replace 'bullseye' and drop 'round' in crisp active voice (21w): \"With a soup ladle as a stencil, the archer chalks a crisp white disc on burlap and pins up the target.\""
+    },
+    {
+      "kanji": "咄",
+      "grade": null,
+      "is_joyo": false,
+      "score": 5,
+      "verdict": "keep",
+      "cues": ["口=mouth", "出=exit"],
+      "strengths": [
+        "100% stroke coverage (8/8) with clean 2-cue top-level split.",
+        "Funny, visceral 23-word bakery scene (raccoon bolting through the pantry exit prompting a sharp gasp from the baker's mouth) that integrates the multi-word gloss 'exclamation of surprise' smoothly.",
+        "Zero permanent-guard or unbound active-label distractor leaks."
+      ],
+      "issues": [],
+      "suggested_fix_direction": "None—benchmark 5-star Hyōgai card."
+    },
+    {
+      "kanji": "鮮",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["魚=fish", "羊=sheep"],
+      "strengths": [
+        "100% stroke coverage (17/17) with clean 2-cue top-level split.",
+        "Tactile, memorable pairing of a flopping fish and fresh sheep's milk directly grounding 'fresh'."
+      ],
+      "issues": [
+        "Cluster of three unguarded active visual-name leaks packed into the trailing sentence: 'that' (其, 10 stories), 'Both' (兩/両, Grade 3 Jōyō, 5 stories), and 'morning' (朝, Grade 2 Jōyō, 3 stories).",
+        "Trailing sentence drops into past tense ('came in fresh that morning') instead of corpus-standard vivid present."
+      ],
+      "suggested_fix_direction": "Unify into one vivid present-tense 22-word sentence removing 'Both', 'that', and 'morning': \"A flopping fish glistens in a wicker basket beside a pail of foamy milk from the sheep, proof the haul is fresh.\""
+    },
+    {
+      "kanji": "円",
+      "grade": 1,
+      "is_joyo": true,
+      "score": 2,
+      "verdict": "revise",
+      "cues": ["冂=archway"],
+      "strengths": [
+        "KanjiVG bindable ceiling (2/4 strokes; kvg:05186-g2 has no element).",
+        "Clever contrast between a square stamp catching on the sill and a round yen coin rolling cleanly through."
+      ],
+      "issues": [
+        "Severe false-radical leak on a Grade 1 flagship kanji: 'courtyard' is the exact active visual-name label for Kangxi radical 31 囗 (36 stories) AND a transparent compound of permanently guarded 'court' (廷, Grade 8 Jōyō, 5 stories), directly conflating 3-sided 冂 ('archway') with 4-sided 囗 ('courtyard')."
+      ],
+      "suggested_fix_direction": "Replace 'courtyard' with a concrete, leak-free architectural modifier (19w): \"Beneath a mossy archway, a square stamp snags on the sill, while a round yen coin rolls cleanly through.\""
+    },
+    {
+      "kanji": "唾",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 5,
+      "verdict": "keep",
+      "cues": ["口=mouth", "垂=droop"],
+      "strengths": [
+        "100% stroke coverage (11/11) with clean 2-cue top-level split.",
+        "Unforgettable, vivid 21-word visual (dozing hungry pup smelling roasted chestnuts with a slack mouth letting a ribbon of saliva droop from its chin) in crisp active voice.",
+        "Zero permanent-guard or unbound active-label distractor leaks."
+      ],
+      "issues": [],
+      "suggested_fix_direction": "None—benchmark 5-star Jōyō card."
+    },
+    {
+      "kanji": "頒",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["分=divide", "頁=head"],
+      "strengths": [
+        "100% stroke coverage (13/13) with clean 2-cue top-level split.",
+        "Memorable, humorous punchline (counting caps for everyone's head except one's own) that ties 'divide' + 'head' cleanly to 'distribute'."
+      ],
+      "issues": [
+        "Compound leak of permanently guarded Kangxi radical 49 'self' (己, Grade 6 Jōyō, 16 stories) inside 'myself'.",
+        "Leaks unguarded Grade 1 Jōyō Kangxi radical 7 'two' (二, 30 stories) and repeats unguarded 'I' (吾, 3 stories) three times.",
+        "Choppy 3-sentence first-person narration mixes present and past tense ('forgot')."
+      ],
+      "suggested_fix_direction": "Keep the punchline in crisp third-person present removing 'two', 'myself', and 'I' (23w): \"The coach counts the squad head by head to divide and distribute the team caps, then chuckles at leaving his own head bare.\""
+    },
+    {
+      "kanji": "膀",
+      "grade": null,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["月=flesh", "旁=side by side"],
+      "strengths": [
+        "100% stroke coverage (14/14) with clean 2-cue top-level split.",
+        "Anatomically accurate, vivid 21-word visual (twin ureters draining side by side into a muscular pouch of flesh) that locks in 'bladder'.",
+        "Zero permanent-guard leaks."
+      ],
+      "issues": [
+        "Minor guard/style note: 'stretchy' derives from unguarded Kangxi radical 54 'stretch' (廴, 4 stories), and the trailing appositive '—the urinary bladder' reads slightly encyclopedic."
+      ],
+      "suggested_fix_direction": "Keep as-is; optionally swap 'stretchy' -> 'elastic' if adding 廴 ('stretch') to the guard."
+    },
+    {
+      "kanji": "戟",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["戈=spear", "𠦝=dawn mast"],
+      "strengths": [
+        "100% stroke coverage (12/12) cleanly collapsed onto 𠦝 ('dawn mast', 6 stories) + 戈 ('spear').",
+        "Appropriate martial imagery matching the real historical weapon ('halbert')."
+      ],
+      "issues": [
+        "Double compound leak in 'polearm': embeds permanently guarded Kangxi radical 2 'pole' (丨, 27 stories) AND singular root of permanently guarded 'arms' (戉, 1 story).",
+        "Leaks unguarded Jinmeiyō active label 'tall' (喬, 5 stories) as removable filler.",
+        "Wordy 25-word sentence with encyclopedic em-dash definition; YAML also lists right-side g6 before left-side g1."
+      ],
+      "suggested_fix_direction": "Drop 'polearm' and 'tall' and tighten to 20 words (reordering occurrences g1 then g6): \"Beside the citadel crest hoisted on the dawn mast, the sentinel grips a crescent-spiked halbert forged from a bronze spear.\""
+    },
+    {
+      "kanji": "澱",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["氵=water", "殿=palace"],
+      "strengths": [
+        "100% stroke coverage (16/16) with clean 2-cue top-level split.",
+        "Atmospheric palace-moat visual cleanly linking water + palace to 'sediment'."
+      ],
+      "issues": [
+        "Compound leak of permanently guarded Grade 2 Jōyō 'night' (夜, 3 stories) inside 'overnight'.",
+        "Leaks two unguarded Jōyō active labels: Grade 6 'settles' ('settle' = 就, 2 stories) and Grade 8 'dark' (冥, 1 story)."
+      ],
+      "suggested_fix_direction": "Remove 'overnight', 'settles', and 'dark' in a vivid 23-word active sentence: \"In the still lotus moat circling the grand palace, murky water slows to a crawl and deposits a dense blanket of silt sediment.\""
+    },
+    {
+      "kanji": "繋",
+      "grade": null,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["車=car", "殳=pike", "糸=thread"],
+      "strengths": [
+        "100% stroke coverage (17/17) at the KanjiVG bindable ceiling (kvg:07e4b-g1 has no element).",
+        "Crisp, concrete 17-word scene tying all three cues directly onto 'tether'.",
+        "Zero permanent-guard or unbound active-label distractor leaks."
+      ],
+      "issues": [
+        "Minor style note: gerund-subject framing ('Lashing ... creates') lacks a human actor."
+      ],
+      "suggested_fix_direction": "Keep as-is."
+    },
+    {
+      "kanji": "襷",
+      "grade": null,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["衤=clothing", "與=participate in", "手=hand"],
+      "strengths": [
+        "100% stroke coverage (22/22) with optimal 3-cue split (parent 擧 is Hyōgai kyūjitai with no approved visual label).",
+        "Culturally authentic depiction of a real tasuki tying back kimono sleeves for active work.",
+        "Zero permanent-guard or unbound active-label distractor leaks."
+      ],
+      "issues": [
+        "Minor polish note: slightly long at 26 words, and uses plural 'hands' instead of verbatim singular cue 'hand'."
+      ],
+      "suggested_fix_direction": "Keep as-is."
+    },
+    {
+      "kanji": "蕎",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["艹=grass", "喬=tall"],
+      "strengths": [
+        "100% stroke coverage (15/15) with clean 2-cue top-level split.",
+        "Smart cultural anchor to soba noodles reinforces real Japanese usage (蕎麦)."
+      ],
+      "issues": [
+        "Leaks high-frequency unguarded Grade 1 Jōyō active label 'go' (行, 15 stories; locked in Pass 256) plus Grade 1 'above' (上, 3 stories).",
+        "Choppy two-sentence encyclopedic flow repeats 'seed'/'seeds'."
+      ],
+      "suggested_fix_direction": "Eliminate 'above', 'go', and 'seed'/'seeds' repetition in one crisp 21-word sentence keeping the soba payoff: \"Swaying beyond the clipped grass, tall buckwheat stalks ripen with nutty kernels for the miller to grind into fragrant soba flour.\""
+    },
+    {
+      "kanji": "梃",
+      "grade": null,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["木=tree", "廷=court"],
+      "strengths": [
+        "100% stroke coverage (11/11) with clean 2-cue top-level split.",
+        "Concrete, tactile engineering scene (masons wedging a fallen-tree beam beneath a cracked royal-court pillar) in crisp active voice.",
+        "Zero permanent-guard or unbound active-label distractor leaks (Pass 252 cleanly cleared 'palace')."
+      ],
+      "issues": [
+        "Minor tightness note: slightly wordy at 27 words."
+      ],
+      "suggested_fix_direction": "Keep as-is."
+    },
+    {
+      "kanji": "蜃",
+      "grade": null,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["辰=sign of the dragon", "虫=insect"],
+      "strengths": [
+        "100% stroke coverage (13/13) with clean 2-cue top-level split.",
+        "Zero exact permanent-guard leaks."
+      ],
+      "issues": [
+        "Weak arbitrary causal link: pasting 'sign of the dragon' onto a random 'seaside arch' leaves 'clam' as passive end-scenery with no memorable reason why dragon-sign + insect = clam.",
+        "Uses 'arch', closely echoing permanently guarded Kangxi radical 13 'archway' (冂, 17 stories)."
+      ],
+      "suggested_fix_direction": "Bind both cues causally onto the clam itself (echoing East Asian dragon-clam lore) in 20 crisp words: \"A mythical clam bearing the sign of the dragon across its scalloped valve snaps shut on a curious coastal insect.\""
+    },
+    {
+      "kanji": "売",
+      "grade": 2,
+      "is_joyo": true,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["士=samurai", "冖=canopy", "儿=human legs"],
+      "strengths": [
+        "100% stroke coverage (7/7) at the KanjiVG bindable ceiling (kvg:058f2-g2 has no element).",
+        "Memorable 20-word Meiji-era bazaar vignette integrating all three cues smoothly onto 'sell'.",
+        "Zero permanent-guard or unbound active-label distractor leaks."
+      ],
+      "issues": [
+        "Minor style note: 'on brisk human legs' is mildly tautological for a samurai, though graceful for the awkward 儿 cue."
+      ],
+      "suggested_fix_direction": "Keep as-is."
+    },
+    {
+      "kanji": "壊",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["土=soil", "十=ten", "罒=net", "衣=clothing"],
+      "strengths": [
+        "100% stroke coverage (16/16) at the KanjiVG bindable ceiling (kvg:058ca-g2 has no element).",
+        "Plausible physical cause-and-effect sequence leading to 'break' with zero permanent-guard leaks."
+      ],
+      "issues": [
+        "Bloated 31-word participial sentence ('Hauling ..., the gardener feels ... and watches ...') noticeably overwritten for a Grade 8 Jōyō kanji.",
+        "Triple lexical redundancy: 'clay soil' + 'earthen pot', 'frayed net' + 'mesh', and 'garden clothing' + 'gardener'."
+      ],
+      "suggested_fix_direction": "Tighten into crisp active voice (23w) eliminating all three redundancies: \"A potter hauls ten clods of soil in a frayed net against his clothing until a cord snaps, letting the stacked urns break.\""
+    },
+    {
+      "kanji": "跨",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 5,
+      "verdict": "keep",
+      "cues": ["足=foot", "夸=boast"],
+      "strengths": [
+        "100% stroke coverage (13/13) with clean 2-cue top-level split.",
+        "Crisp, kinetic 19-word athletic image directly binding 'foot' + 'boast' onto 'straddles' (post-Pass-255 version cleanly cleared 'manages').",
+        "Zero permanent-guard or unbound active-label distractor leaks."
+      ],
+      "issues": [],
+      "suggested_fix_direction": "None—benchmark 5-star Jinmeiyō card."
+    },
+    {
+      "kanji": "麦",
+      "grade": 2,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["龶=three-rail fence", "夂=late"],
+      "strengths": [
+        "100% stroke coverage (7/7) with clean 2-cue top-level split.",
+        "Warm agricultural imagery nicely linking 'three-rail fence' + 'late' frost to hardy 'barley'."
+      ],
+      "issues": [
+        "Inflection leak of permanently guarded Kangxi radical 190 'beard'/'beards' (髟) via 'bearded'.",
+        "Leaks unguarded Grade 1 Jōyō active label 'above' (上, 3 stories).",
+        "Participial opener + static copular close ('are finally ready to harvest')."
+      ],
+      "suggested_fix_direction": "Replace 'bearded' with 'bristling', drop 'above', and recast into crisp active voice (20w): \"After a late frost, bristling amber stalks of ripe barley sway beside the weathered three-rail fence, ready for the sickle.\""
+    },
+    {
+      "kanji": "貪",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["今=now", "貝=shell"],
+      "strengths": [
+        "100% stroke coverage (11/11) with clean 2-cue top-level split.",
+        "Naturally invokes the historical currency sense of 貝 ('shell') for 'covet'."
+      ],
+      "issues": [
+        "Direct noun-root leak of permanently guarded 'miserly' (嗇, 1 story) via 'miser'.",
+        "Tautological greed-synonym stack ('Craving' + 'greedy' + 'miser' + 'covet') ends vaguely ('can only covet even more'); 'cowrie' also visually echoes guarded 'cow'."
+      ],
+      "suggested_fix_direction": "Eliminate 'miser', 'cowrie', and the tautological pile in a sharper 21-word auction scene: \"Spotting a lustrous pearl shell on the auction tray, the envious bidder craves it now, consumed by an urge to covet.\""
+    },
+    {
+      "kanji": "梵",
+      "grade": null,
+      "is_joyo": false,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["林=grove", "凡=ordinary"],
+      "strengths": [
+        "100% stroke coverage (11/11) with clean 2-cue top-level split.",
+        "Atmospheric, concise 18-word monastic scene authentically uniting cedar 'grove' + beyond 'ordinary' chatter onto 'Sanskrit'.",
+        "Zero permanent-guard leaks."
+      ],
+      "issues": [
+        "Minor guard note: leaks unguarded rare active label 'Far' (堯, 3 stories)."
+      ],
+      "suggested_fix_direction": "Keep as-is."
+    },
+    {
+      "kanji": "執",
+      "grade": 8,
+      "is_joyo": true,
+      "score": 4,
+      "verdict": "keep",
+      "cues": ["幸=happiness", "丸=pills"],
+      "strengths": [
+        "100% stroke coverage (11/11) with clean 2-cue top-level split.",
+        "Coherent, vivid 21-word scene grounding both cues cleanly onto 'grasp'.",
+        "Zero permanent-guard leaks."
+      ],
+      "issues": [
+        "Minor notes: 'renewed' embeds unguarded Grade 2 Jōyō 'new' (新, 2 stories); visual-u4e38-pills ('pills', 1 story) is an unusual secondary KANJIDIC2 gloss for Grade 2 丸 (justified since 'round' is taken by 回)."
+      ],
+      "suggested_fix_direction": "Keep as-is."
+    },
+    {
+      "kanji": "亘",
+      "grade": 9,
+      "is_joyo": false,
+      "score": 3,
+      "verdict": "revise",
+      "cues": ["二=two", "日=sun", "二=two"],
+      "strengths": [
+        "100% stroke coverage (6/6) and vivid bridge-across-horizon imagery for 'span'."
+      ],
+      "issues": [
+        "Verified KanjiVG Jōyō collapse missed: binding split 二 twice (kvg:04e98-g1 part=1 + kvg:04e98-g4 日 + kvg:04e98-g5 part=2) exposes a confusing doubled 'two' cue list and forces the story to mention 'two' twice ('two arched piers ... between two shores').",
+        "KanjiVG already provides disjoint, non-nested, part-free groups kvg:04e98-g2 (一=bar, s1) and kvg:04e98-g3 (旦=dawn, Grade 8 Jōyō, s2–s6)."
+      ],
+      "suggested_fix_direction": "Collapse bindings from 3 cues to 2 Jōyō cues — kvg:04e98-g2 (一, visual-u4e00-stroke-cue = 'bar') + kvg:04e98-g3 (旦, visual-u65e6-dawn = 'dawn') — preserving 6/6 strokes with zero collisions, and rewrite (17w): \"At crisp dawn, a timber bar bridges the misty ravine to span cleanly from rim to rim.\""
+    }
+  ]
+}

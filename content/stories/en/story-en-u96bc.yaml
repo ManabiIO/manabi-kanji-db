@@ -5,17 +5,17 @@ subject:
   type: character
   literal: 隼
   codepoint: U+96BC
-revision: 15c20d8e9bbc398cc74183c08e9b5533e70ef47a83cc1fa9fde5ce46265883ed
-localizedRevision: e337e59d6dc27b7dd1fd1278d6a97c6687d6edf6aeeb30313f431bf1c0c82ca0
+revision: cc2f8c1712cc196176db8e68d50087f927d5505dce24c0ef8f11d268cf4e412f
+localizedRevision: 6f505242182445068388239d05aed5239214343cb13d0bab8b5dd870a034647c
 status: approved
-claimText: Ten little birds burst from the hedge. A falcon folds its sharp wings and dives so fast that the flock
-  scatters before it lands.
+claimText: A sleek falcon tucks its wings and dives down at ten frantic small birds bursting from the hedge, scattering
+  the flock.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial agent
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-17'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -25,19 +25,19 @@ evidence:
 - reference: kanjivg-96bc
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:096bc-g3; strokes=kvg:096bc-s10,kvg:096bc-s9
+  selector: kvg:096bc-g1; strokes=kvg:096bc-s1,kvg:096bc-s2,kvg:096bc-s3,kvg:096bc-s4,kvg:096bc-s5,kvg:096bc-s6,kvg:096bc-s7,kvg:096bc-s8
 - reference: kanjivg-96bc
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:096bc-g1; strokes=kvg:096bc-s1,kvg:096bc-s2,kvg:096bc-s3,kvg:096bc-s4,kvg:096bc-s5,kvg:096bc-s6,kvg:096bc-s7,kvg:096bc-s8
+  selector: kvg:096bc-g3; strokes=kvg:096bc-s10,kvg:096bc-s9
 review:
   state: approved
-  reviewer: Codex independent mnemonic reviewer D
-  reviewedAt: '2026-12-03'
-  claimRevision: 15c20d8e9bbc398cc74183c08e9b5533e70ef47a83cc1fa9fde5ce46265883ed
+  reviewer: Antigravity independent editorial reviewer agent (independent-pass272-reviewer)
+  reviewedAt: '2026-12-17'
+  claimRevision: cc2f8c1712cc196176db8e68d50087f927d5505dce24c0ef8f11d268cf4e412f
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:656ac0b316cd725d68021402389bf879a27d6495d20f16cbed42e53888d3ff4c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:656ac0b316cd725d68021402389bf879a27d6495d20f16cbed42e53888d3ff4c
-  rationale: The flock of ten small birds scatters at the diving bird's speed, giving the falcon a clear hunting
-    silhouette.
+  rationale: 'Independently reviewed and approved (pass 272): Round-49 remediation + 雄/隼 occurrence alignment +
+    5 Round-49 guard-leak families (+13 words -> 1,678 guard) on 隼.'
 story:
   locale: en
   originality: original
@@ -45,14 +45,14 @@ story:
   targetSelector: character[literal='隼']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-96bc
-    occurrence: kvg:096bc-g3
-    labelClaim: visual-u5341-ten
-    authoredForm: 十
-    crosswalk: null
-  - structure: kv-96bc
     occurrence: kvg:096bc-g1
     labelClaim: visual-u96b9-radical-cue
     authoredForm: 隹
     crosswalk: null
+  - structure: kv-96bc
+    occurrence: kvg:096bc-g3
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
   fiction: true
-  textRevision: e337e59d6dc27b7dd1fd1278d6a97c6687d6edf6aeeb30313f431bf1c0c82ca0
+  textRevision: 6f505242182445068388239d05aed5239214343cb13d0bab8b5dd870a034647c

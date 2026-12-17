@@ -604,6 +604,92 @@ class CorpusScreenTests(unittest.TestCase):
             "rapidly", "ride", "rides",
             "teahouse", "teahouses", "housekeeping", "craftsman", "craftsmen", "dried", "enduring", "audience",
             "audiences", "need", "needs", "needed",
+            "public", "know", "knows", "lineage", "lineages", "lofty", "trust", "trusts",
+            "ritual", "rituals", "sash", "sashes", "forearm", "forearms", "fiber", "fibers",
+            "fly", "flies",
+            "complete", "completes", "already", "cause", "causes", "friends", "bent", "follow",
+            "follows", "offer", "offers", "pierce", "pierces", "praise", "praises",
+            "resolve", "resolves", "seedling", "seedlings", "rule", "rules", "steward", "stewards",
+            "skewer", "skewers", "province", "provinces", "standard", "standards", "court", "courts",
+            "support", "supports", "now", "receive", "receives", "lose", "loses", "return",
+            "returns", "half", "halves",
+            "path", "paths", "pennant", "pennants", "why", "sacred", "measure", "measures",
+            "meet", "meets",
+            "visiting", "stride", "strides", "voice", "voices", "name", "names", "add",
+            "adds", "well", "wells", "good",
+            "meeting", "meetings", "baby", "babies", "decide", "decides", "night", "nights",
+            "friend", "announce", "announces",
+            "middle", "arms", "fast", "next", "fit", "fits", "true",
+            "closing", "tell", "tells", "parcel", "parcels", "distant", "say", "says",
+            "waters", "crossbar", "crossbars", "barbed", "grandfather", "grandfathers", "drummed",
+            "facing", "brimming", "linen", "desk", "desks",
+            "rush", "rushes", "stern", "level", "levels", "delicate",
+            "temple", "temples", "instant", "build", "builds", "imperial",
+            "dawn", "dawns", "light", "lights", "basin", "basins",
+            "hall", "halls", "tip", "tips", "season", "seasons",
+            "palace", "palaces", "together", "upright",
+            "prize", "prizes", "fold", "folds", "shoot", "shoots",
+            "row", "rows", "rowed", "rowing", "quietly", "solemn",
+            "yield", "yields", "yielded", "yielding", "manage", "manages", "managed", "managing",
+            "move", "moves", "moved", "moving",
+            "scroll", "scrolls", "scrolled", "scrolling", "end", "ends", "ended", "ending",
+            "go", "goes", "going",
+            "same", "tender", "lively",
+            "visitor", "visitors", "round", "rounds", "rounded", "rounding",
+            "bullseye", "bullseyes", "polearm", "polearms", "overnight", "bearded", "shines", "shine",
+            "shone", "miser", "misers",
+            "see", "sees", "saw", "seeing", "settle", "settles", "settled", "settling",
+            "other", "others",
+            "courtyard", "courtyards",
+            "three", "magistrate", "magistrates",
+            "hard", "full",
+            "hillside", "line", "lines", "lined", "lining",
+            "wild", "official", "officials",
+            "flat", "flats", "morning", "mornings",
+            "far", "because",
+            "come", "comes", "came", "coming", "high",
+            "drop", "drops", "dropped", "dropping",
+            "step", "steps", "stepped", "stepping",
+            "happy", "happily", "runaway", "runaways", "protective", "protected", "protecting", "loft",
+            "lofts", "arch", "arches", "arched", "arching",
+            "left", "below",
+            "farmer",
+            "prized",
+            "cut", "cuts", "cutting", "both",
+            "fill", "fills", "filled", "filling", "call", "calls", "called", "calling",
+            "pull", "pulls", "pulled", "pulling", "reach", "reaches", "reached", "reaching",
+            "guard", "guards", "guarded", "guarding",
+            "young", "broad",
+            "once", "tall",
+            "stretch", "stretches", "stretched", "stretching", "which",
+            "give", "gives", "gave", "given", "giving",
+            "raise", "raises", "raised", "raising",
+            "rise", "rises", "rose", "risen", "rising",
+            "two",
+            "right", "rights",
+            "single",
+            "use", "uses", "used", "using",
+            "breastplate", "breastplates", "drooping", "drooped", "respected", "respecting", "respectful", "teller",
+            "tellers", "centered", "centering", "runoff", "runoffs", "bundled", "bundling", "lightly",
+            "midline",
+            "whole",
+            "long",
+            "this",
+            "wide", "wider", "widest",
+            "past",
+            "take", "takes", "took", "taken", "taking",
+            "all",
+            "dark", "darker", "darkest", "darkness",
+            "bright", "brighter", "brightest", "brightly",
+            "above",
+            "turn", "turns", "turned", "turning",
+            "straight", "straighten", "straightens", "straightened", "straightening",
+            "begin", "begins", "began", "begun", "beginning",
+            "heavy", "heavier", "heaviest", "heavily",
+            "clear", "clears", "cleared", "clearing", "clearly", "clearest",
+            "how",
+            "have", "has", "had", "having",
+            "you", "your", "yours", "yourself",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -820,31 +906,171 @@ class CorpusScreenTests(unittest.TestCase):
             "journeys": "journey", "rides": "ride",
             "teahouse": "house", "teahouses": "house", "housekeeping": "house", "craftsman": "craft", "craftsmen": "craft",
             "dried": "dry", "enduring": "endure", "audiences": "audience", "needs": "need", "needed": "need",
+            "knows": "know", "lineages": "lineage", "trusts": "trust", "rituals": "ritual", "sashes": "sash",
+            "forearms": "forearm", "fibers": "fiber", "flies": "fly",
+            "completes": "complete", "causes": "cause", "follows": "follow", "offers": "offer", "pierces": "pierce",
+            "praises": "praise",
+            "resolves": "resolve", "seedlings": "seedling", "rules": "rule", "stewards": "steward", "skewers": "skewer",
+            "provinces": "province", "standards": "standard", "courts": "court",
+            "supports": "support", "receives": "receive", "loses": "lose", "returns": "return", "halves": "half",
+            "paths": "path", "pennants": "pennant", "measures": "measure", "meets": "meet",
+            "strides": "stride", "voices": "voice", "names": "name", "adds": "add", "wells": "well",
+            "meetings": "meeting", "babies": "baby", "decides": "decide", "nights": "night", "friends": "friend",
+            "announces": "announce",
+            "fits": "fit",
+            "tells": "tell", "parcels": "parcel", "says": "say",
+            "waters": "water", "crossbar": "bar", "crossbars": "bar", "barbed": "barb", "grandfather": "father",
+            "grandfathers": "father", "drummed": "drum",
+            "desks": "desk",
+            "rushes": "rush", "levels": "level",
+            "temples": "temple", "builds": "build",
+            "dawns": "dawn", "lights": "light", "basins": "basin",
+            "halls": "hall", "tips": "tip", "seasons": "season",
+            "palaces": "palace",
+            "prizes": "prize", "folds": "fold", "shoots": "shoot",
+            "rows": "row", "rowed": "row", "rowing": "row",
+            "yields": "yield", "yielded": "yield", "yielding": "yield", "manages": "manage", "managed": "manage",
+            "managing": "manage", "moves": "move", "moved": "move", "moving": "move",
+            "scrolls": "scroll", "scrolled": "scroll", "scrolling": "scroll", "ends": "end", "ended": "end",
+            "ending": "end", "goes": "go", "going": "go",
+            "visitors": "visitor", "rounds": "round", "rounded": "round", "rounding": "round",
+            "bullseye": "eye", "bullseyes": "eye", "polearm": "pole", "polearms": "pole", "overnight": "night",
+            "bearded": "beard", "shines": "shining", "shine": "shining", "shone": "shining", "miser": "miserly",
+            "misers": "miserly",
+            "sees": "see", "saw": "see", "seeing": "see", "settles": "settle", "settled": "settle",
+            "settling": "settle",
+            "others": "other",
+            "courtyards": "courtyard",
+            "magistrates": "magistrate",
+            "hillside": "hill", "lines": "line", "lined": "line", "lining": "line",
+            "officials": "official",
+            "flats": "flat", "mornings": "morning",
+            "comes": "come", "came": "come", "coming": "come",
+            "drops": "drop", "dropped": "drop", "dropping": "drop",
+            "steps": "step", "stepped": "step", "stepping": "step",
+            "happy": "happiness", "happily": "happiness", "runaway": "run", "runaways": "run", "protective": "protect",
+            "protected": "protect", "protecting": "protect", "loft": "lofty", "lofts": "lofty", "arch": "archway",
+            "arches": "archway", "arched": "archway", "arching": "archway",
+            "farmer": "farmers",
+            "prized": "prize",
+            "cuts": "cut", "cutting": "cut",
+            "fills": "fill", "filled": "fill", "filling": "fill", "calls": "call", "called": "call",
+            "calling": "call",
+            "pulls": "pull", "pulled": "pull", "pulling": "pull", "reaches": "reach", "reached": "reach",
+            "reaching": "reach",
+            "guards": "guard", "guarded": "guard", "guarding": "guard",
+            "stretches": "stretch", "stretched": "stretch", "stretching": "stretch",
+            "gives": "give", "gave": "give", "given": "give", "giving": "give",
+            "raises": "raise", "raised": "raise", "raising": "raise",
+            "rises": "rise", "rose": "rise", "risen": "rise", "rising": "rise",
+            "rights": "right",
+            "uses": "use", "used": "use", "using": "use",
+            "breastplate": "plate", "breastplates": "plate", "drooping": "droop", "drooped": "droop", "respected": "respect",
+            "respecting": "respect", "respectful": "respect", "teller": "tell", "tellers": "tell", "centered": "center",
+            "centering": "center", "runoff": "run", "runoffs": "run", "bundled": "bundle", "bundling": "bundle",
+            "lightly": "light", "midline": "line",
+            "wider": "wide", "widest": "wide",
+            "takes": "take", "took": "take", "taken": "take", "taking": "take",
+            "darker": "dark", "darkest": "dark", "darkness": "dark",
+            "brighter": "bright", "brightest": "bright", "brightly": "bright",
+            "turns": "turn", "turned": "turn", "turning": "turn",
+            "straighten": "straight", "straightens": "straight", "straightened": "straight", "straightening": "straight",
+            "begins": "begin", "began": "begin", "begun": "begin", "beginning": "begin",
+            "heavier": "heavy", "heaviest": "heavy", "heavily": "heavy",
+            "clears": "clear", "cleared": "clear", "clearing": "clear", "clearly": "clear", "clearest": "clear",
+            "has": "have", "had": "have", "having": "have",
+            "your": "you", "yours": "you", "yourself": "you",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
-        multi_gloss_inherent = set("麓谺魎魑魍斗棹膳螺璽梗万腔萬誅夭謁餉")
+        multi_gloss_inherent = set("麓谺魎魑魍斗棹膳螺璽梗万腔萬誅夭謁餉慌菩湘祥廷拱儲幀紆尹狛鍔桔鍬徹柾驀幾")
         single_gloss_inherent = set(
-            "児凰土娠幹徒戌掬昆栃殻氈氷渓燵犬狗狛王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花菩血襖谺轡酉銜雪雲顆風飯餅馬骨魎魑魚鳥黛"
-            "寅槍柾矢箭粒白駱村邑里"
+            "児凰土娠幹徒戌掬昆栃殻氈氷渓燵犬狗王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花血襖谺轡酉銜雪雲顆風飯餅馬骨魎魑魚鳥黛"
+            "寅槍矢箭粒白駱村邑里"
             "鹿豆餡饅丘岡崗谷竜蛟辰龍舌"
             "亀塩瓜笛蛙輜鹵"
             "涅羽鳶黄黒"
-            "佩刀剣歯蒼鋒鍔青革韋頁髯鬚麻"
+            "佩刀剣歯蒼鋒青革韋頁髯鬚麻"
             "鼻頚頸首梳壷壺甕体森野粟黍鼠巳蛇"
             "丹瓊赤"
-            "卵嗾宍幀庇星沙烏煙爪盾砂綴肋蛋矛雷霆霊霹靂魍鴉"
+            "卵嗾宍庇星沙烏煙爪盾砂綴肋蛋矛雷霆霊霹靂魍鴉"
             "尼雉侍軍狢彗兵鎧帝皇武戎兎卯魔"
             "卦噎噴夫姓官服牙獣票禍薙衣"
             "壇自玄我"
-            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠亭宿舎浪涛瀾俯屈撓紆曲鋤束表者身耄歩蓋幌丼醬齋杜林方旬九玖寡少理訳誤謬非比較懲辟似宵卓敲撻叩打棒桿竿湘杞瀞河交正匡訂逆損尚裕饒卑祥兆牡鳳雄監旨幸抵巨鵬伯叔寿西闘忌死宗販売匹閤簞艘鈴礫祠懐恫境辺奄被蔽掩令界世剖荊茨慌髪翔倉庫屋舗宅郷乾干涸燥冬夏暑袢帳帖且亦京余再剰又司洛畿誕辛舅不替句需凡庸奇妙咎責侯卿弑具家峯嶺頂顚別隔顔寄逗駐秋泉原朶枝冊封捺緘届台胛鍬茎古翁陰巷客賓中央玲瓏音奔尽走轢堵柵孕成昵痺禿黙空"
-            "乏予五亘亜付代伴佑便備傭儲元免兼冒冤利到劾化北千午卒南危卸厭参后咫品員喜嗇囃困固国國垂埜壮変夢奏契奥奧奴如妻嫌嫡嫣安完宛専居差巽希庄度庶延弱彦復思恐悴意感慄懼戒換撃擢攘改攻斉斥旅旺易春昼暴望本某楽欣殷毘民求沌淘添爵留疑症発益盧相県祉秀等算紗罰羅美義考聚胡脊艱菫華萎藹虞蠱衰襲訝謂豊豪賀賽追違酪間陪雇難頻頼頽"
-            "保六多察幾廉忍惚惟愛慮慰戚按普琲畜瞠磊福稽綻英蔵護象防髏髑"
+            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠亭宿舎浪涛瀾俯屈撓曲鋤束表者身耄歩蓋幌丼醬齋杜林方旬九玖寡少理訳誤謬非比較懲辟似宵卓敲撻叩打棒桿竿杞瀞河交正匡訂逆損尚裕饒卑兆牡鳳雄監旨幸抵巨鵬伯叔寿西闘忌死宗販売匹閤簞艘鈴礫祠懐恫境辺奄被蔽掩令界世剖荊茨髪翔倉庫屋舗宅郷乾干涸燥冬夏暑袢帳帖且亦京余再剰又司洛畿誕辛舅不替句需凡庸奇妙咎責侯卿弑具家峯嶺頂顚別隔顔寄逗駐秋泉原朶枝冊封捺緘届台胛茎古翁陰巷客賓中央玲瓏音奔尽走轢堵柵孕成昵痺禿黙空"
+            "乏予五亘亜付代伴佑便備傭元免兼冒冤利到劾化北千午卒南危卸厭参后咫品員喜嗇囃困固国國垂埜壮変夢奏契奥奧奴如妻嫌嫡嫣安完宛専居差巽希庄度庶延弱彦復思恐悴意感慄懼戒換撃擢攘改攻斉斥旅旺易春昼暴望本某楽欣殷毘民求沌淘添爵留疑症発益盧相県祉秀等算紗罰羅美義考聚胡脊艱菫華萎藹虞蠱衰襲訝謂豊豪賀賽追違酪間陪雇難頻頼頽"
+            "保六多察廉忍惚惟愛慮慰戚按普琲畜瞠磊福稽綻英蔵護象防髏髑"
             "七儀億典区医唐姑将尉帥式徽昭標母百禊郡"
             "乞享写務孝容属御念恭抄括搦敬欽歳結維縛虔謄願齢"
             "尊敢早炎焔焰色芻靖"
-            "乗亞位単却尹往想疾級署行貴退"
+            "乗亞位単却往想疾級署行貴退"
             "耐要"
+            "信公知祭系蝿蠅識飛"
+            "供勾因奉已従扈捧攣故既沿献穿褒誉貫辿随"
+            "串制則州志苗規"
+            "今半受失戴戻支返還"
+            "尺會榊測覿逅邂量"
+            "井加吉名声宜称穣良駿"
+            "会催友告夜嬰宣朋決逢"
+            "合次真箝聡"
+            "云堺曰言遠遥遼"
+            "撥波"
+            "向机"
+            "坦夷微"
+            "刹勅即寺建朕構築詔詣"
+            "光旦曙炯燭麩"
+            "堂季末殿節"
+            "俱倶共宮"
+            "摺畳筍賞"
+            "列漕粛"
+            "動撼"
+            "亨仲媒幅廻斡碁竟過遡邏饐"
+            "同活溌疇"
+            "丸円回"
+            "泊輝"
+            "見鋸"
+            "魁"
+            "庭"
+            "三鼎"
+            "抗満硬"
+            "並線裏裡"
+            "吏宦曹柘葡雁鴨鴻"
+            "平扁朝枚璧"
+            "迄遙"
+            "來出喬堆峨来隆"
+            "雫"
+            "段践踏蹂陛"
+            "下左"
+            "両切截"
+            "充召呼喊塡填湛"
+            "及引抽曳達"
+            "守"
+            "妹稚若"
+            "昔曽高"
+            "伸張"
+            "与呉産諦"
+            "挙育"
+            "勃旭昂昇立舜薔"
+            "二坪"
+            "右是"
+            "使慣馴"
+            "軽"
+            "久悠憧袁長"
+            "此"
+            "弘恢曼浩茫闊"
+            "就摂脱連"
+            "全咸悉惣揃渾皆"
+            "冥昧晦暗杳濛蒙闇黎"
+            "昌明"
+            "上"
+            "挽番転"
+            "矯"
+            "始孟肇"
+            "重"
+            "亮冴彰拓晃晰晴曖澄瞭"
+            "焉"
+            "申痙魘"
+            "你君汝爾"
         )
         multi_offenders = []
         single_offenders = []
