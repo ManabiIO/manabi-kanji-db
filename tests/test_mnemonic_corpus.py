@@ -555,6 +555,7 @@ class CorpusScreenTests(unittest.TestCase):
             "guest", "guests",
             "stranger", "strangers", "boast", "boasts",
             "center", "centers", "sound", "sounds",
+            "run", "runs", "fence", "fences", "become", "becomes",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -737,6 +738,7 @@ class CorpusScreenTests(unittest.TestCase):
             "guests": "guest",
             "stranger": "strange", "strangers": "strange",
             "boasts": "boast", "centers": "center", "sounds": "sound",
+            "runs": "run", "fences": "fence", "becomes": "become",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
@@ -754,7 +756,7 @@ class CorpusScreenTests(unittest.TestCase):
             "尼雉侍軍狢彗兵鎧帝皇武戎兎卯魔"
             "卦噎噴夫姓官服牙獣票禍薙衣"
             "壇自玄我"
-            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠亭宿舎浪涛瀾俯屈撓紆曲鋤束表者身耄歩蓋幌丼醬齋杜林方万旬萬九玖寡少理訳誤謬非比較懲辟似宵卓敲撻叩打棒桿竿湘杞瀞河交正匡訂逆損尚裕饒卑祥兆牡鳳雄監旨幸抵巨鵬伯叔寿西闘忌誅夭死宗販売匹閤簞艘鈴礫祠懐恫境辺奄被蔽掩令界世剖荊茨慌髪翔倉庫屋舗宅郷乾干涸燥冬夏暑袢帳帖且亦京余再剰又司洛畿誕辛舅不替句需凡庸奇妙咎責侯卿弑具家峯嶺頂顚別隔顔寄逗駐秋泉原朶枝冊封捺緘届台胛鍬茎古翁陰巷客賓中央玲瓏音"
+            "芽萌陽篝薪蛍虹欄柴蚤勇胆東蓑貝灰膂魏蚕孫翠翡胃鮎坑緋孔穴漠亭宿舎浪涛瀾俯屈撓紆曲鋤束表者身耄歩蓋幌丼醬齋杜林方万旬萬九玖寡少理訳誤謬非比較懲辟似宵卓敲撻叩打棒桿竿湘杞瀞河交正匡訂逆損尚裕饒卑祥兆牡鳳雄監旨幸抵巨鵬伯叔寿西闘忌誅夭死宗販売匹閤簞艘鈴礫祠懐恫境辺奄被蔽掩令界世剖荊茨慌髪翔倉庫屋舗宅郷乾干涸燥冬夏暑袢帳帖且亦京余再剰又司洛畿誕辛舅不替句需凡庸奇妙咎責侯卿弑具家峯嶺頂顚別隔顔寄逗駐秋泉原朶枝冊封捺緘届台胛鍬茎古翁陰巷客賓中央玲瓏音奔尽走轢堵柵孕成昵痺禿黙"
         )
         multi_offenders = []
         single_offenders = []
