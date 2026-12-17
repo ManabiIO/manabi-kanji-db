@@ -683,6 +683,7 @@ class CorpusScreenTests(unittest.TestCase):
             "bright", "brighter", "brightest", "brightly",
             "above",
             "turn", "turns", "turned", "turning",
+            "straight", "straighten", "straightens", "straightened", "straightening",
         )
         norm_map = {
             "hands": "hand", "wooden": "wood", "golden": "gold", "stones": "stone",
@@ -967,13 +968,14 @@ class CorpusScreenTests(unittest.TestCase):
             "darker": "dark", "darkest": "dark", "darkness": "dark",
             "brighter": "bright", "brightest": "bright", "brightly": "bright",
             "turns": "turn", "turned": "turn", "turning": "turn",
+            "straighten": "straight", "straightens": "straight", "straightened": "straight", "straightening": "straight",
         }
         pat = re.compile(r"\b(" + "|".join(high_risk) + r")\b", re.IGNORECASE)
         # Characters whose own target gloss inherently contains the matching word(s) above
-        multi_gloss_inherent = set("麓谺魎魑魍斗棹膳螺璽梗万腔萬誅夭謁餉慌菩湘祥廷拱儲幀紆尹狛鍔桔鍬徹")
+        multi_gloss_inherent = set("麓谺魎魑魍斗棹膳螺璽梗万腔萬誅夭謁餉慌菩湘祥廷拱儲幀紆尹狛鍔桔鍬徹柾驀")
         single_gloss_inherent = set(
             "児凰土娠幹徒戌掬昆栃殻氈氷渓燵犬狗王目石禽稟稲穂童竹笹箪篠紬絨綸綺翅肌腥膚花血襖谺轡酉銜雪雲顆風飯餅馬骨魎魑魚鳥黛"
-            "寅槍柾矢箭粒白駱村邑里"
+            "寅槍矢箭粒白駱村邑里"
             "鹿豆餡饅丘岡崗谷竜蛟辰龍舌"
             "亀塩瓜笛蛙輜鹵"
             "涅羽鳶黄黒"
@@ -1011,7 +1013,7 @@ class CorpusScreenTests(unittest.TestCase):
             "摺畳筍賞"
             "列漕粛"
             "動撼"
-            "亨仲媒幅廻斡碁竟過遡邏饐驀"
+            "亨仲媒幅廻斡碁竟過遡邏饐"
             "同活溌疇"
             "丸円回"
             "泊輝"
@@ -1051,6 +1053,7 @@ class CorpusScreenTests(unittest.TestCase):
             "昌明"
             "上"
             "挽番転"
+            "矯"
         )
         multi_offenders = []
         single_offenders = []
