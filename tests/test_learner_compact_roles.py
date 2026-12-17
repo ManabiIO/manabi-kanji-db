@@ -4,6 +4,7 @@ import sqlite3
 import tempfile
 import unittest
 import zlib
+from contextlib import closing
 from copy import deepcopy
 from pathlib import Path
 from unittest.mock import patch
@@ -343,7 +344,7 @@ class LearnerCompactRoleTests(unittest.TestCase):
                 history = [selection for selection in learner_explainer.load_history_selections(ROOT)
                            if selection["character"] in subset and selection["character"] != "男"]
 
-                with sqlite3.connect(":memory:") as research, sqlite3.connect(":memory:") as output:
+                with closing(sqlite3.connect(":memory:")) as research, closing(sqlite3.connect(":memory:")) as output:
                     self.research.backup(research)
                     research.execute("UPDATE claim SET status='candidate' WHERE id IN (?, ?)",
                                      (male_claim, role_claim))

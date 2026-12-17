@@ -39,6 +39,13 @@ class StrictYamlTests(unittest.TestCase):
     def test_rejects_non_string_mapping_keys(self) -> None:
         with self.assertRaisesRegex(ValueError, "mapping keys must be strings"):
             loads("1: numeric key\n")
+        with self.assertRaisesRegex(ValueError, "mapping keys must be strings"):
+            loads("true: bool key\n")
+
+    def test_matches_pure_python_safe_loader_on_real_story(self) -> None:
+        import yaml
+        sample = (ROOT / "content/stories/en/story-en-u4f11.yaml").read_text(encoding="utf-8")
+        self.assertEqual(loads(sample), yaml.load(sample, Loader=yaml.SafeLoader))
 
 
 class ProjectValidationTests(unittest.TestCase):
