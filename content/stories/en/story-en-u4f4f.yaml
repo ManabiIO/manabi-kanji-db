@@ -5,10 +5,10 @@ subject:
   type: character
   literal: 住
   codepoint: U+4F4F
-revision: a9b9f2bbb395448eb7e8e434c8c59e40e3f27e4bceb3f8c2732525bbc2f2241d
-localizedRevision: e91ffea4c577aaa6edc4aed0bed0b357eb9db76b6bb4b3c93b61f70913c21dcb
+revision: d1d43506a1c4cdbe50edc67108de8ccf0d2594f9e787bde522066c99e65f1ee8
+localizedRevision: a319f39be1f1829747671e77f9351708f0008e9fcc6232f4de41e2201bc17333
 status: approved
-claimText: A person asks the castle lord for permission to dwell inside the tower.
+claimText: A person bargains with a stingy lord just to live inside the dry attic.
 targetLanguage: ja
 locale: en
 author:
@@ -20,7 +20,7 @@ evidence:
 - reference: kanjidic2-identity-snapshot
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='住']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='住']/reading_meaning/rmgroup[1]/meaning[3]
 - reference: kanjivg-4f4f
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -31,16 +31,17 @@ evidence:
   selector: kvg:04f4f-g2; strokes=kvg:04f4f-s3,kvg:04f4f-s4,kvg:04f4f-s5,kvg:04f4f-s6,kvg:04f4f-s7
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #120)'
+  reviewer: 'Antigravity editorial agent (PR #126)'
   reviewedAt: '2026-12-18'
-  claimRevision: a9b9f2bbb395448eb7e8e434c8c59e40e3f27e4bceb3f8c2732525bbc2f2241d
+  claimRevision: d1d43506a1c4cdbe50edc67108de8ccf0d2594f9e787bde522066c99e65f1ee8
   sourceRevision: kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d8d64e79830d95d1a09bd3bfffbcf08c31899b0ba99d815fb55b2332742d28ed|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d8d64e79830d95d1a09bd3bfffbcf08c31899b0ba99d815fb55b2332742d28ed
-  rationale: 'Editorial PR #120: concise, action-first, zero-filler mnemonic rewrite on 住.'
+  rationale: 'Editorial PR #126: from-scratch mnemonic rewrite on 住 with upgraded cue labels and primary learner
+    meaning.'
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-identity-snapshot
-  targetSelector: character[literal='住']/reading_meaning/rmgroup[1]/meaning[1]
+  targetSelector: character[literal='住']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-4f4f
     occurrence: kvg:04f4f-g1
@@ -53,4 +54,4 @@ story:
     authoredForm: 主
     crosswalk: null
   fiction: true
-  textRevision: e91ffea4c577aaa6edc4aed0bed0b357eb9db76b6bb4b3c93b61f70913c21dcb
+  textRevision: a319f39be1f1829747671e77f9351708f0008e9fcc6232f4de41e2201bc17333
