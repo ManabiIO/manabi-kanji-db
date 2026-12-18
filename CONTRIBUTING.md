@@ -40,6 +40,15 @@ Specify the target language and reader locale separately. An English explanation
 - Compare nearby forms and likely competing answers. Revise when another target is easier to retrieve than the selected one.
 - Use original scenes and wording. Do not reuse a competitor’s story, distinctive setup, or signature hook. Record comparisons by public reference and describe only the design choice being assessed.
 
+### Style guide for concise, memorable stories
+
+- **Keep it short.** Aim for **6–12 words** for 1–2 component kanji (and **10–16 words** for 3–4 components). Stop the instant the target lands; cut throat-clearing openers and trailing padding.
+- **Minimal cast only.** Include only the bound components (plus `you`/`I` and the literal target). Do not invent unrelated framing events or props (balloon races, orchestras, stadium counters, random professions) that compete with the real components for memory.
+- **Drop straight into action.** Prefer active or imperative beats (*“Press your ear inside the gate.”*) and direct second-person *you*. Avoid repetitive front-loaded participial or prepositional openers (*“Lifting…, the…”*, *“Beneath…, the…”*).
+- **Embed spatial layout in the verb.** When layout helps, show it through action (*towers above*, *ducks under*, *weighs down on*, *press inside*) instead of spending a separate sentence announcing geometry (*“X sits on top of Y.”*). Skip geometry when the meaning does not need it.
+- **Avoid AI-slop markers and recycled scenery.** Do not use em dashes (`—`) or semicolons (`;`). Use plain periods, commas, and occasional quotes or question marks. Avoid filler adverbs (*neatly*, *gently*, *smoothly*, *utterly*, *briskly*) and overused default nouns/adjectives (*crisp*, *sturdy*, *gleaming*, *cedar*, *brass*, *lacquered*, *fragrant*, *hushed*, *shrine*, *lantern*, *plaza*, *apprentice*, *grower*, *clerk*, *sentry*, *envoy*).
+- **Guard core concrete radicals only.** Avoid mentioning unrelated high-frequency concrete radicals (like *fire*, *water*, *tree*, *mouth*, *hand*, *dog*, *moon*, *sun*); ordinary verbs, adjectives, and function words are fine so prose stays natural.
+
 ## Review and qualify
 
 For included historical radical art, record the reviewed asset digest and the
