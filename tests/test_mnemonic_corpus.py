@@ -419,6 +419,14 @@ class CorpusScreenTests(unittest.TestCase):
                 ):
                     negated_cues.append((literal, cue, text))
 
+        non_part = ['Anything', 'Boiling', 'Bring', 'Ceiling', 'Cling', 'Clothing', 'During', 'Evening', 'Everything', 'Fling', 'Freezing', 'King', 'Lightning', 'Morning', 'Nothing', 'Ring', 'Shivering', 'Singing', 'Sling', 'Something', 'Spring', 'Springtime', 'Sting', 'String', 'Swing', 'Thing', 'Wing']
+        ing_openers = sum(
+            1 for p in sorted((root / "content/stories/en").glob("*.yaml"))
+            for c in (load(p),)
+            if c.get("status") == "approved" and c.get("kind") == "mnemonic"
+            and (m := re.match(r"^([A-Z][a-z]+ing)\b", c["claimText"])) and m.group(1) not in non_part
+        )
+        self.assertLessEqual(ing_openers, 1182, f"participial -ing openers regressed above 1182: {ing_openers}")
         self.assertEqual(bad_punct, [], f"approved English stories missing terminal punctuation: {bad_punct}")
         self.assertEqual(too_short, [], f"approved English stories shorter than 5 words: {too_short}")
         self.assertEqual(too_long, [], f"approved English stories longer than 45 words: {too_long}")
