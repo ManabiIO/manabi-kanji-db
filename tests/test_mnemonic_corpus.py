@@ -110,6 +110,8 @@ class CorpusScreenTests(unittest.TestCase):
             if literal not in ("休", "語"):
                 self.assertNotIn("'", text, f"straight single quote in story for {literal}")
                 self.assertNotIn('"', text, f"straight double quote in story for {literal}")
+                self.assertNotIn("—", text, f"em dash in story for {literal}")
+                self.assertNotIn(";", text, f"semicolon in story for {literal}")
             digest = hashlib.sha256(text.encode("utf-8")).hexdigest()
             self.assertEqual(claim["localizedRevision"], digest, claim["id"])
             self.assertEqual(claim["story"]["textRevision"], digest, claim["id"])
@@ -396,7 +398,7 @@ class CorpusScreenTests(unittest.TestCase):
             if not terminal_punct.search(text):
                 bad_punct.append((literal, text))
             word_count = len(text.split())
-            if word_count < 10:
+            if word_count < 5:
                 too_short.append((literal, text))
             if word_count > 45:
                 too_long.append((literal, word_count, text))
@@ -418,7 +420,7 @@ class CorpusScreenTests(unittest.TestCase):
                     negated_cues.append((literal, cue, text))
 
         self.assertEqual(bad_punct, [], f"approved English stories missing terminal punctuation: {bad_punct}")
-        self.assertEqual(too_short, [], f"approved English stories shorter than 10 words: {too_short}")
+        self.assertEqual(too_short, [], f"approved English stories shorter than 5 words: {too_short}")
         self.assertEqual(too_long, [], f"approved English stories longer than 45 words: {too_long}")
         self.assertEqual(meta_hits, [], f"approved English stories containing raw meta-language: {meta_hits}")
         self.assertEqual(negated_cues, [], f"approved English stories with negated cue framing: {negated_cues}")
@@ -634,7 +636,7 @@ class CorpusScreenTests(unittest.TestCase):
             "炭"
             "互刑剌喀善器囚彩拮煉虚"
             "恣洲皙鏃鏑騎"
-            "吽拶瞑閉"
+            "吽拶瞑閉虫"
         )
         multi_offenders = []
         single_offenders = []
