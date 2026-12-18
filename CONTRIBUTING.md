@@ -42,7 +42,7 @@ Specify the target language and reader locale separately. An English explanation
 
 ### Style guide for concise, memorable stories
 
-- **Keep it short.** Aim for **6–12 words** for 1–2 component kanji (and **10–16 words** for 3–4 components). Stop the instant the target lands; cut throat-clearing openers and trailing padding.
+- **Explain what is happening, not just the parts.** Every story must answer *what is happening* and *why* the components lead to the target meaning, in **8–14 words** (1–2 cues) or **10–18 words** (3–4 cues). Cut decorative adjectives and unrelated setup, but keep the concrete noun or verb that explains the link. For example, for `答` (*answer* = bamboo + fit), write *“Slide the bamboo puzzle strips until they fit together, revealing your answer.”* instead of *“When the bamboo strips fit, you have your answer.”* (which omits the puzzle and leaves no reason why fitting gives an answer).
 - **Minimal cast only.** Include only the bound components (plus `you`/`I` and the literal target). Do not invent unrelated framing events or props (balloon races, orchestras, stadium counters, random professions) that compete with the real components for memory.
 - **Drop straight into action.** Prefer active or imperative beats (*“Press your ear inside the gate.”*) and direct second-person *you*. Avoid repetitive front-loaded participial or prepositional openers (*“Lifting…, the…”*, *“Beneath…, the…”*).
 - **Embed spatial layout in the verb.** When layout helps, show it through action (*towers above*, *ducks under*, *weighs down on*, *press inside*) instead of spending a separate sentence announcing geometry (*“X sits on top of Y.”*). Skip geometry when the meaning does not need it.
