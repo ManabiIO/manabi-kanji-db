@@ -4,10 +4,10 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u2e95
-revision: 2e6824586ac3413ee509684044cf67ba2571090d2962b6e11e2810504f7e6ea6
-localizedRevision: 9668ff284ebc2bbbce71a80b767a270b2f1edea3b0b5a75ca6a0cbbceaacf322
+revision: a1b74cc9c5d0ff8cd313f0ecfc76b54e2dfa670e2fd20eda46ee998f0ab68712
+localizedRevision: a1b74cc9c5d0ff8cd313f0ecfc76b54e2dfa670e2fd20eda46ee998f0ab68712
 status: approved
-claimText: pig’s head
+claimText: rake
 targetLanguage: ja
 locale: en
 author:
@@ -16,18 +16,19 @@ author:
   recordedAt: '2026-11-28'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanji-alive-radicals-csv
+- reference: kanjivg-96ea
   claimField: claimText
-  supportType: adapted-kanji-alive-radical-label
-  selector: row=80; Radical=⺕ (U+2E95); columns=Meaning
+  supportType: selected-component-label
+  selector: kvg:096ea-g2; strokes=kvg:096ea-s10,kvg:096ea-s11,kvg:096ea-s9
 - reference: kanjivg-96ea
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:096ea-g2; strokes=kvg:096ea-s10,kvg:096ea-s11,kvg:096ea-s9
 review:
   state: approved
-  reviewer: "OpenAI Codex agent /root/independent_review"
-  reviewedAt: "2026-11-28"
-  claimRevision: 2e6824586ac3413ee509684044cf67ba2571090d2962b6e11e2810504f7e6ea6
-  sourceRevision: "kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0fe8dbb60514fe2abc487572a66c6aa8c31159e7fb61ee0e039382d4f8b95af5"
-  rationale: "The exact Kanji Alive literal match and pinned Japanese KanjiVG SVG hash, group ID, and complete stroke set were independently verified. Distinct forms ⻏ and ⻖ retain their separate source labels."
+  reviewer: 'Antigravity editorial agent (PR #126)'
+  reviewedAt: '2026-12-18'
+  claimRevision: a1b74cc9c5d0ff8cd313f0ecfc76b54e2dfa670e2fd20eda46ee998f0ab68712
+  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0fe8dbb60514fe2abc487572a66c6aa8c31159e7fb61ee0e039382d4f8b95af5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0fe8dbb60514fe2abc487572a66c6aa8c31159e7fb61ee0e039382d4f8b95af5
+  rationale: 'Editorial PR #126: replace contrived ''pig’s head'' cue on ⺕ with concrete 3-prong visual ''rake''
+    across all 26 referencing stories.'
