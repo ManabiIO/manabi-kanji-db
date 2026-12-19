@@ -426,7 +426,7 @@ class CorpusScreenTests(unittest.TestCase):
             if c.get("status") == "approved" and c.get("kind") == "mnemonic"
             and (m := re.match(r"^([A-Z][a-z]+ing)\b", c["claimText"])) and m.group(1) not in non_part
         )
-        self.assertLessEqual(ing_openers, 387, f"participial -ing openers regressed above 387: {ing_openers}")
+        self.assertLessEqual(ing_openers, 265, f"participial -ing openers regressed above 265: {ing_openers}")
         self.assertEqual(bad_punct, [], f"approved English stories missing terminal punctuation: {bad_punct}")
         self.assertEqual(too_short, [], f"approved English stories shorter than 5 words: {too_short}")
         self.assertEqual(too_long, [], f"approved English stories longer than 45 words: {too_long}")
