@@ -131,7 +131,7 @@ sound lessons and donor examples alone.
 
 ### Checking the inherited words against the current stories
 
-The [second pass](../data/learner/mnemonic-context.json) revisits 82 inherited
+The [second pass](../data/learner/mnemonic-context.json) revisits 83 inherited
 examples and 43 ranked choices, and adds 14 first examples. Read the story
 before selecting a reading. Then check the sense of the word with that reading.
 
@@ -145,11 +145,14 @@ before selecting a reading. Then check the sense of the word with that reading.
 | 休 cyclist leaning against a tree | 休日 | 休む（やすむ） | Sense 2 covers taking a break during a ride. |
 | 載 journal printing a report | 載る | 載せる（のせる） | The journal publishes it, JMdict 1600270 sense 9. The report itself appears in print, 載る. |
 | 那 shutters closing on the final sound | 旦那 | 刹那（せつな） | The entire word means an instant. 那 supplies the final な. |
+| 聞 ear inside a gate | 新聞 | 前代未聞（ぜんだいみもん） | The last two kana demonstrate モン shared with 門. 新聞 uses ブン. |
 | 篤 horse refusing food | — | 危篤（きとく） | The compound describes a critical medical condition. |
 
 The spelling and reading are the only example fields sent to Reader. A pinned
 sense lets reviewers check a selection. A dictionary lookup may still show
-other senses. Leave sound lessons intact. For an inherited replacement,
+other senses. For the 246 cards with a default sound and a vocabulary
+example, check that the kana aligned to this character demonstrate that sound.
+A sound elsewhere in the word cannot satisfy this check. For an inherited replacement,
 check the old pair against the donor archive before projection. During
 verification, reconstruct all 118 original pairs from unchanged examples
 and the recorded prior pairs and compare their digest with the donor pin.
@@ -342,8 +345,8 @@ different edition cannot verify the original wording.
 
 The 1,762 examples use 1,701 distinct spelling and reading pairs. Each
 pair has an eligible JMdict entry and one matching JmdictFurigana row.
-For 1,726 cards we also verified the exact selected entry and sense,
-furigana row number, kana and offset. The 36 unchanged inherited examples
+For 1,727 cards we also verified the exact selected entry and sense,
+furigana row number, kana and offset. The 35 unchanged inherited examples
 have whole-word checks only. A valid pair can still illustrate the wrong
 sense. A reviewer must compare the word with the scene.
 

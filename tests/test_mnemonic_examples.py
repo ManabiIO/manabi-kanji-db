@@ -269,6 +269,28 @@ class MnemonicExamplesTests(unittest.TestCase):
                 self.assertTrue(0 < item["globalRank"] <= 50000)
                 self.assertTrue(item["reading"].startswith(item["targetReading"], item["readingOffset"]))
 
+    def test_donor_sound_lesson_requires_default_reading_in_the_correct_span(self):
+        from scripts.audit_mnemonic_corpus import check_sound_example
+        rows = json.loads((ROOT / "data/learner" / vocabulary.CONTEXT_ASSET).read_bytes())["characters"]
+        item = rows["聞"]["example"]
+        self.assertEqual(rows["聞"]["previous"], ["新聞", "しんぶん"])
+        self.assertEqual((item["word"], item["reading"], item["targetReading"], item["readingOffset"]),
+                         ("前代未聞", "ぜんだいみもん", "もん", 5))
+        pair = {"word": item["word"], "reading": item["reading"]}
+        rel = {"defaultReading": "モン", "usefulExamples": [pair | {"kanjiReading": "もん"}]}
+        card = {"character": "聞", "components": [{"roles": ["Sound"], "readingRelationship": rel}]}
+        self.assertEqual(vocabulary.example(card, item), pair)
+        for change in ({"defaultReading": "ブン"}, {"usefulExamples": []}):
+            with patch.dict(rel, change), self.assertRaisesRegex(ValueError, "sound evidence"):
+                vocabulary.example(card, item)
+        check_sound_example("聞", {"モン"}, {"furigana": [{"ruby": "未", "rt": "み"},
+                                                    {"ruby": "聞", "rt": "もん"}]})
+        for spans in ([{"ruby": "新", "rt": "しん"}, {"ruby": "聞", "rt": "ぶん"}],
+                      [{"ruby": "門", "rt": "もん"}, {"ruby": "聞", "rt": "ぶん"}],
+                      [{"ruby": "未聞", "rt": "みもん"}]):
+            with self.assertRaisesRegex(ValueError, "example for 聞"):
+                check_sound_example("聞", {"モン"}, {"furigana": spans})
+
     def test_context_preserves_reading_and_specific_word_sense(self):
         rows = json.loads((ROOT / "data/learner" / vocabulary.CONTEXT_ASSET).read_bytes())["characters"]
         for c, word, reading, sense in (

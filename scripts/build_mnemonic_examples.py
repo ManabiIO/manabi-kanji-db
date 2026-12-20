@@ -10,8 +10,8 @@ import sqlite3
 from zipfile import ZipFile
 
 from kanjidb import joyo_main_table, learner, learner_explainer, learner_vocabulary
-from scripts.build_card_vocabulary import (HELD_KUN_PAIRS, INPUTS, check_sources, compound_candidates,
-                                           kun_candidates, reading_offset)
+from scripts.build_card_vocabulary import (HELD_KUN_PAIRS, INPUTS, candidates, check_sources,
+                                           compound_candidates, kun_candidates, reading_offset)
 from scripts.build_compound_reading_usage import current_pairs, RANK_LIMIT
 
 
@@ -327,6 +327,7 @@ DONOR_MATCHES = {
     "空": ("空", "から", "1245280", 1),
     "羊": ("羊", "ひつじ", "1546490", 1),
     "耳": ("耳", "みみ", "1317170", 1),
+    "聞": ("前代未聞", "ぜんだいみもん", "1393580", 1),  # 門 shares モン. 新聞 uses ブン.
     "西": ("西", "にし", "1380840", 1),
     "見": ("見る", "みる", "1259290", 1),
     "言": ("言う", "いう", "1587040", 1),
@@ -476,10 +477,16 @@ def generate(conn, directory, *, context=False):
 
     compound = set(compound_candidates(conn, set()))
     kun = set(kun_candidates(conn, set())) | set(kun_candidates(conn, set(), standalone=True))
+    # A donor card that teaches a sound must demonstrate its default
+    # reading with one of the same attested examples as the sound lesson.
+    sound = {x for x in candidates(conn, set()) if x[0] in donor} if context else set()
+    choices_by_word = defaultdict(list)
+    for candidate in compound | kun | sound:
+        choices_by_word[candidate[:3]].append(candidate)
     result = {}
     for c, (word, reading, entry, sense) in sorted(selections.items()):
         pair = word, reading
-        choices = [x for x in compound | kun if x[:3] == (c, word, reading)]
+        choices = choices_by_word[c, word, reading]
         if len(choices) != 1 or len(rows[pair]) != 1 or not ranks[pair]:
             raise ValueError(f"missing or ambiguous evidence for {c} in {word}")
         choice, = choices
@@ -495,7 +502,7 @@ def generate(conn, directory, *, context=False):
             if len(spans) != 2 or any(not x.get("rt") for x in spans):
                 raise ValueError(f"expected two separate readings for {word}")
             item["compoundReadings"] = [x["rt"] for x in spans]
-        else:
+        elif choice in kun:
             item["kunReading"] = rt if word == c else rt + "." + word[1:]
         if c in additions and choice not in compound:
             raise ValueError(f"expected an attested compound for {c}")

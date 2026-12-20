@@ -238,7 +238,7 @@ def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None, 
 MATCH_ASSET = "mnemonic-examples.json"
 MATCH_SHA256 = "982a078a9ffefca7b9dbe87db8b360ea749e92923a0f112c917bbdd2a59656f9"
 CONTEXT_ASSET = "mnemonic-context.json"
-CONTEXT_SHA256 = "2ca056b6b0bcb8c7a413c9200fd229b2c07a1d700c301b46617b3dbf76593f1d"
+CONTEXT_SHA256 = "f38e18ec77023bc29bb41c7bd64927249743dc6e83021a4aada9255d3d248a86"
 
 
 def mnemonic_target(conn, c):
@@ -280,6 +280,10 @@ def match_examples(conn, selected, data, *, context=False):
             raise ValueError(f"mnemonic target or wording changed for {c}")
         if "compoundReadings" in item:
             compounds[c] = item
+        elif row.get("inherited") and "kunReading" not in item:
+            # example() also requires this exact word and kana in the sound lesson.
+            on = katakana(item["targetReading"])
+            check_single_reading(conn, c, item, "on", on, on)
         else:
             # The same replacement set can contain standalone kanji and words with okurigana.
             stem, _, ending = item["kunReading"].partition(".")
