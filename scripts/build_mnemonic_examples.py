@@ -9,9 +9,9 @@ from pathlib import Path
 import sqlite3
 from zipfile import ZipFile
 
-from kanjidb import joyo_main_table, learner_vocabulary
-from scripts.build_card_vocabulary import (INPUTS, check_sources, compound_candidates, kun_candidates,
-                                           reading_offset)
+from kanjidb import joyo_main_table, learner, learner_explainer, learner_vocabulary
+from scripts.build_card_vocabulary import (HELD_KUN_PAIRS, INPUTS, check_sources, compound_candidates,
+                                           kun_candidates, reading_offset)
 from scripts.build_compound_reading_usage import current_pairs, RANK_LIMIT
 
 
@@ -267,19 +267,195 @@ ADDITIONS = {
 }
 
 
-def generate(conn, directory):
+# Recheck the donor separately. Its original words are absent from the six
+# ranked selections, and the learner DB may already contain their replacements.
+DONOR_MATCHES = {
+    "人": ("人", "ひと", "1580640", 1),
+    "休": ("休む", "やすむ", "1227560", 2),
+    "会": ("会う", "あう", "1198180", 1),
+    "先": ("先", "さき", "1387210", 3),
+    "内": ("内側", "うちがわ", "1458770", 1),
+    "前": ("前", "まえ", "1392580", 1),
+    "力": ("力", "ちから", "1554820", 1),
+    "北": ("北", "きた", "1520670", 1),
+    "南": ("南", "みなみ", "1459870", 1),
+    "口": ("口", "くち", "1275640", 1),
+    "古": ("古い", "ふるい", "1265070", 1),
+    "同": ("同じ", "おなじ", "1451750", 1),
+    "国": ("国", "くに", "1592250", 1),
+    "土": ("土", "つち", "1445270", 1),
+    "売": ("売る", "うる", "1473950", 1),
+    "外": ("外", "そと", "1203250", 1),
+    "多": ("多い", "おおい", "1407460", 1),
+    "夜": ("夜", "よる", "1536350", 1),
+    "大": ("大きい", "おおきい", "1588880", 1),
+    "学": ("学ぶ", "まなぶ", "1206530", 1),
+    "寺": ("寺", "てら", "1315240", 1),
+    "小": ("小さい", "ちいさい", "1347750", 1),
+    "少": ("少ない", "すくない", "1348910", 1),
+    "山": ("山", "やま", "1302680", 1),
+    "川": ("川", "かわ", "1390020", 1),
+    "年": ("年", "とし", "1468060", 1),
+    "広": ("広い", "ひろい", "1278410", 1),
+    "店": ("店", "みせ", "1582120", 1),
+    "弱": ("弱い", "よわい", "1324520", 1),
+    "強": ("強い", "つよい", "1236070", 1),
+    "待": ("待つ", "まつ", "1410590", 1),
+    "後": ("後ろ", "うしろ", "1269410", 1),
+    "心": ("心", "こころ", "1360480", 1),
+    "手": ("手", "て", "1327190", 1),
+    "新": ("新しい", "あたらしい", "1361490", 1),
+    "日": ("日", "ひ", "1463770", 1),
+    "明": ("明るい", "あかるい", "1532350", 1),
+    "暗": ("暗い", "くらい", "1154330", 1),
+    "書": ("書く", "かく", "1343950", 1),
+    "月": ("月", "つき", "1255430", 2),
+    "朝": ("朝", "あさ", "1428280", 1),
+    "東": ("東", "ひがし", "1447440", 1),
+    "林": ("林", "はやし", "1555440", 1),
+    "森": ("森", "もり", "1362490", 1),
+    "毛": ("毛", "け", "1533820", 2),
+    "水": ("水", "みず", "1371260", 1),
+    "海": ("海", "うみ", "1201190", 1),
+    "火": ("火", "ひ", "1193610", 1),
+    "玉": ("玉", "たま", "1240530", 1),
+    "生": ("生まれる", "うまれる", "1378690", 1),
+    "田": ("水田", "すいでん", "1371890", 1),
+    "目": ("目", "め", "1604890", 1),
+    "石": ("石", "いし", "1382440", 1),
+    "社": ("社", "やしろ", "1322660", 1),
+    "空": ("空", "から", "1245280", 1),
+    "羊": ("羊", "ひつじ", "1546490", 1),
+    "耳": ("耳", "みみ", "1317170", 1),
+    "西": ("西", "にし", "1380840", 1),
+    "見": ("見る", "みる", "1259290", 1),
+    "言": ("言う", "いう", "1587040", 1),
+    "話": ("話す", "はなす", "1562350", 1),
+    "読": ("読む", "よむ", "1456360", 1),
+    "貝": ("貝", "かい", "1203100", 1),
+    "買": ("買う", "かう", "1473740", 1),
+    "足": ("足", "あし", "1404630", 1),
+    "車": ("車", "くるま", "1323080", 1),
+    "近": ("近い", "ちかい", "1242130", 1),
+    "道": ("道", "みち", "1454080", 1),
+    "遠": ("遠い", "とおい", "1177800", 1),
+    "金": ("純金", "じゅんきん", "1341880", 1),
+    "銀": ("銀貨", "ぎんか", "1243450", 1),
+    "長": ("長い", "ながい", "1429750", 1),
+    "間": ("間隔", "かんかく", "1215380", 1),
+    "離": ("離す", "はなす", "1550830", 1),
+    "雨": ("雨", "あめ", "1171900", 1),
+    "雪": ("雪", "ゆき", "1386500", 1),
+    "電": ("電気", "でんき", "1443000", 1),
+    "食": ("食べる", "たべる", "1358280", 1),
+    "飲": ("飲む", "のむ", "1169870", 1),
+    "高": ("高い", "たかい", "1283190", 1),
+    "魚": ("魚", "さかな", "1578010", 1),
+    "鳥": ("鳥", "とり", "1430250", 1),
+}
+
+CONTEXT_MATCHES = {
+    "位": ("位", "くらい", "1155400", 3),
+    "免": ("免除", "めんじょ", "1533200", 1),
+    "凍": ("凍る", "こおる", "1593100", 1),
+    "分": ("分ける", "わける", "1503000", 1),
+    "刑": ("刑罰", "けいばつ", "1249780", 1),
+    "労": ("労働", "ろうどう", "1606450", 1),
+    "完": ("完成", "かんせい", "1211490", 1),
+    "射": ("射る", "いる", "1322180", 1),
+    "将": ("大将", "たいしょう", "1581510", 1),
+    "平": ("平面", "へいめん", "1507960", 1),
+    "弄": ("弄ぶ", "もてあそぶ", "1980760", 1),
+    "必": ("必然", "ひつぜん", "1487570", 1),
+    "応": ("応答", "おうとう", "1180000", 1),
+    "恐": ("恐怖", "きょうふ", "1236750", 1),
+    "恵": ("恵む", "めぐむ", "1250480", 1),
+    "我": ("自我", "じが", "1317460", 1),
+    "承": ("継承", "けいしょう", "1251780", 1),
+    "拝": ("拝む", "おがむ", "1472230", 1),
+    "挙": ("挙手", "きょしゅ", "1232570", 1),
+    "杯": ("祝杯", "しゅくはい", "1337510", 1),
+    "桃": ("桃", "もも", "1448290", 1),
+    "植": ("植える", "うえる", "1357250", 1),
+    "殿": ("宮殿", "きゅうでん", "1228470", 1),
+    "泉": ("泉", "いずみ", "1390780", 1),
+    "献": ("献上", "けんじょう", "1258440", 1),
+    "真": ("真偽", "しんぎ", "1363520", 1),
+    "矛": ("矛", "ほこ", "1603450", 1),
+    "秘": ("秘密", "ひみつ", "1484150", 1),
+    "筒": ("筒", "つつ", "1449590", 1),
+    "緩": ("緩める", "ゆるめる", "1214440", 1),
+    "肥": ("肥料", "ひりょう", "1484310", 1),
+    "臨": ("臨む", "のぞむ", "1555560", 2),
+    "蛮": ("蛮行", "ばんこう", "1482500", 1),
+    "討": ("討つ", "うつ", "1478010", 1),
+    "詮": ("詮索", "せんさく", "1392130", 1),
+    "誤": ("誤る", "あやまる", "1271300", 1),
+    "転": ("回転", "かいてん", "1199640", 1),
+    "載": ("載せる", "のせる", "1600270", 9),
+    "輩": ("同輩", "どうはい", "1453260", 1),
+    "込": ("込む", "こむ", "1593410", 1),
+    "那": ("刹那", "せつな", "1564500", 1),
+    "隔": ("隔てる", "へだてる", "1206360", 1),
+    "験": ("試験", "しけん", "1312350", 2),
+}
+
+CONTEXT_ADDITIONS = {
+    "侯": ("諸侯", "しょこう", "1344250", 1),
+    "僅": ("僅差", "きんさ", "1240760", 1),
+    "匿": ("隠匿", "いんとく", "1170790", 1),
+    "尉": ("大尉", "たいい", "1413030", 1),
+    "尿": ("尿意", "にょうい", "1828380", 1),
+    "帥": ("元帥", "げんすい", "1260890", 1),
+    "敏": ("機敏", "きびん", "1221170", 1),
+    "砲": ("大砲", "たいほう", "1415030", 1),
+    "篤": ("危篤", "きとく", "1218680", 1),
+    "胎": ("胎児", "たいじ", "1410980", 1),
+    "膳": ("配膳", "はいぜん", "1689750", 1),
+    "虜": ("捕虜", "ほりょ", "1514260", 1),
+    "途": ("途上", "とじょう", "1444870", 1),
+    "餓": ("飢餓", "きが", "1224090", 1),
+}
+
+
+def original_examples(directory):
+    path = learner.source_path(directory, "kanji-explanations.zip")
+    if learner.digest(path) != learner_explainer.DONOR_SHA256:
+        raise ValueError("unexpected donor digest")
+    with ZipFile(path) as archive:
+        return {c: r["example"] for c, r in learner_explainer.donor_records(archive).items()
+                if r.get("example")}
+
+
+def generate(conn, directory, *, context=False):
     joyo_main_table.verify_projection(conn)
     hashes = check_sources(conn, directory)
     base = Path(__file__).resolve().parents[1] / "data/learner"
     prior = learner_vocabulary.combined(
         conn, *((base / name).read_bytes() for name in learner_vocabulary.ALL_ASSETS))
-    if MATCHES.keys() & ADDITIONS.keys() or prior.keys() & ADDITIONS.keys():
-        raise ValueError("mnemonic addition conflicts with existing vocabulary")
-    selections = MATCHES | ADDITIONS
+    donor = original_examples(directory)
+    matches, additions = MATCHES, ADDITIONS
+    if context:
+        prior = learner_vocabulary.match_examples(
+            conn, prior, (base / learner_vocabulary.MATCH_ASSET).read_bytes())
+        matches, additions = CONTEXT_MATCHES | DONOR_MATCHES, CONTEXT_ADDITIONS
+        if ((matches.keys() | additions.keys()) & (MATCHES.keys() | ADDITIONS.keys())
+                or not DONOR_MATCHES.keys() <= donor.keys() or CONTEXT_MATCHES.keys() & donor.keys()):
+            raise ValueError("conflicting mnemonic context selections")
+    if (prior.keys() & donor.keys() or additions.keys() & (prior.keys() | donor.keys() | matches.keys())
+            or not matches.keys() <= (prior.keys() | donor.keys())):
+        raise ValueError("mnemonic choices conflict with existing vocabulary")
+    selections = matches | additions
     pairs = {}
     for word, reading, entry, sense in selections.values():
+        if (word, reading) in HELD_KUN_PAIRS:
+            raise ValueError(f"held kun example for {word}")
         if pairs.setdefault((word, reading), (entry, sense)) != (entry, sense):
             raise ValueError(f"conflicting senses for shared word {word}")
+    for c, item in prior.items():
+        pair = item["word"], item["reading"]
+        if c not in selections and pair in pairs and pairs[pair] != (str(item["entryID"]), item["sense"]):
+            raise ValueError(f"conflicting senses for shared word {pair[0]}")
     with gzip.open(directory / INPUTS["compound-jmdict-permitted-pairs"]) as xml:
         eligible = current_pairs(xml, pairs, with_locators=True, preferred_senses=pairs)
     if eligible != pairs:
@@ -304,7 +480,7 @@ def generate(conn, directory):
     for c, (word, reading, entry, sense) in sorted(selections.items()):
         pair = word, reading
         choices = [x for x in compound | kun if x[:3] == (c, word, reading)]
-        if (c in MATCHES and c not in prior) or len(choices) != 1 or len(rows[pair]) != 1 or not ranks[pair]:
+        if len(choices) != 1 or len(rows[pair]) != 1 or not ranks[pair]:
             raise ValueError(f"missing or ambiguous evidence for {c} in {word}")
         choice, = choices
         rt = choice[3]
@@ -321,12 +497,15 @@ def generate(conn, directory):
             item["compoundReadings"] = [x["rt"] for x in spans]
         else:
             item["kunReading"] = rt if word == c else rt + "." + word[1:]
-        if c in ADDITIONS and choice not in compound:
+        if c in additions and choice not in compound:
             raise ValueError(f"expected an attested compound for {c}")
         reference, selector, revision = learner_vocabulary.mnemonic_target(conn, c)
-        previous = [prior[c]["word"], prior[c]["reading"]] if c in MATCHES else None
+        old = donor.get(c) or prior.get(c)
+        previous = [old["word"], old["reading"]] if old else None
         result[c] = dict(previous=previous, reference=reference, selector=selector,
                          textRevision=revision, example=item)
+        if c in donor:
+            result[c]["inherited"] = True
     return {"sources": hashes, "characters": result}
 
 
@@ -344,6 +523,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("database", type=Path)
     parser.add_argument("directory", type=Path)
+    parser.add_argument("--context", action="store_true", help="rebuild mnemonic-context.json")
     args = parser.parse_args()
     with closing(sqlite3.connect(args.database.resolve(strict=True).as_uri() + "?mode=ro", uri=True)) as conn:
-        print(serialize(generate(conn, args.directory)))
+        print(serialize(generate(conn, args.directory, context=args.context)))

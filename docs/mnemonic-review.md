@@ -126,12 +126,41 @@ The original evidence stays in the database. Each entry records the
 previous pair or `null` for a new slot. The builder checks this against
 the six vocabulary assets and verifies the approved reference, selector,
 text revision and word reading. Reassess the match whenever the story
-changes, even if its dictionary meaning stays the same. The selections leave
-sound lessons and donor examples alone. Reproduce the matches using the
+changes, even if its dictionary meaning stays the same. The first pass leaves
+sound lessons and donor examples alone.
+
+### Checking the inherited words against the current stories
+
+The [second pass](../data/learner/mnemonic-context.json) revisits 82 inherited
+examples and 43 ranked choices, and adds 14 first examples. Read the story
+before selecting a reading. Then check the sense of the word with that reading.
+
+| Cue in Reader | Earlier example | Selected example | What the learner can recover |
+| --- | --- | --- | --- |
+| 目 peeking through a shutter | 目的 | 目（め） | An eye. The compound means “purpose.” |
+| 社 altar under the pines | 社会 | 社（やしろ） | A Shinto shrine. |
+| 間 sunlight between gateposts | 人間 | 間隔（かんかく） | The interval during which the light passes through. |
+| 空 carving a hole | 空気 | 空（から） | The empty space. The same spelling read そら means “sky.” |
+| 月 one full lunar cycle | 月曜 | 月（つき） | Sense 2 counts a month. Sense 1 names the moon. |
+| 休 cyclist leaning against a tree | 休日 | 休む（やすむ） | Sense 2 covers taking a break during a ride. |
+| 載 journal printing a report | 載る | 載せる（のせる） | The journal publishes it, JMdict 1600270 sense 9. The report itself appears in print, 載る. |
+| 那 shutters closing on the final sound | 旦那 | 刹那（せつな） | The entire word means an instant. 那 supplies the final な. |
+| 篤 horse refusing food | — | 危篤（きとく） | The compound describes a critical medical condition. |
+
+The spelling and reading are the only example fields sent to Reader. A pinned
+sense lets reviewers check a selection. A dictionary lookup may still show
+other senses. Leave sound lessons intact. For an inherited replacement,
+check the old pair against the donor archive before projection. During
+verification, reconstruct all 118 original pairs from unchanged examples
+and the recorded prior pairs and compare their digest with the donor pin.
+Each replacement still occupies one slot.
+
+Reproduce both passes using the
 [lexical archives](../README.md#vocabulary-on-the-kanji-card).
 
 ```sh
 python -m scripts.build_mnemonic_examples LEARNER.sqlite ARCHIVE_DIRECTORY | cmp - data/learner/mnemonic-examples.json
+python -m scripts.build_mnemonic_examples LEARNER.sqlite ARCHIVE_DIRECTORY --context | cmp - data/learner/mnemonic-context.json
 ```
 
 ### Reviewing the proposed replacement stories
@@ -296,28 +325,27 @@ forms and incorrect reading spans. It treats repeated shapes such as
 the two 幺 in 幾 as separate occurrences. A small number of bound strokes
 is a reason to read a scene, not grounds to reject it.
 
-| Full English corpus | Approved | With all proposals |
-| --- | ---: | ---: |
-| Stories | 3,136 | 3,136 |
-| Cited component occurrences | 5,855 | 6,045 |
-| Distinct visual labels | 285 | 330 |
-| Cues with a meaning on the same group in Reader | 1,035 | 1,082 |
-| Strokes covered out of 35,140 | 23,514 | 24,753 |
-| Stories with less than a quarter of the drawing bound | 78 | 4 |
+| Current English corpus | Approved |
+| --- | ---: |
+| Stories | 3,636 |
+| Cited component occurrences | 8,198 |
+| Distinct visual labels | 908 |
+| Cues with a meaning on the same group in Reader | 1,269 |
+| Strokes covered out of 41,787 | 41,117 |
+| Stories with less than a quarter of the drawing bound | 0 |
 
-The current approved corpus has 2,928 targets in the pinned KANJIDIC2
-2026-332 XML. For these the report resolves the exact English gloss.
-It preserves the citations for 138 earlier KANJIDIC2 targets, two Kanji
-Alive targets, 67 Kanjipedia targets and one Nipponica target. These
-208 require checking against their own editions. A gloss at the same
-position in a different edition cannot verify the original wording.
+The audit resolves 3,408 targets in the pinned KANJIDIC2 2026-332 XML.
+It preserves citations for 137 earlier KANJIDIC2 targets, two Kanji Alive
+targets, 88 Kanjipedia targets and one Nipponica target. These 228 require
+checking against their own editions. A gloss at the same position in a
+different edition cannot verify the original wording.
 
-The 1,748 examples use 1,681 distinct spelling and reading pairs. Each
+The 1,762 examples use 1,701 distinct spelling and reading pairs. Each
 pair has an eligible JMdict entry and one matching JmdictFurigana row.
-For 1,630 cards we also verified the exact selected entry and sense,
-furigana row number, kana and offset. The 118 inherited examples have
-whole-word checks only. A valid pair can still illustrate the wrong sense.
-The counts above describe an automated screen, not editorial approval.
+For 1,726 cards we also verified the exact selected entry and sense,
+furigana row number, kana and offset. The 36 unchanged inherited examples
+have whole-word checks only. A valid pair can still illustrate the wrong
+sense. A reviewer must compare the word with the scene.
 
 ### Reading the scenes flagged by the drawing check
 
@@ -444,8 +472,9 @@ A character can support several useful stories. [WaniKani’s 断 lesson](https:
 emphasizes cutting off, which fits 断つ. Reader’s example is 断る. We kept
 the rice and ax, then made the diner refuse the offer to cut the rice ball.
 [WaniKani’s 分 lesson](https://www.wanikani.com/kanji/分) leads with “part”.
-For 分かる, the knife still marks eight equal parts, but the learner can now
-explain why four of them make half the pie.
+In the current scene the knife divides a pizza into eight wedges. Reader
+now shows 分ける（わける）, the action that gives each friend a part.
+The earlier example 分かる（わかる）means “to understand.”
 
 The [December 12 review](../data/coverage/mnemonic-kun-meaning-review-2026-12-12.json)
 records the 13 revised stories, exact KANJIDIC2 meanings and word sense

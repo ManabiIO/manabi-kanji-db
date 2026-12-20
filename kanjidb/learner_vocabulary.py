@@ -1,4 +1,4 @@
-"""Project attested Jōyō words into vacant vocabulary slots on learner cards."""
+"""Project attested Jōyō words into learner cards and check scene-specific replacements."""
 from __future__ import annotations
 
 import hashlib
@@ -23,7 +23,7 @@ ADDITIONAL_KUN_ASSET = "card-vocabulary-additional-kun.json"
 ADDITIONAL_KUN_SHA256 = "2b8a5cd38b207d66bdd1494687db317e74cca922aef6598b99017d57c883d3cc"
 ALL_ASSETS = (*ASSETS, ADDITIONAL_KUN_ASSET)
 MODES = ("kun", "standalone", "compound", "expanded", "additional_kun")
-# Preserve all 118 existing vocabulary slots, including whole-word readings.
+# Verify all 118 original slots before any scene-specific replacements.
 INHERITED_SHA256 = "cdef1ed568eb4382e3a902b5fe312cb29d121f7c1ea3c3fac97b7481d2b58141"
 COUNT_FIELDS = ("cardVocabularyExamples", "joyoCardVocabularyAdditions")
 
@@ -205,10 +205,15 @@ def example(record, item):
 
 
 def counts(inherited, selected):
-    digest = hashlib.sha256(json.dumps(inherited, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+    """Reassemble the original donor from untouched slots and pinned previous pairs."""
+    if inherited.keys() & selected.keys():
+        raise ValueError("duplicate inherited card vocabulary")
+    replaced = {c: item["inheritedExample"] for c, item in selected.items() if "inheritedExample" in item}
+    original = json.dumps(inherited | replaced, sort_keys=True, ensure_ascii=False).encode()
+    digest = hashlib.sha256(original).hexdigest()
     if digest != INHERITED_SHA256:
         raise ValueError("inherited card vocabulary differs from the pinned donor")
-    return {"cardVocabularyExamples": len(inherited) + len(selected), "joyoCardVocabularyAdditions": len(selected)}
+    return {"cardVocabularyExamples": len(inherited) + len(selected), "joyoCardVocabularyAdditions": len(selected) - len(replaced)}
 
 
 def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None, expanded_data=None,
@@ -232,6 +237,8 @@ def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None, 
 
 MATCH_ASSET = "mnemonic-examples.json"
 MATCH_SHA256 = "982a078a9ffefca7b9dbe87db8b360ea749e92923a0f112c917bbdd2a59656f9"
+CONTEXT_ASSET = "mnemonic-context.json"
+CONTEXT_SHA256 = "2ca056b6b0bcb8c7a413c9200fd229b2c07a1d700c301b46617b3dbf76593f1d"
 
 
 def mnemonic_target(conn, c):
@@ -247,9 +254,10 @@ def mnemonic_target(conn, c):
     return rows[0]
 
 
-def match_examples(conn, selected, data):
+def match_examples(conn, selected, data, *, context=False):
     """Check the previous slot and exact approved scene before applying each example."""
-    if not isinstance(data, bytes) or hashlib.sha256(data).hexdigest() != MATCH_SHA256:
+    pin = CONTEXT_SHA256 if context else MATCH_SHA256
+    if not isinstance(data, bytes) or hashlib.sha256(data).hexdigest() != pin:
         raise ValueError("mnemonic example evidence digest mismatch")
     evidence = json.loads(data)
     check_sources(conn, evidence)
@@ -257,7 +265,12 @@ def match_examples(conn, selected, data):
     for c, row in evidence["characters"].items():
         prior = selected.get(c)
         item = row["example"]
-        if row["previous"] is None:
+        if row.get("inherited"):
+            if not context or c in selected or not row["previous"]:
+                raise ValueError(f"wrong inherited example slot for {c}")
+            word, reading = row["previous"]
+            item = item | {"inheritedExample": {"word": word, "reading": reading}}
+        elif row["previous"] is None:
             if c in selected or "compoundReadings" not in item:
                 raise ValueError(f"mnemonic compound needs a vacant slot for {c}")
         elif (not prior or not ("compoundReadings" in prior or "kunReading" in prior)
@@ -284,17 +297,23 @@ def install(conn, root):
     files = {name: (root / "data/learner" / name).read_bytes() for name in ALL_ASSETS}
     selected = combined(conn, *(files[name] for name in ALL_ASSETS))
     conn.executemany("INSERT INTO asset VALUES (?,?)", files.items())
-    data = (root / "data/learner" / MATCH_ASSET).read_bytes()
-    conn.execute("INSERT INTO asset VALUES (?,?)", (MATCH_ASSET, data))
-    return match_examples(conn, selected, data)
+    for name in (MATCH_ASSET, CONTEXT_ASSET):
+        data = (root / "data/learner" / name).read_bytes()
+        conn.execute("INSERT INTO asset VALUES (?,?)", (name, data))
+        selected = match_examples(conn, selected, data, context=name == CONTEXT_ASSET)
+    return selected
 
 
 def project(records, selected):
     inherited = {c: r["example"] for c, r in records.items() if r.get("example") is not None}
+    for c, item in selected.items():
+        if "inheritedExample" in item:
+            if inherited.pop(c, None) != item["inheritedExample"]:
+                raise ValueError(f"wrong inherited example for {c}")
+        elif c in inherited or c not in records:
+            raise ValueError(f"card vocabulary needs a vacant slot for {c}")
     result = counts(inherited, selected)
     for c, item in selected.items():
-        if c in inherited or c not in records:
-            raise ValueError(f"card vocabulary needs a vacant slot for {c}")
         records[c]["example"] = example(records[c], item)
     return result
 
@@ -305,9 +324,12 @@ def verification_inputs(conn, manifest):
         SELECT name, CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END
         FROM asset WHERE name IN ({slots})
     """, ALL_ASSETS))
+    overlays = dict(conn.execute("""
+        SELECT name, CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END
+        FROM asset WHERE name IN (?,?)
+    """, (MATCH_ASSET, CONTEXT_ASSET)))
     if ASSET not in files:
-        if (files or any(k in manifest for k in COUNT_FIELDS)
-                or conn.execute("SELECT 1 FROM asset WHERE name=?", (MATCH_ASSET,)).fetchone()):
+        if files or overlays or any(k in manifest for k in COUNT_FIELDS):
             raise ValueError("missing card vocabulary evidence")
         return None
     for mode, name in zip(MODES, ALL_ASSETS[1:], strict=True):
@@ -316,8 +338,10 @@ def verification_inputs(conn, manifest):
     selected = combined(conn, *(files.get(name) for name in ALL_ASSETS))
     if any(type(manifest.get(k)) is not int for k in COUNT_FIELDS):
         raise ValueError("missing card vocabulary counts")
-    match = conn.execute("""
-        SELECT CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END
-        FROM asset WHERE name=?
-    """, (MATCH_ASSET,)).fetchone()
-    return match_examples(conn, selected, match[0]) if match else selected
+    if MATCH_ASSET in overlays:
+        selected = match_examples(conn, selected, overlays[MATCH_ASSET])
+    if CONTEXT_ASSET in overlays:
+        if MATCH_ASSET not in overlays:
+            raise ValueError("mnemonic context requires earlier matches")
+        selected = match_examples(conn, selected, overlays[CONTEXT_ASSET], context=True)
+    return selected
