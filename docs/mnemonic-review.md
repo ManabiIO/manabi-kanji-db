@@ -244,22 +244,23 @@ character and locale so the learner still gets a single story.
 
 ### Check the drawing and the Japanese usage
 
-* In 嫌 the two short strokes at the top right point inward. KanjiVG
-  calls this group a variant of 八. The eyebrows in the scene suggest
-  the slant. Only the woman and the two vertical chopsticks get labels.
-  In 頂, follow the rope down from the horizontal ledge. Its hook is at
-  the bottom of the second stroke.
-* In 筋 check the six strokes of 肋 against the ribs that hurt when the
-  narrator laughs. In 管 the official directing the water uses all eight
-  strokes of 官. In 籍 the farmer’s plow is 耒, with six strokes. A tree
-  label would explain only four of them.
+* In 嫌, check the whole 兼 on the right. Juggling two jobs
+  concurrently explains the woman’s frown. In 頂, the last city
+  block gives the hiker a starting point. His head clears the fog
+  at the summit.
+* In 筋 check the six strokes of 肋 against the rib braced against
+  bamboo. In 管 the bureaucrat controlling the irrigation uses all
+  eight strokes of 官. In 籍 the farmer’s plough is 耒, with six
+  strokes. A tree label would explain only four of them.
 * In 頃 the page shows the speaker as a baby, as in 子供の頃, “when I
   was a child.” JMdict 1579080 sense 1 distinguishes the suffix ごろ,
   as in 七時ごろ, “around seven o’clock.” For an approximate duration
   such as twenty minutes, use 二十分くらい.
-* In 璃, check the deep blue ring against 瑠璃, lapis lazuli. Both
-  characters select the stone. The rice field in 瑠 and the crossed
-  stitches in the open box in 璃 distinguish the two drawings.
+* Read 瑠璃 aloud as るり. The second kana belongs to 璃. Both
+  characters select lapis lazuli. In 瑠 the blue gem can detain
+  visitors at a display. In 璃 the rare beast is carved from the
+  blue gem and the necklace is jade. Check that a learner can tell
+  which material the compound names.
 
 ### When the smaller shape gives the wrong hint
 
@@ -270,30 +271,47 @@ to 頁. The seven-stroke 貝 inside it led to three shell stories. The
 reuse a single component for the full right side. We checked the extent of
 that component and chose our own cue from Japanese radical data.
 
-In the drafts, a beanbag hat covers the **head** in 頭. Three strokes on
-the front of a painted head reveal a familiar **face** in 顔. A low roof
-leaves a mark just above the eyebrows on the **forehead** in 額. In 顎
-both mouths on the puppet’s head snap shut on one **jaw**. Check both
-口 occurrences separately.
+In 頭 a burst beanbag spills beans on your **head**. In 顔 a lad
+lifts his head so a painter can sketch his **face**. In 額 a visitor
+bumps his **forehead**. In 顎 shouting through twin megaphones makes
+you jut out your **jaw**. Check the whole 咢 on the left of 顎.
 
 The “head” label selects one of two meanings in row 280 of
 [Kanji Alive’s Japanese Radicals](https://kanjialive.com/credits/)
 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 [Unicode radical 181](../sources/CJKRadicals-17.0.0.txt) maps ⾴ to 頁.
 KANJIDIC2 gives “page” and “leaf” for the standalone character. The
-drafts use “head” 22 times, including all 13 occurrences where Reader
-already displays that meaning. In 頃, 須, 顕 and 類 a page does useful
-work. Hold the page up to the sun in 顕 to see a watermark appear.
+stories use “head” in 題 for the position of the debate topic at
+the head of the agenda. In 頃, 顕 and 類 a page does useful work.
+Clip the page to a rack in direct sun in 顕 to see letters appear.
 These fictional uses do not determine a component’s historical role.
 
 **王 and 玉.** The lessons from [WaniKani on 理](https://www.wanikani.com/kanji/理) and
 [現](https://www.wanikani.com/kanji/現) use the standalone 王 cue.
-Reader already explains the jade connection on both cards. The drafts
-retain 王 as drawn and use the 玉 label only on specific groups where
-the Japanese source records 玉 as the original form. In 班 a camp squad
-identifies its knife by two jade inlays. In 斑 two jade tiles frame
-letters on a sign. One has a permanent dark spot. Highlight the two
-four-stroke groups separately and check what stands between them.
+Reader explains the jade connection on both cards. Check the drawn
+王 against the exact group with `original="玉"` in KanjiVG. Some
+stories select that original form through an explicit crosswalk.
+A group’s original form alone cannot tell us which story to use.
+
+* Compare 珀 and 皇 with their answers hidden. Both contain 王 and 白.
+  In 珀 the white jade tray brings out the color of the amber. In 皇
+  the white robe is above the king. The emperor wears it.
+* In 班 a camp squad recognizes its knife by two jade inlays.
+  In 斑 two jade plaques frame letters. A smudge rubs off, while
+  the spot stays. Highlight the two groups separately and check
+  what stands between them.
+* Compare 琥珀, 珊瑚 and 瑪瑙 in pairs. The jade clasp frames an
+  amber tiger. The foreign divers bring branching coral. The horse
+  splits a pebble to expose bands of agate. Hide the material name
+  and use the color, shape or texture to recover it.
+* In 環 a ring slips off a finger. In 璧 protect a flat ring of
+  jade from scratches. Check the flat shape against the selected
+  Kanjipedia sense before shortening the scene.
+
+The corpus report lists `meaningConflicts` when a story uses “king”
+on a 王 group Reader explains as jade or “page” on a 頁 group it
+explains as head. Compare the exact group ID. A sound clue or a
+meaning on a different group gives no reason to change the story.
 
 ### Recognizing a whole jar or a whole ghost
 

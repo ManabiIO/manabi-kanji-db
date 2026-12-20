@@ -779,6 +779,45 @@ class CorpusScreenTests(unittest.TestCase):
         self.assertEqual(report["withMatchingGroupMeaning"], 1)
         self.assertEqual((report["distinctLabels"], report["cues"]), (1, 2))
 
+    def test_conflicts_require_a_meaning_on_the_bound_group(self):
+        for form, nickname, meaning in (("王", "king", "jade; precious stone"), ("頁", "page", "head")):
+            with self.subTest(form=form):
+                for group in self.record["groups"]:
+                    group["attributes"]["element"] = form
+                self.record["components"][0]["label"] = meaning
+                bindings = [("l", form, ""), ("r", form, "")]
+
+                def report(left):
+                    card = describe_card(self.record, bindings, [(left, left), (nickname, nickname)])
+                    return summarize([card | {"target": {"source": EDITION}}])["meaningConflicts"]
+
+                self.assertEqual(report(nickname), [
+                    dict(character="林", group="l", cue=nickname, meaning=meaning)
+                ])
+                # The other occurrence has only sound evidence.
+                self.assertEqual(report(meaning.split(";")[0]), [])
+        self.assertEqual(summarize([self.card])["meaningConflicts"], [])  # tree and wood
+
+    def test_material_and_head_cues_keep_the_drawn_form(self):
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        directory = Path(__file__).resolve().parents[1] / "content/stories/en"
+        for chars, form, label, cue in (
+            ("琉瑠璃琥珀珊瑚瑪瑙瑕瑞環碧", "王", "visual-u7389-jade", "jade"),
+            ("皇主", "王", "visual-u738b-king", "king"),
+            ("題頭", "頁", "visual-u9801-head", "head"),
+            ("頃顕類", "頁", "visual-u9801-page", "page"),
+        ):
+            for c in chars:
+                with self.subTest(c=c):
+                    claim = load(directory / f"story-en-u{ord(c):x}.yaml")
+                    # A 玉 authored selector can explicitly map back to drawn 王.
+                    drawn = [(o["crosswalk"] or {}).get("fromCodepoint", f"U+{ord(o['authoredForm']):04X}")
+                             for o in claim["story"]["occurrences"] if o["labelClaim"] == label]
+                    self.assertEqual(drawn, [f"U+{ord(form):04X}"])
+                    self.assertRegex(claim["claimText"].casefold(), rf"\b{cue}\b")
+
     def test_small_boundaries_are_review_flags(self):
         self.assertEqual(summarize([self.card | {"boundStrokes": 2}])["belowQuarter"], [])
         self.assertEqual(summarize([self.card | {"boundStrokes": 1}])["belowQuarter"], ["林"])
