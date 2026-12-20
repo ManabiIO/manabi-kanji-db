@@ -23,7 +23,7 @@ from .validation import ID, SHA256, parse_reading_example_evidence
 from .yamlio import load
 
 DONOR_SHA256 = "707c16fb4fbf0ce4301052bdee86bf7effcd349c5006e7fd935e97062296134d"
-BLOCK_GLYPHS = 32
+BLOCK_GLYPHS = 128
 PREVIEW_FIELDS = {"Sound": "soundFamilyPreviews", "Meaning": "meaningFamilyPreviews"}
 
 
@@ -781,7 +781,19 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
     apply_history_selections(records, research, history_selections, include_claim_id=True)
     vocabulary_counts = learner_vocabulary.project(records, vocabulary) if vocabulary is not None else {}
     previews = select_family_previews(records, ranked_characters or set(), priority_characters=priority_characters)
-    for literal, record in sorted(records.items(), key=lambda item: ord(item[0])):
+    try:
+        radical_by_scalar = dict(conn.execute("SELECT scalar, radical_number FROM kanjidic_classical_radical").fetchall())
+    except sqlite3.OperationalError:
+        radical_by_scalar = {}
+
+    def _block_sort_key(item):
+        lit, rec = item
+        sc = ord(lit)
+        comps = rec.get("components") or []
+        lead = component_identity(comps[0]) if comps else ""
+        return (radical_by_scalar.get(sc, 999), lead, sc)
+
+    for literal, record in sorted(records.items(), key=_block_sort_key):
         record.pop("memoryAid", None)
         if literal in stories:
             text, bindings = stories[literal]

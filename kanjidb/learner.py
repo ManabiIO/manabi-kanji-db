@@ -240,11 +240,28 @@ def approved_projection(conn, review, metadata_references=()):
                                        "ORDER BY e.source_row,r.reading_ordinal"),
         "written_form_pair": "SELECT * FROM written_form_pair ORDER BY new_form,old_form",
     }
+    # Narrow lookup tables use WITHOUT ROWID covering PKs to avoid duplicate secondary index copies
+    # and turn PK joins (source, reference, story, claim_evidence) into single B-tree lookups.
+    # Wide tables (approved_claim) stay ROWID-backed so leaf pages do not bloat.
+    without_rowid_pks = {
+        "story": "PRIMARY KEY(claim_id)",
+        "story_occurrence": "PRIMARY KEY(claim_id,ordinal)",
+        "claim_evidence": "PRIMARY KEY(claim_id,reference_id,claim_field,support_type,selector)",
+        "source": "PRIMARY KEY(id)",
+        "reference": "PRIMARY KEY(id)",
+        "joyo_appendix_character": "PRIMARY KEY(character_literal,reading_id,spelling_offset)",
+        joyo_main_table.ENTRY_TABLE: "PRIMARY KEY(character_literal)",
+        "written_form_pair": "PRIMARY KEY(id)",
+    }
     for table, query in queries.items():
         parameters = (json.dumps(sorted(metadata_references)),) if table == "reference" else ()
         cursor = review.execute(query, parameters)
         columns = [col[0] for col in cursor.description]
-        conn.execute(f"CREATE TABLE {table} ({','.join(columns)})")
+        pk = without_rowid_pks.get(table)
+        if pk:
+            conn.execute(f"CREATE TABLE {table} ({','.join(columns)},{pk}) WITHOUT ROWID")
+        else:
+            conn.execute(f"CREATE TABLE {table} ({','.join(columns)})")
         conn.executemany(f"INSERT INTO {table} VALUES ({','.join('?' for _ in columns)})", cursor)
     conn.executescript("""
         CREATE UNIQUE INDEX claim_locale ON approved_claim(id,locale);
@@ -252,13 +269,9 @@ def approved_projection(conn, review, metadata_references=()):
         CREATE INDEX role_character ON approved_component_role(character_literal,role_kind);
         CREATE INDEX role_component ON approved_component_role(visible_form,role_kind);
         CREATE INDEX reading_example_character ON approved_reading_example(character_literal,word);
-        CREATE INDEX evidence_claim ON claim_evidence(claim_id);
-        CREATE INDEX reference_id ON reference(id);
-        CREATE UNIQUE INDEX story_identity ON story(claim_id);
-        CREATE UNIQUE INDEX story_binding ON story_occurrence(claim_id,ordinal);
-        CREATE INDEX appendix_glyph ON joyo_appendix_character(character_literal,reading_id);
+        CREATE INDEX appendix_reading_id ON official_joyo_appendix_reading(id);
         CREATE INDEX form_pair ON written_form_pair(new_form,old_form);
-        CREATE UNIQUE INDEX joyo_main_entry_character ON official_joyo_main_table_entry(character_literal);
+        CREATE INDEX form_pair_old ON written_form_pair(old_form,new_form);
     """ + joyo_main_table.READING_INDEX_DDL)
 
 
@@ -326,6 +339,8 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
             existing = conn.execute("SELECT data FROM asset WHERE name='NOTICE.txt'").fetchone()[0]
             conn.execute("UPDATE asset SET data=? WHERE name='NOTICE.txt'", (notice + b"\n\n" + existing,))
             conn.commit()
+            conn.execute("ANALYZE")
+            conn.execute("VACUUM")
             generation = digest(staged)
             manifest = compact_json({"generation": generation, "formatVersion": SCHEMA_VERSION, **info}).encode()
             conn.execute("INSERT INTO asset VALUES ('manifest.json',?)", (manifest,))

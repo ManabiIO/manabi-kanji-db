@@ -24,6 +24,14 @@ CREATE INDEX kanjidic_by_classical_radical ON kanjidic_classical_radical(radical
 """
 
 
+def strip_nulls(value):
+    if isinstance(value, dict):
+        return {k: strip_nulls(v) for k, v in value.items() if v is not None}
+    if isinstance(value, list):
+        return [strip_nulls(v) for v in value]
+    return value
+
+
 def compact_json(value):
     return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
 
@@ -115,7 +123,10 @@ def import_baseline(conn, archive: Path, display: dict, *, ranked_characters=Non
         if ranked_characters is not None and record["misc"]["frequency"] is not None:
             ranked_characters.add(literal)
         record.update(display.get(literal, {}))
-        raw = compact_json(record).encode("utf-8")
+        cleaned = strip_nulls(record)
+        if "readingMeaning" not in cleaned:
+            cleaned["readingMeaning"] = None
+        raw = compact_json(cleaned).encode("utf-8")
         packed = zlib.compress(raw, level=9, wbits=-15)
         conn.execute("INSERT INTO kanjidic_glyph VALUES (?,?,?)", (scalar, len(raw), packed))
         family = classical_radical(record)

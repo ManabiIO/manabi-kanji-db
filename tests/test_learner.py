@@ -297,7 +297,7 @@ class StandaloneDictionaryTests(unittest.TestCase):
                 groups = source_entry.findall("reading_meaning/rmgroup")
                 self.assertEqual(len(rm["groups"]), len(groups))
                 for actual, group in zip(rm["groups"], groups):
-                    self.assertEqual([(r["type"], r["onType"], r["status"], r["value"]) for r in actual["readings"]],
+                    self.assertEqual([(r["type"], r.get("onType"), r.get("status"), r["value"]) for r in actual["readings"]],
                                      [(r.get("r_type"), r.get("on_type"), r.get("r_status"), r.text)
                                       for r in group.findall("reading")])
                     self.assertEqual([(m["lang"], m["value"]) for m in actual["meanings"]],
