@@ -341,6 +341,27 @@ field sprouts human legs. A horn sweeps to the left through its hat.
 All ten strokes have a cue. Keep “ghost” as a fictional visual label in
 the soul stories, where it helps distinguish a visit from the dead.
 
+### Checking the order and number of shapes
+
+Cover the character and ask what to draw first. In 呆 the mouth gapes in
+amazement as the apples bite the tree. Drawing the mouth below the tree
+would give 杏, where an apricot goes from the tree into a mouth. Check
+the order even when the two stories use exactly the same labels.
+
+For repeated cues, follow each highlighted group to its actual strokes.
+
+| Drawing | What to check |
+| --- | --- |
+| 形 | The first 干 covers strokes 1–3. KanjiVG marks the other 干 as partial. It contains only stroke 4, a vertical line. Leave that stroke unlabeled. The clay dries once and 彡 supplies the brush hair. |
+| 栞 | Two complete 干 groups cover strokes 1–3 and 4–6 above 木. A pair of dry maple leaves becomes a bookmark. |
+| 衷 | The first part of 衣 contains one stroke. Keep it with the remaining part of the same garment. |
+| 晶 and 唱 | Three suns appear in the crystal. In the chant, the mouth replaces one sun and the two remaining suns mark morning and afternoon. |
+
+The validator and the learner audit check for a single partial stroke
+bound as an additional copy of a complete multi-stroke form. Check the
+descendants of an SVG group even if the group itself has no direct strokes.
+Groups marked with `part` are handled together by the split-component check.
+
 ### Screening every English story
 
 After validating the repository and qualifying the learner database, run
@@ -366,10 +387,10 @@ is a reason to read a scene, not grounds to reject it.
 | Current English corpus | Approved |
 | --- | ---: |
 | Stories | 3,636 |
-| Cited component occurrences | 8,198 |
+| Cited component occurrences | 8,197 |
 | Distinct visual labels | 908 |
 | Cues with a meaning on the same group in Reader | 1,269 |
-| Strokes covered out of 41,787 | 41,117 |
+| Strokes covered out of 41,787 | 41,116 |
 | Stories with less than a quarter of the drawing bound | 0 |
 
 The audit resolves 3,408 targets in the pinned KANJIDIC2 2026-332 XML.

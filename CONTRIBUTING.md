@@ -35,6 +35,9 @@ a split KanjiVG component, but count parts with the same element and number
 as one object. In 嗅 the final dot completes one dog. In 林 each tree has its
 own complete group. Check `splitCountWarnings` in the corpus audit for possible
 overcounts and compare similar characters with the target word hidden.
+Check partial groups separately. In 形 the second group named 干 is a
+single vertical stroke. In 栞 both groups are complete. See the
+[worked comparison](docs/mnemonic-review.md#checking-the-order-and-number-of-shapes).
 
 Specify the target language and reader locale separately. An English explanation can describe Japanese using Japanese-language evidence. When translating, identify the exact revision of the localized text you translated. A change to that text requires a stale designation until the translation is checked again. Independently authored localized wording has its own revision history.
 
