@@ -380,6 +380,18 @@ bound as an additional copy of a complete multi-stroke form. Check the
 descendants of an SVG group even if the group itself has no direct strokes.
 Groups marked with `part` are handled together by the split-component check.
 
+### Shortening a scene
+
+Hide the answer and check what explains it. On 酔, a drunk friend counts
+ten jars when there are only nine. Keep the painted jar on the apron. It
+explains the extra count. On 確, keep the click when the bird taps a grape.
+That sound confirms the fruit is made of stone.
+
+Check the number of objects before cutting repeated words. In 州, three
+separate ink drops mark a map along a single river. The six stroke groups
+supply four objects. In 歪, the two parts of 正 give one instruction to
+correct the warped shelf. In 灌, two hungry mouths open under one bird.
+
 ### Screening every English story
 
 After validating the repository and qualifying the learner database, run
@@ -395,6 +407,14 @@ approved text, target citation, drawing groups, labels, uncovered strokes
 and example if present. A replacement appears alongside the approved
 scene. For both versions, compare the fictional label with the same
 group’s meaning when Reader supplies one.
+
+Use `over24Words` to find the longest scenes first. The per-story
+`length` field reports whitespace-separated words, visible objects and
+the suggested maximum from the [editorial guide](../CONTRIBUTING.md#style-guide-for-concise-memorable-stories).
+The `aboveSuggestedMaximum` count uses 14 words for one or two objects
+and 18 for three or four. The guide sets no maximum for five or more.
+These flags prompt a recall check. Keep details that distinguish a
+meaning or account for a visible shape.
 
 The screen checks for empty or duplicate scenes, the answer character
 in the story, missing or split groups, strokes bound twice, mismatched
