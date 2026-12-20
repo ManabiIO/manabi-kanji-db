@@ -85,6 +85,30 @@ class RevisionIntegrityTests(unittest.TestCase):
             validate_claim(claim, self.root / f"{claim['id']}.yaml", self.refs)
         _validate_claim_graph(self.root, list(claims), self.refs, self.imported, [])
 
+    def test_pr_number_does_not_establish_independence(self):
+        for alias in ("author", " AUTHOR  (PR #123)", "Author (pr# 1) (PR #2)", "(PR #3)"):
+            with self.subTest(alias=alias):
+                self.label["review"]["reviewer"] = alias
+                with self.assertRaisesRegex(ValidationError, "review.reviewer"):
+                    validate_claim(self.label, self.root / "label.yaml", self.refs)
+        self.label["review"]["reviewer"] = "Reviewer (PR #123)"
+        validate_claim(self.label, self.root / "label.yaml", self.refs)
+
+    def test_legacy_exception_cannot_be_reused_after_an_edit(self):
+        from kanjidb.validation import legacy_review_digest
+
+        self.label["review"]["reviewer"] = "Author (PR #1)"
+        legacy = {"label": legacy_review_digest(self.label, "old")}
+        for field in ("review", "text", "dependency"):
+            claim = copy.deepcopy(self.label)
+            if field == "review":
+                claim["review"]["reviewer"] = "Author (PR #2)"
+            elif field == "text":
+                claim["claimText"] = "Another label"
+            with self.subTest(field=field), self.assertRaisesRegex(ValidationError, "review.reviewer"):
+                validate_claim(claim, self.root / "label.yaml", self.refs, legacy=legacy,
+                               fingerprints={"label": "new" if field == "dependency" else "old"})
+
     def test_story_target_resolves_exact_english_xml_position(self):
         xml = ET.fromstring("""<kanjidic2><character><literal>泳</literal><reading_meaning>
             <rmgroup><meaning m_lang="fr">nager</meaning><meaning m_lang="en">swim</meaning></rmgroup>

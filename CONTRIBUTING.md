@@ -30,6 +30,12 @@ For worked examples and the editorial recall check, see the [mnemonic review gui
 
 For a new visual nickname, cite the Japanese glyph and exact occurrence that makes the name recognizable. For a mnemonic, choose a sourced meaning or reading, bind the labeled occurrences visible in the chosen glyph, and write a short scene that calls the target to mind. Credit its author and state whether it is original or adapted. Adaptations require a compatible grant and precise attribution. An original story has no external source for its fictional events. Do not copy scenes or signature hooks from competing mnemonic products. Make the visible cue lead to the selected target, and keep a meaning story distinct from reading support and etymology. The story should rely on the actual bound occurrences, including repeated or nested groups. Review the completed text with its exact source selector and occurrence bindings before approval.
 
+Check the number of objects against the drawing. Keep all stroke bindings for
+a split KanjiVG component, but count parts with the same element and number
+as one object. In 嗅 the final dot completes one dog. In 林 each tree has its
+own complete group. Check `splitCountWarnings` in the corpus audit for possible
+overcounts and compare similar characters with the target word hidden.
+
 Specify the target language and reader locale separately. An English explanation can describe Japanese using Japanese-language evidence. When translating, identify the exact revision of the localized text you translated. A change to that text requires a stale designation until the translation is checked again. Independently authored localized wording has its own revision history.
 
 ## Mnemonic editorial rubric
@@ -58,6 +64,12 @@ revisions and hashes of its description and media references in
 those pins when the source changes.
 
 A different reviewer checks the cited evidence, Japanese applicability, rights, and usefulness of the actual wording. Record the reviewed revisions, date, reviewer identity and type, decision, and reason. Identify automated or agent review explicitly. Reassess approvals when the facts, evidence, labels, or text they depend on change.
+
+Record the reviewer’s identity separately from the PR number. The frozen
+`data/coverage/legacy-review-identities.json` records the unresolved identities
+from the earlier editorial passes. Each entry covers only the exact old claim,
+review metadata and dependency fingerprint. Never add to it or regenerate it
+when editing a claim. Record an independent review on the changed claim instead.
 
 After an independent review approves a claim, record its exact fingerprint in `data/reviewed-claim-revisions.yaml` alongside the claim update. Compute it with `kanjidb.validation.claim_review_fingerprint`, passing the reviewed claim, claims by ID, registered references by ID, and imported structures by ID. The fingerprint binds the wording, citations, selectors, and any source text and labeled occurrences used by the claim. A change to those inputs requires a fresh review for each affected approved claim. While that review is pending, use `status: stale` and retain the historical review record. Rebuilding or importing claims does not renew approval.
 
