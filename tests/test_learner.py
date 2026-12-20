@@ -18,6 +18,21 @@ from kanjidb.learner_kanjidic import character_record
 
 
 class StandaloneDictionaryTests(unittest.TestCase):
+    def test_explainer_block_preserves_reader_payload(self):
+        # Reader decodes required evidence fields and uses the inline lists for
+        # full families. Test the exported bytes, including the 25th neighbor.
+        with ZipFile(learner.source_path(Path(__file__).resolve().parents[1], "kanji-explanations.zip")) as archive:
+            records = donor_records(archive)
+        entries = [(ord(c), records[c]) for c in "味海村"]
+        self.assertTrue(any(r.get("formationEvidence") for _, r in entries))
+        self.assertTrue(any(len(p["visibleRelated"]) > 24 for _, r in entries for p in r["components"]))
+        with closing(sqlite3.connect(":memory:")) as conn:
+            conn.executescript(SCHEMA)
+            write_block(conn, 1, entries)
+            raw = zlib.decompress(conn.execute("SELECT payload FROM explainer_block").fetchone()[0], -15)
+            for scalar, offset, size in conn.execute("SELECT scalar,byte_offset,byte_length FROM explainer_glyph"):
+                self.assertEqual(json.loads(raw[offset:offset + size]), records[chr(scalar)])
+
     def test_text_history_requires_matching_review_and_preserves_sound_family(self):
         root = Path(__file__).resolve().parents[1]
         selections = json.loads((root / "data/learner/history-selections.json").read_text())

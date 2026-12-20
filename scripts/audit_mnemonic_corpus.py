@@ -9,6 +9,7 @@ from contextlib import closing
 import gzip
 import hashlib
 import json
+import re
 from pathlib import Path
 import sqlite3
 from zipfile import ZipFile
@@ -72,6 +73,32 @@ def check_row(row, pair):
         raise ValueError(f"furigana does not reconstruct {pair}")
 
 
+def split_count_warnings(story, bindings):
+    """Flag explicit multiples of a single split shape for editorial review.
+
+    KanjiVG can interleave one shape with other strokes (犬 in 嗅). Its
+    parts share an element and number even across parents. Separate whole
+    occurrences, e.g. 木 in 林, remain independent.
+    """
+    forms = {}
+    for attributes, label in bindings:
+        forms.setdefault(attributes["element"], []).append((attributes, label))
+    warnings = []
+    for form, rows in forms.items():
+        if (len(rows) < 2 or not all(a.get("part") for a, _ in rows)
+                or len({a.get("number") for a, _ in rows}) != 1):
+            continue
+        for label in sorted({s for _, s in rows}):
+            # Exclude adjectives and numbers. In 齎 it is the chests that
+            # are counted in “two chests filled alike”.
+            if label in {"alike", "both", "two", "three", "equal"}:
+                continue
+            if re.search(r"\b(?:two|three|twin|second|another|pair of)\s+(?:\w+\s+){0,2}"
+                         + re.escape(label) + r"(?:s|es)?\b", story, re.I):
+                warnings.append((form, label))
+    return warnings
+
+
 def check_scene(card, drawing, seen):
     c = card["character"]
     normalized = " ".join(card["story"].casefold().split())
@@ -80,6 +107,9 @@ def check_scene(card, drawing, seen):
     seen.add(normalized)
     groups = {g["id"]: g for g in drawing["groups"]}
     bound_ids = {cue["group"] for cue in card["cues"]}
+    card["splitCountWarnings"] = split_count_warnings(card["story"], (
+        (groups[cue["group"]]["attributes"], cue["label"]) for cue in card["cues"]
+    ))
     bound = set()
     for cue in card["cues"]:
         g = groups[cue["group"]]
@@ -125,6 +155,7 @@ def summarize(cards):
                 boundStrokes=sum(r["boundStrokes"] for r in cards),
                 totalStrokes=sum(r["totalStrokes"] for r in cards),
                 belowQuarter=sorted(sparse),
+                splitCountWarnings=sorted(r["character"] for r in cards if r.get("splitCountWarnings")),
                 targetSources=dict(sorted(Counter(r["target"]["source"] for r in cards).items())))
 
 

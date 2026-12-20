@@ -239,7 +239,9 @@ CREATE VIEW approved_component_role AS
   FROM occurrence o
   CROSS JOIN structure s ON s.id=o.structure_id
   CROSS JOIN claim c ON c.subject_structure_id=o.structure_id AND c.subject_id=o.occurrence_id
-  JOIN localized_text t ON t.claim_id=c.id
+  -- Keep the claim lookup before localized_text. Otherwise SQLite can join
+  -- every occurrence to every non-stale translation during a full export.
+  CROSS JOIN localized_text t ON t.claim_id=c.id
   WHERE c.subject_type='occurrence' AND c.status='approved' AND c.review_state='approved'
     AND c.review_claim_revision=c.revision AND t.stale=0
     AND c.kind IN ('semantic-function', 'historical-phonetic', 'modern-japanese-sound');
@@ -265,6 +267,9 @@ def input_files(root: Path) -> list[Path]:
     paths.extend(codh_catalogue.input_paths(root))
     paths.extend(sorted((root / "content").rglob("*.yaml")))
     paths.extend(sorted((root / "data").rglob("*.yaml")))
+    legacy_reviews = root / "data/coverage/legacy-review-identities.json"
+    if legacy_reviews.is_file():
+        paths.append(legacy_reviews)
     paths.extend(sorted((root / "intake").rglob("*.yaml")))
     for pattern in ("*.jsonl", "*.json", "*.tsv", "*.txt"):
         paths.extend(path for path in sorted((root / "data" / "imports").rglob(pattern))

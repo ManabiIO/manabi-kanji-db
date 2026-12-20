@@ -175,7 +175,24 @@ def validate_registry(doc: Any, path: Path) -> tuple[dict[str, dict], dict[str, 
     return source_by_id, ref_by_id
 
 
-def validate_claim(doc: Any, path: Path, refs: dict[str, dict]) -> dict:
+# Frozen unresolved approvals on main, excluding independently rechecked stories.
+# Bind the entire record and its dependency fingerprint. A changed claim, label,
+# reference or reviewer cannot inherit an old identity exception.
+LEGACY_REVIEW_SHA256 = "4e819a3769d7a972861600433d499ad3d97aa23dc31bebc006f69d75bcedc5b6"
+
+
+def reviewer_identity(name: str) -> str:
+    name = " ".join(name.casefold().split())
+    return re.sub(r"(?:\s*\(\s*pr\s*#\s*\d+\s*\))+$", "", name).strip()
+
+
+def legacy_review_digest(claim: dict, fingerprint: str) -> str:
+    payload = json.dumps([claim, fingerprint], ensure_ascii=False, sort_keys=True, default=str)
+    return hashlib.sha256(payload.encode()).hexdigest()
+
+
+def validate_claim(doc: Any, path: Path, refs: dict[str, dict], *, legacy: dict | None = None,
+                   fingerprints: dict | None = None) -> dict:
     fields = {"id", "kind", "subject", "revision", "localizedRevision", "status", "claimText", "author", "license", "evidence", "review", "targetLanguage", "locale", "translationOf", "story"}
     exact_keys(doc, fields, path)
     cid = doc.get("id")
@@ -278,6 +295,13 @@ def validate_claim(doc: Any, path: Path, refs: dict[str, dict]) -> dict:
         need(review.get("claimRevision") == doc.get("revision"), path, "review.claimRevision", "approved review must bind the current claim revision")
         expected_source_revision = source_revision(evidence, refs)
         need(review.get("sourceRevision") == expected_source_revision, path, "review.sourceRevision", "approved review must bind the exact current evidence revisions")
+        author_id = reviewer_identity(author["name"])
+        reviewer_id = reviewer_identity(review["reviewer"])
+        need(author_id and reviewer_id, path, "review.reviewer", "missing reviewer or author identity")
+        if author_id == reviewer_id:
+            fingerprint = (fingerprints or {}).get(cid)
+            need(fingerprint and (legacy or {}).get(cid) == legacy_review_digest(doc, fingerprint),
+                 path, "review.reviewer", "a PR number does not identify a distinct reviewer")
     return doc
 
 
@@ -333,10 +357,19 @@ def load_reviewed_fingerprints(root: Path) -> dict[str, str]:
 def load_project(root: Path) -> tuple[list[dict], dict[str, dict], dict[str, dict]]:
     registry_path = root / "sources" / "registry.yaml"
     source_by_id, ref_by_id = validate_registry(load(registry_path), registry_path)
+    legacy_file = root / "data/coverage/legacy-review-identities.json"
+    legacy, fingerprints = {}, {}
+    if legacy_file.exists():
+        need(not legacy_file.is_symlink(), legacy_file, "$", "expected regular review snapshot")
+        raw = legacy_file.read_bytes()
+        need(hashlib.sha256(raw).hexdigest() == LEGACY_REVIEW_SHA256, legacy_file, "$",
+             "legacy review snapshot changed")
+        legacy = json.loads(raw)
+        fingerprints = load_reviewed_fingerprints(root)
     claims: list[dict] = []
     ids: set[str] = set()
     for path in sorted((root / "content").rglob("*.yaml")):
-        claim = validate_claim(load(path), path, ref_by_id)
+        claim = validate_claim(load(path), path, ref_by_id, legacy=legacy, fingerprints=fingerprints)
         need(claim["id"] not in ids, path, "id", f"duplicate claim id {claim['id']}")
         ids.add(claim["id"])
         claims.append(claim)
