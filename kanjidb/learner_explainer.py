@@ -24,18 +24,6 @@ from .yamlio import load
 
 DONOR_SHA256 = "707c16fb4fbf0ce4301052bdee86bf7effcd349c5006e7fd935e97062296134d"
 BLOCK_GLYPHS = 128
-MAX_INLINE_RELATED = 24
-_SVG_DEC_RE = re.compile(r"(\d+\.\d{2,})")
-DONOR_SKIP_ASSETS = frozenset({
-    "explanations.bin.deflate",
-    "manifest.json",
-    "README.md",
-    "coverage.json",
-    # Legacy donor build artifacts not used by runtime readers or license notices
-    "evidence/wiktionary-glyph-origin.json.gz",
-    "provenance/reviewed.json",
-    "provenance/HistoricalForms/commons-assets-provenance.json",
-})
 PREVIEW_FIELDS = {"Sound": "soundFamilyPreviews", "Meaning": "meaningFamilyPreviews"}
 
 
@@ -683,112 +671,11 @@ def connect_new_shapes(records, new_drawings):
             part["visibleRelated"] = [other for other in dict.fromkeys(neighbors) if other != literal]
 
 
-def _minimal_formation_evidence(record: dict) -> list[dict]:
-    """Keep only formationEvidence entries needed by supported_meaning_preview verification."""
-    raw_fe = record.get("formationEvidence") or []
-    if not raw_fe or record.get("conflict"):
-        return []
-    peer = record.get("character")
-    needed: set[tuple[str, str]] = set()
-    for part in record.get("components") or []:
-        if not part.get("strokes") or part.get("roles") != ["Meaning"]:
-            continue
-        label = family_preview_clue(peer, part, "Meaning")
-        if label and supported_meaning_preview(peer, record, part, label):
-            needed.add((part["shape"], label))
-    if not needed:
-        return []
-    kept = []
-    for ev in raw_fe:
-        if ev.get("status") != "supported" or ev.get("character") != peer:
-            continue
-        matched_claims = []
-        for claim in ev.get("claims") or []:
-            source = claim.get("source") or {}
-            rev = source.get("revisionID")
-            if type(rev) is not int or rev <= 0:
-                continue
-            url = f"https://en.wiktionary.org/w/index.php?title={quote(peer)}&oldid={rev}#Glyph_origin"
-            if (claim.get("changed") is False and "Meaning" in (claim.get("roles") or [])
-                    and claim.get("sourceGlossStatus") == "plain"
-                    and (claim.get("shape"), claim.get("sourceGloss")) in needed
-                    and source.get("character") == peer and ev.get("sourceURL") == url):
-                matched_claims.append({
-                    "shape": claim["shape"],
-                    "changed": False,
-                    "roles": ["Meaning"],
-                    "sourceGlossStatus": "plain",
-                    "sourceGloss": claim["sourceGloss"],
-                    "source": {"character": peer, "revisionID": rev},
-                })
-        if matched_claims:
-            kept.append({
-                "status": "supported",
-                "character": peer,
-                "sourceURL": ev["sourceURL"],
-                "claims": matched_claims,
-            })
-    return kept
-
-
-def _round_svg_path(path: str) -> str:
-    return _SVG_DEC_RE.sub(lambda m: f"{float(m.group(1)):.1f}".rstrip("0").rstrip("."), path)
-
-
-def _strip_explainer_nulls(value, *, keep_label: bool = False):
-    if isinstance(value, dict):
-        return {
-            k: _strip_explainer_nulls(v)
-            for k, v in value.items()
-            if v is not None or (keep_label and k == "label")
-        }
-    if isinstance(value, list):
-        return [_strip_explainer_nulls(v) for v in value]
-    return value
-
-
-def _compact_explainer_record(record: dict) -> dict:
-    """Trim build-only formationEvidence, round 0.01px SVG decimals, strip safe nulls, and cap inline neighbor lists."""
-    out = {k: _strip_explainer_nulls(v) for k, v in record.items() if k != "formationEvidence" and v is not None}
-    minimal_fe = _minimal_formation_evidence(record)
-    if minimal_fe:
-        out["formationEvidence"] = minimal_fe
-    for k in ("historicalForms", "histories"):
-        if out.get(k) == []:
-            out.pop(k, None)
-    strokes = out.get("strokes")
-    if isinstance(strokes, list) and strokes:
-        out["strokes"] = [
-            {**st, "path": _round_svg_path(st["path"])} if isinstance(st, dict) and isinstance(st.get("path"), str) else st
-            for st in strokes
-        ]
-    comps = record.get("components")
-    if isinstance(comps, list) and comps:
-        compact_comps = []
-        for comp in comps:
-            if not isinstance(comp, dict):
-                compact_comps.append(comp)
-                continue
-            c = _strip_explainer_nulls(comp, keep_label=True)
-            if isinstance(c.get("visibleRelated"), list) and len(c["visibleRelated"]) > MAX_INLINE_RELATED:
-                c["visibleRelated"] = c["visibleRelated"][:MAX_INLINE_RELATED]
-            if isinstance(c.get("related"), list) and len(c["related"]) > MAX_INLINE_RELATED:
-                c["related"] = c["related"][:MAX_INLINE_RELATED]
-            if isinstance(c.get("relatedByRole"), dict):
-                c["relatedByRole"] = {
-                    role: (vals[:MAX_INLINE_RELATED] if isinstance(vals, list) else vals)
-                    for role, vals in c["relatedByRole"].items()
-                }
-            compact_comps.append(c)
-        out["components"] = compact_comps
-    return out
-
-
 def write_block(conn, block_id, entries):
     raw = bytearray()
     positions = []
     for scalar, record in entries:
-        data = json.dumps(_compact_explainer_record(record), ensure_ascii=False, separators=(",", ":"), sort_keys=True).encode()
+        data = json.dumps(record, ensure_ascii=False, separators=(",", ":"), sort_keys=True).encode()
         positions.append((scalar, block_id, len(raw), len(data)))
         raw.extend(data)
     deflater = zlib.compressobj(level=9, wbits=-15)
@@ -810,9 +697,8 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
             # Preserve source/asset notices, the font and redistribution evidence.
             # The old compressed corpus would duplicate the new indexed payload.
             for name in sorted(archive.namelist()):
-                if name in DONOR_SKIP_ASSETS or (name.startswith("provenance/HistoricalForms/") and name.endswith(".svg")):
-                    continue
-                conn.execute("INSERT INTO asset VALUES (?,?)", (name, archive.read(name)))
+                if name not in {"explanations.bin.deflate", "manifest.json", "README.md", "coverage.json"}:
+                    conn.execute("INSERT INTO asset VALUES (?,?)", (name, archive.read(name)))
     holds = {}
     decisions, addendum = load_donor_review_decisions(root)
     claim_holds = decisions["holds"] + addendum["claimHolds"]
@@ -895,10 +781,11 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
     apply_history_selections(records, research, history_selections, include_claim_id=True)
     vocabulary_counts = learner_vocabulary.project(records, vocabulary) if vocabulary is not None else {}
     previews = select_family_previews(records, ranked_characters or set(), priority_characters=priority_characters)
-    try:
-        radical_by_scalar = dict(conn.execute("SELECT scalar, radical_number FROM kanjidic_classical_radical").fetchall())
-    except sqlite3.OperationalError:
-        radical_by_scalar = {}
+    # Keep nearby families in the same compressed block without trimming their
+    # ordered membership lists or changing the JSON decoded by Reader.
+    radical_by_scalar = {}
+    if conn.execute("SELECT 1 FROM sqlite_schema WHERE type='table' AND name='kanjidic_classical_radical'").fetchone():
+        radical_by_scalar = dict(conn.execute("SELECT scalar, radical_number FROM kanjidic_classical_radical"))
 
     def _block_sort_key(item):
         lit, rec = item

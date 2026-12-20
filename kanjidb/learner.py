@@ -262,14 +262,7 @@ def approved_projection(conn, review, metadata_references=()):
             conn.execute(f"CREATE TABLE {table} ({','.join(columns)},{pk}) WITHOUT ROWID")
         else:
             conn.execute(f"CREATE TABLE {table} ({','.join(columns)})")
-        if table == "approved_claim" and "review_source_revision" in columns:
-            # Build-time concatenated revision hashes are up to 4 KB/row; full per-claim citations
-            # remain in claim_evidence + reference + source, so omit this blob in the learner export.
-            rsr_idx = columns.index("review_source_revision")
-            rows = (tuple(None if i == rsr_idx else v for i, v in enumerate(row)) for row in cursor)
-            conn.executemany(f"INSERT INTO {table} VALUES ({','.join('?' for _ in columns)})", rows)
-        else:
-            conn.executemany(f"INSERT INTO {table} VALUES ({','.join('?' for _ in columns)})", cursor)
+        conn.executemany(f"INSERT INTO {table} VALUES ({','.join('?' for _ in columns)})", cursor)
     conn.executescript("""
         CREATE UNIQUE INDEX claim_locale ON approved_claim(id,locale);
         CREATE INDEX claim_character ON approved_claim(subject_literal,kind,locale);
