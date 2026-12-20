@@ -46,6 +46,39 @@ class CorpusScreenTests(unittest.TestCase):
                 self.assertIn(selector, claim["story"]["targetSelector"])
                 self.assertRegex(claim["claimText"].casefold(), recall)
 
+    def test_distinguish_partial_and_repeated_shapes_in_reviewed_stories(self):
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        directory = Path(__file__).resolve().parents[1] / "content/stories/en"
+        for c, forms in (("形", "干彡"), ("栞", "干干木"), ("呆", "口木"), ("杏", "木口"),
+                         ("晶", "日日日"), ("唱", "口日日"), ("卒", "亠人人十")):
+            with self.subTest(c=c):
+                claim = load(directory / f"story-en-u{ord(c):x}.yaml")
+                ordered = "".join(o["authoredForm"] for o in claim["story"]["occurrences"])
+                self.assertEqual(ordered, forms)
+                if c == "形":
+                    self.assertEqual(claim["story"]["occurrences"][0]["occurrence"], "kvg:05f62-g2")
+                    self.assertNotIn("dry again", claim["claimText"].casefold())
+                if c == "栞":
+                    self.assertRegex(claim["claimText"].casefold(), r"(two|pair of) dry leaves")
+                if c in "呆杏":
+                    text = claim["claimText"].casefold()
+                    self.assertEqual(text.index("mouth") < text.index("tree"), c == "呆")
+
+    def test_partial_stroke_is_not_a_second_full_shape(self):
+        left, right = self.record["groups"]
+        right["strokes"] = [4]
+        right["attributes"]["partial"] = "true"
+        card = self.card | {"boundStrokes": 5}
+        with self.assertRaisesRegex(ValueError, "partial stroke"):
+            check_scene(card, self.record, set())
+        # The same one-stroke piece is legitimate when bound alongside
+        # the rest of a split element (e.g. the first part of 衣 in 衷).
+        left["attributes"]["part"] = "2"
+        right["attributes"]["part"] = "1"
+        check_scene(card, self.record, set())
+
     def test_segment_count_is_not_component_count(self):
         from scripts.audit_mnemonic_corpus import split_count_warnings
 

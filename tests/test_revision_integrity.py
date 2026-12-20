@@ -249,6 +249,29 @@ class RevisionIntegrityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValidationError, r"story\.story\.occurrences\[0\]\.evidence\.selector"):
             self.validate_graph(self.story, self.label)
 
+    def test_partial_stroke_in_a_child_group_cannot_repeat_a_whole_cue(self) -> None:
+        self.story["status"] = "candidate"
+        self.occurrence["strokeIDs"] = ["s1", "s2", "s3"]
+        self.story["evidence"][1]["selector"] = "g1; strokes=s1,s2,s3"
+        fragment = self.occurrence | {"id": "g2", "sourceID": "g2", "strokeIDs": [],
+                                      "attributes": {"original": "水", "partial": "true"}}
+        child = self.occurrence | {"id": "g3", "sourceID": "g3", "parent": "g2", "strokeIDs": ["s4"]}
+        self.structure["occurrences"].extend((fragment, child))
+        bindings = self.story["story"]["occurrences"]
+        bindings.append(bindings[0] | {"occurrence": "g2"})
+        self.story["evidence"].append(self.story["evidence"][1] | {
+            "claimField": "story.occurrences[1]", "selector": "g2; strokes=s4"})
+        self.pin(self.story, self.label)
+        for order in (bindings, bindings[::-1]):
+            with self.subTest(first=order[0]["occurrence"]):
+                self.story["story"]["occurrences"] = order
+                for i, binding in enumerate(order):
+                    group = binding["occurrence"]
+                    strokes = "s4" if group == "g2" else "s1,s2,s3"
+                    self.story["evidence"][i + 1]["selector"] = f"{group}; strokes={strokes}"
+                with self.assertRaisesRegex(ValidationError, "partial stroke"):
+                    self.validate_graph(self.story, self.label)
+
     def test_stale_story_keeps_historical_occurrence_evidence(self) -> None:
         self.refs["historic-ref"] = {**self.refs["ref"], "id": "historic-ref"}
         self.story["status"] = "stale"

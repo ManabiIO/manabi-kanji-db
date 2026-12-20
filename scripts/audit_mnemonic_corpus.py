@@ -15,6 +15,7 @@ import sqlite3
 from zipfile import ZipFile
 
 from kanjidb import learner_vocabulary
+from kanjidb.validation import repeated_fragments
 from scripts.audit_mnemonic_cues import audit, contrast_claims, proposed_card
 from scripts.build_card_vocabulary import INPUTS, card_records, check_sources, reading_offset
 from scripts.build_compound_reading_usage import current_pairs
@@ -122,6 +123,7 @@ def check_scene(card, drawing, seen):
         (groups[cue["group"]]["attributes"], cue["label"]) for cue in card["cues"]
     ))
     bound = set()
+    bound_forms = []
     for cue in card["cues"]:
         g = groups[cue["group"]]
         attrs = g["attributes"]
@@ -140,6 +142,10 @@ def check_scene(card, drawing, seen):
         if bound.intersection(g["strokes"]):
             raise ValueError(f"overlapping groups for {c}")
         bound.update(g["strokes"])
+        bound_forms.append((cue["form"], attrs, len(g["strokes"])))
+    fragments = repeated_fragments(bound_forms)
+    if fragments:
+        raise ValueError(f"partial stroke counted as a repeated component in {c}: {fragments}")
     if not bound or len(bound) != card["boundStrokes"]:
         raise ValueError(f"inconsistent coverage for {c}")
 

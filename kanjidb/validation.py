@@ -498,8 +498,8 @@ def _validate_story_target(root, claim, target, meaning_positions):
              "must select the scoped Kanji Alive meaning for this exact character")
 
 
-def _story_occurrence_selector(structure: dict, occurrence: dict) -> str:
-    """Build the canonical selector for one exact SVG group and all its strokes."""
+def _story_occurrence_strokes(structure: dict, occurrence: dict) -> list[str]:
+    """Collect the complete SVG group, including strokes held by child groups."""
     descendants = {occurrence["id"]}
     changed = True
     while changed:
@@ -514,7 +514,25 @@ def _story_occurrence_selector(structure: dict, occurrence: dict) -> str:
         if candidate["id"] in descendants
         for stroke in candidate["strokeIDs"]
     })
-    return f"{occurrence['sourceID']}; strokes={','.join(strokes)}"
+    return strokes
+
+
+def repeated_fragments(bindings):
+    """Flag a single partial stroke bound as another copy of a full form.
+
+    In 形 the two 干 groups have three strokes and one stroke respectively.
+    A numbered part of a split group is different. It belongs with its siblings.
+    """
+    complete, fragments = set(), set()
+    for form, attrs, count in bindings:
+        if attrs.get("part"):
+            continue
+        if attrs.get("partial") == "true":
+            if count == 1:
+                fragments.add(form)
+        elif count > 1:
+            complete.add(form)
+    return sorted(complete & fragments)
 
 
 def _validate_story(
@@ -538,6 +556,7 @@ def _validate_story(
     need(target_item["supportType"] == "exact-source-meaning-selector",
          root, f"story.{cid}.targetReference", "must use exact-source-meaning-selector evidence")
     seen: set[tuple[str, str]] = set()
+    bound_forms = []
     for i, binding in enumerate(story["occurrences"]):
         field = f"story.{cid}.occurrences[{i}]"
         struct = structures.get(binding["structure"])
@@ -559,7 +578,10 @@ def _validate_story(
                  "component-occurrence evidence must reference KanjiVG")
             need(evidence["supportType"] == "exact-component-occurrence", root, f"{field}.evidence.supportType",
                  "must use exact-component-occurrence evidence")
-            need(evidence["selector"] == _story_occurrence_selector(struct, occurrence), root, f"{field}.evidence.selector",
+            strokes = _story_occurrence_strokes(struct, occurrence)
+            bound_forms.append((occurrence["form"], occurrence.get("attributes", {}), len(strokes)))
+            selector = f"{occurrence['sourceID']}; strokes={','.join(strokes)}"
+            need(evidence["selector"] == selector, root, f"{field}.evidence.selector",
                  "must identify this exact SVG group and its complete stroke set")
         crosswalk = binding["crosswalk"]
         actual_form, authored_form = occurrence["form"], binding["authoredForm"]
@@ -592,6 +614,9 @@ def _validate_story(
             need(label["status"] == "approved", root, f"{field}.labelClaim", "approved story requires a currently approved label")
             need(label["locale"] == claim["locale"] and label["targetLanguage"] == claim["targetLanguage"], root,
                  f"{field}.labelClaim", "approved story and label must have the same locale and target language")
+    fragments = repeated_fragments(bound_forms)
+    need(not fragments, root, f"story.{cid}.occurrences",
+         f"a partial stroke cannot represent another full component: {fragments}")
 
 
 def validate(root: Path, *, preloaded: tuple | None = None) -> tuple[int, int, int]:

@@ -5,10 +5,10 @@ subject:
   type: character
   literal: 形
   codepoint: U+5F62
-revision: 455a738fec20c16307f6a9b9d51e10cdf2f4bd7c05396ed4561384a0537a44a9
-localizedRevision: 63646bb4250c60c793f3cdb87ce4de32535149ad95a18f3662e153d182123d59
+revision: 4ebf96b91e5994f58336f2927931c9e55fae83b052cf87cc85e7284bb46cdb26
+localizedRevision: 1d8d2d55042da2a3425c6061a4bafa777ecae52475fb1dbc3593543b7bda02be
 status: approved
-claimText: Let the clay dry, dry again, then dust with short hair to reveal its shape.
+claimText: Let the clay dry, then dust it with a brush of short hair to reveal its shape.
 targetLanguage: ja
 locale: en
 author:
@@ -28,18 +28,15 @@ evidence:
 - reference: kanjivg-5f62
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05f62-g4; strokes=kvg:05f62-s4
-- reference: kanjivg-5f62
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
   selector: kvg:05f62-g6; strokes=kvg:05f62-s5,kvg:05f62-s6,kvg:05f62-s7
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #119)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 455a738fec20c16307f6a9b9d51e10cdf2f4bd7c05396ed4561384a0537a44a9
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e70d25df9ff9d2318379388c2ccf4f3e68889d5c39c9b11f21cfdbdc23da059e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e70d25df9ff9d2318379388c2ccf4f3e68889d5c39c9b11f21cfdbdc23da059e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e70d25df9ff9d2318379388c2ccf4f3e68889d5c39c9b11f21cfdbdc23da059e
-  rationale: 'Editorial PR #119: concise, action-first, zero-filler mnemonic rewrite on 形.'
+  reviewer: OpenAI Codex agent (kanji database review)
+  reviewedAt: '2026-12-12'
+  claimRevision: 4ebf96b91e5994f58336f2927931c9e55fae83b052cf87cc85e7284bb46cdb26
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e70d25df9ff9d2318379388c2ccf4f3e68889d5c39c9b11f21cfdbdc23da059e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e70d25df9ff9d2318379388c2ccf4f3e68889d5c39c9b11f21cfdbdc23da059e
+  rationale: Copyedited from 1aafe485 and fe6bf015. Only one full 干 is visible. The partial group contains
+    stroke four alone. Keep the short hair of the brush for 彡.
 story:
   locale: en
   originality: original
@@ -52,14 +49,9 @@ story:
     authoredForm: 干
     crosswalk: null
   - structure: kv-5f62
-    occurrence: kvg:05f62-g4
-    labelClaim: visual-u5e72-dry
-    authoredForm: 干
-    crosswalk: null
-  - structure: kv-5f62
     occurrence: kvg:05f62-g6
     labelClaim: visual-u5f61-short-hair
     authoredForm: 彡
     crosswalk: null
   fiction: true
-  textRevision: 63646bb4250c60c793f3cdb87ce4de32535149ad95a18f3662e153d182123d59
+  textRevision: 1d8d2d55042da2a3425c6061a4bafa777ecae52475fb1dbc3593543b7bda02be
