@@ -299,7 +299,7 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
         database.build(root, review_path)
         staged = folder / "learner.sqlite"
         with closing(sqlite3.connect(staged)) as conn, closing(sqlite3.connect(review_path)) as review:
-            conn.executescript(f"PRAGMA page_size=4096; PRAGMA foreign_keys=ON; PRAGMA application_id={APPLICATION_ID}; PRAGMA user_version={SCHEMA_VERSION};")
+            conn.executescript(f"PRAGMA page_size=8192; PRAGMA foreign_keys=ON; PRAGMA application_id={APPLICATION_ID}; PRAGMA user_version={SCHEMA_VERSION};")
             conn.executescript(learner_kanjidic.SCHEMA + learner_explainer.SCHEMA
                                + codh_history.SCHEMA + codh_catalogue.SCHEMA
                                + learner_priority.SCHEMA + learner_structure.SCHEMA)

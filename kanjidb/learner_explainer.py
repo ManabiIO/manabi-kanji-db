@@ -23,8 +23,9 @@ from .validation import ID, SHA256, parse_reading_example_evidence
 from .yamlio import load
 
 DONOR_SHA256 = "707c16fb4fbf0ce4301052bdee86bf7effcd349c5006e7fd935e97062296134d"
-BLOCK_GLYPHS = 64
+BLOCK_GLYPHS = 128
 MAX_INLINE_RELATED = 24
+_SVG_DEC_RE = re.compile(r"(\d+\.\d{2,})")
 DONOR_SKIP_ASSETS = frozenset({
     "explanations.bin.deflate",
     "manifest.json",
@@ -730,20 +731,45 @@ def _minimal_formation_evidence(record: dict) -> list[dict]:
     return kept
 
 
+def _round_svg_path(path: str) -> str:
+    return _SVG_DEC_RE.sub(lambda m: f"{float(m.group(1)):.1f}".rstrip("0").rstrip("."), path)
+
+
+def _strip_explainer_nulls(value, *, keep_label: bool = False):
+    if isinstance(value, dict):
+        return {
+            k: _strip_explainer_nulls(v)
+            for k, v in value.items()
+            if v is not None or (keep_label and k == "label")
+        }
+    if isinstance(value, list):
+        return [_strip_explainer_nulls(v) for v in value]
+    return value
+
+
 def _compact_explainer_record(record: dict) -> dict:
-    """Trim build-only formationEvidence and cap duplicated neighbor lists (full set lives in component_membership)."""
-    out = {k: v for k, v in record.items() if k != "formationEvidence"}
+    """Trim build-only formationEvidence, round 0.01px SVG decimals, strip safe nulls, and cap inline neighbor lists."""
+    out = {k: _strip_explainer_nulls(v) for k, v in record.items() if k != "formationEvidence" and v is not None}
     minimal_fe = _minimal_formation_evidence(record)
     if minimal_fe:
         out["formationEvidence"] = minimal_fe
-    comps = out.get("components")
+    for k in ("historicalForms", "histories"):
+        if out.get(k) == []:
+            out.pop(k, None)
+    strokes = out.get("strokes")
+    if isinstance(strokes, list) and strokes:
+        out["strokes"] = [
+            {**st, "path": _round_svg_path(st["path"])} if isinstance(st, dict) and isinstance(st.get("path"), str) else st
+            for st in strokes
+        ]
+    comps = record.get("components")
     if isinstance(comps, list) and comps:
         compact_comps = []
         for comp in comps:
             if not isinstance(comp, dict):
                 compact_comps.append(comp)
                 continue
-            c = dict(comp)
+            c = _strip_explainer_nulls(comp, keep_label=True)
             if isinstance(c.get("visibleRelated"), list) and len(c["visibleRelated"]) > MAX_INLINE_RELATED:
                 c["visibleRelated"] = c["visibleRelated"][:MAX_INLINE_RELATED]
             if isinstance(c.get("related"), list) and len(c["related"]) > MAX_INLINE_RELATED:
