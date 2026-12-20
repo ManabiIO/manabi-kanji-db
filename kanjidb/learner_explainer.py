@@ -23,7 +23,18 @@ from .validation import ID, SHA256, parse_reading_example_evidence
 from .yamlio import load
 
 DONOR_SHA256 = "707c16fb4fbf0ce4301052bdee86bf7effcd349c5006e7fd935e97062296134d"
-BLOCK_GLYPHS = 128
+BLOCK_GLYPHS = 64
+MAX_INLINE_RELATED = 24
+DONOR_SKIP_ASSETS = frozenset({
+    "explanations.bin.deflate",
+    "manifest.json",
+    "README.md",
+    "coverage.json",
+    # Legacy donor build artifacts not used by runtime readers or license notices
+    "evidence/wiktionary-glyph-origin.json.gz",
+    "provenance/reviewed.json",
+    "provenance/HistoricalForms/commons-assets-provenance.json",
+})
 PREVIEW_FIELDS = {"Sound": "soundFamilyPreviews", "Meaning": "meaningFamilyPreviews"}
 
 
@@ -671,11 +682,87 @@ def connect_new_shapes(records, new_drawings):
             part["visibleRelated"] = [other for other in dict.fromkeys(neighbors) if other != literal]
 
 
+def _minimal_formation_evidence(record: dict) -> list[dict]:
+    """Keep only formationEvidence entries needed by supported_meaning_preview verification."""
+    raw_fe = record.get("formationEvidence") or []
+    if not raw_fe or record.get("conflict"):
+        return []
+    peer = record.get("character")
+    needed: set[tuple[str, str]] = set()
+    for part in record.get("components") or []:
+        if not part.get("strokes") or part.get("roles") != ["Meaning"]:
+            continue
+        label = family_preview_clue(peer, part, "Meaning")
+        if label and supported_meaning_preview(peer, record, part, label):
+            needed.add((part["shape"], label))
+    if not needed:
+        return []
+    kept = []
+    for ev in raw_fe:
+        if ev.get("status") != "supported" or ev.get("character") != peer:
+            continue
+        matched_claims = []
+        for claim in ev.get("claims") or []:
+            source = claim.get("source") or {}
+            rev = source.get("revisionID")
+            if type(rev) is not int or rev <= 0:
+                continue
+            url = f"https://en.wiktionary.org/w/index.php?title={quote(peer)}&oldid={rev}#Glyph_origin"
+            if (claim.get("changed") is False and "Meaning" in (claim.get("roles") or [])
+                    and claim.get("sourceGlossStatus") == "plain"
+                    and (claim.get("shape"), claim.get("sourceGloss")) in needed
+                    and source.get("character") == peer and ev.get("sourceURL") == url):
+                matched_claims.append({
+                    "shape": claim["shape"],
+                    "changed": False,
+                    "roles": ["Meaning"],
+                    "sourceGlossStatus": "plain",
+                    "sourceGloss": claim["sourceGloss"],
+                    "source": {"character": peer, "revisionID": rev},
+                })
+        if matched_claims:
+            kept.append({
+                "status": "supported",
+                "character": peer,
+                "sourceURL": ev["sourceURL"],
+                "claims": matched_claims,
+            })
+    return kept
+
+
+def _compact_explainer_record(record: dict) -> dict:
+    """Trim build-only formationEvidence and cap duplicated neighbor lists (full set lives in component_membership)."""
+    out = {k: v for k, v in record.items() if k != "formationEvidence"}
+    minimal_fe = _minimal_formation_evidence(record)
+    if minimal_fe:
+        out["formationEvidence"] = minimal_fe
+    comps = out.get("components")
+    if isinstance(comps, list) and comps:
+        compact_comps = []
+        for comp in comps:
+            if not isinstance(comp, dict):
+                compact_comps.append(comp)
+                continue
+            c = dict(comp)
+            if isinstance(c.get("visibleRelated"), list) and len(c["visibleRelated"]) > MAX_INLINE_RELATED:
+                c["visibleRelated"] = c["visibleRelated"][:MAX_INLINE_RELATED]
+            if isinstance(c.get("related"), list) and len(c["related"]) > MAX_INLINE_RELATED:
+                c["related"] = c["related"][:MAX_INLINE_RELATED]
+            if isinstance(c.get("relatedByRole"), dict):
+                c["relatedByRole"] = {
+                    role: (vals[:MAX_INLINE_RELATED] if isinstance(vals, list) else vals)
+                    for role, vals in c["relatedByRole"].items()
+                }
+            compact_comps.append(c)
+        out["components"] = compact_comps
+    return out
+
+
 def write_block(conn, block_id, entries):
     raw = bytearray()
     positions = []
     for scalar, record in entries:
-        data = json.dumps(record, ensure_ascii=False, separators=(",", ":"), sort_keys=True).encode()
+        data = json.dumps(_compact_explainer_record(record), ensure_ascii=False, separators=(",", ":"), sort_keys=True).encode()
         positions.append((scalar, block_id, len(raw), len(data)))
         raw.extend(data)
     deflater = zlib.compressobj(level=9, wbits=-15)
@@ -697,8 +784,9 @@ def import_explainer(conn: sqlite3.Connection, research: sqlite3.Connection, roo
             # Preserve source/asset notices, the font and redistribution evidence.
             # The old compressed corpus would duplicate the new indexed payload.
             for name in sorted(archive.namelist()):
-                if name not in {"explanations.bin.deflate", "manifest.json", "README.md", "coverage.json"}:
-                    conn.execute("INSERT INTO asset VALUES (?,?)", (name, archive.read(name)))
+                if name in DONOR_SKIP_ASSETS or (name.startswith("provenance/HistoricalForms/") and name.endswith(".svg")):
+                    continue
+                conn.execute("INSERT INTO asset VALUES (?,?)", (name, archive.read(name)))
     holds = {}
     decisions, addendum = load_donor_review_decisions(root)
     claim_holds = decisions["holds"] + addendum["claimHolds"]
