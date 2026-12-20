@@ -111,6 +111,21 @@ def split_count_warnings(story, bindings):
     return warnings
 
 
+def scene_length(story, groups):
+    """Count visible objects for the prose guide, coalescing split parts only."""
+    objects = set()
+    for group in groups:
+        attrs = group["attributes"]
+        if attrs.get("part"):
+            objects.add((attrs["element"], attrs.get("number")))
+        else:
+            objects.add(group["id"])
+    count = len(objects)
+    # The guide gives no target range for scenes with more than four cues.
+    limit = 14 if count <= 2 else 18 if count <= 4 else None
+    return dict(words=len(story.split()), objects=count, suggestedMaximum=limit)
+
+
 def check_scene(card, drawing, seen):
     c = card["character"]
     normalized = " ".join(card["story"].casefold().split())
@@ -148,6 +163,7 @@ def check_scene(card, drawing, seen):
         raise ValueError(f"partial stroke counted as a repeated component in {c}: {fragments}")
     if not bound or len(bound) != card["boundStrokes"]:
         raise ValueError(f"inconsistent coverage for {c}")
+    card["length"] = scene_length(card["story"], (groups[key] for key in bound_ids))
 
 
 def target_info(c, reference, selector, sources, senses):
@@ -178,7 +194,11 @@ def meaning_conflicts(card):
 
 def summarize(cards):
     sparse = [r["character"] for r in cards if 4 * r["boundStrokes"] < r["totalStrokes"]]
+    lengths = [r["length"] for r in cards if "length" in r]
     return dict(stories=len(cards), cues=sum(len(r["cues"]) for r in cards),
+                aboveSuggestedMaximum=sum(row["suggestedMaximum"] is not None
+                                          and row["words"] > row["suggestedMaximum"] for row in lengths),
+                over24Words=sorted(r["character"] for r in cards if len(r["story"].split()) > 24),
                 withMatchingGroupMeaning=sum("meaningLabel" in i for r in cards for i in r["cues"]),
                 meaningConflicts=[item for card in cards for item in meaning_conflicts(card)],
                 distinctLabels=len({i["labelClaim"] for r in cards for i in r["cues"]}),

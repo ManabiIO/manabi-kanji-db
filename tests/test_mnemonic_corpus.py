@@ -79,6 +79,32 @@ class CorpusScreenTests(unittest.TestCase):
         right["attributes"]["part"] = "1"
         check_scene(card, self.record, set())
 
+    def test_length_uses_whole_shapes_and_preserves_independent_repeats(self):
+        from scripts.audit_mnemonic_corpus import scene_length
+
+        def group(key, **attrs):
+            return {"id": key, "attributes": attrs}
+
+        # The two parts of 正 in 歪 supply one object, whereas each
+        # freestanding dot in 州 counts even though the labels match.
+        split = [group(i, element="正", part=str(i)) for i in (1, 2)]
+        self.assertEqual(scene_length("test " * 15, [group("a", element="不"), *split]),
+                         {"words": 15, "objects": 2, "suggestedMaximum": 14})
+        river = [group(i, element="川", part=str(i)) for i in (1, 2, 3)]
+        dots = [group(i, element="丶") for i in (4, 5, 6)]
+        self.assertEqual(scene_length("test " * 18, river + dots),
+                         {"words": 18, "objects": 4, "suggestedMaximum": 18})
+        self.assertIsNone(scene_length("test", river + dots + [group(7)])["suggestedMaximum"])
+
+    def test_length_flags_are_editorial_only(self):
+        for words, above, long in ((14, 0, []), (15, 1, []), (24, 1, []), (25, 1, ["林"])):
+            with self.subTest(words=words):
+                card = self.card | {"story": "tree " * words}
+                check_scene(card, self.record, set())
+                report = summarize([card])
+                self.assertEqual(report["aboveSuggestedMaximum"], above)
+                self.assertEqual(report["over24Words"], long)
+
     def test_segment_count_is_not_component_count(self):
         from scripts.audit_mnemonic_corpus import split_count_warnings
 
