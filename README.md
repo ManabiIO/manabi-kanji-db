@@ -248,13 +248,15 @@ Consumers of earlier snapshots should treat these three fields as optional.
 
 ### Vocabulary on the kanji card
 
-The learner build supplies 1,762 cards with a vocabulary example. The initial
+The learner build supplies 1,800 cards with a vocabulary example. The initial
 selection combines 118 inherited words, 229 compounds from sound lessons,
 454 kun words with okurigana, 237 single-kanji words without okurigana
 and 605 examples with separate readings for both kanji.
-Two [mnemonic reviews](docs/mnemonic-review.md#checking-the-word-against-the-scene)
-replace 261 words (including 83 inherited ones) and fill 119 empty slots.
-All 380 choices cite the exact approved story revision and its selected meaning.
+Three [mnemonic reviews](docs/mnemonic-review.md#checking-the-word-against-the-scene)
+replace 305 words (including 91 inherited ones), fill 157 empty slots and
+verify 27 unchanged inherited examples. These 489 choices cite the exact
+approved story revision and its selected meaning. All 1,800 examples have
+a JMdict entry and sense and an aligned reading for the target character.
 For example, 空 shows 空（から）for the empty space carved in a rock.
 The evidence records the dictionary sense. Reader receives the spelling and reading.
 Reader can prefer an exact spelling and reading among its dictionary results.

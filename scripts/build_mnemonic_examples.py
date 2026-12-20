@@ -10,7 +10,7 @@ import sqlite3
 from zipfile import ZipFile
 
 from kanjidb import joyo_main_table, learner, learner_explainer, learner_vocabulary
-from scripts.build_card_vocabulary import (HELD_KUN_PAIRS, INPUTS, candidates, check_sources,
+from scripts.build_card_vocabulary import (HELD_KUN_PAIRS, INPUTS, candidates, card_records, check_sources,
                                            compound_candidates, kun_candidates, reading_offset)
 from scripts.build_compound_reading_usage import current_pairs, RANK_LIMIT
 
@@ -419,6 +419,127 @@ CONTEXT_ADDITIONS = {
 }
 
 
+# These are words in their own right, even where the Jōyō examples column
+# only illustrates the reading in compounds. Keep the exact JMdict sense.
+READING_ADDITIONS = {
+    "乙": ("乙", "おつ", "1182940", 1),
+    "僕": ("僕", "ぼく", "1521400", 1),
+    "僧": ("僧", "そう", "1398030", 1),
+    "券": ("券", "けん", "1256730", 1),
+    "十": ("十", "じゅう", "1579840", 1),
+    "句": ("句", "く", "1243940", 2),
+    "堂": ("堂", "どう", "1453640", 2),
+    "塀": ("塀", "へい", "1506870", 1),
+    "壱": ("壱", "いち", "1160790", 1),
+    "字": ("字", "じ", "1315130", 1),
+    "官": ("官", "かん", "1983700", 1),
+    "州": ("州", "しゅう", "1331840", 1),
+    "弐": ("弐", "に", "1461140", 1),
+    "弧": ("弧", "こ", "1956240", 1),
+    "徳": ("徳", "とく", "2080970", 2),
+    "朱": ("朱", "しゅ", "2273400", 1),
+    "条": ("条", "じょう", "2078550", 1),
+    "柵": ("柵", "さく", "1298250", 1),
+    "栓": ("栓", "せん", "1956550", 1),
+    "棒": ("棒", "ぼう", "1519750", 1),
+    "楼": ("楼", "ろう", "1957090", 2),
+    "湾": ("湾", "わん", "1562800", 1),
+    "炉": ("炉", "ろ", "2410890", 2),
+    "点": ("点", "てん", "1441390", 1),
+    "甲": ("甲", "こう", "1578730", 1),
+    "盆": ("盆", "ぼん", "1523700", 1),
+    "竜": ("竜", "りゅう", "1629170", 1),
+    "符": ("符", "ふ", "2703290", 1),
+    "索": ("索", "さく", "1298310", 1),
+    "缶": ("缶", "かん", "1214540", 1),
+    "脈": ("脈", "みゃく", "1528440", 1),
+    "芯": ("芯", "しん", "1595120", 1),
+    "蜜": ("蜜", "みつ", "1647880", 2),
+    "軸": ("軸", "じく", "1319180", 1),
+    "郡": ("郡", "ぐん", "1249230", 1),
+    "鉢": ("鉢", "はち", "1477090", 1),
+    "銘": ("銘", "めい", "2096220", 1),
+    "駅": ("駅", "えき", "1175140", 1),
+}
+
+READING_MATCHES = {
+    "万": ("万", "まん", "1584460", 1),
+    "亭": ("亭", "てい", "2589430", 1),
+    "例": ("例", "れい", "1585230", 1),
+    "凶": ("凶", "きょう", "1235400", 1),
+    "列": ("列", "れつ", "1558330", 1),
+    "劇": ("劇", "げき", "1253310", 1),
+    "勘": ("勘", "かん", "1210590", 1),
+    "印": ("印", "いん", "1168050", 1),
+    "台": ("台", "だい", "1412560", 1),
+    "天": ("天", "てん", "1438210", 1),
+    "宙": ("宙", "ちゅう", "1956660", 1),
+    "実": ("実", "じつ", "1320800", 1),
+    "封": ("封", "ふう", "1499580", 1),
+    "局": ("局", "きょく", "1239560", 2),
+    "度": ("度", "ど", "1445160", 1),
+    "情": ("同情", "どうじょう", "1452720", 1),
+    "愛": ("愛", "あい", "1150410", 1),
+    "敵": ("敵", "てき", "1582000", 1),
+    "文": ("文", "ぶん", "1505090", 1),
+    "服": ("服", "ふく", "1500940", 1),
+    "死": ("死", "し", "1310720", 1),
+    "気": ("空気", "くうき", "1245470", 1),
+    "派": ("派", "は", "1471120", 1),
+    "熱": ("熱", "ねつ", "1467710", 1),
+    "獄": ("獄", "ごく", "2572910", 1),
+    "瓶": ("瓶", "びん", "1491120", 1),
+    "礼": ("礼", "れい", "1557450", 3),
+    "章": ("章", "しょう", "1351270", 1),
+    "絵": ("絵", "え", "1202270", 1),
+    "線": ("線", "せん", "1391780", 1),
+    "羽": ("羽", "はね", "1171680", 1),
+    "肉": ("肉", "にく", "1463520", 2),
+    "脳": ("脳", "のう", "1470380", 1),
+    "膜": ("膜", "まく", "1524850", 1),
+    "茶": ("茶", "ちゃ", "1422570", 1),
+    "表": ("表", "ひょう", "1489350", 1),
+    "詩": ("詩", "し", "1929950", 1),
+    "象": ("象", "ぞう", "1351830", 1),
+    "質": ("質", "しつ", "1320640", 1),
+    "逆": ("逆", "ぎゃく", "1226960", 1),
+    "鉄": ("鉄", "てつ", "1437780", 1),
+    "銅": ("銅貨", "どうか", "1454350", 1),
+    "門": ("門", "もん", "1584800", 1),
+    "非": ("非", "ひ", "1484710", 1),
+}
+
+RETAINED = {
+    "中": ("中心", "ちゅうしん", "1424550", 1),
+    "化": ("変化", "へんか", "1510890", 1),
+    "安": ("安全", "あんぜん", "1153930", 1),
+    "峠": ("峠", "とうげ", "1454420", 1),
+    "性": ("性格", "せいかく", "1375290", 1),
+    "持": ("持参", "じさん", "1315790", 1),
+    "時": ("時間", "じかん", "1315920", 1),
+    "晴": ("晴天", "せいてん", "1376550", 1),
+    "校": ("学校", "がっこう", "1206730", 1),
+    "桐": ("桐", "きり", "1240710", 1),
+    "橋": ("歩道橋", "ほどうきょう", "1514430", 1),
+    "毎": ("毎日", "まいにち", "1524720", 1),
+    "洋": ("太平洋", "たいへいよう", "1408360", 1),
+    "洗": ("洗濯", "せんたく", "1390980", 1),
+    "清": ("清潔", "せいけつ", "1378200", 1),
+    "湖": ("湖水", "こすい", "1267310", 1),
+    "炎": ("炎", "ほのお", "1177070", 1),
+    "王": ("王様", "おうさま", "1181700", 1),
+    "理": ("理由", "りゆう", "1550140", 1),
+    "璃": ("瑠璃", "るり", "1555900", 1),
+    "腺": ("涙腺", "るいせん", "1644740", 1),
+    "花": ("花瓶", "かびん", "1194870", 1),
+    "語": ("日本語", "にほんご", "1464530", 1),
+    "議": ("会議", "かいぎ", "1198360", 1),
+    "貨": ("貨物", "かもつ", "1195890", 1),
+    "躾": ("躾", "しつけ", "1573410", 1),
+    "辻": ("辻", "つじ", "1433720", 1),
+}
+
+
 def original_examples(directory):
     path = learner.source_path(directory, "kanji-explanations.zip")
     if learner.digest(path) != learner_explainer.DONOR_SHA256:
@@ -428,7 +549,7 @@ def original_examples(directory):
                 if r.get("example")}
 
 
-def generate(conn, directory, *, context=False):
+def generate(conn, directory, *, context=False, readings=False):
     joyo_main_table.verify_projection(conn)
     hashes = check_sources(conn, directory)
     base = Path(__file__).resolve().parents[1] / "data/learner"
@@ -436,13 +557,24 @@ def generate(conn, directory, *, context=False):
         conn, *((base / name).read_bytes() for name in learner_vocabulary.ALL_ASSETS))
     donor = original_examples(directory)
     matches, additions = MATCHES, ADDITIONS
-    if context:
+    if context or readings:
         prior = learner_vocabulary.match_examples(
             conn, prior, (base / learner_vocabulary.MATCH_ASSET).read_bytes())
+    if context:
         matches, additions = CONTEXT_MATCHES | DONOR_MATCHES, CONTEXT_ADDITIONS
         if ((matches.keys() | additions.keys()) & (MATCHES.keys() | ADDITIONS.keys())
                 or not DONOR_MATCHES.keys() <= donor.keys() or CONTEXT_MATCHES.keys() & donor.keys()):
             raise ValueError("conflicting mnemonic context selections")
+    if readings:
+        prior = learner_vocabulary.match_examples(
+            conn, prior, (base / learner_vocabulary.CONTEXT_ASSET).read_bytes(), context=True)
+        donor = {c: item for c, item in donor.items() if c not in prior}
+        matches, additions = READING_MATCHES | RETAINED, READING_ADDITIONS
+        if (READING_MATCHES.keys() & RETAINED.keys() or not donor.keys() <= matches.keys()
+                or not RETAINED.keys() <= donor.keys()
+                or (matches.keys() & (MATCHES.keys() | ADDITIONS.keys() | CONTEXT_MATCHES.keys()
+                                      | CONTEXT_ADDITIONS.keys() | DONOR_MATCHES.keys()))):
+            raise ValueError("inconsistent reading selections")
     if (prior.keys() & donor.keys() or additions.keys() & (prior.keys() | donor.keys() | matches.keys())
             or not matches.keys() <= (prior.keys() | donor.keys())):
         raise ValueError("mnemonic choices conflict with existing vocabulary")
@@ -475,36 +607,60 @@ def generate(conn, directory, *, context=False):
             if pair in pairs:
                 rows[pair].append((i, row))
 
-    compound = set(compound_candidates(conn, set()))
-    kun = set(kun_candidates(conn, set())) | set(kun_candidates(conn, set(), standalone=True))
+    compound, kun = set(), set()
+    if not readings:
+        compound.update(compound_candidates(conn, set()))
+        kun.update(kun_candidates(conn, set()))
+        kun.update(kun_candidates(conn, set(), standalone=True))
     # A donor card that teaches a sound must demonstrate its default
     # reading with one of the same attested examples as the sound lesson.
     sound = {x for x in candidates(conn, set()) if x[0] in donor} if context else set()
+    cards = {c: card for c, card in card_records(conn, set()) if c in selections} if readings else {}
     choices_by_word = defaultdict(list)
     for candidate in compound | kun | sound:
         choices_by_word[candidate[:3]].append(candidate)
     result = {}
     for c, (word, reading, entry, sense) in sorted(selections.items()):
         pair = word, reading
-        choices = choices_by_word[c, word, reading]
-        if len(choices) != 1 or len(rows[pair]) != 1 or not ranks[pair]:
+        if len(rows[pair]) != 1 or not ranks[pair]:
             raise ValueError(f"missing or ambiguous evidence for {c} in {word}")
+        (i, row), = rows[pair]
+        if readings:
+            # Only the exact ruby on the target is a candidate. The verifier
+            # independently checks each selected reading against the database.
+            choices = [(c, word, reading, x["rt"]) for x in row["furigana"]
+                       if x["ruby"] == c and x.get("rt")]
+        else:
+            choices = choices_by_word[c, word, reading]
+        if len(choices) != 1:
+            raise ValueError(f"missing or ambiguous target for {c} in {word}")
         choice, = choices
         rt = choice[3]
-        (i, row), = rows[pair]
         offset = reading_offset(row, c, rt)
         if offset is None:
             raise ValueError(f"unaligned reading for {c} in {word}")
         item = dict(word=word, reading=reading, targetReading=rt, readingOffset=offset, furiganaRow=i,
                     entryID=int(entry), sense=sense, globalRank=min(ranks[pair]))
-        if choice in compound:
+        if readings:
+            if c in RETAINED:
+                if donor[c] != {"word": word, "reading": reading}:
+                    raise ValueError(f"wrong retained pair for {c}")
+                item["retained"] = True
+            else:
+                if [x["ruby"] for x in row["furigana"]] != list(word):
+                    raise ValueError(f"expected one span per character for {word}")
+                item["wordReadings"] = [x["rt"] for x in row["furigana"]]
+            learner_vocabulary.check_reading_spans(conn, c, item)
+            projected = item | {"inheritedExample": donor[c]} if c in donor else item
+            learner_vocabulary.example(cards[c], projected)
+        elif choice in compound:
             spans = row["furigana"]
             if len(spans) != 2 or any(not x.get("rt") for x in spans):
                 raise ValueError(f"expected two separate readings for {word}")
             item["compoundReadings"] = [x["rt"] for x in spans]
         elif choice in kun:
             item["kunReading"] = rt if word == c else rt + "." + word[1:]
-        if c in additions and choice not in compound:
+        if c in additions and not readings and choice not in compound:
             raise ValueError(f"expected an attested compound for {c}")
         reference, selector, revision = learner_vocabulary.mnemonic_target(conn, c)
         old = donor.get(c) or prior.get(c)
@@ -530,7 +686,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("database", type=Path)
     parser.add_argument("directory", type=Path)
-    parser.add_argument("--context", action="store_true", help="rebuild mnemonic-context.json")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--readings", action="store_true", help="rebuild mnemonic-readings.json")
+    mode.add_argument("--context", action="store_true", help="rebuild mnemonic-context.json")
     args = parser.parse_args()
     with closing(sqlite3.connect(args.database.resolve(strict=True).as_uri() + "?mode=ro", uri=True)) as conn:
-        print(serialize(generate(conn, args.directory, context=args.context)))
+        print(serialize(generate(conn, args.directory, context=args.context, readings=args.readings)))

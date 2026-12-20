@@ -158,12 +158,47 @@ verification, reconstruct all 118 original pairs from unchanged examples
 and the recorded prior pairs and compare their digest with the donor pin.
 Each replacement still occupies one slot.
 
-Reproduce both passes using the
+### When the character itself is the word
+
+The [third pass](../data/learner/mnemonic-readings.json) adds 38 first
+examples, replaces 44 words and checks 27 unchanged inherited pairs. The
+earlier search required the complete word in the Jōyō example column.
+That can miss common words such as 駅（えき）. For the 82 new selections,
+check every character’s reading against both an unindented Jōyō row and
+KANJIDIC2. JMdict supplies the word and sense. Require a unique furigana row
+and a Jiten global rank of 50,000 or better. The official reading alone
+cannot establish that the character works as a word.
+
+| Scene | Selected word | Editorial decision |
+| --- | --- | --- |
+| 象 lifting a pig | 象（ぞう） | The animal is the elephant. 対象 uses しょう and means a target or subject. |
+| 表 showing shirt sizes | 表（ひょう） | The object is a chart. おもて would suggest a surface. |
+| 度 reading a thermometer | 度（ど） | JMdict 1445160 sense 1 measures degrees. Sense 2 counts occurrences. |
+| 気 in the frosty morning | 空気（くうき） | The character contributes き in the word for air. 天気 refers to weather. |
+| 情 feeling sympathy | 同情（どうじょう） | 情報 also uses じょう but means information. The blue component has no default reading lesson here. |
+| 銅 metal shavings | 銅貨（どうか） | A copper coin gives the material and the exact ドウ example in the sound lesson. 銅像 means a bronze statue. |
+| 蜜 in a honeycomb | 蜜（みつ） | The comb holds honey, sense 2. Sense 1 is nectar. |
+| 礼 bending at the altar | 礼（れい） | Sense 3 is a bow. Sense 1 expresses thanks. |
+
+For the 27 retained examples, preserve both the spelling and the reading.
+Check only the target character against KANJIDIC2. For instance, in
+学校（がっこう）the lesson for 校 needs こう at offset 2. The changed sound
+of 学 does not give 学 a new dictionary reading. The archive check
+still reconstructs the full word and its reading.
+
+The accompanying story review keeps the original component bindings.
+For 脈 the wrist pulse is felt over an artery. The earlier draft in
+`982540cd` connects branching vessels beneath the flesh to that pulse.
+For 甲 the tail protrudes below the square shell. Compare 由, where the
+line projects above it, and 申, where it projects at both ends.
+
+Reproduce all three passes using the
 [lexical archives](../README.md#vocabulary-on-the-kanji-card).
 
 ```sh
 python -m scripts.build_mnemonic_examples LEARNER.sqlite ARCHIVE_DIRECTORY | cmp - data/learner/mnemonic-examples.json
 python -m scripts.build_mnemonic_examples LEARNER.sqlite ARCHIVE_DIRECTORY --context | cmp - data/learner/mnemonic-context.json
+python -m scripts.build_mnemonic_examples LEARNER.sqlite ARCHIVE_DIRECTORY --readings | cmp - data/learner/mnemonic-readings.json
 ```
 
 ### Reviewing the proposed replacement stories
@@ -343,12 +378,11 @@ targets, 88 Kanjipedia targets and one Nipponica target. These 228 require
 checking against their own editions. A gloss at the same position in a
 different edition cannot verify the original wording.
 
-The 1,762 examples use 1,701 distinct spelling and reading pairs. Each
+The 1,800 examples use 1,744 distinct spelling and reading pairs. Each
 pair has an eligible JMdict entry and one matching JmdictFurigana row.
-For 1,727 cards we also verified the exact selected entry and sense,
-furigana row number, kana and offset. The 35 unchanged inherited examples
-have whole-word checks only. A valid pair can still illustrate the wrong
-sense. A reviewer must compare the word with the scene.
+The audit checks the exact selected entry and sense, furigana row number,
+kana and offset for every example. A valid pair can still illustrate the
+wrong sense. A reviewer must compare the word with the scene.
 
 ### Reading the scenes flagged by the drawing check
 

@@ -7,7 +7,8 @@ from unittest.mock import patch
 
 from kanjidb import learner_vocabulary as vocabulary
 from scripts.build_mnemonic_examples import (ADDITIONS, CONTEXT_ADDITIONS, CONTEXT_MATCHES, DONOR_MATCHES,
-                                             MATCHES, original_examples, serialize)
+                                             MATCHES, READING_ADDITIONS, READING_MATCHES, RETAINED,
+                                             original_examples, serialize)
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -303,6 +304,118 @@ class MnemonicExamplesTests(unittest.TestCase):
             self.assertEqual((item["word"], item["reading"], item["sense"]), (word, reading, sense))
         self.assertEqual(rows["那"]["example"]["targetReading"], "な")
         self.assertEqual(rows["那"]["example"]["readingOffset"], 2)
+
+    def test_reading_evidence_completes_the_donor_and_preserves_the_approved_scenes(self):
+        from kanjidb.yamlio import load
+        base = ROOT / "data/learner"
+        raw = (base / vocabulary.READING_ASSET).read_bytes()
+        self.assertLessEqual(len(raw), 131072)
+        self.assertEqual(hashlib.sha256(raw).hexdigest(), vocabulary.READING_SHA256)
+        data = json.loads(raw)
+        self.assertEqual((serialize(data) + "\n").encode(), raw)
+        rows = data["characters"]
+        selections = READING_ADDITIONS | READING_MATCHES | RETAINED
+        self.assertEqual(rows.keys(), selections.keys())
+        self.assertEqual(len(rows), len(READING_ADDITIONS) + len(READING_MATCHES) + len(RETAINED))
+        donor = original_examples(ROOT)
+        earlier = {c for name in (vocabulary.MATCH_ASSET, vocabulary.CONTEXT_ASSET)
+                   for c in json.loads((base / name).read_bytes())["characters"]}
+        self.assertFalse(earlier & rows.keys())
+        self.assertEqual(donor.keys() - earlier, {c for c, row in rows.items() if row.get("inherited")})
+        ranked = {c: item for name in vocabulary.ALL_ASSETS
+                  for c, item in json.loads((base / name).read_bytes())["characters"].items()}
+        for c, row in rows.items():
+            with self.subTest(character=c):
+                story = load(ROOT / f"content/stories/en/story-en-u{ord(c):x}.yaml")["story"]
+                self.assertEqual((row["reference"], row["selector"], row["textRevision"]),
+                                 (story["targetReference"], story["targetSelector"], story["textRevision"]))
+                old = donor.get(c) or ranked.get(c)
+                self.assertEqual(c in READING_ADDITIONS, old is None)
+                self.assertEqual(row["previous"], [old["word"], old["reading"]] if old else None)
+                item = row["example"]
+                pair = item["word"], item["reading"]
+                self.assertEqual((*pair, str(item["entryID"]), item["sense"]), selections[c])
+                self.assertEqual(c in RETAINED, bool(item.get("retained")))
+                self.assertEqual(c in RETAINED, row["previous"] == list(pair))
+                self.assertTrue(0 < item["globalRank"] <= 50000)
+                self.assertTrue(item["reading"].startswith(item["targetReading"], item["readingOffset"]))
+                if c in READING_ADDITIONS:
+                    self.assertEqual(item["word"], c)
+                if c not in RETAINED:
+                    self.assertEqual("".join(item["wordReadings"]), item["reading"])
+                    self.assertEqual(item["wordReadings"][item["word"].index(c)], item["targetReading"])
+
+    def test_readings_require_the_prior_context_and_the_exact_asset(self):
+        self.db.execute("CREATE TABLE asset(name TEXT PRIMARY KEY, data BLOB)")
+        self.db.executemany("INSERT INTO asset VALUES (?,?)", [
+            (vocabulary.ASSET, b"base"), (vocabulary.READING_ASSET, b"{}")])
+        counts = dict.fromkeys(vocabulary.COUNT_FIELDS, 1)
+        with patch.object(vocabulary, "combined", return_value=self.prior):
+            with self.assertRaisesRegex(ValueError, "require context"):
+                vocabulary.verification_inputs(self.db, counts)
+        raw = (ROOT / "data/learner" / vocabulary.READING_ASSET).read_bytes()
+        with self.assertRaisesRegex(ValueError, "digest mismatch"):
+            vocabulary.match_examples(self.db, self.prior, raw + b" ", readings=True)
+
+    def test_reading_spans_need_both_official_readings_and_the_correct_offset(self):
+        item = dict(word="比率", reading="ひりつ", wordReadings=["ひ", "りつ"],
+                    targetReading="りつ", readingOffset=1)
+        vocabulary.check_reading_spans(self.db, "率", item)
+        for change in (dict(readingOffset=0), dict(targetReading="り"), dict(wordReadings=["ひり", "つ"])):
+            with self.assertRaises(ValueError):
+                vocabulary.check_reading_spans(self.db, "率", item | change)
+        self.db.execute("UPDATE official_joyo_main_table_reading SET is_indented=1 WHERE character_literal='比'")
+        with self.assertRaisesRegex(ValueError, "reading for 比"):
+            vocabulary.check_reading_spans(self.db, "率", item)
+        self.db.execute("UPDATE official_joyo_main_table_reading SET is_indented=0")
+        self.db.execute("DELETE FROM kanjidic_reading WHERE scalar=unicode('率')")
+        for change in ({}, {"retained": True}):
+            with self.assertRaisesRegex(ValueError, "dictionary reading"):
+                vocabulary.check_reading_spans(self.db, "率", item | change)
+
+    def test_word_sense_follows_the_object_in_the_story(self):
+        rows = json.loads((ROOT / "data/learner" / vocabulary.READING_ASSET).read_bytes())["characters"]
+        for c, word, reading, entry, sense in (
+            ("天", "天", "てん", 1438210, 1), ("鉄", "鉄", "てつ", 1437780, 1),
+            ("象", "象", "ぞう", 1351830, 1), ("度", "度", "ど", 1445160, 1),
+            ("表", "表", "ひょう", 1489350, 1), ("礼", "礼", "れい", 1557450, 3),
+            ("肉", "肉", "にく", 1463520, 2), ("蜜", "蜜", "みつ", 1647880, 2),
+            ("炉", "炉", "ろ", 2410890, 2), ("羽", "羽", "はね", 1171680, 1),
+        ):
+            item = rows[c]["example"]
+            self.assertEqual((item["word"], item["reading"], item["entryID"], item["sense"]),
+                             (word, reading, entry, sense))
+
+    def test_retained_words_and_sound_lessons_stay_protected(self):
+        rows = json.loads((ROOT / "data/learner" / vocabulary.READING_ASSET).read_bytes())["characters"]
+
+        def selection(c):
+            row = rows[c]
+            word, reading = row["previous"]
+            return row["example"] | {"inheritedExample": {"word": word, "reading": reading}}
+
+        rel = {"defaultReading": "コウ"}
+        card = dict(character="校", components=[{"roles": ["Sound"], "readingRelationship": rel}])
+        school = selection("校")
+        self.assertEqual((school["targetReading"], school["readingOffset"]), ("こう", 2))
+        self.assertEqual(vocabulary.example(card, school), {"word": "学校", "reading": "がっこう"})
+        with self.assertRaisesRegex(ValueError, "retained"):
+            vocabulary.example(card, school | {"word": "将校"})
+        rel["defaultReading"] = "キョウ"
+        with self.assertRaisesRegex(ValueError, "sound evidence"):
+            vocabulary.example(card, school)
+        card.update(character="情", takeaway={"kind": "meaning"})
+        rel.update(defaultReading=None, readings=["セイ"], usefulReadings=[])
+        self.assertEqual(vocabulary.example(card, selection("情"))["word"], "同情")
+        rel["usefulReadings"] = ["セイ"]
+        with self.assertRaisesRegex(ValueError, "sound evidence"):
+            vocabulary.example(card, selection("情"))
+        card.update(character="銅")
+        rel.update(defaultReading="ドウ", usefulReadings=["ドウ"])
+        with self.assertRaisesRegex(ValueError, "sound evidence"):
+            vocabulary.example(card, selection("銅"))
+        rel["usefulExamples"] = [dict(word="銅貨", reading="どうか", kanjiReading="どう")]
+        self.assertEqual(vocabulary.example(card, selection("銅"))["word"], "銅貨")
 
     def test_shared_compounds_keep_each_characters_reading(self):
         rows = json.loads(self.raw)["characters"]

@@ -184,8 +184,68 @@ def check_single_reading(conn, c, item, kind, full, indexed):
         raise ValueError(f"card vocabulary lacks an exact Jōyō example and dictionary {kind}-reading for {c}")
 
 
+def check_reading_spans(conn, c, item):
+    """New words use exact unmodified official readings. For retained donor
+    words, check just the target against KANJIDIC2, including non-Jōyō kanji.
+    """
+    word, reading, target = item["word"], item["reading"], item["targetReading"]
+    offset = item["readingOffset"]
+    if (word.count(c) != 1 or not re.fullmatch("[ぁ-ゖ]+", target)
+            or offset < 0 or not reading.startswith(target, offset)):
+        raise ValueError(f"incorrect target span for {c}")
+    if item.get("retained"):
+        if not conn.execute("""
+            SELECT 1 FROM kanjidic_reading WHERE scalar=? AND
+              ((kind='ja_on' AND reading=?) OR (kind='ja_kun' AND reading=?))
+        """, (ord(c), katakana(target), target)).fetchone():
+            raise ValueError(f"missing dictionary reading for {c}")
+        return
+    spans = item["wordReadings"]
+    index = word.index(c)
+    if (len(word) not in (1, 2) or len(spans) != len(word) or "".join(spans) != reading
+            or spans[index] != target or len("".join(spans[:index])) != offset):
+        raise ValueError(f"incorrect word readings for {c}")
+    for ch, span in zip(word, spans, strict=True):
+        if not conn.execute("""
+            SELECT 1 FROM official_joyo_main_table_reading j JOIN kanjidic_reading k
+              ON k.scalar=unicode(j.character_literal) AND k.kind='ja_' || j.reading_kind
+              AND k.reading=j.character_reading
+            WHERE j.character_literal=? AND j.is_indented=0 AND
+              ((j.reading_kind='on' AND j.character_reading=?) OR
+               (j.reading_kind='kun' AND j.character_reading=?))
+        """, (ch, katakana(span), span)).fetchone():
+            raise ValueError(f"missing official and dictionary reading for {ch} in {word}")
+
+
+def sound_relationships(record):
+    return [part["readingRelationship"] for part in record["components"]
+            if "Sound" in part["roles"] and part.get("readingRelationship")]
+
+
+def default_sounds(record):
+    return {rel["defaultReading"] for rel in sound_relationships(record) if rel.get("defaultReading")}
+
+
 def example(record, item):
     word, reading, rt = item["word"], item["reading"], item["targetReading"]
+    if item.get("retained") or "wordReadings" in item:
+        pair = {"word": word, "reading": reading}
+        if item.get("retained"):
+            if item.get("inheritedExample") != pair:
+                raise ValueError(f"changed retained example for {record['character']}")
+            defaults = default_sounds(record)
+            if defaults and katakana(rt) not in defaults:
+                raise ValueError(f"retained example conflicts with sound evidence for {record['character']}")
+            return pair
+        if available_for_general_example(record):
+            return pair
+        # 情 has a historical sound component, but no modern reading lesson.
+        # Keep its meaning example only while there is no useful reading to teach.
+        if (item.get("inheritedExample") and (record.get("takeaway") or {}).get("kind") == "meaning"
+                and not any(rel.get("defaultReading") or rel.get("usefulReadings") or rel.get("usefulExamples")
+                            for rel in sound_relationships(record))):
+            return pair
+        # An active lesson (銅) must still pass the exact useful-example check below.
     if "compoundReadings" in item:
         if not available_for_general_example(record):
             raise ValueError(f"compound example conflicts with sound evidence for {record['character']}")
@@ -194,9 +254,8 @@ def example(record, item):
         if not available_for_general_example(record):
             raise ValueError(f"kun example conflicts with sound evidence for {record['character']}")
         return {"word": word, "reading": reading}
-    for part in record["components"]:
-        rel = part.get("readingRelationship") or {}
-        if "Sound" not in part["roles"] or rel.get("defaultReading") != katakana(rt):
+    for rel in sound_relationships(record):
+        if rel.get("defaultReading") != katakana(rt):
             continue
         if any((e["word"], e["reading"], e["kanjiReading"]) == (word, reading, rt)
                for e in rel.get("usefulExamples") or []):
@@ -239,6 +298,8 @@ MATCH_ASSET = "mnemonic-examples.json"
 MATCH_SHA256 = "982a078a9ffefca7b9dbe87db8b360ea749e92923a0f112c917bbdd2a59656f9"
 CONTEXT_ASSET = "mnemonic-context.json"
 CONTEXT_SHA256 = "f38e18ec77023bc29bb41c7bd64927249743dc6e83021a4aada9255d3d248a86"
+READING_ASSET = "mnemonic-readings.json"
+READING_SHA256 = "b350c4e5640127229a34b309d7795506df1ab1598ea5cca438448ed1ee33f90b"
 
 
 def mnemonic_target(conn, c):
@@ -254,9 +315,9 @@ def mnemonic_target(conn, c):
     return rows[0]
 
 
-def match_examples(conn, selected, data, *, context=False):
+def match_examples(conn, selected, data, *, context=False, readings=False):
     """Check the previous slot and exact approved scene before applying each example."""
-    pin = CONTEXT_SHA256 if context else MATCH_SHA256
+    pin = READING_SHA256 if readings else CONTEXT_SHA256 if context else MATCH_SHA256
     if not isinstance(data, bytes) or hashlib.sha256(data).hexdigest() != pin:
         raise ValueError("mnemonic example evidence digest mismatch")
     evidence = json.loads(data)
@@ -266,19 +327,25 @@ def match_examples(conn, selected, data, *, context=False):
         prior = selected.get(c)
         item = row["example"]
         if row.get("inherited"):
-            if not context or c in selected or not row["previous"]:
+            if not (context or readings) or c in selected or not row["previous"]:
                 raise ValueError(f"wrong inherited example slot for {c}")
             word, reading = row["previous"]
             item = item | {"inheritedExample": {"word": word, "reading": reading}}
         elif row["previous"] is None:
-            if c in selected or "compoundReadings" not in item:
-                raise ValueError(f"mnemonic compound needs a vacant slot for {c}")
+            eligible = item["word"] == c if readings else "compoundReadings" in item
+            if c in selected or not eligible:
+                raise ValueError(f"mnemonic example needs a vacant slot for {c}")
         elif (not prior or not ("compoundReadings" in prior or "kunReading" in prior)
               or [prior["word"], prior["reading"]] != row["previous"]):
             raise ValueError(f"wrong prior example for {c}")
         if mnemonic_target(conn, c) != (row["reference"], row["selector"], row["textRevision"]):
             raise ValueError(f"mnemonic target or wording changed for {c}")
-        if "compoundReadings" in item:
+        if readings:
+            unchanged = row["previous"] == [item["word"], item["reading"]]
+            if bool(item.get("retained")) != unchanged or (unchanged and not row.get("inherited")):
+                raise ValueError(f"wrong retained pair for {c}")
+            check_reading_spans(conn, c, item)
+        elif "compoundReadings" in item:
             compounds[c] = item
         elif row.get("inherited") and "kunReading" not in item:
             # example() also requires this exact word and kana in the sound lesson.
@@ -301,10 +368,10 @@ def install(conn, root):
     files = {name: (root / "data/learner" / name).read_bytes() for name in ALL_ASSETS}
     selected = combined(conn, *(files[name] for name in ALL_ASSETS))
     conn.executemany("INSERT INTO asset VALUES (?,?)", files.items())
-    for name in (MATCH_ASSET, CONTEXT_ASSET):
+    for name in (MATCH_ASSET, CONTEXT_ASSET, READING_ASSET):
         data = (root / "data/learner" / name).read_bytes()
         conn.execute("INSERT INTO asset VALUES (?,?)", (name, data))
-        selected = match_examples(conn, selected, data, context=name == CONTEXT_ASSET)
+        selected = match_examples(conn, selected, data, context=name == CONTEXT_ASSET, readings=name == READING_ASSET)
     return selected
 
 
@@ -330,8 +397,8 @@ def verification_inputs(conn, manifest):
     """, ALL_ASSETS))
     overlays = dict(conn.execute("""
         SELECT name, CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END
-        FROM asset WHERE name IN (?,?)
-    """, (MATCH_ASSET, CONTEXT_ASSET)))
+        FROM asset WHERE name IN (?,?,?)
+    """, (MATCH_ASSET, CONTEXT_ASSET, READING_ASSET)))
     if ASSET not in files:
         if files or overlays or any(k in manifest for k in COUNT_FIELDS):
             raise ValueError("missing card vocabulary evidence")
@@ -348,4 +415,8 @@ def verification_inputs(conn, manifest):
         if MATCH_ASSET not in overlays:
             raise ValueError("mnemonic context requires earlier matches")
         selected = match_examples(conn, selected, overlays[CONTEXT_ASSET], context=True)
+    if READING_ASSET in overlays:
+        if CONTEXT_ASSET not in overlays:
+            raise ValueError("mnemonic readings require context")
+        selected = match_examples(conn, selected, overlays[READING_ASSET], readings=True)
     return selected
