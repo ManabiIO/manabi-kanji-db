@@ -164,10 +164,23 @@ def target_info(c, reference, selector, sources, senses):
     return result
 
 
+# A visual nickname can differ from a meaning (tree / wood). Flag only
+# reviewed sense conflicts on the very same group. An original form in
+# KanjiVG alone does not establish the role of a particular occurrence.
+def meaning_conflicts(card):
+    conflicts = {("王", "king"): "jade", ("頁", "page"): "head"}
+    for cue in card["cues"]:
+        expected = conflicts.get((cue["form"], cue["label"].casefold()))
+        if expected and expected in re.split(r"\s*[,;]\s*", cue.get("meaningLabel", "").casefold()):
+            yield dict(character=card["character"], group=cue["group"],
+                       cue=cue["label"], meaning=cue["meaningLabel"])
+
+
 def summarize(cards):
     sparse = [r["character"] for r in cards if 4 * r["boundStrokes"] < r["totalStrokes"]]
     return dict(stories=len(cards), cues=sum(len(r["cues"]) for r in cards),
                 withMatchingGroupMeaning=sum("meaningLabel" in i for r in cards for i in r["cues"]),
+                meaningConflicts=[item for card in cards for item in meaning_conflicts(card)],
                 distinctLabels=len({i["labelClaim"] for r in cards for i in r["cues"]}),
                 boundStrokes=sum(r["boundStrokes"] for r in cards),
                 totalStrokes=sum(r["totalStrokes"] for r in cards),
