@@ -196,9 +196,7 @@ def screen(conn, directory):
     for c, drawing in card_records(conn, set()):
         if drawing.get("example"):
             examples[c] = drawing["example"]
-            defaults = {rel["defaultReading"] for part in drawing["components"]
-                        if "Sound" in part["roles"] and (rel := part.get("readingRelationship"))
-                        and rel.get("defaultReading")}
+            defaults = learner_vocabulary.default_sounds(drawing)
             if defaults:
                 sound_readings[c] = defaults
         if c not in before:
