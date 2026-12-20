@@ -29,7 +29,15 @@ def word_key(item):
     return item["word"], item["reading"]
 
 
-def lexical_checks(conn, directory, examples):
+def check_sound_example(c, readings, row):
+    """Check the target character's own span, even in inherited whole words."""
+    spans = [part.get("rt") for part in row["furigana"] if part["ruby"] == c]
+    if (len(spans) != 1 or not spans[0]
+            or learner_vocabulary.katakana(spans[0]) not in readings):
+        raise ValueError(f"example for {c} does not demonstrate {sorted(readings)}")
+
+
+def lexical_checks(conn, directory, examples, sound_readings):
     """Verify all pairs. Only project character offsets where the asset pins one."""
     check_sources(conn, directory)
     manifest = json.loads(conn.execute("SELECT data FROM asset WHERE name='manifest.json'").fetchone()[0])
@@ -64,6 +72,9 @@ def lexical_checks(conn, directory, examples):
         index, row = aligned[word_key(item)]
         if index != item["furiganaRow"] or reading_offset(row, c, item["targetReading"]) != item["readingOffset"]:
             raise ValueError(f"incorrect furigana for {c}")
+    for c, readings in sound_readings.items():
+        _, row = aligned[word_key(examples[c])]
+        check_sound_example(c, readings, row)
     return selected
 
 
@@ -180,11 +191,16 @@ def screen(conn, directory):
     if hashlib.sha256(path.read_bytes()).hexdigest() != KANJIDIC_SHA256:
         raise ValueError("unexpected KANJIDIC2 archive")
     senses = kanjidic_senses(path)
-    after, examples = {}, {}
+    after, examples, sound_readings = {}, {}, {}
     seen_before, seen_after = set(), set()
     for c, drawing in card_records(conn, set()):
         if drawing.get("example"):
             examples[c] = drawing["example"]
+            defaults = {rel["defaultReading"] for part in drawing["components"]
+                        if "Sound" in part["roles"] and (rel := part.get("readingRelationship"))
+                        and rel.get("defaultReading")}
+            if defaults:
+                sound_readings[c] = defaults
         if c not in before:
             continue
         current = before[c]
@@ -201,7 +217,7 @@ def screen(conn, directory):
 
     if after.keys() != before.keys() or not examples.keys() <= before.keys():
         raise ValueError("story and example populations do not match")
-    selected = lexical_checks(conn, directory, examples)
+    selected = lexical_checks(conn, directory, examples, sound_readings)
     records = []
     for c in sorted(before):
         record = dict(character=c, approved=before[c], example=examples.get(c))
@@ -212,7 +228,7 @@ def screen(conn, directory):
         records.append(record)
     return dict(approved=summarize(before.values()), withCandidates=summarize(after.values()),
                 replacements=len(claims), examples=len(examples), pinnedSenses=len(selected),
-                wholeWordOnly=len(examples) - len(selected),
+                wholeWordOnly=len(examples) - len(selected), soundExamples=len(sound_readings),
                 distinctPairs=len({word_key(e) for e in examples.values()}), characters=records)
 
 
