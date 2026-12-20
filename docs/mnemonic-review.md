@@ -17,27 +17,27 @@ sense. Compare the action in the scene with the word the reader will see.
 
 | Story cue | Earlier choice | Selected word | Why it fits |
 | --- | --- | --- | --- |
-| 交 guests mingle | 交わす | 交わる（まじわる） | JMdict 1271700 sense 2 covers associating with people. Sense 1 concerns crossing. |
-| 写 tracing paper | 写る | 写す（うつす） | The narrator copies a line. |
-| 参 joining a band | 参る | 参加（さんか） | The drummer takes part. |
-| 収 pay envelopes | 収まる | 収入（しゅうにゅう） | The tally tracks income. |
-| 束 tied stems | 約束 | 花束（はなたば） | The stems form a bundle. |
-| 楽 bells in a tree | 楽しい | 音楽（おんがく） | The story recalls music. |
-| 池 tadpole | 電池 | 池（いけ） | The pond works as a word on its own. |
+| 交 neighbors mingle | 交わす | 交わる（まじわる） | JMdict 1271700 sense 2 covers associating with people. Sense 1 concerns crossing. |
+| 写 tracing paper | 写る | 写す（うつす） | Tracing the strokes produces a copy. |
+| 参 attending a meeting | 参る | 参加（さんか） | The attendee takes part. |
+| 収 weekly coins | 収まる | 収入（しゅうにゅう） | The tally tracks income. |
+| 束 tied clippings | 約束 | 花束（はなたば） | The clippings form a bundle. |
+| 楽 ice chiming in a tree | 楽しい | 音楽（おんがく） | The story recalls music. |
+| 池 water from a spout | 電池 | 池（いけ） | The pond works as a word on its own. |
 | 照 mirror and fire | 照れる | 照らす（てらす） | The mirror illuminates the map. |
-| 率 red and white marbles | 軽率 | 比率（ひりつ） | The two counts make a ratio. |
+| 率 ice cubes and herbs | 軽率 | 比率（ひりつ） | The two counts make a ratio. |
 | 由 travel via a station | 理由 | 経由（けいゆ） | The cited source uses the same example for this sense. |
-| 略 shortened names | 侵略 | 略称（りゃくしょう） | The mapmaker uses abbreviations. |
-| 苦 a rabbit tasting grass | 苦しい | 苦い（にがい） | The taste is bitter. |
-| 親 a father at the gate | 親しい | 親（おや） | The actor is a parent. |
-| 都 village and skyline | 都合 | 都会（とかい） | The scene contrasts the village and the city. |
+| 略 shortened field labels | 侵略 | 略称（りゃくしょう） | The mapmaker uses abbreviations. |
+| 苦 tea made with old grass | 苦しい | 苦い（にがい） | The taste is bitter. |
+| 親 spotting a parent in a crowd | 親しい | 親（おや） | The actor is a parent. |
+| 都 a growing village | 都合 | 都会（とかい） | The scene contrasts the village and the city. |
 
 The table shows the first 14 selections. The remaining 121 use the same
 evidence checks. These cases explain the decisions a frequency ranking
 alone cannot make.
 
-* **Position or motion.** The post in 上 already sticks up above the water.
-  The cord in 下 hangs below a ceiling. 上（うえ）and 下（した）
+* **Position or motion.** The oracle in 上 points above the bar.
+  In 下 the oracle points below it. 上（うえ）and 下（した）
   name those positions. 上がる and 下がる would imply movement.
 * **Whole object or related word.** In 亀 the shell walks away, so the word
   is 亀（かめ）, a turtle. A crack in the shell could suggest 亀裂. In 的

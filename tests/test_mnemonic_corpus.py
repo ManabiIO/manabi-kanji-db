@@ -23,6 +23,40 @@ class CorpusScreenTests(unittest.TestCase):
                                   [("tree", "tree"), ("tree", "tree")])
         self.card["target"] = {"source": EDITION}
 
+    def test_selected_senses_and_lookalikes_keep_their_distinguishing_cues(self):
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        directory = Path(__file__).resolve().parents[1] / "content/stories/en"
+        # A changed editorial target merits a fresh contrast check. These are
+        # intentionally narrow checks for known regressions, not a prose score.
+        for literal, selector, recall in (
+            ("由", "経由", r"\b(via|through|by way of)\b"),
+            ("呂", "music", r"\b(scale|pitch|music|notes)\b"),
+            ("那", "刹那", r"\bsetsuna\b"),
+            ("鎬", "cooking pot", r"\b(pot|cauldron)\b"),
+            ("于", "comparison", r"\b(compar\w*|than)\b"),
+            ("曜", "kmeaning", r"\bday of the week\b"),
+            ("犬", "meaning", r"\b(above|upper|shoulder)\b"),
+            ("太", "meaning", r"\b(between|below|under)\b"),
+            ("未", "meaning", r"\bshort\w*\b.*\b(upper|top|treetop)\b"),
+        ):
+            with self.subTest(literal=literal):
+                claim = load(directory / f"story-en-u{ord(literal):04x}.yaml")
+                self.assertIn(selector, claim["story"]["targetSelector"])
+                self.assertRegex(claim["claimText"].casefold(), recall)
+
+    def test_segment_count_is_not_component_count(self):
+        from scripts.audit_mnemonic_corpus import split_count_warnings
+
+        split = [({"element": "犬", "part": part}, "dog") for part in ("1", "2")]
+        self.assertEqual(split_count_warnings("A dog and a second dog sniff.", split), [("犬", "dog")])
+        self.assertEqual(split_count_warnings("Two hungry dogs sniff.", split), [("犬", "dog")])
+        self.assertFalse(split_count_warnings("One dog sniffs.", split))
+        self.assertFalse(split_count_warnings("Two trees.", [({"element": "木"}, "tree")] * 2))
+        separate = [(a | {"number": number}, label) for number in ("1", "2") for a, label in split]
+        self.assertFalse(split_count_warnings("Two dogs sniff.", separate))
+
     def test_repeated_forms_must_have_independent_strokes(self):
         check_scene(self.card, self.record, set())
         self.record["groups"][1]["strokes"][0] = 3
