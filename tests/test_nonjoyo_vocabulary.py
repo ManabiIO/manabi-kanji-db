@@ -51,8 +51,8 @@ class NonJoyoVocabularyTests(unittest.TestCase):
         self.assertEqual((build.serialize(json.loads(RAW)) + "\n").encode(), RAW)
         self.assertEqual(json.loads(RAW)["normalizedFactsSHA256"], build.FACTS_SHA256)
         selected = vocabulary.nonjoyo_examples(self.db, {}, RAW)
-        self.assertEqual(len(selected), 233)
-        self.assertEqual(sum(c == row["word"] for c, row in selected.items()), 126)
+        self.assertEqual(len(selected), 286)
+        self.assertEqual(sum(c == row["word"] for c, row in selected.items()), 155)
         self.assertEqual(len({row["factRow"] for row in selected.values()}), len(selected))
         self.assertEqual([(x["word"], x["reading"], x["entryID"], x["sense"]) for x in selected.values()],
                          list(build.CHOICES))
@@ -101,14 +101,29 @@ class NonJoyoVocabularyTests(unittest.TestCase):
                 vocabulary.example(records["嬉"], selected["嬉"])
         with patch.object(vocabulary, "INHERITED_SHA256", hashlib.sha256(b"{}").hexdigest()):
             self.assertEqual(vocabulary.project(records, selected), {
-                "cardVocabularyExamples": 233, "joyoCardVocabularyAdditions": 0, vocabulary.NONJOYO_COUNT: 233})
+                "cardVocabularyExamples": 286, "joyoCardVocabularyAdditions": 0, vocabulary.NONJOYO_COUNT: 286})
         self.assertEqual(records["嬉"]["example"], {"word": "嬉しい", "reading": "うれしい"})
         self.assertEqual(records["蟹"]["example"], {"word": "蟹", "reading": "かに"})
+
+    def test_only_explicitly_withheld_sound_hints_allow_an_extra_meaning_example(self):
+        item = vocabulary.nonjoyo_examples(self.db, {}, RAW)["噂"]
+        rel = dict(readings=["ソン"], defaultReading=None, usefulReadings=[], usefulExamples=[])
+        card = {"character": "噂", "takeaway": {"kind": "meaning"},
+                "components": [{"roles": ["Sound"], "readingRelationship": rel}]}
+        self.assertEqual(vocabulary.example(card, item), {"word": "噂", "reading": "うわさ"})
+        with self.assertRaisesRegex(ValueError, "sound evidence"):
+            vocabulary.example(card, self.words["噂"])
+        for change in (dict(defaultReading="ソン"), dict(usefulReadings=["ソン"]),
+                       dict(usefulExamples=[{"word": "噂"}]), dict(usefulExamples=None)):
+            with patch.dict(rel, change), self.assertRaisesRegex(ValueError, "sound evidence"):
+                vocabulary.example(card, item)
+        with patch.dict(card, takeaway={"kind": "reading"}), self.assertRaisesRegex(ValueError, "sound evidence"):
+            vocabulary.example(card, item)
 
     def test_verifier_accepts_old_snapshots_and_pairs_the_new_count_with_its_asset(self):
         db = self.db
         fields = dict.fromkeys(vocabulary.COUNT_FIELDS, 0)
-        manifest = fields | {vocabulary.NONJOYO_COUNT: 233}
+        manifest = fields | {vocabulary.NONJOYO_COUNT: 286}
         db.executemany("INSERT INTO asset VALUES (?,?)", [(name, b"test") for name in
                        (vocabulary.ASSET, vocabulary.MATCH_ASSET, vocabulary.CONTEXT_ASSET, vocabulary.READING_ASSET)])
         with patch.object(vocabulary, "combined", return_value={}), patch.object(vocabulary, "match_examples", return_value={}):
@@ -116,8 +131,8 @@ class NonJoyoVocabularyTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "occur together"):
                 vocabulary.verification_inputs(db, manifest)
             db.execute("INSERT INTO asset VALUES (?,?)", (vocabulary.NONJOYO_ASSET, RAW))
-            self.assertEqual(len(vocabulary.verification_inputs(db, manifest)), 233)
-            for bad in (fields, fields | {vocabulary.NONJOYO_COUNT: 232}, fields | {vocabulary.NONJOYO_COUNT: True}):
+            self.assertEqual(len(vocabulary.verification_inputs(db, manifest)), 286)
+            for bad in (fields, fields | {vocabulary.NONJOYO_COUNT: 285}, fields | {vocabulary.NONJOYO_COUNT: True}):
                 with self.assertRaisesRegex(ValueError, "count"):
                     vocabulary.verification_inputs(db, bad)
             for data in (RAW + b" ", b"", b"x" * 131073):

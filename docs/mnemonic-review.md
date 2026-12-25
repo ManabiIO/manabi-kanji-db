@@ -13,12 +13,11 @@ Start with the exact Japanese target and the visible occurrences in the learner�
 For [frequent non-Jōyō examples](../README.md#frequent-non-jōyō-examples),
 check who performs the action. A horse galloping on its own misses the rider
 in 馳せる（はせる）, sense 2. Likewise, 熾す（おこす）asks someone to light
-a fire. Check the nouns just as closely. Cut rice stalks become 藁（わら）,
-while mown grass dries into hay. For 蟹（かに）, the crab chases the insect
-represented by 虫. The cue and the animal are separate.
+a fire. Check the nouns just as closely. For 蟹（かに）, the crab
+chases the insect represented by 虫. The cue and the animal are separate.
 
-An independent agent reviewed the 233 selected examples against the scenes.
-Twelve revised scenes received a further review of the exact wording and
+Independent agents reviewed the 286 selected examples against the scenes.
+Eleven revised scenes received a further review of the exact wording and
 glyph bindings. The offering in the story for 贄 stays without an example
 because the selected JMdict sense is archaic. Recheck each binding when
 the scene, selected meaning or lexical evidence changes.

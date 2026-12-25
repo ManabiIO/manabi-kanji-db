@@ -28,7 +28,7 @@ INHERITED_SHA256 = "cdef1ed568eb4382e3a902b5fe312cb29d121f7c1ea3c3fac97b7481d2b5
 COUNT_FIELDS = ("cardVocabularyExamples", "joyoCardVocabularyAdditions")
 NONJOYO_COUNT = "nonJoyoCardVocabularyAdditions"
 NONJOYO_ASSET = "card-vocabulary-nonjoyo.json"
-NONJOYO_SHA256 = "a60f7507aa4e1ef50d4168357abb87f745150b26d5ce0eee9da3b1551ecbfe44"
+NONJOYO_SHA256 = "ff58e9c129e515f271b89b05f0138e1e6f8c63f54c83d9d08285f7a92ae5c51b"
 NONJOYO_JMDICT = "nonjoyo-jmdict-qualified-pairs"
 NONJOYO_SOURCES = (COMPOUND_SOURCE_REFERENCES["permittedPair"], COMPOUND_SOURCE_REFERENCES["alignedReading"],
                    COMPOUND_SOURCE_REFERENCES["globalRank"], NONJOYO_JMDICT)
@@ -232,6 +232,13 @@ def default_sounds(record):
     return {rel["defaultReading"] for rel in sound_relationships(record) if rel.get("defaultReading")}
 
 
+def meaning_only(record):
+    """Some meaning cards explicitly withhold all modern sound suggestions."""
+    return ((record.get("takeaway") or {}).get("kind") == "meaning"
+            and all(rel.get("defaultReading", "") is None and rel.get("usefulReadings") == []
+                    and rel.get("usefulExamples") == [] for rel in sound_relationships(record)))
+
+
 def example(record, item):
     word, reading, rt = item["word"], item["reading"], item["targetReading"]
     if item.get("retained") or "wordReadings" in item:
@@ -257,7 +264,8 @@ def example(record, item):
             raise ValueError(f"compound example conflicts with sound evidence for {record['character']}")
         return {"word": word, "reading": reading}
     if "kunReading" in item:
-        if not available_for_general_example(record):
+        if not (available_for_general_example(record)
+                or (item.get("cohort") == "frequent-non-joyo" and meaning_only(record))):
             raise ValueError(f"kun example conflicts with sound evidence for {record['character']}")
         return {"word": word, "reading": reading}
     for rel in sound_relationships(record):

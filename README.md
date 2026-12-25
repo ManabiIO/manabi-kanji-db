@@ -248,16 +248,16 @@ Consumers of earlier snapshots should treat these three fields as optional.
 
 ### Vocabulary on the kanji card
 
-The learner build supplies 2,125 cards with a vocabulary example, including
-1,889 Jōyō and 236 frequent non-Jōyō characters. The initial
+The learner build supplies 2,178 cards with a vocabulary example, including
+1,889 Jōyō and 289 frequent non-Jōyō characters. The initial
 selection combines 118 inherited words, 229 compounds from sound lessons,
 454 kun words with okurigana, 237 single-kanji words without okurigana
 and 605 examples with separate readings for both kanji.
 Three [mnemonic reviews](docs/mnemonic-review.md#checking-the-word-against-the-scene)
 replace 309 words (including 91 inherited ones), fill 249 empty slots and
-verify 27 unchanged inherited examples. These 585 choices and the 233
+verify 27 unchanged inherited examples. These 585 choices and the 286
 non-Jōyō additions cite the exact approved story revision and its selected
-meaning. All 2,125 examples have
+meaning. All 2,178 examples have
 a JMdict entry and sense and an aligned reading for the target character.
 For example, 空 shows 空（から）for the empty space carved in a rock.
 The evidence records the dictionary sense. Reader receives the spelling and reading.
@@ -267,15 +267,18 @@ Individual displays depend on the matches available in the installed dictionary.
 #### Frequent non-Jōyō examples
 
 The [non-Jōyō selection](data/learner/card-vocabulary-nonjoyo.json) adds
-126 standalone words and 107 words with okurigana. For 嬉しい（うれしい）,
+155 standalone words and 131 words with okurigana. For 嬉しい（うれしい）,
 嬉 takes うれ and the written しい supplies the rest. Each example must
 match an exact KANJIDIC2 kun reading, a unique alignment and a top 50,000
 spelling and reading pair in Jiten’s global sample. Some words also appear
 frequently in kana. The example shows how to read this spelling when it
 occurs. It makes no recommendation about the preferred spelling.
 
-The build keeps sound lessons and existing examples intact. The manifest
-counts 233 new slots in `nonJoyoCardVocabularyAdditions`. The three earlier
+The build keeps sound lessons and existing examples intact. Among the new
+examples, 54 cards such as 噂（うわさ）teach a meaning and explicitly withhold
+a suggested pronunciation for the sound component. Any default reading,
+useful reading or sound example blocks this exception. The manifest
+counts 286 new slots in `nonJoyoCardVocabularyAdditions`. The three earlier
 non-Jōyō slots (桐, 躾 and 辻) are among the 118 inherited words.
 The two addition counts exclude all inherited slots.
 
