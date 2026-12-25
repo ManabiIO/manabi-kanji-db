@@ -197,6 +197,27 @@ class RevisionIntegrityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValidationError, "review.story.*matching reviewed fingerprint"):
             self.validate_graph(self.story, self.label)
 
+    def test_story_specific_name_requires_the_exact_svg_occurrence(self) -> None:
+        binding = self.label["evidence"][0]
+        binding.update(claimField="claimText", supportType="mnemonic-visual-name", selector="g1; strokes=s1")
+        self.pin(self.story, self.label)
+        self.validate_graph(self.story, self.label)
+        self.refs["other"] = dict(self.refs["ref"])
+        for change in ({"reference": "other"}, {"selector": "g2; strokes=s1"}, {"selector": "g1; strokes=s2"}):
+            with self.subTest(change=change):
+                label = copy.deepcopy(self.label)
+                label["evidence"][0].update(change)
+                self.pin(self.story, label)
+                with self.assertRaisesRegex(ValidationError, "must cite this exact drawing"):
+                    self.validate_graph(self.story, label)
+
+    def test_story_only_name_cannot_mix_general_naming_evidence(self) -> None:
+        self.label["evidence"].append(dict(self.label["evidence"][0], claimField="claimText",
+                                           supportType="mnemonic-visual-name"))
+        self.label["evidence"][0].update(claimField="claimText", supportType="editorial-visual-name")
+        with self.assertRaisesRegex(ValidationError, "scoped label text evidence"):
+            validate_claim(self.label, self.root, self.refs)
+
     def test_story_requires_one_exact_occurrence_evidence_item(self) -> None:
         self.story["status"] = "candidate"
         self.pin(self.story, self.label)

@@ -254,8 +254,8 @@ selection combines 118 inherited words, 229 compounds from sound lessons,
 454 kun words with okurigana, 237 single-kanji words without okurigana
 and 605 examples with separate readings for both kanji.
 Three [mnemonic reviews](docs/mnemonic-review.md#checking-the-word-against-the-scene)
-replace 309 words (including 91 inherited ones), fill 249 empty slots and
-verify 27 unchanged inherited examples. These 585 choices and the 286
+replace 313 words (including 91 inherited ones), fill 249 empty slots and
+verify 27 unchanged inherited examples. These 589 choices and the 286
 non-Jōyō additions cite the exact approved story revision and its selected
 meaning. All 2,178 examples have
 a JMdict entry and sense and an aligned reading for the target character.

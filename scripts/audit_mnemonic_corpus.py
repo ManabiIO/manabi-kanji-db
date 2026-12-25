@@ -118,8 +118,13 @@ def split_count_warnings(story, bindings):
             # are counted in “two chests filled alike”.
             if label in {"alike", "both", "two", "three", "equal"}:
                 continue
-            if re.search(r"\b(?:two|three|twin|second|another|pair of)\s+(?:\w+\s+){0,2}"
-                         + re.escape(label) + r"(?:s|es)?\b", story, re.I):
+            cue = re.escape(label)
+            counted = r"\b(?:two|three|twin|second|another|pair of)\s+(?:\w+\s+){0,2}" + cue + r"(?:s|es)?\b"
+            # A spatial relation between two indefinite copies of the exact
+            # cue also introduces separate objects: "an open crate atop an open crate".
+            copy = rf"\b(?:a|an|one)\s+{cue}\b"
+            relation = r"(?:above|atop|below|beneath|beside|inside|next to|on(?: top of)?|over|under|within)"
+            if re.search(counted, story, re.I) or re.search(rf"{copy}\s+{relation}\s+{copy}", story, re.I):
                 warnings.append((form, label))
     return warnings
 
