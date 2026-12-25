@@ -35,6 +35,7 @@ def _make_review_db() -> sqlite3.Connection:
     h1 = "a" * 64
     h2 = "b" * 64
     h3 = "c" * 64
+    story_source_revisions = f"src2:{h3}|legacy|src1:v1:{h2}|src2:{h3}"
     review.executemany(
         "INSERT INTO current_approved_claim VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
         [
@@ -43,10 +44,13 @@ def _make_review_db() -> sqlite3.Connection:
              h1, f"src1:v1:{h2}|src2:{h3}", "Clear label", "en", h1, "water"),
             ("c-story", "mnemonic", "character", "ch-1", None, "清", "U+6E05", h2,
              "approved", "ja", "author1", "CC-BY-4.0", "approved", "rev1", "2026-12-01",
-             h2, "", "Story rationale", "en", h3, "Rinse blue ink in water."),
+             h2, story_source_revisions, "Story rationale", "en", h3, "Rinse blue ink in water."),
+            ("c-story", "mnemonic", "character", "ch-1", None, "清", "U+6E05", h2,
+             "approved", "ja", "author1", "CC-BY-4.0", "approved", "rev1", "2026-12-01",
+             h2, story_source_revisions, "Story rationale", "ja", h2, "青いインクを水ですすぐ。"),
             ("c-synth", "origin", "character", "ch-2", None, "水", "non-auto-cp", "nonhex-rev",
              "approved", "ja", "author2", "CC-BY-4.0", "approved", "rev2", "2026-12-02",
-             "nonhex-rcrev", None, None, "en", "nonhex-trev", "Synthetic non-hex claim"),
+             "nonhex-rcrev", "", None, "en", "nonhex-trev", "Synthetic non-hex claim"),
             ("c-null-cp", "origin", "character", "ch-3", None, None, None, h3,
              "approved", "ja", "author2", "CC-BY-4.0", "approved", "rev2", "2026-12-02",
              h3, None, None, "en", h3, "Null literal and codepoint claim"),
@@ -118,7 +122,19 @@ class LearnerProvenanceTests(unittest.TestCase):
             self.assertEqual(actual_cols, expected_cols, table)
             self.assertEqual(sorted(actual_rows, key=str), sorted(expected_rows, key=str), table)
 
-        # Verify index seeks for Reader origin join and web story-cue join.
+        # Preserve the token sequence, including repeated tokens, for both locales.
+        suffix = "WHERE id='c-story' ORDER BY locale"
+        expected = review.execute(
+            f"SELECT locale, review_source_revision FROM current_approved_claim {suffix}"
+        ).fetchall()
+        self.assertEqual([locale for locale, _ in expected], ["en", "ja"])
+        out.execute("PRAGMA reverse_unordered_selects = ON")
+        self.assertEqual(out.execute(
+            f"SELECT locale, review_source_revision FROM approved_claim {suffix}"
+        ).fetchall(), expected)
+        out.execute("PRAGMA reverse_unordered_selects = OFF")
+
+        # Verify index seeks for the Reader origin join.
         origin_plan = " ".join(
             row[3] for row in out.execute("""
                 EXPLAIN QUERY PLAN
@@ -134,46 +150,20 @@ class LearnerProvenanceTests(unittest.TestCase):
         self.assertNotIn("SCAN e", origin_plan)
         self.assertNotIn("SCAN r", origin_plan)
 
-        # Re-enable writes and verify INSTEAD OF triggers used by negative verifier tests.
+        # Even on a writable connection, the public provenance views reject mutations.
         out.execute("PRAGMA query_only = OFF")
-        out.execute("UPDATE approved_claim SET status='withheld', review_state='pending' WHERE id='c-story'")
-        row = out.execute("SELECT status, review_state FROM approved_claim WHERE id='c-story'").fetchone()
-        self.assertEqual(row, ("withheld", "pending"))
-        out.execute("UPDATE reference SET locator='changed', snapshot_hash='wrong' WHERE id='r1'")
-        self.assertEqual(
-            out.execute("SELECT locator, snapshot_hash FROM reference WHERE id='r1'").fetchone(),
-            ("changed", "wrong"),
-        )
-        out.execute("UPDATE claim_evidence SET selector='mutated' WHERE claim_id='c-lbl'")
-        self.assertEqual(
-            out.execute("SELECT selector FROM claim_evidence WHERE claim_id='c-lbl'").fetchone(),
-            ("mutated",),
-        )
-        out.execute(
-            "UPDATE claim_evidence SET selector='strokes-mutated' "
-            "WHERE claim_id='c-story' AND selector='left; strokes=kvg:0652a-s1,kvg:0652a-s2,kvg:0652a-s3'"
-        )
-        self.assertIn(
-            ("strokes-mutated",),
-            out.execute("SELECT selector FROM claim_evidence WHERE claim_id='c-story'").fetchall(),
-        )
-        out.execute("UPDATE story SET target_selector='different' WHERE claim_id='c-story'")
-        self.assertEqual(
-            out.execute("SELECT target_selector FROM story WHERE claim_id='c-story'").fetchone(),
-            ("different",),
-        )
-        out.execute("UPDATE story_occurrence SET structure_id='s2', group_id='other-g' WHERE claim_id='c-story' AND ordinal=0")
-        self.assertEqual(
-            out.execute("SELECT structure_id, group_id FROM story_occurrence WHERE claim_id='c-story' AND ordinal=0").fetchone(),
-            ("s2", "other-g"),
-        )
-        out.execute("UPDATE approved_claim SET subject_codepoint='U+9999' WHERE id='c-story'")
-        self.assertEqual(
-            out.execute("SELECT subject_codepoint FROM approved_claim WHERE id='c-story'").fetchone(),
-            ("U+9999",),
-        )
-        out.execute("DELETE FROM reference WHERE id='r2'")
-        self.assertIsNone(out.execute("SELECT id FROM reference WHERE id='r2'").fetchone())
+        for table, key in (
+            ("approved_claim", "id"),
+            ("reference", "id"),
+            ("claim_evidence", "claim_id"),
+            ("story", "claim_id"),
+            ("story_occurrence", "claim_id"),
+        ):
+            for statement in (f"UPDATE {table} SET {key}={key}", f"DELETE FROM {table}"):
+                with self.subTest(statement=statement), self.assertRaisesRegex(
+                    sqlite3.OperationalError, f"cannot modify {table} because it is a view"
+                ):
+                    out.execute(statement)
 
 
 if __name__ == "__main__":

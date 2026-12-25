@@ -24,16 +24,6 @@ CREATE INDEX kanjidic_by_classical_radical ON kanjidic_classical_radical(radical
 """
 
 
-def deflate_raw(raw: bytes | bytearray) -> bytes:
-    """Compress raw RFC 1951 DEFLATE bytes, preferring libdeflate level 12 when installed."""
-    try:
-        import deflate  # type: ignore[import-not-found]
-    except ImportError:
-        deflater = zlib.compressobj(level=9, wbits=-15)
-        return deflater.compress(raw) + deflater.flush()
-    return deflate.deflate_compress(bytes(raw), compresslevel=12)
-
-
 def compact_json(value):
     return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
 
@@ -126,7 +116,7 @@ def import_baseline(conn, archive: Path, display: dict, *, ranked_characters=Non
             ranked_characters.add(literal)
         record.update(display.get(literal, {}))
         raw = compact_json(record).encode("utf-8")
-        packed = deflate_raw(raw)
+        packed = zlib.compress(raw, level=9, wbits=-15)
         conn.execute("INSERT INTO kanjidic_glyph VALUES (?,?,?)", (scalar, len(raw), packed))
         family = classical_radical(record)
         conn.execute("INSERT INTO kanjidic_classical_radical VALUES (?,?)", (scalar, family))

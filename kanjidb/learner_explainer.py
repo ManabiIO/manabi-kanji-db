@@ -678,8 +678,8 @@ def write_block(conn, block_id, entries):
         data = json.dumps(record, ensure_ascii=False, separators=(",", ":"), sort_keys=True).encode()
         positions.append((scalar, block_id, len(raw), len(data)))
         raw.extend(data)
-    from .learner_kanjidic import deflate_raw
-    compressed = deflate_raw(raw)
+    deflater = zlib.compressobj(level=9, wbits=-15)
+    compressed = deflater.compress(raw) + deflater.flush()
     conn.execute("INSERT INTO explainer_block VALUES (?,?,?)", (block_id, len(raw), compressed))
     conn.executemany("INSERT INTO explainer_glyph VALUES (?,?,?,?)", positions)
 

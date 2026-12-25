@@ -591,7 +591,7 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
     confirmed_examples = set()
     story_fields = {"memoryAids", "unmappedMemoryAids"}
     check_stories = bool(story_fields.intersection(manifest)) or conn.execute(
-        "SELECT 1 FROM sqlite_schema WHERE type='table' AND name='story'"
+        "SELECT 1 FROM sqlite_schema WHERE type IN ('table', 'view') AND name='story'"
     ).fetchone() is not None
     stories = learner_explainer.approved_memory_aids(conn) if check_stories else {}
     displayed_stories = 0

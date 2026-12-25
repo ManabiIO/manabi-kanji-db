@@ -112,7 +112,7 @@ class JoyoAppendixTests(unittest.TestCase):
                             joyo_main_table.verify_projection(learner)
                         learner.rollback()
                     with learner:
-                        learner.execute("UPDATE reference SET locator='changed' WHERE id=?",
+                        learner.execute("UPDATE _prov_ref SET locator='changed' WHERE id=?",
                                         (joyo_main_table.PDF_REFERENCE,))
                         with self.assertRaisesRegex(ValueError, "bindings do not match"):
                             joyo_main_table.verify_projection(learner)

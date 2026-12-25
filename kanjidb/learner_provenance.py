@@ -2,8 +2,7 @@
 
 Stores the 5 provenance tables (`approved_claim`, `reference`, `claim_evidence`,
 `story`, `story_occurrence`) in normalized compact backing tables exposed via
-drop-in SQL VIEWs (plus INSTEAD OF UPDATE/DELETE triggers for negative verifier
-tests). Preserves 100.000% bit-for-bit equality under `PRAGMA query_only = ON;
+read-only SQL views. Preserves the projected values under `PRAGMA query_only = ON;
 PRAGMA trusted_schema = OFF;` with zero schema-version change.
 """
 from __future__ import annotations
@@ -427,16 +426,18 @@ def write_normalized_provenance(
             CASE
                 WHEN a.rsr_raw IS NOT NULL THEN a.rsr_raw
                 WHEN EXISTS(SELECT 1 FROM _prov_claim_rsr r WHERE r.claim_row_id=a.row_id) THEN (
-                    SELECT group_concat(
-                        CASE
+                    SELECT group_concat(token, '|')
+                    FROM (
+                        SELECT CASE
                             WHEN t.raw IS NOT NULL THEN t.raw
                             WHEN t.rev_i = 0 THEN (SELECT val FROM _prov_str WHERE id=t.src_i) || ':' || lower(hex(t.hash_b))
                             ELSE (SELECT val FROM _prov_str WHERE id=t.src_i) || ':' || (SELECT val FROM _prov_str WHERE id=t.rev_i) || ':' || lower(hex(t.hash_b))
-                        END,
-                        '|'
+                        END AS token
+                        FROM _prov_claim_rsr r
+                        JOIN _prov_rsr_tok t ON t.id=r.tok_i
+                        WHERE r.claim_row_id=a.row_id
+                        ORDER BY r.pos
                     )
-                    FROM (SELECT tok_i FROM _prov_claim_rsr r WHERE r.claim_row_id=a.row_id ORDER BY r.pos) o
-                    JOIN _prov_rsr_tok t ON t.id=o.tok_i
                 )
                 ELSE NULL
             END AS review_source_revision,
@@ -503,148 +504,4 @@ def write_normalized_provenance(
         FROM _prov_story_occ o
         JOIN _prov_claim a ON a.row_id=o.claim_row_id
         LEFT JOIN _prov_claim la ON la.row_id=o.lbl_claim_row_id;
-    """)
-
-    # INSTEAD OF triggers keep existing negative verification tests working unmodified.
-    conn.executescript("""
-        CREATE TRIGGER _prov_claim_del INSTEAD OF DELETE ON approved_claim
-        BEGIN
-            DELETE FROM _prov_claim WHERE id = OLD.id AND locale IS OLD.locale;
-        END;
-
-        CREATE TRIGGER _prov_claim_upd INSTEAD OF UPDATE ON approved_claim
-        BEGIN
-            INSERT INTO _prov_str(id, val)
-            SELECT (SELECT COALESCE(MAX(id), 0) + 1 FROM _prov_str), NEW.status
-            WHERE NEW.status IS NOT NULL AND NEW.status IS NOT OLD.status
-              AND NOT EXISTS(SELECT 1 FROM _prov_str WHERE val = NEW.status);
-            INSERT INTO _prov_str(id, val)
-            SELECT (SELECT COALESCE(MAX(id), 0) + 1 FROM _prov_str), NEW.review_state
-            WHERE NEW.review_state IS NOT NULL AND NEW.review_state IS NOT OLD.review_state
-              AND NOT EXISTS(SELECT 1 FROM _prov_str WHERE val = NEW.review_state);
-            UPDATE _prov_claim
-            SET id = NEW.id,
-                kind = NEW.kind,
-                subject_id = NEW.subject_id,
-                subject_structure_id = NEW.subject_structure_id,
-                subject_literal = NEW.subject_literal,
-                scp_auto = CASE WHEN NEW.subject_codepoint IS OLD.subject_codepoint AND NEW.subject_literal IS OLD.subject_literal THEN scp_auto ELSE 0 END,
-                subject_codepoint_raw = CASE WHEN NEW.subject_codepoint IS OLD.subject_codepoint AND NEW.subject_literal IS OLD.subject_literal THEN subject_codepoint_raw ELSE NEW.subject_codepoint END,
-                rev_b = CASE WHEN NEW.revision IS OLD.revision THEN rev_b ELSE NULL END,
-                rev_raw = CASE WHEN NEW.revision IS OLD.revision THEN rev_raw ELSE NEW.revision END,
-                rcrev_same = CASE WHEN NEW.review_claim_revision IS OLD.review_claim_revision AND NEW.revision IS OLD.revision THEN rcrev_same ELSE 0 END,
-                rcrev_b = CASE WHEN NEW.review_claim_revision IS OLD.review_claim_revision THEN rcrev_b ELSE NULL END,
-                rcrev_raw = CASE WHEN NEW.review_claim_revision IS OLD.review_claim_revision THEN rcrev_raw ELSE NEW.review_claim_revision END,
-                rsr_raw = CASE WHEN NEW.review_source_revision IS OLD.review_source_revision THEN rsr_raw ELSE NEW.review_source_revision END,
-                review_rationale = NEW.review_rationale,
-                locale = NEW.locale,
-                trev_same = CASE WHEN NEW.text_revision IS OLD.text_revision AND NEW.revision IS OLD.revision THEN trev_same ELSE 0 END,
-                trev_b = CASE WHEN NEW.text_revision IS OLD.text_revision THEN trev_b ELSE NULL END,
-                trev_raw = CASE WHEN NEW.text_revision IS OLD.text_revision THEN trev_raw ELSE NEW.text_revision END,
-                text = NEW.text,
-                status_i = CASE
-                    WHEN NEW.status IS OLD.status THEN status_i
-                    WHEN NEW.status IS NULL THEN NULL
-                    ELSE (SELECT id FROM _prov_str WHERE val = NEW.status LIMIT 1)
-                END,
-                review_state_i = CASE
-                    WHEN NEW.review_state IS OLD.review_state THEN review_state_i
-                    WHEN NEW.review_state IS NULL THEN NULL
-                    ELSE (SELECT id FROM _prov_str WHERE val = NEW.review_state LIMIT 1)
-                END
-            WHERE id = OLD.id AND locale IS OLD.locale;
-        END;
-
-        CREATE TRIGGER _prov_ref_del INSTEAD OF DELETE ON reference
-        BEGIN
-            DELETE FROM _prov_ref WHERE id = OLD.id;
-        END;
-
-        CREATE TRIGGER _prov_ref_upd INSTEAD OF UPDATE ON reference
-        BEGIN
-            UPDATE _prov_ref
-            SET id = NEW.id,
-                url_pfx_i = CASE WHEN NEW.url IS OLD.url THEN url_pfx_i ELSE NULL END,
-                url_sfx = CASE WHEN NEW.url IS OLD.url THEN url_sfx ELSE NEW.url END,
-                external_id = NEW.external_id,
-                locator = NEW.locator,
-                snap_b = CASE WHEN NEW.snapshot_hash IS OLD.snapshot_hash THEN snap_b ELSE NULL END,
-                snap_raw = CASE WHEN NEW.snapshot_hash IS OLD.snapshot_hash THEN snap_raw ELSE NEW.snapshot_hash END
-            WHERE id = OLD.id;
-        END;
-
-        CREATE TRIGGER _prov_evidence_del INSTEAD OF DELETE ON claim_evidence
-        BEGIN
-            DELETE FROM _prov_evidence
-            WHERE claim_row_id IN (SELECT row_id FROM _prov_claim WHERE id = OLD.claim_id)
-              AND ref_row_id = (SELECT ref_row_id FROM _prov_ref WHERE id = OLD.reference_id)
-              AND (SELECT val FROM _prov_str WHERE id = cf_i) IS OLD.claim_field
-              AND (SELECT val FROM _prov_str WHERE id = st_i) IS OLD.support_type
-              AND (
-                  CASE WHEN sel_pfx_i = 0 THEN '' ELSE (SELECT val FROM _prov_str WHERE id = sel_pfx_i) END
-                  || CASE WHEN kvg_pfx != '' THEN replace(sel_sfx, ',', ',' || kvg_pfx) ELSE sel_sfx END
-              ) IS OLD.selector;
-        END;
-
-        CREATE TRIGGER _prov_evidence_upd INSTEAD OF UPDATE ON claim_evidence
-        BEGIN
-            UPDATE _prov_evidence
-            SET sel_pfx_i = CASE WHEN NEW.selector IS OLD.selector THEN sel_pfx_i ELSE 0 END,
-                kvg_pfx = CASE WHEN NEW.selector IS OLD.selector THEN kvg_pfx ELSE '' END,
-                sel_sfx = CASE WHEN NEW.selector IS OLD.selector THEN sel_sfx ELSE COALESCE(NEW.selector, '') END
-            WHERE claim_row_id IN (SELECT row_id FROM _prov_claim WHERE id = OLD.claim_id)
-              AND ref_row_id = (SELECT ref_row_id FROM _prov_ref WHERE id = OLD.reference_id)
-              AND (SELECT val FROM _prov_str WHERE id = cf_i) IS OLD.claim_field
-              AND (SELECT val FROM _prov_str WHERE id = st_i) IS OLD.support_type
-              AND (
-                  CASE WHEN sel_pfx_i = 0 THEN '' ELSE (SELECT val FROM _prov_str WHERE id = sel_pfx_i) END
-                  || CASE WHEN kvg_pfx != '' THEN replace(sel_sfx, ',', ',' || kvg_pfx) ELSE sel_sfx END
-              ) IS OLD.selector;
-        END;
-
-        CREATE TRIGGER _prov_story_del INSTEAD OF DELETE ON story
-        BEGIN
-            DELETE FROM _prov_story
-            WHERE claim_row_id IN (SELECT row_id FROM _prov_claim WHERE id = OLD.claim_id);
-        END;
-
-        CREATE TRIGGER _prov_story_upd INSTEAD OF UPDATE ON story
-        BEGIN
-            UPDATE _prov_story
-            SET tref_row_id = CASE WHEN NEW.target_reference_id IS OLD.target_reference_id THEN tref_row_id ELSE (SELECT ref_row_id FROM _prov_ref WHERE id = NEW.target_reference_id) END,
-                tref_raw = CASE WHEN NEW.target_reference_id IS OLD.target_reference_id THEN tref_raw WHEN EXISTS(SELECT 1 FROM _prov_ref WHERE id = NEW.target_reference_id) THEN NULL ELSE NEW.target_reference_id END,
-                tsel_pfx_i = CASE WHEN NEW.target_selector IS OLD.target_selector THEN tsel_pfx_i ELSE NULL END,
-                tsel_sfx = CASE WHEN NEW.target_selector IS OLD.target_selector THEN tsel_sfx ELSE NEW.target_selector END,
-                tsel_suf_i = CASE WHEN NEW.target_selector IS OLD.target_selector THEN tsel_suf_i ELSE NULL END,
-                fictional = NEW.fictional,
-                trev_b = CASE WHEN NEW.text_revision IS OLD.text_revision THEN trev_b ELSE NULL END,
-                trev_raw = CASE WHEN NEW.text_revision IS OLD.text_revision THEN trev_raw ELSE NEW.text_revision END
-            WHERE claim_row_id IN (SELECT row_id FROM _prov_claim WHERE id = OLD.claim_id);
-        END;
-
-        CREATE TRIGGER _prov_story_occ_del INSTEAD OF DELETE ON story_occurrence
-        BEGIN
-            DELETE FROM _prov_story_occ
-            WHERE claim_row_id IN (SELECT row_id FROM _prov_claim WHERE id = OLD.claim_id)
-              AND ordinal = OLD.ordinal;
-        END;
-
-        CREATE TRIGGER _prov_story_occ_upd INSTEAD OF UPDATE ON story_occurrence
-        BEGIN
-            INSERT INTO _prov_str(id, val)
-            SELECT (SELECT COALESCE(MAX(id), 0) + 1 FROM _prov_str), NEW.structure_id
-            WHERE NEW.structure_id IS NOT NULL AND NEW.structure_id IS NOT OLD.structure_id
-              AND NOT EXISTS(SELECT 1 FROM _prov_str WHERE val = NEW.structure_id);
-            UPDATE _prov_story_occ
-            SET structure_i = CASE
-                    WHEN NEW.structure_id IS OLD.structure_id THEN structure_i
-                    WHEN NEW.structure_id IS NULL THEN NULL
-                    ELSE (SELECT id FROM _prov_str WHERE val = NEW.structure_id LIMIT 1)
-                END,
-                occurrence_id = NEW.occurrence_id,
-                group_same = CASE WHEN NEW.group_id IS OLD.group_id AND NEW.occurrence_id IS OLD.occurrence_id THEN group_same ELSE 0 END,
-                group_id_diff = CASE WHEN NEW.group_id IS OLD.group_id AND NEW.occurrence_id IS OLD.occurrence_id THEN group_id_diff ELSE NEW.group_id END
-            WHERE claim_row_id IN (SELECT row_id FROM _prov_claim WHERE id = OLD.claim_id)
-              AND ordinal = OLD.ordinal;
-        END;
     """)
