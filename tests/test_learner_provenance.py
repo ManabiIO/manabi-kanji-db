@@ -150,11 +150,34 @@ class LearnerProvenanceTests(unittest.TestCase):
         self.assertNotIn("SCAN e", origin_plan)
         self.assertNotIn("SCAN r", origin_plan)
 
-        # Even on a writable connection, the public provenance views reject mutations.
+        # Reference keeps the limited mutations required by existing Reader
+        # verification paths. Both operations can roll back with their caller.
         out.execute("PRAGMA query_only = OFF")
+        original_locator = out.execute("SELECT locator FROM reference WHERE id='r1'").fetchone()[0]
+        out.execute("BEGIN")
+        out.execute("UPDATE reference SET locator='changed' WHERE id='r1'")
+        self.assertEqual(out.execute("SELECT locator FROM reference WHERE id='r1'").fetchone(), ("changed",))
+        out.rollback()
+        self.assertEqual(out.execute("SELECT locator FROM reference WHERE id='r1'").fetchone(), (original_locator,))
+
+        out.execute("BEGIN")
+        out.execute("DELETE FROM reference WHERE id='r2'")
+        self.assertIsNone(out.execute("SELECT id FROM reference WHERE id='r2'").fetchone())
+        out.rollback()
+        self.assertIsNotNone(out.execute("SELECT id FROM reference WHERE id='r2'").fetchone())
+
+        with self.assertRaisesRegex(sqlite3.IntegrityError, "reference update may change locator only"):
+            out.execute("UPDATE reference SET locator='changed', source_id='other' WHERE id='r1'")
+
+        # Keep query_only effective even for the two compatibility triggers.
+        out.execute("PRAGMA query_only = ON")
+        with self.assertRaisesRegex(sqlite3.OperationalError, "readonly database"):
+            out.execute("UPDATE reference SET locator='changed' WHERE id='r1'")
+        out.execute("PRAGMA query_only = OFF")
+
+        # Every other public provenance view remains read-only.
         for table, key in (
             ("approved_claim", "id"),
-            ("reference", "id"),
             ("claim_evidence", "claim_id"),
             ("story", "claim_id"),
             ("story_occurrence", "claim_id"),

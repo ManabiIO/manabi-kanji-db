@@ -504,4 +504,26 @@ def write_normalized_provenance(
         FROM _prov_story_occ o
         JOIN _prov_claim a ON a.row_id=o.claim_row_id
         LEFT JOIN _prov_claim la ON la.row_id=o.lbl_claim_row_id;
+
+        CREATE TRIGGER _prov_reference_locator_update
+        INSTEAD OF UPDATE ON reference
+        BEGIN
+            SELECT CASE WHEN
+                NEW.id IS NOT OLD.id
+                OR NEW.source_id IS NOT OLD.source_id
+                OR NEW.url IS NOT OLD.url
+                OR NEW.external_id IS NOT OLD.external_id
+                OR NEW.revision IS NOT OLD.revision
+                OR NEW.snapshot_hash IS NOT OLD.snapshot_hash
+                OR NEW.retrieved_at IS NOT OLD.retrieved_at
+                OR NEW.supports_json IS NOT OLD.supports_json
+            THEN RAISE(ABORT, 'reference update may change locator only') END;
+            UPDATE _prov_ref SET locator=NEW.locator WHERE id=OLD.id;
+        END;
+
+        CREATE TRIGGER _prov_reference_delete
+        INSTEAD OF DELETE ON reference
+        BEGIN
+            DELETE FROM _prov_ref WHERE id=OLD.id;
+        END;
     """)

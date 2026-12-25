@@ -398,7 +398,7 @@ class StandaloneDictionaryTests(unittest.TestCase):
                 learner.approved_projection(output, research, {only_in_metadata})
                 metadata = {"radicalForms": {"47": [{"displayNameReferences": [only_in_metadata]}]}}
                 learner.verify_metadata_citations(output, learner.metadata_citations(metadata))
-                output.execute("DELETE FROM _prov_ref WHERE id=?", (only_in_metadata,))
+                output.execute("DELETE FROM reference WHERE id=?", (only_in_metadata,))
                 with self.assertRaisesRegex(ValueError, "unresolved learner citation.*radicalForms.47"):
                     learner.verify_metadata_citations(output, learner.metadata_citations(metadata))
                 projected = {literal: copy.deepcopy(originals[literal]) for literal in ("胃", "王")}
