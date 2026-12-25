@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 坐
   codepoint: U+5750
-revision: 5b1fd8103fd892f74d20b2688ab7a412a6c57004e35f9e79ead6f1731f0962f8
-localizedRevision: 4bfacdedf56c83e7865ace3fcec2afe9a210230c4603f6df172a4febd4439bf6
+revision: 4d4de6721d1b9c0318451b89aa6494d4a6b2cc51bda78a8e89eac5ab84f38f41
+localizedRevision: f910c3c7bfe63cd78f0219f290dd9d36b580738e83f79a1f84fca6c3cf334399
 status: approved
-claimText: After a steep climb, each tired person settles onto soft garden soil to rest and sit.
+claimText: The twinfolk face each other on bare soil and settle down to sit.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,22 +24,19 @@ evidence:
 - reference: kanjivg-5750
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05750-g2; strokes=kvg:05750-s1,kvg:05750-s2
+  selector: kvg:05750-g1; strokes=kvg:05750-s1,kvg:05750-s2,kvg:05750-s3,kvg:05750-s4
 - reference: kanjivg-5750
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05750-g3; strokes=kvg:05750-s3,kvg:05750-s4
-- reference: kanjivg-5750
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
   selector: kvg:05750-g4; strokes=kvg:05750-s5,kvg:05750-s6,kvg:05750-s7
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #132)'
-  reviewedAt: '2026-12-19'
-  claimRevision: 5b1fd8103fd892f74d20b2688ab7a412a6c57004e35f9e79ead6f1731f0962f8
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4de5d07524184d4f74a54860e60a3b00e9c1a8c8eaa1ce68014d821db60e40e0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4de5d07524184d4f74a54860e60a3b00e9c1a8c8eaa1ce68014d821db60e40e0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4de5d07524184d4f74a54860e60a3b00e9c1a8c8eaa1ce68014d821db60e40e0
-  rationale: 'Editorial PR #132: deep Jōyō polish and multi-defect Jinmeiyō rebuild on 坐.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 4d4de6721d1b9c0318451b89aa6494d4a6b2cc51bda78a8e89eac5ab84f38f41
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4de5d07524184d4f74a54860e60a3b00e9c1a8c8eaa1ce68014d821db60e40e0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4de5d07524184d4f74a54860e60a3b00e9c1a8c8eaa1ce68014d821db60e40e0
+  rationale: Using the bound cue twinfolk facing each other on bare soil to sit fixes the missing cue in beforeText.
 story:
   locale: en
   originality: original
@@ -47,14 +44,9 @@ story:
   targetSelector: character[literal='坐']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5750
-    occurrence: kvg:05750-g2
-    labelClaim: visual-u4eba-person
-    authoredForm: 人
-    crosswalk: null
-  - structure: kv-5750
-    occurrence: kvg:05750-g3
-    labelClaim: visual-u4eba-person
-    authoredForm: 人
+    occurrence: kvg:05750-g1
+    labelClaim: visual-u4ece-twinfolk
+    authoredForm: 从
     crosswalk: null
   - structure: kv-5750
     occurrence: kvg:05750-g4
@@ -62,4 +54,4 @@ story:
     authoredForm: 土
     crosswalk: null
   fiction: true
-  textRevision: 4bfacdedf56c83e7865ace3fcec2afe9a210230c4603f6df172a4febd4439bf6
+  textRevision: f910c3c7bfe63cd78f0219f290dd9d36b580738e83f79a1f84fca6c3cf334399

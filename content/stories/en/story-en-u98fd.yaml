@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 飽
   codepoint: U+98FD
-revision: 2a9f4369227b2d445399dc20664e197587da74c65d3b043a8efd3d6b87105cb3
-localizedRevision: c488625831ddf0860f846cd914d141f2af05f4c440bead97c12233808a34676b
+revision: e40c7adfa3e13150a8baf582f2a55fadb584d74175addcf3461a3da7ba8fff5f
+localizedRevision: 9540277f288e0d5fcc3ed16cad6d6281cdc86190709ace016e2f41a1bc3754ca
 status: approved
-claimText: Another food parcel lands on my porch. Recognizing its shape through the paper after twelve days of identical
-  sandwiches, I’m tired of it.
+claimText: Eat the same food parcel every week until you grow tired of it.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:098fd-g2; strokes=kvg:098fd-s10,kvg:098fd-s11,kvg:098fd-s12,kvg:098fd-s13,kvg:098fd-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #116)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 2a9f4369227b2d445399dc20664e197587da74c65d3b043a8efd3d6b87105cb3
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: e40c7adfa3e13150a8baf582f2a55fadb584d74175addcf3461a3da7ba8fff5f
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d93d36316fbcfcf90fe9e43a5d828123f58503e98248a149dc3cce73b2479fb8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d93d36316fbcfcf90fe9e43a5d828123f58503e98248a149dc3cce73b2479fb8
-  rationale: 'Editorial PR #116: remove em dash or semicolon into plain punctuation on 飽.'
+  rationale: Binds 'food' and 'parcel' into a natural 13-word repetitive-meal scenario that recalls 'tired of'.
 story:
   locale: en
   originality: original
@@ -46,12 +46,16 @@ story:
   - structure: kv-98fd
     occurrence: kvg:098fd-g1
     labelClaim: visual-u98df-radical-cue
-    authoredForm: 飠
-    crosswalk: null
+    authoredForm: 食
+    crosswalk:
+      fromCodepoint: U+98E0
+      toCodepoint: U+98DF
+      sourceAttribute: original
+      reference: kanjivg-98fd
   - structure: kv-98fd
     occurrence: kvg:098fd-g2
     labelClaim: visual-u5305-parcel
     authoredForm: 包
     crosswalk: null
   fiction: true
-  textRevision: c488625831ddf0860f846cd914d141f2af05f4c440bead97c12233808a34676b
+  textRevision: 9540277f288e0d5fcc3ed16cad6d6281cdc86190709ace016e2f41a1bc3754ca

@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 祝
   codepoint: U+795D
-revision: 1f1356d86e176994cad90628233031ca90aee4764f2fc24a18c4b0d9eb0d8d19
-localizedRevision: 5cd6f895efdf08110ff6594bed2186b15e66441aa5c93ad9beba40d4dbe67cd2
+revision: 004a2eb8be4547f810e29ee8b4851aaad99518a15dd6d2e550c58971e2417499
+localizedRevision: 0de086bb137e5289e6f757962a608db852c628bf66fcb7aae131563b9cebf3a1
 status: approved
-claimText: Beside the altar after the vows, the groom’s elder brother raises a toast to congratulate them.
+claimText: Before the bright altar, the elder brother pops a bottle to celebrate.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='祝']/reading_meaning/rmgroup[1]/meaning[2]
+  selector: character[literal='祝']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-795d
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,28 +29,33 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0795d-g2; strokes=kvg:0795d-s5,kvg:0795d-s6,kvg:0795d-s7,kvg:0795d-s8,kvg:0795d-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #121)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 1f1356d86e176994cad90628233031ca90aee4764f2fc24a18c4b0d9eb0d8d19
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 004a2eb8be4547f810e29ee8b4851aaad99518a15dd6d2e550c58971e2417499
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0c3240aaf652b29283031089481c79819d1b94b800ca23f6aad04e716953c2c7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0c3240aaf652b29283031089481c79819d1b94b800ca23f6aad04e716953c2c7
-  rationale: 'Editorial PR #121: concise, action-first, zero-filler mnemonic rewrite on 祝.'
+  rationale: Pairs `altar` and `elder brother` smoothly in a concise active sentence targeting `celebrate` for 祝.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='祝']/reading_meaning/rmgroup[1]/meaning[2]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='祝']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-795d
     occurrence: kvg:0795d-g1
     labelClaim: visual-u793a-ka-radical
-    authoredForm: 礻
-    crosswalk: null
+    authoredForm: 示
+    crosswalk:
+      fromCodepoint: U+793B
+      toCodepoint: U+793A
+      sourceAttribute: original
+      reference: kanjivg-795d
   - structure: kv-795d
     occurrence: kvg:0795d-g2
     labelClaim: visual-u5144-elder-brother
     authoredForm: 兄
     crosswalk: null
   fiction: true
-  textRevision: 5cd6f895efdf08110ff6594bed2186b15e66441aa5c93ad9beba40d4dbe67cd2
+  textRevision: 0de086bb137e5289e6f757962a608db852c628bf66fcb7aae131563b9cebf3a1

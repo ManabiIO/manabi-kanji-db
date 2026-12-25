@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u5341
-revision: f44406084dcb00c7e75d9e56fc73fc93439b5cbfd47f5a1bca7784c8387911b6
+revision: c8084f9486c4b99b7b527a9ca1f18f352f68ce4d0b2d271f8ddc9296cfdee533
 localizedRevision: f44406084dcb00c7e75d9e56fc73fc93439b5cbfd47f5a1bca7784c8387911b6
 status: approved
 claimText: ten
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-8a08
@@ -24,11 +24,15 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:08a08-g3; strokes=kvg:08a08-s8,kvg:08a08-s9
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=32; Radical=⼗ (U+2F17); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: f44406084dcb00c7e75d9e56fc73fc93439b5cbfd47f5a1bca7784c8387911b6
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:88308401083ee34ff85589bd571d52df5576d8b444fa9bedf959c081f7413922|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:88308401083ee34ff85589bd571d52df5576d8b444fa9bedf959c081f7413922
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: c8084f9486c4b99b7b527a9ca1f18f352f68ce4d0b2d271f8ddc9296cfdee533
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:88308401083ee34ff85589bd571d52df5576d8b444fa9bedf959c081f7413922|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:88308401083ee34ff85589bd571d52df5576d8b444fa9bedf959c081f7413922
+  rationale: Confirmed 'ten' matches Kanji Alive row 32 (U+2F17, 'ten') for 十 (kanjivg-8a08, kanjivg-8a08), is concise,
+    non-disjunctive, has no leading article/infinitive/'be ', and is safe to project across classical radical occurrences.

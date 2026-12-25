@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 弾
   codepoint: U+5F3E
-revision: f00edf57049065c28e612f9e5e28f70ae3b0b4deaaf8a557601292bbdc02823a
-localizedRevision: aa6e46a8c5d8281d654072f890d8d0740d19bcdbd9da50edd60b2a847543a4ec
+revision: 38348ab920205ccca0da03f63a0839de12e35ee43f18d44b03649a1813fc934d
+localizedRevision: f8c6da5018acac2aeb5f7809c2f9dfb40e69d190786242fe42cb095157fdab97
 status: approved
-claimText: Pluck a single taut string on your archery bow and hear a sharp twang echo across the yard.
+claimText: Snap your coiled archery bow forward to launch one single lead bullet.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='弾']/reading_meaning/rmgroup[1]/meaning[2]
+  selector: character[literal='弾']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-5f3e
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,18 +29,20 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05f3e-g2; strokes=kvg:05f3e-s10,kvg:05f3e-s11,kvg:05f3e-s12,kvg:05f3e-s4,kvg:05f3e-s5,kvg:05f3e-s6,kvg:05f3e-s7,kvg:05f3e-s8,kvg:05f3e-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #130)'
-  reviewedAt: '2026-12-18'
-  claimRevision: f00edf57049065c28e612f9e5e28f70ae3b0b4deaaf8a557601292bbdc02823a
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 38348ab920205ccca0da03f63a0839de12e35ee43f18d44b03649a1813fc934d
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16de2fb4501582322c27f1b3a509c362760a59f41007d4d651c92bbd675cea67|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:16de2fb4501582322c27f1b3a509c362760a59f41007d4d651c92bbd675cea67
-  rationale: 'Editorial PR #130: from-scratch Grade 8 rewrite on 弾 stripping leading participial slop and bloat.'
+  rationale: Both archery bow and single cues are used positively and accurately target bullet instead of the old
+    beforeText meaning.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='弾']/reading_meaning/rmgroup[1]/meaning[2]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='弾']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5f3e
     occurrence: kvg:05f3e-g1
@@ -53,4 +55,4 @@ story:
     authoredForm: 単
     crosswalk: null
   fiction: true
-  textRevision: aa6e46a8c5d8281d654072f890d8d0740d19bcdbd9da50edd60b2a847543a4ec
+  textRevision: f8c6da5018acac2aeb5f7809c2f9dfb40e69d190786242fe42cb095157fdab97

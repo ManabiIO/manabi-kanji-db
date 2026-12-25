@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 曲
   codepoint: U+66F2
-revision: c5376cd3b0dbad6e0e6a597d1ea1251e0543bb2f9cfc9ed9158bad5b9694d02e
-localizedRevision: 6d0b3cbc7985833c947798e417dca57c5a8c50a9c6910b191088dac2ecc0f50c
+revision: d3fc2ff17ca355e8d1435a78413db7de9267a70ed4ddea19d8dfd959593d828f
+localizedRevision: cc6ded18cdb6072632339c9eea478ffd8926060322563bb6e5faa548798fae5d
 status: approved
-claimText: Press your folded hands on the flimsy shelf until the board starts to bend.
+claimText: Heat from the sun softens the steel pole until both sides bend.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,14 +24,27 @@ evidence:
 - reference: kanjivg-66f2
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:066f2-g2; strokes=kvg:066f2-s3,kvg:066f2-s4,kvg:066f2-s5
+  selector: kvg:066f2-g1; strokes=kvg:066f2-s1,kvg:066f2-s2
+- reference: kanjivg-66f2
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:066f2-g3; strokes=kvg:066f2-s3
+- reference: kanjivg-66f2
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:066f2-g4; strokes=kvg:066f2-s5
+- reference: kanjivg-66f2
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:066f2-g5; strokes=kvg:066f2-s6
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #120)'
-  reviewedAt: '2026-12-18'
-  claimRevision: c5376cd3b0dbad6e0e6a597d1ea1251e0543bb2f9cfc9ed9158bad5b9694d02e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b2799ab235a5a6b2bb582295eb7d633790822925dc8c8398cb9ce3486d263245
-  rationale: 'Editorial PR #120: concise, action-first, zero-filler mnemonic rewrite on 曲.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: d3fc2ff17ca355e8d1435a78413db7de9267a70ed4ddea19d8dfd959593d828f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b2799ab235a5a6b2bb582295eb7d633790822925dc8c8398cb9ce3486d263245|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b2799ab235a5a6b2bb582295eb7d633790822925dc8c8398cb9ce3486d263245|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b2799ab235a5a6b2bb582295eb7d633790822925dc8c8398cb9ce3486d263245|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b2799ab235a5a6b2bb582295eb7d633790822925dc8c8398cb9ce3486d263245
+  rationale: Sun and pole replace beforeText's mismatched cues and causally explain how both sides bend.
 story:
   locale: en
   originality: original
@@ -39,9 +52,24 @@ story:
   targetSelector: character[literal='曲']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-66f2
-    occurrence: kvg:066f2-g2
-    labelClaim: visual-u5efe-ka-radical
-    authoredForm: 廾
+    occurrence: kvg:066f2-g1
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-66f2
+    occurrence: kvg:066f2-g3
+    labelClaim: visual-u4e28-stroke-cue
+    authoredForm: 丨
+    crosswalk: null
+  - structure: kv-66f2
+    occurrence: kvg:066f2-g4
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
+    crosswalk: null
+  - structure: kv-66f2
+    occurrence: kvg:066f2-g5
+    labelClaim: visual-u65e5-sun
+    authoredForm: 日
     crosswalk: null
   fiction: true
-  textRevision: 6d0b3cbc7985833c947798e417dca57c5a8c50a9c6910b191088dac2ecc0f50c
+  textRevision: cc6ded18cdb6072632339c9eea478ffd8926060322563bb6e5faa548798fae5d

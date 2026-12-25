@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u65e5
-revision: 9dda3de0a643144dd4718509f6e8ebaea2e7e952b2c05ad911225d7ed3642e27
+revision: 6eca0c491da741ce84e6bddf760897f3fd8702b03b25caa3f5a58fde74f9014a
 localizedRevision: 9dda3de0a643144dd4718509f6e8ebaea2e7e952b2c05ad911225d7ed3642e27
 status: approved
 claimText: sun
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-6674
@@ -24,11 +24,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:06674-g1; strokes=kvg:06674-s1,kvg:06674-s2,kvg:06674-s3,kvg:06674-s4
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=108; Radical=⽇ (U+2F47); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: 9dda3de0a643144dd4718509f6e8ebaea2e7e952b2c05ad911225d7ed3642e27
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8d92bcc62a8ef381873e409d76a463092db196e94526bad763f7e9e1fdfd78e1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8d92bcc62a8ef381873e409d76a463092db196e94526bad763f7e9e1fdfd78e1
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 6eca0c491da741ce84e6bddf760897f3fd8702b03b25caa3f5a58fde74f9014a
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8d92bcc62a8ef381873e409d76a463092db196e94526bad763f7e9e1fdfd78e1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8d92bcc62a8ef381873e409d76a463092db196e94526bad763f7e9e1fdfd78e1
+  rationale: Confirmed 'sun' matches Kanji Alive row 108 (U+2F47, 'sun, day, time') for 日 (kanjivg-6674, kanjivg-6674),
+    is concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project across classical
+    radical occurrences.

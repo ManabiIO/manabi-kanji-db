@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u9580
-revision: f8d3ca892bf652a62540fdeb5416a4adc9a80f34a634510c2026ef65a77afe3b
+revision: ac9b6d3b36fc3e1415c96e463d40b5878289255a8f9448dd52964ac307859ff5
 localizedRevision: f8d3ca892bf652a62540fdeb5416a4adc9a80f34a634510c2026ef65a77afe3b
 status: approved
 claimText: gate
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-554f
@@ -24,11 +24,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:0554f-g1; strokes=kvg:0554f-s1,kvg:0554f-s2,kvg:0554f-s3,kvg:0554f-s4,kvg:0554f-s5,kvg:0554f-s6,kvg:0554f-s7,kvg:0554f-s8
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=264; Radical=⾨ (U+2FA8); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: f8d3ca892bf652a62540fdeb5416a4adc9a80f34a634510c2026ef65a77afe3b
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ecd6c690c55d80063cb022b1942f805789a5a1e3ff7979cdb5d8e21307e234ec|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ecd6c690c55d80063cb022b1942f805789a5a1e3ff7979cdb5d8e21307e234ec
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: ac9b6d3b36fc3e1415c96e463d40b5878289255a8f9448dd52964ac307859ff5
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ecd6c690c55d80063cb022b1942f805789a5a1e3ff7979cdb5d8e21307e234ec|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ecd6c690c55d80063cb022b1942f805789a5a1e3ff7979cdb5d8e21307e234ec
+  rationale: Confirmed 'gate' matches Kanji Alive row 264 (U+2FA8, 'gate, door') for 門 (kanjivg-554f, kanjivg-554f),
+    is concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project across classical
+    radical occurrences.

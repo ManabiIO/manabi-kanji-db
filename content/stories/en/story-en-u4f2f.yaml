@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 伯
   codepoint: U+4F2F
-revision: 61732ba4ec6cc9575659ce7b4157b1308bd0971719909e127f5fd28055a4d897
-localizedRevision: 263c205e22925250e8932f316f32091b0629b805a7cbea91b13fba97d22e42fb
+revision: 84f6c1c5a97bcece7956e28b4ee3102e0cde07fef78461548588b541e69de88f
+localizedRevision: 7928673f6161b9ffc76e4624986522502d4250e0b7376802982388e44bf84bf5
 status: approved
-claimText: 'A cheerful person in a white jacket waves from the train platform: your favorite uncle.'
+claimText: A noble person wears a white sash when crowned a royal count.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='伯']/reading_meaning/rmgroup[1]/meaning[4]
+  selector: character[literal='伯']/reading_meaning/rmgroup[1]/meaning[2]
 - reference: kanjivg-4f2f
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,18 +29,19 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:04f2f-g2; strokes=kvg:04f2f-s3,kvg:04f2f-s4,kvg:04f2f-s5,kvg:04f2f-s6,kvg:04f2f-s7
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #129)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 61732ba4ec6cc9575659ce7b4157b1308bd0971719909e127f5fd28055a4d897
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 84f6c1c5a97bcece7956e28b4ee3102e0cde07fef78461548588b541e69de88f
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4dd03f3a4c7f1e01c645e8868416c085367f5ad640309a773ffaec12e499f16d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4dd03f3a4c7f1e01c645e8868416c085367f5ad640309a773ffaec12e499f16d
-  rationale: 'Editorial PR #129: from-scratch Grade 8 rewrite on 伯 stripping participial slop and bloated filler.'
+  rationale: Fixes beforeText's wrong target sense ("uncle") to accurately cue count using person and white.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='伯']/reading_meaning/rmgroup[1]/meaning[4]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='伯']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-4f2f
     occurrence: kvg:04f2f-g1
@@ -53,4 +54,4 @@ story:
     authoredForm: 白
     crosswalk: null
   fiction: true
-  textRevision: 263c205e22925250e8932f316f32091b0629b805a7cbea91b13fba97d22e42fb
+  textRevision: 7928673f6161b9ffc76e4624986522502d4250e0b7376802982388e44bf84bf5

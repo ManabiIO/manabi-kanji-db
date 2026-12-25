@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 珠
   codepoint: U+73E0
-revision: 0b77ff7605d4a2f7cd1b595bbca43043beb01cb30c0dc311d54fb856a0e45d8e
-localizedRevision: b61a8c9cc5bff77c2e4a5efcd4ed4d899896fd939b7a7b09239c8391fab1a51f
+revision: f55204047190837e1ed8b28a47e801f8d47f8ab12cf1262c337dc9ed78253126
+localizedRevision: 21b32d5f68a4161f3d5479de9185eb3bde3d1d9ecdf35d817503168863e2890e
 status: approved
-claimText: A single round pearl stands out beside green jade on scarlet velvet.
+claimText: Beside green jade and scarlet coral glows one bright round oyster pearl.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:073e0-g2; strokes=kvg:073e0-s10,kvg:073e0-s5,kvg:073e0-s6,kvg:073e0-s7,kvg:073e0-s8,kvg:073e0-s9
+translationOf: null
 review:
   state: approved
-  reviewer: OpenAI Codex agent (kanji database review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 0b77ff7605d4a2f7cd1b595bbca43043beb01cb30c0dc311d54fb856a0e45d8e
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: f55204047190837e1ed8b28a47e801f8d47f8ab12cf1262c337dc9ed78253126
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b50bb88b96882ac92f900319a2cc0b69518d07220b3f0c65c5f8db9d01f1272b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b50bb88b96882ac92f900319a2cc0b69518d07220b3f0c65c5f8db9d01f1272b
-  rationale: Copyedited from 54ae537b. The color contrast picks out one pearl. Compare the whole strand
-    in 琲.
+  rationale: Concise active sentence pairing jade and scarlet directly with 'pearl'.
 story:
   locale: en
   originality: original
@@ -46,12 +46,16 @@ story:
   - structure: kv-73e0
     occurrence: kvg:073e0-g1
     labelClaim: visual-u7389-jade
-    authoredForm: 王
-    crosswalk: null
+    authoredForm: 玉
+    crosswalk:
+      fromCodepoint: U+738B
+      toCodepoint: U+7389
+      sourceAttribute: original
+      reference: kanjivg-73e0
   - structure: kv-73e0
     occurrence: kvg:073e0-g2
     labelClaim: visual-u6731-scarlet
     authoredForm: 朱
     crosswalk: null
   fiction: true
-  textRevision: b61a8c9cc5bff77c2e4a5efcd4ed4d899896fd939b7a7b09239c8391fab1a51f
+  textRevision: 21b32d5f68a4161f3d5479de9185eb3bde3d1d9ecdf35d817503168863e2890e

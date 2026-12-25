@@ -5,38 +5,40 @@ subject:
   type: character
   literal: 几
   codepoint: U+51E0
-revision: dd7b8cf5ddc0117c5c61bd64ebcf908ba977451bca010f35bce426b9e55d2787
-localizedRevision: ad4be8dfb4a92b8ad245ba39595bc2959b84363f99aa0a972ba32b92e8aa7c85
+revision: 12489353f91ce15a2d6a475e15717e73a80d5f4f1b3152cce032723acf6b082e
+localizedRevision: b89ea2ce172b6fecbc24c8c94c9f5bf92e320ca308752f745b0e7c06b5a72007
 status: approved
-claimText: An actor sits by a tiny two-legged table, resting her elbow on top between scenes.
+claimText: Two curved legs frame a tiny low table where writers rest their elbows.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjipedia-priority-0001177200-u51e0
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: Kanjipedia 几 > 漢字一字 > 意味 > sense 2. Sense ②, arm support
+  selector: character[literal='几']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-51e0
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
   selector: kvg:051e0; strokes=kvg:051e0-s1,kvg:051e0-s2
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #121)'
-  reviewedAt: '2026-12-18'
-  claimRevision: dd7b8cf5ddc0117c5c61bd64ebcf908ba977451bca010f35bce426b9e55d2787
-  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:4e981e4f2287bf1f3dde49113a9e9576ada1f2b30147249af37d0537d74cfe3c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c227b9909b56dbbb0ce03b1c4f01729e7f964e7766e30e472bc953521016bb55
-  rationale: 'Editorial PR #121: concise, action-first, zero-filler mnemonic rewrite on 几.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 12489353f91ce15a2d6a475e15717e73a80d5f4f1b3152cce032723acf6b082e
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c227b9909b56dbbb0ce03b1c4f01729e7f964e7766e30e472bc953521016bb55
+  rationale: Restores the exact target gloss 'table' and binds the radical cue 'table' cleanly to a vivid, grammatical
+    13-word depiction of a low two-legged armrest table with no false radicals or slop.
 story:
   locale: en
   originality: original
-  targetReference: kanjipedia-priority-0001177200-u51e0
-  targetSelector: Kanjipedia 几 > 漢字一字 > 意味 > sense 2. Sense ②, arm support
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='几']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-51e0
     occurrence: kvg:051e0
@@ -44,4 +46,4 @@ story:
     authoredForm: 几
     crosswalk: null
   fiction: true
-  textRevision: ad4be8dfb4a92b8ad245ba39595bc2959b84363f99aa0a972ba32b92e8aa7c85
+  textRevision: b89ea2ce172b6fecbc24c8c94c9f5bf92e320ca308752f745b0e7c06b5a72007

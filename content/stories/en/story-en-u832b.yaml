@@ -5,23 +5,22 @@ subject:
   type: character
   literal: 茫
   codepoint: U+832B
-revision: ff9725935c09f6c0963e28db0aa7441c5a90a55603e68b2f4a12fe17f7a7e999
-localizedRevision: 17922641b71e8761b14779fe11114313a337fd6ce95ad8028789eb1c18f44347
+revision: f1b2e9c76cd4d89a478cf90f57e261d404a2cad3cbdc02d7b4a23f99d8190ffa
+localizedRevision: bffc2f7a0fccc186e27811b9777bd57c38d77ac9c243a9ebee330b9a67366f18
 status: approved
-claimText: Slogging across sprawling grass and waist-deep water where a lost traveler could perish, she gasps at
-  the marsh’s staggeringly wide horizon.
+claimText: Deep water floods grass across plains so extensive that lost travelers easily perish.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='茫']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='茫']/reading_meaning/rmgroup[1]/meaning[2]
 - reference: kanjivg-832b
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -34,19 +33,20 @@ evidence:
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:0832b-g4; strokes=kvg:0832b-s7,kvg:0832b-s8,kvg:0832b-s9
+translationOf: null
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (independent-pass318-reviewer)
-  reviewedAt: '2026-12-17'
-  claimRevision: ff9725935c09f6c0963e28db0aa7441c5a90a55603e68b2f4a12fe17f7a7e999
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: f1b2e9c76cd4d89a478cf90f57e261d404a2cad3cbdc02d7b4a23f99d8190ffa
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:db05e2add3cb1fb78f2cdb70c0305fa582dfc1c9c3b9e708bbc748473d80e7df|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:db05e2add3cb1fb78f2cdb70c0305fa582dfc1c9c3b9e708bbc748473d80e7df|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:db05e2add3cb1fb78f2cdb70c0305fa582dfc1c9c3b9e708bbc748473d80e7df
-  rationale: 'Independently reviewed and approved (pass 318): locking 8 morphological guard-leak derivations (+8
-    words -> 1,725 single + 143 multi-word = 1,868 guard) on 茫.'
+  rationale: Integrates `extensive` smoothly into a complete grammatical clause linking deep `water`, flooded `grass`,
+    and travelers who `perish`.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='茫']/reading_meaning/rmgroup[1]/meaning[1]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='茫']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-832b
     occurrence: kvg:0832b-g1
@@ -64,4 +64,4 @@ story:
     authoredForm: 亡
     crosswalk: null
   fiction: true
-  textRevision: 17922641b71e8761b14779fe11114313a337fd6ce95ad8028789eb1c18f44347
+  textRevision: bffc2f7a0fccc186e27811b9777bd57c38d77ac9c243a9ebee330b9a67366f18

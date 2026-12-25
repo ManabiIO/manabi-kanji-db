@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 瑞
   codepoint: U+745E
-revision: bb090d9e967c1e0edfb0b5f94006258e6f947401ce59440bdcf2525abd9c4adc
-localizedRevision: ac79f07bed93fee6e74e3fccab610ef0c6ecf5fd82ef184c22f1ea4f24983152
+revision: 4bb411c8334f8b0c8e52a7f7bef3dc0e826ea6f0ee320fa7fc6319af69a673ff
+localizedRevision: 45c35a6273b230253cd4fff5d85b431c309f17c35a027aa1521ae559763d65d4
 status: approved
-claimText: The mountain shakes, and yet the jade emblem on its peak stands firm. An auspicious sign!
+claimText: A jade pendant touches the brush bristle, marking an auspicious sign.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjipedia-priority-0003772800-u745e
@@ -28,19 +28,16 @@ evidence:
 - reference: kanjivg-745e
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0745e-g3; strokes=kvg:0745e-s5,kvg:0745e-s6,kvg:0745e-s7
-- reference: kanjivg-745e
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:0745e-g4; strokes=kvg:0745e-s10,kvg:0745e-s11,kvg:0745e-s12,kvg:0745e-s13,kvg:0745e-s8,kvg:0745e-s9
+  selector: kvg:0745e-g2; strokes=kvg:0745e-s10,kvg:0745e-s11,kvg:0745e-s12,kvg:0745e-s13,kvg:0745e-s5,kvg:0745e-s6,kvg:0745e-s7,kvg:0745e-s8,kvg:0745e-s9
+translationOf: null
 review:
   state: approved
-  reviewer: OpenAI Codex agent (kanji database review)
-  reviewedAt: '2026-12-12'
-  claimRevision: bb090d9e967c1e0edfb0b5f94006258e6f947401ce59440bdcf2525abd9c4adc
-  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:c49e808fb7c93c806848bd52cd7fae5eaa8c3c72c3976085bdd32ecb59e8cbaf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a64d2076dc2ede34aae47b9e35907974895a6ea7f607a9401b5b3e26afee08a2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a64d2076dc2ede34aae47b9e35907974895a6ea7f607a9401b5b3e26afee08a2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a64d2076dc2ede34aae47b9e35907974895a6ea7f607a9401b5b3e26afee08a2
-  rationale: Copyedited from 54ae537b. The emblem survives the tremor. The unexpected outcome gives 而
-    a purpose and recalls sense ①.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 4bb411c8334f8b0c8e52a7f7bef3dc0e826ea6f0ee320fa7fc6319af69a673ff
+  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:c49e808fb7c93c806848bd52cd7fae5eaa8c3c72c3976085bdd32ecb59e8cbaf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a64d2076dc2ede34aae47b9e35907974895a6ea7f607a9401b5b3e26afee08a2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a64d2076dc2ede34aae47b9e35907974895a6ea7f607a9401b5b3e26afee08a2
+  rationale: Updates the `耑` cue cleanly to `bristle` paired with `jade` in a concise, coherent sentence recalling
+    'auspicious sign'.
 story:
   locale: en
   originality: original
@@ -50,17 +47,16 @@ story:
   - structure: kv-745e
     occurrence: kvg:0745e-g1
     labelClaim: visual-u7389-jade
-    authoredForm: 王
-    crosswalk: null
+    authoredForm: 玉
+    crosswalk:
+      fromCodepoint: U+738B
+      toCodepoint: U+7389
+      sourceAttribute: original
+      reference: kanjivg-745e
   - structure: kv-745e
-    occurrence: kvg:0745e-g3
-    labelClaim: visual-u5c71-radical-cue
-    authoredForm: 山
-    crosswalk: null
-  - structure: kv-745e
-    occurrence: kvg:0745e-g4
-    labelClaim: visual-u800c-and-yet
-    authoredForm: 而
+    occurrence: kvg:0745e-g2
+    labelClaim: visual-u8011-bristle
+    authoredForm: 耑
     crosswalk: null
   fiction: true
-  textRevision: ac79f07bed93fee6e74e3fccab610ef0c6ecf5fd82ef184c22f1ea4f24983152
+  textRevision: 45c35a6273b230253cd4fff5d85b431c309f17c35a027aa1521ae559763d65d4

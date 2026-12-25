@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 燗
   codepoint: U+71D7
-revision: fd5e4848bba27755690d914f82b33d319e049cddf6f4300816667b851d3de73f
-localizedRevision: fa69c626621ba28fd90f9998f68843a7fdca734e8df310d1704588c2cd75afed
+revision: 7df728801eb85974fe8e3a353bc7852b1a7be406cc8f85b538354641d52a4878
+localizedRevision: 9215d3128a0a315aaeed90db89fff8cbad04436ce22f93c9b818d65ab6bbd74f
 status: approved
-claimText: The moon fills the tavern gate. Beside the fire, a kettle holds a flask of warming sake.
+claimText: In the interval between rounds, kettles sit over low fire for warming sake.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,18 +28,16 @@ evidence:
 - reference: kanjivg-71d7
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:071d7-g3; strokes=kvg:071d7-s10,kvg:071d7-s11,kvg:071d7-s12,kvg:071d7-s5,kvg:071d7-s6,kvg:071d7-s7,kvg:071d7-s8,kvg:071d7-s9
-- reference: kanjivg-71d7
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:071d7-g7; strokes=kvg:071d7-s13,kvg:071d7-s14,kvg:071d7-s15,kvg:071d7-s16
+  selector: kvg:071d7-g2; strokes=kvg:071d7-s10,kvg:071d7-s11,kvg:071d7-s12,kvg:071d7-s13,kvg:071d7-s14,kvg:071d7-s15,kvg:071d7-s16,kvg:071d7-s5,kvg:071d7-s6,kvg:071d7-s7,kvg:071d7-s8,kvg:071d7-s9
+translationOf: null
 review:
   state: approved
-  reviewer: OpenAI Codex agent (kanji database review)
-  reviewedAt: '2026-12-12'
-  claimRevision: fd5e4848bba27755690d914f82b33d319e049cddf6f4300816667b851d3de73f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ff0b3d445c8dbf72bc9119bbb1aca27408ceb8d9f631172d14afeba6896c2fc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ff0b3d445c8dbf72bc9119bbb1aca27408ceb8d9f631172d14afeba6896c2fc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ff0b3d445c8dbf72bc9119bbb1aca27408ceb8d9f631172d14afeba6896c2fc
-  rationale: Condensed the scene in 1e5fb20f. Keep the sake in a flask so it warms indirectly.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 7df728801eb85974fe8e3a353bc7852b1a7be406cc8f85b538354641d52a4878
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ff0b3d445c8dbf72bc9119bbb1aca27408ceb8d9f631172d14afeba6896c2fc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ff0b3d445c8dbf72bc9119bbb1aca27408ceb8d9f631172d14afeba6896c2fc
+  rationale: Clean active sentence pairing interval and fire with 'warming sake', fixing beforeText's missing interval
+    cue.
 story:
   locale: en
   originality: original
@@ -52,14 +50,9 @@ story:
     authoredForm: 火
     crosswalk: null
   - structure: kv-71d7
-    occurrence: kvg:071d7-g3
-    labelClaim: visual-u9580-gate
-    authoredForm: 門
-    crosswalk: null
-  - structure: kv-71d7
-    occurrence: kvg:071d7-g7
-    labelClaim: visual-u6708-moon
-    authoredForm: 月
+    occurrence: kvg:071d7-g2
+    labelClaim: visual-u9593-interval
+    authoredForm: 間
     crosswalk: null
   fiction: true
-  textRevision: fa69c626621ba28fd90f9998f68843a7fdca734e8df310d1704588c2cd75afed
+  textRevision: 9215d3128a0a315aaeed90db89fff8cbad04436ce22f93c9b818d65ab6bbd74f

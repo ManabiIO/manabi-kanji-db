@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 槽
   codepoint: U+69FD
-revision: 58a79bd370bb0b31e69c9e4eee9938510f68b60ebabd1d90941fa1f3ffd6b3be
-localizedRevision: 40179314768805dcbc731addb652a8179ece0c5baf1bcd333809be0685fcd6d2
+revision: 0e4153468354777d404b58ee910426b94f99305f163228bc3d93550c7c7e0c13
+localizedRevision: e2ca644b0db7b02e0d90fe31f9495d70508e8ab92da4e0624a447f20aa1af7fd
 status: approved
-claimText: The inspector leans over a massive vessel hollowed from one tree and checks the official vat.
+claimText: 'An official locks a planked vat carved from one tree: a holding tank.'
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='槽']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='槽']/reading_meaning/rmgroup[1]/meaning[3]
 - reference: kanjivg-69fd
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,18 +29,19 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:069fd-g2; strokes=kvg:069fd-s10,kvg:069fd-s11,kvg:069fd-s12,kvg:069fd-s13,kvg:069fd-s14,kvg:069fd-s15,kvg:069fd-s5,kvg:069fd-s6,kvg:069fd-s7,kvg:069fd-s8,kvg:069fd-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #128)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 58a79bd370bb0b31e69c9e4eee9938510f68b60ebabd1d90941fa1f3ffd6b3be
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 0e4153468354777d404b58ee910426b94f99305f163228bc3d93550c7c7e0c13
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:26ed4f47219de2e14e0af0683ce6d66fd0690efdd3f55a76bf882df83af1c88c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:26ed4f47219de2e14e0af0683ce6d66fd0690efdd3f55a76bf882df83af1c88c
-  rationale: 'Editorial PR #128: from-scratch rewrite on 槽 stripping participial slop, filler, and clunky labels.'
+  rationale: Refines beforeText from vat to holding tank while preserving official and tree causally.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='槽']/reading_meaning/rmgroup[1]/meaning[1]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='槽']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-69fd
     occurrence: kvg:069fd-g1
@@ -53,4 +54,4 @@ story:
     authoredForm: 曹
     crosswalk: null
   fiction: true
-  textRevision: 40179314768805dcbc731addb652a8179ece0c5baf1bcd333809be0685fcd6d2
+  textRevision: e2ca644b0db7b02e0d90fe31f9495d70508e8ab92da4e0624a447f20aa1af7fd

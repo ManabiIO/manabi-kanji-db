@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 祥
   codepoint: U+7965
-revision: f114045e55a87aa6f71c6129820bbc307f7d4ca925df3ee2b4795a99ad470a86
-localizedRevision: 5466e0d77cf10c2f488949fe28482aa2815711446a64a8c46213ac8eeaceed3f
+revision: 1761d3c1b866b21861309d339b88358184a21335b549d4ec227414411c770001
+localizedRevision: 58fbc123d50639830bde3f69f837464266aab557ab901f5f602c134514c897e7
 status: approved
-claimText: A woolly sheep wanders calmly up to the marble altar as festival chimes ring, a good omen for the harvest.
+claimText: A calm white sheep bows before the altar, a bright good omen.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:07965-g2; strokes=kvg:07965-s10,kvg:07965-s5,kvg:07965-s6,kvg:07965-s7,kvg:07965-s8,kvg:07965-s9
+translationOf: null
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (independent-pass333-reviewer)
-  reviewedAt: '2026-12-17'
-  claimRevision: f114045e55a87aa6f71c6129820bbc307f7d4ca925df3ee2b4795a99ad470a86
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 1761d3c1b866b21861309d339b88358184a21335b549d4ec227414411c770001
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb42de865c1751f58b69197b3a6fa43ef188bff2dbd5ee38d0be60cfc66cbe26|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fb42de865c1751f58b69197b3a6fa43ef188bff2dbd5ee38d0be60cfc66cbe26
-  rationale: Independently reviewed and approved (pass 333 — 100% corpus-wide ascending KanjiVG stroke-order normalization
-    of story.occurrences & evidence) on 祥.
+  rationale: Links `sheep` and `altar` warmly in a concise active sentence targeting `good omen` for 祥.
 story:
   locale: en
   originality: original
@@ -46,12 +46,16 @@ story:
   - structure: kv-7965
     occurrence: kvg:07965-g1
     labelClaim: visual-u793a-ka-radical
-    authoredForm: 礻
-    crosswalk: null
+    authoredForm: 示
+    crosswalk:
+      fromCodepoint: U+793B
+      toCodepoint: U+793A
+      sourceAttribute: original
+      reference: kanjivg-7965
   - structure: kv-7965
     occurrence: kvg:07965-g2
     labelClaim: visual-u7f8a-sheep
     authoredForm: 羊
     crosswalk: null
   fiction: true
-  textRevision: 5466e0d77cf10c2f488949fe28482aa2815711446a64a8c46213ac8eeaceed3f
+  textRevision: 58fbc123d50639830bde3f69f837464266aab557ab901f5f602c134514c897e7

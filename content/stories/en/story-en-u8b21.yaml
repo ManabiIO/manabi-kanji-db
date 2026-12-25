@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 謡
   codepoint: U+8B21
-revision: ce34dd35dde794edad53d985686c6678e407cdf088a91ff9e80895d6c6af521e
-localizedRevision: ea7374ec4cd90b704b27304383ed2558b68d291c2da1c45c65a888921dce5324
+revision: f03c459e26d0edde7a142f6ef854ebe2461ab1fca88a0924128abcdbdd4c2abe
+localizedRevision: 98b877b318d9cb4ebf222552f2529fa0dc7f4e76dbd3da3fd7e5c8b609322d69
 status: approved
-claimText: Tap a hollow earthen jar with a hooked claw to keep time while chanting every word of the song.
+claimText: Singers tap a clay amphora in rhythm and sing each word of a ballad.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-16'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='謡']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='謡']/reading_meaning/rmgroup[1]/meaning[3]
 - reference: kanjivg-8b21
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -28,23 +28,20 @@ evidence:
 - reference: kanjivg-8b21
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:08b21-g4; strokes=kvg:08b21-s10,kvg:08b21-s11,kvg:08b21-s8,kvg:08b21-s9
-- reference: kanjivg-8b21
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:08b21-g5; strokes=kvg:08b21-s12,kvg:08b21-s13,kvg:08b21-s14,kvg:08b21-s15,kvg:08b21-s16
+  selector: kvg:08b21-g3; strokes=kvg:08b21-s10,kvg:08b21-s11,kvg:08b21-s12,kvg:08b21-s13,kvg:08b21-s14,kvg:08b21-s15,kvg:08b21-s16,kvg:08b21-s8,kvg:08b21-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #128)'
-  reviewedAt: '2026-12-18'
-  claimRevision: ce34dd35dde794edad53d985686c6678e407cdf088a91ff9e80895d6c6af521e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cd8a25bf9dc04198758488d2db00ce16e4e5038fd85f1dbd8d1ca7633227b787|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cd8a25bf9dc04198758488d2db00ce16e4e5038fd85f1dbd8d1ca7633227b787|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cd8a25bf9dc04198758488d2db00ce16e4e5038fd85f1dbd8d1ca7633227b787
-  rationale: 'Editorial PR #128: from-scratch rewrite on 謡 stripping participial slop, filler, and clunky labels.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: f03c459e26d0edde7a142f6ef854ebe2461ab1fca88a0924128abcdbdd4c2abe
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cd8a25bf9dc04198758488d2db00ce16e4e5038fd85f1dbd8d1ca7633227b787|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cd8a25bf9dc04198758488d2db00ce16e4e5038fd85f1dbd8d1ca7633227b787
+  rationale: Replaces beforeText's unbound terms with 'amphora' (䍃) and 'word' (言) to target 'ballad' cleanly.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='謡']/reading_meaning/rmgroup[1]/meaning[1]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='謡']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-8b21
     occurrence: kvg:08b21-g1
@@ -52,14 +49,9 @@ story:
     authoredForm: 言
     crosswalk: null
   - structure: kv-8b21
-    occurrence: kvg:08b21-g4
-    labelClaim: visual-u2ea4-ka-radical
-    authoredForm: ⺤
-    crosswalk: null
-  - structure: kv-8b21
-    occurrence: kvg:08b21-g5
-    labelClaim: visual-u7f36-ka-radical
-    authoredForm: 缶
+    occurrence: kvg:08b21-g3
+    labelClaim: visual-u4343-amphora
+    authoredForm: 䍃
     crosswalk: null
   fiction: true
-  textRevision: ea7374ec4cd90b704b27304383ed2558b68d291c2da1c45c65a888921dce5324
+  textRevision: 98b877b318d9cb4ebf222552f2529fa0dc7f4e76dbd3da3fd7e5c8b609322d69

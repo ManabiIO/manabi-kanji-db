@@ -5,47 +5,48 @@ subject:
   type: character
   literal: 孝
   codepoint: U+5B5D
-revision: 57f4e81127e6d3af76b4bb66ac15a52cbeab224a4166fc2d2b99cf071cfb7c49
-localizedRevision: 1694075c9d603339b4d2ab130340eb61c6e28677e3fe9330946635ee9ee4b440
+revision: c9c7e7acfd5db185b26f286550c62cbca000416ce555b12b55205c355fece387
+localizedRevision: 49f5e7d3b32bc55345e4180d54038eb0710dc28d4c40d9e00fb60f17942d8500
 status: approved
-claimText: Before an old man sits, his child steadies the chair out of genuine child’s respect.
+claimText: A child tends the soil for elders out of loyal, filial duty.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='孝']/reading_meaning/rmgroup[1]/meaning[2]
+  selector: character[literal='孝']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-5b5d
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05b5d-g1; strokes=kvg:05b5d-s1,kvg:05b5d-s2,kvg:05b5d-s3,kvg:05b5d-s4
+  selector: kvg:05b5d-g2; strokes=kvg:05b5d-s1,kvg:05b5d-s2,kvg:05b5d-s3
 - reference: kanjivg-5b5d
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05b5d-g4; strokes=kvg:05b5d-s5,kvg:05b5d-s6,kvg:05b5d-s7
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #127)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 57f4e81127e6d3af76b4bb66ac15a52cbeab224a4166fc2d2b99cf071cfb7c49
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: c9c7e7acfd5db185b26f286550c62cbca000416ce555b12b55205c355fece387
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4bdcc3c069aa8937b22d2fecdc48dae56810f4cebc8962f8ec83eaeaa51eab90|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4bdcc3c069aa8937b22d2fecdc48dae56810f4cebc8962f8ec83eaeaa51eab90
-  rationale: 'Editorial PR #127: from-scratch rewrite on 孝 removing participial slop and generic clichés.'
+  rationale: Upgrades beforeText by binding 'soil' alongside 'child' to evoke 'filial piety' via loyal filial duty.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='孝']/reading_meaning/rmgroup[1]/meaning[2]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='孝']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5b5d
-    occurrence: kvg:05b5d-g1
-    labelClaim: visual-u8001-old-man
-    authoredForm: 耂
+    occurrence: kvg:05b5d-g2
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
     crosswalk: null
   - structure: kv-5b5d
     occurrence: kvg:05b5d-g4
@@ -53,4 +54,4 @@ story:
     authoredForm: 子
     crosswalk: null
   fiction: true
-  textRevision: 1694075c9d603339b4d2ab130340eb61c6e28677e3fe9330946635ee9ee4b440
+  textRevision: 49f5e7d3b32bc55345e4180d54038eb0710dc28d4c40d9e00fb60f17942d8500

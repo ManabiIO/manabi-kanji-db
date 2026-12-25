@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 涯
   codepoint: U+6DAF
-revision: 07fc765eadffd1ee5b3136ac54b43cf196dae63566dab472ff02876f1e860c76
-localizedRevision: 17f0ce876d2afc38a2b4fcbb40aaeb31ed532e314617a16497937e71f7b62510
+revision: 61d155951f355e4a415d75f9a8602d4ee6335df3127082b7726d36e12a1b9e51
+localizedRevision: 009b0baa276caca085f8bf0e47ec9254c5a87773477c6d47d83df36b08ef20e1
 status: approved
-claimText: Under the sea cliff, bay water laps twin banks of wet soil along the narrow shore.
+claimText: Deep water slams the steep cliff where a square jewel marks the final limit.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='涯']/reading_meaning/rmgroup[1]/meaning[2]
+  selector: character[literal='涯']/reading_meaning/rmgroup[1]/meaning[3]
 - reference: kanjivg-6daf
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -32,23 +32,20 @@ evidence:
 - reference: kanjivg-6daf
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
-  selector: kvg:06daf-g5; strokes=kvg:06daf-s6,kvg:06daf-s7,kvg:06daf-s8
-- reference: kanjivg-6daf
-  claimField: story.occurrences[3]
-  supportType: exact-component-occurrence
-  selector: kvg:06daf-g6; strokes=kvg:06daf-s10,kvg:06daf-s11,kvg:06daf-s9
+  selector: kvg:06daf-g4; strokes=kvg:06daf-s10,kvg:06daf-s11,kvg:06daf-s6,kvg:06daf-s7,kvg:06daf-s8,kvg:06daf-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #131)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 07fc765eadffd1ee5b3136ac54b43cf196dae63566dab472ff02876f1e860c76
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:70449badadd958fe209064301fbd65d21e011b3795f21d22588accb5417f8233|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:70449badadd958fe209064301fbd65d21e011b3795f21d22588accb5417f8233|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:70449badadd958fe209064301fbd65d21e011b3795f21d22588accb5417f8233|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:70449badadd958fe209064301fbd65d21e011b3795f21d22588accb5417f8233
-  rationale: 'Editorial PR #131: from-scratch Grade 8 rewrite on 涯 stripping leading participial slop and bloat.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 61d155951f355e4a415d75f9a8602d4ee6335df3127082b7726d36e12a1b9e51
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:70449badadd958fe209064301fbd65d21e011b3795f21d22588accb5417f8233|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:70449badadd958fe209064301fbd65d21e011b3795f21d22588accb5417f8233|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:70449badadd958fe209064301fbd65d21e011b3795f21d22588accb5417f8233
+  rationale: Fixes beforeText's missing square jewel and shore ending by binding all three cues to limit.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='涯']/reading_meaning/rmgroup[1]/meaning[2]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='涯']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-6daf
     occurrence: kvg:06daf-g1
@@ -61,14 +58,9 @@ story:
     authoredForm: 厂
     crosswalk: null
   - structure: kv-6daf
-    occurrence: kvg:06daf-g5
-    labelClaim: visual-u571f-soil
-    authoredForm: 土
-    crosswalk: null
-  - structure: kv-6daf
-    occurrence: kvg:06daf-g6
-    labelClaim: visual-u571f-soil
-    authoredForm: 土
+    occurrence: kvg:06daf-g4
+    labelClaim: visual-u572d-square-jewel
+    authoredForm: 圭
     crosswalk: null
   fiction: true
-  textRevision: 17f0ce876d2afc38a2b4fcbb40aaeb31ed532e314617a16497937e71f7b62510
+  textRevision: 009b0baa276caca085f8bf0e47ec9254c5a87773477c6d47d83df36b08ef20e1

@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 象
   codepoint: U+8C61
-revision: 4a512694436ea1899abe7ea2961718655c67cc60702f6ad1e1bc3b461a5b28bf
-localizedRevision: 144fd9e99db94376d508254b3a0510ff7f10462cd6e4d292fc71e715e00f563b
+revision: 3f93e166c4ef1bfb08e7003e30e6515bc2f2b3cb376483ba7c6eafa82e39041b
+localizedRevision: 6d76efe61399bf69a6257d3c7f3608f2bd4536ddd8deee92dd2e18aa4ffac9a1
 status: approved
-claimText: The circus elephant loops a sling around a stray pig and lifts it back in.
+claimText: A curling sling trunk tops a pig frame to form a huge elephant.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08c61-g3; strokes=kvg:08c61-s10,kvg:08c61-s11,kvg:08c61-s12,kvg:08c61-s6,kvg:08c61-s7,kvg:08c61-s8,kvg:08c61-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #125)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 4a512694436ea1899abe7ea2961718655c67cc60702f6ad1e1bc3b461a5b28bf
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 3f93e166c4ef1bfb08e7003e30e6515bc2f2b3cb376483ba7c6eafa82e39041b
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:339980eafbf50fb0a9135f0773fd89cbb290af9d00095d09c5e0401ee640eef8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:339980eafbf50fb0a9135f0773fd89cbb290af9d00095d09c5e0401ee640eef8
-  rationale: 'Editorial PR #125: concise, action-first, zero-filler mnemonic rewrite on 象.'
+  rationale: Visually maps 'sling' (勹) and 'pig' (豕) cleanly to the form and meaning of 'elephant'.
 story:
   locale: en
   originality: original
@@ -45,12 +46,16 @@ story:
   - structure: kv-8c61
     occurrence: kvg:08c61-g1
     labelClaim: visual-u52f9-stroke-cue
-    authoredForm: 𠂊
-    crosswalk: null
+    authoredForm: 勹
+    crosswalk:
+      fromCodepoint: U+2008A
+      toCodepoint: U+52F9
+      sourceAttribute: original
+      reference: kanjivg-8c61
   - structure: kv-8c61
     occurrence: kvg:08c61-g3
     labelClaim: visual-u8c55-pig
     authoredForm: 豕
     crosswalk: null
   fiction: true
-  textRevision: 144fd9e99db94376d508254b3a0510ff7f10462cd6e4d292fc71e715e00f563b
+  textRevision: 6d76efe61399bf69a6257d3c7f3608f2bd4536ddd8deee92dd2e18aa4ffac9a1

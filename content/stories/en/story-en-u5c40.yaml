@@ -5,43 +5,63 @@ subject:
   type: character
   literal: 局
   codepoint: U+5C40
-revision: 85878c8d22be3cd3168ba6f67b979eaf686108cc4fce5f13bd966101262da9f7
-localizedRevision: 7a0522ec53b77d41b48899093e01f973123a2d81a22df8692b8fa517cbb9e83c
+revision: a253de810dca90abd10ac087a39bb9abc0d3ab1b6dfaa259abbfb96d7fd23072
+localizedRevision: fbb053f9c66537e5e30335ce64a3ff8635100f6bcbdbabe5369adfc35736cd13
 status: approved
-claimText: At the records office, every caller must recite the exact phrase for a stamp.
+claimText: Under one awning, each mouth reads official claims aloud at the bureau.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='局']/reading_meaning/rmgroup[1]/meaning[3]
+  selector: character[literal='局']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-5c40
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05c40-g2; strokes=kvg:05c40-s3,kvg:05c40-s4,kvg:05c40-s5,kvg:05c40-s6,kvg:05c40-s7
+  selector: kvg:05c40-g1; strokes=kvg:05c40-s1,kvg:05c40-s2
+- reference: kanjivg-5c40
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:05c40-g4; strokes=kvg:05c40-s3
+- reference: kanjivg-5c40
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05c40-g6; strokes=kvg:05c40-s5,kvg:05c40-s6,kvg:05c40-s7
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #120)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 85878c8d22be3cd3168ba6f67b979eaf686108cc4fce5f13bd966101262da9f7
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2e31bdea1bdd7327cb53cc1ca44b606da001592d4c77b7119ef584faa89bedb5
-  rationale: 'Editorial PR #120: concise, action-first, zero-filler mnemonic rewrite on 局.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: a253de810dca90abd10ac087a39bb9abc0d3ab1b6dfaa259abbfb96d7fd23072
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2e31bdea1bdd7327cb53cc1ca44b606da001592d4c77b7119ef584faa89bedb5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2e31bdea1bdd7327cb53cc1ca44b606da001592d4c77b7119ef584faa89bedb5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2e31bdea1bdd7327cb53cc1ca44b606da001592d4c77b7119ef584faa89bedb5
+  rationale: Replaces 'files' with 'reads official claims aloud' to suit 'mouth' under the 'awning' at the 'bureau'
+    cleanly.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='局']/reading_meaning/rmgroup[1]/meaning[3]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='局']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5c40
-    occurrence: kvg:05c40-g2
-    labelClaim: visual-u53e5-phrase
-    authoredForm: 句
+    occurrence: kvg:05c40-g1
+    labelClaim: visual-u5c38-ka-radical
+    authoredForm: 尸
+    crosswalk: null
+  - structure: kv-5c40
+    occurrence: kvg:05c40-g4
+    labelClaim: visual-u5c38-ka-radical
+    authoredForm: 尸
+    crosswalk: null
+  - structure: kv-5c40
+    occurrence: kvg:05c40-g6
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
     crosswalk: null
   fiction: true
-  textRevision: 7a0522ec53b77d41b48899093e01f973123a2d81a22df8692b8fa517cbb9e83c
+  textRevision: fbb053f9c66537e5e30335ce64a3ff8635100f6bcbdbabe5369adfc35736cd13
