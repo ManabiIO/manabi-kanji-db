@@ -15,7 +15,7 @@ from urllib.request import urlopen
 
 from . import (
     codh_catalogue, codh_history, database, joyo_main_table, learner_explainer, learner_geometry, learner_kanjidic,
-    learner_priority, learner_structure, learner_vocabulary,
+    learner_priority, learner_provenance, learner_structure, learner_vocabulary,
 )
 from .learner_metadata import (
     ASSET_NAME, COMPOUND_EVIDENCE_ASSET, project_compound_readings, release_metadata,
@@ -240,22 +240,18 @@ def approved_projection(conn, review, metadata_references=()):
                                        "ORDER BY e.source_row,r.reading_ordinal"),
         "written_form_pair": "SELECT * FROM written_form_pair ORDER BY new_form,old_form",
     }
-    # Narrow lookup tables use WITHOUT ROWID covering PKs to avoid duplicate secondary index copies
-    # and turn PK joins (source, reference, story, claim_evidence) into single B-tree lookups.
-    # Wide tables (approved_claim) stay ROWID-backed so leaf pages do not bloat.
+    learner_provenance.write_normalized_provenance(conn, review, queries, metadata_references)
+    # Narrow lookup tables use WITHOUT ROWID covering PKs to avoid duplicate secondary index copies.
     without_rowid_pks = {
-        "story": "PRIMARY KEY(claim_id)",
-        "story_occurrence": "PRIMARY KEY(claim_id,ordinal)",
-        "claim_evidence": "PRIMARY KEY(claim_id,reference_id,claim_field,support_type,selector)",
         "source": "PRIMARY KEY(id)",
-        "reference": "PRIMARY KEY(id)",
         "joyo_appendix_character": "PRIMARY KEY(character_literal,reading_id,spelling_offset)",
         joyo_main_table.ENTRY_TABLE: "PRIMARY KEY(character_literal)",
         "written_form_pair": "PRIMARY KEY(id)",
     }
     for table, query in queries.items():
-        parameters = (json.dumps(sorted(metadata_references)),) if table == "reference" else ()
-        cursor = review.execute(query, parameters)
+        if table in learner_provenance.PROVENANCE_TABLES:
+            continue
+        cursor = review.execute(query)
         columns = [col[0] for col in cursor.description]
         pk = without_rowid_pks.get(table)
         if pk:
@@ -264,8 +260,6 @@ def approved_projection(conn, review, metadata_references=()):
             conn.execute(f"CREATE TABLE {table} ({','.join(columns)})")
         conn.executemany(f"INSERT INTO {table} VALUES ({','.join('?' for _ in columns)})", cursor)
     conn.executescript("""
-        CREATE UNIQUE INDEX claim_locale ON approved_claim(id,locale);
-        CREATE INDEX claim_character ON approved_claim(subject_literal,kind,locale);
         CREATE INDEX role_character ON approved_component_role(character_literal,role_kind);
         CREATE INDEX role_component ON approved_component_role(visible_form,role_kind);
         CREATE INDEX reading_example_character ON approved_reading_example(character_literal,word);
