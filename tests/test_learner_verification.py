@@ -178,6 +178,26 @@ class LearnerVerificationTests(unittest.TestCase):
         self.conn.execute("UPDATE asset SET data=json_set(data,'$.memoryAids',0,'$.unmappedMemoryAids',1)")
         self.assertEqual(learner.verify_lookup_payloads(self.conn)["unmappedMemoryAids"], 1)
 
+    def test_story_view_requires_manifest_counts_even_when_no_story_is_displayed(self):
+        self.install_story()
+        self.record["groups"].pop()
+        self.record.pop("memoryAid")
+        self.replace_explainer_record(self.record)
+        self.conn.executescript("""
+            ALTER TABLE story RENAME TO story_storage;
+            CREATE VIEW story AS SELECT * FROM story_storage;
+            UPDATE asset SET data=json_set(data,'$.memoryAids',0,'$.unmappedMemoryAids',1)
+                WHERE name='manifest.json';
+        """)
+        self.assertEqual(learner.verify_lookup_payloads(self.conn)["unmappedMemoryAids"], 1)
+
+        self.conn.execute("""
+            UPDATE asset SET data=json_remove(data,'$.memoryAids','$.unmappedMemoryAids')
+            WHERE name='manifest.json'
+        """)
+        with self.assertRaisesRegex(ValueError, "learner memory aid counts differ from the manifest"):
+            learner.verify_lookup_payloads(self.conn)
+
     def test_memory_aid_requires_reviewed_cues_and_fictional_target(self):
         self.install_story()
         for mutation in ("UPDATE story SET fictional=0", "UPDATE story SET text_revision='old'",
