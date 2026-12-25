@@ -5,10 +5,10 @@ subject:
   type: character
   literal: 徴
   codepoint: U+5FB4
-revision: ec8698b45c95ef135827151aecbdc97af913903bb1124e2008df383e8978e079
-localizedRevision: 6180fba60acf3614f8370fe49a6732cc18b66cf61d4886ae2c336cef81de523a
+revision: cee65ed6971b6c0af7250f5fdf3cb4d9470a6541dde7790a92fa3963e3faaa7f
+localizedRevision: 9a8325be3c3034d0d619d80f898ff95e41f0cc162a878ca51e4acb2a5420fb7a
 status: approved
-claimText: A royal scout pauses one step on the mountain ridge to strike a gong as a clear sign.
+claimText: One step below the mountain, the king gives his gong a sharp strike as a sign.
 targetLanguage: ja
 locale: en
 author:
@@ -32,16 +32,20 @@ evidence:
 - reference: kanjivg-5fb4
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
+  selector: kvg:05fb4-g6; strokes=kvg:05fb4-s10,kvg:05fb4-s7,kvg:05fb4-s8,kvg:05fb4-s9
+- reference: kanjivg-5fb4
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:05fb4-g7; strokes=kvg:05fb4-s11,kvg:05fb4-s12,kvg:05fb4-s13,kvg:05fb4-s14
 translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-25'
-  claimRevision: ec8698b45c95ef135827151aecbdc97af913903bb1124e2008df383e8978e079
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:67394492d15901c6eeff85075759bd30d5c984edeffbe01d7a4613c055ba1fd3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:67394492d15901c6eeff85075759bd30d5c984edeffbe01d7a4613c055ba1fd3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:67394492d15901c6eeff85075759bd30d5c984edeffbe01d7a4613c055ba1fd3
-  rationale: Supplies the concrete object 'a gong' for 'strike' while retaining 'step', 'mountain', and the exact
-    target 'sign'.
+  claimRevision: cee65ed6971b6c0af7250f5fdf3cb4d9470a6541dde7790a92fa3963e3faaa7f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:67394492d15901c6eeff85075759bd30d5c984edeffbe01d7a4613c055ba1fd3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:67394492d15901c6eeff85075759bd30d5c984edeffbe01d7a4613c055ba1fd3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:67394492d15901c6eeff85075759bd30d5c984edeffbe01d7a4613c055ba1fd3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:67394492d15901c6eeff85075759bd30d5c984edeffbe01d7a4613c055ba1fd3
+  rationale: All four cues (step, mountain, king, strike) and target 'sign' appear verbatim in 16 words (<=18w),
+    specifying a gong as the struck object.
 story:
   locale: en
   originality: original
@@ -59,9 +63,14 @@ story:
     authoredForm: 山
     crosswalk: null
   - structure: kv-5fb4
+    occurrence: kvg:05fb4-g6
+    labelClaim: visual-u738b-king
+    authoredForm: 王
+    crosswalk: null
+  - structure: kv-5fb4
     occurrence: kvg:05fb4-g7
     labelClaim: visual-u6535-strike
     authoredForm: 攵
     crosswalk: null
   fiction: true
-  textRevision: 6180fba60acf3614f8370fe49a6732cc18b66cf61d4886ae2c336cef81de523a
+  textRevision: 9a8325be3c3034d0d619d80f898ff95e41f0cc162a878ca51e4acb2a5420fb7a

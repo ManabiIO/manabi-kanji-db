@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 鶴
   codepoint: U+9DB4
-revision: 174f46079ea40c293011d714fce743665d1f4658e80968caf8fd8efea9e85152
-localizedRevision: 691369be46bdcbe69e80ec10d35633cf14ca6f7797ff7a753385f79006c27663
+revision: 28ec7070d20e8dc1eb3112f27d8d445bb1d08d4930f760a147ff1f8be8b12a8c
+localizedRevision: d9b4d68a0541c121ae3e9e9a5854bf3d0f38370190641b778484aad0a9d5f1db
 status: approved
-claimText: 'Under a marsh canopy where a small bird nests, a tall white bird wades by: a crane.'
+claimText: A tall long-necked bird trumpets from your high loft, a white crane.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-16'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,23 +24,20 @@ evidence:
 - reference: kanjivg-9db4
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09db4-g3; strokes=kvg:09db4-s1,kvg:09db4-s2
+  selector: kvg:09db4-g1; strokes=kvg:09db4-s1,kvg:09db4-s10,kvg:09db4-s2,kvg:09db4-s3,kvg:09db4-s4,kvg:09db4-s5,kvg:09db4-s6,kvg:09db4-s7,kvg:09db4-s8,kvg:09db4-s9
 - reference: kanjivg-9db4
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09db4-g4; strokes=kvg:09db4-s10,kvg:09db4-s3,kvg:09db4-s4,kvg:09db4-s5,kvg:09db4-s6,kvg:09db4-s7,kvg:09db4-s8,kvg:09db4-s9
-- reference: kanjivg-9db4
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
   selector: kvg:09db4-g6; strokes=kvg:09db4-s11,kvg:09db4-s12,kvg:09db4-s13,kvg:09db4-s14,kvg:09db4-s15,kvg:09db4-s16,kvg:09db4-s17,kvg:09db4-s18,kvg:09db4-s19,kvg:09db4-s20,kvg:09db4-s21
+translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-25'
-  claimRevision: 174f46079ea40c293011d714fce743665d1f4658e80968caf8fd8efea9e85152
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8589bcbbcf56f7cc91c57a5b2ea1ec3eb0e42f2c69baa78c7ca9995ce495935a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8589bcbbcf56f7cc91c57a5b2ea1ec3eb0e42f2c69baa78c7ca9995ce495935a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8589bcbbcf56f7cc91c57a5b2ea1ec3eb0e42f2c69baa78c7ca9995ce495935a
-  rationale: 'For 鶴, the story uses all bound cues [冖 (canopy), 隹 (small bird), 鳥 (bird)] coherently with no contradiction
-    against the added kanji-alive-radicals-csv citation(s) for 鳥 "bird" (KA row 299: "bird").'
+  claimRevision: 28ec7070d20e8dc1eb3112f27d8d445bb1d08d4930f760a147ff1f8be8b12a8c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8589bcbbcf56f7cc91c57a5b2ea1ec3eb0e42f2c69baa78c7ca9995ce495935a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8589bcbbcf56f7cc91c57a5b2ea1ec3eb0e42f2c69baa78c7ca9995ce495935a
+  rationale: Both bound cues (loft, bird) appear verbatim in a 12-word active sentence with no forbidden punctuation,
+    pairing tall long-necked trumpeting traits with the loft perch to retrieve crane clearly.
 story:
   locale: en
   originality: original
@@ -48,14 +45,9 @@ story:
   targetSelector: character[literal='鶴']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9db4
-    occurrence: kvg:09db4-g3
-    labelClaim: visual-u5196-stroke-cue
-    authoredForm: 冖
-    crosswalk: null
-  - structure: kv-9db4
-    occurrence: kvg:09db4-g4
-    labelClaim: visual-u96b9-radical-cue
-    authoredForm: 隹
+    occurrence: kvg:09db4-g1
+    labelClaim: visual-u5bc9-loft
+    authoredForm: 寉
     crosswalk: null
   - structure: kv-9db4
     occurrence: kvg:09db4-g6
@@ -63,4 +55,4 @@ story:
     authoredForm: 鳥
     crosswalk: null
   fiction: true
-  textRevision: 691369be46bdcbe69e80ec10d35633cf14ca6f7797ff7a753385f79006c27663
+  textRevision: d9b4d68a0541c121ae3e9e9a5854bf3d0f38370190641b778484aad0a9d5f1db

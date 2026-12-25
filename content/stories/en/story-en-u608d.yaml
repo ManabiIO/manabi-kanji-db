@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 悍
   codepoint: U+608D
-revision: 9249ea7fc65163000de9a5b2284081bd064d164a26f9a926902fa47706f0215f
-localizedRevision: 547abc8eb6fe48ea456f3d1b65959fcba042ba319427ec1f7d4d014f2cd61dfd
+revision: 131312c456d8d9a35c83fcd0e94d2d43c72e31f8a043bc509989295ea4d8f17c
+localizedRevision: 6d307742503062c72c9e6b454d0aeb061cf2db94bbed7d090230fc51102866bc
 status: approved
-claimText: Baked under a relentless dry sun until patience snaps, a short-tempered heart grows suddenly violent.
+claimText: Drought makes your heart parch until your short temper turns violent.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,21 +28,16 @@ evidence:
 - reference: kanjivg-608d
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0608d-g3; strokes=kvg:0608d-s4,kvg:0608d-s5,kvg:0608d-s6,kvg:0608d-s7
-- reference: kanjivg-608d
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:0608d-g4; strokes=kvg:0608d-s10,kvg:0608d-s8,kvg:0608d-s9
+  selector: kvg:0608d-g2; strokes=kvg:0608d-s10,kvg:0608d-s4,kvg:0608d-s5,kvg:0608d-s6,kvg:0608d-s7,kvg:0608d-s8,kvg:0608d-s9
+translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-25'
-  claimRevision: 9249ea7fc65163000de9a5b2284081bd064d164a26f9a926902fa47706f0215f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c36e044c04a6e4bb7f092d87d34eb68bccb9443acb912e92137214aa0fd8687e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c36e044c04a6e4bb7f092d87d34eb68bccb9443acb912e92137214aa0fd8687e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c36e044c04a6e4bb7f092d87d34eb68bccb9443acb912e92137214aa0fd8687e
-  rationale: 'For 悍, the story''s claimText and cues remain coherent and match the added kanji-alive-radicals-csv
-    classical radical citation on bound labels `visual-u5fc3-heart` (忄, variant of 心, ''heart''; KA row 93: ''heart,
-    mind, spirit''), `visual-u65e5-sun` (日, ''sun''; KA row 108: ''sun, day, time'') and `visual-u5e72-dry` (干,
-    ''dry''; KA row 71: ''to dry, shield''; uses the ''to dry'' sense coherently in ''dry sun'').'
+  claimRevision: 131312c456d8d9a35c83fcd0e94d2d43c72e31f8a043bc509989295ea4d8f17c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c36e044c04a6e4bb7f092d87d34eb68bccb9443acb912e92137214aa0fd8687e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c36e044c04a6e4bb7f092d87d34eb68bccb9443acb912e92137214aa0fd8687e
+  rationale: Heart and drought appear verbatim in 11 words with a direct causal progression to 'violent', though
+    'Drought parches your heart' would be slightly tighter than 'makes your heart parch'.
 story:
   locale: en
   originality: original
@@ -52,17 +47,16 @@ story:
   - structure: kv-608d
     occurrence: kvg:0608d-g1
     labelClaim: visual-u5fc3-heart
-    authoredForm: 忄
-    crosswalk: null
+    authoredForm: 心
+    crosswalk:
+      fromCodepoint: U+5FC4
+      toCodepoint: U+5FC3
+      sourceAttribute: original
+      reference: kanjivg-608d
   - structure: kv-608d
-    occurrence: kvg:0608d-g3
-    labelClaim: visual-u65e5-sun
-    authoredForm: 日
-    crosswalk: null
-  - structure: kv-608d
-    occurrence: kvg:0608d-g4
-    labelClaim: visual-u5e72-dry
-    authoredForm: 干
+    occurrence: kvg:0608d-g2
+    labelClaim: visual-u65f1-drought
+    authoredForm: 旱
     crosswalk: null
   fiction: true
-  textRevision: 547abc8eb6fe48ea456f3d1b65959fcba042ba319427ec1f7d4d014f2cd61dfd
+  textRevision: 6d307742503062c72c9e6b454d0aeb061cf2db94bbed7d090230fc51102866bc
