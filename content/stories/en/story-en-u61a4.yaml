@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 憤
   codepoint: U+61A4
-revision: a12c562d3fe23b2bf663a1ac679cd36136c5feb4cf5714e84011d5b090d20bb9
-localizedRevision: ae1ef4470958f18fb2148654e5610235e993184f8da42fdc41062eed56b4498f
+revision: 8d9f175f7d3576a49cb348918bd08034efec9f9769c764db0a5386008f463acc
+localizedRevision: 525cc0e8866cf39805eaa1aae728cfd943db3a91e22d12124f3c6f76e02699ab
 status: approved
-claimText: He must give up ten shells with folded hands, and hot anger makes his heart resent the toll.
+claimText: After thieves steal his prized ornament, his proud heart has cause to be indignant.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='憤']/reading_meaning/rmgroup[1]/meaning[2]
+  selector: character[literal='憤']/reading_meaning/rmgroup[1]/meaning[3]
 - reference: kanjivg-61a4
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -28,47 +28,35 @@ evidence:
 - reference: kanjivg-61a4
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:061a4-g4; strokes=kvg:061a4-s4,kvg:061a4-s5
-- reference: kanjivg-61a4
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:061a4-g5; strokes=kvg:061a4-s6,kvg:061a4-s7,kvg:061a4-s8
-- reference: kanjivg-61a4
-  claimField: story.occurrences[3]
-  supportType: exact-component-occurrence
-  selector: kvg:061a4-g9; strokes=kvg:061a4-s10,kvg:061a4-s11,kvg:061a4-s12,kvg:061a4-s13,kvg:061a4-s14,kvg:061a4-s15,kvg:061a4-s9
+  selector: kvg:061a4-g2; strokes=kvg:061a4-s10,kvg:061a4-s11,kvg:061a4-s12,kvg:061a4-s13,kvg:061a4-s14,kvg:061a4-s15,kvg:061a4-s4,kvg:061a4-s5,kvg:061a4-s6,kvg:061a4-s7,kvg:061a4-s8,kvg:061a4-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #129)'
-  reviewedAt: '2026-12-18'
-  claimRevision: a12c562d3fe23b2bf663a1ac679cd36136c5feb4cf5714e84011d5b090d20bb9
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:166989cb891adc144e09f258b2667a58b0505b9ad332a605bbc1d5fea97a8071|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:166989cb891adc144e09f258b2667a58b0505b9ad332a605bbc1d5fea97a8071|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:166989cb891adc144e09f258b2667a58b0505b9ad332a605bbc1d5fea97a8071|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:166989cb891adc144e09f258b2667a58b0505b9ad332a605bbc1d5fea97a8071
-  rationale: 'Editorial PR #129: from-scratch Grade 8 rewrite on 憤 stripping participial slop and bloated filler.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 8d9f175f7d3576a49cb348918bd08034efec9f9769c764db0a5386008f463acc
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:166989cb891adc144e09f258b2667a58b0505b9ad332a605bbc1d5fea97a8071|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:166989cb891adc144e09f258b2667a58b0505b9ad332a605bbc1d5fea97a8071
+  rationale: Rephrases 'burns to be indignant' to natural English ('has cause to be indignant') while preserving
+    'heart' and 'ornament'.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='憤']/reading_meaning/rmgroup[1]/meaning[2]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='憤']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-61a4
     occurrence: kvg:061a4-g1
     labelClaim: visual-u5fc3-heart
-    authoredForm: 忄
-    crosswalk: null
+    authoredForm: 心
+    crosswalk:
+      fromCodepoint: U+5FC4
+      toCodepoint: U+5FC3
+      sourceAttribute: original
+      reference: kanjivg-61a4
   - structure: kv-61a4
-    occurrence: kvg:061a4-g4
-    labelClaim: visual-u5341-ten
-    authoredForm: 十
-    crosswalk: null
-  - structure: kv-61a4
-    occurrence: kvg:061a4-g5
-    labelClaim: visual-u5efe-ka-radical
-    authoredForm: 廾
-    crosswalk: null
-  - structure: kv-61a4
-    occurrence: kvg:061a4-g9
-    labelClaim: visual-u8c9d-shell
-    authoredForm: 貝
+    occurrence: kvg:061a4-g2
+    labelClaim: visual-u8cc1-ornament
+    authoredForm: 賁
     crosswalk: null
   fiction: true
-  textRevision: ae1ef4470958f18fb2148654e5610235e993184f8da42fdc41062eed56b4498f
+  textRevision: 525cc0e8866cf39805eaa1aae728cfd943db3a91e22d12124f3c6f76e02699ab

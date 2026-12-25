@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 餡
   codepoint: U+9921
-revision: 5d28e70c8eda01e48bb8490a073ec4c3e83018aafba69f9116ff41e20ce6f9d9
-localizedRevision: 4ca3b06c5d734b9832a63fded271b0d26cd37ebe18574b2d031973ba200a5be9
+revision: 11ecfaedfab1a516d9f9bb2ffc2323516e4fcfc06af4076975a1de1fee33989b
+localizedRevision: 0764f00588176e83246a0a141120ec380379ab60ca991318c72cc7c43f2a7638
 status: approved
-claimText: Simmering sugared azuki paste in a sunken pit produces a rich pastry food, velvety bean jam.
+claimText: Bakers scoop sweet food from a sunken pit to stuff buns with bean jam.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +29,15 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:09921-g2; strokes=kvg:09921-s10,kvg:09921-s11,kvg:09921-s12,kvg:09921-s13,kvg:09921-s14,kvg:09921-s15,kvg:09921-s16,kvg:09921-s17
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #116)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 5d28e70c8eda01e48bb8490a073ec4c3e83018aafba69f9116ff41e20ce6f9d9
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 11ecfaedfab1a516d9f9bb2ffc2323516e4fcfc06af4076975a1de1fee33989b
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55935600fe1b71b8ff5ead521d04b66f7d6a8f00c42b8af430ea126f5ed7ad9a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55935600fe1b71b8ff5ead521d04b66f7d6a8f00c42b8af430ea126f5ed7ad9a
-  rationale: 'Editorial PR #116: remove em dash or semicolon into plain punctuation on 餡.'
+  rationale: Fixes the verb object to 'stuff buns with bean jam' while keeping sweet `food` scooped from a sunken
+    `pit` vivid and clear.
 story:
   locale: en
   originality: original
@@ -45,12 +47,16 @@ story:
   - structure: kv-9921
     occurrence: kvg:09921-g1
     labelClaim: visual-u98df-radical-cue
-    authoredForm: ⻞
-    crosswalk: null
+    authoredForm: 食
+    crosswalk:
+      fromCodepoint: U+2EDE
+      toCodepoint: U+98DF
+      sourceAttribute: original
+      reference: kanjivg-9921
   - structure: kv-9921
     occurrence: kvg:09921-g2
     labelClaim: visual-u81fd-pit
     authoredForm: 臽
     crosswalk: null
   fiction: true
-  textRevision: 4ca3b06c5d734b9832a63fded271b0d26cd37ebe18574b2d031973ba200a5be9
+  textRevision: 0764f00588176e83246a0a141120ec380379ab60ca991318c72cc7c43f2a7638

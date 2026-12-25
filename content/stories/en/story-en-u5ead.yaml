@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 庭
   codepoint: U+5EAD
-revision: 4fd280b89694db33e5ed04fd8f8fdef1afbd338c012bca9ed6f1c64a4c5a6c55
-localizedRevision: b54de599cf716735bdcbdc52dec777b8526c8a79a421e68d4a834dcf38b0fa9d
+revision: cf6abc3f9d974f3b79664fe2c625e8c2b692a17815d68cc62c8e91d2daa39c9c
+localizedRevision: e10d5879ae33283c1fb66b0372cdad6977f139104b71f4c328e721ce02b7a17c
 status: approved
-claimText: During a storm, the royal court crowds under the shelter around the courtyard.
+claimText: Behind the wide shelter, the court rakes pebbles and trims hedges in a garden.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent /root/stories
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-identity-snapshot
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='庭']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='庭']/reading_meaning/rmgroup[1]/meaning[2]
 - reference: kanjivg-5ead
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,18 +29,19 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05ead-g3; strokes=kvg:05ead-s10,kvg:05ead-s4,kvg:05ead-s5,kvg:05ead-s6,kvg:05ead-s7,kvg:05ead-s8,kvg:05ead-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #120)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 4fd280b89694db33e5ed04fd8f8fdef1afbd338c012bca9ed6f1c64a4c5a6c55
-  sourceRevision: kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8f6b81a7d4da57498146b7abc888ba5876cee29155de654f7373ea641771f201|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8f6b81a7d4da57498146b7abc888ba5876cee29155de654f7373ea641771f201
-  rationale: 'Editorial PR #120: concise, action-first, zero-filler mnemonic rewrite on 庭.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: cf6abc3f9d974f3b79664fe2c625e8c2b692a17815d68cc62c8e91d2daa39c9c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8f6b81a7d4da57498146b7abc888ba5876cee29155de654f7373ea641771f201|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8f6b81a7d4da57498146b7abc888ba5876cee29155de654f7373ea641771f201
+  rationale: Updates smoothly to match 'garden' while binding both 'shelter' and 'court' positively.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-identity-snapshot
-  targetSelector: character[literal='庭']/reading_meaning/rmgroup[1]/meaning[1]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='庭']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-5ead
     occurrence: kvg:05ead-g1
@@ -53,4 +54,4 @@ story:
     authoredForm: 廷
     crosswalk: null
   fiction: true
-  textRevision: b54de599cf716735bdcbdc52dec777b8526c8a79a421e68d4a834dcf38b0fa9d
+  textRevision: e10d5879ae33283c1fb66b0372cdad6977f139104b71f4c328e721ce02b7a17c

@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 攀
   codepoint: U+6500
-revision: deb3ac475ad650f95f51f39f961a7d694571e1324d01e58f29a573c020e90dae
-localizedRevision: f8a94a7c4e81879fe5cec349d1f098f295c5b2e923172c09135046cab28f4a22
+revision: 423591e3d31b92f1513ccc0f7ae14a072ed4f428bbdc4020cefa181d588a7b1a
+localizedRevision: e10ed2cb5e51da5da3d35d7dcb4929faef285a391776f34db4e9e11ea21e850b
 status: approved
-claimText: Gripping a big hand on a trellis tied between one tree and another tree, start to climb.
+claimText: With one big hand, grip the trellis between one tree and another tree to scale the wall.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='攀']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='攀']/reading_meaning/rmgroup[1]/meaning[2]
 - reference: kanjivg-6500
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -41,18 +41,20 @@ evidence:
   claimField: story.occurrences[4]
   supportType: exact-component-occurrence
   selector: kvg:06500-g9; strokes=kvg:06500-s16,kvg:06500-s17,kvg:06500-s18,kvg:06500-s19
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #123)'
-  reviewedAt: '2026-12-18'
-  claimRevision: deb3ac475ad650f95f51f39f961a7d694571e1324d01e58f29a573c020e90dae
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 423591e3d31b92f1513ccc0f7ae14a072ed4f428bbdc4020cefa181d588a7b1a
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eb7ebca7e0c9f02aac1cff5769a70eb1aefbda50b26b801515dbdc394d8ddaeb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eb7ebca7e0c9f02aac1cff5769a70eb1aefbda50b26b801515dbdc394d8ddaeb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eb7ebca7e0c9f02aac1cff5769a70eb1aefbda50b26b801515dbdc394d8ddaeb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eb7ebca7e0c9f02aac1cff5769a70eb1aefbda50b26b801515dbdc394d8ddaeb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eb7ebca7e0c9f02aac1cff5769a70eb1aefbda50b26b801515dbdc394d8ddaeb
-  rationale: 'Editorial PR #123: concise, action-first, zero-filler mnemonic rewrite on 攀.'
+  rationale: Corrects the verb to 'grip the trellis' directly while including 'big', 'hand', 'trellis', and both
+    'tree' cues to reach 'scale'.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='攀']/reading_meaning/rmgroup[1]/meaning[1]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='攀']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-6500
     occurrence: kvg:06500-g3
@@ -80,4 +82,4 @@ story:
     authoredForm: 手
     crosswalk: null
   fiction: true
-  textRevision: f8a94a7c4e81879fe5cec349d1f098f295c5b2e923172c09135046cab28f4a22
+  textRevision: e10ed2cb5e51da5da3d35d7dcb4929faef285a391776f34db4e9e11ea21e850b

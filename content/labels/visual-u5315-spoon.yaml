@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u5315
-revision: 3ea62fed9d7b2752bb8222cc67204dbb2246c5ad50a9973849c5a30591c40098
+revision: 4653c0846a7eb57223c8337012ed6ef821e08e0427463683f21d5dd873d1f67b
 localizedRevision: 3ea62fed9d7b2752bb8222cc67204dbb2246c5ad50a9973849c5a30591c40098
 status: approved
 claimText: spoon
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-5316
@@ -24,11 +24,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:05316-g2; strokes=kvg:05316-s3,kvg:05316-s4
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=29; Radical=⼔ (U+2F14); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: 3ea62fed9d7b2752bb8222cc67204dbb2246c5ad50a9973849c5a30591c40098
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:839e2d5100af3d1ffe56c0dea3d01dd9393b8921bae0b4b9915c06a8666cc332|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:839e2d5100af3d1ffe56c0dea3d01dd9393b8921bae0b4b9915c06a8666cc332
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 4653c0846a7eb57223c8337012ed6ef821e08e0427463683f21d5dd873d1f67b
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:839e2d5100af3d1ffe56c0dea3d01dd9393b8921bae0b4b9915c06a8666cc332|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:839e2d5100af3d1ffe56c0dea3d01dd9393b8921bae0b4b9915c06a8666cc332
+  rationale: Confirmed 'spoon' matches Kanji Alive row 29 (U+2F14, 'spoon') for 匕 (kanjivg-5316, kanjivg-5316),
+    is concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project across classical
+    radical occurrences.

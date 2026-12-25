@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u6bb3
-revision: ce9255f4a1bcbec63aa3a7a450b6480d03a27497099e3a5dac566517919ab4c1
+revision: 4143977f562a58b6e378088ab68395b4dc130bbc049cecf00268a1043ed96bad
 localizedRevision: ce9255f4a1bcbec63aa3a7a450b6480d03a27497099e3a5dac566517919ab4c1
 status: approved
 claimText: pike
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-16'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,11 +24,15 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:06295-g2; strokes=kvg:06295-s4,kvg:06295-s5,kvg:06295-s6,kvg:06295-s7
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=120; Radical=⽎ (U+2F4E); columns=Meaning
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (independent-pass172-reviewer)
-  reviewedAt: '2026-12-16'
-  claimRevision: ce9255f4a1bcbec63aa3a7a450b6480d03a27497099e3a5dac566517919ab4c1
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:85fbdf0679173ae95d4250d015231fe40614b20ca8ef4d5ec35439dd9e064164
-  rationale: 'Independently reviewed and approved (pass 172): upgraded ''spear'' to ''pike'' on 殳 (Exact KANJIDIC2
-    meaning[1]; eliminates exact label collision between 殳 (radical 79) and 戈 (radical 62 ''spear'') across 24 hosts.)'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 4143977f562a58b6e378088ab68395b4dc130bbc049cecf00268a1043ed96bad
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:85fbdf0679173ae95d4250d015231fe40614b20ca8ef4d5ec35439dd9e064164
+  rationale: Confirmed 'pike' directly matches Kanji Alive row 120 (U+2F4E, 'lance shaft, action') and cited KANJIDIC2
+    meaning[1] for 殳 (kvg:06295-g2), stays distinct from 戈 ('spear'), and is safe to project.

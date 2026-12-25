@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 鉾
   codepoint: U+927E
-revision: db545f1f57f141e6180a63a6c423ac77260733c288db8df7166a5ced5a58955f
-localizedRevision: f7caa74d20b9079c2e362cae7a7cd9505b0dad62f053c53c6053b6242dcd2ee4
+revision: fe908161134483f5698fc564195193535db9dc70950ac42e80de5c1e95100494
+localizedRevision: 8c43562500fba5c0c671ba902ce8a3f6b478bd99dc260f079236610018ebc96b
 status: approved
-claimText: Rolled from its private hall behind a cow, a tall metal platform becomes a festival float.
+claimText: Behind a private wall, smiths forge curved metal as wide as a cow for a halberd.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='鉾']/reading_meaning/rmgroup[1]/meaning[3]
+  selector: character[literal='鉾']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-927e
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -33,18 +33,19 @@ evidence:
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:0927e-g4; strokes=kvg:0927e-s11,kvg:0927e-s12,kvg:0927e-s13,kvg:0927e-s14
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #123)'
-  reviewedAt: '2026-12-18'
-  claimRevision: db545f1f57f141e6180a63a6c423ac77260733c288db8df7166a5ced5a58955f
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: fe908161134483f5698fc564195193535db9dc70950ac42e80de5c1e95100494
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:87a37262cf89e479786c794d19c849ed3756d907ad66539772fc0f5014899a8f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:87a37262cf89e479786c794d19c849ed3756d907ad66539772fc0f5014899a8f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:87a37262cf89e479786c794d19c849ed3756d907ad66539772fc0f5014899a8f
-  rationale: 'Editorial PR #123: concise, action-first, zero-filler mnemonic rewrite on 鉾.'
+  rationale: Fixes the target from festival float to halberd while integrating private, metal, and cow.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='鉾']/reading_meaning/rmgroup[1]/meaning[3]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='鉾']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-927e
     occurrence: kvg:0927e-g1
@@ -62,4 +63,4 @@ story:
     authoredForm: 牛
     crosswalk: null
   fiction: true
-  textRevision: f7caa74d20b9079c2e362cae7a7cd9505b0dad62f053c53c6053b6242dcd2ee4
+  textRevision: 8c43562500fba5c0c671ba902ce8a3f6b478bd99dc260f079236610018ebc96b

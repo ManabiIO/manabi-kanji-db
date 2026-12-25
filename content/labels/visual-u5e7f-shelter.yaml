@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u5e7f
-revision: 0a762d93040d84f67eeb717ea2118e766756d91b1316fb15f3dcd9b44562c767
+revision: 458fe97506b7499a01d1540a3e094417048d3f5791532a19d25a46a6488cfbe2
 localizedRevision: 0a762d93040d84f67eeb717ea2118e766756d91b1316fb15f3dcd9b44562c767
 status: approved
 claimText: shelter
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-5e8a
@@ -24,11 +24,15 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:05e8a-g1; strokes=kvg:05e8a-s1,kvg:05e8a-s2,kvg:05e8a-s3
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=73; Radical=⼴ (U+2F34); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: 0a762d93040d84f67eeb717ea2118e766756d91b1316fb15f3dcd9b44562c767
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9d3bbeede32cbde2bd39081e534d043c25a3a9cfa9f5f10253975bb0d01cd0e5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9d3bbeede32cbde2bd39081e534d043c25a3a9cfa9f5f10253975bb0d01cd0e5
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 458fe97506b7499a01d1540a3e094417048d3f5791532a19d25a46a6488cfbe2
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9d3bbeede32cbde2bd39081e534d043c25a3a9cfa9f5f10253975bb0d01cd0e5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9d3bbeede32cbde2bd39081e534d043c25a3a9cfa9f5f10253975bb0d01cd0e5
+  rationale: Confirmed 'shelter' faithfully captures Kanji Alive row 73 (U+2F34, 'slanting roof') for 广 (with KanjiVG
+    kvg:05e8a-g1) while staying distinct from 宀 ('roof'), is concise, non-disjunctive, and safe to project.

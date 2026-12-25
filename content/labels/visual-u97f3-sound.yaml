@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u97f3
-revision: 8324e810d3de1350b621a7912c893befd2cc8ed47d98fc17495a9088be8ea953
+revision: 34b7098ed9a3689e818cd346312889c86ed80d674e05482ff819c758ed9fca98
 localizedRevision: 8324e810d3de1350b621a7912c893befd2cc8ed47d98fc17495a9088be8ea953
 status: approved
 claimText: sound
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-6697
@@ -24,11 +24,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:06697-g2; strokes=kvg:06697-s10,kvg:06697-s11,kvg:06697-s12,kvg:06697-s13,kvg:06697-s5,kvg:06697-s6,kvg:06697-s7,kvg:06697-s8,kvg:06697-s9
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=279; Radical=⾳ (U+2FB3); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: 8324e810d3de1350b621a7912c893befd2cc8ed47d98fc17495a9088be8ea953
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:addb1063797dda69bbd9c525036b0119ecb86c7cf8da058ca7a1621e2e7b80d3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:addb1063797dda69bbd9c525036b0119ecb86c7cf8da058ca7a1621e2e7b80d3
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 34b7098ed9a3689e818cd346312889c86ed80d674e05482ff819c758ed9fca98
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:addb1063797dda69bbd9c525036b0119ecb86c7cf8da058ca7a1621e2e7b80d3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:addb1063797dda69bbd9c525036b0119ecb86c7cf8da058ca7a1621e2e7b80d3
+  rationale: Confirmed 'sound' matches Kanji Alive row 279 (U+2FB3, 'sound, noise') for 音 (kanjivg-6697, kanjivg-6697),
+    is concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project across classical
+    radical occurrences.

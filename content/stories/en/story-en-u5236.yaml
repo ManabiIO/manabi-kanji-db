@@ -5,47 +5,58 @@ subject:
   type: character
   literal: 制
   codepoint: U+5236
-revision: ed61dd0cb92d08872f610f8558331d088bb5a675c071830a1ebaff75c9f7d1f1
-localizedRevision: d5deed24767e56941421dbaa1ae9c537441bed27dbe1135695b6d905e46e6199
+revision: 1a7e82546f7417666cc05eda4dfbcc61e3be0413a87a8640ad57bbb175adef10
+localizedRevision: 7957fbb62f074750771c2967e716fc438e3942f50dba26336550a190470afaee
 status: approved
-claimText: Under the shop’s strict rule, the tailor trims any loose cloth edge with a knife.
+claimText: A small knife trims each cow tag under the strict ranch system.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-16'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='制']/reading_meaning/rmgroup[1]/meaning[3]
+  selector: character[literal='制']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-5236
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05236-g3; strokes=kvg:05236-s4,kvg:05236-s5,kvg:05236-s6
+  selector: kvg:05236-g2; strokes=kvg:05236-s1,kvg:05236-s2,kvg:05236-s3
 - reference: kanjivg-5236
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05236-g4; strokes=kvg:05236-s6
+- reference: kanjivg-5236
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05236-g5; strokes=kvg:05236-s7,kvg:05236-s8
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #132)'
-  reviewedAt: '2026-12-19'
-  claimRevision: ed61dd0cb92d08872f610f8558331d088bb5a675c071830a1ebaff75c9f7d1f1
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fd46f0f43cde48da711acebf0ec7184c3bed99907d9a38fd6ee958aa49963c55|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fd46f0f43cde48da711acebf0ec7184c3bed99907d9a38fd6ee958aa49963c55
-  rationale: 'Editorial PR #132: deep Jōyō polish and multi-defect Jinmeiyō rebuild on 制.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 1a7e82546f7417666cc05eda4dfbcc61e3be0413a87a8640ad57bbb175adef10
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fd46f0f43cde48da711acebf0ec7184c3bed99907d9a38fd6ee958aa49963c55|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fd46f0f43cde48da711acebf0ec7184c3bed99907d9a38fd6ee958aa49963c55|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fd46f0f43cde48da711acebf0ec7184c3bed99907d9a38fd6ee958aa49963c55
+  rationale: Replaces 'brands' with 'trims each cow tag' so the 'knife' action fits 'cow' logically under the ranch
+    'system' (nested duplicate cow tag represents one visual component).
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='制']/reading_meaning/rmgroup[1]/meaning[3]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='制']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5236
-    occurrence: kvg:05236-g3
-    labelClaim: visual-u5dfe-radical-cue
-    authoredForm: 巾
+    occurrence: kvg:05236-g2
+    labelClaim: visual-u725b-radical-cue
+    authoredForm: 牛
+    crosswalk: null
+  - structure: kv-5236
+    occurrence: kvg:05236-g4
+    labelClaim: visual-u725b-radical-cue
+    authoredForm: 牛
     crosswalk: null
   - structure: kv-5236
     occurrence: kvg:05236-g5
@@ -53,4 +64,4 @@ story:
     authoredForm: 刂
     crosswalk: null
   fiction: true
-  textRevision: d5deed24767e56941421dbaa1ae9c537441bed27dbe1135695b6d905e46e6199
+  textRevision: 7957fbb62f074750771c2967e716fc438e3942f50dba26336550a190470afaee

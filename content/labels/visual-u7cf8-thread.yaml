@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u7cf8
-revision: 14452164884a73f4a899baa7d2f8f3a17a18e5b9bf966d2a76d3c4fbf7c32ee2
+revision: 62af6f7bbfc1c4b5e7397f08b6c6ebed0f338ad7a7de6cf09febf4c2cef6ba94
 localizedRevision: 14452164884a73f4a899baa7d2f8f3a17a18e5b9bf966d2a76d3c4fbf7c32ee2
 status: approved
 claimText: thread
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-7d30
@@ -24,11 +24,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:07d30-g1; strokes=kvg:07d30-s1,kvg:07d30-s2,kvg:07d30-s3,kvg:07d30-s4,kvg:07d30-s5,kvg:07d30-s6
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=190; Radical=⽷ (U+2F77); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: 14452164884a73f4a899baa7d2f8f3a17a18e5b9bf966d2a76d3c4fbf7c32ee2
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f3f96199042dcf435479386fc0a0d692b4442cb754df17c8b0faac0338611540|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f3f96199042dcf435479386fc0a0d692b4442cb754df17c8b0faac0338611540
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 62af6f7bbfc1c4b5e7397f08b6c6ebed0f338ad7a7de6cf09febf4c2cef6ba94
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f3f96199042dcf435479386fc0a0d692b4442cb754df17c8b0faac0338611540|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f3f96199042dcf435479386fc0a0d692b4442cb754df17c8b0faac0338611540
+  rationale: Confirmed 'thread' matches Kanji Alive row 190 (U+2F77, 'thread') for 糸 (kanjivg-7d30, kanjivg-7d30),
+    is concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project across classical
+    radical occurrences.

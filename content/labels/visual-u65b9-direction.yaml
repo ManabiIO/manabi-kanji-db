@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u65b9
-revision: 9a94a271ab050237ad9e398814c9d5590435ae5838bfce584dfec95114377c2b
+revision: f0aa51bcc823d03396cedbf355e7f518991d5fb9bdc86f58cf9d1a8f7319addb
 localizedRevision: 9a94a271ab050237ad9e398814c9d5590435ae5838bfce584dfec95114377c2b
 status: approved
 claimText: direction
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-8a2a
@@ -24,11 +24,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:08a2a-g3; strokes=kvg:08a2a-s10,kvg:08a2a-s11,kvg:08a2a-s8,kvg:08a2a-s9
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=105; Radical=⽅ (U+2F45); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: 9a94a271ab050237ad9e398814c9d5590435ae5838bfce584dfec95114377c2b
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c006bcaaf7b8d68318173d8c9b536e98f08213843cd5aeb54f5307c6c8f2a502|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c006bcaaf7b8d68318173d8c9b536e98f08213843cd5aeb54f5307c6c8f2a502
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: f0aa51bcc823d03396cedbf355e7f518991d5fb9bdc86f58cf9d1a8f7319addb
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c006bcaaf7b8d68318173d8c9b536e98f08213843cd5aeb54f5307c6c8f2a502|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c006bcaaf7b8d68318173d8c9b536e98f08213843cd5aeb54f5307c6c8f2a502
+  rationale: Confirmed 'direction' matches Kanji Alive row 105 (U+2F45, 'direction, flag') for 方 (kanjivg-8a2a,
+    kanjivg-8a2a), is concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project
+    across classical radical occurrences.

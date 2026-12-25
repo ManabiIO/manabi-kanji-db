@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u53e3
-revision: 134caf268182c478d8102895972f33bbd9a5df4307f41537cac8066abd7f8eb1
+revision: e56cb1e4a91dd3c00feba74eb62d5510e0d3085186dbdc04f252ddb1c69fc4de
 localizedRevision: 134caf268182c478d8102895972f33bbd9a5df4307f41537cac8066abd7f8eb1
 status: approved
 claimText: mouth
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-548c
@@ -24,11 +24,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:0548c-g4; strokes=kvg:0548c-s6,kvg:0548c-s7,kvg:0548c-s8
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=38; Radical=⼝ (U+2F1D); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: 134caf268182c478d8102895972f33bbd9a5df4307f41537cac8066abd7f8eb1
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6429e36758a2b421d56adc70e682a00e024f410aed08055a1bbf47f3a943aa76|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6429e36758a2b421d56adc70e682a00e024f410aed08055a1bbf47f3a943aa76
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: e56cb1e4a91dd3c00feba74eb62d5510e0d3085186dbdc04f252ddb1c69fc4de
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6429e36758a2b421d56adc70e682a00e024f410aed08055a1bbf47f3a943aa76|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6429e36758a2b421d56adc70e682a00e024f410aed08055a1bbf47f3a943aa76
+  rationale: Confirmed 'mouth' matches Kanji Alive row 38 (U+2F1D, 'mouth') for 口 (kanjivg-548c, kanjivg-548c),
+    is concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project across classical
+    radical occurrences.

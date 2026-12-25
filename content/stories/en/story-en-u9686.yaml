@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 隆
   codepoint: U+9686
-revision: 88749d0336034a0664fc6087c6d3040f94edcd78343eed4a8587deae27d86311
-localizedRevision: e60d35ddc93e0148b7b296f615bd339a8a1843b8a90c54ed007fd6d45480a61d
+revision: 4f838398fd8f9f01ae824be8ae4e96eb11ad30d965057bf52dfd43a8fd4d09af
+localizedRevision: 3837f3c72fdba811dad3f75fbd03d02c20d30fc7f3524eb110387e8ba92f7660
 status: approved
-claimText: A young goat born late in spring climbs the steepest hill until it perches high over camp.
+claimText: A young goat born late climbs up a hill shaped like a raised hump.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='隆']/reading_meaning/rmgroup[1]/meaning[2]
+  selector: character[literal='隆']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-9686
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -33,18 +33,20 @@ evidence:
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:09686-g4; strokes=kvg:09686-s10,kvg:09686-s11,kvg:09686-s7,kvg:09686-s8,kvg:09686-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #131)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 88749d0336034a0664fc6087c6d3040f94edcd78343eed4a8587deae27d86311
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 4f838398fd8f9f01ae824be8ae4e96eb11ad30d965057bf52dfd43a8fd4d09af
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e23c7f0539c5f767e9b7168103eba7c9fa8abe6582617823e4314d333020cc5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e23c7f0539c5f767e9b7168103eba7c9fa8abe6582617823e4314d333020cc5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e23c7f0539c5f767e9b7168103eba7c9fa8abe6582617823e4314d333020cc5
-  rationale: 'Editorial PR #131: from-scratch Grade 8 rewrite on 隆 stripping leading participial slop and bloat.'
+  rationale: Uses a living subject ('A young goat born late') climbing a `hill` shaped like a raised `hump`, cleanly
+    resolving the previous issue.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='隆']/reading_meaning/rmgroup[1]/meaning[2]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='隆']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9686
     occurrence: kvg:09686-g1
@@ -62,4 +64,4 @@ story:
     authoredForm: 生
     crosswalk: null
   fiction: true
-  textRevision: e60d35ddc93e0148b7b296f615bd339a8a1843b8a90c54ed007fd6d45480a61d
+  textRevision: 3837f3c72fdba811dad3f75fbd03d02c20d30fc7f3524eb110387e8ba92f7660

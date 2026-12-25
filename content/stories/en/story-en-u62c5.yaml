@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 担
   codepoint: U+62C5
-revision: b248d10e5902ca6f59063fc9c2dbf5620a4cfc5cb611ca9a43f0bb96f7658992
-localizedRevision: c0d7cf4d4d063ca6cb847c3d7ade3d7560c93da96fd024f1a84108895263fdc7
+revision: a3ca3a14294c808ce3d3b0398d0444706767954b8212a0ce7a2648eab2cfa051
+localizedRevision: 25b88c5ce8655acb10b8f9bd43d60b4c2a3532b771beffd1991f2a0ef6ae77eb
 status: approved
-claimText: At dawn, cradle the stray gosling in your hand to carry it across the road.
+claimText: At dawn, hoist the heavy load by hand onto your shoulder to bear it.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='担']/reading_meaning/rmgroup[1]/meaning[2]
+  selector: character[literal='担']/reading_meaning/rmgroup[1]/meaning[4]
 - reference: kanjivg-62c5
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,18 +29,20 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:062c5-g2; strokes=kvg:062c5-s4,kvg:062c5-s5,kvg:062c5-s6,kvg:062c5-s7,kvg:062c5-s8
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #121)'
-  reviewedAt: '2026-12-18'
-  claimRevision: b248d10e5902ca6f59063fc9c2dbf5620a4cfc5cb611ca9a43f0bb96f7658992
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: a3ca3a14294c808ce3d3b0398d0444706767954b8212a0ce7a2648eab2cfa051
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:27c4eafbb189371eb1bbcb97b08fc3aad9f3d5bf7ecbd210f944368cb2f5ff2b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:27c4eafbb189371eb1bbcb97b08fc3aad9f3d5bf7ecbd210f944368cb2f5ff2b
-  rationale: 'Editorial PR #121: concise, action-first, zero-filler mnemonic rewrite on 担.'
+  rationale: Supplies the missing direct object ('it') at the end while keeping 'dawn', 'hand', and 'bear' grammatical
+    and vivid.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='担']/reading_meaning/rmgroup[1]/meaning[2]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='担']/reading_meaning/rmgroup[1]/meaning[4]
   occurrences:
   - structure: kv-62c5
     occurrence: kvg:062c5-g1
@@ -53,4 +55,4 @@ story:
     authoredForm: 旦
     crosswalk: null
   fiction: true
-  textRevision: c0d7cf4d4d063ca6cb847c3d7ade3d7560c93da96fd024f1a84108895263fdc7
+  textRevision: 25b88c5ce8655acb10b8f9bd43d60b4c2a3532b771beffd1991f2a0ef6ae77eb

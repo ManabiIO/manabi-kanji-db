@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 應
   codepoint: U+61C9
-revision: 7ce5e3d2f67cc5b81c21ce0e7dfd725c47998dca3ca421683572e7fe345d60b5
-localizedRevision: e76ec0137d0d881a8000184c420f2c94ab902514cc4732ae03a1c3612284c665
+revision: 36212073711a3ad42aa3900357153d21e364112266d608683ec2419e86b2c0a9
+localizedRevision: 861cbf38b0fd5c64f366b52ac6cb065dd5518673a2be21213e352c5efb7f5a6c
 status: approved
-claimText: A wild goose honks with all its heart across the marsh and hears the flock answer in warm reply.
+claimText: Inside a shelter, a person hears a small bird chirp with heart and calls a reply.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,18 +24,32 @@ evidence:
 - reference: kanjivg-61c9
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:061c9-g2; strokes=kvg:061c9-s10,kvg:061c9-s11,kvg:061c9-s12,kvg:061c9-s13,kvg:061c9-s2,kvg:061c9-s3,kvg:061c9-s4,kvg:061c9-s5,kvg:061c9-s6,kvg:061c9-s7,kvg:061c9-s8,kvg:061c9-s9
+  selector: kvg:061c9-g1; strokes=kvg:061c9-s1
 - reference: kanjivg-61c9
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:061c9-g3; strokes=kvg:061c9-s2,kvg:061c9-s3
+- reference: kanjivg-61c9
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:061c9-g5; strokes=kvg:061c9-s4,kvg:061c9-s5
+- reference: kanjivg-61c9
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:061c9-g6; strokes=kvg:061c9-s10,kvg:061c9-s11,kvg:061c9-s12,kvg:061c9-s13,kvg:061c9-s6,kvg:061c9-s7,kvg:061c9-s8,kvg:061c9-s9
+- reference: kanjivg-61c9
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
   selector: kvg:061c9-g8; strokes=kvg:061c9-s14,kvg:061c9-s15,kvg:061c9-s16,kvg:061c9-s17
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #132)'
-  reviewedAt: '2026-12-19'
-  claimRevision: 7ce5e3d2f67cc5b81c21ce0e7dfd725c47998dca3ca421683572e7fe345d60b5
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c2c79ca754ecbe7aa88482ffda308e1e4865526525dd1fa337d70184bbba3552|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c2c79ca754ecbe7aa88482ffda308e1e4865526525dd1fa337d70184bbba3552
-  rationale: 'Editorial PR #132: deep Jōyō polish and multi-defect Jinmeiyō rebuild on 應.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 36212073711a3ad42aa3900357153d21e364112266d608683ec2419e86b2c0a9
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c2c79ca754ecbe7aa88482ffda308e1e4865526525dd1fa337d70184bbba3552|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c2c79ca754ecbe7aa88482ffda308e1e4865526525dd1fa337d70184bbba3552|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c2c79ca754ecbe7aa88482ffda308e1e4865526525dd1fa337d70184bbba3552|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c2c79ca754ecbe7aa88482ffda308e1e4865526525dd1fa337d70184bbba3552|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c2c79ca754ecbe7aa88482ffda308e1e4865526525dd1fa337d70184bbba3552
+  rationale: Includes all bound cues (shelter, person, small bird, heart) positively and causally, improving markedly
+    over beforeText.
 story:
   locale: en
   originality: original
@@ -43,9 +57,24 @@ story:
   targetSelector: character[literal='應']/reading_meaning/rmgroup[1]/meaning[4]
   occurrences:
   - structure: kv-61c9
-    occurrence: kvg:061c9-g2
-    labelClaim: visual-u96c1-wild-goose
-    authoredForm: 雁
+    occurrence: kvg:061c9-g1
+    labelClaim: visual-u5e7f-shelter
+    authoredForm: 广
+    crosswalk: null
+  - structure: kv-61c9
+    occurrence: kvg:061c9-g3
+    labelClaim: visual-u5e7f-shelter
+    authoredForm: 广
+    crosswalk: null
+  - structure: kv-61c9
+    occurrence: kvg:061c9-g5
+    labelClaim: visual-u4ebb-person
+    authoredForm: 亻
+    crosswalk: null
+  - structure: kv-61c9
+    occurrence: kvg:061c9-g6
+    labelClaim: visual-u96b9-radical-cue
+    authoredForm: 隹
     crosswalk: null
   - structure: kv-61c9
     occurrence: kvg:061c9-g8
@@ -53,4 +82,4 @@ story:
     authoredForm: 心
     crosswalk: null
   fiction: true
-  textRevision: e76ec0137d0d881a8000184c420f2c94ab902514cc4732ae03a1c3612284c665
+  textRevision: 861cbf38b0fd5c64f366b52ac6cb065dd5518673a2be21213e352c5efb7f5a6c

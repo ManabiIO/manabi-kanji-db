@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u8a00
-revision: 125b636838ea8bc738ff097612c073a05166a49ad0715545985083d61f0a1cfc
+revision: d29bdf380b2c701b0084ba96da930a3f7f92962fae6112aba29da51f4ea9b763
 localizedRevision: 125b636838ea8bc738ff097612c073a05166a49ad0715545985083d61f0a1cfc
 status: approved
 claimText: word
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-8a9e
@@ -24,11 +24,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:08a9e-g1; strokes=kvg:08a9e-s1,kvg:08a9e-s2,kvg:08a9e-s3,kvg:08a9e-s4,kvg:08a9e-s5,kvg:08a9e-s6,kvg:08a9e-s7
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=229; Radical=⾔ (U+2F94); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: 125b636838ea8bc738ff097612c073a05166a49ad0715545985083d61f0a1cfc
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d6cfb91c7a71ca3886ec59ba01ba48b975973e1256cfbfc1769b75b44d2dfd8c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d6cfb91c7a71ca3886ec59ba01ba48b975973e1256cfbfc1769b75b44d2dfd8c
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: d29bdf380b2c701b0084ba96da930a3f7f92962fae6112aba29da51f4ea9b763
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d6cfb91c7a71ca3886ec59ba01ba48b975973e1256cfbfc1769b75b44d2dfd8c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d6cfb91c7a71ca3886ec59ba01ba48b975973e1256cfbfc1769b75b44d2dfd8c
+  rationale: Confirmed 'word' matches Kanji Alive row 229 (U+2F94, 'words, to speak, say') for 言 (kanjivg-8a9e,
+    kanjivg-8a9e), is concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project
+    across classical radical occurrences.

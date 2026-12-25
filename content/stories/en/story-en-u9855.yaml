@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 顕
   codepoint: U+9855
-revision: 16bea13acc7e70e8a08967a3eafd77c68de1c140304a6ebda3479defc9f00057
-localizedRevision: 7ff6f0aa17ea565151af7a99218ad0677c3e276bdb46bd282646d16f5638d120
+revision: cc93ac12d606e33daee4be52a6110f0607018f3389e7f3c2ebb4c2b033bd9bb3
+localizedRevision: 5db62db8ac984a59bd7a68179c3fc430b339ec8d47c4ea7073ae99498455df13
 status: approved
-claimText: Clip the secret page to a rack in direct sun, and hidden letters start to appear.
+claimText: Place a blank page in bright sun over rack slats until marks appear.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,22 +24,20 @@ evidence:
 - reference: kanjivg-9855
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09855-g2; strokes=kvg:09855-s1,kvg:09855-s2,kvg:09855-s3,kvg:09855-s4
+  selector: kvg:09855-g1; strokes=kvg:09855-s1,kvg:09855-s2,kvg:09855-s3,kvg:09855-s4,kvg:09855-s5,kvg:09855-s6,kvg:09855-s7,kvg:09855-s8,kvg:09855-s9
 - reference: kanjivg-9855
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09855-g3; strokes=kvg:09855-s5,kvg:09855-s6,kvg:09855-s7,kvg:09855-s8,kvg:09855-s9
-- reference: kanjivg-9855
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
   selector: kvg:09855-g4; strokes=kvg:09855-s10,kvg:09855-s11,kvg:09855-s12,kvg:09855-s13,kvg:09855-s14,kvg:09855-s15,kvg:09855-s16,kvg:09855-s17,kvg:09855-s18
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #127)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 16bea13acc7e70e8a08967a3eafd77c68de1c140304a6ebda3479defc9f00057
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:11ac05aff0109a3a5d415d3ada4d030c5244e794abdb0012c492f76ed25e86e1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:11ac05aff0109a3a5d415d3ada4d030c5244e794abdb0012c492f76ed25e86e1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:11ac05aff0109a3a5d415d3ada4d030c5244e794abdb0012c492f76ed25e86e1
-  rationale: 'Editorial PR #127: from-scratch rewrite on 顕 removing participial slop and generic clichés.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: cc93ac12d606e33daee4be52a6110f0607018f3389e7f3c2ebb4c2b033bd9bb3
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:11ac05aff0109a3a5d415d3ada4d030c5244e794abdb0012c492f76ed25e86e1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:11ac05aff0109a3a5d415d3ada4d030c5244e794abdb0012c492f76ed25e86e1
+  rationale: Fixes the awkward 'sun over rack heat' noun pile with grammatical phrasing ('in bright sun over rack
+    slats') alongside 'page' in a concise 13-word active scene clearly targeting 'appear'.
 story:
   locale: en
   originality: original
@@ -47,14 +45,9 @@ story:
   targetSelector: character[literal='顕']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9855
-    occurrence: kvg:09855-g2
-    labelClaim: visual-u65e5-sun
-    authoredForm: 日
-    crosswalk: null
-  - structure: kv-9855
-    occurrence: kvg:09855-g3
-    labelClaim: visual-u4e1a-four-prong-rack
-    authoredForm: 业
+    occurrence: kvg:09855-g1
+    labelClaim: visual-u663e-sun-over-rack
+    authoredForm: 显
     crosswalk: null
   - structure: kv-9855
     occurrence: kvg:09855-g4
@@ -62,4 +55,4 @@ story:
     authoredForm: 頁
     crosswalk: null
   fiction: true
-  textRevision: 7ff6f0aa17ea565151af7a99218ad0677c3e276bdb46bd282646d16f5638d120
+  textRevision: 5db62db8ac984a59bd7a68179c3fc430b339ec8d47c4ea7073ae99498455df13

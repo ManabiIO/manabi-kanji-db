@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 雀
   codepoint: U+96C0
-revision: ae47690d9f3cdeed9e4b97d84370adc465acca21ba4069bb21ae1185065b5ed0
-localizedRevision: 9b6c2ecda10f8f2cca794200b0c8e1cc1f13b1d7f705247fc443e3088b9f7550
+revision: f122f84678f280554aab938f65c50c4b9353c7ace0cab3c7a62ef4f02df07820
+localizedRevision: 608dbc4a1c2c46beeb59e39e95e54b036895f68fa22b21bc10261790200c67a1
 status: approved
-claimText: Spotting a few bread crumbs outside the bakery, a small bird hops onto the curb, a city sparrow.
+claimText: 'One small bird pecks crumbs near a small porch step: a brown sparrow.'
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-16'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,7 +24,7 @@ evidence:
 - reference: kanjivg-96c0
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:096c0-g2; strokes=kvg:096c0-s1,kvg:096c0-s2,kvg:096c0-s3
+  selector: kvg:096c0-g3; strokes=kvg:096c0-s1,kvg:096c0-s2,kvg:096c0-s3
 - reference: kanjivg-96c0
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
@@ -33,14 +33,14 @@ evidence:
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:096c0-g7; strokes=kvg:096c0-s10,kvg:096c0-s11,kvg:096c0-s5,kvg:096c0-s6,kvg:096c0-s7,kvg:096c0-s8,kvg:096c0-s9
+translationOf: null
 review:
   state: approved
-  reviewer: OpenAI Codex agent (kanji database review)
-  reviewedAt: '2026-12-20'
-  claimRevision: ae47690d9f3cdeed9e4b97d84370adc465acca21ba4069bb21ae1185065b5ed0
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: f122f84678f280554aab938f65c50c4b9353c7ace0cab3c7a62ef4f02df07820
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ef060ad1f8d06af6a69855f4d6648f44e316dcb2f425d16c917a605b5b7bc57|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ef060ad1f8d06af6a69855f4d6648f44e316dcb2f425d16c917a605b5b7bc57|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2ef060ad1f8d06af6a69855f4d6648f44e316dcb2f425d16c917a605b5b7bc57
-  rationale: Abridged from f0ada08d. A few crumbs draw a single sparrow. Both parts of 隹 together make the
-    small bird.
+  rationale: Explicitly includes both small and small bird cues in a concise image targeting sparrow.
 story:
   locale: en
   originality: original
@@ -48,9 +48,9 @@ story:
   targetSelector: character[literal='雀']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-96c0
-    occurrence: kvg:096c0-g2
-    labelClaim: visual-u5c11-few
-    authoredForm: 少
+    occurrence: kvg:096c0-g3
+    labelClaim: visual-u5c0f-radical-cue
+    authoredForm: 小
     crosswalk: null
   - structure: kv-96c0
     occurrence: kvg:096c0-g4
@@ -63,4 +63,4 @@ story:
     authoredForm: 隹
     crosswalk: null
   fiction: true
-  textRevision: 9b6c2ecda10f8f2cca794200b0c8e1cc1f13b1d7f705247fc443e3088b9f7550
+  textRevision: 608dbc4a1c2c46beeb59e39e95e54b036895f68fa22b21bc10261790200c67a1

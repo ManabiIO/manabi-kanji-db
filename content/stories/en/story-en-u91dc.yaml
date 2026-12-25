@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 釜
   codepoint: U+91DC
-revision: d58f676a8c95c4d9ca23386775e3f36d5b94f81f883ee01dc23c7b8f0acc36d2
-localizedRevision: 9bf44108db83ff012701ce4ff98d0cb1daf4f8cf3189ef20391cfcb41ffabb02
+revision: 5a1c68145028cbba63319506229fe1002bd65d4728bfc77f2eb11d15c750b9f5
+localizedRevision: 4405fe1a963abd4fbf4bb8ee1f3f1729d9678d46c8e07b75d5456403fbd34cd4
 status: approved
-claimText: Before dawn, Father sets a heavy cooking kettle on the stove for breakfast.
+claimText: Orange embers heat the dark metal belly of a wide cooking kettle.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,15 +24,19 @@ evidence:
 - reference: kanjivg-91dc
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:091dc-g1; strokes=kvg:091dc-s1,kvg:091dc-s2,kvg:091dc-s3,kvg:091dc-s4
+  selector: kvg:091dc-g2; strokes=kvg:091dc-s3,kvg:091dc-s4
+- reference: kanjivg-91dc
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:091dc-g3; strokes=kvg:091dc-s10,kvg:091dc-s5,kvg:091dc-s6,kvg:091dc-s7,kvg:091dc-s8,kvg:091dc-s9
+translationOf: null
 review:
   state: approved
-  reviewer: OpenAI Codex agent (kanji database review)
-  reviewedAt: '2026-12-12'
-  claimRevision: d58f676a8c95c4d9ca23386775e3f36d5b94f81f883ee01dc23c7b8f0acc36d2
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:64c32f47e9662487e0580e8376bb6b546e238c18c0b7b7f9c654027e41131448
-  rationale: Condensed the scene in 1e5fb20f. Retain the heavy cooking vessel and remove the whistle that
-    suggested a modern tea kettle.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 5a1c68145028cbba63319506229fe1002bd65d4728bfc77f2eb11d15c750b9f5
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:64c32f47e9662487e0580e8376bb6b546e238c18c0b7b7f9c654027e41131448|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:64c32f47e9662487e0580e8376bb6b546e238c18c0b7b7f9c654027e41131448
+  rationale: Improves on beforeText by incorporating the bound metal cue directly into the cooking kettle image.
 story:
   locale: en
   originality: original
@@ -40,9 +44,14 @@ story:
   targetSelector: character[literal='釜']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-91dc
-    occurrence: kvg:091dc-g1
-    labelClaim: visual-u7236-radical-cue
-    authoredForm: 父
+    occurrence: kvg:091dc-g2
+    labelClaim: visual-u91d1-metal
+    authoredForm: 金
+    crosswalk: null
+  - structure: kv-91dc
+    occurrence: kvg:091dc-g3
+    labelClaim: visual-u91d1-metal
+    authoredForm: 金
     crosswalk: null
   fiction: true
-  textRevision: 9bf44108db83ff012701ce4ff98d0cb1daf4f8cf3189ef20391cfcb41ffabb02
+  textRevision: 4405fe1a963abd4fbf4bb8ee1f3f1729d9678d46c8e07b75d5456403fbd34cd4

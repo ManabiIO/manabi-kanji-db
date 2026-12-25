@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 伏
   codepoint: U+4F0F
-revision: 1043b033f2073596874406b0e0464779d11975f8b11d82055a4aac5904b10fd0
-localizedRevision: f5cce41da28fa760ddfac71f06ed5ad4f9febb1c1ddef7d9c85b1a1d20fae84a
+revision: 0c0ae1b6f642369dacd554b4bddda05077a15f120b60084ce36ab5be6e609ed8
+localizedRevision: 853ae2dcf1c75cbc8cc6ffe03dbb569badceb48309753ebfe3c71ae4abf2e0a2
 status: approved
-claimText: A person sinks into a low bow, and the playful dog lowers its front paws too.
+claimText: A startled person sinks flat beside a barking dog, lying fully prostrated.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent (/root/origins_b)
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-03'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='伏']/reading_meaning/rmgroup[1]/meaning[3]
+  selector: character[literal='伏']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-4f0f
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,18 +29,19 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:04f0f-g2; strokes=kvg:04f0f-s3,kvg:04f0f-s4,kvg:04f0f-s5,kvg:04f0f-s6
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #129)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 1043b033f2073596874406b0e0464779d11975f8b11d82055a4aac5904b10fd0
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 0c0ae1b6f642369dacd554b4bddda05077a15f120b60084ce36ab5be6e609ed8
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9b1bc688f3b12d75c02f3e3ad07145cd6f9abb3ddfe2eebe55eda3649ee07725|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9b1bc688f3b12d75c02f3e3ad07145cd6f9abb3ddfe2eebe55eda3649ee07725
-  rationale: 'Editorial PR #129: from-scratch Grade 8 rewrite on 伏 stripping participial slop and bloated filler.'
+  rationale: Explicitly cues the target prostrated alongside person and dog in a vivid active sentence.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='伏']/reading_meaning/rmgroup[1]/meaning[3]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='伏']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-4f0f
     occurrence: kvg:04f0f-g1
@@ -53,4 +54,4 @@ story:
     authoredForm: 犬
     crosswalk: null
   fiction: true
-  textRevision: f5cce41da28fa760ddfac71f06ed5ad4f9febb1c1ddef7d9c85b1a1d20fae84a
+  textRevision: 853ae2dcf1c75cbc8cc6ffe03dbb569badceb48309753ebfe3c71ae4abf2e0a2

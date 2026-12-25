@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 瘍
   codepoint: U+760D
-revision: 1d2ea304589235d3a2162600aab7dec53036f72fb886d54f38712322232fd4a8
-localizedRevision: 2d63c4379192488abd6e80081d67a57fdc97499581d41e645a65dc3edfd8d857
+revision: 1d1bcfea59b72f9f701f416ec07c45c410344aaf909651b83b82cf4dd82b522c
+localizedRevision: a2365ea521f5ca44c54cd461e059e6520e5253cec99750e235d02d12fe405803
 status: approved
-claimText: Unwrap the bandage open during a stubborn sickness to cool the hot ankle swelling.
+claimText: Surgeons open the bandage during a grave sickness to excise a deep tumor.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='瘍']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='瘍']/reading_meaning/rmgroup[1]/meaning[3]
 - reference: kanjivg-760d
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,18 +29,20 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0760d-g2; strokes=kvg:0760d-s10,kvg:0760d-s11,kvg:0760d-s12,kvg:0760d-s13,kvg:0760d-s14,kvg:0760d-s6,kvg:0760d-s7,kvg:0760d-s8,kvg:0760d-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #129)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 1d2ea304589235d3a2162600aab7dec53036f72fb886d54f38712322232fd4a8
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 1d1bcfea59b72f9f701f416ec07c45c410344aaf909651b83b82cf4dd82b522c
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a3592fc7ae23672effa199fefa008559a56b01ba5fccc80cf4a79cabaf70f10e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a3592fc7ae23672effa199fefa008559a56b01ba5fccc80cf4a79cabaf70f10e
-  rationale: 'Editorial PR #129: from-scratch Grade 8 rewrite on 瘍 stripping participial slop and bloated filler.'
+  rationale: Updates `beforeText` to match the `tumor` target gloss while keeping `open` and `sickness` positive
+    and causal for 瘍.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='瘍']/reading_meaning/rmgroup[1]/meaning[1]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='瘍']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-760d
     occurrence: kvg:0760d-g1
@@ -53,4 +55,4 @@ story:
     authoredForm: 昜
     crosswalk: null
   fiction: true
-  textRevision: 2d63c4379192488abd6e80081d67a57fdc97499581d41e645a65dc3edfd8d857
+  textRevision: a2365ea521f5ca44c54cd461e059e6520e5253cec99750e235d02d12fe405803

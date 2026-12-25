@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 憮
   codepoint: U+61AE
-revision: 85bd4c82f1386704a174307b6b3d544d291f33f136a1036e5590894a5c74dd1e
-localizedRevision: c987693dddac15c24a5923d8f5d6aecf1bf32e3ff7ee2f05338708f46d67eddf
+revision: 45f630c8da5ec29014d7691202987e64fce96b8643d9f7c60973e6735dce825e
+localizedRevision: d9cf361919a24159a04c290fe8219eca218bc168079f897ebcd3e6469b3cc681
 status: approved
-claimText: Opening the promised chest to find only empty nothingness makes his heart sink in disappointment.
+claimText: Your heart sinks in sharp disappointment when the promised box holds pure nothingness.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:061ae-g2; strokes=kvg:061ae-s10,kvg:061ae-s11,kvg:061ae-s12,kvg:061ae-s13,kvg:061ae-s14,kvg:061ae-s15,kvg:061ae-s4,kvg:061ae-s5,kvg:061ae-s6,kvg:061ae-s7,kvg:061ae-s8,kvg:061ae-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #123)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 85bd4c82f1386704a174307b6b3d544d291f33f136a1036e5590894a5c74dd1e
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 45f630c8da5ec29014d7691202987e64fce96b8643d9f7c60973e6735dce825e
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0b14582436ad0f1beabb500f4dcd8de53b3796ab38d91d398b2c4b81539293ac|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0b14582436ad0f1beabb500f4dcd8de53b3796ab38d91d398b2c4b81539293ac
-  rationale: 'Editorial PR #123: concise, action-first, zero-filler mnemonic rewrite on 憮.'
+  rationale: Heart and nothingness link causally in a clean active sentence clearly targeting disappointment.
 story:
   locale: en
   originality: original
@@ -45,12 +46,16 @@ story:
   - structure: kv-61ae
     occurrence: kvg:061ae-g1
     labelClaim: visual-u5fc3-heart
-    authoredForm: 忄
-    crosswalk: null
+    authoredForm: 心
+    crosswalk:
+      fromCodepoint: U+5FC4
+      toCodepoint: U+5FC3
+      sourceAttribute: original
+      reference: kanjivg-61ae
   - structure: kv-61ae
     occurrence: kvg:061ae-g2
     labelClaim: visual-u7121-nothingness
     authoredForm: 無
     crosswalk: null
   fiction: true
-  textRevision: c987693dddac15c24a5923d8f5d6aecf1bf32e3ff7ee2f05338708f46d67eddf
+  textRevision: d9cf361919a24159a04c290fe8219eca218bc168079f897ebcd3e6469b3cc681

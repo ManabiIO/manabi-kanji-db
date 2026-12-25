@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 仲
   codepoint: U+4EF2
-revision: 05c155839b7a7e223cc3fb37864cb1be9c68570906d5511b104743a8bc84608c
-localizedRevision: a307aab3caca300f242b9a560ad331a33b2c35b0a87ec93bb979e4af280bf9cc
+revision: c32cb1e548f5a05d8e21c2754f8081f04adb8dba693e83a270b4902eaa8e88a5
+localizedRevision: 3c91c87fa390b05ad947b4b29ffe604f1f54cc65bb325dbe477f8bc93c5588c9
 status: approved
-claimText: A fair person waits in the middle between two stubborn merchants as their go-between.
+claimText: One person stands in the middle between two friends, strengthening their relationship.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='仲']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='仲']/reading_meaning/rmgroup[1]/meaning[2]
 - reference: kanjivg-4ef2
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,18 +29,20 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:04ef2-g2; strokes=kvg:04ef2-s3,kvg:04ef2-s4,kvg:04ef2-s5,kvg:04ef2-s6
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #125)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 05c155839b7a7e223cc3fb37864cb1be9c68570906d5511b104743a8bc84608c
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: c32cb1e548f5a05d8e21c2754f8081f04adb8dba693e83a270b4902eaa8e88a5
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fe0b6fe9706972f6e292b3c1bf280dd5231db29516fcea97b865ea50182a820d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fe0b6fe9706972f6e292b3c1bf280dd5231db29516fcea97b865ea50182a820d
-  rationale: 'Editorial PR #125: concise, action-first, zero-filler mnemonic rewrite on 仲.'
+  rationale: Fixes beforeText's sense mismatch ("go-between") to accurately target relationship using person and
+    middle.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='仲']/reading_meaning/rmgroup[1]/meaning[1]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='仲']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-4ef2
     occurrence: kvg:04ef2-g1
@@ -53,4 +55,4 @@ story:
     authoredForm: 中
     crosswalk: null
   fiction: true
-  textRevision: a307aab3caca300f242b9a560ad331a33b2c35b0a87ec93bb979e4af280bf9cc
+  textRevision: 3c91c87fa390b05ad947b4b29ffe604f1f54cc65bb325dbe477f8bc93c5588c9

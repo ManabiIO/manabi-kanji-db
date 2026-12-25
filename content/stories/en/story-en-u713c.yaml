@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 焼
   codepoint: U+713C
-revision: ff0c314cfaae653fea941422d7ab8f35c5a507367a6ffbaa15005974d193fc36
-localizedRevision: 2531a3d81faef9eee28a11a22cfb383fe5389d503ee3ad35d7d246cb276abc6b
+revision: df57e6cb32027c47423db031251d00c8f515fc933158aac2e07b3ae9914cbb15
+localizedRevision: 3e6716a43c91536d37493d03f53c6325aacbb1de3940659a5856bb91325fd98f
 status: approved
-claimText: Loaves piled too close to the oven’s summit catch the fire and start burning.
+claimText: A chef stokes oven fire to the summit to bake golden dough.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-16'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-identity-snapshot
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='焼']/reading_meaning/rmgroup[1]/meaning[2]
+  selector: character[literal='焼']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-713c
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,18 +29,19 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0713c-g2; strokes=kvg:0713c-s10,kvg:0713c-s11,kvg:0713c-s12,kvg:0713c-s5,kvg:0713c-s6,kvg:0713c-s7,kvg:0713c-s8,kvg:0713c-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #127)'
-  reviewedAt: '2026-12-18'
-  claimRevision: ff0c314cfaae653fea941422d7ab8f35c5a507367a6ffbaa15005974d193fc36
-  sourceRevision: kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6fcefcd36f919234952f91c74171cbaced61be060df8d38f2571cce74cc4cdb3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6fcefcd36f919234952f91c74171cbaced61be060df8d38f2571cce74cc4cdb3
-  rationale: 'Editorial PR #127: from-scratch rewrite on 焼 removing participial slop and generic clichés.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: df57e6cb32027c47423db031251d00c8f515fc933158aac2e07b3ae9914cbb15
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6fcefcd36f919234952f91c74171cbaced61be060df8d38f2571cce74cc4cdb3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6fcefcd36f919234952f91c74171cbaced61be060df8d38f2571cce74cc4cdb3
+  rationale: Concise active sentence pairing oven fire and summit with 'bake'.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-identity-snapshot
-  targetSelector: character[literal='焼']/reading_meaning/rmgroup[1]/meaning[2]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='焼']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-713c
     occurrence: kvg:0713c-g1
@@ -53,4 +54,4 @@ story:
     authoredForm: 尭
     crosswalk: null
   fiction: true
-  textRevision: 2531a3d81faef9eee28a11a22cfb383fe5389d503ee3ad35d7d246cb276abc6b
+  textRevision: 3e6716a43c91536d37493d03f53c6325aacbb1de3940659a5856bb91325fd98f

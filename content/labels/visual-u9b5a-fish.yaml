@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u9b5a
-revision: 32196b32f306b9910c67cf5c1ac9696e3fef5a08dffe5c1d948dcee831ffbdcc
+revision: 030619cc70fa92618cb112789bd90b49ca636d021401d8878f9effc852ca44b3
 localizedRevision: 32196b32f306b9910c67cf5c1ac9696e3fef5a08dffe5c1d948dcee831ffbdcc
 status: approved
 claimText: fish
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-6f01
@@ -24,11 +24,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:06f01-g2; strokes=kvg:06f01-s10,kvg:06f01-s11,kvg:06f01-s12,kvg:06f01-s13,kvg:06f01-s14,kvg:06f01-s4,kvg:06f01-s5,kvg:06f01-s6,kvg:06f01-s7,kvg:06f01-s8,kvg:06f01-s9
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=297; Radical=⿂ (U+2FC2); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: 32196b32f306b9910c67cf5c1ac9696e3fef5a08dffe5c1d948dcee831ffbdcc
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6b9fb53fd96f87167e1870498d2e24f37219b197fbdf652002eae2c0c57e0728|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6b9fb53fd96f87167e1870498d2e24f37219b197fbdf652002eae2c0c57e0728
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 030619cc70fa92618cb112789bd90b49ca636d021401d8878f9effc852ca44b3
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6b9fb53fd96f87167e1870498d2e24f37219b197fbdf652002eae2c0c57e0728|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6b9fb53fd96f87167e1870498d2e24f37219b197fbdf652002eae2c0c57e0728
+  rationale: Confirmed 'fish' matches Kanji Alive row 297 (U+2FC2, 'fish') for 魚 (kanjivg-6f01, kanjivg-6f01), is
+    concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project across classical radical
+    occurrences.

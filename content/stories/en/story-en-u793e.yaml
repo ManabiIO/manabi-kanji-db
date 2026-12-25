@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 社
   codepoint: U+793E
-revision: 55baceb18d0b38bd109891068659f859e0cfcff67703161cad640a688b489357
-localizedRevision: a9b7ff6e59e271cc2c8a26bc2b0638099a749dc13432d0ebe188b1083e71d52f
+revision: 0475d16bbbbbb1c6af5248e5e1efd6f13a6f3f3ed697796edbe4770c23046898
+localizedRevision: dc3a6aceb2bb221434409b7ab004d66d1d85281dd8f0855724ca7d55fa3d7463
 status: approved
-claimText: A simple altar set on bare soil under shady pines marks the neighborhood shrine.
+claimText: Founders meet by the neighborhood altar on packed soil to launch a company.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-16'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='社']/reading_meaning/rmgroup[1]/meaning[5]
+  selector: character[literal='社']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-793e
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,28 +29,34 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0793e-g2; strokes=kvg:0793e-s5,kvg:0793e-s6,kvg:0793e-s7
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #123)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 55baceb18d0b38bd109891068659f859e0cfcff67703161cad640a688b489357
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 0475d16bbbbbb1c6af5248e5e1efd6f13a6f3f3ed697796edbe4770c23046898
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6546de28b743a423685292e19810a3de7df1dfef40f4161a6c2647e9befb3cf9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6546de28b743a423685292e19810a3de7df1dfef40f4161a6c2647e9befb3cf9
-  rationale: 'Editorial PR #123: concise, action-first, zero-filler mnemonic rewrite on 社.'
+  rationale: Improves on `beforeText` by hitting the exact `company` target gloss while keeping `altar` and `soil`
+    causal for 社.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='社']/reading_meaning/rmgroup[1]/meaning[5]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='社']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-793e
     occurrence: kvg:0793e-g1
     labelClaim: visual-u793a-ka-radical
-    authoredForm: 礻
-    crosswalk: null
+    authoredForm: 示
+    crosswalk:
+      fromCodepoint: U+793B
+      toCodepoint: U+793A
+      sourceAttribute: original
+      reference: kanjivg-793e
   - structure: kv-793e
     occurrence: kvg:0793e-g2
     labelClaim: visual-u571f-soil
     authoredForm: 土
     crosswalk: null
   fiction: true
-  textRevision: a9b7ff6e59e271cc2c8a26bc2b0638099a749dc13432d0ebe188b1083e71d52f
+  textRevision: dc3a6aceb2bb221434409b7ab004d66d1d85281dd8f0855724ca7d55fa3d7463

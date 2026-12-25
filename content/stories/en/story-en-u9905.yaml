@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 餅
   codepoint: U+9905
-revision: bfc08720cde7b8ce17b1194dce0d43fc778ce95a22872aff62dbecafb8459113
-localizedRevision: 760ffcc661be3668daea78cd3852076d0acebe79ae3383da92bba90d6bb7bd73
+revision: 5e82d0b0b78f3e29e3b2adcefaa30642f5f891b091b142e9ff6b19a44f4aeb28
+localizedRevision: 91daea380b5f40a1006d5ef6674240019ed7e765286717198e8d870d112cdbfe
 status: approved
-claimText: At the holiday food stall, parallel grill tongs lift a toasted mochi rice cake whose elastic dough tugs
-  back toward my tray.
+claimText: Grab parallel grill tongs to lift a puffy food, toasted mochi rice cake.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,14 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:09905-g2; strokes=kvg:09905-s10,kvg:09905-s11,kvg:09905-s12,kvg:09905-s13,kvg:09905-s14,kvg:09905-s15
+translationOf: null
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (independent-pass320-reviewer)
-  reviewedAt: '2026-12-17'
-  claimRevision: bfc08720cde7b8ce17b1194dce0d43fc778ce95a22872aff62dbecafb8459113
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 5e82d0b0b78f3e29e3b2adcefaa30642f5f891b091b142e9ff6b19a44f4aeb28
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:334f1d6e587df44d8aa2fb62374d089c75d8a3bd00cf22ba0f2b484a77637246|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:334f1d6e587df44d8aa2fb62374d089c75d8a3bd00cf22ba0f2b484a77637246
-  rationale: 'Independently reviewed and approved (pass 320): locking 27 remaining >=2-hit morphological guard-leak
-    derivations -> 1,792 single + 143 multi-word = 1,935 guard on 餅.'
+  rationale: Uses both 'parallel' and 'food' clearly in a concise 13-word cooking scene recalling 'mochi rice cake'.
 story:
   locale: en
   originality: original
@@ -47,12 +46,16 @@ story:
   - structure: kv-9905
     occurrence: kvg:09905-g1
     labelClaim: visual-u98df-radical-cue
-    authoredForm: ⻞
-    crosswalk: null
+    authoredForm: 食
+    crosswalk:
+      fromCodepoint: U+2EDE
+      toCodepoint: U+98DF
+      sourceAttribute: original
+      reference: kanjivg-9905
   - structure: kv-9905
     occurrence: kvg:09905-g2
     labelClaim: visual-u5e76-parallel
     authoredForm: 并
     crosswalk: null
   fiction: true
-  textRevision: 760ffcc661be3668daea78cd3852076d0acebe79ae3383da92bba90d6bb7bd73
+  textRevision: 91daea380b5f40a1006d5ef6674240019ed7e765286717198e8d870d112cdbfe

@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 酉
   codepoint: U+9149
-revision: 674d022a2acc0bee97df9e213e86e0922d15fb5e9b3ed672c38d19bb63ce3c3a
-localizedRevision: b04de4d475fe899d1f8f8e389946b011d0af814fea46e9c99eee8f8d29b04a1e
+revision: d94a4734bea4055a4e43e9093eba3ea4dbe708231926d65dd71617717c2e9f47
+localizedRevision: c97c7cc99f4cfa3e388958ca5d86b643d9d5d1e39230ccec4edb70e5a9eb5841
 status: approved
-claimText: A proud rooster pops out of a painted corked flask as the calendar flips to the zodiac sign of the bird.
+claimText: A sealed bar plugs the west flask marking the zodiac sign of the bird.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-16'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,14 +24,24 @@ evidence:
 - reference: kanjivg-9149
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09149; strokes=kvg:09149-s1,kvg:09149-s2,kvg:09149-s3,kvg:09149-s4,kvg:09149-s5,kvg:09149-s6,kvg:09149-s7
+  selector: kvg:09149-g1; strokes=kvg:09149-s1,kvg:09149-s2,kvg:09149-s3,kvg:09149-s4,kvg:09149-s5
+- reference: kanjivg-9149
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:09149-g2; strokes=kvg:09149-s6
+- reference: kanjivg-9149
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09149-g3; strokes=kvg:09149-s7
+translationOf: null
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (independent-pass166-reviewer)
-  reviewedAt: '2026-12-16'
-  claimRevision: 674d022a2acc0bee97df9e213e86e0922d15fb5e9b3ed672c38d19bb63ce3c3a
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55dd0110ca23a8fb7f91a69ccb39dbd84988e6a1a3b41f5a2715d7da700baeae
-  rationale: 'Independently reviewed and approved (pass 166): refined cues and prose for 酉.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: d94a4734bea4055a4e43e9093eba3ea4dbe708231926d65dd71617717c2e9f47
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55dd0110ca23a8fb7f91a69ccb39dbd84988e6a1a3b41f5a2715d7da700baeae|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55dd0110ca23a8fb7f91a69ccb39dbd84988e6a1a3b41f5a2715d7da700baeae|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55dd0110ca23a8fb7f91a69ccb39dbd84988e6a1a3b41f5a2715d7da700baeae
+  rationale: Improves component fidelity over beforeText by explicitly tying bar and west to the zodiac sign of
+    the bird.
 story:
   locale: en
   originality: original
@@ -39,9 +49,19 @@ story:
   targetSelector: character[literal='酉']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-9149
-    occurrence: kvg:09149
-    labelClaim: visual-u9149-priority-drawing
-    authoredForm: 酉
+    occurrence: kvg:09149-g1
+    labelClaim: visual-u897f-west
+    authoredForm: 西
+    crosswalk: null
+  - structure: kv-9149
+    occurrence: kvg:09149-g2
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-9149
+    occurrence: kvg:09149-g3
+    labelClaim: visual-u897f-west
+    authoredForm: 西
     crosswalk: null
   fiction: true
-  textRevision: b04de4d475fe899d1f8f8e389946b011d0af814fea46e9c99eee8f8d29b04a1e
+  textRevision: c97c7cc99f4cfa3e388958ca5d86b643d9d5d1e39230ccec4edb70e5a9eb5841

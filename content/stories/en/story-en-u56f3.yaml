@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 図
   codepoint: U+56F3
-revision: 07df9c63b33c38837e31f86f6b9bfa5a29d4df81340470bb6badcd4e28e40b44
-localizedRevision: 982833f819e2b9a18ce4743b53c0952b074435d80fc169b5854dac08038532e0
+revision: 2e1e2f87bfbe97deb9006665db5b218fc3b780e361cf44bd36d3539eb89ad49a
+localizedRevision: a81684473e437d57d6876fa8953fbf060b0d9e1a7f0981d6bf432c6362a32c86
 status: approved
-claimText: A red cross-mark drawn inside the courtyard shows where to dig on the treasure map.
+claimText: Mark three sparks inside the square courtyard to pinpoint spots on a map.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,19 +28,24 @@ evidence:
 - reference: kanjivg-56f3
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:056f3-g3; strokes=kvg:056f3-s5,kvg:056f3-s6
+  selector: kvg:056f3-g2; strokes=kvg:056f3-s3,kvg:056f3-s4
 - reference: kanjivg-56f3
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
+  selector: kvg:056f3-g4; strokes=kvg:056f3-s5
+- reference: kanjivg-56f3
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:056f3-g6; strokes=kvg:056f3-s7
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #126)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 07df9c63b33c38837e31f86f6b9bfa5a29d4df81340470bb6badcd4e28e40b44
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4c438aa58a7d0bd135f80853585e346c672c019f6f9ce8f66632eea52de7ac15|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4c438aa58a7d0bd135f80853585e346c672c019f6f9ce8f66632eea52de7ac15|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4c438aa58a7d0bd135f80853585e346c672c019f6f9ce8f66632eea52de7ac15
-  rationale: 'Editorial PR #126: from-scratch mnemonic rewrite on 図 with upgraded cue labels and primary learner
-    meaning.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 2e1e2f87bfbe97deb9006665db5b218fc3b780e361cf44bd36d3539eb89ad49a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4c438aa58a7d0bd135f80853585e346c672c019f6f9ce8f66632eea52de7ac15|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4c438aa58a7d0bd135f80853585e346c672c019f6f9ce8f66632eea52de7ac15|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4c438aa58a7d0bd135f80853585e346c672c019f6f9ce8f66632eea52de7ac15|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4c438aa58a7d0bd135f80853585e346c672c019f6f9ce8f66632eea52de7ac15
+  rationale: Marking three sparks inside the square courtyard updates the draft to match the bound cue labels for
+    map.
 story:
   locale: en
   originality: original
@@ -53,9 +58,14 @@ story:
     authoredForm: 囗
     crosswalk: null
   - structure: kv-56f3
-    occurrence: kvg:056f3-g3
-    labelClaim: visual-u4e42-mow
-    authoredForm: 乂
+    occurrence: kvg:056f3-g2
+    labelClaim: visual-u2e8d-ka-radical
+    authoredForm: ⺍
+    crosswalk: null
+  - structure: kv-56f3
+    occurrence: kvg:056f3-g4
+    labelClaim: visual-u2e8d-ka-radical
+    authoredForm: ⺍
     crosswalk: null
   - structure: kv-56f3
     occurrence: kvg:056f3-g6
@@ -63,4 +73,4 @@ story:
     authoredForm: 囗
     crosswalk: null
   fiction: true
-  textRevision: 982833f819e2b9a18ce4743b53c0952b074435d80fc169b5854dac08038532e0
+  textRevision: a81684473e437d57d6876fa8953fbf060b0d9e1a7f0981d6bf432c6362a32c86

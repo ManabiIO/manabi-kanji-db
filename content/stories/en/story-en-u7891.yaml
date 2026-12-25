@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 碑
   codepoint: U+7891
-revision: 15a00bf9dbf7ecc7cd3c4b8d44f583cd47e36eda566137de735666982af53dc8
-localizedRevision: 7576c21ac725a06b16f68e639679892b800257d31acaefe5ad212d014da714b3
+revision: e3b4ebd05923f6ccd8477c1b91bfcba36dbb266a7e87aeaf55e4478c9330f6fb
+localizedRevision: d644c3919ab5113a1e7aaa89645a82e2dc06963e78dbb16b38c34e8b3b83c6eb
 status: approved
-claimText: Even a lowly poet gets his favorite line carved on a granite stone as a tombstone.
+claimText: Even a lowly bard earns carved verses on a tall stone monument.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='碑']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='碑']/reading_meaning/rmgroup[1]/meaning[2]
 - reference: kanjivg-7891
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,18 +29,19 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:07891-g3; strokes=kvg:07891-s10,kvg:07891-s11,kvg:07891-s12,kvg:07891-s13,kvg:07891-s14,kvg:07891-s6,kvg:07891-s7,kvg:07891-s8,kvg:07891-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #122)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 15a00bf9dbf7ecc7cd3c4b8d44f583cd47e36eda566137de735666982af53dc8
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: e3b4ebd05923f6ccd8477c1b91bfcba36dbb266a7e87aeaf55e4478c9330f6fb
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0cf692b547caa80157aaeeeea328651d9763f68745d87d4b1af7b5185fd7adc8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0cf692b547caa80157aaeeeea328651d9763f68745d87d4b1af7b5185fd7adc8
-  rationale: 'Editorial PR #122: concise, action-first, zero-filler mnemonic rewrite on 碑.'
+  rationale: Pairs `lowly` and `stone` smoothly in a concise active sentence targeting `monument` for 碑.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='碑']/reading_meaning/rmgroup[1]/meaning[1]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='碑']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-7891
     occurrence: kvg:07891-g1
@@ -53,4 +54,4 @@ story:
     authoredForm: 卑
     crosswalk: null
   fiction: true
-  textRevision: 7576c21ac725a06b16f68e639679892b800257d31acaefe5ad212d014da714b3
+  textRevision: d644c3919ab5113a1e7aaa89645a82e2dc06963e78dbb16b38c34e8b3b83c6eb

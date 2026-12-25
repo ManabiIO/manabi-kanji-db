@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u9ce5
-revision: 69240bb0a9d3233827c7d68f8898652c56278c0990f891124eabe39379484f6a
+revision: 0876706c6fe9496cfd6d428ac6d6bd42fbf5a482d9609363c95dfd48278c2107
 localizedRevision: 69240bb0a9d3233827c7d68f8898652c56278c0990f891124eabe39379484f6a
 status: approved
 claimText: bird
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-9cf4
@@ -24,11 +24,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:09cf4-g2; strokes=kvg:09cf4-s10,kvg:09cf4-s11,kvg:09cf4-s12,kvg:09cf4-s13,kvg:09cf4-s14,kvg:09cf4-s4,kvg:09cf4-s5,kvg:09cf4-s6,kvg:09cf4-s7,kvg:09cf4-s8,kvg:09cf4-s9
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=299; Radical=⿃ (U+2FC3); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: 69240bb0a9d3233827c7d68f8898652c56278c0990f891124eabe39379484f6a
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6d161b3197c0b61c48b5fe75c225bbfc22b880f2b44e402d569493cbaae73f69|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6d161b3197c0b61c48b5fe75c225bbfc22b880f2b44e402d569493cbaae73f69
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 0876706c6fe9496cfd6d428ac6d6bd42fbf5a482d9609363c95dfd48278c2107
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6d161b3197c0b61c48b5fe75c225bbfc22b880f2b44e402d569493cbaae73f69|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6d161b3197c0b61c48b5fe75c225bbfc22b880f2b44e402d569493cbaae73f69
+  rationale: Confirmed 'bird' matches Kanji Alive row 299 (U+2FC3, 'bird') for 鳥 (kanjivg-9cf4, kanjivg-9cf4), is
+    concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project across classical radical
+    occurrences.

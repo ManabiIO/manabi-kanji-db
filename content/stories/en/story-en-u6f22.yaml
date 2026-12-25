@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 漢
   codepoint: U+6F22
-revision: cf6c9f621a4ba102e9c6e399c1dafeaf933b254c3facf2613167bb99db5acc83
-localizedRevision: e9eb21f18c19d4da16da8f99a9cee53d8561fec360f41514da2230e65b6d7071
+revision: 6b1f578dd6f47acab866a2b1a4f113f36c0add1f056a3f380f2df21ea2acd8d5
+localizedRevision: 9edb2e6dcb93c1bc3fd28636944b169ed9e9b9614e33b451e035f3c8d23be21b
 status: approved
-claimText: By grass along the Han water, a husband reads Sino-Japanese poetry from his mouth.
+claimText: Near grass and rushing water, a husband sings classic odes from his mouth across China.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjipedia-priority-0001100400-u6f22
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: Kanjipedia 漢 > 漢字一字 > 意味 > sense 4. Sense ④, matters Chinese; example 漢語
+  selector: character[literal='漢']/reading_meaning/rmgroup[1]/meaning[2]
 - reference: kanjivg-6f22
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -37,18 +37,20 @@ evidence:
   claimField: story.occurrences[3]
   supportType: exact-component-occurrence
   selector: kvg:06f22-g6; strokes=kvg:06f22-s10,kvg:06f22-s11,kvg:06f22-s12,kvg:06f22-s13
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #120)'
-  reviewedAt: '2026-12-18'
-  claimRevision: cf6c9f621a4ba102e9c6e399c1dafeaf933b254c3facf2613167bb99db5acc83
-  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:5ef52fd00d3fb9ae7018e7bcf9aeaa3aa52591d1ccdd65287ed24c79924afa98|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bd1cab9725913bff5a13e44707a8cebba3d81ff6b45a210bf868eb718d51ddbf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bd1cab9725913bff5a13e44707a8cebba3d81ff6b45a210bf868eb718d51ddbf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bd1cab9725913bff5a13e44707a8cebba3d81ff6b45a210bf868eb718d51ddbf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bd1cab9725913bff5a13e44707a8cebba3d81ff6b45a210bf868eb718d51ddbf
-  rationale: 'Editorial PR #120: concise, action-first, zero-filler mnemonic rewrite on 漢.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 6b1f578dd6f47acab866a2b1a4f113f36c0add1f056a3f380f2df21ea2acd8d5
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bd1cab9725913bff5a13e44707a8cebba3d81ff6b45a210bf868eb718d51ddbf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bd1cab9725913bff5a13e44707a8cebba3d81ff6b45a210bf868eb718d51ddbf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bd1cab9725913bff5a13e44707a8cebba3d81ff6b45a210bf868eb718d51ddbf|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bd1cab9725913bff5a13e44707a8cebba3d81ff6b45a210bf868eb718d51ddbf
+  rationale: All four bound cues (grass, water, husband, mouth) appear positively in a concise active sentence targeting
+    'China'.
 story:
   locale: en
   originality: original
-  targetReference: kanjipedia-priority-0001100400-u6f22
-  targetSelector: Kanjipedia 漢 > 漢字一字 > 意味 > sense 4. Sense ④, matters Chinese; example 漢語
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='漢']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-6f22
     occurrence: kvg:06f22-g1
@@ -71,4 +73,4 @@ story:
     authoredForm: 夫
     crosswalk: null
   fiction: true
-  textRevision: e9eb21f18c19d4da16da8f99a9cee53d8561fec360f41514da2230e65b6d7071
+  textRevision: 9edb2e6dcb93c1bc3fd28636944b169ed9e9b9614e33b451e035f3c8d23be21b

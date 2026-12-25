@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u6208
-revision: e5b07a5b5799d938ff9e329b94ee61728fdd236c2a2fdfdc1cbcb52d1ee8583a
+revision: bbfc4af7d9b2a727e1f4c76b50bf5a2751d6f3936fc91b3be38927d637df6ca0
 localizedRevision: e5b07a5b5799d938ff9e329b94ee61728fdd236c2a2fdfdc1cbcb52d1ee8583a
 status: approved
 claimText: spear
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-6226
@@ -24,11 +24,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:06226-g8; strokes=kvg:06226-s10,kvg:06226-s11,kvg:06226-s12,kvg:06226-s13
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=95; Radical=⼽ (U+2F3D); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: e5b07a5b5799d938ff9e329b94ee61728fdd236c2a2fdfdc1cbcb52d1ee8583a
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5fd657242f979bdd604e7fb2d7bf6b18cb0c4dc70aa4a23f607d4d3913668219|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5fd657242f979bdd604e7fb2d7bf6b18cb0c4dc70aa4a23f607d4d3913668219
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: bbfc4af7d9b2a727e1f4c76b50bf5a2751d6f3936fc91b3be38927d637df6ca0
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5fd657242f979bdd604e7fb2d7bf6b18cb0c4dc70aa4a23f607d4d3913668219|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5fd657242f979bdd604e7fb2d7bf6b18cb0c4dc70aa4a23f607d4d3913668219
+  rationale: Confirmed 'spear' matches Kanji Alive row 95 (U+2F3D, 'spear, weapon') for 戈 (kanjivg-6226, kanjivg-6226),
+    is concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project across classical
+    radical occurrences.
