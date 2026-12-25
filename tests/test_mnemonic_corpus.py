@@ -545,6 +545,59 @@ class CorpusScreenTests(unittest.TestCase):
             [],
             f"approved English stories above suggested maximum word count: {above_suggested_max}",
         )
+        # Permanent Round 3 anti-slop prose ratchets across all approved English stories.
+        from scripts.import_story_seed import kanjidic_senses, source_selector
+        non_part_ing = {
+            "thing", "ring", "king", "wing", "sing", "sling", "sting", "string", "swing",
+            "spring", "morning", "evening", "ceiling", "clothing", "nothing", "everything",
+            "something", "anything", "during", "lighting", "lightning", "freezing", "boiling",
+            "building", "painting", "writing", "drawing", "carving", "reading", "teaching",
+            "landing", "opening", "closing", "ending", "beginning", "meaning", "feeling",
+            "learning", "warning", "turning", "burning", "crossing", "missing", "falling",
+            "rising", "standing", "sitting", "sleeping", "walking", "running", "cooking",
+            "wedding", "meeting", "greeting", "blessing", "offering", "suffering", "hearing",
+            "smelling", "tasting", "touching", "fishing", "hunting", "dancing", "climbing",
+            "swimming", "flying", "driving", "riding", "shining", "flowing", "blowing",
+            "glowing", "bending", "winding", "folding", "molding", "padding", "bedding",
+            "pudding", "icing", "lining", "fencing", "siding", "tiling", "tubing", "piping",
+            "wiring", "timing", "pricing", "sizing", "shaping", "grading", "shading", "trading",
+            "staging", "caging", "aging", "dying", "lying", "tying", "crying", "drying", "frying",
+        }
+        comma_ing_pat = re.compile(r",\s+([a-z]+ing)\b")
+        weak_meta_pat = re.compile(r"(?<!-)\b(marks?|marking|signals?|signaling|symbolizes?|represents?|signifies?|denotes?)\b", re.IGNORECASE)
+        senses = kanjidic_senses(root / "sources/kanjidic2-2026-332.xml.gz")
+        gloss_by_sel = {
+            (lit, source_selector(lit, g, m)): text
+            for lit, grps in senses.items()
+            for grp in grps
+            for g, m, text in grp
+        }
+        colons = []
+        trailing_ing_clauses = []
+        weak_meta = []
+        for path in sorted((root / "content/stories/en").glob("*.yaml")):
+            claim = load(path)
+            if claim.get("status") != "approved" or claim.get("kind") != "mnemonic" or claim.get("locale") != "en":
+                continue
+            literal = claim["subject"]["literal"]
+            text = claim["claimText"].strip()
+            if ":" in text:
+                colons.append((literal, text))
+            for match in comma_ing_pat.finditer(text):
+                if match.group(1).casefold() not in non_part_ing:
+                    trailing_ing_clauses.append((literal, match.group(1), text))
+                    break
+            gloss = (gloss_by_sel.get((literal, claim["story"]["targetSelector"])) or "").casefold()
+            cue_words = set(re.findall(r"[a-z]+", " ".join(label_texts.get(occ["labelClaim"], "") for occ in claim["story"]["occurrences"])))
+            for match in weak_meta_pat.finditer(text):
+                word = match.group(1).casefold()
+                stem = re.sub(r"(?:s|ing|es)$", "", word)
+                if stem not in gloss and word not in cue_words and stem not in cue_words:
+                    weak_meta.append((literal, word, text))
+                    break
+        self.assertEqual(colons, [], f"approved English stories containing colons: {colons}")
+        self.assertEqual(trailing_ing_clauses, [], f"approved English stories with trailing comma -ing clauses: {trailing_ing_clauses}")
+        self.assertEqual(weak_meta, [], f"approved English stories with abstract meta-verbs: {weak_meta}")
         self.assertEqual(meta_hits, [], f"approved English stories containing raw meta-language: {meta_hits}")
         self.assertEqual(negated_cues, [], f"approved English stories with negated cue framing: {negated_cues}")
         or_disjunction_labels = sorted({
