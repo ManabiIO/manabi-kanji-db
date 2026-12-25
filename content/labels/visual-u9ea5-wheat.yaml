@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u9ea5
-revision: de6c334339ac3d3209cd340b0153f365b4211e30a75556870409b5a98b657a57
+revision: bfdf4cc61f959fad00b8dbbe5f628ebb16a5a802d358fcf251176e3955ba68fc
 localizedRevision: de6c334339ac3d3209cd340b0153f365b4211e30a75556870409b5a98b657a57
 status: approved
 claimText: wheat
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-15'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,11 +28,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:09ea9-g1; strokes=kvg:09ea9-s1,kvg:09ea9-s10,kvg:09ea9-s11,kvg:09ea9-s2,kvg:09ea9-s3,kvg:09ea9-s4,kvg:09ea9-s5,kvg:09ea9-s6,kvg:09ea9-s7,kvg:09ea9-s8,kvg:09ea9-s9
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=302; Radical=⿆ (U+2FC6); columns=Meaning
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (Pass-57 Reviewer Batch 1 (274531b6))
-  reviewedAt: '2026-12-15'
-  claimRevision: de6c334339ac3d3209cd340b0153f365b4211e30a75556870409b5a98b657a57
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-priority-70a0b7ae:70a0b7ae0c18ceb5cb358274b029cce0234a43bc:1d9f528f573c4acc82577af5b5e9e7578e204ddf6c809dbf6fe6db0319bceccb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f25d50f7367b7ff21dcd6cf3981952a33c4f085fd43f8181e8dfbcd0caff6a81
-  rationale: Verified KANJIDIC2 selector character[literal='麥']/reading_meaning/rmgroup[1]/meaning[1] ('wheat')
-    and visible Japanese component occurrences for concise learner label 'wheat'.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: bfdf4cc61f959fad00b8dbbe5f628ebb16a5a802d358fcf251176e3955ba68fc
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-priority-70a0b7ae:70a0b7ae0c18ceb5cb358274b029cce0234a43bc:1d9f528f573c4acc82577af5b5e9e7578e204ddf6c809dbf6fe6db0319bceccb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f25d50f7367b7ff21dcd6cf3981952a33c4f085fd43f8181e8dfbcd0caff6a81
+  rationale: Confirmed 'wheat' matches Kanji Alive row 302 (U+2FC6, 'wheat') for 麥 (kanjivg-variant-9eb5, kanjivg-9ea9),
+    is concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project across classical
+    radical occurrences.

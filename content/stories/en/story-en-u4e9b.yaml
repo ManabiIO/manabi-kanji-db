@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 些
   codepoint: U+4E9B
-revision: 6a9ec85a3573b2c17fa54f11746008372a45f5ad0a8f9d573aab2faf7b417ec2
-localizedRevision: e4d527be1773dd68a8c181c1f6991ee098177667a23dd5f61dcf39461ed8cda6
+revision: 821347eb0b25af51b6582e83ce2a037ca2d2fc3dbc46d1d0b60fa5d2f0085d68
+localizedRevision: a977e395d93f0ba49e0b546b9be476c74c36f9f59fc3290de250a5820cde1729
 status: approved
-claimText: Two tastes of chili paste from the spoon and I stop. A little bit is plenty.
+claimText: Just two dabs of this chili sauce add a little bit of heat.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,22 +24,19 @@ evidence:
 - reference: kanjivg-4e9b
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:04e9b-g2; strokes=kvg:04e9b-s1,kvg:04e9b-s2,kvg:04e9b-s3,kvg:04e9b-s4
+  selector: kvg:04e9b-g1; strokes=kvg:04e9b-s1,kvg:04e9b-s2,kvg:04e9b-s3,kvg:04e9b-s4,kvg:04e9b-s5,kvg:04e9b-s6
 - reference: kanjivg-4e9b
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:04e9b-g4; strokes=kvg:04e9b-s5,kvg:04e9b-s6
-- reference: kanjivg-4e9b
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
   selector: kvg:04e9b-g5; strokes=kvg:04e9b-s7,kvg:04e9b-s8
+translationOf: null
 review:
   state: approved
-  reviewer: OpenAI Codex agent (kanji database review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 6a9ec85a3573b2c17fa54f11746008372a45f5ad0a8f9d573aab2faf7b417ec2
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4248722834998aa84f58f99c17833842dc34c907213a3a5b99a3bcafea0aeebe|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4248722834998aa84f58f99c17833842dc34c907213a3a5b99a3bcafea0aeebe|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4248722834998aa84f58f99c17833842dc34c907213a3a5b99a3bcafea0aeebe
-  rationale: Condensed the scene in 1e5fb20f. The chili explains why the diner stops after two tastes.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 821347eb0b25af51b6582e83ce2a037ca2d2fc3dbc46d1d0b60fa5d2f0085d68
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4248722834998aa84f58f99c17833842dc34c907213a3a5b99a3bcafea0aeebe|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4248722834998aa84f58f99c17833842dc34c907213a3a5b99a3bcafea0aeebe
+  rationale: Adds the missing "this" cue alongside two in a natural active sentence recalling a little bit.
 story:
   locale: en
   originality: original
@@ -47,14 +44,9 @@ story:
   targetSelector: character[literal='些']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-4e9b
-    occurrence: kvg:04e9b-g2
-    labelClaim: visual-u6b62-radical-cue
-    authoredForm: 止
-    crosswalk: null
-  - structure: kv-4e9b
-    occurrence: kvg:04e9b-g4
-    labelClaim: visual-u5315-spoon
-    authoredForm: 匕
+    occurrence: kvg:04e9b-g1
+    labelClaim: visual-u6b64-this
+    authoredForm: 此
     crosswalk: null
   - structure: kv-4e9b
     occurrence: kvg:04e9b-g5
@@ -62,4 +54,4 @@ story:
     authoredForm: 二
     crosswalk: null
   fiction: true
-  textRevision: e4d527be1773dd68a8c181c1f6991ee098177667a23dd5f61dcf39461ed8cda6
+  textRevision: a977e395d93f0ba49e0b546b9be476c74c36f9f59fc3290de250a5820cde1729

@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u5e72
-revision: 64c71b9ebfcc6d1f6eff02b42e6530a3131688474dbb421c9491596006dcd4be
+revision: 344afd4b6544cc5c27fd7dc1fba370722c60d34334d77eeea6b888f80f66b37e
 localizedRevision: 64c71b9ebfcc6d1f6eff02b42e6530a3131688474dbb421c9491596006dcd4be
 status: approved
 claimText: dry
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-809d
@@ -24,11 +24,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:0809d-g2; strokes=kvg:0809d-s5,kvg:0809d-s6,kvg:0809d-s7
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=71; Radical=⼲ (U+2F32); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: 64c71b9ebfcc6d1f6eff02b42e6530a3131688474dbb421c9491596006dcd4be
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:60b018e3c2e50226782d0c34a84cc7a8d3430d0aa5eac894a2a006653f2a8414|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:60b018e3c2e50226782d0c34a84cc7a8d3430d0aa5eac894a2a006653f2a8414
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 344afd4b6544cc5c27fd7dc1fba370722c60d34334d77eeea6b888f80f66b37e
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:60b018e3c2e50226782d0c34a84cc7a8d3430d0aa5eac894a2a006653f2a8414|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:60b018e3c2e50226782d0c34a84cc7a8d3430d0aa5eac894a2a006653f2a8414
+  rationale: Confirmed 'dry' matches Kanji Alive row 71 (U+2F32, 'to dry, shield') for 干 (kanjivg-809d, kanjivg-809d),
+    is concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project across classical
+    radical occurrences.

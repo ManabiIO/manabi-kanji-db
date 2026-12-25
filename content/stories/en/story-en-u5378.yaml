@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 卸
   codepoint: U+5378
-revision: ca74c12d9a84fbe3fb9930bff5642ab89cda0c5b8590e89c48c482f281d6bb49
-localizedRevision: 2fe69e63a14b0397b449d903b48660f231df693c79b55a39e48bab8cccf26c01
+revision: 1c168225b336a98316ab82e06d02267330dc37dcbf0fa55fc0faaba48f25e06c
+localizedRevision: 93ffaf457f7a16612e004eb2072b5196d1077741db157e615ba2b0111f32012d
 status: approved
-claimText: At noon, the baker stamps his seal on the order and ships the whole crate of loaves wholesale.
+claimText: Stamp your seal on the correct invoice to unload crates wholesale.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,18 +24,23 @@ evidence:
 - reference: kanjivg-5378
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05378-g2; strokes=kvg:05378-s1,kvg:05378-s2,kvg:05378-s3,kvg:05378-s4
+  selector: kvg:05378-g5; strokes=kvg:05378-s3,kvg:05378-s4
 - reference: kanjivg-5378
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05378-g10; strokes=kvg:05378-s5,kvg:05378-s6,kvg:05378-s7
+- reference: kanjivg-5378
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05378-g13; strokes=kvg:05378-s8,kvg:05378-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #123)'
-  reviewedAt: '2026-12-18'
-  claimRevision: ca74c12d9a84fbe3fb9930bff5642ab89cda0c5b8590e89c48c482f281d6bb49
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:108890e495064f4abc2441619fe7581b24aeb3187f2989e060023f721abb1c20|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:108890e495064f4abc2441619fe7581b24aeb3187f2989e060023f721abb1c20
-  rationale: 'Editorial PR #123: concise, action-first, zero-filler mnemonic rewrite on 卸.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 1c168225b336a98316ab82e06d02267330dc37dcbf0fa55fc0faaba48f25e06c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:108890e495064f4abc2441619fe7581b24aeb3187f2989e060023f721abb1c20|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:108890e495064f4abc2441619fe7581b24aeb3187f2989e060023f721abb1c20|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:108890e495064f4abc2441619fe7581b24aeb3187f2989e060023f721abb1c20
+  rationale: Crisp active sentence binds seal and correct causally to wholesale.
 story:
   locale: en
   originality: original
@@ -43,9 +48,14 @@ story:
   targetSelector: character[literal='卸']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5378
-    occurrence: kvg:05378-g2
-    labelClaim: visual-u5348-noon
-    authoredForm: 午
+    occurrence: kvg:05378-g5
+    labelClaim: visual-u6b63-correct
+    authoredForm: 正
+    crosswalk: null
+  - structure: kv-5378
+    occurrence: kvg:05378-g10
+    labelClaim: visual-u6b63-correct
+    authoredForm: 正
     crosswalk: null
   - structure: kv-5378
     occurrence: kvg:05378-g13
@@ -53,4 +63,4 @@ story:
     authoredForm: 卩
     crosswalk: null
   fiction: true
-  textRevision: 2fe69e63a14b0397b449d903b48660f231df693c79b55a39e48bab8cccf26c01
+  textRevision: 93ffaf457f7a16612e004eb2072b5196d1077741db157e615ba2b0111f32012d

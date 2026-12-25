@@ -5,23 +5,22 @@ subject:
   type: character
   literal: 胞
   codepoint: U+80DE
-revision: 7c508a11b8a9e85cb72d385131120feeeb2042c93e9c1e6e1ce9a9f75cbfb0e2
-localizedRevision: b9ebff0f3017eb0d23e05ddf4554b776098cabc49d39784367bc8a64d84b3c54
+revision: 98d1b75ca0995f43244b9f8da1f7775c55daab4211e2cc484d1768aad4959f52
+localizedRevision: fa623ac69e3294d9839de0173cfdd589e3c59f7ca8cf0bda216617a09d9cff16
 status: approved
-claimText: A surgeon examines a translucent sac within a sample of flesh. She wraps it in a padded parcel so it
-  won’t burst en route.
+claimText: Warm flesh wraps the growing baby like a parcel inside the placenta.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='胞']/reading_meaning/rmgroup[1]/meaning[2]
+  selector: character[literal='胞']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-80de
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -30,19 +29,20 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:080de-g2; strokes=kvg:080de-s5,kvg:080de-s6,kvg:080de-s7,kvg:080de-s8,kvg:080de-s9
+translationOf: null
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (independent-pass333-reviewer)
-  reviewedAt: '2026-12-17'
-  claimRevision: 7c508a11b8a9e85cb72d385131120feeeb2042c93e9c1e6e1ce9a9f75cbfb0e2
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 98d1b75ca0995f43244b9f8da1f7775c55daab4211e2cc484d1768aad4959f52
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2805e0cbca28dafc99e6af720d8d2a2972a0c936ac0d5ae1a6cd8f2d060e366f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2805e0cbca28dafc99e6af720d8d2a2972a0c936ac0d5ae1a6cd8f2d060e366f
-  rationale: Independently reviewed and approved (pass 333 — 100% corpus-wide ascending KanjiVG stroke-order normalization
-    of story.occurrences & evidence) on 胞.
+  rationale: Improves substantially on `beforeText` by binding `flesh` and `parcel` to depict the actual function
+    of the `placenta`.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='胞']/reading_meaning/rmgroup[1]/meaning[2]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='胞']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-80de
     occurrence: kvg:080de-g1
@@ -55,4 +55,4 @@ story:
     authoredForm: 包
     crosswalk: null
   fiction: true
-  textRevision: b9ebff0f3017eb0d23e05ddf4554b776098cabc49d39784367bc8a64d84b3c54
+  textRevision: fa623ac69e3294d9839de0173cfdd589e3c59f7ca8cf0bda216617a09d9cff16

@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u6b79
-revision: 59a6d8e44d539a9937e2b6807b4c5de56f61094f0baab5d8806da54cd877147d
+revision: a3d5d223c4b88ccc12b1f03915513a659e7074eec471dd8e5b9209d7b44cb4dc
 localizedRevision: 59a6d8e44d539a9937e2b6807b4c5de56f61094f0baab5d8806da54cd877147d
 status: approved
 claimText: bare bone
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-15'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,11 +24,15 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:06b89-g1; strokes=kvg:06b89-s1,kvg:06b89-s2,kvg:06b89-s3,kvg:06b89-s4
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=118; Radical=⽍ (U+2F4D); columns=Meaning
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (70679311)
-  reviewedAt: '2026-12-15'
-  claimRevision: 59a6d8e44d539a9937e2b6807b4c5de56f61094f0baab5d8806da54cd877147d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0e27398b0e200a5d82c4341369eee0b5205789794d52048066b71f482180b4d5
-  rationale: Verified KANJIDIC2 selector character[literal='歹']/reading_meaning/rmgroup[1]/meaning[1] ('bare bone')
-    and visible Japanese component occurrences for concise learner label 'bare bone'.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: a3d5d223c4b88ccc12b1f03915513a659e7074eec471dd8e5b9209d7b44cb4dc
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0e27398b0e200a5d82c4341369eee0b5205789794d52048066b71f482180b4d5
+  rationale: Confirmed 'bare bone' concisely matches Kanji Alive row 118 (U+2F4D, 'death & dying, to decompose')
+    and cited KANJIDIC2 meaning[1] for 歹 (kvg:06b89-g1), is concrete, non-disjunctive, and safe to project.

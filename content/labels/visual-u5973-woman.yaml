@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u5973
-revision: 71554755d09b760230ddbb514bcd06e7e30a7fa905cdba17414e38c7b4b6457a
+revision: ec54a877fc58e19bc56f7438c51e1b5994e2bfd8d9d2e021c828f9c9632811c0
 localizedRevision: 71554755d09b760230ddbb514bcd06e7e30a7fa905cdba17414e38c7b4b6457a
 status: approved
 claimText: woman
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-5b89
@@ -24,11 +24,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:05b89-g3; strokes=kvg:05b89-s4,kvg:05b89-s5,kvg:05b89-s6
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=49; Radical=⼥ (U+2F25); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: 71554755d09b760230ddbb514bcd06e7e30a7fa905cdba17414e38c7b4b6457a
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2dff2e544150fad00e69b90ab25fa02e65324fb0ac31e40e1fd11bfcba8a4e4a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2dff2e544150fad00e69b90ab25fa02e65324fb0ac31e40e1fd11bfcba8a4e4a
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: ec54a877fc58e19bc56f7438c51e1b5994e2bfd8d9d2e021c828f9c9632811c0
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2dff2e544150fad00e69b90ab25fa02e65324fb0ac31e40e1fd11bfcba8a4e4a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2dff2e544150fad00e69b90ab25fa02e65324fb0ac31e40e1fd11bfcba8a4e4a
+  rationale: Confirmed 'woman' matches Kanji Alive row 49 (U+2F25, 'woman') for 女 (kanjivg-5b89, kanjivg-5b89),
+    is concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project across classical
+    radical occurrences.

@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 愴
   codepoint: U+6134
-revision: 20a0f67fb94e6dff056a7f92a739a29b6163f814e93e71a3bdea632fe0f89a18
-localizedRevision: 00dd19113aac00c3cccd759d7bdd90cff6ccffb45b86071cc39f4b314334fb78
+revision: 145cec63d26cda07e38a29777bae2b11331a7a08c995ab037f045285963e0d90
+localizedRevision: c30d095081ad124f979d9a9c6afaca3ede2293869736daff8ffb112da550b58c
 status: approved
-claimText: Locking up the vacant family warehouse for the final time, the retired merchant feels a dull ache in
-  his heart, wistfully sad.
+claimText: The empty warehouse echoes around his lonely heart, leaving him deeply sad.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06134-g2; strokes=kvg:06134-s10,kvg:06134-s11,kvg:06134-s12,kvg:06134-s13,kvg:06134-s4,kvg:06134-s5,kvg:06134-s6,kvg:06134-s7,kvg:06134-s8,kvg:06134-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #116)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 20a0f67fb94e6dff056a7f92a739a29b6163f814e93e71a3bdea632fe0f89a18
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 145cec63d26cda07e38a29777bae2b11331a7a08c995ab037f045285963e0d90
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1be70059ed82f687aee04fa6a58b5c0466fd5fc780d60b7f93d4bc16adb41d32|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1be70059ed82f687aee04fa6a58b5c0466fd5fc780d60b7f93d4bc16adb41d32
-  rationale: 'Editorial PR #116: remove em dash or semicolon into plain punctuation on 愴.'
+  rationale: Warehouse and heart combine evocatively in a tight sentence targeting sad.
 story:
   locale: en
   originality: original
@@ -46,12 +46,16 @@ story:
   - structure: kv-6134
     occurrence: kvg:06134-g1
     labelClaim: visual-u5fc3-heart
-    authoredForm: 忄
-    crosswalk: null
+    authoredForm: 心
+    crosswalk:
+      fromCodepoint: U+5FC4
+      toCodepoint: U+5FC3
+      sourceAttribute: original
+      reference: kanjivg-6134
   - structure: kv-6134
     occurrence: kvg:06134-g2
     labelClaim: visual-u5009-warehouse
     authoredForm: 倉
     crosswalk: null
   fiction: true
-  textRevision: 00dd19113aac00c3cccd759d7bdd90cff6ccffb45b86071cc39f4b314334fb78
+  textRevision: c30d095081ad124f979d9a9c6afaca3ede2293869736daff8ffb112da550b58c

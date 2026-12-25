@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 猟
   codepoint: U+731F
-revision: fc1511e9983cf19d5af78e26a03dd1e1be4531bb83cbfa41aa77bf9c7d93be3d
-localizedRevision: 5846da613fb10eba94afe20bea93c0595aaf872bdc7751938d787cf574730a6f
+revision: 0a4c2e8d1fd0a5d811b512fac7919a2537666028f70fc08626efd19289c02c70
+localizedRevision: 957a5d12e685a1c47ce41624b708270a24a12868682ddf974dbab153017d192e
 status: approved
-claimText: Strike flint for three sparks on a beast’s trail and put your gear to use in game-hunting.
+claimText: Track a wild beast and a quick rat during autumn game-hunting.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,18 +28,16 @@ evidence:
 - reference: kanjivg-731f
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0731f-g3; strokes=kvg:0731f-s4,kvg:0731f-s5,kvg:0731f-s6
-- reference: kanjivg-731f
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:0731f-g4; strokes=kvg:0731f-s10,kvg:0731f-s11,kvg:0731f-s7,kvg:0731f-s8,kvg:0731f-s9
+  selector: kvg:0731f-g2; strokes=kvg:0731f-s10,kvg:0731f-s11,kvg:0731f-s4,kvg:0731f-s5,kvg:0731f-s6,kvg:0731f-s7,kvg:0731f-s8,kvg:0731f-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #131)'
-  reviewedAt: '2026-12-18'
-  claimRevision: fc1511e9983cf19d5af78e26a03dd1e1be4531bb83cbfa41aa77bf9c7d93be3d
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d2600aec3430cc13f7e427d07461f339e73f064ba10a138cc2de933edddf45fb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d2600aec3430cc13f7e427d07461f339e73f064ba10a138cc2de933edddf45fb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d2600aec3430cc13f7e427d07461f339e73f064ba10a138cc2de933edddf45fb
-  rationale: 'Editorial PR #131: from-scratch Grade 8 rewrite on 猟 stripping leading participial slop and bloat.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 0a4c2e8d1fd0a5d811b512fac7919a2537666028f70fc08626efd19289c02c70
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d2600aec3430cc13f7e427d07461f339e73f064ba10a138cc2de933edddf45fb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d2600aec3430cc13f7e427d07461f339e73f064ba10a138cc2de933edddf45fb
+  rationale: Uses beast and rat positively in a crisp active sentence for 'game-hunting', fixing beforeText's missing
+    rat cue.
 story:
   locale: en
   originality: original
@@ -52,14 +50,13 @@ story:
     authoredForm: ⺨
     crosswalk: null
   - structure: kv-731f
-    occurrence: kvg:0731f-g3
-    labelClaim: visual-u2e8d-ka-radical
-    authoredForm: ⺍
-    crosswalk: null
-  - structure: kv-731f
-    occurrence: kvg:0731f-g4
-    labelClaim: visual-u7528-radical-cue
-    authoredForm: 用
-    crosswalk: null
+    occurrence: kvg:0731f-g2
+    labelClaim: visual-u9f20-rat
+    authoredForm: 鼠
+    crosswalk:
+      fromCodepoint: U+9F21
+      toCodepoint: U+9F20
+      sourceAttribute: original
+      reference: kanjivg-731f
   fiction: true
-  textRevision: 5846da613fb10eba94afe20bea93c0595aaf872bdc7751938d787cf574730a6f
+  textRevision: 957a5d12e685a1c47ce41624b708270a24a12868682ddf974dbab153017d192e

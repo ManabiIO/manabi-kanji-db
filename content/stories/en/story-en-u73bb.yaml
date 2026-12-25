@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 玻
   codepoint: U+73BB
-revision: 12d943f4f2518c3c98870611b0f56cd22363184d52f9317e7028103e3e789c4a
-localizedRevision: 5c5eb9cc8550b911c2d7770824985eab8f64dc3187ba56b18020b624a4732e4b
+revision: a23b4f3dc061fa5c8c14895816002a99e0e27b9b5893481578accced9a5b93e9
+localizedRevision: d06b3a1bf06c17ba34fc8c7356528876162511b6ac8bd897d9c5d5226255f071
 status: approved
-claimText: Buff the cloudy skin off the jade-tinted cup until the glass shines through.
+claimText: Polish the dull outer skin off jade until it becomes clear glass.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:073bb-g2; strokes=kvg:073bb-s5,kvg:073bb-s6,kvg:073bb-s7,kvg:073bb-s8,kvg:073bb-s9
+translationOf: null
 review:
   state: approved
-  reviewer: OpenAI Codex agent (kanji database review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 12d943f4f2518c3c98870611b0f56cd22363184d52f9317e7028103e3e789c4a
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: a23b4f3dc061fa5c8c14895816002a99e0e27b9b5893481578accced9a5b93e9
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bd955d4a302c5de45b38be8df79ec7e47f34a9b549543757e8ede8fd4d70bf8e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bd955d4a302c5de45b38be8df79ec7e47f34a9b549543757e8ede8fd4d70bf8e
-  rationale: Copyedited from 54ae537b. Jade describes a tint. The transparent material underneath is glass.
+  rationale: Links polishing dull outer skin off jade directly to clear 'glass'.
 story:
   locale: en
   originality: original
@@ -45,12 +46,16 @@ story:
   - structure: kv-73bb
     occurrence: kvg:073bb-g1
     labelClaim: visual-u7389-jade
-    authoredForm: 王
-    crosswalk: null
+    authoredForm: 玉
+    crosswalk:
+      fromCodepoint: U+738B
+      toCodepoint: U+7389
+      sourceAttribute: original
+      reference: kanjivg-73bb
   - structure: kv-73bb
     occurrence: kvg:073bb-g2
     labelClaim: visual-u76ae-skin
     authoredForm: 皮
     crosswalk: null
   fiction: true
-  textRevision: 5c5eb9cc8550b911c2d7770824985eab8f64dc3187ba56b18020b624a4732e4b
+  textRevision: d06b3a1bf06c17ba34fc8c7356528876162511b6ac8bd897d9c5d5226255f071

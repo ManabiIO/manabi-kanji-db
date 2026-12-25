@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 汀
   codepoint: U+6C40
-revision: e7996db023a01ed20bbc7144cd82bcc2f8eb4408276c4ad393c5796aa0039642
-localizedRevision: 50929a6e0c355e353814cf43d002fa4561ac17bcabfea2ff5d1bab900a1e35e1
+revision: ba92761ab990380672f5a29b8d5ab8f617a00247d3d162b699f206fe2d4af70e
+localizedRevision: 57dcbff2c11ab90e3ccff555f631aed57fbf55fc59dd032116d73d1a721553ff
 status: approved
-claimText: At surging tide the water laps at the last city block. At ebb tide, tourists roam a breezy pebble shore.
+claimText: Bay water laps one city block, meeting land right at the water’s edge.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='汀']/reading_meaning/rmgroup[1]/meaning[2]
+  selector: character[literal='汀']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-6c40
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,18 +29,20 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06c40-g2; strokes=kvg:06c40-s4,kvg:06c40-s5
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #116)'
-  reviewedAt: '2026-12-18'
-  claimRevision: e7996db023a01ed20bbc7144cd82bcc2f8eb4408276c4ad393c5796aa0039642
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: ba92761ab990380672f5a29b8d5ab8f617a00247d3d162b699f206fe2d4af70e
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:acdbe8fdd4f4fd806620bea0391aa1638c1d155fff54cf0bd5b6dd7a27a01432|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:acdbe8fdd4f4fd806620bea0391aa1638c1d155fff54cf0bd5b6dd7a27a01432
-  rationale: 'Editorial PR #116: remove em dash or semicolon into plain punctuation on 汀.'
+  rationale: Resolves the tautology by having bay 'water' lap one 'city block' and meet land right at the 'water’s
+    edge'.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='汀']/reading_meaning/rmgroup[1]/meaning[2]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='汀']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-6c40
     occurrence: kvg:06c40-g1
@@ -53,4 +55,4 @@ story:
     authoredForm: 丁
     crosswalk: null
   fiction: true
-  textRevision: 50929a6e0c355e353814cf43d002fa4561ac17bcabfea2ff5d1bab900a1e35e1
+  textRevision: 57dcbff2c11ab90e3ccff555f631aed57fbf55fc59dd032116d73d1a721553ff

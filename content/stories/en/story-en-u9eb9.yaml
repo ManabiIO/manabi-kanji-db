@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 麹
   codepoint: U+9EB9
-revision: 2f7b8678abd05f23cb2f5e8e2c2d02ea36310ade5212c9b2e4f17c36762a1814
-localizedRevision: 1435ce93130d4212ea396c8b3500f2da67310e7a86c5881694cbc7bdb282b466
+revision: 07d6a51cfd19a5e490560c00f844d0c3df430d9e290a0dc2f13c43aa21bfd44a
+localizedRevision: 169a877183072b2f393d2a7255ed258de1d72445734e747e4c222601c7a17dc2
 status: approved
-claimText: Hoisting sacks of steamed rice and wheat in a sling starts fermenting fresh malt.
+claimText: Brewers dump a scoop of steamed wheat onto trays to ferment sweet malt.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,18 +28,15 @@ evidence:
 - reference: kanjivg-9eb9
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09eb9-g5; strokes=kvg:09eb9-s8,kvg:09eb9-s9
-- reference: kanjivg-9eb9
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:09eb9-g7; strokes=kvg:09eb9-s10,kvg:09eb9-s11,kvg:09eb9-s12,kvg:09eb9-s13,kvg:09eb9-s14,kvg:09eb9-s15
+  selector: kvg:09eb9-g4; strokes=kvg:09eb9-s10,kvg:09eb9-s11,kvg:09eb9-s12,kvg:09eb9-s13,kvg:09eb9-s14,kvg:09eb9-s15,kvg:09eb9-s8,kvg:09eb9-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #123)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 2f7b8678abd05f23cb2f5e8e2c2d02ea36310ade5212c9b2e4f17c36762a1814
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:20b36cfce7f35e91a7ace28f93ef1ca7d44655c8443ca491cbdebde5c1dd07f9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:20b36cfce7f35e91a7ace28f93ef1ca7d44655c8443ca491cbdebde5c1dd07f9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:20b36cfce7f35e91a7ace28f93ef1ca7d44655c8443ca491cbdebde5c1dd07f9
-  rationale: 'Editorial PR #123: concise, action-first, zero-filler mnemonic rewrite on 麹.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 07d6a51cfd19a5e490560c00f844d0c3df430d9e290a0dc2f13c43aa21bfd44a
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:20b36cfce7f35e91a7ace28f93ef1ca7d44655c8443ca491cbdebde5c1dd07f9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:20b36cfce7f35e91a7ace28f93ef1ca7d44655c8443ca491cbdebde5c1dd07f9
+  rationale: Combines 'scoop' and 'wheat' cleanly in a concrete 13-word fermentation scene targeting 'malt'.
 story:
   locale: en
   originality: original
@@ -49,17 +46,16 @@ story:
   - structure: kv-9eb9
     occurrence: kvg:09eb9-g1
     labelClaim: visual-u9ea5-wheat
-    authoredForm: 麦
-    crosswalk: null
+    authoredForm: 麥
+    crosswalk:
+      fromCodepoint: U+9EA6
+      toCodepoint: U+9EA5
+      sourceAttribute: original
+      reference: kanjivg-9eb9
   - structure: kv-9eb9
-    occurrence: kvg:09eb9-g5
-    labelClaim: visual-u52f9-stroke-cue
-    authoredForm: 勹
-    crosswalk: null
-  - structure: kv-9eb9
-    occurrence: kvg:09eb9-g7
-    labelClaim: visual-u7c73-radical-cue
-    authoredForm: 米
+    occurrence: kvg:09eb9-g4
+    labelClaim: visual-u530a-scoop
+    authoredForm: 匊
     crosswalk: null
   fiction: true
-  textRevision: 1435ce93130d4212ea396c8b3500f2da67310e7a86c5881694cbc7bdb282b466
+  textRevision: 169a877183072b2f393d2a7255ed258de1d72445734e747e4c222601c7a17dc2

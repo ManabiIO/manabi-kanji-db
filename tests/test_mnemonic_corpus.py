@@ -479,8 +479,13 @@ class CorpusScreenTests(unittest.TestCase):
         bad_punct = []
         too_short = []
         too_long = []
+        above_suggested_max = []
         meta_hits = []
         negated_cues = []
+        structures = {
+            item["id"]: {occ["id"]: occ for occ in item["occurrences"]}
+            for item in load(root / "data/structures.yaml")["items"]
+        }
 
         for path in sorted((root / "content/stories/en").glob("*.yaml")):
             claim = load(path)
@@ -493,8 +498,20 @@ class CorpusScreenTests(unittest.TestCase):
             word_count = len(text.split())
             if word_count < 5:
                 too_short.append((literal, text))
-            if word_count > 45:
+            if word_count > 24:
                 too_long.append((literal, word_count, text))
+            objects = set()
+            for occ in claim["story"]["occurrences"]:
+                struct_occ = structures[occ["structure"]][occ["occurrence"]]
+                attrs = struct_occ.get("attributes") or {}
+                if attrs.get("part"):
+                    objects.add((attrs["element"], attrs.get("number")))
+                else:
+                    objects.add(struct_occ["id"])
+            obj_count = len(objects)
+            suggested_max = 14 if obj_count <= 2 else 18 if obj_count <= 4 else None
+            if suggested_max is not None and word_count > suggested_max:
+                above_suggested_max.append((literal, word_count, suggested_max, obj_count))
             if meta_lang.search(text):
                 meta_hits.append((literal, text))
             lowered = text.casefold()
@@ -519,10 +536,15 @@ class CorpusScreenTests(unittest.TestCase):
             if c.get("status") == "approved" and c.get("kind") == "mnemonic"
             and (m := re.match(r"^([A-Z][a-z]+ing)\b", c["claimText"])) and m.group(1) not in non_part
         )
-        self.assertLessEqual(ing_openers, 265, f"participial -ing openers regressed above 265: {ing_openers}")
+        self.assertEqual(ing_openers, 0, f"participial -ing openers regressed above 0: {ing_openers}")
         self.assertEqual(bad_punct, [], f"approved English stories missing terminal punctuation: {bad_punct}")
         self.assertEqual(too_short, [], f"approved English stories shorter than 5 words: {too_short}")
-        self.assertEqual(too_long, [], f"approved English stories longer than 45 words: {too_long}")
+        self.assertEqual(too_long, [], f"approved English stories longer than 24 words: {too_long}")
+        self.assertEqual(
+            above_suggested_max,
+            [],
+            f"approved English stories above suggested maximum word count: {above_suggested_max}",
+        )
         self.assertEqual(meta_hits, [], f"approved English stories containing raw meta-language: {meta_hits}")
         self.assertEqual(negated_cues, [], f"approved English stories with negated cue framing: {negated_cues}")
         or_disjunction_labels = sorted({

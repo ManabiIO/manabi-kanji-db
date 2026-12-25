@@ -5,19 +5,19 @@ subject:
   type: character
   literal: 灰
   codepoint: U+7070
-revision: f8a396d01938cd099bab8961848ddd82d21fbad5a802394bbeaa9550d4b972be
-localizedRevision: 7e2dee26e390879909be87cf54f8934afa8a5052d4c3dcf728dce623f13f1cee
+revision: f4235053cf8282dafd792b383558d7392b51445520d88658929ccb3dc121756c
+localizedRevision: 55bd42ec83ee76cf999d4e4ce8ba59de83117363897dcfbc75ae8c6473ece29a
 status: approved
-claimText: By dawn, the fire under the cliff burned down to ashes where a fox curled up.
+claimText: A camp fire beneath the cliff burns low until only gray ashes remain.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-identity-snapshot
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
   selector: character[literal='灰']/reading_meaning/rmgroup[1]/meaning[1]
@@ -29,17 +29,19 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:07070-g2; strokes=kvg:07070-s3,kvg:07070-s4,kvg:07070-s5,kvg:07070-s6
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #121)'
-  reviewedAt: '2026-12-18'
-  claimRevision: f8a396d01938cd099bab8961848ddd82d21fbad5a802394bbeaa9550d4b972be
-  sourceRevision: kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f23e9587815fc38b3efe2a50b6a9f59897bc2d64c2a866c3163b54c7dbec9599|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f23e9587815fc38b3efe2a50b6a9f59897bc2d64c2a866c3163b54c7dbec9599
-  rationale: 'Editorial PR #121: concise, action-first, zero-filler mnemonic rewrite on 灰.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: f4235053cf8282dafd792b383558d7392b51445520d88658929ccb3dc121756c
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f23e9587815fc38b3efe2a50b6a9f59897bc2d64c2a866c3163b54c7dbec9599|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f23e9587815fc38b3efe2a50b6a9f59897bc2d64c2a866c3163b54c7dbec9599
+  rationale: Improves on the prior draft by removing the random fox while keeping camp fire and cliff tied cleanly
+    to gray ashes.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-identity-snapshot
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
   targetSelector: character[literal='灰']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-7070
@@ -53,4 +55,4 @@ story:
     authoredForm: 火
     crosswalk: null
   fiction: true
-  textRevision: 7e2dee26e390879909be87cf54f8934afa8a5052d4c3dcf728dce623f13f1cee
+  textRevision: 55bd42ec83ee76cf999d4e4ce8ba59de83117363897dcfbc75ae8c6473ece29a

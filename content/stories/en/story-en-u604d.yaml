@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 恍
   codepoint: U+604D
-revision: f8694f608bfef523af9a6435535f85e50118d5f4f0f40a91bed0f16b8ce6bda5
-localizedRevision: 3ac625fe3484c2c61b8adf4f4a6ec095941fc26e93a91967db495803d710719c
+revision: e655d6a8fec148d2d64afe6d878944035a965742b687835269a9ac75505c32fe
+localizedRevision: 74cdb05064a897937549bb38970a494085d2bac18b1529a9e8dfd92429c87288
 status: approved
-claimText: For one heartbeat the entire lake glows with light. I’m so absorbed in wonder that I forget to snap the
-  picture.
+claimText: Warm lake light floods her heart until she stands absorbed in wonder.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjipedia-priority-0002212900-u604d
@@ -30,14 +29,15 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0604d-g2; strokes=kvg:0604d-s4,kvg:0604d-s5,kvg:0604d-s6,kvg:0604d-s7,kvg:0604d-s8,kvg:0604d-s9
+translationOf: null
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (independent-pass291-reviewer)
-  reviewedAt: '2026-12-17'
-  claimRevision: f8694f608bfef523af9a6435535f85e50118d5f4f0f40a91bed0f16b8ce6bda5
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: e655d6a8fec148d2d64afe6d878944035a965742b687835269a9ac75505c32fe
   sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:069f6a5a48943d1112fd519ecaf9be1b3a1f7668cffec140e6fb283413c7b1bd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bb14d2b02c0ef9749887905bd3433bd985223d5b7c37f8b343ded5077d0687dc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bb14d2b02c0ef9749887905bd3433bd985223d5b7c37f8b343ded5077d0687dc
-  rationale: 'Independently reviewed and approved (pass 291): locking Grade-3 Jōyō 全 whole (+1 word -> 1,612 single
-    + 143 multi-word = 1,755 guard) on 恍.'
+  rationale: Includes heart and light positively in a vivid, grammatically clean sentence; note targetGloss is null
+    in the review packet.
 story:
   locale: en
   originality: original
@@ -47,12 +47,16 @@ story:
   - structure: kv-604d
     occurrence: kvg:0604d-g1
     labelClaim: visual-u5fc3-heart
-    authoredForm: 忄
-    crosswalk: null
+    authoredForm: 心
+    crosswalk:
+      fromCodepoint: U+5FC4
+      toCodepoint: U+5FC3
+      sourceAttribute: original
+      reference: kanjivg-604d
   - structure: kv-604d
     occurrence: kvg:0604d-g2
     labelClaim: visual-u5149-light
     authoredForm: 光
     crosswalk: null
   fiction: true
-  textRevision: 3ac625fe3484c2c61b8adf4f4a6ec095941fc26e93a91967db495803d710719c
+  textRevision: 74cdb05064a897937549bb38970a494085d2bac18b1529a9e8dfd92429c87288

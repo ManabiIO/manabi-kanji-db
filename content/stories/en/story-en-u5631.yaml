@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 嘱
   codepoint: U+5631
-revision: 28c83ae5f998416991e9c007211acfde3860f1f3c99bd0841e65d565722ddd10
-localizedRevision: 559781040e749db33e29a991d7403b7bf56b89042bc9288b9b8252d5f5334837
+revision: ec0a050db75b73c7bf31e97c590b8da038e2d959804613c844a34b2376664e78
+localizedRevision: 61f97fc0db50b006464bcb5548f050e53f10931acbd944b3517f9cd9c87b7909
 status: approved
-claimText: Because the files belong to your team, she speaks from her mouth to make a formal request.
+claimText: Your mouth speaks clearly to entrust tasks where they truly belong.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='嘱']/reading_meaning/rmgroup[1]/meaning[2]
+  selector: character[literal='嘱']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-5631
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,18 +29,20 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05631-g2; strokes=kvg:05631-s10,kvg:05631-s11,kvg:05631-s12,kvg:05631-s13,kvg:05631-s14,kvg:05631-s15,kvg:05631-s4,kvg:05631-s5,kvg:05631-s6,kvg:05631-s7,kvg:05631-s8,kvg:05631-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #128)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 28c83ae5f998416991e9c007211acfde3860f1f3c99bd0841e65d565722ddd10
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: ec0a050db75b73c7bf31e97c590b8da038e2d959804613c844a34b2376664e78
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:260035de9de1c144e04705c8d4358b4a8c45431fd7c0d86cc45a26476c32eb24|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:260035de9de1c144e04705c8d4358b4a8c45431fd7c0d86cc45a26476c32eb24
-  rationale: 'Editorial PR #128: from-scratch rewrite on 嘱 stripping participial slop, filler, and clunky labels.'
+  rationale: Speaking from one's mouth to entrust tasks where they belong fixes the wrong target ('request') from
+    beforeText.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='嘱']/reading_meaning/rmgroup[1]/meaning[2]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='嘱']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5631
     occurrence: kvg:05631-g1
@@ -53,4 +55,4 @@ story:
     authoredForm: 属
     crosswalk: null
   fiction: true
-  textRevision: 559781040e749db33e29a991d7403b7bf56b89042bc9288b9b8252d5f5334837
+  textRevision: 61f97fc0db50b006464bcb5548f050e53f10931acbd944b3517f9cd9c87b7909

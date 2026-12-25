@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-25",
+  "baseCommit": "128bcc76",
+  "samplingDesign": {
+    "seed": 2026122504,
+    "totalRecords": 3214,
+    "priorityCards": 2500,
+    "priorityJoyo": 1500,
+    "priorityNonJoyo": 1000,
+    "nonPriorityDrawings": 250,
+    "dictionaryOnlyEntries": 250,
+    "classicalRadicalFamilies": 214,
+    "competitors": [
+      "WaniKani",
+      "Kodansha Kanji Learner's Course (KKLC)",
+      "Kanshudo",
+      "Kanji Koohii / Heisig RTK",
+      "KanjiDamage",
+      "Outlier Linguistics",
+      "jpdb.io"
+    ]
+  },
+  "baselineBenchmark": {
+    "meanAxisScores": {
+      "targetRetrieval": 3.88,
+      "causalCues": 3.854,
+      "conciseStyle": 3.34,
+      "lookalikeAndChunking": 4.167,
+      "dataAlignment": 3.668,
+      "composite": 3.782
+    },
+    "verdictCounts": {
+      "polish": 1285,
+      "rewrite": 856,
+      "retain": 359
+    },
+    "issueCounts": {
+      "over_length": 1668,
+      "component_role_gap": 1290,
+      "weak_cloze": 776,
+      "slop_filler": 648,
+      "lookalike_collision": 340,
+      "archaic_target": 264,
+      "ing_opener": 226,
+      "parent_chunking": 209,
+      "vocab_mismatch": 199,
+      "unbound_strokes": 171,
+      "vocab_fill_candidate": 55
+    },
+    "corpusMetrics": {
+      "claims": 5249,
+      "stories": 3636,
+      "memoryAids": 3636,
+      "unmappedMemoryAids": 0,
+      "projectedVisualNames": 736,
+      "cardVocabularyExamples": 1800,
+      "cues": 8197,
+      "distinctLabels": 908,
+      "boundStrokes": 41116,
+      "totalStrokes": 41787,
+      "aboveSuggestedMaximum": 2442,
+      "over24Words": [
+        "拮",
+        "未",
+        "由",
+        "那"
+      ],
+      "over22Words": 196,
+      "over20Words": 502,
+      "ingOpeners": 260,
+      "slopWordStories": 213,
+      "meaningConflicts": 0,
+      "belowQuarter": 0,
+      "splitCountWarnings": 0,
+      "wholeWordOnly": 0,
+      "missingModernJlptN1Stories": 33
+    }
+  },
+  "refinementActions": {
+    "newZeroClaimClassicalRadicalLabels": 6,
+    "upgradedSingleClaimClassicalRadicalLabelsWithKanjiAliveCitations": 64,
+    "revertedImpreciseRadicalCitationCandidates": [
+      "visual-u91cc-radical-cue",
+      "visual-u6c14-spirit"
+    ],
+    "newSingleWordParentComponentLabels": 18,
+    "newModernJlptN1Stories": 33,
+    "refinedExistingStories": 1551,
+    "totalIndependentlyReviewedClaims": 2744,
+    "appliedIndependentReviewApprovals": 2737,
+    "addedJoyoCompoundExamples": 62,
+    "addedJoyoSingleKanjiExamples": 18,
+    "ingOpenersRatchetTightened": {
+      "from": 265,
+      "to": 0
+    }
+  },
+  "refinedCorpusMetrics": {
+    "claims": 5306,
+    "stories": 3669,
+    "memoryAids": 3669,
+    "unmappedMemoryAids": 0,
+    "projectedVisualNames": 2184,
+    "cardVocabularyExamples": 1880,
+    "joyoCardVocabularyAdditions": 1762,
+    "cues": 8171,
+    "distinctLabels": 926,
+    "boundStrokes": 41467,
+    "totalStrokes": 42140,
+    "aboveSuggestedMaximum": 1258,
+    "over24Words": [],
+    "over22Words": 13,
+    "over20Words": 89,
+    "ingOpeners": 0,
+    "slopWordStories": 15,
+    "meaningConflicts": 0,
+    "belowQuarter": 0,
+    "splitCountWarnings": 0,
+    "pinnedSenses": 1880,
+    "wholeWordOnly": 0,
+    "missingModernJlptN1Stories": 0,
+    "learnerSqliteSha256": "fdd3a25014c8a312b3edbfb6c5816920e80bf60e09575d3e2bacd66e37b007a0"
+  },
+  "postRefinementRescore500": {
+    "seed": 2026122599,
+    "refinedSubset": {
+      "before": {
+        "n": 183,
+        "means": {
+          "targetRetrieval": 3.348,
+          "causalCues": 3.462,
+          "conciseStyle": 2.938,
+          "lookalikeAndChunking": 3.903,
+          "dataAlignment": 3.375,
+          "composite": 3.405
+        },
+        "verdicts": {
+          "polish": 47,
+          "rewrite": 132,
+          "retain": 4
+        }
+      },
+      "after": {
+        "n": 350,
+        "means": {
+          "targetRetrieval": 4.089,
+          "causalCues": 3.884,
+          "conciseStyle": 4.423,
+          "lookalikeAndChunking": 4.229,
+          "dataAlignment": 3.673,
+          "composite": 4.059
+        },
+        "verdicts": {
+          "retain": 91,
+          "polish": 228,
+          "rewrite": 31
+        }
+      },
+      "deltas": {
+        "targetRetrieval": 0.741,
+        "causalCues": 0.422,
+        "conciseStyle": 1.485,
+        "lookalikeAndChunking": 0.326,
+        "dataAlignment": 0.298,
+        "composite": 0.654
+      }
+    },
+    "untouchedSubset": {
+      "before": {
+        "n": 87,
+        "means": {
+          "targetRetrieval": 4.275,
+          "causalCues": 4.236,
+          "conciseStyle": 3.734,
+          "lookalikeAndChunking": 4.586,
+          "dataAlignment": 4.053,
+          "composite": 4.177
+        },
+        "verdicts": {
+          "polish": 66,
+          "retain": 21
+        }
+      },
+      "after": {
+        "n": 150,
+        "means": {
+          "targetRetrieval": 4.437,
+          "causalCues": 4.289,
+          "conciseStyle": 3.724,
+          "lookalikeAndChunking": 4.531,
+          "dataAlignment": 4.291,
+          "composite": 4.254
+        },
+        "verdicts": {
+          "retain": 62,
+          "polish": 86,
+          "rewrite": 2
+        }
+      },
+      "deltas": {
+        "targetRetrieval": 0.162,
+        "causalCues": 0.053,
+        "conciseStyle": -0.01,
+        "lookalikeAndChunking": -0.055,
+        "dataAlignment": 0.238,
+        "composite": 0.077
+      }
+    },
+    "combined500": {
+      "before": {
+        "n": 270,
+        "means": {
+          "targetRetrieval": 3.646,
+          "causalCues": 3.711,
+          "conciseStyle": 3.194,
+          "lookalikeAndChunking": 4.123,
+          "dataAlignment": 3.594,
+          "composite": 3.654
+        },
+        "verdicts": {
+          "polish": 113,
+          "rewrite": 132,
+          "retain": 25
+        }
+      },
+      "after": {
+        "n": 500,
+        "means": {
+          "targetRetrieval": 4.193,
+          "causalCues": 4.005,
+          "conciseStyle": 4.213,
+          "lookalikeAndChunking": 4.319,
+          "dataAlignment": 3.859,
+          "composite": 4.118
+        },
+        "verdicts": {
+          "retain": 153,
+          "polish": 314,
+          "rewrite": 33
+        }
+      },
+      "deltas": {
+        "targetRetrieval": 0.547,
+        "causalCues": 0.294,
+        "conciseStyle": 1.019,
+        "lookalikeAndChunking": 0.196,
+        "dataAlignment": 0.265,
+        "composite": 0.464
+      }
+    }
+  }
+}

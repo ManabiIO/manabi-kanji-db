@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 五
   codepoint: U+4E94
-revision: d9d60fef970742d1c9fcf8768a7cd4c8a51c2423b7a773a8e001033f980ebc6f
-localizedRevision: 8fb9609eefc7eb9966280a78ca6ed3330bee32d7cf208548cfb0f6eaf098286a
+revision: 9af2e3731fedfd4cdb64d89baf4201365fb934dfaa720e1c19fd752c72578038
+localizedRevision: 214f61852aaa7f30b905b24b8680c8302124a6b97378d1bb9020ede5ee704649
 status: approved
-claimText: Vault the fifth hurdle bar on the track to score five.
+claimText: Two over two, joined by a bent center strut, total five.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,14 +24,20 @@ evidence:
 - reference: kanjivg-4e94
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:04e94-g2; strokes=kvg:04e94-s1
+  selector: kvg:04e94-g1; strokes=kvg:04e94-s1
+- reference: kanjivg-4e94
+  claimField: story.occurrences[1]
+  supportType: exact-component-occurrence
+  selector: kvg:04e94-g3; strokes=kvg:04e94-s4
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #132)'
-  reviewedAt: '2026-12-19'
-  claimRevision: d9d60fef970742d1c9fcf8768a7cd4c8a51c2423b7a773a8e001033f980ebc6f
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:54867e1083d44b300f1e9d15731da6872100b1d6740ad0c6598be9d5e166bb4f
-  rationale: 'Editorial PR #132: deep Jōyō polish and multi-defect Jinmeiyō rebuild on 五.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 9af2e3731fedfd4cdb64d89baf4201365fb934dfaa720e1c19fd752c72578038
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:54867e1083d44b300f1e9d15731da6872100b1d6740ad0c6598be9d5e166bb4f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:54867e1083d44b300f1e9d15731da6872100b1d6740ad0c6598be9d5e166bb4f
+  rationale: Includes both bound 'two' occurrences ('Two over two') joined by a bent center strut to clearly cue
+    'five' in 11 Grade 1-appropriate words.
 story:
   locale: en
   originality: original
@@ -39,9 +45,14 @@ story:
   targetSelector: character[literal='五']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-4e94
-    occurrence: kvg:04e94-g2
-    labelClaim: visual-u4e00-stroke-cue
-    authoredForm: 一
+    occurrence: kvg:04e94-g1
+    labelClaim: visual-u4e8c-two
+    authoredForm: 二
+    crosswalk: null
+  - structure: kv-4e94
+    occurrence: kvg:04e94-g3
+    labelClaim: visual-u4e8c-two
+    authoredForm: 二
     crosswalk: null
   fiction: true
-  textRevision: 8fb9609eefc7eb9966280a78ca6ed3330bee32d7cf208548cfb0f6eaf098286a
+  textRevision: 214f61852aaa7f30b905b24b8680c8302124a6b97378d1bb9020ede5ee704649

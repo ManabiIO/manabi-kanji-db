@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-25",
+  "round": 2,
+  "baseCommit": "530d058419fdddb70284f5c51a9fa192013ab1e1",
+  "corpusAuditCoverage": {
+    "totalKanji": 3669,
+    "round1PriorityCards": 2500,
+    "round2RemainingCards": 1169,
+    "coveragePercent": 100.0,
+    "remainingAuditVerdicts": {
+      "retain": 375,
+      "rewrite": 181,
+      "polish": 613
+    },
+    "remainingAuditMeanAxisScores": {
+      "targetRetrieval": 4.191,
+      "causalCues": 3.938,
+      "conciseStyle": 3.737,
+      "lookalikeAndChunking": 3.906,
+      "dataAlignment": 4.126,
+      "composite": 3.98
+    },
+    "remainingAuditIssueCounts": {
+      "over_length": 579,
+      "slop_filler": 267,
+      "component_role_gap": 178,
+      "weak_cloze": 131,
+      "lookalike_collision": 122,
+      "parent_chunking": 94,
+      "unbound_strokes": 73,
+      "vocab_mismatch": 69,
+      "archaic_target": 51
+    }
+  },
+  "refinementActions": {
+    "upgradedClassicalRadicalHeads": [
+      {
+        "id": "visual-u6238-door",
+        "claimText": "door"
+      },
+      {
+        "id": "visual-u9752-blue",
+        "claimText": "blue"
+      },
+      {
+        "id": "visual-u5f51-snout",
+        "claimText": "snout"
+      },
+      {
+        "id": "visual-u5c22-crooked-leg",
+        "claimText": "crooked leg"
+      }
+    ],
+    "newParentComponentLabels": [
+      {
+        "id": "visual-u6c10-pedestal",
+        "claimText": "pedestal"
+      },
+      {
+        "id": "visual-u8036-earring",
+        "claimText": "earring"
+      },
+      {
+        "id": "visual-u5a04-braid",
+        "claimText": "braid"
+      },
+      {
+        "id": "visual-u3563-gully",
+        "claimText": "gully"
+      },
+      {
+        "id": "visual-u5b81-lobby",
+        "claimText": "lobby"
+      },
+      {
+        "id": "visual-u6840-perch",
+        "claimText": "perch"
+      },
+      {
+        "id": "visual-u6556-nomad",
+        "claimText": "nomad"
+      },
+      {
+        "id": "visual-u5140-stool",
+        "claimText": "stool"
+      },
+      {
+        "id": "visual-u8c48-kettledrum",
+        "claimText": "kettledrum"
+      },
+      {
+        "id": "visual-u5c17-kinsman",
+        "claimText": "kinsman"
+      },
+      {
+        "id": "visual-u8076-eavesdropper",
+        "claimText": "eavesdropper"
+      },
+      {
+        "id": "visual-u6714-new-moon",
+        "claimText": "new moon"
+      },
+      {
+        "id": "visual-u8345-chaff",
+        "claimText": "chaff"
+      }
+    ],
+    "storiesRefined": 1707,
+    "dependencyRefreshedStories": 19,
+    "vocabContextSwaps": [
+      {
+        "kanji": "共",
+        "word": "共同",
+        "reading": "きょうどう",
+        "entryID": 1591660,
+        "sense": 1
+      },
+      {
+        "kanji": "候",
+        "word": "気候",
+        "reading": "きこう",
+        "entryID": 1222170,
+        "sense": 1
+      },
+      {
+        "kanji": "宮",
+        "word": "宮殿",
+        "reading": "きゅうでん",
+        "entryID": 1228470,
+        "sense": 1
+      },
+      {
+        "kanji": "弊",
+        "word": "弊害",
+        "reading": "へいがい",
+        "entryID": 1508270,
+        "sense": 1
+      }
+    ],
+    "independentReviewApprovalsApplied": 1743,
+    "reviewedFingerprintsTotal": 5187,
+    "permanentRatchetsTightened": [
+      "tests/test_mnemonic_corpus.py: word_count > 45 tightened to word_count > 24",
+      "tests/test_mnemonic_corpus.py: permanent aboveSuggestedMaximum == 0 check coalescing split part groups"
+    ]
+  },
+  "overlayAssets": {
+    "mnemonic-examples.json": {
+      "bytes": 116255,
+      "limit": 131072,
+      "characters": 240,
+      "sha256": "d2d206c29c144fbd7082bb5563aa840b4317f35c8fe20400b7fde783d27406c8"
+    },
+    "mnemonic-context.json": {
+      "bytes": 100159,
+      "limit": 131072,
+      "characters": 206,
+      "sha256": "8af53d6d6e2989241c326d20023c24c4a2fbf29a12f6e18904aa86584e31836d"
+    },
+    "mnemonic-readings.json": {
+      "bytes": 59638,
+      "limit": 131072,
+      "characters": 127,
+      "sha256": "c836b12b4ca5eae1c226e42f8b9524ef23ca1d6d967a7459696128ad497f1f00"
+    }
+  },
+  "qualifiedLearnerDatabase": {
+    "filename": "manabi-kanji-r2-final.sqlite",
+    "sha256": "59af591cecbf0e91a4b14f876cd91ad6a8560e24c33d5740d85385730e5e1c9f",
+    "verifiedFlags": 7,
+    "claims": 5319,
+    "sources": 68,
+    "exactReferences": 7395,
+    "memoryAids": 3669,
+    "unmappedMemoryAids": 0,
+    "projectedVisualNames": 2197,
+    "cardVocabularyExamples": 1880,
+    "joyoCardVocabularyAdditions": 1762
+  },
+  "corpusAuditAfter": {
+    "approved": {
+      "stories": 3669,
+      "cues": 8130,
+      "aboveSuggestedMaximum": 0,
+      "over24Words": [],
+      "withMatchingGroupMeaning": 1279,
+      "meaningConflicts": [],
+      "distinctLabels": 940,
+      "boundStrokes": 41442,
+      "totalStrokes": 42140,
+      "belowQuarter": [],
+      "splitCountWarnings": [],
+      "targetSources": {
+        "kanji-alive-scoped-kmeaning": 1,
+        "kanjidic2-2026-331": 2,
+        "kanjidic2-selected-meanings-2026-332": 3595,
+        "kanjipedia-citation-only": 70,
+        "nipponica-priority-name": 1
+      }
+    },
+    "examples": 1880,
+    "pinnedSenses": 1880,
+    "wholeWordOnly": 0,
+    "soundExamples": 246,
+    "distinctPairs": 1824,
+    "meanWords": 12.805,
+    "medianWords": 13,
+    "maxWords": 20,
+    "ingOpeners": 0,
+    "over20Words": 0,
+    "over22Words": 0,
+    "over24Words": [],
+    "over18Words": 2,
+    "slopWordStories": 15
+  },
+  "blindRescore": {
+    "seed": 2026122577,
+    "totalSampled": 500,
+    "strataSizes": {
+      "joyo": 300,
+      "nonJoyo": 195,
+      "newN1": 5
+    },
+    "overall": {
+      "label": "overall",
+      "n": 500,
+      "meanAxisScores": {
+        "targetRetrieval": 3.968,
+        "causalCues": 3.73,
+        "conciseStyle": 4.034,
+        "lookalikeAndChunking": 3.856,
+        "dataAlignment": 3.954,
+        "composite": 3.908
+      },
+      "verdictCounts": {
+        "polish": 209,
+        "retain": 235,
+        "rewrite": 56
+      },
+      "issueCounts": {
+        "component_role_gap": 141,
+        "weak_cloze": 128,
+        "slop_filler": 67,
+        "unbound_strokes": 48,
+        "parent_chunking": 47,
+        "lookalike_collision": 34,
+        "vocab_mismatch": 25,
+        "archaic_target": 19
+      },
+      "matchedCount": 331,
+      "matchedBaseline": {
+        "targetRetrieval": 3.98,
+        "causalCues": 3.885,
+        "conciseStyle": 3.572,
+        "lookalikeAndChunking": 4.058,
+        "dataAlignment": 3.933,
+        "composite": 3.886
+      },
+      "matchedPost": {
+        "targetRetrieval": 3.98,
+        "causalCues": 3.733,
+        "conciseStyle": 4.019,
+        "lookalikeAndChunking": 3.832,
+        "dataAlignment": 3.947,
+        "composite": 3.902
+      },
+      "matchedDelta": {
+        "targetRetrieval": 0.0,
+        "causalCues": -0.152,
+        "conciseStyle": 0.447,
+        "lookalikeAndChunking": -0.226,
+        "dataAlignment": 0.014,
+        "composite": 0.016
+      }
+    },
+    "r2Refined": {
+      "label": "r2Refined",
+      "n": 231,
+      "meanAxisScores": {
+        "targetRetrieval": 4.063,
+        "causalCues": 3.874,
+        "conciseStyle": 4.094,
+        "lookalikeAndChunking": 3.998,
+        "dataAlignment": 4.023,
+        "composite": 4.01
+      },
+      "verdictCounts": {
+        "polish": 81,
+        "retain": 131,
+        "rewrite": 19
+      },
+      "issueCounts": {
+        "component_role_gap": 75,
+        "weak_cloze": 42,
+        "slop_filler": 23,
+        "parent_chunking": 17,
+        "unbound_strokes": 15,
+        "lookalike_collision": 9,
+        "archaic_target": 7,
+        "vocab_mismatch": 6
+      },
+      "matchedCount": 171,
+      "matchedBaseline": {
+        "targetRetrieval": 4.052,
+        "causalCues": 3.878,
+        "conciseStyle": 3.337,
+        "lookalikeAndChunking": 4.047,
+        "dataAlignment": 3.958,
+        "composite": 3.854
+      },
+      "matchedPost": {
+        "targetRetrieval": 4.053,
+        "causalCues": 3.839,
+        "conciseStyle": 4.088,
+        "lookalikeAndChunking": 3.947,
+        "dataAlignment": 3.975,
+        "composite": 3.98
+      },
+      "matchedDelta": {
+        "targetRetrieval": 0.001,
+        "causalCues": -0.039,
+        "conciseStyle": 0.751,
+        "lookalikeAndChunking": -0.1,
+        "dataAlignment": 0.017,
+        "composite": 0.126
+      }
+    },
+    "untouchedControl": {
+      "label": "untouchedControl",
+      "n": 269,
+      "meanAxisScores": {
+        "targetRetrieval": 3.886,
+        "causalCues": 3.607,
+        "conciseStyle": 3.984,
+        "lookalikeAndChunking": 3.733,
+        "dataAlignment": 3.895,
+        "composite": 3.821
+      },
+      "verdictCounts": {
+        "retain": 104,
+        "polish": 128,
+        "rewrite": 37
+      },
+      "issueCounts": {
+        "weak_cloze": 86,
+        "component_role_gap": 66,
+        "slop_filler": 44,
+        "unbound_strokes": 33,
+        "parent_chunking": 30,
+        "lookalike_collision": 25,
+        "vocab_mismatch": 19,
+        "archaic_target": 12
+      },
+      "matchedCount": 160,
+      "matchedBaseline": {
+        "targetRetrieval": 3.903,
+        "causalCues": 3.892,
+        "conciseStyle": 3.822,
+        "lookalikeAndChunking": 4.07,
+        "dataAlignment": 3.907,
+        "composite": 3.919
+      },
+      "matchedPost": {
+        "targetRetrieval": 3.902,
+        "causalCues": 3.619,
+        "conciseStyle": 3.946,
+        "lookalikeAndChunking": 3.709,
+        "dataAlignment": 3.917,
+        "composite": 3.819
+      },
+      "matchedDelta": {
+        "targetRetrieval": -0.001,
+        "causalCues": -0.273,
+        "conciseStyle": 0.124,
+        "lookalikeAndChunking": -0.361,
+        "dataAlignment": 0.01,
+        "composite": -0.1
+      }
+    },
+    "differenceInDifferences": {
+      "targetRetrieval": 0.002,
+      "causalCues": 0.234,
+      "conciseStyle": 0.627,
+      "lookalikeAndChunking": 0.261,
+      "dataAlignment": 0.007,
+      "composite": 0.226
+    },
+    "byStratum": {
+      "joyo": {
+        "label": "joyo",
+        "n": 300,
+        "meanAxisScores": {
+          "targetRetrieval": 4.062,
+          "causalCues": 3.825,
+          "conciseStyle": 4.096,
+          "lookalikeAndChunking": 3.904,
+          "dataAlignment": 4.133,
+          "composite": 4.004
+        },
+        "verdictCounts": {
+          "polish": 104,
+          "retain": 166,
+          "rewrite": 30
+        },
+        "issueCounts": {
+          "component_role_gap": 77,
+          "weak_cloze": 62,
+          "slop_filler": 36,
+          "unbound_strokes": 33,
+          "lookalike_collision": 21,
+          "vocab_mismatch": 21,
+          "parent_chunking": 19,
+          "archaic_target": 4
+        },
+        "matchedCount": 198,
+        "matchedBaseline": {
+          "targetRetrieval": 4.069,
+          "causalCues": 4.009,
+          "conciseStyle": 3.775,
+          "lookalikeAndChunking": 4.168,
+          "dataAlignment": 4.062,
+          "composite": 4.017
+        },
+        "matchedPost": {
+          "targetRetrieval": 4.052,
+          "causalCues": 3.793,
+          "conciseStyle": 4.067,
+          "lookalikeAndChunking": 3.867,
+          "dataAlignment": 4.126,
+          "composite": 3.981
+        },
+        "matchedDelta": {
+          "targetRetrieval": -0.017,
+          "causalCues": -0.216,
+          "conciseStyle": 0.292,
+          "lookalikeAndChunking": -0.301,
+          "dataAlignment": 0.064,
+          "composite": -0.036
+        }
+      },
+      "nonJoyo": {
+        "label": "nonJoyo",
+        "n": 195,
+        "meanAxisScores": {
+          "targetRetrieval": 3.828,
+          "causalCues": 3.591,
+          "conciseStyle": 3.934,
+          "lookalikeAndChunking": 3.786,
+          "dataAlignment": 3.685,
+          "composite": 3.765
+        },
+        "verdictCounts": {
+          "retain": 66,
+          "polish": 104,
+          "rewrite": 25
+        },
+        "issueCounts": {
+          "weak_cloze": 63,
+          "component_role_gap": 62,
+          "slop_filler": 31,
+          "parent_chunking": 27,
+          "archaic_target": 14,
+          "unbound_strokes": 14,
+          "lookalike_collision": 13,
+          "vocab_mismatch": 4
+        },
+        "matchedCount": 128,
+        "matchedBaseline": {
+          "targetRetrieval": 3.854,
+          "causalCues": 3.704,
+          "conciseStyle": 3.223,
+          "lookalikeAndChunking": 3.908,
+          "dataAlignment": 3.73,
+          "composite": 3.684
+        },
+        "matchedPost": {
+          "targetRetrieval": 3.877,
+          "causalCues": 3.648,
+          "conciseStyle": 3.936,
+          "lookalikeAndChunking": 3.784,
+          "dataAlignment": 3.68,
+          "composite": 3.785
+        },
+        "matchedDelta": {
+          "targetRetrieval": 0.023,
+          "causalCues": -0.056,
+          "conciseStyle": 0.713,
+          "lookalikeAndChunking": -0.124,
+          "dataAlignment": -0.05,
+          "composite": 0.101
+        }
+      },
+      "newN1": {
+        "label": "newN1",
+        "n": 5,
+        "meanAxisScores": {
+          "targetRetrieval": 3.76,
+          "causalCues": 3.5,
+          "conciseStyle": 4.26,
+          "lookalikeAndChunking": 3.66,
+          "dataAlignment": 3.7,
+          "composite": 3.776
+        },
+        "verdictCounts": {
+          "retain": 3,
+          "polish": 1,
+          "rewrite": 1
+        },
+        "issueCounts": {
+          "weak_cloze": 3,
+          "component_role_gap": 2,
+          "archaic_target": 1,
+          "unbound_strokes": 1,
+          "parent_chunking": 1
+        },
+        "matchedCount": 5,
+        "matchedBaseline": {
+          "targetRetrieval": 3.7,
+          "causalCues": 3.58,
+          "conciseStyle": 4.44,
+          "lookalikeAndChunking": 3.58,
+          "dataAlignment": 4.06,
+          "composite": 3.872
+        },
+        "matchedPost": {
+          "targetRetrieval": 3.76,
+          "causalCues": 3.5,
+          "conciseStyle": 4.26,
+          "lookalikeAndChunking": 3.66,
+          "dataAlignment": 3.7,
+          "composite": 3.776
+        },
+        "matchedDelta": {
+          "targetRetrieval": 0.06,
+          "causalCues": -0.08,
+          "conciseStyle": -0.18,
+          "lookalikeAndChunking": 0.08,
+          "dataAlignment": -0.36,
+          "composite": -0.096
+        }
+      }
+    }
+  }
+}

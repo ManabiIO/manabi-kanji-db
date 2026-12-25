@@ -5,19 +5,19 @@ subject:
   type: character
   literal: 打
   codepoint: U+6253
-revision: 762a58c7e91788c17f095263503d68b0b403d277c5e01b215df082e7aba859fa
-localizedRevision: e4a8e775f03e438d2a85aa61f046554280452adbe3cc835d1d373cd876ec1d53
+revision: 91e84c5fd80feee89d9b5b01396de53cbe4e9542becc33d399b745bf66dbdbda
+localizedRevision: f0de9a50546a59f82848e664ae2347728bb7434af0c38b026606a34ea870642b
 status: approved
-claimText: Swing your bare hand to strike the bell loud enough to wake the city block.
+claimText: Your hand swings down on the bell, waking the city block with one strike.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-identity-snapshot
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
   selector: character[literal='打']/reading_meaning/rmgroup[1]/meaning[1]
@@ -29,17 +29,19 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06253-g2; strokes=kvg:06253-s4,kvg:06253-s5
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #120)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 762a58c7e91788c17f095263503d68b0b403d277c5e01b215df082e7aba859fa
-  sourceRevision: kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8c0f71dedf4c4ebaf0fac1a5912d27b1bc4ffc54666f900f93b05c1e81595c0d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8c0f71dedf4c4ebaf0fac1a5912d27b1bc4ffc54666f900f93b05c1e81595c0d
-  rationale: 'Editorial PR #120: concise, action-first, zero-filler mnemonic rewrite on 打.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 91e84c5fd80feee89d9b5b01396de53cbe4e9542becc33d399b745bf66dbdbda
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8c0f71dedf4c4ebaf0fac1a5912d27b1bc4ffc54666f900f93b05c1e81595c0d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8c0f71dedf4c4ebaf0fac1a5912d27b1bc4ffc54666f900f93b05c1e81595c0d
+  rationale: Restores the struck object ('on the bell') to link 'hand' and 'city block' to 'strike' in 14 vivid
+    words.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-identity-snapshot
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
   targetSelector: character[literal='打']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-6253
@@ -53,4 +55,4 @@ story:
     authoredForm: 丁
     crosswalk: null
   fiction: true
-  textRevision: e4a8e775f03e438d2a85aa61f046554280452adbe3cc835d1d373cd876ec1d53
+  textRevision: f0de9a50546a59f82848e664ae2347728bb7434af0c38b026606a34ea870642b

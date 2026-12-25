@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 闇
   codepoint: U+95C7
-revision: 729a6849b02c32623ca91006cc030ff281aa925361701f1a871c259828cece01
-localizedRevision: 63d2597cc1d3dda9dbf5448f70efcbc7fb421334ab5e4888b043214ea28c70ca
+revision: f62e0d5e3de021d341c4345295f2860bd37e1c66c5d399ada1d1ab4eae7d33ed
+localizedRevision: 7e18f159c2ef66359a4c2d838db2192f6b7016e4b2ce742a0c5941ccddfca15f
 status: approved
-claimText: When the heavy gate slams shut, the hall starts to get dark around one clinking sound.
+claimText: Slam the heavy gate shut and one faint sound echoes inside pitch gloom.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='闇']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='闇']/reading_meaning/rmgroup[1]/meaning[2]
 - reference: kanjivg-95c7
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,18 +29,19 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:095c7-g4; strokes=kvg:095c7-s10,kvg:095c7-s11,kvg:095c7-s12,kvg:095c7-s13,kvg:095c7-s14,kvg:095c7-s15,kvg:095c7-s16,kvg:095c7-s17,kvg:095c7-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #124)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 729a6849b02c32623ca91006cc030ff281aa925361701f1a871c259828cece01
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: f62e0d5e3de021d341c4345295f2860bd37e1c66c5d399ada1d1ab4eae7d33ed
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4496f02a4be75d711a12d0cf7a694ae5a6b1db1276e08762f484f144b7563318|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4496f02a4be75d711a12d0cf7a694ae5a6b1db1276e08762f484f144b7563318
-  rationale: 'Editorial PR #124: concise, action-first, zero-filler mnemonic rewrite on 闇.'
+  rationale: Links gate and sound vividly while updating the ending from dark to match the gloom gloss.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='闇']/reading_meaning/rmgroup[1]/meaning[1]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='闇']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-95c7
     occurrence: kvg:095c7-g1
@@ -53,4 +54,4 @@ story:
     authoredForm: 音
     crosswalk: null
   fiction: true
-  textRevision: 63d2597cc1d3dda9dbf5448f70efcbc7fb421334ab5e4888b043214ea28c70ca
+  textRevision: 7e18f159c2ef66359a4c2d838db2192f6b7016e4b2ce742a0c5941ccddfca15f

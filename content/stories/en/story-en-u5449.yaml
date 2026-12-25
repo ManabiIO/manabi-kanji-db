@@ -5,23 +5,22 @@ subject:
   type: character
   literal: 呉
   codepoint: U+5449
-revision: ffb5a438c8fb0b13f9c53d24c243b6a7bde2b72543fe5f67938856b362836b9d
-localizedRevision: db098197cb266528d5c711d0326ab503de5716b46aad31ff265fdc02678e3c1c
+revision: 87020a85afa9dc2c4c1accef0221560aa26191ee7d2c8d9c6506d3ee37d3f4fc
+localizedRevision: 0a722ba851f0bb7cdb4cd3fc267b4c3aa5c66d773af99bd26889be6e5be02d1e
 status: approved
-claimText: A hungry toddler’s mouth gapes eagerly while his sister peels a ripe tangerine, counts out its eight
-  segments, and gives him every one.
+claimText: Each boasting mouth counts eight harbor barges guarding the kingdom of Wu.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='呉']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='呉']/reading_meaning/rmgroup[1]/meaning[3]
 - reference: kanjivg-5449
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -30,19 +29,20 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05449-g4; strokes=kvg:05449-s6,kvg:05449-s7
+translationOf: null
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (independent-pass309-reviewer)
-  reviewedAt: '2026-12-17'
-  claimRevision: ffb5a438c8fb0b13f9c53d24c243b6a7bde2b72543fe5f67938856b362836b9d
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 87020a85afa9dc2c4c1accef0221560aa26191ee7d2c8d9c6506d3ee37d3f4fc
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:33e190420feb6ba61a9c5081c2d9bd681cb7b5191bfa98778d46e31cdb2e27c0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:33e190420feb6ba61a9c5081c2d9bd681cb7b5191bfa98778d46e31cdb2e27c0
-  rationale: 'Independently reviewed and approved (pass 309): locking Grade-3 Jōyō 開 open/opens/opened/opening/openly
-    (+5 words -> 1,671 single + 143 multi-word = 1,814 guard) on 呉.'
+  rationale: Correctly restores 'kingdom of Wu' over the wrong sense in beforeText while keeping 'mouth' and 'eight'
+    active and clear.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='呉']/reading_meaning/rmgroup[1]/meaning[1]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='呉']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-5449
     occurrence: kvg:05449-g2
@@ -55,4 +55,4 @@ story:
     authoredForm: 八
     crosswalk: null
   fiction: true
-  textRevision: db098197cb266528d5c711d0326ab503de5716b46aad31ff265fdc02678e3c1c
+  textRevision: 0a722ba851f0bb7cdb4cd3fc267b4c3aa5c66d773af99bd26889be6e5be02d1e

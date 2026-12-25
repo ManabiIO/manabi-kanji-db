@@ -5,19 +5,19 @@ subject:
   type: character
   literal: 時
   codepoint: U+6642
-revision: a4c3bc5561a7ee9f9d801b0c1fd5f7def352e96bb81dfd97d992789488e3551b
+revision: 4fe3fea511c2b952a45032af16015de8c5b07babcae0cd344163e2615abe428f
 localizedRevision: 9ccfa45ce45271b5f89efb23c4c1a836a120aa2f74e0a706cb8b895d97735f1f
 status: approved
 claimText: When the sun hits the temple bell, everyone knows what time it is.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex agent /root/stories
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-identity-snapshot
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
   selector: character[literal='時']/reading_meaning/rmgroup[1]/meaning[1]
@@ -29,17 +29,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06642-g2; strokes=kvg:06642-s10,kvg:06642-s5,kvg:06642-s6,kvg:06642-s7,kvg:06642-s8,kvg:06642-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #119)'
-  reviewedAt: '2026-12-18'
-  claimRevision: a4c3bc5561a7ee9f9d801b0c1fd5f7def352e96bb81dfd97d992789488e3551b
-  sourceRevision: kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:60cf47d21e23a15ac8f9c83603e1789be9a3a4e37371f8f5290b0f170973ec6d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:60cf47d21e23a15ac8f9c83603e1789be9a3a4e37371f8f5290b0f170973ec6d
-  rationale: 'Editorial PR #119: concise, action-first, zero-filler mnemonic rewrite on 時.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 4fe3fea511c2b952a45032af16015de8c5b07babcae0cd344163e2615abe428f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:60cf47d21e23a15ac8f9c83603e1789be9a3a4e37371f8f5290b0f170973ec6d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:60cf47d21e23a15ac8f9c83603e1789be9a3a4e37371f8f5290b0f170973ec6d
+  rationale: Unchanged crisp sentence connects sun and temple bell directly to time.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-identity-snapshot
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
   targetSelector: character[literal='時']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-6642

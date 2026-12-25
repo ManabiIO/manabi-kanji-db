@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u79be
-revision: 3ed8a25d157e08df85e56eb938666c840f434be4620059376010fc5ecd211b5e
+revision: 64a007816058ceede7cdab9363c34e45159e65fe11a9dd843b9618a957e13ff9
 localizedRevision: 3ed8a25d157e08df85e56eb938666c840f434be4620059376010fc5ecd211b5e
 status: approved
 claimText: grain
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-79cb
@@ -24,11 +24,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:079cb-g1; strokes=kvg:079cb-s1,kvg:079cb-s2,kvg:079cb-s3,kvg:079cb-s4,kvg:079cb-s5
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=174; Radical=⽲ (U+2F72); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: 3ed8a25d157e08df85e56eb938666c840f434be4620059376010fc5ecd211b5e
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:23babbf0a3a699a3cd39a7430114dd8719ef39ba1080c76047f9dc2a3deb20be|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:23babbf0a3a699a3cd39a7430114dd8719ef39ba1080c76047f9dc2a3deb20be
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 64a007816058ceede7cdab9363c34e45159e65fe11a9dd843b9618a957e13ff9
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:23babbf0a3a699a3cd39a7430114dd8719ef39ba1080c76047f9dc2a3deb20be|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:23babbf0a3a699a3cd39a7430114dd8719ef39ba1080c76047f9dc2a3deb20be
+  rationale: Confirmed 'grain' matches Kanji Alive row 174 (U+2F72, 'grain') for 禾 (kanjivg-79cb, kanjivg-79cb),
+    is concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project across classical
+    radical occurrences.

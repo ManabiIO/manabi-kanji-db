@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 浅
   codepoint: U+6D45
-revision: c324fe9e136ce41583464e9608b4dfb37bb507caf34d9e4fde08aa7210be373f
-localizedRevision: 9fb955356df33a181c79c19e93c45004736a44a2b7f1537697ee836312581c0b
+revision: 864025f5479e46923cd9603066f567c54dd5e98667f7cdaaff228866e9eb7ea0
+localizedRevision: 049988dbe56c0ba443ce002914497982c16e9561d80e77b481e6962d04221d89
 status: approved
-claimText: Wooden barges scrape their hulls with hull damage because the low-tide water is too shallow.
+claimText: Low water leaves hulls scraping grit with costly damage wherever bays run shallow.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +29,15 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06d45-g2; strokes=kvg:06d45-s4,kvg:06d45-s5,kvg:06d45-s6,kvg:06d45-s7,kvg:06d45-s8,kvg:06d45-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #128)'
-  reviewedAt: '2026-12-18'
-  claimRevision: c324fe9e136ce41583464e9608b4dfb37bb507caf34d9e4fde08aa7210be373f
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 864025f5479e46923cd9603066f567c54dd5e98667f7cdaaff228866e9eb7ea0
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:977381211e6fcb025cb8bf1c2e2ba12cc462ddcf5a3ba9140c91b7d1242d17bd|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:977381211e6fcb025cb8bf1c2e2ba12cc462ddcf5a3ba9140c91b7d1242d17bd
-  rationale: 'Editorial PR #128: from-scratch rewrite on 浅 stripping participial slop, filler, and clunky labels.'
+  rationale: Improves phrasing over the prior draft by dropping repetitive 'hull damage' while linking low water
+    and damage to shallow bays.
 story:
   locale: en
   originality: original
@@ -50,7 +52,11 @@ story:
   - structure: kv-6d45
     occurrence: kvg:06d45-g2
     labelClaim: visual-u6214-damage
-    authoredForm: 戋
-    crosswalk: null
+    authoredForm: 戔
+    crosswalk:
+      fromCodepoint: U+620B
+      toCodepoint: U+6214
+      sourceAttribute: original
+      reference: kanjivg-6d45
   fiction: true
-  textRevision: 9fb955356df33a181c79c19e93c45004736a44a2b7f1537697ee836312581c0b
+  textRevision: 049988dbe56c0ba443ce002914497982c16e9561d80e77b481e6962d04221d89

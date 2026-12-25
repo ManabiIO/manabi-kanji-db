@@ -5,19 +5,19 @@ subject:
   type: character
   literal: 貨
   codepoint: U+8CA8
-revision: da1e9760110148794de6d52146952ddfb481d9f0da1b5649057e2ba3f462178a
-localizedRevision: 47c39eef93788188aa71a4accb990579670709e512fa368d3f42061e7a3ca6ec
+revision: 88a77d012006c94b5f081eaa251ecf15fe7e1bc259b7e6c92b4e367c2ef9b98f
+localizedRevision: 985cf3768ac391f71b714ef675fd3abc24e21e594813c5c48ea74edab5f6eba9
 status: approved
-claimText: During the voyage, plain shells change into luxury freight on the dock.
+claimText: Traders watch plain shell cargo change into luxury freight during the voyage.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-identity-snapshot
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
   selector: character[literal='貨']/reading_meaning/rmgroup[1]/meaning[1]
@@ -29,17 +29,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08ca8-g4; strokes=kvg:08ca8-s10,kvg:08ca8-s11,kvg:08ca8-s5,kvg:08ca8-s6,kvg:08ca8-s7,kvg:08ca8-s8,kvg:08ca8-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #128)'
-  reviewedAt: '2026-12-18'
-  claimRevision: da1e9760110148794de6d52146952ddfb481d9f0da1b5649057e2ba3f462178a
-  sourceRevision: kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5836724df089937275c1c18fb7605b922fe35bad559fb2c0346e2df74a789496|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5836724df089937275c1c18fb7605b922fe35bad559fb2c0346e2df74a789496
-  rationale: 'Editorial PR #128: from-scratch rewrite on 貨 stripping participial slop, filler, and clunky labels.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 88a77d012006c94b5f081eaa251ecf15fe7e1bc259b7e6c92b4e367c2ef9b98f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5836724df089937275c1c18fb7605b922fe35bad559fb2c0346e2df74a789496|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5836724df089937275c1c18fb7605b922fe35bad559fb2c0346e2df74a789496
+  rationale: Replaces 'aboard the voyage' with idiomatic 'during the voyage' while keeping shell, change, and freight.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-identity-snapshot
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
   targetSelector: character[literal='貨']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-8ca8
@@ -53,4 +54,4 @@ story:
     authoredForm: 貝
     crosswalk: null
   fiction: true
-  textRevision: 47c39eef93788188aa71a4accb990579670709e512fa368d3f42061e7a3ca6ec
+  textRevision: 985cf3768ac391f71b714ef675fd3abc24e21e594813c5c48ea74edab5f6eba9

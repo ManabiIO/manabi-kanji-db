@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 惧
   codepoint: U+60E7
-revision: be8e06eb2f855cccce20e65ec75d2546e7793d6ce519fb80f53c03f93d2997ad
-localizedRevision: ee95a90a476f0390b6ca3c9388067ceaf537c2cefb85e13f3cfbeabba9c5b7e5
+revision: 9a5d00ec942f3548fb55b800e4b95368035721e9a51b811e657f14fb66d57101
+localizedRevision: e3ae3da624e366d1c28980e2e30f9b6f0cb132f6edbd71f7a2e079c4458f215f
 status: approved
-claimText: When the dentist lifts a whirring tool toward the chair, the patient’s heart sinks with cold dread.
+claimText: When the dentist lifts a tool, your heart sinks with dread.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:060e7-g2; strokes=kvg:060e7-s10,kvg:060e7-s11,kvg:060e7-s4,kvg:060e7-s5,kvg:060e7-s6,kvg:060e7-s7,kvg:060e7-s8,kvg:060e7-s9
+translationOf: null
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (f0d11b40)
-  reviewedAt: '2026-12-14'
-  claimRevision: be8e06eb2f855cccce20e65ec75d2546e7793d6ce519fb80f53c03f93d2997ad
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 9a5d00ec942f3548fb55b800e4b95368035721e9a51b811e657f14fb66d57101
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa01139ba86e9a73a7e7f3e2e10e4f808689d5bcfa45aeace128ddc777adb993|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fa01139ba86e9a73a7e7f3e2e10e4f808689d5bcfa45aeace128ddc777adb993
-  rationale: 'Independently reviewed and approved (pass 37): upgraded component cues (5/11 -> 11/11 strokes) and
-    prose clarity.'
+  rationale: Lifting a dentist's tool makes the heart sink with dread, hitting both cues concisely.
 story:
   locale: en
   originality: original
@@ -46,12 +46,16 @@ story:
   - structure: kv-60e7
     occurrence: kvg:060e7-g1
     labelClaim: visual-u5fc3-heart
-    authoredForm: 忄
-    crosswalk: null
+    authoredForm: 心
+    crosswalk:
+      fromCodepoint: U+5FC4
+      toCodepoint: U+5FC3
+      sourceAttribute: original
+      reference: kanjivg-60e7
   - structure: kv-60e7
     occurrence: kvg:060e7-g2
     labelClaim: visual-u5177-tool
     authoredForm: 具
     crosswalk: null
   fiction: true
-  textRevision: ee95a90a476f0390b6ca3c9388067ceaf537c2cefb85e13f3cfbeabba9c5b7e5
+  textRevision: e3ae3da624e366d1c28980e2e30f9b6f0cb132f6edbd71f7a2e079c4458f215f

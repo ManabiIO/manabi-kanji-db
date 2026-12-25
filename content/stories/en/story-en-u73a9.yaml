@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 玩
   codepoint: U+73A9
-revision: 4703b3edc1dedf69d0541ef5d62726d97a5336cd502b4ee2ec900bd02616e9c3
-localizedRevision: 7e5920efd630678d8b3d8a2ade37aff25e1dbf881f1aed1b5523794f9419fccd
+revision: 1fd2cfc590ec23adab037999426d5135ee9d81542b10b84e702db9d63987614c
+localizedRevision: 8fbc34fe5ffc93a2badca0fbea04b8ee4a51319beccef52179e7d103b505b833
 status: approved
-claimText: This game’s origin goes back centuries. Roll a jade marble to play.
+claimText: Kids trace the origin of a carved jade trinket, rolling it around to play.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:073a9-g2; strokes=kvg:073a9-s5,kvg:073a9-s6,kvg:073a9-s7,kvg:073a9-s8
+translationOf: null
 review:
   state: approved
-  reviewer: OpenAI Codex agent (kanji database review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 4703b3edc1dedf69d0541ef5d62726d97a5336cd502b4ee2ec900bd02616e9c3
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 1fd2cfc590ec23adab037999426d5135ee9d81542b10b84e702db9d63987614c
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fe1f754eb3c23b42cb10f79694a6247e7abb7f6a1bb28d125c6f42a75932d077|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fe1f754eb3c23b42cb10f79694a6247e7abb7f6a1bb28d125c6f42a75932d077
-  rationale: Copyedited from 54ae537b. The marbles turn the game into an action and keep origin tied to
-    the game.
+  rationale: Combines origin and jade in a natural rolling-trinket scene for 'play'.
 story:
   locale: en
   originality: original
@@ -46,12 +46,16 @@ story:
   - structure: kv-73a9
     occurrence: kvg:073a9-g1
     labelClaim: visual-u7389-jade
-    authoredForm: 王
-    crosswalk: null
+    authoredForm: 玉
+    crosswalk:
+      fromCodepoint: U+738B
+      toCodepoint: U+7389
+      sourceAttribute: original
+      reference: kanjivg-73a9
   - structure: kv-73a9
     occurrence: kvg:073a9-g2
     labelClaim: visual-u5143-origin
     authoredForm: 元
     crosswalk: null
   fiction: true
-  textRevision: 7e5920efd630678d8b3d8a2ade37aff25e1dbf881f1aed1b5523794f9419fccd
+  textRevision: 8fbc34fe5ffc93a2badca0fbea04b8ee4a51319beccef52179e7d103b505b833

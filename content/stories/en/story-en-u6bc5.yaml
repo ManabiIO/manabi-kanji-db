@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 毅
   codepoint: U+6BC5
-revision: 43a8e9b15f0a818e30d16cdbdccab97d306fa9c0dc167bdc0e0961f531aba392
-localizedRevision: 64568b13460a4007103d9f88ed86bdfabc51e5d24ea50b50ec1c6cf16dd4c6e9
+revision: 5105dcb0e6589c49bdfd258ef12095e58a4b268603b1bf530908f75d8c3cc5a3
+localizedRevision: f9b5cc31cd687d979ea668c629a5d7f186d0fbdae74e4be45f4d8f085abd5ba7
 status: approved
-claimText: The actor stands tall and hoists the heavy stage pike with one arm to prove how strong he is.
+claimText: 'Guards slam a lid and stop a charging pig with a pike: strong.'
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,18 +24,27 @@ evidence:
 - reference: kanjivg-6bc5
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:06bc5-g2; strokes=kvg:06bc5-s1,kvg:06bc5-s2,kvg:06bc5-s3,kvg:06bc5-s4,kvg:06bc5-s5
+  selector: kvg:06bc5-g3; strokes=kvg:06bc5-s1,kvg:06bc5-s2
 - reference: kanjivg-6bc5
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:06bc5-g5; strokes=kvg:06bc5-s5
+- reference: kanjivg-6bc5
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:06bc5-g6; strokes=kvg:06bc5-s10,kvg:06bc5-s11,kvg:06bc5-s6,kvg:06bc5-s7,kvg:06bc5-s8,kvg:06bc5-s9
+- reference: kanjivg-6bc5
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
   selector: kvg:06bc5-g7; strokes=kvg:06bc5-s12,kvg:06bc5-s13,kvg:06bc5-s14,kvg:06bc5-s15
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #132)'
-  reviewedAt: '2026-12-19'
-  claimRevision: 43a8e9b15f0a818e30d16cdbdccab97d306fa9c0dc167bdc0e0961f531aba392
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b869c8a5e4b1dfd7e2899861714d4c9d4abd64b120d385c457fc141aa0fd33f4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b869c8a5e4b1dfd7e2899861714d4c9d4abd64b120d385c457fc141aa0fd33f4
-  rationale: 'Editorial PR #132: deep Jōyō polish and multi-defect Jinmeiyō rebuild on 毅.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 5105dcb0e6589c49bdfd258ef12095e58a4b268603b1bf530908f75d8c3cc5a3
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b869c8a5e4b1dfd7e2899861714d4c9d4abd64b120d385c457fc141aa0fd33f4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b869c8a5e4b1dfd7e2899861714d4c9d4abd64b120d385c457fc141aa0fd33f4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b869c8a5e4b1dfd7e2899861714d4c9d4abd64b120d385c457fc141aa0fd33f4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b869c8a5e4b1dfd7e2899861714d4c9d4abd64b120d385c457fc141aa0fd33f4
+  rationale: Adds beforeText's missing lid and pig cues alongside pike in an active scene cueing strong.
 story:
   locale: en
   originality: original
@@ -43,9 +52,19 @@ story:
   targetSelector: character[literal='毅']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-6bc5
-    occurrence: kvg:06bc5-g2
-    labelClaim: visual-u7acb-ka-radical
-    authoredForm: 立
+    occurrence: kvg:06bc5-g3
+    labelClaim: visual-u4ea0-lid
+    authoredForm: 亠
+    crosswalk: null
+  - structure: kv-6bc5
+    occurrence: kvg:06bc5-g5
+    labelClaim: visual-u8c55-pig
+    authoredForm: 豕
+    crosswalk: null
+  - structure: kv-6bc5
+    occurrence: kvg:06bc5-g6
+    labelClaim: visual-u8c55-pig
+    authoredForm: 豕
     crosswalk: null
   - structure: kv-6bc5
     occurrence: kvg:06bc5-g7
@@ -53,4 +72,4 @@ story:
     authoredForm: 殳
     crosswalk: null
   fiction: true
-  textRevision: 64568b13460a4007103d9f88ed86bdfabc51e5d24ea50b50ec1c6cf16dd4c6e9
+  textRevision: f9b5cc31cd687d979ea668c629a5d7f186d0fbdae74e4be45f4d8f085abd5ba7

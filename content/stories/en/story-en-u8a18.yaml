@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 記
   codepoint: U+8A18
-revision: 7fc5ed1b63a704d88b6b631813df8e661a4c428bc8f156a7e3450ed3104680e4
-localizedRevision: 334ebe34d4b259f7d6b75db29d9882d617ff9198af3630e4421ba9cb7796bac1
+revision: ff3f0e5e0915fff64cc9b00b3eaa6ca92d6cf3fb4aadbb6b7c27c098185fe11f
+localizedRevision: 23651734f082a1324d13e9938d89527e5ab696c8a1d45b965e880929daa229c5
 status: approved
-claimText: Jot down one honest word a night so your future self has a true record.
+claimText: Each evening, jot down one word so your self keeps an exact account.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanji-alive-meaning-u8a18
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: ka_data.csv[kanji='記']/kmeaning
+  selector: character[literal='記']/reading_meaning/rmgroup[1]/meaning[2]
 - reference: kanjivg-8a18
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,19 +29,19 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08a18-g3; strokes=kvg:08a18-s10,kvg:08a18-s8,kvg:08a18-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #126)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 7fc5ed1b63a704d88b6b631813df8e661a4c428bc8f156a7e3450ed3104680e4
-  sourceRevision: kanji-alive-scoped-kmeaning:966def0104648e83c3f95538c414c4862cba1bbf:7b463876a0837bfb1f754a4e1bec43617b62f92b9839bbdf060d6ad0d8dbaf65|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c23eb8296df406028601d1866b23769a4f1480e2f684433135ce2018fddea45d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c23eb8296df406028601d1866b23769a4f1480e2f684433135ce2018fddea45d
-  rationale: 'Editorial PR #126: from-scratch mnemonic rewrite on 記 with upgraded cue labels and primary learner
-    meaning.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: ff3f0e5e0915fff64cc9b00b3eaa6ca92d6cf3fb4aadbb6b7c27c098185fe11f
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c23eb8296df406028601d1866b23769a4f1480e2f684433135ce2018fddea45d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c23eb8296df406028601d1866b23769a4f1480e2f684433135ce2018fddea45d
+  rationale: Word and self appear positively and causally in a concise active sentence cleanly targeting account.
 story:
   locale: en
   originality: original
-  targetReference: kanji-alive-meaning-u8a18
-  targetSelector: ka_data.csv[kanji='記']/kmeaning
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='記']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-8a18
     occurrence: kvg:08a18-g1
@@ -54,4 +54,4 @@ story:
     authoredForm: 己
     crosswalk: null
   fiction: true
-  textRevision: 334ebe34d4b259f7d6b75db29d9882d617ff9198af3630e4421ba9cb7796bac1
+  textRevision: 23651734f082a1324d13e9938d89527e5ab696c8a1d45b965e880929daa229c5

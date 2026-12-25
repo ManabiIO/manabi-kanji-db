@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 袁
   codepoint: U+8881
-revision: 5db7275621caadbf317c06dcc1109f51b5a3e0a9be83a261b529b019d7d819d8
-localizedRevision: 056b15678c2293a6ef11eb09796d811e8d52146e4663c129f2b186ce23e6e656
+revision: 7187aa163d8b6675cfccbdcb7e1c42de20a82ead667db1ac405dd878319c2786
+localizedRevision: cc7e3badee44ef621b54e695f3b851d68d1de3e02229a5d316775f82972d6a2f
 status: approved
-claimText: My mouth falls open. My long kimono drags through the soil!
+claimText: My mouth falls open when billowing clothing trails past like a long kimono.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,19 +24,24 @@ evidence:
 - reference: kanjivg-8881
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08881-g1; strokes=kvg:08881-s1,kvg:08881-s2,kvg:08881-s3
+  selector: kvg:08881-g2; strokes=kvg:08881-s3
 - reference: kanjivg-8881
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:08881-g5; strokes=kvg:08881-s4,kvg:08881-s5,kvg:08881-s6
+- reference: kanjivg-8881
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:08881-g6; strokes=kvg:08881-s10,kvg:08881-s7,kvg:08881-s8,kvg:08881-s9
+translationOf: null
 review:
   state: approved
-  reviewer: OpenAI Codex agent (kanji database review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 5db7275621caadbf317c06dcc1109f51b5a3e0a9be83a261b529b019d7d819d8
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a0fad22277a98e741c3ae60942f23f89deb04fcf1b3653734801203d11a2a20f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a0fad22277a98e741c3ae60942f23f89deb04fcf1b3653734801203d11a2a20f
-  rationale: Condensed the scene in 1e5fb20f. A trailing hem explains the dirt. Contrast the short action
-    of spitting in 吐.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 7187aa163d8b6675cfccbdcb7e1c42de20a82ead667db1ac405dd878319c2786
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a0fad22277a98e741c3ae60942f23f89deb04fcf1b3653734801203d11a2a20f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a0fad22277a98e741c3ae60942f23f89deb04fcf1b3653734801203d11a2a20f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a0fad22277a98e741c3ae60942f23f89deb04fcf1b3653734801203d11a2a20f
+  rationale: Mouth and clothing (for the split wrapping radical) combine naturally in a vivid active sentence targeting
+    long kimono.
 story:
   locale: en
   originality: original
@@ -44,14 +49,19 @@ story:
   targetSelector: character[literal='袁']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-8881
-    occurrence: kvg:08881-g1
-    labelClaim: visual-u571f-soil
-    authoredForm: 土
+    occurrence: kvg:08881-g2
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衣
     crosswalk: null
   - structure: kv-8881
     occurrence: kvg:08881-g5
     labelClaim: visual-u53e3-mouth
     authoredForm: 口
     crosswalk: null
+  - structure: kv-8881
+    occurrence: kvg:08881-g6
+    labelClaim: visual-u8863-radical-cue
+    authoredForm: 衣
+    crosswalk: null
   fiction: true
-  textRevision: 056b15678c2293a6ef11eb09796d811e8d52146e4663c129f2b186ce23e6e656
+  textRevision: cc7e3badee44ef621b54e695f3b851d68d1de3e02229a5d316775f82972d6a2f

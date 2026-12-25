@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u4eba
-revision: 35805d066410178f6b2774191725009d667ed2ec5527bf9d8da49a3e44a274b7
+revision: 34e199e9f6f4b61182c080d570d836d27504254ebf351b95c769179e98915183
 localizedRevision: 35805d066410178f6b2774191725009d667ed2ec5527bf9d8da49a3e44a274b7
 status: approved
 claimText: person
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-9583
@@ -24,11 +24,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:09583-g4; strokes=kvg:09583-s10,kvg:09583-s9
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=12; Radical=⼈ (U+2F08); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: 35805d066410178f6b2774191725009d667ed2ec5527bf9d8da49a3e44a274b7
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4d091b264995e4ea542129ebf6488c854bd64918a68ca298965f41a5c2bdee20|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4d091b264995e4ea542129ebf6488c854bd64918a68ca298965f41a5c2bdee20
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 34e199e9f6f4b61182c080d570d836d27504254ebf351b95c769179e98915183
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4d091b264995e4ea542129ebf6488c854bd64918a68ca298965f41a5c2bdee20|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4d091b264995e4ea542129ebf6488c854bd64918a68ca298965f41a5c2bdee20
+  rationale: Confirmed 'person' matches Kanji Alive row 12 (U+2F08, 'person') for 人 (kanjivg-9583, kanjivg-9583),
+    is concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project across classical
+    radical occurrences.

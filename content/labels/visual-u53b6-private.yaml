@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u53b6
-revision: 0d1269fad7842960636d4de563727d14d97debb8d3d2f39a037eaaa66fbf6290
+revision: 56fa6f15b576c81868546149ce9d31668abfe4e782b17da519919256d94f1b75
 localizedRevision: 0d1269fad7842960636d4de563727d14d97debb8d3d2f39a037eaaa66fbf6290
 status: approved
 claimText: private
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-6255
@@ -24,11 +24,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:06255-g2; strokes=kvg:06255-s4,kvg:06255-s5
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=36; Radical=⼛ (U+2F1B); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: 0d1269fad7842960636d4de563727d14d97debb8d3d2f39a037eaaa66fbf6290
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3dd362b06e9af798535f97958ec8cfef2c07a50ee481e2ab9a0572c4ce278d59|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3dd362b06e9af798535f97958ec8cfef2c07a50ee481e2ab9a0572c4ce278d59
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 56fa6f15b576c81868546149ce9d31668abfe4e782b17da519919256d94f1b75
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3dd362b06e9af798535f97958ec8cfef2c07a50ee481e2ab9a0572c4ce278d59|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3dd362b06e9af798535f97958ec8cfef2c07a50ee481e2ab9a0572c4ce278d59
+  rationale: Confirmed 'private' matches Kanji Alive row 36 (U+2F1B, 'private, Katakana Mu') for 厶 (kanjivg-6255,
+    kanjivg-6255), is concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project
+    across classical radical occurrences.

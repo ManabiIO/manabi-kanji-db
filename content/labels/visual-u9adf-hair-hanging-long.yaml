@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u9adf
-revision: 2e0bbde9fc1be7445f883f87180b3fd655e767e35e933a0b8f377c83ab282700
+revision: 6939dce86c0595c4c01bd60d85957e89d7624ae687aeb2b8ac5af5aedf8f6fb3
 localizedRevision: 2e0bbde9fc1be7445f883f87180b3fd655e767e35e933a0b8f377c83ab282700
 status: approved
 claimText: long hair
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex mnemonic editor
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-12'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-9aed
@@ -24,11 +24,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:09aed-g1; strokes=kvg:09aed-s1,kvg:09aed-s10,kvg:09aed-s2,kvg:09aed-s3,kvg:09aed-s4,kvg:09aed-s5,kvg:09aed-s6,kvg:09aed-s7,kvg:09aed-s8,kvg:09aed-s9
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=291; Radical=⾽ (U+2FBD); columns=Meaning
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #128)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 2e0bbde9fc1be7445f883f87180b3fd655e767e35e933a0b8f377c83ab282700
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3792a29becd2f973149b1e30bf38142eb261792a7e5b0cf51f38409dd1bc2c32|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3792a29becd2f973149b1e30bf38142eb261792a7e5b0cf51f38409dd1bc2c32
-  rationale: 'Editorial PR #128: shorten wordy ''hair hanging long'' cue on 髟 to natural ''long hair'' across all
-    7 referencing stories.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 6939dce86c0595c4c01bd60d85957e89d7624ae687aeb2b8ac5af5aedf8f6fb3
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3792a29becd2f973149b1e30bf38142eb261792a7e5b0cf51f38409dd1bc2c32|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3792a29becd2f973149b1e30bf38142eb261792a7e5b0cf51f38409dd1bc2c32
+  rationale: Confirmed 'long hair' matches Kanji Alive row 291 (U+2FBD, 'long hair') for 髟 (kanjivg-9aed, kanjivg-9aed),
+    is concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project across classical
+    radical occurrences.

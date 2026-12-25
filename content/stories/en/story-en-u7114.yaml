@@ -5,23 +5,22 @@ subject:
   type: character
   literal: 焔
   codepoint: U+7114
-revision: 6ef0d9402565bbc90496c712a599c3c45289446b865b1bd3c51334902387b025
-localizedRevision: 91c8d9b764a73245bcc9fb38ce0adb1fff456a30bc72846140085fd647aa7acb
+revision: 7f633acd7da2a25fe649c7df5262a9db91972e2a474ff36cce90d21efa3ced00
+localizedRevision: 801060d880d19d7b52733b0c2575fd2c30af55110fb45b2b52b1a9d7b5ebbd3e
 status: approved
-claimText: Suspending an antique kettle from old times in an iron sling over the hearth fire sends a vivid flame
-  leaping up the flue.
+claimText: A kettle from old times tips out of its sling, feeding fire into a blaze.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-16'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='焔']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='焔']/reading_meaning/rmgroup[1]/meaning[2]
 - reference: kanjivg-7114
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -34,18 +33,19 @@ evidence:
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:07114-g5; strokes=kvg:07114-s10,kvg:07114-s11,kvg:07114-s7,kvg:07114-s8,kvg:07114-s9
+translationOf: null
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (independent-pass154-reviewer)
-  reviewedAt: '2026-12-16'
-  claimRevision: 6ef0d9402565bbc90496c712a599c3c45289446b865b1bd3c51334902387b025
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 7f633acd7da2a25fe649c7df5262a9db91972e2a474ff36cce90d21efa3ced00
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:17688094fb7b400045a7e1c4997ea02341d0a3ef1d0d8773b3c51c9d15ecae13|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:17688094fb7b400045a7e1c4997ea02341d0a3ef1d0d8773b3c51c9d15ecae13|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:17688094fb7b400045a7e1c4997ea02341d0a3ef1d0d8773b3c51c9d15ecae13
-  rationale: 'Independently reviewed and approved (pass 154): refined cues and prose for 焔 (flame).'
+  rationale: Active causal sentence uniting old times, sling, and fire directly into a 'blaze'.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='焔']/reading_meaning/rmgroup[1]/meaning[1]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='焔']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-7114
     occurrence: kvg:07114-g1
@@ -55,12 +55,16 @@ story:
   - structure: kv-7114
     occurrence: kvg:07114-g3
     labelClaim: visual-u52f9-stroke-cue
-    authoredForm: 𠂊
-    crosswalk: null
+    authoredForm: 勹
+    crosswalk:
+      fromCodepoint: U+2008A
+      toCodepoint: U+52F9
+      sourceAttribute: original
+      reference: kanjivg-7114
   - structure: kv-7114
     occurrence: kvg:07114-g5
     labelClaim: visual-u65e7-old-times
     authoredForm: 旧
     crosswalk: null
   fiction: true
-  textRevision: 91c8d9b764a73245bcc9fb38ce0adb1fff456a30bc72846140085fd647aa7acb
+  textRevision: 801060d880d19d7b52733b0c2575fd2c30af55110fb45b2b52b1a9d7b5ebbd3e

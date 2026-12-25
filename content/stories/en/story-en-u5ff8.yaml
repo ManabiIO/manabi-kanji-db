@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 忸
   codepoint: U+5FF8
-revision: 4b1bceef6b71a9d101beb09882a9f719c07462f11728628c5bce1292e8035353
-localizedRevision: 5353f08a3573d9c979807314da0f00c2585bcfdb2a67253a31807e68fa9890fb
+revision: 59346462b6e2cf595fd9ba62a209b9bae8e915a05c2d8254341e48189f699d3f
+localizedRevision: e379c149fc4b7aec22770de50c73d44a728d106ef421684426ae7cd63c3c5ca6
 status: approved
-claimText: Stubborn as the zodiac ox, the proud merchant refused to admit his blunder until his own heart ached
-  with shame.
+claimText: Your stubborn zodiac ox breaks the fence, filling your heart with shame.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:05ff8-g2; strokes=kvg:05ff8-s4,kvg:05ff8-s5,kvg:05ff8-s6,kvg:05ff8-s7
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #113)'
-  reviewedAt: '2026-12-17'
-  claimRevision: 4b1bceef6b71a9d101beb09882a9f719c07462f11728628c5bce1292e8035353
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 59346462b6e2cf595fd9ba62a209b9bae8e915a05c2d8254341e48189f699d3f
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fde1b59d08c873a0b500d510ff0b9f726dbcfc1e05582e5930d2f3af7cd65f3d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fde1b59d08c873a0b500d510ff0b9f726dbcfc1e05582e5930d2f3af7cd65f3d
-  rationale: 'Editorial PR #113 — sample #2 quality fixes & zodiac label shortening on 忸.'
+  rationale: Clear active sentence pairs zodiac ox and heart causally to cue shame cleanly.
 story:
   locale: en
   originality: original
@@ -46,12 +46,16 @@ story:
   - structure: kv-5ff8
     occurrence: kvg:05ff8-g1
     labelClaim: visual-u5fc3-heart
-    authoredForm: 忄
-    crosswalk: null
+    authoredForm: 心
+    crosswalk:
+      fromCodepoint: U+5FC4
+      toCodepoint: U+5FC3
+      sourceAttribute: original
+      reference: kanjivg-5ff8
   - structure: kv-5ff8
     occurrence: kvg:05ff8-g2
     labelClaim: visual-u4e11-ox-zodiac
     authoredForm: 丑
     crosswalk: null
   fiction: true
-  textRevision: 5353f08a3573d9c979807314da0f00c2585bcfdb2a67253a31807e68fa9890fb
+  textRevision: e379c149fc4b7aec22770de50c73d44a728d106ef421684426ae7cd63c3c5ca6

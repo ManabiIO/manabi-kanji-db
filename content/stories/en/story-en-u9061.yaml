@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 遡
   codepoint: U+9061
-revision: 1e4857a5bd5f231c593f6b5139b4041dfcd74305679182c19cfe2b6159ad0d89
-localizedRevision: 11007f1503ae9e978f017ae65ac13f9ca35b8a552d5ee38a8a0b4488d7e1e9a3
+revision: b551ea948cedd5c621583b45d9c997814b927de07d276042029f5a98f6a04511
+localizedRevision: a4d6c91b63fdc1d8fdb95735cac906767389bb1c34d84591f4c094ea3e943a51
 status: approved
-claimText: Under the moon, a disobedient salmon leaps while you trace the walk to go upstream.
+claimText: New moon tides reverse the current, so you walk the bank to go upstream.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-16'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,22 +24,22 @@ evidence:
 - reference: kanjivg-9061
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09061-g2; strokes=kvg:09061-s1,kvg:09061-s2,kvg:09061-s3,kvg:09061-s4,kvg:09061-s5,kvg:09061-s6
+  selector: kvg:09061-g1; strokes=kvg:09061-s1,kvg:09061-s10,kvg:09061-s2,kvg:09061-s3,kvg:09061-s4,kvg:09061-s5,kvg:09061-s6,kvg:09061-s7,kvg:09061-s8,kvg:09061-s9
 - reference: kanjivg-9061
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09061-g6; strokes=kvg:09061-s10,kvg:09061-s7,kvg:09061-s8,kvg:09061-s9
-- reference: kanjivg-9061
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
   selector: kvg:09061-g7; strokes=kvg:09061-s11,kvg:09061-s12,kvg:09061-s13,kvg:09061-s14
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #122)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 1e4857a5bd5f231c593f6b5139b4041dfcd74305679182c19cfe2b6159ad0d89
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4009e66b451f14f5a467013e1df7a21087a30a071672065b97c328fff7c72829|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4009e66b451f14f5a467013e1df7a21087a30a071672065b97c328fff7c72829|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4009e66b451f14f5a467013e1df7a21087a30a071672065b97c328fff7c72829
-  rationale: 'Editorial PR #122: concise, action-first, zero-filler mnemonic rewrite on 遡.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: b551ea948cedd5c621583b45d9c997814b927de07d276042029f5a98f6a04511
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4009e66b451f14f5a467013e1df7a21087a30a071672065b97c328fff7c72829|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4009e66b451f14f5a467013e1df7a21087a30a071672065b97c328fff7c72829
+  rationale: Replaces the trailing participial clause and unidiomatic 'your walk go upstream' with a direct 14-word
+    active clause (within the 14-word suggested max) that keeps the accurate 'new moon' (朔) tide cue and uses 'walk'
+    (辶) as a person's action leading naturally to KANJIDIC2 meaning[1] 'go upstream', with no unbound high-risk
+    or multi-word active labels.
 story:
   locale: en
   originality: original
@@ -47,14 +47,9 @@ story:
   targetSelector: character[literal='遡']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9061
-    occurrence: kvg:09061-g2
-    labelClaim: visual-u5c70-disobedient
-    authoredForm: 屰
-    crosswalk: null
-  - structure: kv-9061
-    occurrence: kvg:09061-g6
-    labelClaim: visual-u6708-moon
-    authoredForm: 月
+    occurrence: kvg:09061-g1
+    labelClaim: visual-u6714-new-moon
+    authoredForm: 朔
     crosswalk: null
   - structure: kv-9061
     occurrence: kvg:09061-g7
@@ -62,4 +57,4 @@ story:
     authoredForm: 辶
     crosswalk: null
   fiction: true
-  textRevision: 11007f1503ae9e978f017ae65ac13f9ca35b8a552d5ee38a8a0b4488d7e1e9a3
+  textRevision: a4d6c91b63fdc1d8fdb95735cac906767389bb1c34d84591f4c094ea3e943a51

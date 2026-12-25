@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 炉
   codepoint: U+7089
-revision: c4ec5ff0195c6c58a5d2ec2e85341dcea6a7315c4d7e8d8583819f810094152b
-localizedRevision: 88d0adae70212c5de39979b08e2e39f076ed34588ff2a221d0f1fcbf1dd6907b
+revision: 8cd9063e28c3e3e4637c2aed84560b25a8fa2b5e1a9b0906173cf344d3dd9095
+localizedRevision: e38ac87459deb0ace8587d0c030d3805ff67f3769b9e9196ae8733b92190e806
 status: approved
-claimText: Behind the kiln door, the fire bakes my clay cup firm.
+claimText: Behind the sliding door, a bright fire warms our cozy hearth.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='炉']/reading_meaning/rmgroup[1]/meaning[3]
+  selector: character[literal='炉']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-7089
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,18 +29,20 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:07089-g2; strokes=kvg:07089-s5,kvg:07089-s6,kvg:07089-s7,kvg:07089-s8
+translationOf: null
 review:
   state: approved
-  reviewer: OpenAI Codex agent (kanji database review)
-  reviewedAt: '2026-12-12'
-  claimRevision: c4ec5ff0195c6c58a5d2ec2e85341dcea6a7315c4d7e8d8583819f810094152b
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 8cd9063e28c3e3e4637c2aed84560b25a8fa2b5e1a9b0906173cf344d3dd9095
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:26f3c119337cad71167d1a7a8a61247532d2a779e0df2b27564c621c0abc470e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:26f3c119337cad71167d1a7a8a61247532d2a779e0df2b27564c621c0abc470e
-  rationale: Abridged from 37ca3d68. Keep the door and fire together at the moment the cup hardens.
+  rationale: 'The story for 炉 uses ''fire'' (火) and ''door'' (戸) verbatim to cue ''hearth'', remaining consistent
+    with the added kanji-alive-radicals-csv citation for visual-u6238-door (Kangxi #63, ka-radical-095, ''door''/to).'
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='炉']/reading_meaning/rmgroup[1]/meaning[3]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='炉']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-7089
     occurrence: kvg:07089-g1
@@ -53,4 +55,4 @@ story:
     authoredForm: 戸
     crosswalk: null
   fiction: true
-  textRevision: 88d0adae70212c5de39979b08e2e39f076ed34588ff2a221d0f1fcbf1dd6907b
+  textRevision: e38ac87459deb0ace8587d0c030d3805ff67f3769b9e9196ae8733b92190e806

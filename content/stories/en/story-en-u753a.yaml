@@ -5,19 +5,19 @@ subject:
   type: character
   literal: 町
   codepoint: U+753A
-revision: 60d1d2e2dfac21d036327c39a73bf55595a6d5ef23518e1f97df843d7d56f6a6
+revision: 51587e78f5aaac87a65965eafd0513286a0b74e859bea0dc7c9e610f497d7582
 localizedRevision: a5e12218e95249503980bdd1b90667babadfd5ba0eda8d5c697fba08e70b2235
 status: approved
 claimText: Beside a rice field, a city block becomes a town.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-identity-snapshot
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
   selector: character[literal='町']/reading_meaning/rmgroup[1]/meaning[1]
@@ -29,17 +29,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0753a-g2; strokes=kvg:0753a-s6,kvg:0753a-s7
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #117)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 60d1d2e2dfac21d036327c39a73bf55595a6d5ef23518e1f97df843d7d56f6a6
-  sourceRevision: kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:72b974aa29d61cfdb76abfffb22e35eb4a8d242e47c9e9954c7da7cf40cb17f3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:72b974aa29d61cfdb76abfffb22e35eb4a8d242e47c9e9954c7da7cf40cb17f3
-  rationale: 'Editorial PR #117: concise, action-first, zero-filler mnemonic rewrite on 町.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 51587e78f5aaac87a65965eafd0513286a0b74e859bea0dc7c9e610f497d7582
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:72b974aa29d61cfdb76abfffb22e35eb4a8d242e47c9e9954c7da7cf40cb17f3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:72b974aa29d61cfdb76abfffb22e35eb4a8d242e47c9e9954c7da7cf40cb17f3
+  rationale: Grade-1 item preserves exact ascending order of rice field then city block for 'town'.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-identity-snapshot
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
   targetSelector: character[literal='町']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-753a

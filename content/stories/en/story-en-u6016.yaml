@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 怖
   codepoint: U+6016
-revision: afb8d4a3c9c33a4b4751762987b4cb76c55ec6ea05e147de09e1e24b3b3124ea
-localizedRevision: 41bdd98cbec041f4cc530cdc080fdc19290b908049e1325c6353f69a0d75be8a
+revision: 85b59ed99bbe69c9b884f4335d2d22bc0062e246fbcef0fd517091dc3148a662
+localizedRevision: 8c400f4fd66e7274566912e16130fd9581c2bc557db99c324ee639a6a3da350c
 status: approved
-claimText: A billowing linen sheet floats down the dark hall and makes your heart pound until you feel frightened.
+claimText: A billowing linen sheet startles your heart until you feel frightened.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06016-g2; strokes=kvg:06016-s4,kvg:06016-s5,kvg:06016-s6,kvg:06016-s7,kvg:06016-s8
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #129)'
-  reviewedAt: '2026-12-18'
-  claimRevision: afb8d4a3c9c33a4b4751762987b4cb76c55ec6ea05e147de09e1e24b3b3124ea
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 85b59ed99bbe69c9b884f4335d2d22bc0062e246fbcef0fd517091dc3148a662
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:15edbec8432fc0d34c58a46397392dbcfbaee4c8a1cb7711fe35a1bf46759a60|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:15edbec8432fc0d34c58a46397392dbcfbaee4c8a1cb7711fe35a1bf46759a60
-  rationale: 'Editorial PR #129: from-scratch Grade 8 rewrite on 怖 stripping participial slop and bloated filler.'
+  rationale: Uses a billowing linen sheet startling the heart to accurately evoke feeling frightened.
 story:
   locale: en
   originality: original
@@ -45,12 +46,16 @@ story:
   - structure: kv-6016
     occurrence: kvg:06016-g1
     labelClaim: visual-u5fc3-heart
-    authoredForm: 忄
-    crosswalk: null
+    authoredForm: 心
+    crosswalk:
+      fromCodepoint: U+5FC4
+      toCodepoint: U+5FC3
+      sourceAttribute: original
+      reference: kanjivg-6016
   - structure: kv-6016
     occurrence: kvg:06016-g2
     labelClaim: visual-u5e03-linen
     authoredForm: 布
     crosswalk: null
   fiction: true
-  textRevision: 41bdd98cbec041f4cc530cdc080fdc19290b908049e1325c6353f69a0d75be8a
+  textRevision: 8c400f4fd66e7274566912e16130fd9581c2bc557db99c324ee639a6a3da350c

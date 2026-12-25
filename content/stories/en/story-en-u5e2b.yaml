@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 師
   codepoint: U+5E2B
-revision: f1e992acf26c1f675ff816bc0927c60a0c55b03e29d691ea411700058782ff44
-localizedRevision: 0b7a89c74cf63308a84197cafe8ebbcacac9343416d8a00e55a9d2722e127165
+revision: dfcb1da2dbd7ae345d10e4819b1ff3bdcd9d7e14a222fba601013b4d5984cb87
+localizedRevision: 3d9ea9c6f241d6c857cc5ecb6a56b2d45a1c6f6728d3cadb4b24480767a76576
 status: approved
-claimText: The teacher hangs a practice cloth from a pole and leads students through brush drills.
+claimText: Up the ramp, a pole flies a cloth chart for the strict teacher.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,24 +24,34 @@ evidence:
 - reference: kanjivg-5e2b
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05e2b-g3; strokes=kvg:05e2b-s2
+  selector: kvg:05e2b-g2; strokes=kvg:05e2b-s1
 - reference: kanjivg-5e2b
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:05e2b-g3; strokes=kvg:05e2b-s2
+- reference: kanjivg-5e2b
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:05e2b-g5; strokes=kvg:05e2b-s10,kvg:05e2b-s8,kvg:05e2b-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #125)'
-  reviewedAt: '2026-12-18'
-  claimRevision: f1e992acf26c1f675ff816bc0927c60a0c55b03e29d691ea411700058782ff44
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d777226ad154287c5d0358e0e88e063b10e1eac3d7c648c5ffa0850d2d47d4b9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d777226ad154287c5d0358e0e88e063b10e1eac3d7c648c5ffa0850d2d47d4b9
-  rationale: 'Editorial PR #125: concise, action-first, zero-filler mnemonic rewrite on 師.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: dfcb1da2dbd7ae345d10e4819b1ff3bdcd9d7e14a222fba601013b4d5984cb87
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d777226ad154287c5d0358e0e88e063b10e1eac3d7c648c5ffa0850d2d47d4b9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d777226ad154287c5d0358e0e88e063b10e1eac3d7c648c5ffa0850d2d47d4b9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d777226ad154287c5d0358e0e88e063b10e1eac3d7c648c5ffa0850d2d47d4b9
+  rationale: Connects 'ramp', 'pole', and 'cloth' positively in one direct sentence targeting 'teacher'.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
   targetSelector: character[literal='師']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
+  - structure: kv-5e2b
+    occurrence: kvg:05e2b-g2
+    labelClaim: visual-u4e3f-stroke-cue
+    authoredForm: 丿
+    crosswalk: null
   - structure: kv-5e2b
     occurrence: kvg:05e2b-g3
     labelClaim: visual-u4e28-stroke-cue
@@ -53,4 +63,4 @@ story:
     authoredForm: 巾
     crosswalk: null
   fiction: true
-  textRevision: 0b7a89c74cf63308a84197cafe8ebbcacac9343416d8a00e55a9d2722e127165
+  textRevision: 3d9ea9c6f241d6c857cc5ecb6a56b2d45a1c6f6728d3cadb4b24480767a76576

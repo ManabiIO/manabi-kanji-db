@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u767d
-revision: 3d7c11699b3b198d41fbdebac1718181c196284dd924e0936ed17a98d374d3ad
+revision: e0ab8bf15e6712daea10689b8e9f417c7ac5bb14301c71b50d00a6eede8e1e55
 localizedRevision: 3d7c11699b3b198d41fbdebac1718181c196284dd924e0936ed17a98d374d3ad
 status: approved
 claimText: white
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-62cd
@@ -24,11 +24,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:062cd-g2; strokes=kvg:062cd-s4,kvg:062cd-s5,kvg:062cd-s6,kvg:062cd-s7,kvg:062cd-s8
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=159; Radical=⽩ (U+2F69); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: 3d7c11699b3b198d41fbdebac1718181c196284dd924e0936ed17a98d374d3ad
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b5a85d3eebf273023a9fc0d1d0cfd8073dabceb90305c58eccbe58a33c31fd83|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b5a85d3eebf273023a9fc0d1d0cfd8073dabceb90305c58eccbe58a33c31fd83
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: e0ab8bf15e6712daea10689b8e9f417c7ac5bb14301c71b50d00a6eede8e1e55
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b5a85d3eebf273023a9fc0d1d0cfd8073dabceb90305c58eccbe58a33c31fd83|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b5a85d3eebf273023a9fc0d1d0cfd8073dabceb90305c58eccbe58a33c31fd83
+  rationale: Confirmed 'white' matches Kanji Alive row 159 (U+2F69, 'white') for 白 (kanjivg-62cd, kanjivg-62cd),
+    is concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project across classical
+    radical occurrences.

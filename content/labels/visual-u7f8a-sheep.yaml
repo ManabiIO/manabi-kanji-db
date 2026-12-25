@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u7f8a
-revision: 7cac6dbb3630eb4388f82a734bb79805b3474ce7f9e3851d4f31b851abaaab05
+revision: 18316f91b1e8fd7661d3ee278050a86e1b16bd023612bc5903dd3b103b2d10b0
 localizedRevision: 7cac6dbb3630eb4388f82a734bb79805b3474ce7f9e3851d4f31b851abaaab05
 status: approved
 claimText: sheep
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-6d0b
@@ -24,11 +24,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:06d0b-g2; strokes=kvg:06d0b-s4,kvg:06d0b-s5,kvg:06d0b-s6,kvg:06d0b-s7,kvg:06d0b-s8,kvg:06d0b-s9
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=194; Radical=⽺ (U+2F7A); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: 7cac6dbb3630eb4388f82a734bb79805b3474ce7f9e3851d4f31b851abaaab05
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:56f8558a94a7fa9f72e68e8448f55e03823531dd45bc26b527c9abcb0ee364f5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:56f8558a94a7fa9f72e68e8448f55e03823531dd45bc26b527c9abcb0ee364f5
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 18316f91b1e8fd7661d3ee278050a86e1b16bd023612bc5903dd3b103b2d10b0
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:56f8558a94a7fa9f72e68e8448f55e03823531dd45bc26b527c9abcb0ee364f5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:56f8558a94a7fa9f72e68e8448f55e03823531dd45bc26b527c9abcb0ee364f5
+  rationale: Confirmed 'sheep' matches Kanji Alive row 194 (U+2F7A, 'sheep') for 羊 (kanjivg-6d0b, kanjivg-6d0b),
+    is concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project across classical
+    radical occurrences.

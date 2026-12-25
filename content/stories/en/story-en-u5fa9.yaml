@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 復
   codepoint: U+5FA9
-revision: eb87899313330c48ee23d8fc67886231608f9365bf839e43fea169df69a5d128
-localizedRevision: 095362fc832a6a788461d1eeb0881a7d3aabfcc7f056ea2ba11cf57fde25de9c
+revision: 69a83bbc8a4f0754af7ac0a061a47d6d3fa5e3ee0e6b99d7f356c462249727a1
+localizedRevision: 93ffe13aacfb87bd05d7168764979fbb72f639b617868841ca202c51a9b79580
 status: approved
-claimText: As the late sun cools, drop your hood and take the next step to resume the climb.
+claimText: Backtrack each step from your detour to clear the road and restore traffic.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-16'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='復']/reading_meaning/rmgroup[1]/meaning[4]
+  selector: character[literal='復']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-5fa9
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -28,28 +28,21 @@ evidence:
 - reference: kanjivg-5fa9
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05fa9-g4; strokes=kvg:05fa9-s4,kvg:05fa9-s5
-- reference: kanjivg-5fa9
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:05fa9-g5; strokes=kvg:05fa9-s6,kvg:05fa9-s7,kvg:05fa9-s8,kvg:05fa9-s9
-- reference: kanjivg-5fa9
-  claimField: story.occurrences[3]
-  supportType: exact-component-occurrence
-  selector: kvg:05fa9-g6; strokes=kvg:05fa9-s10,kvg:05fa9-s11,kvg:05fa9-s12
+  selector: kvg:05fa9-g3; strokes=kvg:05fa9-s10,kvg:05fa9-s11,kvg:05fa9-s12,kvg:05fa9-s4,kvg:05fa9-s5,kvg:05fa9-s6,kvg:05fa9-s7,kvg:05fa9-s8,kvg:05fa9-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #126)'
-  reviewedAt: '2026-12-18'
-  claimRevision: eb87899313330c48ee23d8fc67886231608f9365bf839e43fea169df69a5d128
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9f085d025940221d4604ac90939a8c41a1b84279010057d768e19f953fa80f7b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9f085d025940221d4604ac90939a8c41a1b84279010057d768e19f953fa80f7b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9f085d025940221d4604ac90939a8c41a1b84279010057d768e19f953fa80f7b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9f085d025940221d4604ac90939a8c41a1b84279010057d768e19f953fa80f7b
-  rationale: 'Editorial PR #126: from-scratch mnemonic rewrite on 復 with upgraded cue labels and primary learner
-    meaning.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 69a83bbc8a4f0754af7ac0a061a47d6d3fa5e3ee0e6b99d7f356c462249727a1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9f085d025940221d4604ac90939a8c41a1b84279010057d768e19f953fa80f7b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9f085d025940221d4604ac90939a8c41a1b84279010057d768e19f953fa80f7b
+  rationale: Incorporates the renamed cue 'detour' smoothly with 'step' in a concise 13-word sentence targeting
+    'restore'.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='復']/reading_meaning/rmgroup[1]/meaning[4]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='復']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5fa9
     occurrence: kvg:05fa9-g1
@@ -57,19 +50,9 @@ story:
     authoredForm: 彳
     crosswalk: null
   - structure: kv-5fa9
-    occurrence: kvg:05fa9-g4
-    labelClaim: visual-u20089-slanted-cap
-    authoredForm: 𠂉
-    crosswalk: null
-  - structure: kv-5fa9
-    occurrence: kvg:05fa9-g5
-    labelClaim: visual-u65e5-sun
-    authoredForm: 日
-    crosswalk: null
-  - structure: kv-5fa9
-    occurrence: kvg:05fa9-g6
-    labelClaim: visual-u5902-late
-    authoredForm: 夂
+    occurrence: kvg:05fa9-g3
+    labelClaim: visual-u590d-detour
+    authoredForm: 复
     crosswalk: null
   fiction: true
-  textRevision: 095362fc832a6a788461d1eeb0881a7d3aabfcc7f056ea2ba11cf57fde25de9c
+  textRevision: 93ffe13aacfb87bd05d7168764979fbb72f639b617868841ca202c51a9b79580

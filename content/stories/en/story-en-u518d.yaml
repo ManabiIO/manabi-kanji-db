@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 再
   codepoint: U+518D
-revision: 249f05cc0968e3dd40223481a8fa9310b0bfbe286d90678beb483e4da869e4e4
-localizedRevision: 46608cf35dd64a7cc51cf061b5907838413c005ae3cde67adab7663257ec9954
+revision: df34264ae5159e311c57c49044b3176e1047e625f8bc52578368a658459b6383
+localizedRevision: bab5edf8f94ff9bc4646d7290c142125b93f85f52843ec273bfb39ea9f9fb5b4
 status: approved
-claimText: Brush a coat of tan varnish onto the old bar to bring back its shine again.
+claimText: Slide a heavy bar beneath the archway over packed soil to patch it again.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +28,20 @@ evidence:
 - reference: kanjivg-518d
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0518d-g2; strokes=kvg:0518d-s2,kvg:0518d-s3,kvg:0518d-s4,kvg:0518d-s5,kvg:0518d-s6
+  selector: kvg:0518d-g3; strokes=kvg:0518d-s2,kvg:0518d-s3
+- reference: kanjivg-518d
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0518d-g4; strokes=kvg:0518d-s4,kvg:0518d-s5,kvg:0518d-s6
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #125)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 249f05cc0968e3dd40223481a8fa9310b0bfbe286d90678beb483e4da869e4e4
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be061d36de84520ce523246344dcd5e76e6c9fde20406ef261cca9d709022a09|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be061d36de84520ce523246344dcd5e76e6c9fde20406ef261cca9d709022a09
-  rationale: 'Editorial PR #125: concise, action-first, zero-filler mnemonic rewrite on 再.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: df34264ae5159e311c57c49044b3176e1047e625f8bc52578368a658459b6383
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be061d36de84520ce523246344dcd5e76e6c9fde20406ef261cca9d709022a09|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be061d36de84520ce523246344dcd5e76e6c9fde20406ef261cca9d709022a09|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:be061d36de84520ce523246344dcd5e76e6c9fde20406ef261cca9d709022a09
+  rationale: Bar, archway, and soil all appear positively and causally to recall again, fixing the missing cues
+    in beforeText.
 story:
   locale: en
   originality: original
@@ -48,9 +54,14 @@ story:
     authoredForm: 一
     crosswalk: null
   - structure: kv-518d
-    occurrence: kvg:0518d-g2
-    labelClaim: visual-u5189-tan
-    authoredForm: 冉
+    occurrence: kvg:0518d-g3
+    labelClaim: visual-u5182-stroke-cue
+    authoredForm: 冂
+    crosswalk: null
+  - structure: kv-518d
+    occurrence: kvg:0518d-g4
+    labelClaim: visual-u571f-soil
+    authoredForm: 土
     crosswalk: null
   fiction: true
-  textRevision: 46608cf35dd64a7cc51cf061b5907838413c005ae3cde67adab7663257ec9954
+  textRevision: bab5edf8f94ff9bc4646d7290c142125b93f85f52843ec273bfb39ea9f9fb5b4

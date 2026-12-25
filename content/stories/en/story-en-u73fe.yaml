@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 現
   codepoint: U+73FE
-revision: 21e1e296a13d8088397bea3da41be9e75a5ab353fd0479a006419ac4506a2da2
-localizedRevision: ea3b0b2b190fd4d0dba273cecbc24522c75ac3dcad0391a05a8a5b9c572026f2
+revision: 34def491d8e7cab780c11cb7a03d68e1f96ea3db13fa2e0f1249305fa63d0b33
+localizedRevision: 876da31726702748c2e37db0b997dc75fb4843f9e38bddad47778cff0ce1dc45
 status: approved
-claimText: Look closely at the jade. See the phoenix already present inside?
+claimText: Bright veins in the jade let you see the whole figure clearly present.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:073fe-g2; strokes=kvg:073fe-s10,kvg:073fe-s11,kvg:073fe-s5,kvg:073fe-s6,kvg:073fe-s7,kvg:073fe-s8,kvg:073fe-s9
+translationOf: null
 review:
   state: approved
-  reviewer: OpenAI Codex agent (kanji database review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 21e1e296a13d8088397bea3da41be9e75a5ab353fd0479a006419ac4506a2da2
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 34def491d8e7cab780c11cb7a03d68e1f96ea3db13fa2e0f1249305fa63d0b33
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7515c7518d75ab6017339f9c4d6ee2e390e4b1b0a673d1bef028d996dd29bdb2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7515c7518d75ab6017339f9c4d6ee2e390e4b1b0a673d1bef028d996dd29bdb2
-  rationale: Copyedited from 54ae537b. Keep the selected sense present. Seeing what is already there avoids
-    switching the answer to appear.
+  rationale: Concise active sentence linking jade and see directly to 'present'.
 story:
   locale: en
   originality: original
@@ -46,12 +46,16 @@ story:
   - structure: kv-73fe
     occurrence: kvg:073fe-g1
     labelClaim: visual-u7389-jade
-    authoredForm: 王
-    crosswalk: null
+    authoredForm: 玉
+    crosswalk:
+      fromCodepoint: U+738B
+      toCodepoint: U+7389
+      sourceAttribute: original
+      reference: kanjivg-73fe
   - structure: kv-73fe
     occurrence: kvg:073fe-g2
     labelClaim: visual-u898b-radical-cue
     authoredForm: 見
     crosswalk: null
   fiction: true
-  textRevision: ea3b0b2b190fd4d0dba273cecbc24522c75ac3dcad0391a05a8a5b9c572026f2
+  textRevision: 876da31726702748c2e37db0b997dc75fb4843f9e38bddad47778cff0ce1dc45

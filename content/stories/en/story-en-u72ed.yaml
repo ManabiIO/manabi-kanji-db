@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 狭
   codepoint: U+72ED
-revision: 72c8f7d4dba66e59e5bedb5e10e356ee03bf5cfd3f5dd3fe317ba30fcfb27162
-localizedRevision: 79188502812c386ab75666fed7b1195aa85f0c23d23628f9695e4ebdfc7ad102
+revision: cfed609d21f4e300bde8c9b23127b7f42c8d3fa70de5e25cab668d7a83a409fb
+localizedRevision: 77219a97ffa9cc848072e508627feaa5a1a154e80338bc3cfce26d5c3b34bde0
 status: approved
-claimText: Even a skinny beast can barely insert itself between those alley walls. That gap is way too narrow.
+claimText: Barely any beast can insert itself into the narrow gap between those brick walls.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-15'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +29,16 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:072ed-g2; strokes=kvg:072ed-s4,kvg:072ed-s5,kvg:072ed-s6,kvg:072ed-s7,kvg:072ed-s8,kvg:072ed-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #129)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 72c8f7d4dba66e59e5bedb5e10e356ee03bf5cfd3f5dd3fe317ba30fcfb27162
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: cfed609d21f4e300bde8c9b23127b7f42c8d3fa70de5e25cab668d7a83a409fb
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5571be7ba51519e77b3932e022b56c52ba239e540127a68efef1b50b00f1ca5d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5571be7ba51519e77b3932e022b56c52ba239e540127a68efef1b50b00f1ca5d
-  rationale: 'Editorial PR #129: from-scratch Grade 8 rewrite on 狭 stripping participial slop and bloated filler.'
+  rationale: Resolves both prior defects by supplying the reflexive direct object 'itself' for transitive 'insert'
+    and modifying 'gap' rather than 'brick walls', keeping shard cues 'beast' and 'insert between' active in stroke
+    order within a concise, grammatical 14-word original scene targeting 'narrow'.
 story:
   locale: en
   originality: original
@@ -50,7 +53,11 @@ story:
   - structure: kv-72ed
     occurrence: kvg:072ed-g2
     labelClaim: visual-u593e-insert-between
-    authoredForm: 夹
-    crosswalk: null
+    authoredForm: 夾
+    crosswalk:
+      fromCodepoint: U+5939
+      toCodepoint: U+593E
+      sourceAttribute: original
+      reference: kanjivg-72ed
   fiction: true
-  textRevision: 79188502812c386ab75666fed7b1195aa85f0c23d23628f9695e4ebdfc7ad102
+  textRevision: 77219a97ffa9cc848072e508627feaa5a1a154e80338bc3cfce26d5c3b34bde0

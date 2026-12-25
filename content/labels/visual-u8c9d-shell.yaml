@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u8c9d
-revision: b1299c565046dad15daeeb078d4345a99a1d05b974014cb3201f59b7618afed0
+revision: e90e81f2fd664ed4e6751104eeff52a44464a17297587e0b0f1f9717eb035b49
 localizedRevision: b1299c565046dad15daeeb078d4345a99a1d05b974014cb3201f59b7618afed0
 status: approved
 claimText: shell
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-8cb7
@@ -24,11 +24,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:08cb7-g2; strokes=kvg:08cb7-s10,kvg:08cb7-s11,kvg:08cb7-s12,kvg:08cb7-s6,kvg:08cb7-s7,kvg:08cb7-s8,kvg:08cb7-s9
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=237; Radical=⾙ (U+2F99); columns=Meaning
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: b1299c565046dad15daeeb078d4345a99a1d05b974014cb3201f59b7618afed0
-  sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a8668adf6c3b9980249db2868131c4b8d4b563cb550266485d7c2fd30ee94cd8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a8668adf6c3b9980249db2868131c4b8d4b563cb550266485d7c2fd30ee94cd8
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: e90e81f2fd664ed4e6751104eeff52a44464a17297587e0b0f1f9717eb035b49
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a8668adf6c3b9980249db2868131c4b8d4b563cb550266485d7c2fd30ee94cd8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a8668adf6c3b9980249db2868131c4b8d4b563cb550266485d7c2fd30ee94cd8
+  rationale: Confirmed 'shell' matches Kanji Alive row 237 (U+2F99, 'shell, property, wealth') for 貝 (kanjivg-8cb7,
+    kanjivg-8cb7), is concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project
+    across classical radical occurrences.

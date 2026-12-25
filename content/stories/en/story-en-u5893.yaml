@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 墓
   codepoint: U+5893
-revision: 820a2139a8e15284e57ce8985175583bb347bee83716f7e1ddf6615848a357e2
-localizedRevision: 071a1ea13948b7000fa5325ab23e7e9148970bdb4460c6755c4c6b9d21af8021
+revision: fe5e88de3580cb1041991238bca7b14c82e739da0a48bb43c6183bf9f1ca6081
+localizedRevision: cb1aa49310130e5d01f1c56b78d6d5eedc90f73c520016efee649830eb8c691a
 status: approved
-claimText: Under the sun in tall grass, she puts soil beside a big slab at the grave.
+claimText: At dusk, mourners pile fresh soil high over the grave.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-16'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,26 +24,20 @@ evidence:
 - reference: kanjivg-5893
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05893-g2; strokes=kvg:05893-s1,kvg:05893-s2,kvg:05893-s3
+  selector: kvg:05893-g1; strokes=kvg:05893-s1,kvg:05893-s10,kvg:05893-s2,kvg:05893-s3,kvg:05893-s4,kvg:05893-s5,kvg:05893-s6,kvg:05893-s7,kvg:05893-s8,kvg:05893-s9
 - reference: kanjivg-5893
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05893-g4; strokes=kvg:05893-s4,kvg:05893-s5,kvg:05893-s6,kvg:05893-s7
-- reference: kanjivg-5893
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:05893-g5; strokes=kvg:05893-s10,kvg:05893-s8,kvg:05893-s9
-- reference: kanjivg-5893
-  claimField: story.occurrences[3]
-  supportType: exact-component-occurrence
   selector: kvg:05893-g6; strokes=kvg:05893-s11,kvg:05893-s12,kvg:05893-s13
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #121)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 820a2139a8e15284e57ce8985175583bb347bee83716f7e1ddf6615848a357e2
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:49fa2dda891a2bf744681a8cc709ffc90808c68da93b0b52d3b3a19fda9f9304|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:49fa2dda891a2bf744681a8cc709ffc90808c68da93b0b52d3b3a19fda9f9304|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:49fa2dda891a2bf744681a8cc709ffc90808c68da93b0b52d3b3a19fda9f9304|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:49fa2dda891a2bf744681a8cc709ffc90808c68da93b0b52d3b3a19fda9f9304
-  rationale: 'Editorial PR #121: concise, action-first, zero-filler mnemonic rewrite on 墓.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: fe5e88de3580cb1041991238bca7b14c82e739da0a48bb43c6183bf9f1ca6081
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:49fa2dda891a2bf744681a8cc709ffc90808c68da93b0b52d3b3a19fda9f9304|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:49fa2dda891a2bf744681a8cc709ffc90808c68da93b0b52d3b3a19fda9f9304
+  rationale: Mourners piling fresh soil over a grave at dusk accurately replaces beforeText's loose decomposition
+    with dusk.
 story:
   locale: en
   originality: original
@@ -51,19 +45,9 @@ story:
   targetSelector: character[literal='墓']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5893
-    occurrence: kvg:05893-g2
-    labelClaim: visual-u8279-grass
-    authoredForm: 艹
-    crosswalk: null
-  - structure: kv-5893
-    occurrence: kvg:05893-g4
-    labelClaim: visual-u65e5-sun
-    authoredForm: 日
-    crosswalk: null
-  - structure: kv-5893
-    occurrence: kvg:05893-g5
-    labelClaim: visual-u5927-big
-    authoredForm: 大
+    occurrence: kvg:05893-g1
+    labelClaim: visual-u83ab-dusk
+    authoredForm: 莫
     crosswalk: null
   - structure: kv-5893
     occurrence: kvg:05893-g6
@@ -71,4 +55,4 @@ story:
     authoredForm: 土
     crosswalk: null
   fiction: true
-  textRevision: 071a1ea13948b7000fa5325ab23e7e9148970bdb4460c6755c4c6b9d21af8021
+  textRevision: cb1aa49310130e5d01f1c56b78d6d5eedc90f73c520016efee649830eb8c691a

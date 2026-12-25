@@ -4,16 +4,16 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u9f20
-revision: 9950cec246ece55e46c9929ef30136e25c01b015637715c0d4aaf007208ae836
+revision: d9efbbe9f8a17a5791c820dbcead1e636b7db45dc7d4b67c81418e71b5812db8
 localizedRevision: 9950cec246ece55e46c9929ef30136e25c01b015637715c0d4aaf007208ae836
 status: approved
 claimText: rat
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-15'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,11 +28,16 @@ evidence:
   claimField: subject
   supportType: visible-japanese-form
   selector: kvg:09f2c-g1; strokes=kvg:09f2c-s1,kvg:09f2c-s10,kvg:09f2c-s11,kvg:09f2c-s12,kvg:09f2c-s13,kvg:09f2c-s2,kvg:09f2c-s3,kvg:09f2c-s4,kvg:09f2c-s5,kvg:09f2c-s6,kvg:09f2c-s7,kvg:09f2c-s8,kvg:09f2c-s9
+- reference: kanji-alive-radicals-csv
+  claimField: claimText
+  supportType: adapted-kanji-alive-radical-label
+  selector: row=316; Radical=⿏ (U+2FCF); columns=Meaning
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (f4053c75)
-  reviewedAt: '2026-12-15'
-  claimRevision: 9950cec246ece55e46c9929ef30136e25c01b015637715c0d4aaf007208ae836
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:126ca932362d5b14f5bb09db719b65502d5d3550f65e3528bec1f46c9d7999f9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ad9680310545662a9764b3e03722039f40c4bf0f53fa9e19a13e90d160ec5637
-  rationale: Verified KANJIDIC2 selector character[literal='鼠']/reading_meaning/rmgroup[1]/meaning[1] ('rat') and
-    visible Japanese component occurrences for concise learner label 'rat'.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: d9efbbe9f8a17a5791c820dbcead1e636b7db45dc7d4b67c81418e71b5812db8
+  sourceRevision: kanji-alive-radicals-v2.4:966def0104648e83c3f95538c414c4862cba1bbf:7c24ce865b286576d4239d5d9d3811c21c4f022afd764472cdde7894bb0df8b0|kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:126ca932362d5b14f5bb09db719b65502d5d3550f65e3528bec1f46c9d7999f9|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ad9680310545662a9764b3e03722039f40c4bf0f53fa9e19a13e90d160ec5637
+  rationale: Confirmed 'rat' matches Kanji Alive row 316 (U+2FCF, 'rat, mouse') for 鼠 (kanjivg-7ac4, kanjivg-9f2c),
+    is concise, non-disjunctive, has no leading article/infinitive/'be ', and is safe to project across classical
+    radical occurrences.

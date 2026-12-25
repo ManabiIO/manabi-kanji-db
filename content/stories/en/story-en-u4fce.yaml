@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 俎
   codepoint: U+4FCE
-revision: bf53a7c171c8cbfe3f17dbeef3657939e72281489a64107181f9d0eb8ec72977
-localizedRevision: 61c8045636bca5f53c1f37e3382140bba1e8648e679e3bfbb113fb32e1dc5de7
+revision: 8557e41eff9841b2b072b2463c36d8a5a54ea90ad6efc89ec8ec46899a0d829b
+localizedRevision: 15ee5f7e8d77512ff0b7834665a09b6aee66363c90ccae423a2d902d43fb011f
 status: approved
-claimText: One person slices fish while another person chops onions. Moreover, it makes a fine chopping board.
+claimText: One person trims fresh flesh while a second person holds the bar chopping board.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -32,14 +32,19 @@ evidence:
 - reference: kanjivg-4fce
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
-  selector: kvg:04fce-g4; strokes=kvg:04fce-s5,kvg:04fce-s6,kvg:04fce-s7,kvg:04fce-s8,kvg:04fce-s9
+  selector: kvg:04fce-g5; strokes=kvg:04fce-s5,kvg:04fce-s6,kvg:04fce-s7,kvg:04fce-s8
+- reference: kanjivg-4fce
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:04fce-g6; strokes=kvg:04fce-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #123)'
-  reviewedAt: '2026-12-18'
-  claimRevision: bf53a7c171c8cbfe3f17dbeef3657939e72281489a64107181f9d0eb8ec72977
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3e526780adbdcdca79638a770ba47e77299241f7217d5bacb983ba853124f3ea|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3e526780adbdcdca79638a770ba47e77299241f7217d5bacb983ba853124f3ea|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3e526780adbdcdca79638a770ba47e77299241f7217d5bacb983ba853124f3ea
-  rationale: 'Editorial PR #123: concise, action-first, zero-filler mnemonic rewrite on 俎.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 8557e41eff9841b2b072b2463c36d8a5a54ea90ad6efc89ec8ec46899a0d829b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3e526780adbdcdca79638a770ba47e77299241f7217d5bacb983ba853124f3ea|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3e526780adbdcdca79638a770ba47e77299241f7217d5bacb983ba853124f3ea|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3e526780adbdcdca79638a770ba47e77299241f7217d5bacb983ba853124f3ea|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3e526780adbdcdca79638a770ba47e77299241f7217d5bacb983ba853124f3ea
+  rationale: Includes both bound person cues plus flesh and bar positively to anchor chopping board.
 story:
   locale: en
   originality: original
@@ -57,9 +62,14 @@ story:
     authoredForm: 人
     crosswalk: null
   - structure: kv-4fce
-    occurrence: kvg:04fce-g4
-    labelClaim: visual-u4e14-moreover
-    authoredForm: 且
+    occurrence: kvg:04fce-g5
+    labelClaim: visual-u6708-flesh
+    authoredForm: 月
+    crosswalk: null
+  - structure: kv-4fce
+    occurrence: kvg:04fce-g6
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
     crosswalk: null
   fiction: true
-  textRevision: 61c8045636bca5f53c1f37e3382140bba1e8648e679e3bfbb113fb32e1dc5de7
+  textRevision: 15ee5f7e8d77512ff0b7834665a09b6aee66363c90ccae423a2d902d43fb011f

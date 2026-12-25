@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 遥
   codepoint: U+9065
-revision: ba6ce20736e238a7fc69d29bd6ec0a790dea48948bd587e0b97c8b62697d8ee7
-localizedRevision: ea0e3a3221a35877b3c319004b9ae53cb4fc92fa0823279aec00a5c2497b552a
+revision: 0ae9fd4c40cb91bcf0eaed987cd3dd84488cf33758897edf9bbce44a3e333d0d
+localizedRevision: 60016bd217c0fa94df695ad862fc4b5346358b2c5381d205bcaf5af56b7899c3
 status: approved
-claimText: On the walk to a distant peak, carry an earthen jar past a bear’s claw marks.
+claimText: Pack a travel amphora and walk steadily toward the distant blue horizon.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,23 +24,19 @@ evidence:
 - reference: kanjivg-9065
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09065-g2; strokes=kvg:09065-s1,kvg:09065-s2,kvg:09065-s3,kvg:09065-s4
+  selector: kvg:09065-g1; strokes=kvg:09065-s1,kvg:09065-s2,kvg:09065-s3,kvg:09065-s4,kvg:09065-s5,kvg:09065-s6,kvg:09065-s7,kvg:09065-s8,kvg:09065-s9
 - reference: kanjivg-9065
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09065-g3; strokes=kvg:09065-s5,kvg:09065-s6,kvg:09065-s7,kvg:09065-s8,kvg:09065-s9
-- reference: kanjivg-9065
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
   selector: kvg:09065-g5; strokes=kvg:09065-s10,kvg:09065-s11,kvg:09065-s12
+translationOf: null
 review:
   state: approved
-  reviewer: OpenAI Codex agent (kanji database review)
-  reviewedAt: '2026-12-12'
-  claimRevision: ba6ce20736e238a7fc69d29bd6ec0a790dea48948bd587e0b97c8b62697d8ee7
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c7ab9dc5244a3bae9d52e81c89efcc5a49a89d3b4c06223c3dfc72c5b521d94c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c7ab9dc5244a3bae9d52e81c89efcc5a49a89d3b4c06223c3dfc72c5b521d94c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c7ab9dc5244a3bae9d52e81c89efcc5a49a89d3b4c06223c3dfc72c5b521d94c
-  rationale: Condensed the scene in 1e5fb20f. The marks on the route give the traveler a landmark on the
-    long walk.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 0ae9fd4c40cb91bcf0eaed987cd3dd84488cf33758897edf9bbce44a3e333d0d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c7ab9dc5244a3bae9d52e81c89efcc5a49a89d3b4c06223c3dfc72c5b521d94c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c7ab9dc5244a3bae9d52e81c89efcc5a49a89d3b4c06223c3dfc72c5b521d94c
+  rationale: Updated wording binds 'amphora' (䍃) and 'walk' (⻌) concisely to recall 'distant'.
 story:
   locale: en
   originality: original
@@ -48,14 +44,9 @@ story:
   targetSelector: character[literal='遥']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-9065
-    occurrence: kvg:09065-g2
-    labelClaim: visual-u2ea4-ka-radical
-    authoredForm: ⺤
-    crosswalk: null
-  - structure: kv-9065
-    occurrence: kvg:09065-g3
-    labelClaim: visual-u7f36-ka-radical
-    authoredForm: 缶
+    occurrence: kvg:09065-g1
+    labelClaim: visual-u4343-amphora
+    authoredForm: 䍃
     crosswalk: null
   - structure: kv-9065
     occurrence: kvg:09065-g5
@@ -63,4 +54,4 @@ story:
     authoredForm: ⻌
     crosswalk: null
   fiction: true
-  textRevision: ea0e3a3221a35877b3c319004b9ae53cb4fc92fa0823279aec00a5c2497b552a
+  textRevision: 60016bd217c0fa94df695ad862fc4b5346358b2c5381d205bcaf5af56b7899c3

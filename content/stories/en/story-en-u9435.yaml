@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 鐵
   codepoint: U+9435
-revision: 324b21d4aec6440bc01dfb2e936fcdf46ea9f9a3cc3599902a9eaa382ee56a21
-localizedRevision: b9211889ed6a1c54634f1c7600ba6a4530e9f62cb01d9e87d2e77a1c6a756f56
+revision: 4ff93631606b015878b0bececdd90c5260c5a07e8ec41224cbcfb9084a77a128
+localizedRevision: 541e09475cf4fe5f546fbab8be122759f9dad1760462c5b7081302ddd19ec139
 status: approved
-claimText: Just as a tailor cuts clean patterns, the smith slices hot metal sheets of iron.
+claimText: Smiths display ten forged metal rods beside a single spear cast from raw iron.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-15'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,14 +28,27 @@ evidence:
 - reference: kanjivg-9435
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09435-g3; strokes=kvg:09435-s10,kvg:09435-s11,kvg:09435-s12,kvg:09435-s13,kvg:09435-s14,kvg:09435-s15,kvg:09435-s16,kvg:09435-s17,kvg:09435-s18,kvg:09435-s19,kvg:09435-s20,kvg:09435-s21,kvg:09435-s9
+  selector: kvg:09435-g7; strokes=kvg:09435-s10,kvg:09435-s9
+- reference: kanjivg-9435
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09435-g8; strokes=kvg:09435-s11
+- reference: kanjivg-9435
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:09435-g11; strokes=kvg:09435-s12,kvg:09435-s13,kvg:09435-s14,kvg:09435-s15,kvg:09435-s16,kvg:09435-s17,kvg:09435-s18
+- reference: kanjivg-9435
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
+  selector: kvg:09435-g16; strokes=kvg:09435-s19,kvg:09435-s20,kvg:09435-s21
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #123)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 324b21d4aec6440bc01dfb2e936fcdf46ea9f9a3cc3599902a9eaa382ee56a21
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a12707d9211ba9ce824e98427a8e74d9da3778e5827ac37e4aede344e8eb7fc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a12707d9211ba9ce824e98427a8e74d9da3778e5827ac37e4aede344e8eb7fc
-  rationale: 'Editorial PR #123: concise, action-first, zero-filler mnemonic rewrite on 鐵.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 4ff93631606b015878b0bececdd90c5260c5a07e8ec41224cbcfb9084a77a128
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a12707d9211ba9ce824e98427a8e74d9da3778e5827ac37e4aede344e8eb7fc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a12707d9211ba9ce824e98427a8e74d9da3778e5827ac37e4aede344e8eb7fc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a12707d9211ba9ce824e98427a8e74d9da3778e5827ac37e4aede344e8eb7fc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a12707d9211ba9ce824e98427a8e74d9da3778e5827ac37e4aede344e8eb7fc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a12707d9211ba9ce824e98427a8e74d9da3778e5827ac37e4aede344e8eb7fc
+  rationale: Incorporates display, ten, metal, and spear actively in a foundry scene recalling iron.
 story:
   locale: en
   originality: original
@@ -48,9 +61,24 @@ story:
     authoredForm: 金
     crosswalk: null
   - structure: kv-9435
-    occurrence: kvg:09435-g3
-    labelClaim: visual-u88c1-tailor
-    authoredForm: 裁
+    occurrence: kvg:09435-g7
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  - structure: kv-9435
+    occurrence: kvg:09435-g8
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
+    crosswalk: null
+  - structure: kv-9435
+    occurrence: kvg:09435-g11
+    labelClaim: visual-u5448-display
+    authoredForm: 呈
+    crosswalk: null
+  - structure: kv-9435
+    occurrence: kvg:09435-g16
+    labelClaim: visual-u6208-spear
+    authoredForm: 戈
     crosswalk: null
   fiction: true
-  textRevision: b9211889ed6a1c54634f1c7600ba6a4530e9f62cb01d9e87d2e77a1c6a756f56
+  textRevision: 541e09475cf4fe5f546fbab8be122759f9dad1760462c5b7081302ddd19ec139

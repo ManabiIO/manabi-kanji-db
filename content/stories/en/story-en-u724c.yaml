@@ -5,23 +5,22 @@ subject:
   type: character
   literal: 牌
   codepoint: U+724C
-revision: a3df46926475cef7ca970da0b5ceaf8a7e95b06672974f3559afccb56e28056d
-localizedRevision: 9188d41e922b3405fc719777fc984ca3ed92f90164a07647505d970d5d9d7983
+revision: 6baf8d6bc8fdc5ba1fe1b5d4627908b3585ee3703e99ce70f56d7d491bb2ed67
+localizedRevision: 3daa084b2fdb83416c78eb34f9cfdb7b3673a4f1bc9dbb0e029fef44cbe6e589
 status: approved
-claimText: Even a lowly roadside noodle stall paints its emblem neatly on a narrow plank of split wood and hangs
-  it outside as a signboard.
+claimText: Players carve lowly scraps of split wood into clacking mahjong tiles.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='牌']/reading_meaning/rmgroup[1]/meaning[2]
+  selector: character[literal='牌']/reading_meaning/rmgroup[1]/meaning[4]
 - reference: kanjivg-724c
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -30,19 +29,20 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0724c-g2; strokes=kvg:0724c-s10,kvg:0724c-s11,kvg:0724c-s12,kvg:0724c-s5,kvg:0724c-s6,kvg:0724c-s7,kvg:0724c-s8,kvg:0724c-s9
+translationOf: null
 review:
   state: approved
-  reviewer: Antigravity independent editorial reviewer agent (independent-pass242-reviewer)
-  reviewedAt: '2026-12-17'
-  claimRevision: a3df46926475cef7ca970da0b5ceaf8a7e95b06672974f3559afccb56e28056d
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 6baf8d6bc8fdc5ba1fe1b5d4627908b3585ee3703e99ce70f56d7d491bb2ed67
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:45c42501a3cffac92367d96222efd6925dabdaea525bbf8dd1c0286a64e7ebfc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:45c42501a3cffac92367d96222efd6925dabdaea525bbf8dd1c0286a64e7ebfc
-  rationale: 'Independently reviewed and approved (pass 242 — 1,500 guard milestone): locks 7 concrete active labels
-    (+12 words -> 1,357 single + 143 multi-word = 1,500 guard) on 牌.'
+  rationale: Removes 'ivory' so `lowly` scraps of `split wood` are carved directly into `mahjong tiles`, resolving
+    the material contradiction.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='牌']/reading_meaning/rmgroup[1]/meaning[2]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='牌']/reading_meaning/rmgroup[1]/meaning[4]
   occurrences:
   - structure: kv-724c
     occurrence: kvg:0724c-g1
@@ -55,4 +55,4 @@ story:
     authoredForm: 卑
     crosswalk: null
   fiction: true
-  textRevision: 9188d41e922b3405fc719777fc984ca3ed92f90164a07647505d970d5d9d7983
+  textRevision: 3daa084b2fdb83416c78eb34f9cfdb7b3673a4f1bc9dbb0e029fef44cbe6e589

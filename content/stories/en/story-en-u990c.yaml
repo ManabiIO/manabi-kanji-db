@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 餌
   codepoint: U+990C
-revision: 916fb464d74113da151a843d66e909a00dbb66692bef6a70b46061b80f480bef
-localizedRevision: 0067adb6bbd38f1eb2aa6e5a70af272e900b2332eb9a67fe9a0f9f9ac7997501
+revision: 3fde494e687ef6160f0c0672eeee297aef5d3ec79bf91ac19149984fbd3fe31a
+localizedRevision: 27880d638b2091ebe973d75fbbffc7d949f073873e04615542249e8a7b82f9b7
 status: approved
-claimText: The squirrel hears a latch click and tilts one ear toward the snare. The food placed as bait still sits
-  untouched on the wire.
+claimText: Sweet food traps squirrels when one tilts an ear toward the bait.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,13 +29,15 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0990c-g2; strokes=kvg:0990c-s10,kvg:0990c-s11,kvg:0990c-s12,kvg:0990c-s13,kvg:0990c-s14,kvg:0990c-s15
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #116)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 916fb464d74113da151a843d66e909a00dbb66692bef6a70b46061b80f480bef
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 3fde494e687ef6160f0c0672eeee297aef5d3ec79bf91ac19149984fbd3fe31a
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:278aa00a88cd72bfd06e7251b9397e63f4824e65d8b9962ab9ecd45fee73044b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:278aa00a88cd72bfd06e7251b9397e63f4824e65d8b9962ab9ecd45fee73044b
-  rationale: 'Editorial PR #116: remove em dash or semicolon into plain punctuation on 餌.'
+  rationale: Attaches `ear` to a squirrel and adds the article 'the' before `bait` while keeping `food` positive
+    and causal.
 story:
   locale: en
   originality: original
@@ -46,12 +47,16 @@ story:
   - structure: kv-990c
     occurrence: kvg:0990c-g1
     labelClaim: visual-u98df-radical-cue
-    authoredForm: ⻞
-    crosswalk: null
+    authoredForm: 食
+    crosswalk:
+      fromCodepoint: U+2EDE
+      toCodepoint: U+98DF
+      sourceAttribute: original
+      reference: kanjivg-990c
   - structure: kv-990c
     occurrence: kvg:0990c-g2
     labelClaim: visual-u8033-ear
     authoredForm: 耳
     crosswalk: null
   fiction: true
-  textRevision: 0067adb6bbd38f1eb2aa6e5a70af272e900b2332eb9a67fe9a0f9f9ac7997501
+  textRevision: 27880d638b2091ebe973d75fbbffc7d949f073873e04615542249e8a7b82f9b7

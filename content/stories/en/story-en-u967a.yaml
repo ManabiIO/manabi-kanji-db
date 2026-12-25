@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 険
   codepoint: U+967A
-revision: 8069e201b48c27ca62ff71813500e235202d1ac76ba8832fb20f8db7c6f416b9
-localizedRevision: 755252bd993b73e2796baca9d13f7f708f7dab72c35e5d19e168a0604a3c8a35
+revision: 549cf43134c6c871705c00b3e2020a14e3f63aa70abea3ec2b45ecac2573cba1
+localizedRevision: 22a33cf23c1c0c111a42046e7d5463b8548eb440886a6e5869e5c0ca3bcae4c6
 status: approved
-claimText: Climb the rocky hill ahead of the assembly and warn everyone of the steep place.
+claimText: On the hill, a person grips a bar while another opens a mouth at the precipitous ledge.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-16'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='険']/reading_meaning/rmgroup[1]/meaning[4]
+  selector: character[literal='険']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-967a
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -28,19 +28,32 @@ evidence:
 - reference: kanjivg-967a
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0967a-g2; strokes=kvg:0967a-s10,kvg:0967a-s11,kvg:0967a-s4,kvg:0967a-s5,kvg:0967a-s6,kvg:0967a-s7,kvg:0967a-s8,kvg:0967a-s9
+  selector: kvg:0967a-g3; strokes=kvg:0967a-s4,kvg:0967a-s5
+- reference: kanjivg-967a
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0967a-g5; strokes=kvg:0967a-s6
+- reference: kanjivg-967a
+  claimField: story.occurrences[3]
+  supportType: exact-component-occurrence
+  selector: kvg:0967a-g6; strokes=kvg:0967a-s7,kvg:0967a-s8,kvg:0967a-s9
+- reference: kanjivg-967a
+  claimField: story.occurrences[4]
+  supportType: exact-component-occurrence
+  selector: kvg:0967a-g7; strokes=kvg:0967a-s10,kvg:0967a-s11
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #125)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 8069e201b48c27ca62ff71813500e235202d1ac76ba8832fb20f8db7c6f416b9
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8a0bb52a52143b2320d6d5855edd25b28d91601865eb4f83f2ef84d9b7fafd5e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8a0bb52a52143b2320d6d5855edd25b28d91601865eb4f83f2ef84d9b7fafd5e
-  rationale: 'Editorial PR #125: concise, action-first, zero-filler mnemonic rewrite on 険.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 549cf43134c6c871705c00b3e2020a14e3f63aa70abea3ec2b45ecac2573cba1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8a0bb52a52143b2320d6d5855edd25b28d91601865eb4f83f2ef84d9b7fafd5e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8a0bb52a52143b2320d6d5855edd25b28d91601865eb4f83f2ef84d9b7fafd5e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8a0bb52a52143b2320d6d5855edd25b28d91601865eb4f83f2ef84d9b7fafd5e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8a0bb52a52143b2320d6d5855edd25b28d91601865eb4f83f2ef84d9b7fafd5e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8a0bb52a52143b2320d6d5855edd25b28d91601865eb4f83f2ef84d9b7fafd5e
+  rationale: Binds hill, person, bar, and mouth accurately and updates the target cleanly to precipitous.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='険']/reading_meaning/rmgroup[1]/meaning[4]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='険']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-967a
     occurrence: kvg:0967a-g1
@@ -48,13 +61,24 @@ story:
     authoredForm: ⻖
     crosswalk: null
   - structure: kv-967a
-    occurrence: kvg:0967a-g2
-    labelClaim: visual-u50c9-assembly
-    authoredForm: 僉
-    crosswalk:
-      fromCodepoint: U+3452
-      toCodepoint: U+50C9
-      sourceAttribute: original
-      reference: kanjivg-967a
+    occurrence: kvg:0967a-g3
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
+  - structure: kv-967a
+    occurrence: kvg:0967a-g5
+    labelClaim: visual-u4e00-stroke-cue
+    authoredForm: 一
+    crosswalk: null
+  - structure: kv-967a
+    occurrence: kvg:0967a-g6
+    labelClaim: visual-u53e3-mouth
+    authoredForm: 口
+    crosswalk: null
+  - structure: kv-967a
+    occurrence: kvg:0967a-g7
+    labelClaim: visual-u4eba-person
+    authoredForm: 人
+    crosswalk: null
   fiction: true
-  textRevision: 755252bd993b73e2796baca9d13f7f708f7dab72c35e5d19e168a0604a3c8a35
+  textRevision: 22a33cf23c1c0c111a42046e7d5463b8548eb440886a6e5869e5c0ca3bcae4c6

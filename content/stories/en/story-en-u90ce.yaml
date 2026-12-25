@@ -5,52 +5,45 @@ subject:
   type: character
   literal: 郎
   codepoint: U+90CE
-revision: 802c34d47718314ef3dc40237081e47e82ef26ce41ba7e392874982a6ffa6b6e
-localizedRevision: 102924689f045e1e049d7057ebd212488a0c5878c3bfb4483303879164d5e591
+revision: 28baa70e363a689324fbe35dd09061b1aabe866a7a8bc8c1d1ee427da2957645
+localizedRevision: 75d922a5ac7c41f26705a13a379bbe49c946a8abddbf599f55a478954f0a6723
 status: approved
-claimText: At the village wedding, everyone praises the good young son standing proudly beside his parents.
+claimText: At the village hall feast, proud parents toast their good young son.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjipedia-priority-0007353100-u90ce
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: Meaning ①, reading おとこ, example 新郎
+  selector: character[literal='郎']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-90ce
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:090ce-g1; strokes=kvg:090ce-s1,kvg:090ce-s2,kvg:090ce-s3,kvg:090ce-s4,kvg:090ce-s5,kvg:090ce-s6
-- reference: kanjivg-90ce
-  claimField: story.occurrences[1]
-  supportType: exact-component-occurrence
   selector: kvg:090ce-g3; strokes=kvg:090ce-s7,kvg:090ce-s8,kvg:090ce-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #124)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 802c34d47718314ef3dc40237081e47e82ef26ce41ba7e392874982a6ffa6b6e
-  sourceRevision: kanjipedia-citation-only:retrieved-2026-12-04:e8d255b94c9e1561fb388ed4339503623d2cc11c79e321028ecf56fd2d068c3b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4a51feb63ae879b0f10e5c7eb31e2e3c13ce61d4f6a38394def7dae8d205d8c3|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4a51feb63ae879b0f10e5c7eb31e2e3c13ce61d4f6a38394def7dae8d205d8c3
-  rationale: 'Editorial PR #124: concise, action-first, zero-filler mnemonic rewrite on 郎.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 28baa70e363a689324fbe35dd09061b1aabe866a7a8bc8c1d1ee427da2957645
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4a51feb63ae879b0f10e5c7eb31e2e3c13ce61d4f6a38394def7dae8d205d8c3
+  rationale: Fixes the pronoun antecedent by having proud parents toast their good young `son` at the `village`
+    hall feast.
 story:
   locale: en
   originality: original
-  targetReference: kanjipedia-priority-0007353100-u90ce
-  targetSelector: Meaning ①, reading おとこ, example 新郎
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='郎']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
-  - structure: kv-90ce
-    occurrence: kvg:090ce-g1
-    labelClaim: visual-u826f-good
-    authoredForm: 良
-    crosswalk: null
   - structure: kv-90ce
     occurrence: kvg:090ce-g3
     labelClaim: visual-u2ecf-ka-radical
     authoredForm: ⻏
     crosswalk: null
   fiction: true
-  textRevision: 102924689f045e1e049d7057ebd212488a0c5878c3bfb4483303879164d5e591
+  textRevision: 75d922a5ac7c41f26705a13a379bbe49c946a8abddbf599f55a478954f0a6723

@@ -5,19 +5,19 @@ subject:
   type: character
   literal: 灯
   codepoint: U+706F
-revision: 3deb77378d81a6cdf92ac7a30c4e1402e6529f6ca4ea8e881a406282b8a7da0d
-localizedRevision: c13ecb93c532eaeb81d54004453fdba98b90dadad669cff8304475b8c759a061
+revision: 643908c47e01da314ce4616ee2c2ff53d477e0a2a60d311ed2814734c34fe265
+localizedRevision: 9b040e0227d2545d0dc3a83ca37a74887be7c37cc2079b0172e4f9b6dccfa544
 status: approved
-claimText: A street lamp with a small fire inside lights up the entire city block at dusk.
+claimText: A small fire lights each dark city block from a street lamp.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-identity-snapshot
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
   selector: character[literal='灯']/reading_meaning/rmgroup[1]/meaning[1]
@@ -29,17 +29,18 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0706f-g2; strokes=kvg:0706f-s5,kvg:0706f-s6
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #121)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 3deb77378d81a6cdf92ac7a30c4e1402e6529f6ca4ea8e881a406282b8a7da0d
-  sourceRevision: kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9066c838eef9d87ec655e35a5d0a3ab8f7ef31b7dab6f0a327a6c7d4fd66e5b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9066c838eef9d87ec655e35a5d0a3ab8f7ef31b7dab6f0a327a6c7d4fd66e5b0
-  rationale: 'Editorial PR #121: concise, action-first, zero-filler mnemonic rewrite on 灯.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 643908c47e01da314ce4616ee2c2ff53d477e0a2a60d311ed2814734c34fe265
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9066c838eef9d87ec655e35a5d0a3ab8f7ef31b7dab6f0a327a6c7d4fd66e5b0|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9066c838eef9d87ec655e35a5d0a3ab8f7ef31b7dab6f0a327a6c7d4fd66e5b0
+  rationale: Concise active sentence pairing a small fire and dark city block directly with a street lamp.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-identity-snapshot
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
   targetSelector: character[literal='灯']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-706f
@@ -53,4 +54,4 @@ story:
     authoredForm: 丁
     crosswalk: null
   fiction: true
-  textRevision: c13ecb93c532eaeb81d54004453fdba98b90dadad669cff8304475b8c759a061
+  textRevision: 9b040e0227d2545d0dc3a83ca37a74887be7c37cc2079b0172e4f9b6dccfa544

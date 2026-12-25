@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 脅
   codepoint: U+8105
-revision: 192d037c7a1eb2c07763da627049625faeb26bb792e890b9914be9ad229bc7d4
-localizedRevision: e3b2b6ab29824d83d4441cb15d348d90bce8c54c0f58541a73397fa0cae09593
+revision: 652ed9336b01ccaac9db16d323682f4f3751b870ccfdd8f757960638aee3c169
+localizedRevision: 4b5ae2d391781038a2bf63e07b84b4e05da9a72c3fe1d385f24a266f79211b06
 status: approved
-claimText: The brute shows his strength three times, slams a weight and bares flesh to threaten you.
+claimText: Three hooked arms flex toward your exposed flesh to frighten and threaten you.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,27 +24,20 @@ evidence:
 - reference: kanjivg-8105
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:08105-g2; strokes=kvg:08105-s1,kvg:08105-s2
+  selector: kvg:08105-g1; strokes=kvg:08105-s1,kvg:08105-s2,kvg:08105-s3,kvg:08105-s4,kvg:08105-s5,kvg:08105-s6
 - reference: kanjivg-8105
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:08105-g4; strokes=kvg:08105-s3,kvg:08105-s4
-- reference: kanjivg-8105
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:08105-g5; strokes=kvg:08105-s5,kvg:08105-s6
-- reference: kanjivg-8105
-  claimField: story.occurrences[3]
-  supportType: exact-component-occurrence
   selector: kvg:08105-g6; strokes=kvg:08105-s10,kvg:08105-s7,kvg:08105-s8,kvg:08105-s9
+translationOf: null
 review:
   state: approved
-  reviewer: OpenAI Codex agent (kanji database review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 192d037c7a1eb2c07763da627049625faeb26bb792e890b9914be9ad229bc7d4
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:743ddc5a0744250800b81b80765b02484e16eeb083cd32cbc75bbdcc4189a0c5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:743ddc5a0744250800b81b80765b02484e16eeb083cd32cbc75bbdcc4189a0c5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:743ddc5a0744250800b81b80765b02484e16eeb083cd32cbc75bbdcc4189a0c5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:743ddc5a0744250800b81b80765b02484e16eeb083cd32cbc75bbdcc4189a0c5
-  rationale: Copyedited from a46d7ca5 and fe6bf015. The same bully makes three displays of strength. Contrast
-    the cooperative effort in 協.
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 652ed9336b01ccaac9db16d323682f4f3751b870ccfdd8f757960638aee3c169
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:743ddc5a0744250800b81b80765b02484e16eeb083cd32cbc75bbdcc4189a0c5|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:743ddc5a0744250800b81b80765b02484e16eeb083cd32cbc75bbdcc4189a0c5
+  rationale: Properly incorporates the bound cue `three hooked arms` alongside `flesh` in a direct active sentence
+    targeting `threaten`.
 story:
   locale: en
   originality: original
@@ -52,28 +45,14 @@ story:
   targetSelector: character[literal='脅']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-8105
-    occurrence: kvg:08105-g2
-    labelClaim: visual-u529b-strength
-    authoredForm: 力
-    crosswalk: null
-  - structure: kv-8105
-    occurrence: kvg:08105-g4
-    labelClaim: visual-u529b-strength
-    authoredForm: 力
-    crosswalk: null
-  - structure: kv-8105
-    occurrence: kvg:08105-g5
-    labelClaim: visual-u529b-strength
-    authoredForm: 力
+    occurrence: kvg:08105-g1
+    labelClaim: visual-u52a6-three-hooked-arms
+    authoredForm: 劦
     crosswalk: null
   - structure: kv-8105
     occurrence: kvg:08105-g6
     labelClaim: visual-u6708-flesh
-    authoredForm: 肉
-    crosswalk:
-      fromCodepoint: U+6708
-      toCodepoint: U+8089
-      sourceAttribute: original
-      reference: kanjivg-8105
+    authoredForm: 月
+    crosswalk: null
   fiction: true
-  textRevision: e3b2b6ab29824d83d4441cb15d348d90bce8c54c0f58541a73397fa0cae09593
+  textRevision: 4b5ae2d391781038a2bf63e07b84b4e05da9a72c3fe1d385f24a266f79211b06

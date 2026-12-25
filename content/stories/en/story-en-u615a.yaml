@@ -1,19 +1,20 @@
+---
 id: story-en-u615a
 kind: mnemonic
 subject:
   type: character
   literal: 慚
   codepoint: U+615A
-revision: 0ab7fa9a3c95d49676eaac79a5bef51d1a31f8d5ab93a3dbee960b0431e6ff78
-localizedRevision: b8312314ad5d6e42085c87af5797868442c91462f5ec16683fe80421542723cb
+revision: f3175d34d69808dc051879ccce1a1c4dae4648d44bd1e415f1b892afa2b0162b
+localizedRevision: f2ab27869fd360b7546f8564efa65732d63b5ae5c9fb2387f6ed53773c64e268
 status: approved
-claimText: When his stray ax gouges a parked car and he blames his cousin, guilt stabs his heart until he feels ashamed.
+claimText: His guilty heart aches after hiding the bent cleaver, making him feel ashamed.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-16'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -27,18 +28,16 @@ evidence:
 - reference: kanjivg-615a
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0615a-g3; strokes=kvg:0615a-s10,kvg:0615a-s4,kvg:0615a-s5,kvg:0615a-s6,kvg:0615a-s7,kvg:0615a-s8,kvg:0615a-s9
-- reference: kanjivg-615a
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:0615a-g4; strokes=kvg:0615a-s11,kvg:0615a-s12,kvg:0615a-s13,kvg:0615a-s14
+  selector: kvg:0615a-g2; strokes=kvg:0615a-s10,kvg:0615a-s11,kvg:0615a-s12,kvg:0615a-s13,kvg:0615a-s14,kvg:0615a-s4,kvg:0615a-s5,kvg:0615a-s6,kvg:0615a-s7,kvg:0615a-s8,kvg:0615a-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #134)'
-  reviewedAt: '2026-12-19'
-  claimRevision: 0ab7fa9a3c95d49676eaac79a5bef51d1a31f8d5ab93a3dbee960b0431e6ff78
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2175f435917bb00d75477ab208dd32aead73243f4b1a8ead6cda71c058a4f83|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2175f435917bb00d75477ab208dd32aead73243f4b1a8ead6cda71c058a4f83|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2175f435917bb00d75477ab208dd32aead73243f4b1a8ead6cda71c058a4f83
-  rationale: 'Editorial PR #134: competitor-benchmarked refinement pass on 慚.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: f3175d34d69808dc051879ccce1a1c4dae4648d44bd1e415f1b892afa2b0162b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2175f435917bb00d75477ab208dd32aead73243f4b1a8ead6cda71c058a4f83|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2175f435917bb00d75477ab208dd32aead73243f4b1a8ead6cda71c058a4f83
+  rationale: Integrates the renamed 'cleaver' cue naturally with 'heart' in a plausible 13-word guilt scenario targeting
+    'feel ashamed'.
 story:
   locale: en
   originality: original
@@ -48,17 +47,16 @@ story:
   - structure: kv-615a
     occurrence: kvg:0615a-g1
     labelClaim: visual-u5fc3-heart
-    authoredForm: 忄
-    crosswalk: null
+    authoredForm: 心
+    crosswalk:
+      fromCodepoint: U+5FC4
+      toCodepoint: U+5FC3
+      sourceAttribute: original
+      reference: kanjivg-615a
   - structure: kv-615a
-    occurrence: kvg:0615a-g3
-    labelClaim: visual-u8eca-car
-    authoredForm: 車
-    crosswalk: null
-  - structure: kv-615a
-    occurrence: kvg:0615a-g4
-    labelClaim: visual-u65a4-ax
-    authoredForm: 斤
+    occurrence: kvg:0615a-g2
+    labelClaim: visual-u65ac-cleaver
+    authoredForm: 斬
     crosswalk: null
   fiction: true
-  textRevision: b8312314ad5d6e42085c87af5797868442c91462f5ec16683fe80421542723cb
+  textRevision: f2ab27869fd360b7546f8564efa65732d63b5ae5c9fb2387f6ed53773c64e268
