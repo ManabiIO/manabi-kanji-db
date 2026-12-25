@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 塑
   codepoint: U+5851
-revision: dbd71d33b0cc37fe6629ef1c22efd596894da51282de612e956edc72c52542bc
-localizedRevision: c956d4832357a8a1d99544fe7463e1cf472aab4dd4517ea89942b1d9c095f057
+revision: 068d5377f18aecd5183723004be741a3bac68a11d6182581edb87c43b85b67c7
+localizedRevision: fd25f29ba1be76afd71e8fd90428bad52b9a6b22d309f1491426dcd1a9254845
 status: approved
-claimText: Under a bright moon, knead disobedient lumps of wet soil until the clay obeys your molding.
+claimText: Under a new moon, you start molding damp soil into a fresh statue.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,22 +24,22 @@ evidence:
 - reference: kanjivg-5851
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05851-g2; strokes=kvg:05851-s1,kvg:05851-s2,kvg:05851-s3,kvg:05851-s4,kvg:05851-s5,kvg:05851-s6
+  selector: kvg:05851-g1; strokes=kvg:05851-s1,kvg:05851-s10,kvg:05851-s2,kvg:05851-s3,kvg:05851-s4,kvg:05851-s5,kvg:05851-s6,kvg:05851-s7,kvg:05851-s8,kvg:05851-s9
 - reference: kanjivg-5851
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05851-g6; strokes=kvg:05851-s10,kvg:05851-s7,kvg:05851-s8,kvg:05851-s9
-- reference: kanjivg-5851
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
   selector: kvg:05851-g7; strokes=kvg:05851-s11,kvg:05851-s12,kvg:05851-s13
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #128)'
-  reviewedAt: '2026-12-18'
-  claimRevision: dbd71d33b0cc37fe6629ef1c22efd596894da51282de612e956edc72c52542bc
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9de8f840aac1dc35a474dac8304f8b4e34619ab6ac7c44546f488d96e29a6dac|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9de8f840aac1dc35a474dac8304f8b4e34619ab6ac7c44546f488d96e29a6dac|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9de8f840aac1dc35a474dac8304f8b4e34619ab6ac7c44546f488d96e29a6dac
-  rationale: 'Editorial PR #128: from-scratch rewrite on 塑 stripping participial slop, filler, and clunky labels.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 068d5377f18aecd5183723004be741a3bac68a11d6182581edb87c43b85b67c7
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9de8f840aac1dc35a474dac8304f8b4e34619ab6ac7c44546f488d96e29a6dac|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9de8f840aac1dc35a474dac8304f8b4e34619ab6ac7c44546f488d96e29a6dac
+  rationale: Replaces 'during clay molding' and drops extraneous 'sculptors'/'firmly' in a concise 13-word active
+    sentence (<=14 suggested max) that keeps bound cues 'new moon' (朔) and 'soil' (土) while directly depicting shaping
+    damp soil into a statue to retrieve KANJIDIC2 meaning[2] 'molding', with no unbound high-risk or multi-word
+    active labels.
 story:
   locale: en
   originality: original
@@ -47,14 +47,9 @@ story:
   targetSelector: character[literal='塑']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-5851
-    occurrence: kvg:05851-g2
-    labelClaim: visual-u5c70-disobedient
-    authoredForm: 屰
-    crosswalk: null
-  - structure: kv-5851
-    occurrence: kvg:05851-g6
-    labelClaim: visual-u6708-moon
-    authoredForm: 月
+    occurrence: kvg:05851-g1
+    labelClaim: visual-u6714-new-moon
+    authoredForm: 朔
     crosswalk: null
   - structure: kv-5851
     occurrence: kvg:05851-g7
@@ -62,4 +57,4 @@ story:
     authoredForm: 土
     crosswalk: null
   fiction: true
-  textRevision: c956d4832357a8a1d99544fe7463e1cf472aab4dd4517ea89942b1d9c095f057
+  textRevision: fd25f29ba1be76afd71e8fd90428bad52b9a6b22d309f1491426dcd1a9254845

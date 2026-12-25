@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 恬
   codepoint: U+606C
-revision: 9b7e95b89e06d69cf882af06ba524959108d822e55f3a6e9bd31ead608e4e6af
-localizedRevision: 013177fa3282198f7d27e23984b4b89ba421948543cdc1226747172055b86995
+revision: 8cc1101c8f1537d7ce483584d479d911570120c10b85a1c55856b75a87984474
+localizedRevision: 5094f7713f701da99e189f129cd1537d81b8ffba4f21941e71c8b45381e9e60a
 status: approved
-claimText: When hot soup spills in her lap, she bites her tongue, keeps her heart steady, and holds her composure.
+claimText: She bites her tongue, steadies her racing heart, and keeps cool composure.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-14'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0606c-g2; strokes=kvg:0606c-s4,kvg:0606c-s5,kvg:0606c-s6,kvg:0606c-s7,kvg:0606c-s8,kvg:0606c-s9
+translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-25'
-  claimRevision: 9b7e95b89e06d69cf882af06ba524959108d822e55f3a6e9bd31ead608e4e6af
+  claimRevision: 8cc1101c8f1537d7ce483584d479d911570120c10b85a1c55856b75a87984474
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1512695eab5e75c254d11e38cb298253eb9ceb4eb83920233dc5091e44857c6a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1512695eab5e75c254d11e38cb298253eb9ceb4eb83920233dc5091e44857c6a
-  rationale: 'For 恬, the story''s claimText and cues remain coherent and match the added kanji-alive-radicals-csv
-    classical radical citation on bound labels `visual-u5fc3-heart` (忄, variant of 心, ''heart''; KA row 93: ''heart,
-    mind, spirit'') and `visual-u820c-tongue` (舌, ''tongue''; KA row 210: ''tongue'').'
+  rationale: Biting her tongue and steadying her heart concisely conveys cool composure.
 story:
   locale: en
   originality: original
@@ -47,12 +46,16 @@ story:
   - structure: kv-606c
     occurrence: kvg:0606c-g1
     labelClaim: visual-u5fc3-heart
-    authoredForm: 忄
-    crosswalk: null
+    authoredForm: 心
+    crosswalk:
+      fromCodepoint: U+5FC4
+      toCodepoint: U+5FC3
+      sourceAttribute: original
+      reference: kanjivg-606c
   - structure: kv-606c
     occurrence: kvg:0606c-g2
     labelClaim: visual-u820c-tongue
     authoredForm: 舌
     crosswalk: null
   fiction: true
-  textRevision: 013177fa3282198f7d27e23984b4b89ba421948543cdc1226747172055b86995
+  textRevision: 5094f7713f701da99e189f129cd1537d81b8ffba4f21941e71c8b45381e9e60a

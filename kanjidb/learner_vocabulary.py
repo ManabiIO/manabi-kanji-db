@@ -295,11 +295,11 @@ def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None, 
 
 
 MATCH_ASSET = "mnemonic-examples.json"
-MATCH_SHA256 = "cf3a385f0e40b95e970bbfbff1683fe9fcc1607a8023c08a09df2edb902ba0f5"
+MATCH_SHA256 = "d2d206c29c144fbd7082bb5563aa840b4317f35c8fe20400b7fde783d27406c8"
 CONTEXT_ASSET = "mnemonic-context.json"
-CONTEXT_SHA256 = "315717651c7a2bebe29ad77abe4d150b8d771ea8544d5b3bd8f86c066ad97941"
+CONTEXT_SHA256 = "8af53d6d6e2989241c326d20023c24c4a2fbf29a12f6e18904aa86584e31836d"
 READING_ASSET = "mnemonic-readings.json"
-READING_SHA256 = "9b03ace6fa768be402acf59c0703c23df263ffc09fb6c05f2c395314174a8a42"
+READING_SHA256 = "c836b12b4ca5eae1c226e42f8b9524ef23ca1d6d967a7459696128ad497f1f00"
 
 
 def mnemonic_target(conn, c):

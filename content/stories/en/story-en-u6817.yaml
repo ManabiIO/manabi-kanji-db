@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 栗
   codepoint: U+6817
-revision: 0bee294c2a448b924e2eb0d8b0748b8ba023bbd5d53fb0af9b7b7bcc8cb3a222
-localizedRevision: c63c88134563fb73586f11f966d1d9100bb65688340cf47b11900af0caf85c67
+revision: 155547c1eef1d317d1d926bb262f61931709db91764d0e994bf8b2aff60ab6fc
+localizedRevision: be519630d698394a7643884d6a9b8104841984f8150c2f643082aaba952a0f62
 status: approved
-claimText: When a spiky bur cover splits apart beneath the orchard tree, a glossy brown chestnut tumbles into the
-  fallen leaves.
+claimText: A spiky cover cracks open beneath the orchard tree to release a chestnut.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,14 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06817-g2; strokes=kvg:06817-s10,kvg:06817-s7,kvg:06817-s8,kvg:06817-s9
+translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-25'
-  claimRevision: 0bee294c2a448b924e2eb0d8b0748b8ba023bbd5d53fb0af9b7b7bcc8cb3a222
+  claimRevision: 155547c1eef1d317d1d926bb262f61931709db91764d0e994bf8b2aff60ab6fc
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:17b6147a39a8cd2e5ab51d15eb2c3e2895762155cb5cdfa2bade8985e44c235f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:17b6147a39a8cd2e5ab51d15eb2c3e2895762155cb5cdfa2bade8985e44c235f
-  rationale: For 栗, the updated citation on 'tree' (木, KA row 114 'tree, wood') remains coherent and faithful in
-    the story because it appears literally in the scene alongside 'cover' with no contradiction.
+  rationale: Binds cover and tree causally to the spiky bur splitting open to release a chestnut.
 story:
   locale: en
   originality: original
@@ -47,12 +46,16 @@ story:
   - structure: kv-6817
     occurrence: kvg:06817-g1
     labelClaim: visual-u897e-cover
-    authoredForm: 覀
-    crosswalk: null
+    authoredForm: 襾
+    crosswalk:
+      fromCodepoint: U+8980
+      toCodepoint: U+897E
+      sourceAttribute: original
+      reference: kanjivg-6817
   - structure: kv-6817
     occurrence: kvg:06817-g2
     labelClaim: visual-u6728-tree
     authoredForm: 木
     crosswalk: null
   fiction: true
-  textRevision: c63c88134563fb73586f11f966d1d9100bb65688340cf47b11900af0caf85c67
+  textRevision: be519630d698394a7643884d6a9b8104841984f8150c2f643082aaba952a0f62

@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 飯
   codepoint: U+98EF
-revision: 05fef88c1da276979a132f0b3e62319a52c36b5c521de7df807843e1bd6de984
-localizedRevision: 3db2707706029dc2b5ed1e0abff830f466d5c805bf92b5dbebe9da7106dc9ffd
+revision: ac58f0be0fb23265176ad9827f0858c84cd1c75b85a1b515969b51b05aef86af
+localizedRevision: 91db5356cf117fbbc381e8ba1271ee214118303b166d93627a28ded7c6adb5ca
 status: approved
-claimText: Flip a full bowl of food in reverse onto a tray to turn out a dome of boiled rice.
+claimText: Flip bowls of food in reverse to dish up one warm meal.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-16'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='飯']/reading_meaning/rmgroup[1]/meaning[2]
+  selector: character[literal='飯']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-98ef
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,28 +29,33 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:098ef-g2; strokes=kvg:098ef-s10,kvg:098ef-s11,kvg:098ef-s12,kvg:098ef-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #125)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 05fef88c1da276979a132f0b3e62319a52c36b5c521de7df807843e1bd6de984
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: ac58f0be0fb23265176ad9827f0858c84cd1c75b85a1b515969b51b05aef86af
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c5e6577e0776cc7343654d28f6822a96ea1724f37aa7e0078f9808c25a05dbf2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c5e6577e0776cc7343654d28f6822a96ea1724f37aa7e0078f9808c25a05dbf2
-  rationale: 'Editorial PR #125: concise, action-first, zero-filler mnemonic rewrite on 飯.'
+  rationale: Flips bowls of food in reverse directly into dishing up one warm meal.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='飯']/reading_meaning/rmgroup[1]/meaning[2]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='飯']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-98ef
     occurrence: kvg:098ef-g1
     labelClaim: visual-u98df-radical-cue
-    authoredForm: 飠
-    crosswalk: null
+    authoredForm: 食
+    crosswalk:
+      fromCodepoint: U+98E0
+      toCodepoint: U+98DF
+      sourceAttribute: original
+      reference: kanjivg-98ef
   - structure: kv-98ef
     occurrence: kvg:098ef-g2
     labelClaim: visual-u53cd-reverse
     authoredForm: 反
     crosswalk: null
   fiction: true
-  textRevision: 3db2707706029dc2b5ed1e0abff830f466d5c805bf92b5dbebe9da7106dc9ffd
+  textRevision: 91db5356cf117fbbc381e8ba1271ee214118303b166d93627a28ded7c6adb5ca

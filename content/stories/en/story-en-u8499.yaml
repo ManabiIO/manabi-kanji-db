@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 蒙
   codepoint: U+8499
-revision: b605853ab91b3f21c3f37fe87fd89d89ad8d57e9f00699994c1f66c7049443e8
-localizedRevision: 758a64a4a66e52944185b44c7855ac964f791822c149421d096683bb897f4de2
+revision: 6937f8c083ae1d354af14fd9cce4fef5b077934968711c411351ad07fe0bc68a
+localizedRevision: c2605a3458f0a13f20fd7d9e6dfc01ea97d11351a3435de7bb04034df3ef4aef
 status: approved
-claimText: In the dark of an eclipse, the scared pig burrows under a dense canopy of grass into total darkness.
+claimText: Beneath thick grass and a low canopy, one wide band blinds a pig in ignorance.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='蒙']/reading_meaning/rmgroup[1]/meaning[2]
+  selector: character[literal='蒙']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-8499
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -33,20 +33,19 @@ evidence:
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:08499-g4; strokes=kvg:08499-s10,kvg:08499-s11,kvg:08499-s12,kvg:08499-s13,kvg:08499-s7,kvg:08499-s8,kvg:08499-s9
+translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-25'
-  claimRevision: b605853ab91b3f21c3f37fe87fd89d89ad8d57e9f00699994c1f66c7049443e8
+  claimRevision: 6937f8c083ae1d354af14fd9cce4fef5b077934968711c411351ad07fe0bc68a
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a98ddc80b2ce83c6dd1cceb1b39046e7c836c4f3dc865284af9df4f80ea9c515|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a98ddc80b2ce83c6dd1cceb1b39046e7c836c4f3dc865284af9df4f80ea9c515|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a98ddc80b2ce83c6dd1cceb1b39046e7c836c4f3dc865284af9df4f80ea9c515
-  rationale: 'For 蒙, the story uses all bound cues (艹 ''grass'', 冖 ''canopy'', 豕 ''pig'') coherently in claimText,
-    and the added kanji-alive-radicals-csv citation for 豕 ''pig'' (KA row 235: ''pig'') introduces no contradiction
-    or error.'
+  rationale: Combines grass, canopy, and pig positively while subtly noting the horizontal bar to cue ignorance.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='蒙']/reading_meaning/rmgroup[1]/meaning[2]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='蒙']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-8499
     occurrence: kvg:08499-g1
@@ -64,4 +63,4 @@ story:
     authoredForm: 豕
     crosswalk: null
   fiction: true
-  textRevision: 758a64a4a66e52944185b44c7855ac964f791822c149421d096683bb897f4de2
+  textRevision: c2605a3458f0a13f20fd7d9e6dfc01ea97d11351a3435de7bb04034df3ef4aef

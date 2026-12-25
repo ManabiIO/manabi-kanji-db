@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 慌
   codepoint: U+614C
-revision: 27c80ee436747efc9bf881acf15a1f52fea341967dc1a15a7bb9170203210139
-localizedRevision: d7842a541e3c567556bf49e821e4f9eb4b8f6b02eccb995c1780044f464cea30
+revision: 0676494f4a1b55827ff7fad817b8f0eee380fbb7ecf3d5f8a7bc611d36d585b0
+localizedRevision: 1986ff10b52af71145970de41e48520428518e7da223a498612258e01ab31e8d
 status: approved
-claimText: A wild gust scatters your notes onstage, your heart races, and you completely lose your head.
+claimText: A wild gust scatters your notes, racing your heart until you lose your head.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-16'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0614c-g2; strokes=kvg:0614c-s10,kvg:0614c-s11,kvg:0614c-s12,kvg:0614c-s4,kvg:0614c-s5,kvg:0614c-s6,kvg:0614c-s7,kvg:0614c-s8,kvg:0614c-s9
+translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-25'
-  claimRevision: 27c80ee436747efc9bf881acf15a1f52fea341967dc1a15a7bb9170203210139
+  claimRevision: 0676494f4a1b55827ff7fad817b8f0eee380fbb7ecf3d5f8a7bc611d36d585b0
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0c8fef11285867e577ca89c758b6a094300161b5e6465e63da85d1a1df3fe339|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0c8fef11285867e577ca89c758b6a094300161b5e6465e63da85d1a1df3fe339
-  rationale: For 慌, the updated citation on 'heart' (忄, KA row 93 'heart, mind, spirit') remains coherent and faithful
-    in the story because it appears literally in the scene alongside 'wild' with no contradiction.
+  rationale: A 'wild' gust racing your 'heart' clearly motivates the idiom 'lose your head' in a tight single sentence.
 story:
   locale: en
   originality: original
@@ -46,12 +46,16 @@ story:
   - structure: kv-614c
     occurrence: kvg:0614c-g1
     labelClaim: visual-u5fc3-heart
-    authoredForm: 忄
-    crosswalk: null
+    authoredForm: 心
+    crosswalk:
+      fromCodepoint: U+5FC4
+      toCodepoint: U+5FC3
+      sourceAttribute: original
+      reference: kanjivg-614c
   - structure: kv-614c
     occurrence: kvg:0614c-g2
     labelClaim: visual-u8352-wild
     authoredForm: 荒
     crosswalk: null
   fiction: true
-  textRevision: d7842a541e3c567556bf49e821e4f9eb4b8f6b02eccb995c1780044f464cea30
+  textRevision: 1986ff10b52af71145970de41e48520428518e7da223a498612258e01ab31e8d

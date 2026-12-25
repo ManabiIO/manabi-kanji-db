@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 裾
   codepoint: U+88FE
-revision: f5a705b967d628d46ffe1bcd6b7622c7dee3d699b3b063279b6b8c022e536818
-localizedRevision: dc78f2accf5f52523168d4945f8a81adbc18dbcd55cab2f873d02072c1810b24
+revision: d9ce9969fa8f1cf3690555ac0e30340455232ab8c99037c2e642c9d0f40997f7
+localizedRevision: 161f0fa0ab8638ecc2600b8e5c3a831a2b1ed60878ddd381e80f008e83ef9918
 status: approved
-claimText: Mend fine clothing where weavers reside, then press the bottom edge to stitch a clean hem.
+claimText: Tailors reside by the bench, folding trailing clothing edges into a clean hem.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:088fe-g2; strokes=kvg:088fe-s10,kvg:088fe-s11,kvg:088fe-s12,kvg:088fe-s13,kvg:088fe-s6,kvg:088fe-s7,kvg:088fe-s8,kvg:088fe-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #131)'
-  reviewedAt: '2026-12-18'
-  claimRevision: f5a705b967d628d46ffe1bcd6b7622c7dee3d699b3b063279b6b8c022e536818
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: d9ce9969fa8f1cf3690555ac0e30340455232ab8c99037c2e642c9d0f40997f7
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:169c5b9133eafb499e34c7835acbc5c8bdb76e64594eab2fa28fd18f083c908b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:169c5b9133eafb499e34c7835acbc5c8bdb76e64594eab2fa28fd18f083c908b
-  rationale: 'Editorial PR #131: from-scratch Grade 8 rewrite on 裾 stripping leading participial slop and bloat.'
+  rationale: Reside and clothing appear positively and causally in a concise active sentence recalling hem.
 story:
   locale: en
   originality: original
@@ -45,12 +46,16 @@ story:
   - structure: kv-88fe
     occurrence: kvg:088fe-g1
     labelClaim: visual-u8863-radical-cue
-    authoredForm: 衤
-    crosswalk: null
+    authoredForm: 衣
+    crosswalk:
+      fromCodepoint: U+8864
+      toCodepoint: U+8863
+      sourceAttribute: original
+      reference: kanjivg-88fe
   - structure: kv-88fe
     occurrence: kvg:088fe-g2
     labelClaim: visual-u5c45-reside
     authoredForm: 居
     crosswalk: null
   fiction: true
-  textRevision: dc78f2accf5f52523168d4945f8a81adbc18dbcd55cab2f873d02072c1810b24
+  textRevision: 161f0fa0ab8638ecc2600b8e5c3a831a2b1ed60878ddd381e80f008e83ef9918

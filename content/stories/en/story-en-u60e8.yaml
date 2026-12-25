@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 惨
   codepoint: U+60E8
-revision: d56bbec53edfdc418f5d5663443a1a0615d6bc63b7cce769a51aaa185564d223
-localizedRevision: b0bbdf3686bee8b619f8748e68c0b0a8f3835d48a5146342b93a605b76db1272
+revision: ccf7b828584d872a40f109cc3739e7514133ac0ef0cdae790dfc97d184d18960
+localizedRevision: b42782ad322d901cf61fc6bec78bde04706ac12bec8639988cb207cc7e075f0b
 status: approved
-claimText: See a beggar outside while guests participate at a feast, and your heart feels wretched.
+claimText: You participate only under threats, and the cruel raid leaves your heart wretched.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,17 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:060e8-g2; strokes=kvg:060e8-s10,kvg:060e8-s11,kvg:060e8-s4,kvg:060e8-s5,kvg:060e8-s6,kvg:060e8-s7,kvg:060e8-s8,kvg:060e8-s9
+translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-25'
-  claimRevision: d56bbec53edfdc418f5d5663443a1a0615d6bc63b7cce769a51aaa185564d223
+  claimRevision: ccf7b828584d872a40f109cc3739e7514133ac0ef0cdae790dfc97d184d18960
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:868eb73162dc76b9d424a4c4ab495e0cd36cf87de3922e75761a9c676315e7fc|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:868eb73162dc76b9d424a4c4ab495e0cd36cf87de3922e75761a9c676315e7fc
-  rationale: For 惨, the updated citation on 'heart' (忄, KA row 93 'heart, mind, spirit') remains coherent and faithful
-    in the story because it appears literally in the scene alongside 'participate' with no contradiction.
+  rationale: Removes the dangling participial opener in favor of two active coordinated clauses (13 words, <=14
+    suggested max) that keep both bound cues ('heart' via the U+5FC4->U+5FC3 crosswalk and 'participate' for 参)
+    grammatical and causally linked to KANJIDIC2 meaning[1] 'wretched' while avoiding the mw_pat-reserved bigram
+    'participate in' owned by 與, with no unbound high-risk or multi-word active labels.
 story:
   locale: en
   originality: original
@@ -46,12 +49,16 @@ story:
   - structure: kv-60e8
     occurrence: kvg:060e8-g1
     labelClaim: visual-u5fc3-heart
-    authoredForm: 忄
-    crosswalk: null
+    authoredForm: 心
+    crosswalk:
+      fromCodepoint: U+5FC4
+      toCodepoint: U+5FC3
+      sourceAttribute: original
+      reference: kanjivg-60e8
   - structure: kv-60e8
     occurrence: kvg:060e8-g2
     labelClaim: visual-u53c2-participate
     authoredForm: 参
     crosswalk: null
   fiction: true
-  textRevision: b0bbdf3686bee8b619f8748e68c0b0a8f3835d48a5146342b93a605b76db1272
+  textRevision: b42782ad322d901cf61fc6bec78bde04706ac12bec8639988cb207cc7e075f0b

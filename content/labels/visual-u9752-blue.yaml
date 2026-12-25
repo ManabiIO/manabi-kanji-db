@@ -4,21 +4,21 @@ kind: visual-name
 subject:
   type: component
   id: cmp-u9752
-revision: a9750e2d9288977b76e819e761392c98fd5cc1624bcd33d9ebbcd45498330989
+revision: 087b38868767eab4a70c7c2ff7aea1a3dda4050bb41b7235996b7c6021cf149a
 localizedRevision: a9750e2d9288977b76e819e761392c98fd5cc1624bcd33d9ebbcd45498330989
 status: approved
 claimText: blue
 targetLanguage: ja
 locale: en
 author:
-  name: Manabi Kanji DB import adapter
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-11-27'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjivg-6674
   claimField: claimText
-  supportType: selected-component-label
+  supportType: editorial-visual-name
   selector: kvg:06674-g2; strokes=kvg:06674-s10,kvg:06674-s11,kvg:06674-s12,kvg:06674-s5,kvg:06674-s6,kvg:06674-s7,kvg:06674-s8,kvg:06674-s9
 - reference: kanjivg-6674
   claimField: subject
@@ -26,9 +26,11 @@ evidence:
   selector: kvg:06674-g2; strokes=kvg:06674-s10,kvg:06674-s11,kvg:06674-s12,kvg:06674-s5,kvg:06674-s6,kvg:06674-s7,kvg:06674-s8,kvg:06674-s9
 review:
   state: approved
-  reviewer: OpenAI Codex agent /root/sources
-  reviewedAt: '2026-11-27'
-  claimRevision: a9750e2d9288977b76e819e761392c98fd5cc1624bcd33d9ebbcd45498330989
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 087b38868767eab4a70c7c2ff7aea1a3dda4050bb41b7235996b7c6021cf149a
   sourceRevision: kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8d92bcc62a8ef381873e409d76a463092db196e94526bad763f7e9e1fdfd78e1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8d92bcc62a8ef381873e409d76a463092db196e94526bad763f7e9e1fdfd78e1
-  rationale: Approved as an original fictional mnemonic cue bound to exact Japanese glyph occurrences; no ordinary
-    dictionary meaning or historical component function is asserted.
+  rationale: Exact strokes kvg:06674-s5..s12 on kvg:06674-g2 (龶+月) match classical Kangxi radical 174 (⾭, Kanji
+    Alive v2.4 row 270 'blue, green', Kanjium 'blue'), and the only other cmp-u9752 claim is candidate visual-u9752-shape,
+    so upgrading to editorial-visual-name is concise, non-disjunctive, and safe to project across the 4 general/tradit
+    occurrences.

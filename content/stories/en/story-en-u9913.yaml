@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 餓
   codepoint: U+9913
-revision: b76ef66efc011d54263d7b614920196c03bbe2fc23c2b5f5cfaa8d98a9ef8808
-localizedRevision: 71de8705a1aaae03730aa103b3b14b531547b9b7bd85888b107e2bc65db9e127
+revision: 7684c42a18532750e483b5ab36c960ed177014ef05db679e1fb5d5433baa303c
+localizedRevision: 561361ae74f497c7e84b4c12cc80a901be3b8d6ac2bb510816b3407e47c553cd
 status: approved
-claimText: Stubborn ego makes the proud traveler turn down shared food until he begins to starve.
+claimText: His stubborn ego refuses shared food until hunger makes him starve.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-16'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,13 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:09913-g2; strokes=kvg:09913-s10,kvg:09913-s11,kvg:09913-s12,kvg:09913-s13,kvg:09913-s14,kvg:09913-s15,kvg:09913-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #131)'
-  reviewedAt: '2026-12-18'
-  claimRevision: b76ef66efc011d54263d7b614920196c03bbe2fc23c2b5f5cfaa8d98a9ef8808
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 7684c42a18532750e483b5ab36c960ed177014ef05db679e1fb5d5433baa303c
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:42cd3c2268608fbcfe3b9e460d6d8f62a065cd01cf8adcdeef69e14d8f818dce|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:42cd3c2268608fbcfe3b9e460d6d8f62a065cd01cf8adcdeef69e14d8f818dce
-  rationale: 'Editorial PR #131: from-scratch Grade 8 rewrite on 餓 stripping leading participial slop and bloat.'
+  rationale: Keeps shared food present in the scene while ego causes refusal until hunger makes him starve.
 story:
   locale: en
   originality: original
@@ -45,12 +46,16 @@ story:
   - structure: kv-9913
     occurrence: kvg:09913-g1
     labelClaim: visual-u98df-radical-cue
-    authoredForm: 飠
-    crosswalk: null
+    authoredForm: 食
+    crosswalk:
+      fromCodepoint: U+98E0
+      toCodepoint: U+98DF
+      sourceAttribute: original
+      reference: kanjivg-9913
   - structure: kv-9913
     occurrence: kvg:09913-g2
     labelClaim: visual-u6211-i
     authoredForm: 我
     crosswalk: null
   fiction: true
-  textRevision: 71de8705a1aaae03730aa103b3b14b531547b9b7bd85888b107e2bc65db9e127
+  textRevision: 561361ae74f497c7e84b4c12cc80a901be3b8d6ac2bb510816b3407e47c553cd
