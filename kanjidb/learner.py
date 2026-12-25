@@ -303,6 +303,7 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
                 conn.execute("INSERT INTO asset VALUES (?,?)", (COMPOUND_EVIDENCE_ASSET, compact_json(evidence).encode()))
             references = {ref for field, ref, _ in citations if CITATION_TARGETS[field][0] == "reference"}
             references.add(codh_history.REFERENCE_ID)
+            references.update(learner_vocabulary.NONJOYO_SOURCES)
             references.update(codh_catalogue.reference_ids())
             references.update((learner_priority.REFERENCE_ID, learner_structure.REFERENCE_ID))
             approved_projection(conn, review, references)

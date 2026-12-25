@@ -10,6 +10,19 @@ Start with the exact Japanese target and the visible occurrences in the learner�
 
 ## Checking the word against the scene
 
+For [frequent non-Jōyō examples](../README.md#frequent-non-jōyō-examples),
+check who performs the action. A horse galloping on its own misses the rider
+in 馳せる（はせる）, sense 2. Likewise, 熾す（おこす）asks someone to light
+a fire. Check the nouns just as closely. Cut rice stalks become 藁（わら）,
+while mown grass dries into hay. For 蟹（かに）, the crab chases the insect
+represented by 虫. The cue and the animal are separate.
+
+An independent agent reviewed the 233 selected examples against the scenes.
+Twelve revised scenes received a further review of the exact wording and
+glyph bindings. The offering in the story for 贄 stays without an example
+because the selected JMdict sense is archaic. Recheck each binding when
+the scene, selected meaning or lexical evidence changes.
+
 The [example matches](../data/learner/mnemonic-examples.json) replace
 135 general vocabulary choices and fill 105 empty slots after ranking. A word
 can be common and have the right reading while still cueing an unrelated
@@ -397,6 +410,9 @@ correct the warped shelf. In 灌, two hungry mouths open under one bird.
 After validating the repository and qualifying the learner database, run
 the [corpus check](../scripts/audit_mnemonic_corpus.py) with the same
 [lexical archives](../README.md#vocabulary-on-the-kanji-card) used by the build.
+For snapshots with non-Jōyō additions, keep the December JMdict archive as
+`JMdict_e-2026-12-25.gz` alongside October’s `JMdict_e.gz`. The two archives
+can assign different numbers to the same sense.
 
 ```sh
 python -m scripts.audit_mnemonic_corpus LEARNER.sqlite ARCHIVE_DIRECTORY --summary-only
@@ -422,7 +438,7 @@ forms and incorrect reading spans. It treats repeated shapes such as
 the two 幺 in 幾 as separate occurrences. A small number of bound strokes
 is a reason to read a scene, not grounds to reject it.
 
-| Current English corpus | Approved |
+| Earlier English corpus screen (3,636 stories) | Approved |
 | --- | ---: |
 | Stories | 3,636 |
 | Cited component occurrences | 8,197 |
@@ -437,7 +453,7 @@ targets, 88 Kanjipedia targets and one Nipponica target. These 228 require
 checking against their own editions. A gloss at the same position in a
 different edition cannot verify the original wording.
 
-The 1,800 examples use 1,744 distinct spelling and reading pairs. Each
+The 1,800 examples in that screen use 1,744 distinct spelling and reading pairs. Each
 pair has an eligible JMdict entry and one matching JmdictFurigana row.
 The audit checks the exact selected entry and sense, furigana row number,
 kana and offset for every example. A valid pair can still illustrate the
@@ -855,7 +871,7 @@ The earlier 150-story screen and 35-story close sample remain a record of the pr
 
 ## English mnemonic coverage
 
-This edition covers the 2,136 jōyō kanji and 1,000 additional kanji selected by the pinned Jiten frequency ranking. Each character has an original English story with a recorded independent agent review. The two cohorts are disjoint. The separate history, reading-example, and component-role collections have their own coverage.
+This edition covers the 2,136 Jōyō kanji and 1,500 additional kanji selected by the pinned Jiten frequency ranking. Each character has an original English story with a recorded independent agent review. The two cohorts are disjoint. Another 33 stories outside these cohorts bring the total to 3,669. The separate history, reading-example, and component-role collections have their own coverage.
 
 The four `priority-mnemonic-review-2026-12-03*.json` receipts in `data/coverage/` record successive editorial decisions. A character withheld in an early pass may have a different, approved story in a later receipt. For example, the approved story for 湧 uses water welling up in a rice field. For 渕, the Japanese source explicitly lists this written variant of 淵 and supports the sense of a deep pool. Each story links its own drawing and meaning evidence.
 
