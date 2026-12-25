@@ -277,6 +277,16 @@ def validate_claim(doc: Any, path: Path, refs: dict[str, dict], *, legacy: dict 
              f"unsupported evidence target for this claim: {claim_field!r}")
         nonempty(item.get("supportType"), path, f"{field}.supportType")
         nonempty(item.get("selector"), path, f"{field}.selector")
+    if any(item["supportType"] == "mnemonic-visual-name" for item in evidence):
+        need(doc["kind"] == "visual-name" and subject_type == "component", path, "evidence",
+             "a mnemonic visual name must label a component")
+        for i, item in enumerate(evidence):
+            scoped = item["supportType"] == "mnemonic-visual-name"
+            need(scoped == (item["claimField"] == "claimText"), path, f"evidence[{i}]",
+                 "use mnemonic-visual-name for all and only the scoped label text evidence")
+            if scoped:
+                need(refs[item["reference"]]["source"].startswith("kanjivg-"), path,
+                     f"evidence[{i}].reference", "a mnemonic visual name requires a KanjiVG drawing")
     if doc["kind"] == "reading-example":
         parse_reading_example_evidence(doc, refs, path)
     review = doc.get("review")
@@ -602,6 +612,11 @@ def _validate_story(
         need(label is not None, root, f"{field}.labelClaim", "unknown label claim")
         need(label["kind"] == "visual-name" and label["subject"]["type"] == "component", root,
              f"{field}.labelClaim", "must bind to a component visual-name claim")
+        if claim["status"] in {"candidate", "approved"}:
+            scoped = {(item["reference"], item["selector"]) for item in label["evidence"]
+                      if item["supportType"] == "mnemonic-visual-name"}
+            need(not scoped or (struct["reference"], selector) in scoped, root, f"{field}.labelClaim",
+                 "mnemonic visual name must cite this exact drawing, group and stroke set")
         canonical_original = occurrence.get("attributes", {}).get("original")
         label_uses_source_original = (
             isinstance(canonical_original, str) and len(canonical_original) == 1
