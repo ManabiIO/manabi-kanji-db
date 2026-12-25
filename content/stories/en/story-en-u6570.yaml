@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 数
   codepoint: U+6570
-revision: 89d84dea42550c7731b68c4885ea1e22cf0beea879e8469fe9fe1c4ae182d75e
-localizedRevision: 673f8c0cdc7a7efd5783ee3512e6ddc3f921c8a8349ae7a86a02f8815bfcc029
+revision: 5c81bcbe8dff42d1e32a6a312393d5f30ab7de369985a5ee15932e8f1dd98bc0
+localizedRevision: 3d23bc641f424821334e5ee707a22486193d82b8e6f0437a3f3493af4e26b51e
 status: approved
-claimText: A woman counts rice sacks with each abacus strike to find the exact number.
+claimText: Tally each knotted braid with an abacus strike to find the exact number.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,23 +24,19 @@ evidence:
 - reference: kanjivg-6570
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:06570-g2; strokes=kvg:06570-s1,kvg:06570-s2,kvg:06570-s3,kvg:06570-s4,kvg:06570-s5,kvg:06570-s6
+  selector: kvg:06570-g1; strokes=kvg:06570-s1,kvg:06570-s2,kvg:06570-s3,kvg:06570-s4,kvg:06570-s5,kvg:06570-s6,kvg:06570-s7,kvg:06570-s8,kvg:06570-s9
 - reference: kanjivg-6570
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:06570-g3; strokes=kvg:06570-s7,kvg:06570-s8,kvg:06570-s9
-- reference: kanjivg-6570
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
   selector: kvg:06570-g4; strokes=kvg:06570-s10,kvg:06570-s11,kvg:06570-s12,kvg:06570-s13
+translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-25'
-  claimRevision: 89d84dea42550c7731b68c4885ea1e22cf0beea879e8469fe9fe1c4ae182d75e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a0ac9731f2f39130de7eddfa3e7a94af09fc39510c2446d3b059cf0197c423f2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a0ac9731f2f39130de7eddfa3e7a94af09fc39510c2446d3b059cf0197c423f2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a0ac9731f2f39130de7eddfa3e7a94af09fc39510c2446d3b059cf0197c423f2
-  rationale: For 数, the updated citation on 'woman' (女, KA row 49 'woman') remains coherent and faithful in the
-    story because it appears literally in the scene alongside 'rice', 'strike' with no contradiction.
+  claimRevision: 5c81bcbe8dff42d1e32a6a312393d5f30ab7de369985a5ee15932e8f1dd98bc0
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a0ac9731f2f39130de7eddfa3e7a94af09fc39510c2446d3b059cf0197c423f2|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a0ac9731f2f39130de7eddfa3e7a94af09fc39510c2446d3b059cf0197c423f2
+  rationale: Replaces the mismatched beforeText cues with knotted braid and abacus strike directly supporting number.
 story:
   locale: en
   originality: original
@@ -48,14 +44,9 @@ story:
   targetSelector: character[literal='数']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-6570
-    occurrence: kvg:06570-g2
-    labelClaim: visual-u7c73-radical-cue
-    authoredForm: 米
-    crosswalk: null
-  - structure: kv-6570
-    occurrence: kvg:06570-g3
-    labelClaim: visual-u5973-woman
-    authoredForm: 女
+    occurrence: kvg:06570-g1
+    labelClaim: visual-u5a04-braid
+    authoredForm: 娄
     crosswalk: null
   - structure: kv-6570
     occurrence: kvg:06570-g4
@@ -63,4 +54,4 @@ story:
     authoredForm: 攵
     crosswalk: null
   fiction: true
-  textRevision: 673f8c0cdc7a7efd5783ee3512e6ddc3f921c8a8349ae7a86a02f8815bfcc029
+  textRevision: 3d23bc641f424821334e5ee707a22486193d82b8e6f0437a3f3493af4e26b51e

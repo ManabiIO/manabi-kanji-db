@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 墜
   codepoint: U+589C
-revision: 4382d485eb08bd8040c0b7d15656c954132346ced32f64ed3f497ad27d743d61
-localizedRevision: bb29847650744f28a61b46718f6684957cf82ad4d9ea2e33df2af0078e7ca0b0
+revision: 3abd01f7a5c778eb6f499704ec97adaec2dd8b1d4bb8491189ea645f30b9a649
+localizedRevision: 8ddfbfc629b8ec2dd37a923a4160e834e154f82c45bd38cb3134313b62be1bf1
 status: approved
-claimText: A rocky ledge gives way under the regiment, and heavy packs fall down onto the canyon soil.
+claimText: A ridge gives way beneath the regiment, sending supply carts to crash into soil.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='墜']/reading_meaning/rmgroup[1]/meaning[2]
+  selector: character[literal='墜']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-589c
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,18 +29,19 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0589c-g5; strokes=kvg:0589c-s13,kvg:0589c-s14,kvg:0589c-s15
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #130)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 4382d485eb08bd8040c0b7d15656c954132346ced32f64ed3f497ad27d743d61
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 3abd01f7a5c778eb6f499704ec97adaec2dd8b1d4bb8491189ea645f30b9a649
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5c94dfafdd7900a0fb07d37357e52ce3e7564aef64e72f033135da4fc8f34ae8|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5c94dfafdd7900a0fb07d37357e52ce3e7564aef64e72f033135da4fc8f34ae8
-  rationale: 'Editorial PR #130: from-scratch Grade 8 rewrite on 墜 stripping leading participial slop and bloat.'
+  rationale: Fixes beforeText's missing target by explicitly using 'crash' with 'regiment' and 'soil'.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='墜']/reading_meaning/rmgroup[1]/meaning[2]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='墜']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-589c
     occurrence: kvg:0589c-g1
@@ -53,4 +54,4 @@ story:
     authoredForm: 土
     crosswalk: null
   fiction: true
-  textRevision: bb29847650744f28a61b46718f6684957cf82ad4d9ea2e33df2af0078e7ca0b0
+  textRevision: 8ddfbfc629b8ec2dd37a923a4160e834e154f82c45bd38cb3134313b62be1bf1

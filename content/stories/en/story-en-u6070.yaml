@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 恰
   codepoint: U+6070
-revision: 06d6d8784d76d2d1be9895713f5c4c0c011152b6db81553b67ceb9c8aef5e838
-localizedRevision: 41eea7a7d68028d5ae594ec5e79c40ff295dd0d4d240d095de4e755f9bafd4d8
+revision: 82ba0168c62a8751ec92b65e02668c4af4e8e097a7b5b958191c4a0ee34abbb5
+localizedRevision: 64214b3d644ee9c0bcf0a3e674792ee45078962c5f434e7b6324f618fe9177f4
 status: approved
-claimText: The paper heart fits Grandmother’s card cutout just as I pictured, down to the last corner.
+claimText: That cut heart will fit inside the card just as she hoped.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,15 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06070-g2; strokes=kvg:06070-s4,kvg:06070-s5,kvg:06070-s6,kvg:06070-s7,kvg:06070-s8,kvg:06070-s9
+translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-25'
-  claimRevision: 06d6d8784d76d2d1be9895713f5c4c0c011152b6db81553b67ceb9c8aef5e838
+  claimRevision: 82ba0168c62a8751ec92b65e02668c4af4e8e097a7b5b958191c4a0ee34abbb5
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:51db18b37dc1607728db741ba7dbbb741419686457d7c1208882c4e050e5f40b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:51db18b37dc1607728db741ba7dbbb741419686457d7c1208882c4e050e5f40b
-  rationale: 'For 恰, the story''s claimText and cues remain coherent and match the added kanji-alive-radicals-csv
-    classical radical citation on bound label `visual-u5fc3-heart` (忄, variant of 心, ''heart''; KA row 93: ''heart,
-    mind, spirit'').'
+  rationale: Uses heart and fit naturally to express fitting inside the card just as hoped.
 story:
   locale: en
   originality: original
@@ -47,12 +46,16 @@ story:
   - structure: kv-6070
     occurrence: kvg:06070-g1
     labelClaim: visual-u5fc3-heart
-    authoredForm: 忄
-    crosswalk: null
+    authoredForm: 心
+    crosswalk:
+      fromCodepoint: U+5FC4
+      toCodepoint: U+5FC3
+      sourceAttribute: original
+      reference: kanjivg-6070
   - structure: kv-6070
     occurrence: kvg:06070-g2
     labelClaim: visual-u5408-fit
     authoredForm: 合
     crosswalk: null
   fiction: true
-  textRevision: 41eea7a7d68028d5ae594ec5e79c40ff295dd0d4d240d095de4e755f9bafd4d8
+  textRevision: 64214b3d644ee9c0bcf0a3e674792ee45078962c5f434e7b6324f618fe9177f4

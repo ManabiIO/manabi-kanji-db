@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 乾
   codepoint: U+4E7E
-revision: 8dcbe53829d50b624ebffa9bcdec5fba113f3f61067789f8a8e4d14f4766006e
-localizedRevision: d76ad9e195d0c06f3aaf24a8ed95b10edd6c029278b1279e3542e316277c5496
+revision: 371745e9726b8b02055762d661ba8a07fccca16c77aa3667ea3466ca9ba5b530
+localizedRevision: 503debcc1965c782b1e96a05b7c2348f81140d168aae533b97851653acf75b2a
 status: approved
-claimText: Under the blazing dawn mast, thirsty travelers beg for shade as the ground bakes dry.
+claimText: Ten hours past early dawn, thirsty campers beg for shade as lakes run dry.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,18 +24,23 @@ evidence:
 - reference: kanjivg-4e7e
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:04e7e-g1; strokes=kvg:04e7e-s1,kvg:04e7e-s2,kvg:04e7e-s3,kvg:04e7e-s4,kvg:04e7e-s5,kvg:04e7e-s6,kvg:04e7e-s7,kvg:04e7e-s8
+  selector: kvg:04e7e-g2; strokes=kvg:04e7e-s1,kvg:04e7e-s2
 - reference: kanjivg-4e7e
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
+  selector: kvg:04e7e-g3; strokes=kvg:04e7e-s3,kvg:04e7e-s4,kvg:04e7e-s5,kvg:04e7e-s6,kvg:04e7e-s7,kvg:04e7e-s8
+- reference: kanjivg-4e7e
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
   selector: kvg:04e7e-g6; strokes=kvg:04e7e-s10,kvg:04e7e-s11,kvg:04e7e-s9
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #131)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 8dcbe53829d50b624ebffa9bcdec5fba113f3f61067789f8a8e4d14f4766006e
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f446b009d3c6f91e8e04188a86e826750e66e4b69e5ddcac213ec384aaede4e7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f446b009d3c6f91e8e04188a86e826750e66e4b69e5ddcac213ec384aaede4e7
-  rationale: 'Editorial PR #131: from-scratch Grade 8 rewrite on 乾 stripping leading participial slop and bloat.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 371745e9726b8b02055762d661ba8a07fccca16c77aa3667ea3466ca9ba5b530
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f446b009d3c6f91e8e04188a86e826750e66e4b69e5ddcac213ec384aaede4e7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f446b009d3c6f91e8e04188a86e826750e66e4b69e5ddcac213ec384aaede4e7|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f446b009d3c6f91e8e04188a86e826750e66e4b69e5ddcac213ec384aaede4e7
+  rationale: Improves on beforeText by integrating all three bound cues—ten, early, and beg—to cue dry.
 story:
   locale: en
   originality: original
@@ -43,9 +48,14 @@ story:
   targetSelector: character[literal='乾']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-4e7e
-    occurrence: kvg:04e7e-g1
-    labelClaim: visual-u2099d-sun-between-crosses
-    authoredForm: 𠦝
+    occurrence: kvg:04e7e-g2
+    labelClaim: visual-u5341-ten
+    authoredForm: 十
+    crosswalk: null
+  - structure: kv-4e7e
+    occurrence: kvg:04e7e-g3
+    labelClaim: visual-u65e9-early
+    authoredForm: 早
     crosswalk: null
   - structure: kv-4e7e
     occurrence: kvg:04e7e-g6
@@ -53,4 +63,4 @@ story:
     authoredForm: 乞
     crosswalk: null
   fiction: true
-  textRevision: d76ad9e195d0c06f3aaf24a8ed95b10edd6c029278b1279e3542e316277c5496
+  textRevision: 503debcc1965c782b1e96a05b7c2348f81140d168aae533b97851653acf75b2a

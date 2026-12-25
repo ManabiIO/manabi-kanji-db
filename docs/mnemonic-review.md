@@ -1371,3 +1371,26 @@ All **57** net new approved claims (`6` zero-claim classical radical labels, `18
   - **Combined 500-card re-sample**: `composite` `3.654` → **`4.118`** (**`+0.464`**).
 
 Qualified learner snapshot: `dist/manabi-kanji-refined.sqlite` (`sha256=fdd3a25014c8a312b3edbfb6c5816920e80bf60e09575d3e2bacd66e37b007a0`), verified with all 7 `verify-learner` flags.
+
+## December 25 Round 2 full-corpus audit (100% of 3,669 kanji), zero over-length convergence (`aboveSuggestedMaximum=0`), 17 label upgrades/additions & blind 500-card re-score
+
+Round 2 completed **100% competitor-audit coverage of all 3,669 kanji** by auditing the remaining **1,169** cards not included in Round 1’s 2,500-card benchmark (`retain=375`, `polish=613`, `rewrite=181`; pre-refinement means: `composite=3.980`, `targetRetrieval=4.191`, `causalCues=3.938`, `conciseStyle=3.737`, `lookalikeAndChunking=3.906`, `dataAlignment=4.126`). [Structured Round 2 benchmark & blind re-score report](../data/coverage/competitor-benchmark-round2-2026-12-25.json)
+
+All **17** label actions (`4` upgraded classical radical heads + `13` unique parent-component labels), **1,707** refined stories, and **19** dependency-refreshed stories passed deterministic validation (`0` failures) and genuine independent multi-agent review (**`1,743 / 1,743` approved**, `0` revise, `0` missing; `5,187` fingerprints recorded in `data/reviewed-claim-revisions.yaml`; `5,319` valid claims, `68` sources, `7,395` exact references):
+
+- **Classical radical heads & parent-component chunking**: Upgraded `戸/door`, `青/blue`, `彑/snout`, and `尢/crooked leg` from `selected-component-label` to `editorial-visual-name`, and added **13** unique parent labels (`氐/pedestal`, `耶/earring`, `娄/braid`, `㕣/gully`, `宁/lobby`, `桀/perch`, `敖/nomad`, `兀/stool`, `豈/kettledrum`, `尗/kinsman`, `聶/eavesdropper`, `朔/new moon`, `荅/chaff`), lifting `projectedVisualNames` from `2,184` → **`2,197`** and `distinctLabels` from `926` → **`940`**.
+- **Story-aligned card vocabulary swaps (`CONTEXT_MATCHES`)**: Swapped 4 unpinned `vocab_mismatch` entries to match their Round 2 stories (`共` → `共同`, `候` → `気候`, `宮` → `宮殿`, `弊` → `弊害`) and regenerated all three `data/learner/mnemonic-*.json` overlays (`mnemonic-examples.json`: `116,255` B, `mnemonic-context.json`: `100,159` B, `mnemonic-readings.json`: `59,638` B — all well under `131,072` B), keeping `cardVocabularyExamples=1,880` (`pinnedSenses=1,880`, `wholeWordOnly=0`).
+- **Zero over-length convergence & permanent ratchets**:
+  - `aboveSuggestedMaximum`: `2,442` (baseline) → `1,258` (R1) → **`0`** (R2, **`-100%`**)
+  - `over24Words`: `["拮", "未", "由", "那"]` → **`[]`**; `over22Words`: `196` → `13` → **`0`**; `over20Words`: `502` → `89` → **`0`** (`maxWords=20`, `meanWords=12.805`, `medianWords=13`, only `2` 5+-object stories above `18` words)
+  - `ingOpeners`: **`0`**; `slopWordStories`: **`15`** (all target-gloss-inherent); `meaningConflicts`, `belowQuarter`, and `splitCountWarnings`: **`[]`**
+  - Legacy `kanjidic2-2026-331` targets reduced from `128` → **`2`** (only pinned `休`/`語`; `kanjidic2-selected-meanings-2026-332=3,595`)
+  - `tests/test_mnemonic_corpus.py` permanently tightened from `word_count > 45` to `word_count > 24` plus a permanent **`aboveSuggestedMaximum == 0`** guard coalescing split `part` groups from `data/structures.yaml`.
+- **Blind 500-card corpus-wide validation re-score** (seed `2026122577`; `300` Jōyō + `195` non-Jōyō + `5` new JLPT N1; no R1/R2 edit status exposed to scorers):
+  - **Overall (`n=500`)**: `retain=235` (**`47.0%`**, up from `14.4%` R1 baseline), `polish=209` (`41.8%`), `rewrite=56` (**`11.2%`**, down from `34.2%` R1 baseline), **`0` `over_length` flags**; means: `conciseStyle=4.034`, `targetRetrieval=3.968`, `dataAlignment=3.954`, `lookalikeAndChunking=3.856`, `causalCues=3.730`, `composite=3.908`.
+  - **Matched difference-in-differences** (`n=171` R2-refined vs `n=160` untouched control; control reflects harsher fresh blind scorer calibration on `causalCues`/`lookalikeAndChunking`):
+    - **R2-refined (`n=231`, `56.7%` retain, `8.2%` rewrite)**: `composite` `3.854` → **`3.980`** (`+0.126`; absolute `4.010` on all 231 cards), `conciseStyle` `3.337` → **`4.088`** (`+0.751`), `causalCues` `-0.039`, `lookalikeAndChunking` `-0.100`, `dataAlignment` `+0.017`, `targetRetrieval` `+0.001`.
+    - **Untouched control (`n=269`, `38.7%` retain, `13.8%` rewrite)**: `composite` `3.919` → `3.819` (`-0.100`), `conciseStyle` `+0.124`, `causalCues` `-0.273`, `lookalikeAndChunking` `-0.361`, `dataAlignment` `+0.010`, `targetRetrieval` `-0.001`.
+    - **Net DiD (refined − control)**: `composite` **`+0.226`**, `conciseStyle` **`+0.627`**, `lookalikeAndChunking` **`+0.261`**, `causalCues` **`+0.234`**, `dataAlignment` **`+0.007`**, `targetRetrieval` **`+0.002`**.
+
+Qualified learner snapshot: `dist/manabi-kanji-r2-final.sqlite` (`sha256=59af591cecbf0e91a4b14f876cd91ad6a8560e24c33d5740d85385730e5e1c9f`), verified with all 7 `verify-learner` flags.

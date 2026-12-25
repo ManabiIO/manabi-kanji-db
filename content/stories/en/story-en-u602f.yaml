@@ -5,17 +5,16 @@ subject:
   type: character
   literal: 怯
   codepoint: U+602F
-revision: 58db4840a00af973502f68007cdd0253d6042e1b89c20d8aaa8a18615894be2b
-localizedRevision: b2269f461f1c4d8eab41e6d0aa91aeeab29d1793b12d8558fabd5f9607aab9f8
+revision: 8b4b4a516f24cb028650133ee6435061dd0bc7e3fff43c03ceb5e659351dfdd3
+localizedRevision: b9d1a5718a27a0c70131eabcf24a0b42dcb082f1fcba76765307f1aecdbd52ff
 status: approved
-claimText: Haunted by a bruising memory from the past, her pounding heart makes her instinctively flinch at loud
-  clatter.
+claimText: Old scars from the past make his startled heart suddenly flinch.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-16'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -30,15 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0602f-g2; strokes=kvg:0602f-s4,kvg:0602f-s5,kvg:0602f-s6,kvg:0602f-s7,kvg:0602f-s8
+translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-25'
-  claimRevision: 58db4840a00af973502f68007cdd0253d6042e1b89c20d8aaa8a18615894be2b
+  claimRevision: 8b4b4a516f24cb028650133ee6435061dd0bc7e3fff43c03ceb5e659351dfdd3
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c078b29d1c8629cecc9f17a65c50940d7965a1859a75be7fbe3767ad99d7612d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c078b29d1c8629cecc9f17a65c50940d7965a1859a75be7fbe3767ad99d7612d
-  rationale: 'For 怯, the story''s claimText and cues remain coherent and match the added kanji-alive-radicals-csv
-    classical radical citation on bound label `visual-u5fc3-heart` (忄, variant of 心, ''heart''; KA row 93: ''heart,
-    mind, spirit'').'
+  rationale: Connects old scars from the past and a startled heart cleanly to suddenly flinch.
 story:
   locale: en
   originality: original
@@ -48,12 +46,16 @@ story:
   - structure: kv-602f
     occurrence: kvg:0602f-g1
     labelClaim: visual-u5fc3-heart
-    authoredForm: 忄
-    crosswalk: null
+    authoredForm: 心
+    crosswalk:
+      fromCodepoint: U+5FC4
+      toCodepoint: U+5FC3
+      sourceAttribute: original
+      reference: kanjivg-602f
   - structure: kv-602f
     occurrence: kvg:0602f-g2
     labelClaim: visual-u53bb-past
     authoredForm: 去
     crosswalk: null
   fiction: true
-  textRevision: b2269f461f1c4d8eab41e6d0aa91aeeab29d1793b12d8558fabd5f9607aab9f8
+  textRevision: b9d1a5718a27a0c70131eabcf24a0b42dcb082f1fcba76765307f1aecdbd52ff

@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 顚
   codepoint: U+985A
-revision: e0f74f917df3a74958a85db167cd6cd75ad75bce34c864944a56b86ff903aaf4
-localizedRevision: 6638e0bed257ea922069ae4d79c814cde19e76bc694948fc819a3427d4f6fecd
+revision: fe3047818edba8650d246ffd0d2a1509af14c2082d581156629b73d0e4d813f7
+localizedRevision: 3da57a6ed41a8b365af61f4c0d3f4c5d0dd14eaf8ff6596e60681ed6bed77fa9
 status: approved
-claimText: 'Lift your head into thin alpine air and spot the true crest: nothing stands above the summit.'
+claimText: Tilt your head upward to find the true crown of the high peak.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='顚']/reading_meaning/rmgroup[1]/meaning[3]
+  selector: character[literal='顚']/reading_meaning/rmgroup[1]/meaning[2]
 - reference: kanjivg-985a
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,28 +29,33 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:0985a-g7; strokes=kvg:0985a-s11,kvg:0985a-s12,kvg:0985a-s13,kvg:0985a-s14,kvg:0985a-s15,kvg:0985a-s16,kvg:0985a-s17,kvg:0985a-s18,kvg:0985a-s19
+translationOf: null
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #132)'
-  reviewedAt: '2026-12-19'
-  claimRevision: e0f74f917df3a74958a85db167cd6cd75ad75bce34c864944a56b86ff903aaf4
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: fe3047818edba8650d246ffd0d2a1509af14c2082d581156629b73d0e4d813f7
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8853ac5059f94d57c074a7c0f4d83329697d0ae71b0a7bdbf6752c5a7b57b691|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8853ac5059f94d57c074a7c0f4d83329697d0ae71b0a7bdbf6752c5a7b57b691
-  rationale: 'Editorial PR #132: deep Jōyō polish and multi-defect Jinmeiyō rebuild on 顚.'
+  rationale: Links tilting the head upward to find the true crown cleanly to peak.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='顚']/reading_meaning/rmgroup[1]/meaning[3]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='顚']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-985a
     occurrence: kvg:0985a-g1
     labelClaim: visual-u771f-true
-    authoredForm: 眞
-    crosswalk: null
+    authoredForm: 真
+    crosswalk:
+      fromCodepoint: U+771E
+      toCodepoint: U+771F
+      sourceAttribute: original
+      reference: kanjivg-985a
   - structure: kv-985a
     occurrence: kvg:0985a-g7
     labelClaim: visual-u9801-head
     authoredForm: 頁
     crosswalk: null
   fiction: true
-  textRevision: 6638e0bed257ea922069ae4d79c814cde19e76bc694948fc819a3427d4f6fecd
+  textRevision: 3da57a6ed41a8b365af61f4c0d3f4c5d0dd14eaf8ff6596e60681ed6bed77fa9

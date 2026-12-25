@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 州
   codepoint: U+5DDE
-revision: 142e2e88b7005d74fd295afa429827d8bdd0c33d795cf2f330e240a03a6a2c84
-localizedRevision: 6fec0a7c5872a4cb1a94ea24927b3aeaba9c9164a725a775cb56dba8052bf548
+revision: a0a20c6705da2fd783701064a8a037033e961f3fad328ee61c38677928c69251
+localizedRevision: 3ba0008ca97f37f33e9c85eeb7579595bbd5bea3b671290cd07ba70b20c559a8
 status: approved
-claimText: Mark the province on the map with three ink drops along one river.
+claimText: Put one drop on each sandbar splitting the river of our state.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-16'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='州']/reading_meaning/rmgroup[1]/meaning[2]
+  selector: character[literal='州']/reading_meaning/rmgroup[1]/meaning[1]
 - reference: kanjivg-5dde
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -45,19 +45,20 @@ evidence:
   claimField: story.occurrences[5]
   supportType: exact-component-occurrence
   selector: kvg:05dde-g6; strokes=kvg:05dde-s6
+translationOf: null
 review:
   state: approved
-  reviewer: OpenAI Codex agent (kanji database review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 142e2e88b7005d74fd295afa429827d8bdd0c33d795cf2f330e240a03a6a2c84
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: a0a20c6705da2fd783701064a8a037033e961f3fad328ee61c38677928c69251
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2abe6792bf6f3e22dd8ff801eaa388634aff099845de58ce3c69993a00f2c8c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2abe6792bf6f3e22dd8ff801eaa388634aff099845de58ce3c69993a00f2c8c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2abe6792bf6f3e22dd8ff801eaa388634aff099845de58ce3c69993a00f2c8c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2abe6792bf6f3e22dd8ff801eaa388634aff099845de58ce3c69993a00f2c8c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2abe6792bf6f3e22dd8ff801eaa388634aff099845de58ce3c69993a00f2c8c|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a2abe6792bf6f3e22dd8ff801eaa388634aff099845de58ce3c69993a00f2c8c
-  rationale: Condensed the scene in 1e5fb20f. Three separate dots flank the strokes of one 川. Keep the
-    mapped province for 州, しゅう.
+  rationale: Fixes the target from province to state while using drop and river positively in a fitting sandbar
+    image.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='州']/reading_meaning/rmgroup[1]/meaning[2]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='州']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5dde
     occurrence: kvg:05dde-g1
@@ -90,4 +91,4 @@ story:
     authoredForm: 川
     crosswalk: null
   fiction: true
-  textRevision: 6fec0a7c5872a4cb1a94ea24927b3aeaba9c9164a725a775cb56dba8052bf548
+  textRevision: 3ba0008ca97f37f33e9c85eeb7579595bbd5bea3b671290cd07ba70b20c559a8

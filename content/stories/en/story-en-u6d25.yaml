@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 津
   codepoint: U+6D25
-revision: 18fccdd08da14e33b3feda1537958abb043b74b8dec682af1874dc8c623c8b43
-localizedRevision: fa097d648fbef250b498b6088c35416c9558f4fefb06e5b267e8112f56f91518
+revision: 067b7647389f9dd3b4aa373dad9210f1ae66ec2b92d16da7fb9da3269d480bb3
+localizedRevision: 6cec882f006c952e39ca4bf623dd0f0cc80b10e4978d6b0dbfd5981a064cd34a
 status: approved
-claimText: With a writing brush, sketch the still harbor water behind the breakwater.
+claimText: A cartographer dips a writing brush to chart deep water around the port.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='津']/reading_meaning/rmgroup[1]/meaning[3]
+  selector: character[literal='津']/reading_meaning/rmgroup[1]/meaning[2]
 - reference: kanjivg-6d25
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,18 +29,20 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06d25-g2; strokes=kvg:06d25-s4,kvg:06d25-s5,kvg:06d25-s6,kvg:06d25-s7,kvg:06d25-s8,kvg:06d25-s9
+translationOf: null
 review:
   state: approved
-  reviewer: OpenAI Codex agent (kanji database review)
-  reviewedAt: '2026-12-12'
-  claimRevision: 18fccdd08da14e33b3feda1537958abb043b74b8dec682af1874dc8c623c8b43
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 067b7647389f9dd3b4aa373dad9210f1ae66ec2b92d16da7fb9da3269d480bb3
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1849710cef024ea2059931d8434fa2e978a55fba1cdbde33a8951cf827ff8d30|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1849710cef024ea2059931d8434fa2e978a55fba1cdbde33a8951cf827ff8d30
-  rationale: Condensed the scene in 1e5fb20f. The breakwater protects the harbor.
+  rationale: Major upgrade over the prior draft by adding the missing target port while tying writing brush and
+    deep water to charting it.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='津']/reading_meaning/rmgroup[1]/meaning[3]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='津']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-6d25
     occurrence: kvg:06d25-g1
@@ -53,4 +55,4 @@ story:
     authoredForm: 聿
     crosswalk: null
   fiction: true
-  textRevision: fa097d648fbef250b498b6088c35416c9558f4fefb06e5b267e8112f56f91518
+  textRevision: 6cec882f006c952e39ca4bf623dd0f0cc80b10e4978d6b0dbfd5981a064cd34a

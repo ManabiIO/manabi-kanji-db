@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 惚
   codepoint: U+60DA
-revision: 38a046fced9ac8dd0c998d7d083c4ccfe366b51604b4ebee2d55f4750a6c2e97
-localizedRevision: f4d353bd5594a6214bf4acbfe242babf3f30959b79149dedfd8b77eb4cce2177
+revision: cbb357344d0163160173c77a940400b7dc788d35fe4797486a8ed20182c42f7e
+localizedRevision: b0fb5087972c6d116534e4ca128c14e5225b1b304fe025739bf4aed43d53da68
 status: approved
-claimText: Though her heart warns she must not, the warmth in his heart makes her fall in love with him.
+claimText: Though your heart warns you must not, his heart makes you fall in love with him.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -33,14 +33,14 @@ evidence:
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:060da-g5; strokes=kvg:060da-s10,kvg:060da-s11,kvg:060da-s8,kvg:060da-s9
+translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-25'
-  claimRevision: 38a046fced9ac8dd0c998d7d083c4ccfe366b51604b4ebee2d55f4750a6c2e97
+  claimRevision: cbb357344d0163160173c77a940400b7dc788d35fe4797486a8ed20182c42f7e
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cbe8f2383deee169efba5135933e3355b7cde6ee5837c7b820a0db11d946228d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cbe8f2383deee169efba5135933e3355b7cde6ee5837c7b820a0db11d946228d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cbe8f2383deee169efba5135933e3355b7cde6ee5837c7b820a0db11d946228d
-  rationale: For 惚, the updated citation on 'heart' (忄/心, KA row 93 'heart, mind, spirit') remains coherent and
-    faithful in the story because it appears literally in the scene alongside 'must not' with no contradiction.
+  rationale: Uses both heart occurrences and 'must not' causally to convey falling in love with him.
 story:
   locale: en
   originality: original
@@ -50,8 +50,12 @@ story:
   - structure: kv-60da
     occurrence: kvg:060da-g1
     labelClaim: visual-u5fc3-heart
-    authoredForm: 忄
-    crosswalk: null
+    authoredForm: 心
+    crosswalk:
+      fromCodepoint: U+5FC4
+      toCodepoint: U+5FC3
+      sourceAttribute: original
+      reference: kanjivg-60da
   - structure: kv-60da
     occurrence: kvg:060da-g3
     labelClaim: visual-u52ff-must-not
@@ -63,4 +67,4 @@ story:
     authoredForm: 心
     crosswalk: null
   fiction: true
-  textRevision: f4d353bd5594a6214bf4acbfe242babf3f30959b79149dedfd8b77eb4cce2177
+  textRevision: b0fb5087972c6d116534e4ca128c14e5225b1b304fe025739bf4aed43d53da68

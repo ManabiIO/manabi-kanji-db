@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 悼
   codepoint: U+60BC
-revision: 2db94259c0e347a6e39939ec7d67d8bd8b8695f85f1daec7aabb41c20aa2309e
-localizedRevision: 12b9d9cc5b93448fee38f401ab666ef445783a0f93e579070376c32393b5415c
+revision: beccd32b757c1713c854e316da66d9fbe5e6b155b9e31ecfaa2c2c38647ecdc9
+localizedRevision: 06d548977760ebd11794c00b30358b39277ec195629dc261d5036aeed7983461
 status: approved
-claimText: Sit with a heavy heart beside your late mentor’s empty desk to grieve over the loss.
+claimText: With a heavy heart at the empty desk, she grieves over her mentor.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-16'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,14 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:060bc-g2; strokes=kvg:060bc-s10,kvg:060bc-s11,kvg:060bc-s4,kvg:060bc-s5,kvg:060bc-s6,kvg:060bc-s7,kvg:060bc-s8,kvg:060bc-s9
+translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-25'
-  claimRevision: 2db94259c0e347a6e39939ec7d67d8bd8b8695f85f1daec7aabb41c20aa2309e
+  claimRevision: beccd32b757c1713c854e316da66d9fbe5e6b155b9e31ecfaa2c2c38647ecdc9
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4c6b8fd6a779cc00562aedb94e80fab860c35a883a01a113d4e229cdb583028f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4c6b8fd6a779cc00562aedb94e80fab860c35a883a01a113d4e229cdb583028f
-  rationale: For 悼, the updated citation on 'heart' (忄, KA row 93 'heart, mind, spirit') remains coherent and faithful
-    in the story because it appears literally in the scene alongside 'desk' with no contradiction.
+  rationale: Places a heavy heart at the empty desk concisely to cue grieving over her mentor.
 story:
   locale: en
   originality: original
@@ -46,12 +46,16 @@ story:
   - structure: kv-60bc
     occurrence: kvg:060bc-g1
     labelClaim: visual-u5fc3-heart
-    authoredForm: 忄
-    crosswalk: null
+    authoredForm: 心
+    crosswalk:
+      fromCodepoint: U+5FC4
+      toCodepoint: U+5FC3
+      sourceAttribute: original
+      reference: kanjivg-60bc
   - structure: kv-60bc
     occurrence: kvg:060bc-g2
     labelClaim: visual-u5353-desk
     authoredForm: 卓
     crosswalk: null
   fiction: true
-  textRevision: 12b9d9cc5b93448fee38f401ab666ef445783a0f93e579070376c32393b5415c
+  textRevision: 06d548977760ebd11794c00b30358b39277ec195629dc261d5036aeed7983461

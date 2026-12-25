@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 恣
   codepoint: U+6063
-revision: 9705884412d16ab419dd048f69d1d995fe49437e26d6d667eb1912b566eed497
-localizedRevision: e07ba816890cc1266960d0563f8c97bf95d62fbc9c6bb43cd45d428bb901a1b3
+revision: c3a90e51010f0941f61e5d8486f036b9a75eab4b43be6ffe232abbae7cc17327
+localizedRevision: 99f3a147eed8bafe2137545c7a3cd487580cca0c06aae12a94d550c11aceafcb
 status: approved
-claimText: 'Your heart races as the next guest reaches for the last pastry, so you grab it first: totally selfish.'
+claimText: He skips the next turn and rules his heart by arbitrary whims.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
-- reference: kanjidic2-priority-mnemonic-meanings-2026-332
+- reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='恣']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='恣']/reading_meaning/rmgroup[1]/meaning[2]
 - reference: kanjivg-6063
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -29,19 +29,20 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06063-g6; strokes=kvg:06063-s10,kvg:06063-s7,kvg:06063-s8,kvg:06063-s9
+translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-25'
-  claimRevision: 9705884412d16ab419dd048f69d1d995fe49437e26d6d667eb1912b566eed497
+  claimRevision: c3a90e51010f0941f61e5d8486f036b9a75eab4b43be6ffe232abbae7cc17327
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:062c892e82ce0419b8d45dc82fe7b98c6763836a7c0bc2e5c02a5ccdccec69ac|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:062c892e82ce0419b8d45dc82fe7b98c6763836a7c0bc2e5c02a5ccdccec69ac
-  rationale: 'For 恣, the story''s claimText and cues remain coherent and match the added kanji-alive-radicals-csv
-    classical radical citation on bound label `visual-u5fc3-heart` (心, ''heart''; KA row 93: ''heart, mind, spirit'').'
+  rationale: Replaces beforeText's off-target 'totally selfish' with 'arbitrary whims' while keeping next and heart
+    causal.
 story:
   locale: en
   originality: original
-  targetReference: kanjidic2-priority-mnemonic-meanings-2026-332
-  targetSelector: character[literal='恣']/reading_meaning/rmgroup[1]/meaning[1]
+  targetReference: kanjidic2-mnemonic-meanings-2026-332
+  targetSelector: character[literal='恣']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-6063
     occurrence: kvg:06063-g1
@@ -54,4 +55,4 @@ story:
     authoredForm: 心
     crosswalk: null
   fiction: true
-  textRevision: e07ba816890cc1266960d0563f8c97bf95d62fbc9c6bb43cd45d428bb901a1b3
+  textRevision: 99f3a147eed8bafe2137545c7a3cd487580cca0c06aae12a94d550c11aceafcb
