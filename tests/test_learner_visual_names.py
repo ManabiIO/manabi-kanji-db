@@ -64,6 +64,13 @@ class VisualNameTests(unittest.TestCase):
         self.db.execute("INSERT INTO approved_claim SELECT subject_id,'second',text,kind,subject_type,target_language,locale FROM approved_claim")
         self.assertNotIn("cmp-u6728", approved_names(self.db))
 
+    def test_occurrence_scoped_name_neither_replaces_nor_hides_a_general_name(self):
+        self.db.execute("INSERT INTO approved_claim VALUES ('cmp-u6728','prop','coat rack','visual-name','component','ja','en')")
+        self.db.execute("INSERT INTO claim_evidence VALUES ('prop','kanjivg-test','claimText','mnemonic-visual-name')")
+        self.assertEqual(approved_names(self.db), {"cmp-u6728": ("wood-name", "tree")})
+        self.db.execute("DELETE FROM approved_claim WHERE id='wood-name'")
+        self.assertEqual(approved_names(self.db), {})
+
     def test_story_only_label_is_not_a_general_radical_name(self):
         self.db.execute("UPDATE claim_evidence SET support_type='selected-component-label'")
         self.assertEqual(project_names({"杣": self.record}, self.db, []), 0)

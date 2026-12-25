@@ -6,6 +6,12 @@ from .learner_geometry import KANJIVG_REVISION
 
 
 def approved_names(conn):
+    # An explicitly occurrence-scoped nickname (e.g. a drying rack in
+    # a story about 用) has no bearing on the radical label in other glyphs.
+    scoped = {cid for (cid,) in conn.execute("""
+        SELECT DISTINCT claim_id FROM claim_evidence
+        WHERE claim_field='claimText' AND support_type='mnemonic-visual-name'
+    """)}
     names = defaultdict(list)
     for subject, claim, text in conn.execute("""
         SELECT subject_id, id, text FROM approved_claim
@@ -13,9 +19,10 @@ def approved_names(conn):
           AND target_language='ja' AND locale='en'
         ORDER BY subject_id, id
     """):
-        names[subject].append((claim, text))
-    # Some labels were approved solely as cues in a specific fictional story.
-    # Keep all senses in the ambiguity check, then limit reuse to general naming evidence.
+        if claim not in scoped:
+            names[subject].append((claim, text))
+    # All other senses, including older cues without an explicit scope,
+    # still participate in the ambiguity check.
     general = {claim for (claim,) in conn.execute("""
         SELECT DISTINCT claim_id FROM claim_evidence WHERE
             support_type='editorial-visual-name' OR

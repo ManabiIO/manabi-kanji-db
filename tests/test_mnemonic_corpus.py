@@ -116,6 +116,26 @@ class CorpusScreenTests(unittest.TestCase):
         separate = [(a | {"number": number}, label) for number in ("1", "2") for a, label in split]
         self.assertFalse(split_count_warnings("Two dogs sniff.", separate))
 
+    def test_spatially_separated_cues_count_as_two_objects(self):
+        from scripts.audit_mnemonic_corpus import split_count_warnings
+
+        crate = [({"element": "匚", "part": part}, "open crate") for part in ("1", "2")]
+        scenes = (
+            "His head rests on an open crate atop an open crate, propping his chin.",
+            "One open crate inside an open crate supports your head right under the chin.",
+        )
+        two_crates = [(attrs | {"number": number}, label)
+                      for number in ("1", "2") for attrs, label in crate]
+        for story in scenes:
+            with self.subTest(story=story):
+                self.assertEqual(split_count_warnings(story, crate), [("匚", "open crate")])
+                self.assertFalse(split_count_warnings(story, two_crates))
+
+        self.assertFalse(split_count_warnings(
+            "An open crate props his chin. He takes the open crate away.", crate))
+        self.assertFalse(split_count_warnings(
+            "An open crate props his chin. An open crate makes a good headrest.", crate))
+
     def test_repeated_forms_must_have_independent_strokes(self):
         check_scene(self.card, self.record, set())
         self.record["groups"][1]["strokes"][0] = 3

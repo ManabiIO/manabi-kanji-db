@@ -8,6 +8,46 @@ Start with the exact Japanese target and the visible occurrences in the learner�
 4. For a reading mnemonic, identify the exact reading and verify it against the cited Japanese source. The stories screened in this review all targeted meanings. Historical sound roles and modern Japanese readings have their own evidence.
 5. Draft from the project’s sourced cues. A reviewer can compare another course’s treatment of the same character and give a cue-level brief to a separate author. Use original wording and scenes. Record the target, occurrence IDs, exact text revision, outcome, and reviewer.
 
+## Repeating a random review
+
+Choose a seed before opening any cards. Keep the output with the snapshot
+revision so that later edits can be checked against the same draw.
+
+```sh
+python scripts/sample_mnemonics.py manabi-kanji.sqlite --seed 20e6f7d444d7580a8ea6326bf458478d7a0fc082ba3189be1824eb574c44696f
+```
+
+The sampler draws 48 Jōyō stories, 32 from the first 1,000 ranked non-Jōyō
+characters and 16 from the remaining approved English stories. Editing the
+prose leaves the selection order unchanged. A change to cohort membership
+can change the draw.
+
+The [December 25 review](../data/coverage/mnemonic-recall-2026-12-25.json)
+records all 96 draws, including lookup misses, the revisions that changed
+during review and the 17 additional cards selected by component. WaniKani
+had 46 exact lessons with public mnemonics. KanjiDamage had 37, all among
+those 46. Six sampled Koohii links and three controls led to sign-in. The
+[public 好 example](https://kanji.koohii.com/learnmore#studying) shows how
+one familiar relationship can connect both shapes. We could not assess the
+sampled community stories. These comparisons guide editing and give no
+measure of learner retention.
+
+### Naming a shape for a story
+
+Use `mnemonic-visual-name` on every `claimText` binding for a nickname
+specific to a scene. Cite the KanjiVG reference, group and complete stroke
+set for each occurrence you use. Keep `visible-japanese-form` evidence on
+the subject. A nickname can appear in several scenes if each occurrence has
+its own binding. It stays out of general radical naming. For example,
+[用 as a drying rack](../content/labels/visual-u7528-drying-rack.yaml)
+helps tell a story about a second use for a household object. The ordinary
+radical label remains available in 甬.
+
+Trace a split group before counting props. In 頤, strokes 1, 2 and 7 form
+one open crate. In 彗, two complete groups of four strokes give the comet
+two antennas to pass between. The corpus audit flags explicit counts and
+phrases such as “one open crate inside an open crate” for review.
+
 ## Checking the word against the scene
 
 The [example matches](../data/learner/mnemonic-examples.json) replace
