@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u54bd-u56e0
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-54bd
+  occurrence: kvg:054bd-g2
+revision: 6cc8209631da669c0233a49955ff79d0fa85aae65b16a10f924e677dc222b9d7
+localizedRevision: a3c036ddd913b80fbfeacfe877aab967355c125c384c82c92b93d04933d44bba
+status: approved
+claimText: 因 signals イン in 咽, as in 咽頭.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-54bd
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:054bd-g2
+- reference: wikt-origin-90996211-1c44c16ff592
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 咽; phonetic=因
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1168600; keb=咽頭; reb=いんとう; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=4408; text=咽頭; reading=いんとう; Unicode scalar index=0 (zero-based); ruby=咽; rt=いん
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='咽']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='イン']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 6cc8209631da669c0233a49955ff79d0fa85aae65b16a10f924e677dc222b9d7
+  sourceRevision: enwiktionary-glyph-origin:90996211:1c44c16ff592bae87d5cea79040193c85d4898f7e2285012a1813f685b77b395|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:655b0b9256a666dcf90ac54e28e14bf2b7a825ede5c6852fb1cab4cf61768742
+  rationale: Wiktionary identifies 因 as phonetic (c2=p in ls=psc) in 咽; both share ja_on イン, attested in standard
+    medical term 咽頭.
