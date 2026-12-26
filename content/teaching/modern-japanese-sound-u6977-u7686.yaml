@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u6977-u7686
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-6977
+  occurrence: kvg:06977-g2
+revision: 77ef7798d4d12507691949557b79998d6bc2e03f4ecf97d55ad6543d68a42eae
+localizedRevision: ad915ebc05ef6fc247079b7b018051fb05bdceed3c4bb048f1d55e502cc666f4
+status: approved
+claimText: 皆 signals カイ in 楷, as in 楷書.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-6977
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:06977-g2
+- reference: wikt-origin-93444367-084e171e303e
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 楷; phonetic=皆
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1568280; keb=楷書; reb=かいしょ; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=57288; text=楷書; reading=かいしょ; Unicode scalar index=0 (zero-based); ruby=楷; rt=かい
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='楷']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='カイ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 77ef7798d4d12507691949557b79998d6bc2e03f4ecf97d55ad6543d68a42eae
+  sourceRevision: enwiktionary-glyph-origin:93444367:084e171e303eaba0457bca790e5e50b3cf1b99f4b19a9a7eaa3d426b7a908506|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e617755a27baa0a71bf03341ef359bbe536b3282933749c8abd21782a062d550
+  rationale: Wiktionary identifies 皆 as phonetic (c2=p in ls=psc) in 楷; both share ja_on カイ, attested in standard
+    calligraphy/typography term 楷書.

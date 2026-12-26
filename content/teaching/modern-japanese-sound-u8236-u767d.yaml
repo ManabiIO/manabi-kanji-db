@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u8236-u767d
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-8236
+  occurrence: kvg:08236-g2
+revision: 7055e4dfc69e664c936c5cbfd7d3486751599cd89dd28ff45e4f4269c4c8f72f
+localizedRevision: 798af2f471ccc551932044822c9f72bb00321ab45322cd22e649ad78da845294
+status: approved
+claimText: 白 signals ハク in 舶, as in 舶来.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-8236
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:08236-g2
+- reference: wikt-origin-93444553-443adf9eba82
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 舶; phonetic=白
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1475450; keb=舶来; reb=はくらい; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=45071; text=舶来; reading=はくらい; Unicode scalar index=0 (zero-based); ruby=舶; rt=はく
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='舶']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ハク']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 7055e4dfc69e664c936c5cbfd7d3486751599cd89dd28ff45e4f4269c4c8f72f
+  sourceRevision: enwiktionary-glyph-origin:93444553:443adf9eba829ef647eb293cfa233ddc10efbb0b7276c23acc0d04a34e8b6012|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8bf9d647c9ee821847f06d886af2b9b8561b10b3d330e3524ff95ffa86915bed
+  rationale: Wiktionary marks 白 as phonetic (c2=p, ls=psc) in 舶, both share the modern ja_on ハク, and 舶来 is a standard
+    modern compound.

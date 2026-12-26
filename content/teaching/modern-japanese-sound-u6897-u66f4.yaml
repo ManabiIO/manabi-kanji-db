@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u6897-u66f4
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-6897
+  occurrence: kvg:06897-g2
+revision: 19760ad4da337f74da0df0599ed75b9a9b27388a41714bc1120b9da13258e653
+localizedRevision: 3774c36aa9c97c7be95c620c58a6833765f76c4eaab6f0b5ac149287689955f6
+status: approved
+claimText: 更 signals コウ in 梗, as in 脳梗塞.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-6897
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:06897-g2
+- reference: wikt-origin-92930279-a73e57dffd81
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 梗; phonetic=更
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1470420; keb=脳梗塞; reb=のうこうそく; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=44335; text=脳梗塞; reading=のうこうそく; Unicode scalar index=1 (zero-based); ruby=梗; rt=こう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='梗']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='コウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 19760ad4da337f74da0df0599ed75b9a9b27388a41714bc1120b9da13258e653
+  sourceRevision: enwiktionary-glyph-origin:92930279:a73e57dffd81df53a1a53df8e5e994addc9fea12bd573ea56d10932e6abbfbb5|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:02fe92b5f6f65c22d24a8f90cc362c873cd576ecb19627f771f9b6e366b89177
+  rationale: Wiktionary identifies 更 as phonetic (c2=p in ls=psc) in 梗; both share ja_on コウ, attested in common
+    medical word 脳梗塞.

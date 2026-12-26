@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u8aee-u54a8
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-8aee
+  occurrence: kvg:08aee-g3
+revision: 9dd0725bcb34e37ba52ce37a7498a8b1a840beb510f7ae8ca4c33c31833a57d0
+localizedRevision: 7a20fb865c928a39c5366f07955cb4dc514fa1ab672e5e5305874c47e4f895a0
+status: approved
+claimText: 咨 signals シ in 諮, as in 諮問.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-8aee
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:08aee-g3
+- reference: wikt-origin-92201774-ae317a5f8575
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 諮; phonetic=咨
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1312660; keb=諮問; reb=しもん; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=23483; text=諮問; reading=しもん; Unicode scalar index=0 (zero-based); ruby=諮; rt=し
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='諮']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='シ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 9dd0725bcb34e37ba52ce37a7498a8b1a840beb510f7ae8ca4c33c31833a57d0
+  sourceRevision: enwiktionary-glyph-origin:92201774:ae317a5f8575f77bc9d165f4cf90ced2c0a1398247e79a7581eeb043ae592835|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f8c8779412dcbb4c059054616e3ad032ce5e542090eaec144ae051c2beec20dc
+  rationale: Wiktionary marks 咨 as phonetic (c1=p in ls=psc) in 諮; both share ja_on シ, exemplified by standard compound
+    諮問.
