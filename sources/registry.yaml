@@ -594,12 +594,12 @@ sources:
   retrievedAt: '2026-11-29T21:44:58Z'
 - id: jmdict-e-2026-12-25-nonjoyo
   author: Electronic Dictionary Research and Development Group and JMdict contributors
-  project: JMdict English-edition XML, non-Jōyō vocabulary
+  project: JMdict English-edition XML, reviewed card vocabulary
   url: https://www.edrdg.org/jmdict/j_jmdict.html
   license: CC-BY-SA
   licenseVersion: '4.0'
   licenseEvidenceURL: https://www.edrdg.org/edrdg/licence.html
-  scope: Spellings, readings, entry identifiers and sense numbers for selected non-Jōyō examples.
+  scope: Spellings, readings, entry identifiers and sense numbers for selected Jōyō and non-Jōyō examples.
   attribution: JMdict, EDRDG and contributors; https://www.edrdg.org/edrdg/licence.html
   modifications: Selected modern senses for ranked pairs and excluded disallowed forms and readings. No glosses copied.
   sourceLanguage: ja
@@ -69369,6 +69369,16 @@ references:
   retrievedAt: '2026-11-29T21:44:58Z'
   supports:
   - "The qualifying spelling, reading and applicable nonarchaic sense for each ranked pair."
+- id: recall-jmdict-qualified-pairs
+  source: jmdict-e-2026-12-25-nonjoyo
+  url: https://www.edrdg.org/pub/Nihongo/JMdict_e.gz
+  externalId: JMdict_e.gz
+  locator: "entry/ent_seq=entryID, k_ele/keb=word, r_ele/reb=reading and one-based sense[sense] in mnemonic-recall.json."
+  revision: snapshot-2026-12-25
+  snapshotHash: 65f686bf82c1345c2f39a13100a861e44f4a843648437e6035bc2b6b73134ce4
+  retrievedAt: '2026-12-25T20:43:09Z'
+  supports:
+  - "Attested spelling, reading and applicable sense for each replacement in the mnemonic recall review."
 - id: nonjoyo-jmdict-qualified-pairs
   source: jmdict-e-2026-12-25-nonjoyo
   url: https://www.edrdg.org/pub/Nihongo/JMdict_e.gz
