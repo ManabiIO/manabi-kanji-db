@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 條
   codepoint: U+689D
-revision: 9177a046ec178db0c02e1042e20a6ecfb3dce459bc0ba7f5c0e6b49f31a98ed6
-localizedRevision: fca14720cb3512e6da24cb6473f42fb6a19a1169b6bcf0698c016b2c883a897a
+revision: a1b4123217374a73849954c6127f41e8ba229515a7bf95060d5c37781a6f4bc7
+localizedRevision: 7f13aa6f54138d4f160c24dff9f49737cb7563df32ab7231ee0ab6cf1aca5b54
 status: approved
-claimText: A relaxed sway across a limber tree shakes loose one fresh twig.
+claimText: Crows scold the person whose pole strikes a tree and snaps a pencil-thin twig.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-25'
+  recordedAt: '2026-12-26'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,23 +24,28 @@ evidence:
 - reference: kanjivg-689d
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0689d-g1; strokes=kvg:0689d-s1,kvg:0689d-s2,kvg:0689d-s3
+  selector: kvg:0689d-g2; strokes=kvg:0689d-s1,kvg:0689d-s2
 - reference: kanjivg-689d
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:0689d-g5; strokes=kvg:0689d-s4,kvg:0689d-s5,kvg:0689d-s6,kvg:0689d-s7
+  selector: kvg:0689d-g3; strokes=kvg:0689d-s3
 - reference: kanjivg-689d
   claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:0689d-g6; strokes=kvg:0689d-s4,kvg:0689d-s5,kvg:0689d-s6,kvg:0689d-s7
+- reference: kanjivg-689d
+  claimField: story.occurrences[3]
   supportType: exact-component-occurrence
   selector: kvg:0689d-g10; strokes=kvg:0689d-s10,kvg:0689d-s11,kvg:0689d-s8,kvg:0689d-s9
 translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
-  reviewedAt: '2026-12-25'
-  claimRevision: 9177a046ec178db0c02e1042e20a6ecfb3dce459bc0ba7f5c0e6b49f31a98ed6
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bd0fbbdb4c48be3154881359bc51781f5c4c2e485e104ab4c9c5f7a3468f7449|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bd0fbbdb4c48be3154881359bc51781f5c4c2e485e104ab4c9c5f7a3468f7449|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bd0fbbdb4c48be3154881359bc51781f5c4c2e485e104ab4c9c5f7a3468f7449
-  rationale: Fixes the tonal clash so a relaxed sway across a limber tree shakes loose a twig.
+  reviewedAt: '2026-12-26'
+  claimRevision: a1b4123217374a73849954c6127f41e8ba229515a7bf95060d5c37781a6f4bc7
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bd0fbbdb4c48be3154881359bc51781f5c4c2e485e104ab4c9c5f7a3468f7449|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bd0fbbdb4c48be3154881359bc51781f5c4c2e485e104ab4c9c5f7a3468f7449|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bd0fbbdb4c48be3154881359bc51781f5c4c2e485e104ab4c9c5f7a3468f7449|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bd0fbbdb4c48be3154881359bc51781f5c4c2e485e104ab4c9c5f7a3468f7449
+  rationale: The vivid crow-scolding scene and pencil-thin modifier resolve the prior bland prose and narrow the
+    cloze sharply onto twig over branch while keeping the story tighter and more visual than the old line.
 story:
   locale: en
   originality: original
@@ -48,14 +53,19 @@ story:
   targetSelector: character[literal='條']/reading_meaning/rmgroup[1]/meaning[3]
   occurrences:
   - structure: kv-689d
-    occurrence: kvg:0689d-g1
-    authoredForm: 攸
-    labelClaim: visual-u6538-relaxed
+    occurrence: kvg:0689d-g2
+    authoredForm: 亻
+    labelClaim: visual-u4ebb-person
     crosswalk: null
   - structure: kv-689d
-    occurrence: kvg:0689d-g5
-    authoredForm: 攸
-    labelClaim: visual-u6538-relaxed
+    occurrence: kvg:0689d-g3
+    authoredForm: 丨
+    labelClaim: visual-u4e28-stroke-cue
+    crosswalk: null
+  - structure: kv-689d
+    occurrence: kvg:0689d-g6
+    authoredForm: 攵
+    labelClaim: visual-u6535-strike
     crosswalk: null
   - structure: kv-689d
     occurrence: kvg:0689d-g10
@@ -63,4 +73,4 @@ story:
     labelClaim: visual-u6728-tree
     crosswalk: null
   fiction: true
-  textRevision: fca14720cb3512e6da24cb6473f42fb6a19a1169b6bcf0698c016b2c883a897a
+  textRevision: 7f13aa6f54138d4f160c24dff9f49737cb7563df32ab7231ee0ab6cf1aca5b54

@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 屠
   codepoint: U+5C60
-revision: 2c34e161885d10b96c12c579062eab8d35643003887a88e3709e15f846794339
-localizedRevision: 7114cfe4f2792e0cf82edfb8472a43a89792801dda7829a8bfc8e621b87e4ad4
+revision: b58cd5c840a9f47b2c13acfe35ffebc21de4c60a2c415367cd7386701cb24230
+localizedRevision: d41e0c09c51abd853771993440af6a0ace4dd6b296a064d2b52c552aeef15a8d
 status: approved
-claimText: Under the market awning, someone carves hanging meat like a butcher.
+claimText: An awning blocks the sun while an old man carves meat like a butcher.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-25'
+  recordedAt: '2026-12-26'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,15 +28,20 @@ evidence:
 - reference: kanjivg-5c60
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05c60-g2; strokes=kvg:05c60-s10,kvg:05c60-s11,kvg:05c60-s12,kvg:05c60-s4,kvg:05c60-s5,kvg:05c60-s6,kvg:05c60-s7,kvg:05c60-s8,kvg:05c60-s9
+  selector: kvg:05c60-g3; strokes=kvg:05c60-s4,kvg:05c60-s5,kvg:05c60-s6,kvg:05c60-s7
+- reference: kanjivg-5c60
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05c60-g5; strokes=kvg:05c60-s10,kvg:05c60-s11,kvg:05c60-s12,kvg:05c60-s9
 translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
-  reviewedAt: '2026-12-25'
-  claimRevision: 2c34e161885d10b96c12c579062eab8d35643003887a88e3709e15f846794339
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e9791171a99ed34b837bfe94203ec7359dc7a584865e789f895c610ca7afde7d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e9791171a99ed34b837bfe94203ec7359dc7a584865e789f895c610ca7afde7d
-  rationale: Uses awning and someone positively in a crisp market meat-carving line accurately targeting butcher.
+  reviewedAt: '2026-12-26'
+  claimRevision: b58cd5c840a9f47b2c13acfe35ffebc21de4c60a2c415367cd7386701cb24230
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e9791171a99ed34b837bfe94203ec7359dc7a584865e789f895c610ca7afde7d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e9791171a99ed34b837bfe94203ec7359dc7a584865e789f895c610ca7afde7d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e9791171a99ed34b837bfe94203ec7359dc7a584865e789f895c610ca7afde7d
+  rationale: Resolves the awning-versus-sun contradiction with a proper article and replaces the generic actor with
+    a natural 14-word line.
 story:
   locale: en
   originality: original
@@ -45,13 +50,18 @@ story:
   occurrences:
   - structure: kv-5c60
     occurrence: kvg:05c60-g1
-    labelClaim: visual-u5c38-ka-radical
     authoredForm: 尸
+    labelClaim: visual-u5c38-ka-radical
     crosswalk: null
   - structure: kv-5c60
-    occurrence: kvg:05c60-g2
-    labelClaim: visual-u8005-someone
-    authoredForm: 者
+    occurrence: kvg:05c60-g3
+    authoredForm: 耂
+    labelClaim: visual-u8001-old-man
+    crosswalk: null
+  - structure: kv-5c60
+    occurrence: kvg:05c60-g5
+    authoredForm: 日
+    labelClaim: visual-u65e5-sun
     crosswalk: null
   fiction: true
-  textRevision: 7114cfe4f2792e0cf82edfb8472a43a89792801dda7829a8bfc8e621b87e4ad4
+  textRevision: d41e0c09c51abd853771993440af6a0ace4dd6b296a064d2b52c552aeef15a8d

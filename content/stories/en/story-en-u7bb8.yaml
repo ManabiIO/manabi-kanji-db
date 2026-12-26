@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 箸
   codepoint: U+7BB8
-revision: 6a0030f821fce4c2558480ff7e6021a026e66a9e909a7e76a619f4e9477461ea
-localizedRevision: e97d1fa5677c7e71618098e87b143e676a970a25127f082e13986ed0ee3e7a84
+revision: babee4b1f603092988a38e3b4e63e0d7e5496db9bf585c468b71427655d45cb8
+localizedRevision: 2c203091cc956f48396af4010829fec1cb1c41462487099d3e3fff8e60e59c98
 status: approved
-claimText: Carve slender bamboo sticks so someone easily picks up noodles with chopsticks.
+claimText: Under the sun, an old man carves bamboo sticks into matching chopsticks.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-25'
+  recordedAt: '2026-12-26'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,15 +28,20 @@ evidence:
 - reference: kanjivg-7bb8
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:07bb8-g4; strokes=kvg:07bb8-s10,kvg:07bb8-s11,kvg:07bb8-s12,kvg:07bb8-s13,kvg:07bb8-s14,kvg:07bb8-s15,kvg:07bb8-s7,kvg:07bb8-s8,kvg:07bb8-s9
+  selector: kvg:07bb8-g5; strokes=kvg:07bb8-s10,kvg:07bb8-s7,kvg:07bb8-s8,kvg:07bb8-s9
+- reference: kanjivg-7bb8
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:07bb8-g7; strokes=kvg:07bb8-s12,kvg:07bb8-s13,kvg:07bb8-s14,kvg:07bb8-s15
 translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
-  reviewedAt: '2026-12-25'
-  claimRevision: 6a0030f821fce4c2558480ff7e6021a026e66a9e909a7e76a619f4e9477461ea
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24a710f9506810bb93a7f06077c65ef8001ee4eeec1cfa16fa090344bf46f650|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24a710f9506810bb93a7f06077c65ef8001ee4eeec1cfa16fa090344bf46f650
-  rationale: Carving slender bamboo sticks so someone easily picks up noodles cleanly links both cues to chopsticks.
+  reviewedAt: '2026-12-26'
+  claimRevision: babee4b1f603092988a38e3b4e63e0d7e5496db9bf585c468b71427655d45cb8
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24a710f9506810bb93a7f06077c65ef8001ee4eeec1cfa16fa090344bf46f650|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24a710f9506810bb93a7f06077c65ef8001ee4eeec1cfa16fa090344bf46f650|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:24a710f9506810bb93a7f06077c65ef8001ee4eeec1cfa16fa090344bf46f650
+  rationale: Replaces generic someone with an old man carving bamboo sticks into matching chopsticks under the sun,
+    delivering a crisp, natural cloze.
 story:
   locale: en
   originality: original
@@ -45,13 +50,18 @@ story:
   occurrences:
   - structure: kv-7bb8
     occurrence: kvg:07bb8-g1
-    labelClaim: visual-u7af9-bamboo
     authoredForm: 竹
+    labelClaim: visual-u7af9-bamboo
     crosswalk: null
   - structure: kv-7bb8
-    occurrence: kvg:07bb8-g4
-    labelClaim: visual-u8005-someone
-    authoredForm: 者
+    occurrence: kvg:07bb8-g5
+    authoredForm: 耂
+    labelClaim: visual-u8001-old-man
+    crosswalk: null
+  - structure: kv-7bb8
+    occurrence: kvg:07bb8-g7
+    authoredForm: 日
+    labelClaim: visual-u65e5-sun
     crosswalk: null
   fiction: true
-  textRevision: e97d1fa5677c7e71618098e87b143e676a970a25127f082e13986ed0ee3e7a84
+  textRevision: 2c203091cc956f48396af4010829fec1cb1c41462487099d3e3fff8e60e59c98

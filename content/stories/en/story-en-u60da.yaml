@@ -5,10 +5,10 @@ subject:
   type: character
   literal: 惚
   codepoint: U+60DA
-revision: 74c670504369a9f1c7d635dd9a7f8ad2a5f9a35b33a80f7701507e4f4465ee98
-localizedRevision: 2e01a129ff0c615b420066a9c639d479bf583e19f3b6e7d0ece0f37905c188b3
+revision: 6b3908045d4ff7f7dda124a998b0ef1dadbdab97e52075c36c81984083179452
+localizedRevision: f24425cf976e97c51aa67930e6e232bb47fcacb3d2040f4e8a32c2d1d520fdc4
 status: approved
-claimText: A weathervane swings the heart off course until both fall in love.
+claimText: My heart knows I must not, yet I fall in love with a rival.
 targetLanguage: ja
 locale: en
 author:
@@ -28,16 +28,20 @@ evidence:
 - reference: kanjivg-60da
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:060da-g2; strokes=kvg:060da-s10,kvg:060da-s11,kvg:060da-s4,kvg:060da-s5,kvg:060da-s6,kvg:060da-s7,kvg:060da-s8,kvg:060da-s9
+  selector: kvg:060da-g3; strokes=kvg:060da-s4,kvg:060da-s5,kvg:060da-s6,kvg:060da-s7
+- reference: kanjivg-60da
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:060da-g5; strokes=kvg:060da-s10,kvg:060da-s11,kvg:060da-s8,kvg:060da-s9
 translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-26'
-  claimRevision: 74c670504369a9f1c7d635dd9a7f8ad2a5f9a35b33a80f7701507e4f4465ee98
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cbe8f2383deee169efba5135933e3355b7cde6ee5837c7b820a0db11d946228d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cbe8f2383deee169efba5135933e3355b7cde6ee5837c7b820a0db11d946228d
-  rationale: At 12 words with zero unbound actors, -ing forms, colons, passives, or meta-talk, it gives the newly
-    approved 'weathervane' chunk an active causal role swinging the 'heart' until both 'fall in love'.
+  claimRevision: 6b3908045d4ff7f7dda124a998b0ef1dadbdab97e52075c36c81984083179452
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cbe8f2383deee169efba5135933e3355b7cde6ee5837c7b820a0db11d946228d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cbe8f2383deee169efba5135933e3355b7cde6ee5837c7b820a0db11d946228d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:cbe8f2383deee169efba5135933e3355b7cde6ee5837c7b820a0db11d946228d
+  rationale: Fixes all prior defects by applying "fall in love with" to a rival in a dramatic, idiomatic line far
+    clearer than oldStory.
 story:
   locale: en
   originality: original
@@ -54,9 +58,14 @@ story:
       sourceAttribute: original
       reference: kanjivg-60da
   - structure: kv-60da
-    occurrence: kvg:060da-g2
-    authoredForm: 忽
-    labelClaim: visual-u5ffd-weathervane
+    occurrence: kvg:060da-g3
+    authoredForm: 勿
+    labelClaim: visual-u52ff-must-not
+    crosswalk: null
+  - structure: kv-60da
+    occurrence: kvg:060da-g5
+    authoredForm: 心
+    labelClaim: visual-u5fc3-heart
     crosswalk: null
   fiction: true
-  textRevision: 2e01a129ff0c615b420066a9c639d479bf583e19f3b6e7d0ece0f37905c188b3
+  textRevision: f24425cf976e97c51aa67930e6e232bb47fcacb3d2040f4e8a32c2d1d520fdc4
