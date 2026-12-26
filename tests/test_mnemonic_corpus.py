@@ -1318,8 +1318,8 @@ class CorpusScreenTests(unittest.TestCase):
         self.assertIsInstance(selections, list)
         self.assertGreaterEqual(
             len(selections),
-            820,
-            f"semantic-component-selections.json regressed below 820 items: {len(selections)}",
+            1705,
+            f"semantic-component-selections.json regressed below 1705 items: {len(selections)}",
         )
 
     def test_story_stroke_binding_and_chunking_floor(self):
@@ -1352,4 +1352,37 @@ class CorpusScreenTests(unittest.TestCase):
             total_cues,
             7863,
             f"total story cue occurrences regressed above 7863: {total_cues}",
+        )
+
+    def test_retired_round8c_clunky_visual_labels_stay_retired(self):
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        retired = {
+            "pile up", "paired legs over splashes", "use up",
+            "sun over rack", "horse under dotted bars",
+        }
+        root = Path(__file__).resolve().parents[1]
+        offenders = []
+        for path in sorted((root / "content/labels").glob("*.yaml")):
+            claim = load(path)
+            if claim.get("status") == "approved" and claim.get("locale") == "en" and claim.get("kind") == "visual-name":
+                txt = claim.get("claimText", "").strip().casefold()
+                if txt in retired:
+                    offenders.append((claim["id"], claim["claimText"]))
+        self.assertEqual(offenders, [], f"retired Round 8C clunky visual-name labels reappeared: {offenders}")
+
+    def test_curated_mnemonic_vocabulary_alignment_floor(self):
+        import json
+        from pathlib import Path
+
+        root = Path(__file__).resolve().parents[1]
+        total = sum(
+            len(json.loads((root / "data/learner" / name).read_text(encoding="utf-8"))["characters"])
+            for name in ("mnemonic-examples.json", "mnemonic-context.json", "mnemonic-readings.json")
+        )
+        self.assertGreaterEqual(
+            total,
+            693,
+            f"combined curated mnemonic vocabulary overlay count regressed below 693: {total}",
         )
