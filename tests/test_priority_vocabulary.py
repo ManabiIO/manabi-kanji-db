@@ -71,6 +71,8 @@ class PriorityExamples(unittest.TestCase):
 RAW = (ROOT / "data/learner" / v.PRIORITY_ASSET).read_bytes()
 DATA = json.loads(RAW)
 WORDS = DATA["characters"]
+TABLE_RAW = (ROOT / "data/learner" / v.TABLE_ASSET).read_bytes()
+TABLE = json.loads(TABLE_RAW)["characters"]
 
 
 class ReviewedExamples(unittest.TestCase):
@@ -80,6 +82,8 @@ class ReviewedExamples(unittest.TestCase):
         cls.addClassCleanup(db.close)
         db.executescript("""
             CREATE TABLE asset(name PRIMARY KEY, data);
+            CREATE TABLE official_joyo_main_table_reading(
+                character_literal, reading_ordinal, is_indented, reading_kind, character_reading, example_text);
             CREATE TABLE source(id,sha256);
             CREATE TABLE reference(id,source_id,snapshot_hash);
             CREATE TABLE learner_priority_character(scalar,cohort,cohort_position);
@@ -88,10 +92,10 @@ class ReviewedExamples(unittest.TestCase):
             CREATE TABLE approved_claim(id,subject_literal,kind,subject_type,locale,
                                         target_language,status,review_state,text_revision,revision);
         """)
-        for ref, digest in DATA["sources"].items():
+        for ref, digest in (DATA["sources"] | json.loads(TABLE_RAW)["sources"]).items():
             db.execute("INSERT INTO source VALUES (?,?)", (ref, digest))
             db.execute("INSERT INTO reference VALUES (?,?,?)", (ref, ref, digest))
-        for c, row in WORDS.items():
+        for c, row in (WORDS | TABLE).items():
             claim = yamlio.load(ROOT / f"content/stories/en/story-en-u{ord(c):x}.yaml")
             story = claim["story"]
             db.execute("INSERT INTO story VALUES (?,?,?,1,?)",
@@ -101,6 +105,53 @@ class ReviewedExamples(unittest.TestCase):
             db.execute("INSERT INTO learner_priority_character VALUES (?,?,1)", (ord(c), row["cohort"]))
             kind = "ja_on" if v.katakana(row["targetReading"]) == row["dictionaryReading"] else "ja_kun"
             db.execute("INSERT INTO kanjidic_reading VALUES (?,?,?)", (ord(c), kind, row["dictionaryReading"]))
+
+            if c in TABLE:
+                db.execute("INSERT INTO official_joyo_main_table_reading VALUES (?,?,0,?,?,?)",
+                           (c, row["readingOrdinal"], kind[3:], row["dictionaryReading"].replace(".", ""),
+                            "別，" + row["word"] + "，次"))
+
+    def test_official_examples_still_require_review_and_exact_evidence(self):
+        db = self.db
+        selected = v.table_examples(db, {}, TABLE_RAW)
+        decisions = v.table_decisions(ROOT)
+        v.check_priority_review(db, decisions, selected)
+        self.assertFalse(WORDS.keys() & selected.keys())
+        self.assertEqual(selected["臼"]["word"], "石臼")
+        self.assertEqual(selected["詣"]["word"], "参詣")
+        self.assertEqual(selected["叙"]["word"], "叙述")
+        with patch.object(v, "INHERITED_SHA256", hashlib.sha256(b"{}").hexdigest()):
+            self.assertEqual(v.counts({}, selected)[v.TABLE_COUNT], len(TABLE))
+        with self.assertRaisesRegex(ValueError, "vacant"):
+            v.table_examples(db, {"臼": {}}, TABLE_RAW)
+        with self.assertRaisesRegex(ValueError, "digest"):
+            v.table_examples(db, {}, TABLE_RAW + b" ")
+        with patch.object(v, "TABLE_REVIEW_SHA256", "0" * 64), self.assertRaisesRegex(ValueError, "digest"):
+            v.table_decisions(ROOT)
+        for change in ({"storyRevision": "old"}, {"sense": 0}, {"binding": "old"}, {"readingOrdinal": 99}):
+            with patch.dict(decisions["臼"], change), self.assertRaisesRegex(ValueError, "stale"):
+                v.check_priority_review(db, decisions, selected)
+        with self.assertRaisesRegex(ValueError, "occur together"):
+            v.verification_inputs(db, {v.TABLE_COUNT: len(TABLE)})
+
+    def test_official_exception_only_for_listed_reading_and_complete_spelling(self):
+        db = self.db
+        item = TABLE["煎"] | {"globalRank": None, "novelRank": None}
+        self.assertEqual(item["word"], "煎る")
+        with self.assertRaisesRegex(ValueError, "evidence"):
+            v.check_reader_word(db, "煎", item, cohort="joyo")
+        v.check_reader_word(db, "煎", item, cohort="joyo", table=True)
+        for field in ("reading_ordinal=99", "character_literal='他'", "is_indented=1",
+                      "reading_kind='on'", "character_reading='にる'", "example_text='煎る前'"):
+            with self.subTest(field=field):
+                db.execute("SAVEPOINT bad_table")
+                try:
+                    db.execute("UPDATE official_joyo_main_table_reading SET " + field)
+                    with self.assertRaisesRegex(ValueError, "exact"):
+                        v.check_reader_word(db, "煎", item, cohort="joyo", table=True)
+                finally:
+                    db.execute("ROLLBACK TO bad_table")
+                    db.execute("RELEASE bad_table")
 
     def test_exact_words_senses_approvals_and_counts(self):
         selected = v.priority_examples(self.db, {}, RAW)
@@ -152,7 +203,7 @@ class ReviewedExamples(unittest.TestCase):
             relation = dict(defaultReading=v.katakana(pair["kanjiReading"]), usefulExamples=[pair])
             card = lessons.setdefault(c, dict(character=c, components=[]))
             card["components"].append(dict(roles=["Sound"], readingRelationship=relation))
-        for asset in (v.PRIORITY_ASSET, v.READER_ASSET, v.NONJOYO_ASSET):
+        for asset in (v.PRIORITY_ASSET, v.TABLE_ASSET, v.READER_ASSET, v.NONJOYO_ASSET):
             words = json.loads((ROOT / "data/learner" / asset).read_bytes())["characters"]
             for c in sorted(lessons.keys() & words.keys()):
                 with self.subTest(asset=asset, character=c):
@@ -264,6 +315,13 @@ class ReviewedExamples(unittest.TestCase):
               patch.object(v, "nonjoyo_examples", return_value=earlier),
               patch.object(v, "recall_examples", return_value=earlier)):
             self.assertEqual(v.verification_inputs(db, meta), combined)
+            db.execute("INSERT INTO asset VALUES (?,?)", (v.TABLE_ASSET, TABLE_RAW))
+            with self.assertRaisesRegex(ValueError, "occur together"):
+                v.verification_inputs(db, meta)
+            meta[v.TABLE_COUNT] = len(TABLE)
+            self.assertEqual(v.verification_inputs(db, meta), v.table_examples(db, combined, TABLE_RAW))
+            with self.assertRaisesRegex(ValueError, "count"):
+                v.verification_inputs(db, meta | {v.TABLE_COUNT: True})
             for change in ({v.PRIORITY_COUNT: True}, {v.PRIORITY_COUNT: len(WORDS) - 1}, {v.NONJOYO_COUNT: 1}):
                 with self.assertRaisesRegex(ValueError, "count"):
                     v.verification_inputs(db, meta | change)

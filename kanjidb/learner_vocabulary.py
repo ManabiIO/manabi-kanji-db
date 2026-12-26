@@ -6,6 +6,7 @@ import json
 import re
 from pathlib import Path
 
+from . import joyo_main_table, yamlio
 from .learner_metadata import COMPOUND_SOURCE_REFERENCES, katakana
 
 ASSET = "card-vocabulary.json"
@@ -34,7 +35,7 @@ NONJOYO_JMDICT = "nonjoyo-jmdict-qualified-pairs"
 RANKED_PAIR_SOURCES = tuple(COMPOUND_SOURCE_REFERENCES[k] for k in ("permittedPair", "alignedReading", "globalRank"))
 NONJOYO_SOURCES = (*RANKED_PAIR_SOURCES, NONJOYO_JMDICT)
 READER_ASSET = "card-vocabulary-reader.json"
-READER_SHA256 = "cd54e7c91ed898581eb2defb7470c93ac69374be99cd4ef9f1a51a5ed4b78587"
+READER_SHA256 = "e10bd8ad208f9cf1c9c2a711f5deffef9cbe54eb7ca0befcb3de04eee29b4393"
 READER_SOURCES = (*NONJOYO_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"])
 
 RECALL_ASSET = "mnemonic-recall.json"
@@ -43,11 +44,18 @@ RECALL_COUNT = "mnemonicExampleReplacements"
 RECALL_JMDICT = "recall-jmdict-qualified-pairs"
 RECALL_SOURCES = (*RANKED_PAIR_SOURCES, RECALL_JMDICT)
 
+TABLE_ASSET = "card-vocabulary-joyo-table.json"
+TABLE_SHA256 = "67ee2cb7e094f5df5c41e1fd480275e16f4eeccc734356f02e5a89591fe0625a"
+TABLE_COUNT = "reviewedTableExamples"
+TABLE_REVIEW = "joyo-table-choices.yaml"
+TABLE_REVIEW_SHA256 = "4f915a64eca76df447cf3cb916b2f25f35fdf6ebc49bd7cd494b4d88ceafa1a6"
+
 PRIORITY_ASSET = "card-vocabulary-priority.json"
 PRIORITY_SHA256 = "8cf47a15e43fa9181501bd9a1b4389cb057b0324aa045f0ac926b782a467d295"
 PRIORITY_COUNT = "reviewedPriorityExamples"
 PRIORITY_JMDICT = "priority-jmdict-qualified-pairs"
 PRIORITY_SOURCES = (*RANKED_PAIR_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"], PRIORITY_JMDICT)
+TABLE_SOURCES = (*PRIORITY_SOURCES, *joyo_main_table.REFERENCE_IDS)
 
 
 def available_for_general_example(record):
@@ -357,6 +365,9 @@ def counts(inherited, selected):
     priority = sum(item.get("priorityAddition", False) for item in selected.values())
     if priority:
         result[PRIORITY_COUNT] = priority
+    table = sum(item.get("tableAddition", False) for item in selected.values())
+    if table:
+        result[TABLE_COUNT] = table
     return result
 
 
@@ -428,7 +439,7 @@ def scene_binding(conn, c):
     return hashlib.sha256(payload.encode()).hexdigest()
 
 
-def check_reader_word(conn, c, item, *, cohort="frequent-non-joyo"):
+def check_reader_word(conn, c, item, *, cohort="frequent-non-joyo", table=False):
     word, reading, target = item["word"], item["reading"], item["targetReading"]
     segments = item["segments"]
     if (word.count(c) != 1 or not re.fullmatch("[ぁ-ゖ]+", reading)
@@ -455,7 +466,18 @@ def check_reader_word(conn, c, item, *, cohort="frequent-non-joyo"):
     if scene_binding(conn, c) != item["binding"]:
         raise ValueError(f"mnemonic target or wording changed for {c}")
     ranks = [item[k] for k in ("globalRank", "novelRank") if item[k] is not None]
-    if (not ranks or any(type(rank) is not int or not 0 < rank <= 50_000 for rank in ranks)
+    if table:
+        if cohort != "joyo" or type(item["readingOrdinal"]) is not int:
+            raise ValueError(f"invalid Jōyō example locator for {c}")
+        check_priority_cohort(conn, c, cohort)
+        row = conn.execute("""
+            SELECT example_text FROM official_joyo_main_table_reading
+            WHERE character_literal=? AND reading_ordinal=? AND is_indented=0
+              AND reading_kind=? AND character_reading=?
+        """, (c, item["readingOrdinal"], kind[3:], indexed.replace(".", ""))).fetchone()
+        if not row or word not in (row[0] or "").split("，"):
+            raise ValueError(f"missing exact Jōyō table example for {c}")
+    if ((not ranks and not table) or any(type(rank) is not int or not 0 < rank <= 50_000 for rank in ranks)
             or type(item["soundLesson"]) is not bool
             or any(type(item[k]) is not int or item[k] <= 0 for k in ("entryID", "sense", "factRow"))):
         raise ValueError(f"invalid reader vocabulary evidence for {c}")
@@ -671,6 +693,47 @@ def priority_examples(conn, selected, data):
     return selected | additions
 
 
+def table_examples(conn, selected, data):
+    """The exact official example supplies independent support irrespective of rank."""
+    if not isinstance(data, bytes) or hashlib.sha256(data).hexdigest() != TABLE_SHA256:
+        raise ValueError("Jōyō table vocabulary digest mismatch")
+    evidence = json.loads(data)
+    if set(evidence["sources"]) != set(TABLE_SOURCES):
+        raise ValueError("missing Jōyō table vocabulary source")
+    check_sources(conn, evidence)
+    additions = {}
+    for c, item in evidence["characters"].items():
+        if c in selected or item.get("cohort") != "joyo" or "inheritedExample" in item:
+            raise ValueError(f"Jōyō table example needs a vacant Jōyō slot for {c}")
+        check_reader_word(conn, c, item, cohort="joyo", table=True)
+        additions[c] = item | {"tableAddition": True}
+    return selected | additions
+
+
+def table_decisions(root):
+    path = root / "data/coverage" / TABLE_REVIEW
+    if path.is_symlink() or hashlib.sha256(path.read_bytes()).hexdigest() != TABLE_REVIEW_SHA256:
+        raise ValueError("Jōyō table review digest mismatch")
+    decisions = yamlio.load(path)
+    if (not isinstance(decisions, dict) or set(decisions) != {"reviewedAt", "reference", "approved"}
+            or decisions["reference"] != PRIORITY_JMDICT
+            or not isinstance(decisions["approved"], dict) or not decisions["approved"]
+            or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", str(decisions["reviewedAt"]))):
+        raise ValueError("invalid Jōyō table review")
+    fields = {"word", "reading", "targetReading", "dictionaryReading", "factRow", "entryID", "sense",
+              "soundLesson", "readingOrdinal", "reviewer", "rationale", "storyRevision", "binding"}
+    for c, row in decisions["approved"].items():
+        if (len(c) != 1 or not isinstance(row, dict) or set(row) != fields
+                or not all(isinstance(row[k], str) and row[k].strip() for k in (
+                    "reviewer", "rationale", "word", "reading", "targetReading", "dictionaryReading"))
+                or not all(isinstance(row[k], str) and re.fullmatch("[a-f0-9]{64}", row[k])
+                           for k in ("storyRevision", "binding"))
+                or type(row["soundLesson"]) is not bool
+                or any(type(row[k]) is not int or row[k] < 1 for k in ("factRow", "entryID", "sense", "readingOrdinal"))):
+            raise ValueError(f"invalid Jōyō table decision for {c}")
+    return decisions["approved"]
+
+
 def install(conn, root):
     files = {name: (root / "data/learner" / name).read_bytes() for name in ALL_ASSETS}
     selected = combined(conn, *(files[name] for name in ALL_ASSETS))
@@ -693,6 +756,10 @@ def install(conn, root):
     decisions = json.loads((coverage / "priority-review-2026-12-26.json").read_bytes())
     check_priority_review(conn, reviewed_rows(candidates, decisions, coverage=coverage), json.loads(data)["characters"])
     conn.execute("INSERT INTO asset VALUES (?,?)", (PRIORITY_ASSET, data))
+    data = (root / "data/learner" / TABLE_ASSET).read_bytes()
+    result = table_examples(conn, result, data)
+    check_priority_review(conn, table_decisions(root), json.loads(data)["characters"])
+    conn.execute("INSERT INTO asset VALUES (?,?)", (TABLE_ASSET, data))
     return result
 
 
@@ -718,12 +785,14 @@ def verification_inputs(conn, manifest):
         SELECT name, CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END
         FROM asset WHERE name IN ({slots})
     """, ALL_ASSETS))
-    names = (MATCH_ASSET, CONTEXT_ASSET, READING_ASSET, NONJOYO_ASSET, READER_ASSET, RECALL_ASSET, PRIORITY_ASSET)
+    names = (MATCH_ASSET, CONTEXT_ASSET, READING_ASSET, NONJOYO_ASSET, READER_ASSET, RECALL_ASSET, PRIORITY_ASSET, TABLE_ASSET)
     marks = ",".join("?" for _ in names)
     overlays = dict(conn.execute(f"""
         SELECT name, CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END
         FROM asset WHERE name IN ({marks})
     """, names))
+    if (TABLE_ASSET in overlays) != (TABLE_COUNT in manifest):
+        raise ValueError("Jōyō table vocabulary evidence and count must occur together")
     if (PRIORITY_ASSET in overlays) != (PRIORITY_COUNT in manifest):
         raise ValueError("priority vocabulary evidence and count must occur together")
     if (RECALL_ASSET in overlays) != (RECALL_COUNT in manifest):
@@ -774,6 +843,13 @@ def verification_inputs(conn, manifest):
         selected = priority_examples(conn, selected, overlays[PRIORITY_ASSET])
         if type(manifest[PRIORITY_COUNT]) is not int or manifest[PRIORITY_COUNT] != len(selected) - previous:
             raise ValueError("incorrect priority vocabulary count")
+    if TABLE_ASSET in overlays:
+        if PRIORITY_ASSET not in overlays:
+            raise ValueError("Jōyō table vocabulary requires previous layers")
+        previous = len(selected)
+        selected = table_examples(conn, selected, overlays[TABLE_ASSET])
+        if type(manifest[TABLE_COUNT]) is not int or manifest[TABLE_COUNT] != len(selected) - previous:
+            raise ValueError("incorrect Jōyō table vocabulary count")
     if NONJOYO_ASSET in overlays:
         nonjoyo += sum(bool(row.get("priorityAddition")) and row["cohort"] == "frequent-non-joyo"
                        for row in selected.values())

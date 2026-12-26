@@ -317,7 +317,7 @@ CHOICES = (
 )
 
 
-def select(conn, facts, xml, choices, *, cohorts=None):
+def select(conn, facts, xml, choices, *, cohorts=None, table_ordinals=None):
     targets = defaultdict(list)
     preferred = {}
     if len({c for c, *_ in choices}) != len(choices):
@@ -355,7 +355,9 @@ def select(conn, facts, xml, choices, *, cohorts=None):
                 vocabulary.check_reader_word(conn, c, item)
             else:
                 item["cohort"] = cohorts[c]
-                vocabulary.check_reader_word(conn, c, item, cohort=cohorts[c])
+                if table_ordinals is not None:
+                    item["readingOrdinal"] = table_ordinals[c]
+                vocabulary.check_reader_word(conn, c, item, cohort=cohorts[c], table=table_ordinals is not None)
             result[c] = item
     if len(result) != len(choices):
         raise ValueError(f"missing Reader facts: {sorted({c for c, *_ in choices} - result.keys())}")

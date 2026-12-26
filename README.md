@@ -248,19 +248,19 @@ Consumers of earlier snapshots should treat these three fields as optional.
 
 ### Vocabulary on the kanji card
 
-The learner build supplies 2,613 cards with a vocabulary example. Of the
-3,136 priority characters, 2,555 have examples and 581 still need one.
+The learner build supplies 2,645 cards with a vocabulary example. Of the
+3,136 priority characters, 2,587 have examples and 549 still need one.
 
 | Group | Cards with examples | Still open |
 | --- | ---: | ---: |
-| Jōyō | 1,970 of 2,136 | 166 |
+| Jōyō | 2,002 of 2,136 | 134 |
 | First 1,000 frequent non-Jōyō | 585 of 1,000 | 415 |
 
 Another 58 examples fall outside those two groups. The
 [gap audit](docs/mnemonic-review.md#finding-words-for-the-remaining-cards)
 separates missing reading evidence from words that need an editorial decision.
 The [sense review](docs/mnemonic-review.md#checking-alternative-senses)
-records why 306 cards still need a different word or a clearer scene.
+records the earlier decisions. The [table review](docs/mnemonic-review.md#using-the-official-example-for-the-exact-reading) revisits eleven of the withheld cards.
 
 The initial selection combines 118 inherited words, 229 compounds from sound lessons,
 454 kun words with okurigana, 237 single-kanji words without okurigana
@@ -271,7 +271,11 @@ verify 27 unchanged inherited examples. These 589 choices and the 587
 non-Jōyō additions cite the exact approved story revision and its selected
 meaning. The [priority review](data/coverage/priority-review-2026-12-26.json)
 fills 134 more slots, including 51 where the word must also demonstrate the
-sound lesson. All 2,613 examples have
+sound lesson. The [official table choices](data/coverage/joyo-table-choices.yaml)
+add 32 more examples, including 14 with a matching sound lesson. For these
+cards the word appears under the target reading in the 2010 Jōyō table.
+It can qualify even when neither frequency sample ranks it in the top 50,000.
+All 2,645 examples have
 a JMdict entry and sense and an aligned reading for the target character.
 For example, 空 shows 空（から）for the empty space carved in a rock.
 The evidence records the dictionary sense. Reader receives the spelling and reading.
@@ -325,6 +329,7 @@ The upstream URL rotates. The script checks both input hashes. Each
 python -m scripts.build_nonjoyo_vocabulary LEARNER.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz | cmp - data/learner/card-vocabulary-nonjoyo.json
 python -m scripts.build_reader_vocabulary LEARNER.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz | cmp - data/learner/card-vocabulary-reader.json
 python -m scripts.build_priority_vocabulary LEARNER.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz | cmp - data/learner/card-vocabulary-priority.json
+python -m scripts.build_priority_vocabulary LEARNER.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz --table | cmp - data/learner/card-vocabulary-joyo-table.json
 ```
 
 #### On readings in compounds
