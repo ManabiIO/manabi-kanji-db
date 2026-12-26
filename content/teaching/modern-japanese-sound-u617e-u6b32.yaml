@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u617e-u6b32
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-617e
+  occurrence: kvg:0617e-g1
+revision: 92dd1bc71b877d5e339e71d56a5c5a80d6dca99df6cb63b5f3cc61d70a6f4d7d
+localizedRevision: e79c7016c07f2e90e2683319bcd3fe7526c58dfdd804398afb2706563822d528
+status: approved
+claimText: 欲 signals ヨク in 慾, as in 食慾.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-617e
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:0617e-g1
+- reference: wikt-origin-93444237-b692c3451498
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 慾; phonetic=欲
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1358660; keb=食慾; reb=しょくよく; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=29607; text=食慾; reading=しょくよく; Unicode scalar index=1 (zero-based); ruby=慾; rt=よく
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='慾']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ヨク']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 92dd1bc71b877d5e339e71d56a5c5a80d6dca99df6cb63b5f3cc61d70a6f4d7d
+  sourceRevision: enwiktionary-glyph-origin:93444237:b692c345149848e38dc9c1892ab19c2643d2cd74ba37e3a6d2687a5b0fefeac8|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:667796824a6348f59ce2327cdbded6d4ceed9e3d6a28b37fb98cd54c212692c6
+  rationale: Wiktionary marks 欲 as phonetic (c1=p in ls=psc), ヨク is a genuine shared ja_on reading of 慾 and 欲, and
+    食慾 is a real traditional spelling of the standard word 食欲.

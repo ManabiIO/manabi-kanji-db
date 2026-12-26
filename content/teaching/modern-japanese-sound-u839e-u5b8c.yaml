@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u839e-u5b8c
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-839e
+  occurrence: kvg:0839e-g2
+revision: 0331f7a3f6a4fd7382cce29b53fc647c63629da1db2a31a2820625a518cdef6c
+localizedRevision: 345d12545a9990f2dc499c38dc6f243662d22f3668aaea5dc2d1c402e069e3ef
+status: approved
+claimText: 完 signals カン in 莞, as in 莞爾.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-839e
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:0839e-g2
+- reference: wikt-origin-93450678-ca2acd6d2eff
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 莞; phonetic=完
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2172650; keb=莞爾; reb=かんじ; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=129996; text=莞爾; reading=かんじ; Unicode scalar index=0 (zero-based); ruby=莞; rt=かん
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='莞']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='カン']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 0331f7a3f6a4fd7382cce29b53fc647c63629da1db2a31a2820625a518cdef6c
+  sourceRevision: enwiktionary-glyph-origin:93450678:ca2acd6d2eff72de162da8e3ebbd5917e2b26c98ebc375a6c0fb4b5098ec7f14|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9d47650f5ca971bd4c98172a1caba6eddb4d59b2285c07f97393549f398ef364
+  rationale: Wiktionary marks 完 as phonetic (c2=p in ls=psc) in 莞, both share the modern ja_on reading カン, and 莞爾
+    (かんじ) is a standard literary modern Japanese word.

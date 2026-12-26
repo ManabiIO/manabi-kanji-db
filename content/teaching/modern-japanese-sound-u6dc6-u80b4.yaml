@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u6dc6-u80b4
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-6dc6
+  occurrence: kvg:06dc6-g2
+revision: 633849ddb504a51c6f7a15a376b4073b149d2dc6367b1ee05176b941b6741b4a
+localizedRevision: 3c5d410be0b8afa04beefebecbc83235f6348a2705b5fe8b99f2b9806cca6533
+status: approved
+claimText: 肴 signals コウ in 淆, as in 混淆.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-6dc6
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:06dc6-g2
+- reference: wikt-origin-78645852-e93855135b2c
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 淆; phonetic=肴
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1290350; keb=混淆; reb=こんこう; applicable sense indices=1,2
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=20435; text=混淆; reading=こんこう; Unicode scalar index=1 (zero-based); ruby=淆; rt=こう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='淆']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='コウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 633849ddb504a51c6f7a15a376b4073b149d2dc6367b1ee05176b941b6741b4a
+  sourceRevision: enwiktionary-glyph-origin:78645852:e93855135b2c906f6b77b01c593d89c401e9703b0dcc9e59bf5ec211fc5632df|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:fe64ea0b976e9ec6ab985c15106e7a52ed4eddf5c3310289dcdf03d349126072
+  rationale: Wiktionary marks 肴 as phonetic (c2=p in ls=psc), コウ is a genuine shared ja_on reading of 淆 and 肴, and
+    混淆 is a standard modern Japanese compound.

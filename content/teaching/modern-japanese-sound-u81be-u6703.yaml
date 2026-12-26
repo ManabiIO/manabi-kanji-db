@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u81be-u6703
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-81be
+  occurrence: kvg:081be-g2
+revision: 1c1068c355b9de3ddfd928be8bac2256eef35fe2824e5efbddbefe4202ed5d01
+localizedRevision: 9e20b606fcdfd4cccf68da21bff0d55d4c31a2d8e05ab2d510298c343851297e
+status: approved
+claimText: 會 signals カイ in 膾, as in 膾炙.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-81be
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:081be-g2
+- reference: wikt-origin-92162589-dbf3a559312c
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 膾; phonetic=會
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1571140; keb=膾炙; reb=かいしゃ; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=57766; text=膾炙; reading=かいしゃ; Unicode scalar index=0 (zero-based); ruby=膾; rt=かい
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='膾']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='カイ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 1c1068c355b9de3ddfd928be8bac2256eef35fe2824e5efbddbefe4202ed5d01
+  sourceRevision: enwiktionary-glyph-origin:92162589:dbf3a559312cec7c05a09bd8414ff42bb26866f7e947af366d1c03a3de4be2c5|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1f013c52f36172a8acb3c1a56da8dc379fd9464d8b5df82b4939d2947f27939d
+  rationale: Wiktionary marks 會 as phonetic (c2=p in ls=psc) in 膾, both share the modern ja_on reading カイ, and 膾炙
+    (かいしゃ) is a standard Japanese idiom/compound.

@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u530d-u752b
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-530d
+  occurrence: kvg:0530d-g3
+revision: b469f9ecab6f9a6100d68637c8d9acd31cb2feed0a1b7a606776a2bc7b5ea946
+localizedRevision: 72bb90afeb8287982a2c6d140534afd46b2c24ae2ca8f529c891df413c02cb78
+status: approved
+claimText: 甫 signals ホ in 匍, as in 匍匐.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-530d
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:0530d-g3
+- reference: wikt-origin-89737083-c190cea49754
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 匍; phonetic=甫
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1564940; keb=匍匐; reb=ほふく; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=56675; text=匍匐; reading=ほふく; Unicode scalar index=0 (zero-based); ruby=匍; rt=ほ
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='匍']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ホ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: b469f9ecab6f9a6100d68637c8d9acd31cb2feed0a1b7a606776a2bc7b5ea946
+  sourceRevision: enwiktionary-glyph-origin:89737083:c190cea49754f3fcf0deeff1da26bb92a62078522a139c6ff8ec23784b10633a|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d0afec1d501aca61389c32374da672c91a97995c1272369003c78c7221fc9602
+  rationale: Wiktionary marks 甫 as phonetic (c2=p in ls=psc), ホ is a genuine shared ja_on reading of 匍 and 甫, and
+    匍匐 is a standard modern Japanese word.

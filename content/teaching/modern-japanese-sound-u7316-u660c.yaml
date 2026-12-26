@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u7316-u660c
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-7316
+  occurrence: kvg:07316-g2
+revision: c87714a8a21c5f5cba966d250223c2bd1e92cf24e2354030a4d76fd4aa104625
+localizedRevision: f513ce2bc518f941f3b17311a934050620fcfd3ee39eac03543f082c4637e802
+status: approved
+claimText: 昌 signals ショウ in 猖, as in 猖獗.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-7316
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:07316-g2
+- reference: wikt-origin-93445983-3a27a3383364
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 猖; phonetic=昌
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2824880; keb=猖獗; reb=しょうけつ; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=187072; text=猖獗; reading=しょうけつ; Unicode scalar index=0 (zero-based); ruby=猖; rt=しょう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='猖']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ショウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: c87714a8a21c5f5cba966d250223c2bd1e92cf24e2354030a4d76fd4aa104625
+  sourceRevision: enwiktionary-glyph-origin:93445983:3a27a33833644c1d606ce531638513f3e14796363db7a9c6b62c9a50c3ab9f1e|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7fad31ec2a3bc52638c3b300ab37fc5ccb3070e77182f29d56add7fb943e2309
+  rationale: Wiktionary marks 昌 as phonetic (c2=p in ls=psc), ショウ is a genuine shared ja_on reading of 猖 and 昌,
+    and 猖獗 is a standard formal modern Japanese compound.

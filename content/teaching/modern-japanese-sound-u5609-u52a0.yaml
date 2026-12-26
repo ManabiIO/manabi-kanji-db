@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u5609-u52a0
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-5609
+  occurrence: kvg:05609-g6
+revision: 22f2fc4d2ea5209bdb1b51a1593d74273f2219cc1935d6f9ba80b495702d324f
+localizedRevision: 25fadb5ba7c428589ecff1635168717571968cd2dde009b03ec098d55bb531ea
+status: approved
+claimText: 加 signals カ in 嘉, as in 嘉永.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-5609
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:05609-g6
+- reference: wikt-origin-89254404-eabe8fde2838
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 嘉; phonetic=加
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2092110; keb=嘉永; reb=かえい; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=121554; text=嘉永; reading=かえい; Unicode scalar index=0 (zero-based); ruby=嘉; rt=か
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='嘉']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='カ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 22f2fc4d2ea5209bdb1b51a1593d74273f2219cc1935d6f9ba80b495702d324f
+  sourceRevision: enwiktionary-glyph-origin:89254404:eabe8fde2838d42a9a3e74dfb1e1e618a20d8306734a483fd7f834b580cc0b6c|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6657a2e179e3e6b7c478cba4790e6eeb77088d919af1a9e52596273932fc0a56
+  rationale: Wiktionary marks 加 as phonetic (c2=p in ls=psc), カ is a genuine shared ja_on reading of 嘉 and 加, and
+    嘉永 is a well-known Japanese historical era name used in modern Japanese.

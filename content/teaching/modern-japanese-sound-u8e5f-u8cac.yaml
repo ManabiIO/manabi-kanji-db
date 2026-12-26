@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u8e5f-u8cac
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-8e5f
+  occurrence: kvg:08e5f-g3
+revision: cdf27b8508606b531c9f56fba7888ec6f627e3af3e66572f94d8e1bffbb5b886
+localizedRevision: 6e1a65daab6963a7dcbb1a9bc4040edcb48041c58010817be6a152a323a1a82d
+status: approved
+claimText: 責 signals セキ in 蹟, as in 奇蹟.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-8e5f
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:08e5f-g3
+- reference: wikt-origin-93448481-ea5ce0ccb93d
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 蹟; phonetic=責
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1591250; keb=奇蹟; reb=きせき; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=62495; text=奇蹟; reading=きせき; Unicode scalar index=1 (zero-based); ruby=蹟; rt=せき
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='蹟']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='セキ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: cdf27b8508606b531c9f56fba7888ec6f627e3af3e66572f94d8e1bffbb5b886
+  sourceRevision: enwiktionary-glyph-origin:93448481:ea5ce0ccb93d7251cb244701f2484c00b69b699eac971f67187ef7b6086bece3|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:afb80659f97dfbfb19eaa4884d15cfb23deb730ef8ebfbf841f4c871d08a781f
+  rationale: Wiktionary marks 責 as phonetic (c2=p in ls=psc) in 蹟, both share the modern ja_on reading セキ, and 奇蹟
+    (きせき) is a common standard Japanese word.

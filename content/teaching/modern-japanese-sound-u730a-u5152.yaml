@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u730a-u5152
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-730a
+  occurrence: kvg:0730a-g2
+revision: 296a6497ea49bb457b16bbd9da4afcede93c1e1b9150b8dbaf3c1ce61a2fdca4
+localizedRevision: 74ab31952898986034c57ad7b42dbcbe2b723f8de9609f3b6009c4e917e2ccc7
+status: approved
+claimText: 兒 signals ゲイ in 猊, as in 猊下.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-730a
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:0730a-g2
+- reference: wikt-origin-93445294-226e7f303755
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 猊; phonetic=兒
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1569270; keb=猊下; reb=げいか; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=57470; text=猊下; reading=げいか; Unicode scalar index=0 (zero-based); ruby=猊; rt=げい
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='猊']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ゲイ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 296a6497ea49bb457b16bbd9da4afcede93c1e1b9150b8dbaf3c1ce61a2fdca4
+  sourceRevision: enwiktionary-glyph-origin:93445294:226e7f30375574a334fd0c38dceeb5cd9f000c25beda6b00bb4dfd9ac78e895e|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:03ca16bcc2512c42b6e4f37ac909158b7b66fc22eb0de412cf112d6538486fca
+  rationale: Wiktionary marks 兒 as phonetic (c2=p in ls=psc), ゲイ is a genuine shared ja_on reading in the 兒/猊 phonetic
+    series (even though 兒 is more commonly ジ/ニ in modern words), and 猊下 is a standard Japanese honorific compound.

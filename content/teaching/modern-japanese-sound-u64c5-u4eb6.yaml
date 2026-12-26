@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u64c5-u4eb6
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-64c5
+  occurrence: kvg:064c5-g2
+revision: ad0ebb1f8bf700f00008c3f4dfe5f3c4a79bcc6e2d8dc44cc24f89584b6de0f1
+localizedRevision: 57cd6fb5b9f567c5ce9c15a91574a2df917bcddd24bb0916680548798c4c03e3
+status: approved
+claimText: 亶 signals セン in 擅, as in 独擅場.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-64c5
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:064c5-g2
+- reference: wikt-origin-93444684-9d329e2aba4c
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 擅; phonetic=亶
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1652920; keb=独擅場; reb=どくせんじょう; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=72933; text=独擅場; reading=どくせんじょう; Unicode scalar index=1 (zero-based); ruby=擅; rt=せん
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='擅']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='セン']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: ad0ebb1f8bf700f00008c3f4dfe5f3c4a79bcc6e2d8dc44cc24f89584b6de0f1
+  sourceRevision: enwiktionary-glyph-origin:93444684:9d329e2aba4cb5f57b85ab1dcd98cbe553783436f98e78955f69c3479de1f42a|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2b88fb670e6ccf2ec90a4ea041269dc5f2dbebacead32ef0bfc2c2713a1b8bb8
+  rationale: Wiktionary marks 亶 as phonetic (c2=p in ls=psc), セン is a recorded shared ja_on reading of 擅 and 亶,
+    and 独擅場 is the standard etymological modern Japanese compound.

@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u7c1e-u5358
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-7c1e
+  occurrence: kvg:07c1e-g4
+revision: 7eee088b8c2203804568a7acc06013e6cb7762f79b9fcc25b3846272d60327a8
+localizedRevision: 1c31dd3bccb9c666d67d7bf8b4d5d650e45345ffb510c08916f08fd971199722
+status: approved
+claimText: 単 signals タン in 簞, as in 簞笥.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-7c1e
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:07c1e-g4
+- reference: wikt-origin-92636437-15992b73dc89
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 簞; phonetic=単
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1418990; keb=簞笥; reb=たんす; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=37672; text=簞笥; reading=たんす; Unicode scalar index=0 (zero-based); ruby=簞; rt=たん
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='簞']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='タン']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 7eee088b8c2203804568a7acc06013e6cb7762f79b9fcc25b3846272d60327a8
+  sourceRevision: enwiktionary-glyph-origin:92636437:15992b73dc894502b2bd0451f19afbc215d5af3ac717d6d3e3713410ce28a6d2|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:05c9e41b28d61d59b7122f4c8f912cdbdcc4e5ca3f366d3f7881ecd8ac45d69d
+  rationale: Wiktionary marks 單 (Japanese shinjitai equivalent 単) as phonetic (c2=p in ls=psc) in 簞, both share
+    the modern ja_on reading タン, and 簞笥 (たんす) is a standard modern Japanese word.

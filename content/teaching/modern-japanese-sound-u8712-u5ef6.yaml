@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u8712-u5ef6
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-8712
+  occurrence: kvg:08712-g5
+revision: b42891513ff1aa0b5bcd1aa0cf3c918d6b07aab26e2cdf0a856e69e4b70a8ab0
+localizedRevision: e43964485ce4a63cfe6513fd81dd5be5da8adc0431c6794b35b9b097618bc7dd
+status: approved
+claimText: 延 signals エン in 蜒, as in 蜿蜒.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-8712
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:08712-g5
+- reference: wikt-origin-87590173-c0c0cbdc5bf8
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 蜒; phonetic=延
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1588770; keb=蜿蜒; reb=えんえん; applicable sense indices=1,2
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=61770; text=蜿蜒; reading=えんえん; Unicode scalar index=1 (zero-based); ruby=蜒; rt=えん
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='蜒']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='エン']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: b42891513ff1aa0b5bcd1aa0cf3c918d6b07aab26e2cdf0a856e69e4b70a8ab0
+  sourceRevision: enwiktionary-glyph-origin:87590173:c0c0cbdc5bf82775a9502a0f8c8bdbe736d4395581b8e9a5e6d99f1b353bf20c|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d99eb37e389b7512ab17f7a1a4e47282dad70464f4d8b4ee7297d381e4698f4a
+  rationale: Wiktionary marks 延 as phonetic (c2=p in ls=psc|ls2=ic) in 蜒, both share the modern ja_on reading エン,
+    and 蜿蜒 (えんえん) is a standard Japanese word.
