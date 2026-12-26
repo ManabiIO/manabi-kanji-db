@@ -248,12 +248,12 @@ Consumers of earlier snapshots should treat these three fields as optional.
 
 ### Vocabulary on the kanji card
 
-The learner build supplies 2,645 cards with a vocabulary example. Of the
-3,136 priority characters, 2,587 have examples and 549 still need one.
+The learner build supplies 2,663 cards with a vocabulary example. Of the
+3,136 priority characters, 2,605 have examples and 531 still need one.
 
 | Group | Cards with examples | Still open |
 | --- | ---: | ---: |
-| Jōyō | 2,002 of 2,136 | 134 |
+| Jōyō | 2,020 of 2,136 | 116 |
 | First 1,000 frequent non-Jōyō | 585 of 1,000 | 415 |
 
 Another 58 examples fall outside those two groups. The
@@ -275,7 +275,10 @@ sound lesson. The [official table choices](data/coverage/joyo-table-choices.yaml
 add 32 more examples, including 14 with a matching sound lesson. For these
 cards the word appears under the target reading in the 2010 Jōyō table.
 It can qualify even when neither frequency sample ranks it in the top 50,000.
-All 2,645 examples have
+The [sound pattern review](docs/mnemonic-review.md#choosing-another-word-for-the-same-sound)
+adds 18 more Jōyō examples. These keep the lesson’s existing example
+and use a second word to connect the same reading to the scene.
+All 2,663 examples have
 a JMdict entry and sense and an aligned reading for the target character.
 For example, 空 shows 空（から）for the empty space carved in a rock.
 The evidence records the dictionary sense. Reader receives the spelling and reading.
@@ -330,6 +333,7 @@ python -m scripts.build_nonjoyo_vocabulary LEARNER.sqlite japanese-reading-facts
 python -m scripts.build_reader_vocabulary LEARNER.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz | cmp - data/learner/card-vocabulary-reader.json
 python -m scripts.build_priority_vocabulary LEARNER.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz | cmp - data/learner/card-vocabulary-priority.json
 python -m scripts.build_priority_vocabulary LEARNER.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz --table | cmp - data/learner/card-vocabulary-joyo-table.json
+python -m scripts.build_priority_vocabulary LEARNER.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz --pattern | cmp - data/learner/card-vocabulary-sound-pattern.json
 ```
 
 #### On readings in compounds

@@ -57,6 +57,12 @@ PRIORITY_JMDICT = "priority-jmdict-qualified-pairs"
 PRIORITY_SOURCES = (*RANKED_PAIR_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"], PRIORITY_JMDICT)
 TABLE_SOURCES = (*PRIORITY_SOURCES, *joyo_main_table.REFERENCE_IDS)
 
+PATTERN_ASSET = "card-vocabulary-sound-pattern.json"
+PATTERN_SHA256 = "33bd9c22b80e982e95fa69f6c7438f86345b548545915d64104c8cb37a9ada42"
+PATTERN_COUNT = "reviewedPatternExamples"
+PATTERN_REVIEW = "sound-pattern-choices.yaml"
+PATTERN_REVIEW_SHA256 = "5026f248873d1934f67aad95343ed6389778d8b9bca42ff9eb5e0a3753215cab"
+
 
 def available_for_general_example(record):
     """Leave cards teaching a sound free to select a matching sound example."""
@@ -290,7 +296,11 @@ def checked_sound_lesson(record, item, *, projecting=False):
             or matches[0].get("alignedReading") != rt or type(matches[0].get("rank")) is not int
             or matches[0]["rank"] != item["globalRank"]):
         raise ValueError(f"missing exact sound pattern example for {c}")
-    old_word, old_reading = item["previous"]
+    # A vacant vocabulary slot can still have an existing component lesson.
+    # Only replacements have a previous *card* example.
+    old_word, old_reading = item["lessonPair"] if "lessonPair" in item else item["previous"]
+    if (old_word, old_reading) == (word, reading):
+        raise ValueError(f"duplicate sound example for {c}")
     old = dict(word=old_word, reading=old_reading, kanjiReading=rt)
     new = dict(word=word, reading=reading, kanjiReading=rt)
     if rel.get("usefulExamples") != ([old] if projecting else [old, new]):
@@ -368,6 +378,9 @@ def counts(inherited, selected):
     table = sum(item.get("tableAddition", False) for item in selected.values())
     if table:
         result[TABLE_COUNT] = table
+    pattern = sum(item.get("patternAddition", False) for item in selected.values())
+    if pattern:
+        result[PATTERN_COUNT] = pattern
     return result
 
 
@@ -674,9 +687,10 @@ def check_priority_cohort(conn, c, cohort):
         raise ValueError(f"outside selected priority cohort for {c}")
 
 
-def priority_examples(conn, selected, data):
+def priority_examples(conn, selected, data, *, pattern=False):
     """Apply additions only to vacant cards in the two reviewed priority cohorts."""
-    if not isinstance(data, bytes) or hashlib.sha256(data).hexdigest() != PRIORITY_SHA256:
+    pin = PATTERN_SHA256 if pattern else PRIORITY_SHA256
+    if not isinstance(data, bytes) or hashlib.sha256(data).hexdigest() != pin:
         raise ValueError("priority vocabulary evidence digest mismatch")
     evidence = json.loads(data)
     if set(evidence["sources"]) != set(PRIORITY_SOURCES):
@@ -689,7 +703,11 @@ def priority_examples(conn, selected, data):
         cohort = item["cohort"]
         check_priority_cohort(conn, c, cohort)
         check_reader_word(conn, c, item, cohort=cohort)
-        additions[c] = item | {"priorityAddition": True}
+        if pattern:
+            check_pattern_fields(c, item)
+            if item["globalRank"] is None or "previous" in item:
+                raise ValueError(f"invalid sound pattern addition for {c}")
+        additions[c] = item | {("patternAddition" if pattern else "priorityAddition"): True}
     return selected | additions
 
 
@@ -710,18 +728,38 @@ def table_examples(conn, selected, data):
     return selected | additions
 
 
+def check_pattern_fields(c, row):
+    pair = row.get("lessonPair")
+    if (row.get("soundLesson") is not True or row["dictionaryReading"] != katakana(row["targetReading"])
+            or row.get("cohort") not in ("joyo", "frequent-non-joyo")
+            or not isinstance(pair, list) or len(pair) != 2
+            or not all(isinstance(s, str) and s.strip() for s in pair)
+            or c not in pair[0] or pair == [row["word"], row["reading"]]
+            or not isinstance(row.get("soundShape"), str) or not row["soundShape"].strip()
+            or not isinstance(row.get("soundGroup"), str)
+            or not re.fullmatch(rf"kvg:{ord(c):05x}-g[1-9][0-9]*", row["soundGroup"])):
+        raise ValueError(f"invalid sound pattern decision for {c}")
+
+
 def table_decisions(root):
-    path = root / "data/coverage" / TABLE_REVIEW
-    if path.is_symlink() or hashlib.sha256(path.read_bytes()).hexdigest() != TABLE_REVIEW_SHA256:
-        raise ValueError("Jōyō table review digest mismatch")
+    return choice_decisions(root, pattern=False)
+
+
+def choice_decisions(root, *, pattern):
+    name, digest = (PATTERN_REVIEW, PATTERN_REVIEW_SHA256) if pattern else (TABLE_REVIEW, TABLE_REVIEW_SHA256)
+    path = root / "data/coverage" / name
+    if path.is_symlink() or hashlib.sha256(path.read_bytes()).hexdigest() != digest:
+        raise ValueError(f"{name} review digest mismatch")
     decisions = yamlio.load(path)
     if (not isinstance(decisions, dict) or set(decisions) != {"reviewedAt", "reference", "approved"}
             or decisions["reference"] != PRIORITY_JMDICT
             or not isinstance(decisions["approved"], dict) or not decisions["approved"]
             or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", str(decisions["reviewedAt"]))):
-        raise ValueError("invalid Jōyō table review")
+        raise ValueError(f"invalid review in {name}")
     fields = {"word", "reading", "targetReading", "dictionaryReading", "factRow", "entryID", "sense",
-              "soundLesson", "readingOrdinal", "reviewer", "rationale", "storyRevision", "binding"}
+              "soundLesson", "reviewer", "rationale", "storyRevision", "binding"}
+    fields |= {"soundGroup", "soundShape", "lessonPair", "cohort"} if pattern else {"readingOrdinal"}
+    numbers = ("factRow", "entryID", "sense") if pattern else ("factRow", "entryID", "sense", "readingOrdinal")
     for c, row in decisions["approved"].items():
         if (len(c) != 1 or not isinstance(row, dict) or set(row) != fields
                 or not all(isinstance(row[k], str) and row[k].strip() for k in (
@@ -729,8 +767,10 @@ def table_decisions(root):
                 or not all(isinstance(row[k], str) and re.fullmatch("[a-f0-9]{64}", row[k])
                            for k in ("storyRevision", "binding"))
                 or type(row["soundLesson"]) is not bool
-                or any(type(row[k]) is not int or row[k] < 1 for k in ("factRow", "entryID", "sense", "readingOrdinal"))):
-            raise ValueError(f"invalid Jōyō table decision for {c}")
+                or any(type(row[k]) is not int or row[k] < 1 for k in numbers)):
+            raise ValueError(f"invalid decision for {c} in {name}")
+        if pattern:
+            check_pattern_fields(c, row)
     return decisions["approved"]
 
 
@@ -760,6 +800,10 @@ def install(conn, root):
     result = table_examples(conn, result, data)
     check_priority_review(conn, table_decisions(root), json.loads(data)["characters"])
     conn.execute("INSERT INTO asset VALUES (?,?)", (TABLE_ASSET, data))
+    data = (root / "data/learner" / PATTERN_ASSET).read_bytes()
+    result = priority_examples(conn, result, data, pattern=True)
+    check_priority_review(conn, choice_decisions(root, pattern=True), json.loads(data)["characters"])
+    conn.execute("INSERT INTO asset VALUES (?,?)", (PATTERN_ASSET, data))
     return result
 
 
@@ -785,12 +829,15 @@ def verification_inputs(conn, manifest):
         SELECT name, CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END
         FROM asset WHERE name IN ({slots})
     """, ALL_ASSETS))
-    names = (MATCH_ASSET, CONTEXT_ASSET, READING_ASSET, NONJOYO_ASSET, READER_ASSET, RECALL_ASSET, PRIORITY_ASSET, TABLE_ASSET)
+    names = (MATCH_ASSET, CONTEXT_ASSET, READING_ASSET, NONJOYO_ASSET, READER_ASSET, RECALL_ASSET,
+             PRIORITY_ASSET, TABLE_ASSET, PATTERN_ASSET)
     marks = ",".join("?" for _ in names)
     overlays = dict(conn.execute(f"""
         SELECT name, CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END
         FROM asset WHERE name IN ({marks})
     """, names))
+    if (PATTERN_ASSET in overlays) != (PATTERN_COUNT in manifest):
+        raise ValueError("sound pattern evidence and count must occur together")
     if (TABLE_ASSET in overlays) != (TABLE_COUNT in manifest):
         raise ValueError("Jōyō table vocabulary evidence and count must occur together")
     if (PRIORITY_ASSET in overlays) != (PRIORITY_COUNT in manifest):
@@ -850,8 +897,16 @@ def verification_inputs(conn, manifest):
         selected = table_examples(conn, selected, overlays[TABLE_ASSET])
         if type(manifest[TABLE_COUNT]) is not int or manifest[TABLE_COUNT] != len(selected) - previous:
             raise ValueError("incorrect Jōyō table vocabulary count")
+    if PATTERN_ASSET in overlays:
+        if TABLE_ASSET not in overlays:
+            raise ValueError("sound pattern vocabulary requires previous layers")
+        previous = len(selected)
+        selected = priority_examples(conn, selected, overlays[PATTERN_ASSET], pattern=True)
+        if type(manifest[PATTERN_COUNT]) is not int or manifest[PATTERN_COUNT] != len(selected) - previous:
+            raise ValueError("incorrect sound pattern count")
     if NONJOYO_ASSET in overlays:
-        nonjoyo += sum(bool(row.get("priorityAddition")) and row["cohort"] == "frequent-non-joyo"
+        nonjoyo += sum(bool(row.get("priorityAddition") or row.get("patternAddition"))
+                       and row["cohort"] == "frequent-non-joyo"
                        for row in selected.values())
         if type(manifest[NONJOYO_COUNT]) is not int or manifest[NONJOYO_COUNT] != nonjoyo:
             raise ValueError("incorrect non-Jōyō vocabulary count")

@@ -69,6 +69,29 @@ class GapScreenTests(unittest.TestCase):
         self.assertTrue(result["firstByRank"]["soundLesson"])
         self.assertEqual(result["firstByRank"]["dictionaryReading"], "ドク")
 
+    def test_pattern_candidates_require_exact_rank_position_and_sound_and_do_not_edit_cards(self):
+        old = dict(word="読者", reading="どくしゃ", kanjiReading="どく")
+        source = dict(surface="読書", reading="どくしょ", character="読",
+                      alignedReading="どく", rank=50000, position=0)
+        rel = dict(defaultReading="ドク", usefulExamples=[old], readingPattern=dict(examples=[source]))
+        self.card["components"] = [dict(roles=["Sound"], readingRelationship=rel)]
+        row = self.row | dict(surface="読書", reading="どくしょ", segments=[["読", "どく"], ["書", "しょ"]])
+        xml = self.xml.replace("読む", "読書").replace("よむ", "どくしょ")
+
+        def screen(fact):
+            return audit.pattern_locators(self.db, {"読": ("joyo", self.card)}, [fact], io.BytesIO(xml.encode()))
+
+        self.assertEqual(screen(row), {"読": [[1, 20, 2]]})
+        self.assertEqual(rel["usefulExamples"], [old])
+        self.assertEqual(screen(row | {"globalRank": None, "novelRank": 50000}), {})
+        self.assertEqual(screen(row | {"alignmentStatus": "ambiguous"}), {})
+        for change in ({"position": True}, {"position": 1}, {"rank": 49999}, {"character": "他"},
+                       {"alignedReading": "よ"}, {"reading": "どくしよう"}):
+            with patch.dict(source, change):
+                self.assertEqual(screen(row), {})
+        rel["usefulExamples"].append(dict(word="読書", reading="どくしょ", kanjiReading="どく"))
+        self.assertEqual(screen(row), {})
+
     def test_only_empty_slots_in_the_two_priority_cohorts(self):
         db = self.db
         db.execute("CREATE TABLE learner_priority_character(scalar,cohort,cohort_position)")

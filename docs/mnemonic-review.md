@@ -149,6 +149,70 @@ that needed another pass. Only the final approved fingerprints appear
 in the review ledger. For 蛭, the insect overhead cues 虫 while the
 leech clings to an ankle.
 
+### Choosing another word for the same sound
+
+The lesson for 溶 uses 溶岩 (lava) to illustrate ヨウ. Its mnemonic
+shows sugar dissolving in water. 溶解 (dissolution) gives the same
+sound and lets a learner work back to the scene. The card now displays
+溶解 and the component lesson keeps both words.
+
+We screened the [fb7b14a4 database](https://github.com/ManabiIO/manabi-kanji-db/releases/tag/snapshot-fb7b14a4c8461686ae630354caad3f0c5e72fb0b)
+for additional words in the same component’s reading pattern. An agent
+[reviewed 57 cards](../data/coverage/sound-pattern-review-fb7b14a4.json)
+with 196 eligible dictionary senses. The [18 approved decisions](../data/coverage/sound-pattern-choices.yaml)
+cover Jōyō cards. The reviewer withheld 39 cards. For instance, 果汁
+means fruit juice and the scene for 汁 shows soup.
+
+To repeat the screening, use the earlier database and the
+[pinned archives](../README.md#frequent-non-jōyō-examples).
+
+```sh
+python -m scripts.audit_priority_gaps manabi-kanji.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz --patterns
+```
+
+Compare each array with `locators` in the review. Each tuple gives the
+one-based reading fact row, JMdict entry number and one-based sense.
+The zero-based `choice` identifies the selected tuple. A null choice
+keeps all the candidates out. Screening works on copies of the cards.
+It cannot authorize a change to a lesson.
+
+The build requires the same mnemonic revision and binding, a vacant
+vocabulary slot and an active reading lesson on the exact stroke group.
+It checks the sole existing example against `lessonPair` and the added
+pair against the reading pattern, including target glyph, position,
+aligned reading and global rank. Verification requires both examples
+in order. `reviewedPatternExamples` is included in the cohort totals.
+Use `build_priority_vocabulary --pattern` on the resulting release for
+a byte comparison with the distributed asset.
+
+#### Story review and public comparison
+
+Three previously reviewed scenes earned fresh approval after checking
+the same occurrence and meaning bindings. The scene for 倒 returns to
+a collapsing shelf from 03ba6c35. The stories for 油 and 肝 from 825ca54d
+use rainbow swirls on harbor water and a personal vow to stay dry.
+The latter removes an overstatement about clearing every toxin.
+[Fourteen new drafts](../data/coverage/sound-scene-proposals-fb7b14a4.json)
+remain separate from the approved cards. Each targets the same meaning
+and occurrence bindings as its current claim. A draft needs fresh review
+before its scene or suggested example can replace a decision.
+
+For an independent comparison of cue choices, Python
+`Random("manabi-2026-12-26-sound").sample(sorted(characters), 16)`
+drew 借蓮潮混溶落論煽悲課露吐肝汰慢褒 from the 57. We could inspect
+15 public WaniKani lessons and 12 KanjiDamage lessons. Six Koohii
+probes required sign-in. We compared cue choices without importing
+wording or measuring retention.
+
+* [WaniKani](https://www.wanikani.com/kanji/肝) and
+  [KanjiDamage](https://www.kanjidamage.com/kanji/225-liver-肝) both
+  draw on dryness for 肝. Our flesh cue for 月 also connects to the
+  separately sourced formation lesson about 肉.
+* For 溶, [WaniKani](https://www.wanikani.com/kanji/溶) uses a large
+  wave and [KanjiDamage](https://www.kanjidamage.com/kanji/1522-melt-溶)
+  uses liquid. Our water cue lets a learner visualize dissolution.
+  The exact JMdict sense matters because 溶解 can also mean melting.
+
 ### Using the official example for the exact reading
 
 The [table decisions](../data/coverage/joyo-table-choices.yaml) add 32
