@@ -7,6 +7,8 @@ import unittest
 from unittest.mock import patch
 
 from kanjidb import learner_vocabulary as v, yamlio
+from kanjidb.learner_explainer import load_compact_component_selections
+from kanjidb.validation import parse_reading_example_evidence
 from scripts import build_priority_vocabulary as build
 
 
@@ -131,6 +133,34 @@ class ReviewedExamples(unittest.TestCase):
         self.assertEqual(counts[v.PRIORITY_COUNT], len(selected))
         for cohort, key in (("joyo", "joyoCardVocabularyAdditions"), ("frequent-non-joyo", v.NONJOYO_COUNT)):
             self.assertEqual(counts[key], sum(item["cohort"] == cohort for item in selected.values()))
+
+    def test_current_sound_selections_and_vocabulary_agree_before_release(self):
+        # The screening SQLite predates some lessons. Read the proposed selections
+        # as well, so a new lesson cannot slip past the PR gate on a stale card.
+        refs = {r["id"]: r for r in yamlio.load(ROOT / "sources/registry.yaml")["references"]}
+        lessons = {}
+        for selection in load_compact_component_selections(ROOT):
+            path = ROOT / "content/teaching" / (selection["claim"] + ".yaml")
+            claim = yamlio.load(path)
+            if (claim["kind"] != "modern-japanese-sound" or claim["status"] != "approved"
+                    or claim["revision"] != selection["revision"]
+                    or claim["localizedRevision"] != selection["textRevision"]):
+                continue
+            c = chr(int(claim["subject"]["structure"].removeprefix("kv-"), 16))
+            example = parse_reading_example_evidence(claim, refs, path, occurrence_literal=c)
+            pair = dict(word=example["word"], reading=example["word_reading"], kanjiReading=example["target_reading"])
+            relation = dict(defaultReading=v.katakana(pair["kanjiReading"]), usefulExamples=[pair])
+            card = lessons.setdefault(c, dict(character=c, components=[]))
+            card["components"].append(dict(roles=["Sound"], readingRelationship=relation))
+        for asset in (v.PRIORITY_ASSET, v.READER_ASSET, v.NONJOYO_ASSET):
+            words = json.loads((ROOT / "data/learner" / asset).read_bytes())["characters"]
+            for c in sorted(lessons.keys() & words.keys()):
+                with self.subTest(asset=asset, character=c):
+                    v.example(lessons[c], words[c])
+        with self.assertRaisesRegex(ValueError, "new sound lesson requires review for 狗"):
+            v.example(lessons["狗"], dict(word="狗", reading="いぬ", targetReading="いぬ", soundLesson=False))
+        self.assertEqual(v.example(lessons["狗"], dict(word="走狗", reading="そうく", targetReading="く",
+                                                      soundLesson=True)), dict(word="走狗", reading="そうく"))
 
     def test_ranked_choices_require_exact_screening_and_review(self):
         candidates = json.loads(build.SELECTION.read_bytes())["candidates"]
