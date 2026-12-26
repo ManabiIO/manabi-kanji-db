@@ -149,6 +149,64 @@ that needed another pass. Only the final approved fingerprints appear
 in the review ledger. For 蛭, the insect overhead cues 虫 while the
 leech clings to an ankle.
 
+### Using the official example for the exact reading
+
+The [table decisions](../data/coverage/joyo-table-choices.yaml) add 32
+Jōyō examples to [5eb1f011](https://github.com/ManabiIO/manabi-kanji-db/releases/tag/snapshot-5eb1f011bebbca8576a1afcdb2576133486855a8).
+Eleven cards had previously been held in the ranked sense review.
+Those decisions still describe the earlier candidates. For 叙, the new
+word is 叙述 (narration), which fits a reader giving an account of events.
+The earlier 叙事詩 would require a clue for an epic poem. For 臼, 石臼
+shows a stone mortar. 脱臼 means dislocation.
+
+Only this selection can use the official example in place of a qualifying
+rank in the Reader vocabulary check. Join the character and one-based
+`readingOrdinal` to `official_joyo_main_table_reading`. Require the same
+on or kun reading, an unindented row and a complete listed spelling.
+The PDF and reading index references are pinned in the asset. Full kana,
+the individual reading span and the modern sense need separate evidence.
+Check them against the pinned reading facts, KANJIDIC2 and JMdict.
+A missing rank makes no claim about how rare the word is.
+
+The build also checks the reviewed story revision and text binding.
+For example, 委嘱 fits a narrator commissioned to judge a contest.
+An earlier draft entrusted someone with keys, which missed the sense of
+assigning work. An independent agent reviewed the rewritten scene and
+the exact example again. Fourteen of the 32 examples must also match
+an active sound lesson. The manifest field `reviewedTableExamples`
+counts a subset of the Jōyō additions. Use the [replay command](../README.md#frequent-non-jōyō-examples)
+with `--table` to check the installed words.
+
+After installation the gap audit found 549 empty priority cards.
+The 134 Jōyō gaps include 90 with a ranked match to review, 30 outside
+the samples, 12 conflicts with the sound lesson, one ambiguous span
+and one without a modern dictionary match. The first 1,000 non-Jōyō
+have 415 gaps, including 202 with a ranked match and 173 outside the
+samples. Rerun the audit when component roles change.
+
+### Checking what the insect represents
+
+In fourteen revised stories, 虫 supplies an insect distinct from the animal
+being recalled. For 蜘 a landing insect shakes the web and alerts the spider.
+For 蛇 there is a buzz in one boot and a snake in the other. An agent reviewed
+all fourteen and returned five for revision before approval.
+
+For comparison we drew 詣冶煮祥租佳俸楷墳坂 and 蛇蠣蠍蜃蜥蝦 using Python
+`Random("manabi-2026-12-26-animal")` and successive samples of ten and six
+from the sorted initial 28 choices (the final 32 without 哺塁塑衷酪, plus 畝)
+and the sorted fourteen characters 蠍蠣蚯蝦蛇蛟蛤蜘蝎蝸蚓蜃蛛蜥.
+Eight WaniKani and two KanjiDamage lessons exposed a public mnemonic.
+Six Koohii probes required sign-in. These are observations about cues,
+without a retention study or any import of competitor stories.
+
+[WaniKani on 蛇](https://www.wanikani.com/kanji/蛇) uses three cues including
+an insect. Our second cue is “other”, so the two boots give that word a job.
+[WaniKani on 煮](https://www.wanikani.com/kanji/煮) and
+[KanjiDamage on 煮](https://www.kanjidamage.com/kanji/261-simmerstew-煮)
+use different cues for the cook and the heat. In our revision someone
+stokes the fire and the soup boils over onto the narrator’s boots. The
+consequence makes the action easier to picture.
+
 ### Checking alternative senses
 
 The [sense review](../data/coverage/priority-senses-3b12ec41.json)
@@ -160,10 +218,10 @@ selected eight Jōyō and thirteen non-Jōyō examples. The remaining 306
 decisions point to words or scenes that need more work. Another 221 cards
 fell outside the frequency samples and 54 stopped earlier in the audit.
 
-After projecting the current sound lessons, 伍, 咽 and 沽 no longer have a
+After projecting the sound lessons in 5eb1f011, 伍, 咽 and 沽 no longer have a
 ranked pair that fits their lesson. The updated screening counts are 303
 cards with a ranked match, 224 outside the samples and 54 with other gaps.
-The total is still 581. Screening counts include previously rejected pairs.
+That left 581 gaps. Screening counts include previously rejected pairs.
 
 Each `locators` tuple gives the one-based reading fact row, JMdict entry
 number and one-based sense. The zero-based `choice` selects a tuple. A null

@@ -66,6 +66,24 @@ class CorpusScreenTests(unittest.TestCase):
                     text = claim["claimText"].casefold()
                     self.assertEqual(text.index("mouth") < text.index("tree"), c == "呆")
 
+    def test_insect_cue_is_separate_from_the_animal_being_recalled(self):
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        directory = Path(__file__).resolve().parents[1] / "content/stories/en"
+        animals = {"蛭": "leech", "蛇": "snake", "蜘": "spider", "蛛": "spider", "蝸": "snail",
+                   "蠍": "scorpion", "蝎": "scorpion", "蝦": "shrimp", "蚯": "earthworm",
+                   "蚓": "earthworm", "蜥": "lizard", "蠣": "oyster", "蛤": "clam", "蜃": "clam"}
+        for c, animal in animals.items():
+            with self.subTest(character=c):
+                claim = load(directory / f"story-en-u{ord(c):x}.yaml")
+                self.assertIn("虫", [o["authoredForm"] for o in claim["story"]["occurrences"]])
+                text = claim["claimText"].casefold()
+                self.assertIn(animal, text)
+                self.assertIn("insect", text)
+                self.assertNotRegex(text, r"(legless|web-spinning|shelled|slimy|mud|curved) insect")
+                self.assertNotRegex(text, rf"insect[^.!?]* (emerges as|turns into|becomes|surfaces as|pounces as) (a|an) (?:\\w+ )?{animal}\\b(?![’'])")
+
     def test_partial_stroke_is_not_a_second_full_shape(self):
         left, right = self.record["groups"]
         right["strokes"] = [4]

@@ -33,19 +33,26 @@ def check_cards(conn, rows, *, installed=False):
         raise ValueError(f"missing priority cards: {sorted(remaining)}")
 
 
-def generate(conn, facts, audit, *, proposals=False):
+def generate(conn, facts, audit, *, proposals=False, table=False):
     ref = vocabulary.PRIORITY_JMDICT
     refs, pairs, xml = load_inputs(facts, audit, ref)
-    proposed = json.loads(SELECTION.read_bytes())
-    if proposed["status"] != "pending" or proposed["reference"] != ref:
-        raise ValueError("expected the pending set and its December sense reference")
-    cards = proposed["candidates"]
-    if not proposals:
-        cards = vocabulary.reviewed_rows(cards, json.loads(DECISIONS.read_bytes()))
+    sources = vocabulary.TABLE_SOURCES if table else vocabulary.PRIORITY_SOURCES
+    if table:
+        if proposals:
+            raise ValueError("the original proposal set predates the table review")
+        cards = vocabulary.table_decisions(SELECTION.parents[2])
+    else:
+        proposed = json.loads(SELECTION.read_bytes())
+        if proposed["status"] != "pending" or proposed["reference"] != ref:
+            raise ValueError("expected the pending set and its December sense reference")
+        cards = proposed["candidates"]
+        if not proposals:
+            cards = vocabulary.reviewed_rows(cards, json.loads(DECISIONS.read_bytes()))
     choices = [(c, item["word"], item["reading"], item["entryID"], item["sense"],
                 item["dictionaryReading"], item["soundLesson"]) for c, item in cards.items()]
-    cohorts = {c: row["cohort"] for c, row in cards.items()}
-    rows = select(conn, pairs, xml, choices, cohorts=cohorts)
+    cohorts = {c: "joyo" if table else row["cohort"] for c, row in cards.items()}
+    ordinals = {c: row["readingOrdinal"] for c, row in cards.items()} if table else None
+    rows = select(conn, pairs, xml, choices, cohorts=cohorts, table_ordinals=ordinals)
     for c, item in rows.items():
         expected = cards[c]
         revision = conn.execute("""
@@ -55,12 +62,12 @@ def generate(conn, facts, audit, *, proposals=False):
                 or any(item[key] != expected[key] for key in ("binding", "factRow", "targetReading"))):
             raise ValueError(f"review no longer matches scene or fact row for {c}")
     installed = not proposals and conn.execute(
-        "SELECT 1 FROM asset WHERE name=?", (vocabulary.PRIORITY_ASSET,)
+        "SELECT 1 FROM asset WHERE name=?", (vocabulary.TABLE_ASSET if table else vocabulary.PRIORITY_ASSET,)
     ).fetchone() is not None
     check_cards(conn, rows, installed=installed)
     return {
         **({"status": "pending"} if proposals else {}),
-        "sources": {key: refs[key]["snapshotHash"] for key in vocabulary.PRIORITY_SOURCES},
+        "sources": {key: refs[key]["snapshotHash"] for key in sources},
         "normalizedFactsSHA256": FACTS_SHA256,
         "characters": rows,
     }
@@ -72,8 +79,9 @@ if __name__ == "__main__":
     parser.add_argument("facts", type=Path)
     parser.add_argument("audit", type=Path)
     parser.add_argument("--proposals", action="store_true", help="use the original pending packet")
+    parser.add_argument("--table", action="store_true", help="replay reviewed 2010 Jōyō table examples")
     args = parser.parse_args()
     uri = args.learner.resolve(strict=True).as_uri() + "?mode=ro"
     with closing(sqlite3.connect(uri, uri=True)) as connection:
-        result = generate(connection, args.facts, args.audit, proposals=args.proposals)
+        result = generate(connection, args.facts, args.audit, proposals=args.proposals, table=args.table)
         print(json.dumps(result, ensure_ascii=False, indent=2) if args.proposals else serialize(result))
