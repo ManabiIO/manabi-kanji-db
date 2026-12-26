@@ -248,16 +248,16 @@ Consumers of earlier snapshots should treat these three fields as optional.
 
 ### Vocabulary on the kanji card
 
-The learner build supplies 2,178 cards with a vocabulary example, including
-1,889 Jōyō and 289 frequent non-Jōyō characters. The initial
+The learner build supplies 2,479 cards with a vocabulary example, including
+1,889 Jōyō and 590 frequent non-Jōyō characters. The initial
 selection combines 118 inherited words, 229 compounds from sound lessons,
 454 kun words with okurigana, 237 single-kanji words without okurigana
 and 605 examples with separate readings for both kanji.
 Three [mnemonic reviews](docs/mnemonic-review.md#checking-the-word-against-the-scene)
 replace 313 words (including 91 inherited ones), fill 249 empty slots and
-verify 27 unchanged inherited examples. These 589 choices and the 286
+verify 27 unchanged inherited examples. These 589 choices and the 587
 non-Jōyō additions cite the exact approved story revision and its selected
-meaning. All 2,178 examples have
+meaning. All 2,479 examples have
 a JMdict entry and sense and an aligned reading for the target character.
 For example, 空 shows 空（から）for the empty space carved in a rock.
 The evidence records the dictionary sense. Reader receives the spelling and reading.
@@ -277,8 +277,26 @@ occurs. It makes no recommendation about the preferred spelling.
 The build keeps sound lessons and existing examples intact. Among the new
 examples, 54 cards such as 噂（うわさ）teach a meaning and explicitly withhold
 a suggested pronunciation for the sound component. Any default reading,
-useful reading or sound example blocks this exception. The manifest
-counts 286 new slots in `nonJoyoCardVocabularyAdditions`. The three earlier
+useful reading or sound example blocks this exception.
+
+The [second selection](data/learner/card-vocabulary-reader.json) fills
+301 more slots, including 51 for characters ranked 1,001–1,500.
+Of these, 225 qualify in Jiten's global top 50,000 and 76 more qualify
+in its novel sample. A null rank means the pair did not qualify in that
+sample. Frequency ranks apply to the spelling and reading together. They
+say nothing about how often a particular sense is used.
+
+Each target occupies its own segment in a unique alignment. In
+口を噤む（くちをつぐむ）, 噤 takes つぐ after くちを, with む written
+separately. The target must match its KANJIDIC2 on or kun reading,
+including any dictionary ending. A sound lesson also requires the exact
+word, kana and target reading in the lesson's examples. This applies to
+52 of the additions. The remaining 249 include 23 meaning cards that
+explicitly withhold a sound suggestion. The `binding` field is the SHA-256
+of the compact UTF-8 JSON array of reference ID, selector and story text
+revision. Recheck the word against the scene before renewing a binding.
+
+The manifest counts 587 new slots in `nonJoyoCardVocabularyAdditions`. The three earlier
 non-Jōyō slots (桐, 躾 and 辻) are among the 118 inherited words.
 The two addition counts exclude all inherited slots.
 
@@ -290,6 +308,7 @@ The upstream URL rotates. The script checks both input hashes. Each
 
 ```sh
 python -m scripts.build_nonjoyo_vocabulary LEARNER.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz | cmp - data/learner/card-vocabulary-nonjoyo.json
+python -m scripts.build_reader_vocabulary LEARNER.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz | cmp - data/learner/card-vocabulary-reader.json
 ```
 
 #### On readings in compounds
