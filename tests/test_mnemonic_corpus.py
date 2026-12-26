@@ -949,6 +949,49 @@ class CorpusScreenTests(unittest.TestCase):
                     mw_offenders.append((literal, phrase))
         self.assertEqual(mw_offenders, [], f"approved English stories with unbound multi-word active visual labels: {mw_offenders}")
 
+    def test_approved_english_stories_have_no_split_part_double_mentions(self):
+        import re
+        from collections import defaultdict
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        root = Path(__file__).resolve().parents[1]
+        labels = {}
+        for path in (root / "content/labels").glob("*.yaml"):
+            claim = load(path)
+            if claim.get("status") == "approved" and claim.get("locale") == "en" and claim.get("kind") == "visual-name":
+                labels[claim["id"]] = claim["claimText"].strip().casefold()
+        structures = {
+            s["id"]: {o["id"]: o for o in s["occurrences"]}
+            for s in load(root / "data/structures.yaml")["items"]
+        }
+        offenders = []
+        for path in sorted((root / "content/stories/en").glob("*.yaml")):
+            claim = load(path)
+            if claim.get("status") != "approved" or claim.get("kind") != "mnemonic" or claim.get("locale") != "en":
+                continue
+            occs = claim["story"]["occurrences"]
+            if not occs:
+                continue
+            occ_map = structures[occs[0]["structure"]]
+            by_el = defaultdict(list)
+            for occ in occs:
+                attrs = occ_map[occ["occurrence"]].get("attributes") or {}
+                if attrs.get("part") and attrs.get("element"):
+                    by_el[(attrs["element"], attrs.get("number", ""))].append(labels[occ["labelClaim"]])
+            low = claim["claimText"].casefold()
+            for (el, _num), lbls in by_el.items():
+                if len(set(lbls)) == 1 and lbls[0] and len(lbls[0]) >= 2:
+                    pat = re.escape(lbls[0]) + (r"(?:s|es)?" if " " not in lbls[0] else "")
+                    hits = list(re.finditer(rf"\b{pat}\b", low))
+                    if len(hits) >= 2:
+                        offenders.append((claim["subject"]["literal"], el, lbls[0], len(hits)))
+        self.assertEqual(
+            offenders,
+            [],
+            f"approved English stories mentioning a single split-part component label twice: {offenders}",
+        )
+
     def test_compare_visible_cues_only_to_the_same_groups_meaning(self):
         left, right = self.card["cues"]
         self.assertEqual((left["label"], left["meaningLabel"]), ("tree", "wood"))

@@ -5,14 +5,14 @@ subject:
   type: character
   literal: 嬲
   codepoint: U+5B32
-revision: fc5358ff93659114e5b4e253a11b36b6f45ed6cb518ba04155a52288bbc3004c
-localizedRevision: f18e8d9279af85321b8ce75c5e249f7a676ce49b3701a6d731667070e62ae4d9
+revision: b3a69322f59888e6686e96d8b46cadd54a0925969c043f1d7b4b9631bf928929
+localizedRevision: d91c64f4c020e4518d0274141dea0ea8095e71f5d6328c8f5aeb67a94c86fd1a
 status: approved
-claimText: Two male twins tease the woman between them by swapping names halfway through introductions.
+claimText: A mischievous male bounces the seesaw fast to tease his sibling.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex editorial agent (/root)
+  name: Antigravity editorial author
   type: agent
   recordedAt: '2026-12-26'
 license: CC-BY-SA-4.0
@@ -28,18 +28,14 @@ evidence:
 - reference: kanjivg-5b32
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05b32-g5; strokes=kvg:05b32-s10,kvg:05b32-s8,kvg:05b32-s9
-- reference: kanjivg-5b32
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:05b32-g6; strokes=kvg:05b32-s11,kvg:05b32-s12,kvg:05b32-s13,kvg:05b32-s14,kvg:05b32-s15,kvg:05b32-s16,kvg:05b32-s17
+  selector: kvg:05b32-g4; strokes=kvg:05b32-s10,kvg:05b32-s11,kvg:05b32-s12,kvg:05b32-s13,kvg:05b32-s14,kvg:05b32-s15,kvg:05b32-s16,kvg:05b32-s17,kvg:05b32-s8,kvg:05b32-s9
 review:
   state: approved
-  reviewer: OpenAI Codex independent review agent (/root/sample_joyo)
+  reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-26'
-  claimRevision: fc5358ff93659114e5b4e253a11b36b6f45ed6cb518ba04155a52288bbc3004c
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b9563d7f9ed40dfa3ac6b62c4d056d3621089841d84c539cf7eb6158648bdd24|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b9563d7f9ed40dfa3ac6b62c4d056d3621089841d84c539cf7eb6158648bdd24|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b9563d7f9ed40dfa3ac6b62c4d056d3621089841d84c539cf7eb6158648bdd24
-  rationale: The twins on either side of the woman use a specific name-switching trick to tease her.
+  claimRevision: b3a69322f59888e6686e96d8b46cadd54a0925969c043f1d7b4b9631bf928929
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b9563d7f9ed40dfa3ac6b62c4d056d3621089841d84c539cf7eb6158648bdd24|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b9563d7f9ed40dfa3ac6b62c4d056d3621089841d84c539cf7eb6158648bdd24
+  rationale: Concrete playful action binds 'male' and 'seesaw' cleanly to pinpoint 'tease'.
 story:
   locale: en
   originality: original
@@ -48,18 +44,13 @@ story:
   occurrences:
   - structure: kv-5b32
     occurrence: kvg:05b32-g1
-    labelClaim: visual-u7537-male
     authoredForm: 男
+    labelClaim: visual-u7537-male
     crosswalk: null
   - structure: kv-5b32
-    occurrence: kvg:05b32-g5
-    labelClaim: visual-u5973-woman
-    authoredForm: 女
-    crosswalk: null
-  - structure: kv-5b32
-    occurrence: kvg:05b32-g6
-    labelClaim: visual-u7537-male
-    authoredForm: 男
+    occurrence: kvg:05b32-g4
+    authoredForm: 娚
+    labelClaim: visual-u5a1a-seesaw
     crosswalk: null
   fiction: true
-  textRevision: f18e8d9279af85321b8ce75c5e249f7a676ce49b3701a6d731667070e62ae4d9
+  textRevision: d91c64f4c020e4518d0274141dea0ea8095e71f5d6328c8f5aeb67a94c86fd1a

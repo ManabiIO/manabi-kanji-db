@@ -1,0 +1,49 @@
+---
+id: modern-japanese-sound-u9257-u7518
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-9257
+  occurrence: kvg:09257-g2
+revision: 16914eaab95c538cbd2a9a3a1b6c40125af14b584066c486f287653bf523a0ca
+localizedRevision: aaa949c60b21291424dd4869c893b699a22b258d04b5e799e4d0dc9c3ec369b7
+status: approved
+claimText: 甘 signals カン in 鉗, as in 鉗子.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-9257
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:09257-g2
+- reference: kanjipedia-priority-0001954200-u9257
+  claimField: claimText
+  supportType: japanese-dictionary-formation
+  selector: なりたち and 音・意味
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1573770; keb=鉗子; reb=かんし; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=58234; text=鉗子; reading=かんし; Unicode scalar index=0 (zero-based); ruby=鉗; rt=かん
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='鉗']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='カン']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 16914eaab95c538cbd2a9a3a1b6c40125af14b584066c486f287653bf523a0ca
+  sourceRevision: jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjipedia-citation-only:retrieved-2026-12-13:f7454dbeaa9f185d1ce4a35392745e1acce2fd3a0eee2e5e328513c77e080d7f|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a08f19f54ac21805654194bbf93519a006373cdac7d67303456c9ef74393aedd
+  rationale: Verified kvg:09257-g2 (甘, drawingComponent=甘) on non-Joyo no-example card 鉗 with JMdict 2026-10-31
+    and JmdictFurigana 2026-10-25. 甘 is the historical phonetic component giving カン in 鉗 (with 金), and 鉗子 (かんし,
+    forceps) is a real, established, non-offensive modern Japanese medical term using the exact カン on-reading.

@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 彬
   codepoint: U+5F6C
-revision: f9c7d3050300c58861919c1fbf881c0493e85d6ff6d51c3f0dbe86b0836717af
-localizedRevision: 995466e421f61b9cdbbaa5d82becdab649ff46178f4de8697e32e5c1dd9e1495
+revision: 0b82083b12ae9fc13145406c994961218dcabba7d1b108b4132c4400aad42e1b
+localizedRevision: 664064b4401dd5e4656c4cc5186c0e702d52a338a7d986c736ebaf12768abe79
 status: approved
-claimText: A groomed figure with short hair strolls the cypress grove in refined grace.
+claimText: A tree shades one clipped bonsai sculpted into refined shape.
 targetLanguage: ja
 locale: en
 author:
   name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-25'
+  recordedAt: '2026-12-26'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,24 +24,21 @@ evidence:
 - reference: kanjivg-5f6c
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05f6c-g1; strokes=kvg:05f6c-s1,kvg:05f6c-s2,kvg:05f6c-s3,kvg:05f6c-s4
+  selector: kvg:05f6c-g2; strokes=kvg:05f6c-s1,kvg:05f6c-s2,kvg:05f6c-s3,kvg:05f6c-s4
 - reference: kanjivg-5f6c
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05f6c-g4; strokes=kvg:05f6c-s5,kvg:05f6c-s6,kvg:05f6c-s7,kvg:05f6c-s8
-- reference: kanjivg-5f6c
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:05f6c-g6; strokes=kvg:05f6c-s10,kvg:05f6c-s11,kvg:05f6c-s9
+  selector: kvg:05f6c-g3; strokes=kvg:05f6c-s10,kvg:05f6c-s11,kvg:05f6c-s5,kvg:05f6c-s6,kvg:05f6c-s7,kvg:05f6c-s8,kvg:05f6c-s9
 translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
-  reviewedAt: '2026-12-25'
-  claimRevision: f9c7d3050300c58861919c1fbf881c0493e85d6ff6d51c3f0dbe86b0836717af
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1a8d20d65560991053d410fee9e4f789c9973386da6c909340e3ab24724f3998|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1a8d20d65560991053d410fee9e4f789c9973386da6c909340e3ab24724f3998|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1a8d20d65560991053d410fee9e4f789c9973386da6c909340e3ab24724f3998
-  rationale: Pairs 'short hair' and 'grove' naturally in a refined 13-word scene while appropriately omitting the
-    banned word from priorNote.
+  reviewedAt: '2026-12-26'
+  claimRevision: 0b82083b12ae9fc13145406c994961218dcabba7d1b108b4132c4400aad42e1b
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1a8d20d65560991053d410fee9e4f789c9973386da6c909340e3ab24724f3998|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1a8d20d65560991053d410fee9e4f789c9973386da6c909340e3ab24724f3998
+  rationale: Verified in data/structures.yaml that kvg:05f6c-g2 (木, s1–s4) plus kvg:05f6c-g3 (杉, s5–s11) covers
+    all 11 strokes with no split-part error, and the 10-word story uses active main verb 'shades', exact cues 'tree'
+    and 'bonsai', zero colons/-ing/be-passives/meta-talk/generic actors, and hits 'refined' verbatim.
 story:
   locale: en
   originality: original
@@ -49,19 +46,14 @@ story:
   targetSelector: character[literal='彬']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5f6c
-    occurrence: kvg:05f6c-g1
-    authoredForm: 林
-    labelClaim: visual-u6797-grove
+    occurrence: kvg:05f6c-g2
+    authoredForm: 木
+    labelClaim: visual-u6728-tree
     crosswalk: null
   - structure: kv-5f6c
-    occurrence: kvg:05f6c-g4
-    authoredForm: 林
-    labelClaim: visual-u6797-grove
-    crosswalk: null
-  - structure: kv-5f6c
-    occurrence: kvg:05f6c-g6
-    authoredForm: 彡
-    labelClaim: visual-u5f61-short-hair
+    occurrence: kvg:05f6c-g3
+    authoredForm: 杉
+    labelClaim: visual-u6749-bonsai
     crosswalk: null
   fiction: true
-  textRevision: 995466e421f61b9cdbbaa5d82becdab649ff46178f4de8697e32e5c1dd9e1495
+  textRevision: 664064b4401dd5e4656c4cc5186c0e702d52a338a7d986c736ebaf12768abe79

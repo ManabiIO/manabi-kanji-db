@@ -1,0 +1,50 @@
+---
+id: modern-japanese-sound-u912d-u5960
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-912d
+  occurrence: kvg:0912d-g1
+revision: 1d2c6be98c9ac97d96e2b6bc1b7a345d2c8ec373fc8922e773b802268db91bdc
+localizedRevision: 2eddebf0a9ff9df1b9bddf304ac891f465745a1ad6bbc896c1825980c6f53496
+status: approved
+claimText: 奠 signals テイ in 鄭, as in 鄭重.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-912d
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:0912d-g1
+- reference: kanjipedia-priority-0004987000-u912d
+  claimField: claimText
+  supportType: japanese-dictionary-formation
+  selector: なりたち and 音・意味
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1427290; keb=鄭重; reb=ていちょう; applicable sense indices=1,2
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=38736; text=鄭重; reading=ていちょう; Unicode scalar index=0 (zero-based); ruby=鄭; rt=てい
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='鄭']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='テイ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 1d2c6be98c9ac97d96e2b6bc1b7a345d2c8ec373fc8922e773b802268db91bdc
+  sourceRevision: jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjipedia-citation-only:retrieved-2026-12-13:11e1cfd478974bb87eea0661570a338b402208dc5dceda3a9f8b893f220e26bb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:da09223ed30cb3c6ac4f22e1049792042ec1d263e00e15a597b371ddb4f5c2aa
+  rationale: Verified kvg:0912d-g1 (奠, drawingComponent=奠) on non-Joyo no-example card 鄭 with JMdict 2026-10-31
+    and JmdictFurigana 2026-10-25. 奠 (*diːŋs) is the historical phonetic component giving テイ in 鄭 (*deŋs, with 邑/阝),
+    and 鄭重 (ていちょう, polite/courteous) is a real, non-offensive Japanese word using the exact テイ on-reading (original
+    form alongside Jōyō 丁重).
