@@ -317,7 +317,7 @@ CHOICES = (
 )
 
 
-def select(conn, facts, xml, choices):
+def select(conn, facts, xml, choices, *, cohorts=None):
     targets = defaultdict(list)
     preferred = {}
     if len({c for c, *_ in choices}) != len(choices):
@@ -351,7 +351,11 @@ def select(conn, facts, xml, choices):
                         targetReading=segments[i][1], readingOffset=sum(len(s[1]) for s in segments[:i]),
                         segments=segments, entryID=int(entry), sense=sense, factRow=number,
                         **ranks, soundLesson=sound, binding=vocabulary.scene_binding(conn, c))
-            vocabulary.check_reader_word(conn, c, item)
+            if cohorts is None:
+                vocabulary.check_reader_word(conn, c, item)
+            else:
+                item["cohort"] = cohorts[c]
+                vocabulary.check_reader_word(conn, c, item, cohort=cohorts[c])
             result[c] = item
     if len(result) != len(choices):
         raise ValueError(f"missing Reader facts: {sorted({c for c, *_ in choices} - result.keys())}")

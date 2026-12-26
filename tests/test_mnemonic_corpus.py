@@ -136,6 +136,22 @@ class CorpusScreenTests(unittest.TestCase):
         self.assertFalse(split_count_warnings(
             "An open crate props his chin. An open crate makes a good headrest.", crate))
 
+    def test_distinct_props_in_a_single_split_shape(self):
+        from scripts.audit_mnemonic_corpus import split_count_warnings
+
+        for label, text in (
+            ("small bird", "A perching small bird and a nesting small bird."),
+            ("open crate", "I stack open crate after open crate."),
+            ("spear", "A left spear crosses the right spear."),
+            ("clothing", "Outer clothing hides the inner clothing."),
+            ("sling", "It flies from sling to sling."),
+        ):
+            with self.subTest(text=text):
+                split = [({"element": "形", "part": part}, label) for part in ("1", "2")]
+                self.assertEqual(split_count_warnings(text, split), [("形", label)])
+                independent = [(a | {"number": n}, l) for n in ("1", "2") for a, l in split]
+                self.assertFalse(split_count_warnings(text, independent))
+
     def test_repeated_forms_must_have_independent_strokes(self):
         check_scene(self.card, self.record, set())
         self.record["groups"][1]["strokes"][0] = 3
