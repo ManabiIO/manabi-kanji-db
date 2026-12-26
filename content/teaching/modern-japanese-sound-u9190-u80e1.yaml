@@ -1,0 +1,49 @@
+---
+id: modern-japanese-sound-u9190-u80e1
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-9190
+  occurrence: kvg:09190-g5
+revision: fed29c7045c0969824af2925726fdda8628bc296c44268a3abf4ebd5d67ef62a
+localizedRevision: e0d42a5054d5228e361d2d92eb346ca440133f75b3980b38e7c41d0ce144d62e
+status: approved
+claimText: 胡 signals ゴ in 醐, as in 醍醐味.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-25'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-9190
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:09190-g5
+- reference: kanjipedia-priority-0002113900-u9190
+  claimField: claimText
+  supportType: japanese-dictionary-formation
+  selector: なりたち and 音・意味
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1415460; keb=醍醐味; reb=だいごみ; applicable sense indices=1,2,3
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=37218; text=醍醐味; reading=だいごみ; Unicode scalar index=1 (zero-based); ruby=醐; rt=ご
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='醐']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ゴ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: fed29c7045c0969824af2925726fdda8628bc296c44268a3abf4ebd5d67ef62a
+  sourceRevision: jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjipedia-citation-only:retrieved-2026-12-04:143a23b8bf4b6c1f752ad182c3c5662e76ab41252acab1752cb7fbf408afa4bb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:feac7d90ccd821e22d1f6e11d58f0a49c3feb775591eaa44ff5470b137dafa12
+  rationale: Verified kvg:09190-g5 (胡, drawingComponent=胡) on non-Joyo no-example card 醐 with JMdict 2026-10-31
+    and JmdictFurigana 2026-10-25. 胡 is legitimately the phonetic component for ゴ in 醐 (shared on'yomi コ/ゴ), and
+    醍醐味 (rank 13919) is a very common modern Japanese word.

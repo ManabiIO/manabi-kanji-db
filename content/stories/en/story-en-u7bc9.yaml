@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 築
   codepoint: U+7BC9
-revision: ec025e84d5fa440c4b64dc1e5fcee93bc8816f38979e69608d0f5a06f29b9d95
-localizedRevision: 8c77fb40bd7e3ce8f01713ef20ffbfd8b3c1d0422599d15fc4ace5553dd87b9d
+revision: 61298cd3d38177864f34f75b62f8dccbd009bfc7ff0fc105b6a2677ba699ef81
+localizedRevision: 5990af9255ee48be78997b043845473014334038f2fcf9381368a6e808a6dcaa
 status: approved
-claimText: With basic craft, tie ordinary bamboo around a tree frame to build a tea room.
+claimText: A harp paces every swing as tree beams rise to build a tower.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,29 +24,18 @@ evidence:
 - reference: kanjivg-7bc9
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:07bc9-g2; strokes=kvg:07bc9-s1,kvg:07bc9-s2,kvg:07bc9-s3,kvg:07bc9-s4,kvg:07bc9-s5,kvg:07bc9-s6
+  selector: kvg:07bc9-g1; strokes=kvg:07bc9-s1,kvg:07bc9-s10,kvg:07bc9-s11,kvg:07bc9-s12,kvg:07bc9-s2,kvg:07bc9-s3,kvg:07bc9-s4,kvg:07bc9-s5,kvg:07bc9-s6,kvg:07bc9-s7,kvg:07bc9-s8,kvg:07bc9-s9
 - reference: kanjivg-7bc9
   claimField: story.occurrences[1]
-  supportType: exact-component-occurrence
-  selector: kvg:07bc9-g6; strokes=kvg:07bc9-s7,kvg:07bc9-s8,kvg:07bc9-s9
-- reference: kanjivg-7bc9
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:07bc9-g7; strokes=kvg:07bc9-s10,kvg:07bc9-s11,kvg:07bc9-s12
-- reference: kanjivg-7bc9
-  claimField: story.occurrences[3]
   supportType: exact-component-occurrence
   selector: kvg:07bc9-g11; strokes=kvg:07bc9-s13,kvg:07bc9-s14,kvg:07bc9-s15,kvg:07bc9-s16
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-25'
-  claimRevision: ec025e84d5fa440c4b64dc1e5fcee93bc8816f38979e69608d0f5a06f29b9d95
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55f5ec9a66767a506f4acd08c4f5ab527c1da870937c167928444f24d99117fa|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55f5ec9a66767a506f4acd08c4f5ab527c1da870937c167928444f24d99117fa|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55f5ec9a66767a506f4acd08c4f5ab527c1da870937c167928444f24d99117fa|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55f5ec9a66767a506f4acd08c4f5ab527c1da870937c167928444f24d99117fa
-  rationale: 'For 築, the story uses all bound cues (竹 ''bamboo'', 工 ''craft'', 凡 ''ordinary'', 木 ''tree'') coherently
-    in claimText, and the added kanji-alive-radicals-csv citation for 工 ''craft'' (KA row 66: ''work, carpenter,
-    skill'', faithfully adapts KA work/carpenter/skill) and 木 ''tree'' (KA row 114: ''tree, wood'', matches the
-    primary KA sense) introduces no contradiction or error.'
+  claimRevision: 61298cd3d38177864f34f75b62f8dccbd009bfc7ff0fc105b6a2677ba699ef81
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55f5ec9a66767a506f4acd08c4f5ab527c1da870937c167928444f24d99117fa|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:55f5ec9a66767a506f4acd08c4f5ab527c1da870937c167928444f24d99117fa
+  rationale: The harp pacing rising tree beams creates a memorable, rhythmic scene that strongly clozes 'build'.
 story:
   locale: en
   originality: original
@@ -54,24 +43,14 @@ story:
   targetSelector: character[literal='築']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-7bc9
-    occurrence: kvg:07bc9-g2
-    labelClaim: visual-u7af9-bamboo
-    authoredForm: 竹
-    crosswalk: null
-  - structure: kv-7bc9
-    occurrence: kvg:07bc9-g6
-    labelClaim: visual-u5de5-craft
-    authoredForm: 工
-    crosswalk: null
-  - structure: kv-7bc9
-    occurrence: kvg:07bc9-g7
-    labelClaim: visual-u51e1-ordinary
-    authoredForm: 凡
+    occurrence: kvg:07bc9-g1
+    authoredForm: 筑
+    labelClaim: visual-u7b51-harp
     crosswalk: null
   - structure: kv-7bc9
     occurrence: kvg:07bc9-g11
-    labelClaim: visual-u6728-tree
     authoredForm: 木
+    labelClaim: visual-u6728-tree
     crosswalk: null
   fiction: true
-  textRevision: 8c77fb40bd7e3ce8f01713ef20ffbfd8b3c1d0422599d15fc4ace5553dd87b9d
+  textRevision: 5990af9255ee48be78997b043845473014334038f2fcf9381368a6e808a6dcaa

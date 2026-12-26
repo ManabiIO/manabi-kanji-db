@@ -1,0 +1,49 @@
+---
+id: modern-japanese-sound-u91a4-u5c06
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-91a4
+  occurrence: kvg:091a4-g1
+revision: b69ce21fdfa26c027190d93523ddf74400f2161a30accacdf288bdf1f2df8350
+localizedRevision: ce0fb3da52611e20b00f001f6c6f7de707ab5016f39e52ff52ab71bf50ef9696
+status: approved
+claimText: 将 signals ショウ in 醤, as in 醤油.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-25'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-91a4
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:091a4-g1
+- reference: kanjipedia-priority-0003471100-u91a4
+  claimField: claimText
+  supportType: japanese-dictionary-formation
+  selector: なりたち and 音・意味
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1595020; keb=醤油; reb=しょうゆ; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=63498; text=醤油; reading=しょうゆ; Unicode scalar index=0 (zero-based); ruby=醤; rt=しょう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='醤']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ショウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: b69ce21fdfa26c027190d93523ddf74400f2161a30accacdf288bdf1f2df8350
+  sourceRevision: jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjipedia-citation-only:retrieved-2026-12-04:e596afd6abe71e58f8779e0016365dff0caecf1bb68c1db7c88bc9ffdf5bf50a|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2b6f10009c6cc9540686a8a6ceada33ddc6447b77ef37ca4f9073168b315060b
+  rationale: Verified kvg:091a4-g1 (将, drawingComponent=将) on non-Joyo no-example card 醤 with JMdict 2026-10-31
+    and JmdictFurigana 2026-10-25. 将 is a faithful shinjitai simplification of 將, the legitimate phonetic for ショウ
+    in 醤, and 醤油 (rank 13375) is an essential everyday modern word.
