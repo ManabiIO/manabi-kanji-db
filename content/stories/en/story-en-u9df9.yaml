@@ -5,10 +5,10 @@ subject:
   type: character
   literal: 鷹
   codepoint: U+9DF9
-revision: 4a44f9eefd40a701a86d06aafbc92cd93b999bc3e45ea8688445ed20449cc7be
-localizedRevision: c81c94a8fed79c341b8cc7e10ae5d8c08fb2d0fdd6bbc3a104a18c7ef9b4229e
+revision: 416ab8fd44e5cdc3ac95d9c17933d55f351f49c02428b479fc4b81284ca08de5
+localizedRevision: 9a16e954b811447afd7c9ebe279e9d122b87af1748601a0d6c6b6ec6e1a047bd
 status: approved
-claimText: From a shelter, a person watches a small bird flee a diving bird, a hawk.
+claimText: A wild goose darts for cover beneath a diving bird, the hawk.
 targetLanguage: ja
 locale: en
 author:
@@ -24,21 +24,9 @@ evidence:
 - reference: kanjivg-9df9
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:09df9-g1; strokes=kvg:09df9-s1
+  selector: kvg:09df9-g2; strokes=kvg:09df9-s10,kvg:09df9-s11,kvg:09df9-s12,kvg:09df9-s13,kvg:09df9-s2,kvg:09df9-s3,kvg:09df9-s4,kvg:09df9-s5,kvg:09df9-s6,kvg:09df9-s7,kvg:09df9-s8,kvg:09df9-s9
 - reference: kanjivg-9df9
   claimField: story.occurrences[1]
-  supportType: exact-component-occurrence
-  selector: kvg:09df9-g4; strokes=kvg:09df9-s2,kvg:09df9-s3
-- reference: kanjivg-9df9
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:09df9-g5; strokes=kvg:09df9-s4,kvg:09df9-s5
-- reference: kanjivg-9df9
-  claimField: story.occurrences[3]
-  supportType: exact-component-occurrence
-  selector: kvg:09df9-g6; strokes=kvg:09df9-s10,kvg:09df9-s11,kvg:09df9-s12,kvg:09df9-s13,kvg:09df9-s6,kvg:09df9-s7,kvg:09df9-s8,kvg:09df9-s9
-- reference: kanjivg-9df9
-  claimField: story.occurrences[4]
   supportType: exact-component-occurrence
   selector: kvg:09df9-g8; strokes=kvg:09df9-s14,kvg:09df9-s15,kvg:09df9-s16,kvg:09df9-s17,kvg:09df9-s18,kvg:09df9-s19,kvg:09df9-s20,kvg:09df9-s21,kvg:09df9-s22,kvg:09df9-s23,kvg:09df9-s24
 translationOf: null
@@ -46,10 +34,10 @@ review:
   state: approved
   reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-25'
-  claimRevision: 4a44f9eefd40a701a86d06aafbc92cd93b999bc3e45ea8688445ed20449cc7be
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3ce75ab97861042577ddae6fe10124ac03ab365abcb65675d90b7a8ef85ca466|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3ce75ab97861042577ddae6fe10124ac03ab365abcb65675d90b7a8ef85ca466|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3ce75ab97861042577ddae6fe10124ac03ab365abcb65675d90b7a8ef85ca466|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3ce75ab97861042577ddae6fe10124ac03ab365abcb65675d90b7a8ef85ca466|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3ce75ab97861042577ddae6fe10124ac03ab365abcb65675d90b7a8ef85ca466
-  rationale: Integrates shelter, person, small bird, and bird cleanly into a crisp hawk scene (the duplicate 广 cue
-    is a KanjiVG nesting artifact).
+  claimRevision: 416ab8fd44e5cdc3ac95d9c17933d55f351f49c02428b479fc4b81284ca08de5
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3ce75ab97861042577ddae6fe10124ac03ab365abcb65675d90b7a8ef85ca466|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3ce75ab97861042577ddae6fe10124ac03ab365abcb65675d90b7a8ef85ca466
+  rationale: Drops orphan g1 (广 part=1) and binds non-part g2 (雁, wild goose, s2-s13) and g8 (鳥, bird, s14-s24)
+    for 23/24 strokes in ascending order with a vivid 12-word hawk cloze.
 story:
   locale: en
   originality: original
@@ -57,29 +45,14 @@ story:
   targetSelector: character[literal='鷹']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-9df9
-    occurrence: kvg:09df9-g1
-    labelClaim: visual-u5e7f-shelter
-    authoredForm: 广
-    crosswalk: null
-  - structure: kv-9df9
-    occurrence: kvg:09df9-g4
-    labelClaim: visual-u5e7f-shelter
-    authoredForm: 广
-    crosswalk: null
-  - structure: kv-9df9
-    occurrence: kvg:09df9-g5
-    labelClaim: visual-u4ebb-person
-    authoredForm: 亻
-    crosswalk: null
-  - structure: kv-9df9
-    occurrence: kvg:09df9-g6
-    labelClaim: visual-u96b9-radical-cue
-    authoredForm: 隹
+    occurrence: kvg:09df9-g2
+    authoredForm: 雁
+    labelClaim: visual-u96c1-wild-goose
     crosswalk: null
   - structure: kv-9df9
     occurrence: kvg:09df9-g8
-    labelClaim: visual-u9ce5-bird
     authoredForm: 鳥
+    labelClaim: visual-u9ce5-bird
     crosswalk: null
   fiction: true
-  textRevision: c81c94a8fed79c341b8cc7e10ae5d8c08fb2d0fdd6bbc3a104a18c7ef9b4229e
+  textRevision: 9a16e954b811447afd7c9ebe279e9d122b87af1748601a0d6c6b6ec6e1a047bd

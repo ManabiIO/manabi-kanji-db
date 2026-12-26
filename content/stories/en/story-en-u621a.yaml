@@ -5,10 +5,10 @@ subject:
   type: character
   literal: 戚
   codepoint: U+621A
-revision: 1ebf27ab2c9ee9f7b109f0e5832f4c4018b0be06d9670b7cdd9e92071971fe09
-localizedRevision: ca6af8db6fcda4a26dc7acd21f47e0fbbaf234e32dd25ad787ab47f1af21d255
+revision: 3ddf5d816725391707f488e056c50a91dbb71e5fc1ce256d6529796de06611c1
+localizedRevision: 0dccf268419d856c8e90927dbe40ff2cc3ceb7305030308b434b7979f08e654e
 status: approved
-claimText: Loyal relatives raise a sharp spear to defend each kinsman inside the compound.
+claimText: A lone kinsman hoists a scythe to clear harvest brush for arriving relatives.
 targetLanguage: ja
 locale: en
 author:
@@ -24,7 +24,7 @@ evidence:
 - reference: kanjivg-621a
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:0621a-g3; strokes=kvg:0621a-s2
+  selector: kvg:0621a-g1; strokes=kvg:0621a-s1,kvg:0621a-s2
 - reference: kanjivg-621a
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
@@ -32,16 +32,15 @@ evidence:
 - reference: kanjivg-621a
   claimField: story.occurrences[2]
   supportType: exact-component-occurrence
-  selector: kvg:0621a-g11; strokes=kvg:0621a-s10,kvg:0621a-s11,kvg:0621a-s9
+  selector: kvg:0621a-g10; strokes=kvg:0621a-s10,kvg:0621a-s11,kvg:0621a-s9
 translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-25'
-  claimRevision: 1ebf27ab2c9ee9f7b109f0e5832f4c4018b0be06d9670b7cdd9e92071971fe09
+  claimRevision: 3ddf5d816725391707f488e056c50a91dbb71e5fc1ce256d6529796de06611c1
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a54a3e239f4680e608dd743865890bd311202c590568a721ea05476a7876aeb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a54a3e239f4680e608dd743865890bd311202c590568a721ea05476a7876aeb|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a54a3e239f4680e608dd743865890bd311202c590568a721ea05476a7876aeb
-  rationale: Cleanly updates the scene to use the bound 'kinsman' cue while keeping the split 戈 ('spear', part='1'/'2')
-    accurately as a single spear in 13 words.
+  rationale: Pairs the required kinsman cue and scythe in a natural harvest scene preparing for arriving relatives.
 story:
   locale: en
   originality: original
@@ -49,19 +48,19 @@ story:
   targetSelector: character[literal='戚']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-621a
-    occurrence: kvg:0621a-g3
-    labelClaim: visual-u6208-spear
-    authoredForm: 戈
+    occurrence: kvg:0621a-g1
+    authoredForm: 戊
+    labelClaim: visual-u620a-scythe
     crosswalk: null
   - structure: kv-621a
     occurrence: kvg:0621a-g5
-    labelClaim: visual-u5c17-kinsman
     authoredForm: 尗
+    labelClaim: visual-u5c17-kinsman
     crosswalk: null
   - structure: kv-621a
-    occurrence: kvg:0621a-g11
-    labelClaim: visual-u6208-spear
-    authoredForm: 戈
+    occurrence: kvg:0621a-g10
+    authoredForm: 戊
+    labelClaim: visual-u620a-scythe
     crosswalk: null
   fiction: true
-  textRevision: ca6af8db6fcda4a26dc7acd21f47e0fbbaf234e32dd25ad787ab47f1af21d255
+  textRevision: 0dccf268419d856c8e90927dbe40ff2cc3ceb7305030308b434b7979f08e654e

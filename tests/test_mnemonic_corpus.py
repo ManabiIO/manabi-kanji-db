@@ -518,7 +518,7 @@ class CorpusScreenTests(unittest.TestCase):
             word_count = len(text.split())
             if word_count < 5:
                 too_short.append((literal, text))
-            if word_count > 24:
+            if word_count > 18:
                 too_long.append((literal, word_count, text))
             objects = set()
             for occ in claim["story"]["occurrences"]:
@@ -559,7 +559,7 @@ class CorpusScreenTests(unittest.TestCase):
         self.assertEqual(ing_openers, 0, f"participial -ing openers regressed above 0: {ing_openers}")
         self.assertEqual(bad_punct, [], f"approved English stories missing terminal punctuation: {bad_punct}")
         self.assertEqual(too_short, [], f"approved English stories shorter than 5 words: {too_short}")
-        self.assertEqual(too_long, [], f"approved English stories longer than 24 words: {too_long}")
+        self.assertEqual(too_long, [], f"approved English stories longer than 18 words: {too_long}")
         self.assertEqual(
             above_suggested_max,
             [],
@@ -618,6 +618,47 @@ class CorpusScreenTests(unittest.TestCase):
         self.assertEqual(colons, [], f"approved English stories containing colons: {colons}")
         self.assertEqual(trailing_ing_clauses, [], f"approved English stories with trailing comma -ing clauses: {trailing_ing_clauses}")
         self.assertEqual(weak_meta, [], f"approved English stories with abstract meta-verbs: {weak_meta}")
+        # Permanent Round 4 causal-craft and split-part ratchets across all approved English stories.
+        ed_opener_pat = re.compile(
+            r"^[A-Z][a-z]+ed\s+(?:by|on|in|into|under|over|with|around|between|behind|beside|"
+            r"above|below|beneath|across|through|inside|against|from|to|off|down|up|out|along|as|at|for|of)\b"
+        )
+        passive_pat = re.compile(r"\b(?:is|are|was|were)\s+[a-z]+(?:ed|en)\b", re.IGNORECASE)
+        ed_openers = []
+        passive_constructions = []
+        incomplete_split_parts = []
+        for path in sorted((root / "content/stories/en").glob("*.yaml")):
+            claim = load(path)
+            if claim.get("status") != "approved" or claim.get("kind") != "mnemonic" or claim.get("locale") != "en":
+                continue
+            literal = claim["subject"]["literal"]
+            text = claim["claimText"].strip()
+            gloss_words = set(re.findall(r"[a-z]+", (gloss_by_sel.get((literal, claim["story"]["targetSelector"])) or "").casefold()))
+            cue_words = set(re.findall(r"[a-z]+", " ".join(label_texts.get(occ["labelClaim"], "") for occ in claim["story"]["occurrences"])))
+            if ed_opener_pat.search(text):
+                ed_openers.append((literal, text))
+            pm = passive_pat.search(text)
+            if pm:
+                participle = pm.group(0).split()[1].casefold()
+                if participle not in cue_words and participle not in gloss_words:
+                    passive_constructions.append((literal, pm.group(0), text))
+            occs = claim["story"]["occurrences"]
+            bound_ids = {occ["occurrence"] for occ in occs}
+            for occ in occs:
+                s_map = structures[occ["structure"]]
+                attrs = s_map[occ["occurrence"]].get("attributes") or {}
+                if attrs.get("part"):
+                    siblings = [
+                        oid for oid, so in s_map.items()
+                        if (so.get("attributes") or {}).get("element") == attrs.get("element")
+                        and (so.get("attributes") or {}).get("number") == attrs.get("number")
+                        and (so.get("attributes") or {}).get("part")
+                    ]
+                    if len(siblings) < 2 or not set(siblings) <= bound_ids:
+                        incomplete_split_parts.append((literal, occ["occurrence"], attrs.get("element"), siblings))
+        self.assertEqual(ed_openers, [], f"approved English stories with -ed participial openers: {ed_openers}")
+        self.assertEqual(passive_constructions, [], f"approved English stories with passive constructions: {passive_constructions}")
+        self.assertEqual(incomplete_split_parts, [], f"approved English stories with incomplete split-part bindings: {incomplete_split_parts}")
         self.assertEqual(meta_hits, [], f"approved English stories containing raw meta-language: {meta_hits}")
         self.assertEqual(negated_cues, [], f"approved English stories with negated cue framing: {negated_cues}")
         or_disjunction_labels = sorted({

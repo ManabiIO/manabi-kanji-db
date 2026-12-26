@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 塗
   codepoint: U+5857
-revision: f90066e7866dee24c8d826b2f5e0113b2d6e17607611525ee2965a5c29521c50
-localizedRevision: 8db48294e07fe7e75014ebdfe093880104093dd0ed59c45568aac00ff4803aa7
+revision: 9789d59d8c42176c5920d949d79d66ebf43dd4f46331aba0ee6d7271712b5fb7
+localizedRevision: a30f430b8ca0d794d77e72c08bd86e0f9c36f6ec215fb3da504bffb331636da4
 status: approved
-claimText: Mix fine soil with water to paint the wall, then save the surplus slurry for coat two.
+claimText: Wet slurry blends fine soil into thick coats of paint.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,22 +24,19 @@ evidence:
 - reference: kanjivg-5857
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:05857-g2; strokes=kvg:05857-s1,kvg:05857-s2,kvg:05857-s3
+  selector: kvg:05857-g1; strokes=kvg:05857-s1,kvg:05857-s10,kvg:05857-s2,kvg:05857-s3,kvg:05857-s4,kvg:05857-s5,kvg:05857-s6,kvg:05857-s7,kvg:05857-s8,kvg:05857-s9
 - reference: kanjivg-5857
   claimField: story.occurrences[1]
-  supportType: exact-component-occurrence
-  selector: kvg:05857-g3; strokes=kvg:05857-s10,kvg:05857-s4,kvg:05857-s5,kvg:05857-s6,kvg:05857-s7,kvg:05857-s8,kvg:05857-s9
-- reference: kanjivg-5857
-  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:05857-g7; strokes=kvg:05857-s11,kvg:05857-s12,kvg:05857-s13
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #131)'
-  reviewedAt: '2026-12-18'
-  claimRevision: f90066e7866dee24c8d826b2f5e0113b2d6e17607611525ee2965a5c29521c50
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5fbe2416d8fb399b0fcc974c329f82640b31e4a6fe121b5fb2af910e9af9f31d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5fbe2416d8fb399b0fcc974c329f82640b31e4a6fe121b5fb2af910e9af9f31d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5fbe2416d8fb399b0fcc974c329f82640b31e4a6fe121b5fb2af910e9af9f31d
-  rationale: 'Editorial PR #131: from-scratch Grade 8 rewrite on 塗 stripping leading participial slop and bloat.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 9789d59d8c42176c5920d949d79d66ebf43dd4f46331aba0ee6d7271712b5fb7
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5fbe2416d8fb399b0fcc974c329f82640b31e4a6fe121b5fb2af910e9af9f31d|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5fbe2416d8fb399b0fcc974c329f82640b31e4a6fe121b5fb2af910e9af9f31d
+  rationale: Wet slurry blending fine soil into thick coats naturally causes paint/plaster with crisp tactile imagery
+    and both bound cues.
 story:
   locale: en
   originality: original
@@ -47,19 +44,14 @@ story:
   targetSelector: character[literal='塗']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-5857
-    occurrence: kvg:05857-g2
-    labelClaim: visual-u6c35-water
-    authoredForm: 氵
-    crosswalk: null
-  - structure: kv-5857
-    occurrence: kvg:05857-g3
-    labelClaim: visual-u4f59-surplus
-    authoredForm: 余
+    occurrence: kvg:05857-g1
+    authoredForm: 涂
+    labelClaim: visual-u6d82-slurry
     crosswalk: null
   - structure: kv-5857
     occurrence: kvg:05857-g7
-    labelClaim: visual-u571f-soil
     authoredForm: 土
+    labelClaim: visual-u571f-soil
     crosswalk: null
   fiction: true
-  textRevision: 8db48294e07fe7e75014ebdfe093880104093dd0ed59c45568aac00ff4803aa7
+  textRevision: a30f430b8ca0d794d77e72c08bd86e0f9c36f6ec215fb3da504bffb331636da4

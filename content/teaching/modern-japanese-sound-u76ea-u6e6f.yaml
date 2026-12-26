@@ -1,0 +1,49 @@
+---
+id: modern-japanese-sound-u76ea-u6e6f
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-76ea
+  occurrence: kvg:076ea-g1
+revision: 162d7553db712383630d30046cf0f44d4fd5cd6492b26b0efb84e5447f42eae9
+localizedRevision: c1d7da2b26a5b12ebaf57327fe18f33e972ce1e6ab0ce1daee76f1aeac5ece20
+status: approved
+claimText: 湯 signals トウ in 盪, as in 脳震盪.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-25'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-76ea
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:076ea-g1
+- reference: kanjipedia-priority-0005237000-u76ea
+  claimField: claimText
+  supportType: japanese-dictionary-formation
+  selector: なりたち and 音・意味
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1828190; keb=脳震盪; reb=のうしんとう; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=94850; text=脳震盪; reading=のうしんとう; Unicode scalar index=2 (zero-based); ruby=盪; rt=とう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='盪']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='トウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 162d7553db712383630d30046cf0f44d4fd5cd6492b26b0efb84e5447f42eae9
+  sourceRevision: jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjipedia-citation-only:retrieved-2026-12-04:3ae7b820b3941912a74a43782cc257a1595a05e602401416c9ee06960652af55|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5f9cb6cc8ab3cf0dbcd18cd17dcefa7f7c5f3dbb5a2c1887ef484abccc528390
+  rationale: Verified kvg:076ea-g1 (湯, drawingComponent=湯) on non-Joyo no-example card 盪 with JMdict 2026-10-31
+    and JmdictFurigana 2026-10-25. 湯 is legitimately the phonetic component for トウ in 盪 (beside semantic 皿), and
+    脳震盪 (rank 35422) is a widely recognized modern Japanese medical term.

@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 整
   codepoint: U+6574
-revision: 339aa18c6f4f190753cbe5a9ea99734a8505f311e92cdf3adb1e5ec3d5a36f3c
-localizedRevision: 816d24a8b378dce460ecb8f2c8f8f2a86e0debb8f2bb75f4fa58dc5b40432c44
+revision: 57b0d6c51d1007100d43b14b0775ad646dd2305d5d85678e9d69afb707a88019
+localizedRevision: b579d95ef2b4ff5464432be50448036854283e3a87dad728dbccde4fcaa35cd9
 status: approved
-claimText: Give the messy bundle a strike, put it in the correct slot, and organize the desk.
+claimText: A librarian checks the tablet to slot books in correct rows and organize shelves.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial agent
+  name: Antigravity editorial author
   type: agent
-  recordedAt: '2026-12-17'
+  recordedAt: '2026-12-25'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -24,22 +24,18 @@ evidence:
 - reference: kanjivg-6574
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
-  selector: kvg:06574-g2; strokes=kvg:06574-s1,kvg:06574-s2,kvg:06574-s3,kvg:06574-s4,kvg:06574-s5,kvg:06574-s6,kvg:06574-s7
+  selector: kvg:06574-g1; strokes=kvg:06574-s1,kvg:06574-s10,kvg:06574-s11,kvg:06574-s2,kvg:06574-s3,kvg:06574-s4,kvg:06574-s5,kvg:06574-s6,kvg:06574-s7,kvg:06574-s8,kvg:06574-s9
 - reference: kanjivg-6574
   claimField: story.occurrences[1]
-  supportType: exact-component-occurrence
-  selector: kvg:06574-g6; strokes=kvg:06574-s10,kvg:06574-s11,kvg:06574-s8,kvg:06574-s9
-- reference: kanjivg-6574
-  claimField: story.occurrences[2]
   supportType: exact-component-occurrence
   selector: kvg:06574-g10; strokes=kvg:06574-s12,kvg:06574-s13,kvg:06574-s14,kvg:06574-s15,kvg:06574-s16
 review:
   state: approved
-  reviewer: 'Antigravity editorial agent (PR #120)'
-  reviewedAt: '2026-12-18'
-  claimRevision: 339aa18c6f4f190753cbe5a9ea99734a8505f311e92cdf3adb1e5ec3d5a36f3c
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:510d04744c1659cbe3f60aca858d4b3a60a32a83d46c2a13467ea60bd224743e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:510d04744c1659cbe3f60aca858d4b3a60a32a83d46c2a13467ea60bd224743e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:510d04744c1659cbe3f60aca858d4b3a60a32a83d46c2a13467ea60bd224743e
-  rationale: 'Editorial PR #120: concise, action-first, zero-filler mnemonic rewrite on 整.'
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-25'
+  claimRevision: 57b0d6c51d1007100d43b14b0775ad646dd2305d5d85678e9d69afb707a88019
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:510d04744c1659cbe3f60aca858d4b3a60a32a83d46c2a13467ea60bd224743e|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:510d04744c1659cbe3f60aca858d4b3a60a32a83d46c2a13467ea60bd224743e
+  rationale: Adds a librarian reading the tablet to align books into correct rows and organize shelves.
 story:
   locale: en
   originality: original
@@ -47,19 +43,14 @@ story:
   targetSelector: character[literal='整']/reading_meaning/rmgroup[1]/meaning[1]
   occurrences:
   - structure: kv-6574
-    occurrence: kvg:06574-g2
-    labelClaim: visual-u675f-bundle
-    authoredForm: 束
-    crosswalk: null
-  - structure: kv-6574
-    occurrence: kvg:06574-g6
-    labelClaim: visual-u6535-strike
-    authoredForm: 攵
+    occurrence: kvg:06574-g1
+    authoredForm: 敕
+    labelClaim: visual-u6555-tablet
     crosswalk: null
   - structure: kv-6574
     occurrence: kvg:06574-g10
-    labelClaim: visual-u6b63-correct
     authoredForm: 正
+    labelClaim: visual-u6b63-correct
     crosswalk: null
   fiction: true
-  textRevision: 816d24a8b378dce460ecb8f2c8f8f2a86e0debb8f2bb75f4fa58dc5b40432c44
+  textRevision: b579d95ef2b4ff5464432be50448036854283e3a87dad728dbccde4fcaa35cd9
