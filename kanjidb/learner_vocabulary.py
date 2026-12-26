@@ -28,13 +28,19 @@ INHERITED_SHA256 = "cdef1ed568eb4382e3a902b5fe312cb29d121f7c1ea3c3fac97b7481d2b5
 COUNT_FIELDS = ("cardVocabularyExamples", "joyoCardVocabularyAdditions")
 NONJOYO_COUNT = "nonJoyoCardVocabularyAdditions"
 NONJOYO_ASSET = "card-vocabulary-nonjoyo.json"
-NONJOYO_SHA256 = "50dace909f7dcd230508aaa51fbfa6ecf65f7eb10d2a4ad08cd3337cb769903c"
+NONJOYO_SHA256 = "284ad09d2d7c60a7fade4722a72dd82b8360cc5d7f26bc32d3cd703a5fa355ab"
 NONJOYO_JMDICT = "nonjoyo-jmdict-qualified-pairs"
-NONJOYO_SOURCES = (COMPOUND_SOURCE_REFERENCES["permittedPair"], COMPOUND_SOURCE_REFERENCES["alignedReading"],
-                   COMPOUND_SOURCE_REFERENCES["globalRank"], NONJOYO_JMDICT)
+RANKED_PAIR_SOURCES = tuple(COMPOUND_SOURCE_REFERENCES[k] for k in ("permittedPair", "alignedReading", "globalRank"))
+NONJOYO_SOURCES = (*RANKED_PAIR_SOURCES, NONJOYO_JMDICT)
 READER_ASSET = "card-vocabulary-reader.json"
-READER_SHA256 = "e1c8d4372235c5a64e9ae47349c38d76dccae3cd9f6057b1aac86063a93fc67d"
+READER_SHA256 = "b1d8e81e43e92ca9652cfb9020d6363c20206aec65daed8119f0a859e07883d5"
 READER_SOURCES = (*NONJOYO_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"])
+
+RECALL_ASSET = "mnemonic-recall.json"
+RECALL_SHA256 = "1de5eafffe71b169d88f30556ff1ff256974d6dd1d6e7162a9809c2d01c2e130"
+RECALL_COUNT = "mnemonicExampleReplacements"
+RECALL_JMDICT = "recall-jmdict-qualified-pairs"
+RECALL_SOURCES = (*RANKED_PAIR_SOURCES, RECALL_JMDICT)
 
 
 def available_for_general_example(record):
@@ -242,8 +248,46 @@ def meaning_only(record):
                     and rel.get("usefulExamples") == [] for rel in sound_relationships(record)))
 
 
+def checked_sound_lesson(record, item, *, projecting=False):
+    """Extend just the named lesson on build. Verification must see both examples."""
+    c = record["character"]
+    group, shape = item["soundGroup"], item["soundShape"]
+    take = record.get("takeaway") or {}
+    parts = [p for p in record["components"] if p.get("id") == group]
+    groups = [g for g in record["groups"] if g["id"] == group]
+    if (len(parts) != 1 or len(groups) != 1 or parts[0]["groups"] != [group]
+            or parts[0]["shape"] != shape or "Sound" not in parts[0]["roles"]
+            or groups[0]["attributes"].get("element") != shape
+            or groups[0]["strokes"] != parts[0]["strokes"]
+            or take.get("kind") != "reading" or take.get("componentID") != group):
+        raise ValueError(f"wrong sound occurrence for {c}")
+    rel = parts[0].get("readingRelationship") or {}
+    rt = item["targetReading"]
+    on = katakana(rt)
+    if (default_sounds(record) != {on} or rel.get("component") != shape or rel.get("defaultReading") != on
+            or on not in (rel.get("usefulReadings") or []) or on not in (rel.get("readings") or [])):
+        raise ValueError(f"wrong sound reading for {c}")
+    word, reading = item["word"], item["reading"]
+    matches = [row for row in (rel.get("readingPattern") or {}).get("examples") or []
+               if (row.get("surface"), row.get("reading")) == (word, reading)]
+    if (len(matches) != 1 or matches[0].get("character") != c
+            or type(matches[0].get("position")) is not int or matches[0]["position"] != word.index(c)
+            or matches[0].get("alignedReading") != rt or type(matches[0].get("rank")) is not int
+            or matches[0]["rank"] != item["globalRank"]):
+        raise ValueError(f"missing exact sound pattern example for {c}")
+    old_word, old_reading = item["previous"]
+    old = dict(word=old_word, reading=old_reading, kanjiReading=rt)
+    new = dict(word=word, reading=reading, kanjiReading=rt)
+    if rel.get("usefulExamples") != ([old] if projecting else [old, new]):
+        raise ValueError(f"unexpected useful sound examples for {c}")
+    if projecting:
+        rel["usefulExamples"] = [old, new]
+
+
 def example(record, item):
     word, reading, rt = item["word"], item["reading"], item["targetReading"]
+    if "soundGroup" in item:
+        checked_sound_lesson(record, item)
     if item.get("soundLesson") is False:
         if available_for_general_example(record) or meaning_only(record):
             return {"word": word, "reading": reading}
@@ -300,6 +344,9 @@ def counts(inherited, selected):
               "joyoCardVocabularyAdditions": len(selected) - len(replaced) - extra}
     if extra:
         result[NONJOYO_COUNT] = extra
+    replacements = sum("previous" in item for item in selected.values())
+    if replacements:
+        result[RECALL_COUNT] = replacements
     return result
 
 
@@ -323,11 +370,11 @@ def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None, 
 
 
 MATCH_ASSET = "mnemonic-examples.json"
-MATCH_SHA256 = "838da757807438bccdcdbba1e3c6e00085b2738e7119299444d91b26ad5be4fb"
+MATCH_SHA256 = "9c98a35987d66f8eaec391cf52d1509334f61cde8bbeaa049f3167656419f920"
 CONTEXT_ASSET = "mnemonic-context.json"
-CONTEXT_SHA256 = "16cb7def71f173cb9b0bd58e302764129c9f606578efa4d4827d3d4278e9509d"
+CONTEXT_SHA256 = "6aecc5f220c9fb60a718c779190bdfaf7acef4f50505d6ed9eb15a9bf24e2b8b"
 READING_ASSET = "mnemonic-readings.json"
-READING_SHA256 = "83d07ae4d14f9e0ff40cd714ea3a11980b12f8ea0397389a6f54bf83298d93f6"
+READING_SHA256 = "8fc251cbbe2f01f2fc5df39f542dac4ccb83f54fccfc29d4eaf6f1234218fc7b"
 
 
 def mnemonic_target(conn, c):
@@ -469,6 +516,31 @@ def match_examples(conn, selected, data, *, context=False, readings=False):
     return selected | matches
 
 
+def recall_examples(conn, selected, data):
+    """Bind each replacement to an existing slot, a reviewed scene and exact ruby."""
+    if not isinstance(data, bytes) or hashlib.sha256(data).hexdigest() != RECALL_SHA256:
+        raise ValueError("mnemonic recall evidence digest mismatch")
+    evidence = json.loads(data)
+    if set(evidence["sources"]) != set(RECALL_SOURCES):
+        raise ValueError("missing mnemonic recall source")
+    check_sources(conn, evidence)
+    for c, item in evidence["characters"].items():
+        prior = selected.get(c)
+        if (not prior or "inheritedExample" in prior or "cohort" in prior
+                or item["previous"] != [prior["word"], prior["reading"]]
+                or item["previous"] == [item["word"], item["reading"]]):
+            raise ValueError(f"wrong prior recall example for {c}")
+        if mnemonic_target(conn, c) != (item["reference"], item["selector"], item["textRevision"]):
+            raise ValueError(f"mnemonic target or wording changed for {c}")
+        if (any(type(item.get(k)) is not int or item[k] <= 0
+                for k in ("entryID", "sense", "globalRank", "factRow")) or item["globalRank"] > 50_000):
+            raise ValueError(f"invalid mnemonic recall locator for {c}")
+        check_reading_spans(conn, c, item)
+        if "soundGroup" in item and prior["targetReading"] != item["targetReading"]:
+            raise ValueError(f"changed target sound for {c}")
+    return selected | evidence["characters"]
+
+
 def install(conn, root):
     files = {name: (root / "data/learner" / name).read_bytes() for name in ALL_ASSETS}
     selected = combined(conn, *(files[name] for name in ALL_ASSETS))
@@ -481,7 +553,9 @@ def install(conn, root):
         data = (root / "data/learner" / name).read_bytes()
         conn.execute("INSERT INTO asset VALUES (?,?)", (name, data))
         selected = nonjoyo_examples(conn, selected, data, reader=name == READER_ASSET)
-    return selected
+    data = (root / "data/learner" / RECALL_ASSET).read_bytes()
+    conn.execute("INSERT INTO asset VALUES (?,?)", (RECALL_ASSET, data))
+    return recall_examples(conn, selected, data)
 
 
 def project(records, selected):
@@ -494,6 +568,8 @@ def project(records, selected):
             raise ValueError(f"card vocabulary needs a vacant slot for {c}")
     result = counts(inherited, selected)
     for c, item in selected.items():
+        if "soundGroup" in item:
+            checked_sound_lesson(records[c], item, projecting=True)
         records[c]["example"] = example(records[c], item)
     return result
 
@@ -506,8 +582,10 @@ def verification_inputs(conn, manifest):
     """, ALL_ASSETS))
     overlays = dict(conn.execute("""
         SELECT name, CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END
-        FROM asset WHERE name IN (?,?,?,?,?)
-    """, (MATCH_ASSET, CONTEXT_ASSET, READING_ASSET, NONJOYO_ASSET, READER_ASSET)))
+        FROM asset WHERE name IN (?,?,?,?,?,?)
+    """, (MATCH_ASSET, CONTEXT_ASSET, READING_ASSET, NONJOYO_ASSET, READER_ASSET, RECALL_ASSET)))
+    if (RECALL_ASSET in overlays) != (RECALL_COUNT in manifest):
+        raise ValueError("mnemonic recall evidence and count must occur together")
     if READER_ASSET in overlays and NONJOYO_ASSET not in overlays:
         raise ValueError("reader vocabulary requires earlier non-Jōyō examples")
     if (NONJOYO_ASSET in overlays) != (NONJOYO_COUNT in manifest):
@@ -541,4 +619,11 @@ def verification_inputs(conn, manifest):
             selected = nonjoyo_examples(conn, selected, overlays[READER_ASSET], reader=True)
         if type(manifest[NONJOYO_COUNT]) is not int or manifest[NONJOYO_COUNT] != len(selected) - previous:
             raise ValueError("incorrect non-Jōyō vocabulary count")
+    if RECALL_ASSET in overlays:
+        if READER_ASSET not in overlays:
+            raise ValueError("mnemonic recall requires the previous vocabulary layers")
+        selected = recall_examples(conn, selected, overlays[RECALL_ASSET])
+        if type(manifest[RECALL_COUNT]) is not int or manifest[RECALL_COUNT] != sum(
+                "previous" in item for item in selected.values()):
+            raise ValueError("incorrect mnemonic recall count")
     return selected

@@ -32,6 +32,18 @@ one familiar relationship can connect both shapes. We could not assess the
 sampled community stories. These comparisons guide editing and give no
 measure of learner retention.
 
+The [December 26 review](../data/coverage/mnemonic-recall-2026-12-26.json)
+records the next 96 draws. Of the 48 Jōyō characters, 45 had an exact
+WaniKani lesson and 39 had a KanjiDamage lesson. Only four of the other
+48 had a WaniKani lesson and one had a KanjiDamage lesson. The six Koohii
+links tested again required sign-in. A missing comparison tells us little
+about the quality of a story.
+
+For 医, the doctor now detects a concealed wound from a limp. A learner
+can recover the profession from the observation. For 越, the raiders carry
+stolen arms across a drawbridge. Check an ambiguous English cue against the
+cited sense of the component before drafting.
+
 ### Naming a shape for a story
 
 Use `mnemonic-visual-name` on every `claimText` binding for a nickname
@@ -49,6 +61,25 @@ two antennas to pass between. The corpus audit flags explicit counts and
 phrases such as “one open crate inside an open crate” for review.
 
 ## Checking the word against the scene
+
+For 薄, a faint mist naturally suggests 薄い. That example would lose the
+ハク sound lesson. The revised story climbs above the mist into thin air,
+and 希薄（きはく）illustrates both the selected meaning and the reading.
+For 福, check the **sense number** too. The first sense of 祝福 covers
+a general blessing. The second has a specific religious context.
+
+To reproduce [the seven substitutions](../data/learner/mnemonic-recall.json),
+use the reviewed learner snapshot, the normalized facts and the December
+JMdict archive described in the [vocabulary notices](../source-notices/VOCABULARY-EVIDENCE-NOTICE.md).
+
+```sh
+python -m scripts.build_recall_vocabulary manabi-kanji.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz | diff -u data/learner/mnemonic-recall.json -
+```
+
+Retain the prior pair when extending a sound lesson. Require the same
+component group, default reading and exact ranked example in the existing
+reading pattern. Grouped ruby for 果物 cannot establish which part belongs
+to 果. The example 果実（かじつ）has a separate span for each character.
 
 For [frequent non-Jōyō examples](../README.md#frequent-non-jōyō-examples),
 check who performs the action. A horse galloping on its own misses the rider

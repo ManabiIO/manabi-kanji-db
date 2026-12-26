@@ -1,0 +1,1966 @@
+{
+  "reviewDate": "2026-12-26",
+  "reviewType": "Agent editorial review and independent agent checks of revised claims. No learner retention measurements.",
+  "baseCommit": "4b7e2e1d97009f7924a86843b2663ea51efeee7b",
+  "recheckedAgainst": "feb7fe84ad9ce038e58396102ef7f976c976012d",
+  "seed": "ade8ce5d72cc75249e8be244b682cc95adce0c8b7779fdd67371b5a615aa31d1",
+  "seedDerivation": "SHA-256 of UTF-8 baseCommit|cue-recall-2 with the full base commit substituted.",
+  "method": "scripts/sample_mnemonics.py with the same cohort membership as snapshot f5c272584da9b0569483c339a072e9ed28f736f9. Story revisions and word slots checked against source at the base commit and again after PR 148.",
+  "draw": {
+    "joyo": {
+      "population": 2136,
+      "characters": "況穴沢壱羨越替側弊執滴告夢球暮医張折歴楽耗湧堅赦絞郵佐催果政膨惧柱拭科宮伯白魔末却徴成守採順極出"
+    },
+    "frequent-non-joyo": {
+      "population": 1000,
+      "characters": "刮淘絢嚥齬疇癌姜聡憊騙縋迄纏嬲餞汝蝶壬播侭蝕瞰拮嵌憔吼辰蔭蟹葱蝉"
+    },
+    "additional": {
+      "population": 533,
+      "characters": "痔燵襷褻梧薯槙殷畦梃鵠庚奕痰瑣惟"
+    }
+  },
+  "coverage": {
+    "joyo": {
+      "drawn": 48,
+      "wanikaniExactKanjiLessons": 45,
+      "kanjiDamageExactKanjiLessons": 39,
+      "uniqueExactLessonsFromEither": 45,
+      "wanikaniExactRadicalOnly": 0,
+      "koohiiSampleStudyPagesProbed": 2
+    },
+    "frequent-non-joyo": {
+      "drawn": 32,
+      "wanikaniExactKanjiLessons": 4,
+      "kanjiDamageExactKanjiLessons": 1,
+      "uniqueExactLessonsFromEither": 4,
+      "wanikaniExactRadicalOnly": 1,
+      "koohiiSampleStudyPagesProbed": 2
+    },
+    "additional": {
+      "drawn": 16,
+      "wanikaniExactKanjiLessons": 0,
+      "kanjiDamageExactKanjiLessons": 0,
+      "uniqueExactLessonsFromEither": 0,
+      "wanikaniExactRadicalOnly": 0,
+      "koohiiSampleStudyPagesProbed": 2
+    }
+  },
+  "methodNotes": [
+    "Each exact WaniKani kanji URL was requested and checked for a matching glyph header and a public mnemonic. Exact-shape radical lessons are separate. Selected linked radical pages were also opened.",
+    "Both KanjiDamage public indices were checked for exact characters and the dedicated matches were opened. Each missing index entry was checked by the site’s exact-character search. All 56 searches returned no exact result.",
+    "Public requests used relevant character and component URLs. Observations address how the public examples cue meaning. They do not constitute learner outcome data or a comparison of reading instruction."
+  ],
+  "koohii": {
+    "studyProbes": [
+      {
+        "url": "https://kanji.koohii.com/study/kanji/1",
+        "http": 200,
+        "status": "sign_in_required"
+      },
+      {
+        "url": "https://kanji.koohii.com/study/kanji/%E5%A5%BD",
+        "http": 200,
+        "status": "sign_in_required"
+      },
+      {
+        "url": "https://kanji.koohii.com/study/kanji/%E6%B3%81",
+        "http": 200,
+        "status": "sign_in_required"
+      },
+      {
+        "url": "https://kanji.koohii.com/study/kanji/%E9%AD%94",
+        "http": 200,
+        "status": "sign_in_required"
+      },
+      {
+        "url": "https://kanji.koohii.com/study/kanji/%E8%BE%B0",
+        "http": 200,
+        "status": "sign_in_required"
+      },
+      {
+        "url": "https://kanji.koohii.com/study/kanji/%E8%9D%B6",
+        "http": 200,
+        "status": "sign_in_required"
+      },
+      {
+        "url": "https://kanji.koohii.com/study/kanji/%E7%97%94",
+        "http": 200,
+        "status": "sign_in_required"
+      },
+      {
+        "url": "https://kanji.koohii.com/study/kanji/%E6%83%9F",
+        "http": 200,
+        "status": "sign_in_required"
+      }
+    ],
+    "publicGuide": {
+      "url": "https://kanji.koohii.com/learnmore",
+      "http": 200,
+      "tutorialImage": {
+        "url": "https://kanji.koohii.com/koohii/help/help-study-edit-story-20260405.png",
+        "http": 200
+      }
+    },
+    "publicExample": {
+      "character": "好",
+      "scope": "Official tutorial screenshot outside this draw. It assigns the two marked components separate roles in one familiar relationship. The neighboring vocabulary is a separate view."
+    },
+    "limitations": "Six sampled character URLs and two controls rendered a sign-in form with HTTP 200. Public guidance covers editing, marked components, linked entries and voting. The signed-out probes do not establish which community stories exist or how good they are.",
+    "guideSections": [
+      "https://kanji.koohii.com/learnmore#studying",
+      "https://kanji.koohii.com/learnmore#formatting-stories"
+    ]
+  },
+  "findingsAtDraw": [
+    {
+      "characters": "医郵守順",
+      "finding": "These current stories share unusual retrieval events or cue relationships with reachable lessons. The strongest checks are the doctor extracting an arrow in 医 and the heads, river, and sequence association in 順. Postal burden and roof coverage are more partly driven by the labels. Changing the event can preserve the visual words."
+    },
+    {
+      "characters": "医成褻替嬲",
+      "finding": "One object can span groups that KanjiVG identifies as parts of the same shape. 医 and 成 correctly use one object per split component. 褻 needs one garment across the split. 替 and 嬲 each contain two genuinely distinct figure groups."
+    },
+    {
+      "characters": "沢果科執極",
+      "finding": "A familiar word containing the same kanji can cue a different meaning. Compare the action or object in the displayed story with the cited word sense. These cards show mismatches between swamp and luster, fruit and fulfillment, department and science, physical grasp and obsession, or an extreme limit and an active attitude."
+    },
+    {
+      "characters": "滴絞歴張",
+      "finding": "Prefer one observable change while retaining Manabi’s existing decomposition. A drop detaches, wet thread loses water, and rings accumulate over a measurable time span. For 張, make the stretching object and change in length explicit."
+    },
+    {
+      "characters": "聡辰褻鵠",
+      "finding": "Coverage differs sharply by cohort. Use exact public examples where available, and keep alternate radical meanings and standalone example components visibly separate from claims about a sampled lesson."
+    }
+  ],
+  "disposition": {
+    "drawn": 96,
+    "drawnRevised": 81,
+    "drawnRetained": 15,
+    "relatedRevised": 8,
+    "relatedVocabularyOnly": 1,
+    "visualNames": 2,
+    "wordSubstitutions": 7,
+    "wordReviewer": "OpenAI Codex independent review agent (/root/comparative_dec25)",
+    "remainingWordReview": {
+      "科": "科学 illustrates science. The agriculture department is related but the selected sense is department.",
+      "徴": "特徴 describes a distinguishing feature. A distinctive signal connects the scene only indirectly.",
+      "執": "執念 emphasizes persistence. The current story shows that effort before the physical grasp."
+    }
+  },
+  "visualNames": {
+    "visual-u91c7-apple-tree": {
+      "fingerprint": "0d4518e054374a1223924914aea60eb155ff67b17965f134b7b7f2a23c477295",
+      "revision": "baca1dda55d9a3766113ef99de8667405482177a69a7bc65725f8ab23a19bf5a"
+    },
+    "visual-u4ea6-chandelier": {
+      "fingerprint": "096dfc2ad5aaaffef4e2206b6b3f603c62f85c835e6eb840cd5c59a6d78eddcd",
+      "revision": "eaf35e4df06b7ac41ada361eb0111e007fabb35b2a4e3cbe7bcda781007d3982"
+    }
+  },
+  "cards": {
+    "況": {
+      "priorRevision": "3549e202dc4827d0138b77d4728e3bebdbc7bb40cec3560ef32f91315b2163d3",
+      "approvedRevision": "2367038d105021c7eeac07e894bf723e3da4dd104e33ba6268730051dc06e512",
+      "decision": "revise",
+      "fingerprint": "38d6959cdd0f14ffc9c7e33f6fd9de7ee9f87115342639c61cacc2aa7d79cbd5",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E6%B3%81"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/528-condition-%E6%B3%81"
+        ]
+      ],
+      "atDraw": "The public cards pair a family figure with water or wetness. The Manabi scene gives the brother a reporting role, an independent cue for condition, although the actual information he relays is missing. Show the report describing a specific state so the state itself cues the final noun."
+    },
+    "穴": {
+      "priorRevision": "3b46c31e5ba8e427551025261d82f284f1f8fa16186413fec0d60d911314131f",
+      "approvedRevision": "bf5be39b57d0f618bf785bd0c84191d70f0f2f22ffbc4f2ff0eb207fe584ad15",
+      "decision": "revise",
+      "fingerprint": "b39d77189287b65229b6de58b02ed57571a1d82cbfb8292a8e3cf14c840090d3",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E7%A9%B4"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/133-hole-%E7%A9%B4"
+        ]
+      ],
+      "atDraw": "WaniKani’s kanji page hands off to its whole-shape radical. That radical also uses an opening in a covering, so roof and hole are expected visual convergence. Manabi adds a separate reason to see 八 and makes passage through the opening observable.",
+      "otherReferences": [
+        "https://www.wanikani.com/radicals/hole"
+      ]
+    },
+    "沢": {
+      "priorRevision": "d288c6ab2eae5e1d66e9a3ec6cb9f6aa8dd636676d079827cdd877d8a172afab",
+      "approvedRevision": "7438ddffbde09287da962c733e019190945f583ba5fbcc64f77ad33977077929",
+      "decision": "revise",
+      "fingerprint": "286caf57f7fe597b5e29f8c14283e2e09f63a49b236e66bcc940beb71c33fdc1",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E6%B2%A2"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/292-swamp-bling-%E6%B2%A2"
+        ]
+      ],
+      "atDraw": "WaniKani teaches the swamp sense. KanjiDamage’s heading also reflects the gloss family for shine, which explains why Manabi’s current 光沢 example is misleading even though the submerged ruler clearly cues a swamp. Use a swamp-sense example if one clears the lexical evidence gate.",
+      "vocabulary": {
+        "from": [
+          "光沢",
+          "こうたく"
+        ],
+        "to": [
+          "沢",
+          "さわ"
+        ],
+        "reference": "recall-jmdict-qualified-pairs",
+        "entryID": 1415850,
+        "sense": 2,
+        "rationale": "沢 sense 2 names a wetland or marsh, consistent with the muddy water that swallows the ruler. Sense 1 with the same reading names a mountain stream or valley, so the sense number matters. 光沢 teaches luster and points away from the wetland."
+      }
+    },
+    "壱": {
+      "priorRevision": "1236848473bf26b03a84e97f993d62c3d23c188bc435a2eec9fe073d630f8ad7",
+      "approvedRevision": "20afa8fd6cacf88e6a9f6cc8a6c06fc5ea9c9665c3f5d44184ddd445f021ec5a",
+      "decision": "revise",
+      "fingerprint": "8657ea9224c81d3351b8a59340f9d345dff181160120acaa5f8a8eda3485a737",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E5%A3%B1"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E5%A3%B1"
+        ]
+      ]
+    },
+    "羨": {
+      "priorRevision": "b4ad7ab3cfbd3061120020f94918b698d3da97deaa2058a46d0cb3cadc0a2132",
+      "approvedRevision": "66880838103f5cbe7cdd964bdd922b01b833c27d1e7465472856d4ad8de7c86c",
+      "decision": "revise",
+      "fingerprint": "7d53d1017f4ecb3f68683d46c66b1c94a53bcff7a7ab70839aa224fa0989e955",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E7%BE%A8"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E7%BE%A8"
+        ]
+      ],
+      "atDraw": "WaniKani pairs the sheep with a positional cue. The Manabi yawn reads clearly as a pose only if the unequal treatment and narrator’s wish are evident. Compare what both sheep receive before revealing jealousy."
+    },
+    "越": {
+      "priorRevision": "13fd16a4f7c7f8906a6bbcae29250ce3d312f55624f91120ebc1619f64484f30",
+      "approvedRevision": "adb51399c365b0abec2c817b68b0ded6a643fd283e30ec1d853502a449ff3c8d",
+      "decision": "revise",
+      "fingerprint": "60587459934f4038288ae46c95d0f919ac50a71729f2ec9b3dab16b0925f9747",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E8%B6%8A"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/747-go-beyond-%E8%B6%8A"
+        ]
+      ]
+    },
+    "替": {
+      "priorRevision": "53b66c104918f9c7b47d61217bf1c52514c380aa7c45106c4bb9ec718899a839",
+      "approvedRevision": "231e68312d2f8f20a7ccc2d89ee7abc2f23c9ec1e9b9428ab8c1eb3b276039cb",
+      "decision": "revise",
+      "fingerprint": "cc92cb57735a334c487470f668ad44d140064182261bf5ee80521a02b251ea8f",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E6%9B%BF"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/590-substitute-%E6%9B%BF"
+        ]
+      ],
+      "atDraw": "Both public pages show the two figure cues and the sun. WaniKani treats the figure as the object replaced. Manabi’s two people trade a tangible item and explicitly lets both complete forms act, which better suits an exchange sense."
+    },
+    "側": {
+      "priorRevision": "3aa770377484660921c37ab0f06e5a2da0b05e8bc917e14de77aa210ec9d92a5",
+      "approvedRevision": "1f62d760f57e2b726190dac80bcd2eaef978424f3d0ac5edf65d34796abf2bad",
+      "decision": "revise",
+      "fingerprint": "e6eee54cc4006860417387bfad2e02295271e70157fe4045e51d236ec2b41a8e",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E5%81%B4"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/547-side-of-something-%E5%81%B4"
+        ]
+      ],
+      "atDraw": "WaniKani builds the side concept from smaller pieces and the position next to something. Manabi retains rule as one image and gives it a behavioral consequence. A large object or marked path would make the selected spatial side recoverable without leaning on direction alone."
+    },
+    "弊": {
+      "priorRevision": "f6a36d06f030b1d0d537927aa3c129534f5bce78ec0c0887f83473b327b05761",
+      "approvedRevision": "41725f83f6864e897531067fbc549b25efa858511dfa800c4c9e8ea3b5c04cbf",
+      "decision": "revise",
+      "fingerprint": "07a4aaacc2d9eaa6147ecd9b271ba388d75b8d26087bfbc42a7452f3633e37df",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E5%BC%8A"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E5%BC%8A"
+        ]
+      ],
+      "atDraw": "WaniKani’s taught sense is evil and its scene gives a concrete agent a harmful act. Manabi’s worn-out rules and folded hands mostly set a mood. Show somebody exploiting a rule and somebody paying a cost to make abuse distinct from neglect or outdated policy."
+    },
+    "執": {
+      "priorRevision": "f2a602bb5af56ae8c0f1be92888744d8d2698a038814e757eb7cf2338409bbb1",
+      "approvedRevision": "8509738e0f5a81098b8dbb6228b029543c904cd9f3621678033d7402e1f749a1",
+      "decision": "revise",
+      "fingerprint": "72c62358c9f95ffc30437798be5224f960e369b84fecd6298b6144857c8d104e",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E5%9F%B7"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/185-to-hella-do-%E5%9F%B7"
+        ]
+      ],
+      "atDraw": "WaniKani emphasizes tenacity and makes a holding action salient. Manabi teaches physical grasp through the same motion, but 執念 names persistence or obsession. Keep those glosses separate in vocabulary and compare an observable grip, such as a knuckle tightening or refusal to release."
+    },
+    "滴": {
+      "priorRevision": "2cf229a8a13f89edc6b26db7430e1d92d8e31fec65a833bb444cb0be3419ab28",
+      "approvedRevision": "656274bf6b07406518526c697093f88a2630b6655e8a561f9ef75d092e08155d",
+      "decision": "revise",
+      "fingerprint": "203b413f8ca719a6a5a6134c9d9336fae1ea80f5a2a166938e195b485e7797c3",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E6%BB%B4"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/717-drip-%E6%BB%B4"
+        ]
+      ],
+      "atDraw": "WaniKani locates the drops in wet hair. Manabi uses a plant stem instead and shows a droplet forming and falling. That sequence makes the action recoverable before the answer."
+    },
+    "告": {
+      "priorRevision": "6e356814e64e6495b4cb951a1d1ece67e3cdc7e22c4fa508ebe76f46648d45dd",
+      "approvedRevision": "b9f2ea9b34d6f1fed363c849a685a25003cb93b226a5b4979cd835f9ea28b3ce",
+      "decision": "revise",
+      "fingerprint": "007084fd09dc5141a7215c00c0116670d9ae35a86e249c585abd95cd5a405b04",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E5%91%8A"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/807-inform-%E5%91%8A"
+        ]
+      ],
+      "atDraw": "The public scenes make vocal delivery the vehicle for announcing. Manabi’s giant mouth helps the component show, but placing a separate cow atop it obscures who speaks. Let the cow’s own mouth call an audience to a definite event."
+    },
+    "夢": {
+      "priorRevision": "ffd67bca405c11afad0d9bab1a781d0bcdefa9d10e6194b7ae916af693965712",
+      "approvedRevision": "a6707dbaab8d91103e00751eda3b0e9251b9e1f31e01ecb768509ff253dcc942",
+      "decision": "revise",
+      "fingerprint": "2f847a5ba16256aac70d7c040fdba97cfa8410993f400d7a0e77348db8e8958e",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E5%A4%A2"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/116-dream-%E5%A4%A2"
+        ]
+      ],
+      "atDraw": "The public cards draw on vegetation or flower images and sleep. Manabi gives the canopy and net a common physical role. Showing one impossible experience after falling asleep would distinguish the dream from the camper’s real surroundings."
+    },
+    "球": {
+      "priorRevision": "2f34903e026a040ed94301d9c89afa79a6a2e22396e738ae31a336604ee335f1",
+      "approvedRevision": "55e45735383dc7cd61612d516a5d4244ed5e4409399d51e49330781b64b05273",
+      "decision": "revise",
+      "fingerprint": "eeaf22b91b03aac8fd41b85bb9c5cb59e9d4882e81ab88def68dc5d89139236b",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E7%90%83"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/727-sphere-%E7%90%83"
+        ]
+      ],
+      "atDraw": "WaniKani combines a monarch with a request for its round-shape sense. Manabi uses jade for the visible component and lets a carver produce the ball. The change from rough material to an object supplies a clearer answer than a request by itself."
+    },
+    "暮": {
+      "priorRevision": "c4d4399ee9442c5cdbbb39471f50c7cc55acea95cacb0f784e031a33f1038f0d",
+      "approvedRevision": "86f4106baa1acc5c05cde44c9ceec31e806ad3f273624884a94c7d3aa7241379",
+      "decision": "revise",
+      "fingerprint": "f69e59cba32f3722a608ec748e84f94422c0ad833f45a0a88b588550b3d9bace",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E6%9A%AE"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/427-make-a-living-%E6%9A%AE"
+        ]
+      ],
+      "atDraw": "WaniKani and KanjiDamage emphasize livelihood. Manabi deliberately uses a time of day. Since both dusk and twilight already name nearby states, a visible transition in diminishing light would make the gloss more recoverable."
+    },
+    "医": {
+      "priorRevision": "5faac5557111c8d8ac5fc963a7ac591052b34f6c9f5373a930debd6f39789189",
+      "approvedRevision": "5587391eaab7ed7fd98a40251159b533c2e16c2865899dc5e5a74807554bb0da",
+      "decision": "revise",
+      "fingerprint": "d32dd002cd0b9d6f0287ec1b804a31b93b8cb16996517d96012e5e897c9bb4cc",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E5%8C%BB"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/1047-doctor-%E5%8C%BB"
+        ]
+      ],
+      "atDraw": "KanjiDamage also uses a doctor extracting an arrow. WaniKani uses an arrow and enclosure in its medicine lesson. Manabi’s treatment starts with the same extraction event as KanjiDamage, and the afterward concealment is hard to motivate. Prefer an independently conceived examination or recovery scene that uses one enclosing object for the two 匸 stroke parts.",
+      "otherReferences": [
+        "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/0533b.svg"
+      ]
+    },
+    "張": {
+      "priorRevision": "8e91b0789daddb60b1f832bc195b31f5c99cbe48fc9855d9ba846d2478d9721f",
+      "approvedRevision": "1af3498827e2354ad8f3b77a5875d02da3681eb40053c6bbbfecf9065c39f858",
+      "decision": "revise",
+      "fingerprint": "90c1af6166b826c47ca3d4add05fc691771f2d4aadf3bacb4465d3ccca6840e3",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E5%BC%B5"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/906-stretch-%E5%BC%B5"
+        ]
+      ],
+      "atDraw": "The public treatments use pulling or stretching around a bow-related cue. Manabi’s rubber band offers a distinct flexible object. Make clear what stretches and let the increase in length be the decisive image."
+    },
+    "折": {
+      "priorRevision": "5c1091653ed75a932c3917f982a44ced0d56ef2adc2055c991df3d7b5395d9cc",
+      "approvedRevision": "33d7ae1177700fe3bdf23b23bdde9ac309b2d6d04803632d9d2b94ad06e26fb5",
+      "decision": "revise",
+      "fingerprint": "81ac35914d3e94821822756ccff907c48b4f19a57f0931e64e485472ce33ec2b",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E6%8A%98"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/316-fold-%E6%8A%98"
+        ]
+      ],
+      "atDraw": "WaniKani and KanjiDamage lead with folding. Manabi shows a branch snapping, which fits the selected break sense and the current 折れる example. An observable break point makes this an intentional sense choice."
+    },
+    "歴": {
+      "priorRevision": "e703907c55fa9b213a4f694785693cdb499817e2499b5774757343ddea6fdd2c",
+      "approvedRevision": "f5b0c6bf00f5d955a01b93a5be26e43093cc51eff7d3f38f126e26158d41a08d",
+      "decision": "revise",
+      "fingerprint": "561dc211f0aa6314ece9dbe694ce42c6d53f09fc1dd4ef0af57a7efb5068a3d9",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E6%AD%B4"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/731-chronicle-%E6%AD%B4"
+        ]
+      ],
+      "atDraw": "The public cards emphasize history or chronicle. Manabi’s growth rings give a concrete physical record of elapsed time, making the selected sense easier to picture. This is stronger than naming a record without showing what accumulated."
+    },
+    "楽": {
+      "priorRevision": "58a8bead465b91b76aac57348d537b5c68ab50d55f3046c86c1ff45930f72841",
+      "approvedRevision": "58a8bead465b91b76aac57348d537b5c68ab50d55f3046c86c1ff45930f72841",
+      "decision": "retain",
+      "rationale": "The winter tree gives the chime a visible source.",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E6%A5%BD"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/1650-enjoy-%E6%A5%BD"
+        ]
+      ],
+      "atDraw": "WaniKani combines the same three visuals while giving comfort priority and also calling out music. Manabi gives sound a physical source and aligns it with 音楽. White winter imagery is shared because of the bindings. The bells and audible chime make the chosen lesson distinct."
+    },
+    "耗": {
+      "priorRevision": "b6b1471d390090407731994ff553eae341fe4fb6d620d5e42ac34a06b7d7f152",
+      "approvedRevision": "7f8bd303e067a7a80b656b909dca874c2d85cadefebbe083deb144caeefc822f",
+      "decision": "revise",
+      "fingerprint": "650dea1c80b87a768f15cfc2e12beacf9ad063070a1a9aaadf6572a028d3b3dc",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E8%80%97"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E8%80%97"
+        ]
+      ]
+    },
+    "湧": {
+      "priorRevision": "e18f175614a8f596a61adeeef1db17ac6079f13640e868556691f6ca1dd75b2c",
+      "approvedRevision": "bd8a5a9c391fcf5206a543f4e26843a22d9ea5f67447243b47167ab8b6c5a934",
+      "decision": "revise",
+      "fingerprint": "c5f3a5dfac7d669b7adcde6f0f355563185006c677e7623cd0597b2174c0def7",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E6%B9%A7"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E6%B9%A7"
+        ]
+      ],
+      "atDraw": "WaniKani also uses water and courage. Manabi’s upward burst from below ground sets the direction, which distinguishes this emergence from flow along the surface or an incoming wave. Courage is currently a personification and can have a visible trigger or payoff."
+    },
+    "堅": {
+      "priorRevision": "9d2b3324199c597442e23bb0411519daac2bf8222f81412a9134b9c56e49d8be",
+      "approvedRevision": "9d2b3324199c597442e23bb0411519daac2bf8222f81412a9134b9c56e49d8be",
+      "decision": "retain",
+      "rationale": "Repeated packing turns wet soil into a solid wall.",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E5%A0%85"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/686-solid-steadfast-%E5%A0%85"
+        ]
+      ],
+      "atDraw": "The public cards use earth and strength imagery for solidity. Manabi shows soil repeatedly packed and subsequently holding as a wall. The visible changes support the material sense, while 堅実 points elsewhere within the solid or steady family."
+    },
+    "赦": {
+      "priorRevision": "e111ac787ccf3a4543d25ee07e88b78d8e11d7eb4e62b83e717570c84f5f9402",
+      "approvedRevision": "405ceb059fb8c0d91292c3189c2493d2828da21931a69a2a6c333ce9095b07b1",
+      "decision": "revise",
+      "fingerprint": "e79b7e862ee715a847cb14111eada6eeadc3f14edfee6f23406d2032de5d366d",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E8%B5%A6"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E8%B5%A6"
+        ]
+      ]
+    },
+    "絞": {
+      "priorRevision": "362d7b33c4e30cf8b3b69b0586e3bd17ae612c0c60e4954ac3a0458a096d2331",
+      "approvedRevision": "807daff5868173f7927e02f68bf97ca87758e0b67ce7ef95451eeafc7267e4af",
+      "decision": "revise",
+      "fingerprint": "1920eed45f4a60942dc9bada20707b1711b4cde53a47fab4f04fafa298ea0645",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E7%B5%9E"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/1014-wring-out-strangle-%E7%B5%9E"
+        ]
+      ],
+      "atDraw": "WaniKani’s primary sense is strangling. KanjiDamage covers wringing as well. Manabi’s wet thread loops visibly lose liquid through torsion, giving evidence for wring independently of the word at the end."
+    },
+    "郵": {
+      "priorRevision": "8f0a8ede487bfcfd5f347daa9ac5696bc80dbd9ae31a6db280cb860312888169",
+      "approvedRevision": "147a968b5256e4c721d6e23e899871b6c8d2d1fd6fb650c84b074c889c4f5da8",
+      "decision": "revise",
+      "fingerprint": "08105a6d0809b91af79689e050423fbe484088d0a463f8faec071a710c4d4323",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E9%83%B5"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/1075-mail-%E9%83%B5"
+        ]
+      ],
+      "atDraw": "WaniKani puts drooping imagery beside a bag of mail. Manabi likewise makes the burden of carrying mail cause drooping. The shared cue names partly drive that convergence, but choose a different observable postal event if updating this scene, and give the village an active role."
+    },
+    "佐": {
+      "priorRevision": "6827c3a1f21f7e3a1a60618917d00cf6dd336cb0e1655380b0c6e3b16255b204",
+      "approvedRevision": "6827c3a1f21f7e3a1a60618917d00cf6dd336cb0e1655380b0c6e3b16255b204",
+      "decision": "retain",
+      "rationale": "The helper passes the tools from the indicated side.",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E4%BD%90"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E4%BD%90"
+        ]
+      ],
+      "atDraw": "WaniKani treats helping as an action and divides the right side into smaller pictures. Manabi keeps left as a spatial cue and demonstrates an assistant handing over tools. That produces the chosen role naturally and can work with a one-step action."
+    },
+    "催": {
+      "priorRevision": "2a0e598570e771923237ece1ccbd8947c6c334760db040de1ee35fc47e101a02",
+      "approvedRevision": "4db1a1ba408303d35cd5975e55c308246aa78db3f9ccc11c6e2adfccd03f730a",
+      "decision": "revise",
+      "fingerprint": "97c650880bca650fdeb66ed9327020c8d132ce5802c1e499c46492c8fe994f48",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E5%82%AC"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/827-sponsor-%E5%82%AC"
+        ]
+      ],
+      "atDraw": "WaniKani and KanjiDamage prioritize sponsoring. Manabi’s bird summons people, which explains gathering more readily than holding an actual meeting. Let the organizer run an observable part of the gathering after the signal."
+    },
+    "果": {
+      "priorRevision": "cf128a30b1879ab3636e389aaeedb2b7ca87a4a499f079af83b777bd0afa11f7",
+      "approvedRevision": "20f5f641fb0b9c06d24a4ce7b92e18ffce6e55355ac2d69a0afe9a4757028689",
+      "decision": "revise",
+      "fingerprint": "39ffc79e4f6b97e67e24264c9796b90ee10c8491d875c1fce16be8544676be04",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E6%9E%9C"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/354-fruit-result-%E6%9E%9C"
+        ]
+      ],
+      "atDraw": "WaniKani’s whole-shape radical makes tree-grown fruit explicit, and KanjiDamage connects fruit with a tree shape. This is predictable convergence. Manabi shows ripening and a tree but pairs the scene with 果たす, which exemplifies fulfilling rather than fruit.",
+      "otherReferences": [
+        "https://www.wanikani.com/radicals/fruit"
+      ],
+      "vocabulary": {
+        "from": [
+          "果たす",
+          "はたす"
+        ],
+        "to": [
+          "果実",
+          "かじつ"
+        ],
+        "reference": "recall-jmdict-qualified-pairs",
+        "entryID": 1192940,
+        "sense": 1,
+        "rationale": "果実 sense 1 names actual fruit, including the ripe peaches in the story. It supplies the standard カ reading in a concrete use. The current 果たす is a verb for accomplishing or fulfilling something."
+      }
+    },
+    "政": {
+      "priorRevision": "614df17cddd95d090f51a2dc467af73c5e048da3207d817dc8039281abd3ab97",
+      "approvedRevision": "681f6f54de8e2ad9a122dc76e118bab3c296ce8a31d59548122d34d85d8c9a0e",
+      "decision": "revise",
+      "fingerprint": "a40e326b43101c2d3a03d4e7baa2930e12cb95cf4396f24f3853cfd47881c2a0",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E6%94%BF"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/708-politics-%E6%94%BF"
+        ]
+      ],
+      "atDraw": "The public pages tie politics to people exercising authority. Manabi’s gavel could cue a judge or courtroom. A decisive legislative act would give the strike and the correct-or-right idea a specific political result."
+    },
+    "膨": {
+      "priorRevision": "e0e8a575db41e74cd558da58ff2768c14469fdfe1f27f8f417a361ca8daef00a",
+      "approvedRevision": "dfec6f703ae73dd50dfd45d0c7f428d2b1edb1932508ff915b0b47ae0d6ee40b",
+      "decision": "revise",
+      "fingerprint": "fdc6f70f7d554e81f2f00799ac8f16212972d6e491a52d6daecb1fbba176aae8",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E8%86%A8"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/840-bulge-%E8%86%A8"
+        ]
+      ],
+      "atDraw": "WaniKani uses drum and hair cues but interprets 月 as moon. Manabi uses an anatomical interpretation and an observable body change. The drum and its hair need a clearer causal role so the swelling follows from something the narrator does."
+    },
+    "惧": {
+      "priorRevision": "9a5d00ec942f3548fb55b800e4b95368035721e9a51b811e657f14fb66d57101",
+      "approvedRevision": "9a5d00ec942f3548fb55b800e4b95368035721e9a51b811e657f14fb66d57101",
+      "decision": "retain",
+      "rationale": "The approaching dental tool makes the dread specific.",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E6%83%A7"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E6%83%A7"
+        ]
+      ]
+    },
+    "柱": {
+      "priorRevision": "83eb104f972bacb9817f318daa725600b4626f87fdda30a1eaa967e0fc5f73e6",
+      "approvedRevision": "e65e2cfd51e067c3479b11b256251ac7f8b96bc20b5505d920083c5258d09780",
+      "decision": "revise",
+      "fingerprint": "2e95502034675b1cb7b56cec81ca5fa161248bdfdd1c3f2d9f71a2103fe5c0a1",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E6%9F%B1"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/459-pillar-%E6%9F%B1"
+        ]
+      ]
+    },
+    "拭": {
+      "priorRevision": "721f9a68f6ff271c69bedd290884143c74e410d380a57afd80de962e86545e86",
+      "approvedRevision": "721f9a68f6ff271c69bedd290884143c74e410d380a57afd80de962e86545e86",
+      "decision": "retain",
+      "rationale": "The tea ceremony gives the wiping a purpose.",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E6%8B%AD"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/660-wipe-%E6%8B%AD"
+        ]
+      ],
+      "atDraw": "The competitors make the hand perform wiping, with a ceremony cue also present on WaniKani. Manabi’s tea setting and named objects give the action a concrete purpose. A visible stain disappearing would make wipe still more distinct from tidy or wash."
+    },
+    "科": {
+      "priorRevision": "5db06e0a2d89915ef66d3ed5ec3a181ca3c514669c1417a68b032c71f150a0b9",
+      "approvedRevision": "250dde91d9d847f8c39b33ce11c40b535a847040e0209231dcf65c9f4a523474",
+      "decision": "revise",
+      "fingerprint": "b629fe1fdafccc4e6724aba94480c6a74a8de9f098daccf528cbb1e93adc3e04",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E7%A7%91"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/1586-science-%E7%A7%91"
+        ]
+      ],
+      "atDraw": "Both public cards prioritize science. Manabi’s scene has scientific measuring and its example is 科学, while the target is department. Use a spatial or organizational division that sorts different tasks or teams, or review the sense choice before changing the example."
+    },
+    "宮": {
+      "priorRevision": "a07b2041cd9a29dda3dcf847550cd645d29b632917fa5057570a20621fa72727",
+      "approvedRevision": "a07b2041cd9a29dda3dcf847550cd645d29b632917fa5057570a20621fa72727",
+      "decision": "retain",
+      "rationale": "The line of halls under one roof makes the spine visible.",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E5%AE%AE"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/1612-palace-%E5%AE%AE"
+        ]
+      ],
+      "atDraw": "WaniKani teaches a shrine, whereas KanjiDamage teaches palace. The spine of halls is a distinctive layout in Manabi, but royal function distinguishes a palace from any grand roofed complex."
+    },
+    "伯": {
+      "priorRevision": "20ae37a1df450f10a6e792d4a21ec26cdf909c8f0bdfcb6d1d495ca3ee098a4e",
+      "approvedRevision": "af81aab2763abd0ea1270c4f97dc7e4652e28e9025c5f6d1460c4ea013a1a842",
+      "decision": "revise",
+      "fingerprint": "5ef27132b2fc670a9d778a02ac2e033487105bb72d56871a19cbf0ec5922d1b5",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E4%BC%AF"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E4%BC%AF"
+        ]
+      ]
+    },
+    "白": {
+      "priorRevision": "4a3349264d4cc91da744abd5738a803e4056ce640d3618158c8b8cf711a57df4",
+      "approvedRevision": "4a3349264d4cc91da744abd5738a803e4056ce640d3618158c8b8cf711a57df4",
+      "decision": "retain",
+      "rationale": "The stray ray gives a second cue for bleaching.",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E7%99%BD"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/31-white-%E7%99%BD"
+        ]
+      ],
+      "atDraw": "WaniKani delegates to a whole-shape radical, while KanjiDamage’s public card uses the sun or brightness in its whiteness imagery. Manabi’s bleaching action makes whiteness an observable result in a different event.",
+      "otherReferences": [
+        "https://www.wanikani.com/radicals/white"
+      ]
+    },
+    "魔": {
+      "priorRevision": "d903bf97e7a2f1fac64a8e27ab023b1b5def86d9934231fb2dca94ab121d3088",
+      "approvedRevision": "4f0b4c3e959282208527f27dcbf9ca5e034e25ab6caf59203f8c1e9110662e91",
+      "decision": "revise",
+      "fingerprint": "616d4ab6234d87dcaa366bf6dbb7b0aa138a35ec17854fbd610a10dc8728e8eb",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E9%AD%94"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/1148-devil-%E9%AD%94"
+        ]
+      ],
+      "vocabulary": {
+        "from": [
+          "邪魔",
+          "じゃま"
+        ],
+        "to": [
+          "悪魔",
+          "あくま"
+        ],
+        "reference": "recall-jmdict-qualified-pairs",
+        "entryID": 1152510,
+        "sense": 1,
+        "rationale": "悪魔 sense 1 directly names the demon revealed by its horns. The ordinary sense of the current 邪魔 is an obstacle or interruption. Its specialized Buddhist demon sense would add a context the scene never supplies."
+      }
+    },
+    "末": {
+      "priorRevision": "b2c4d5e96211084d7a1df8b0ccc0616d2a11cddb9b5de094c7643f1aa080ea6e",
+      "approvedRevision": "685fb2ac2c45867de6d9022773f3048c3101abf6554e6366ca0137549f28b99d",
+      "decision": "revise",
+      "fingerprint": "38fe814ed321da4748e398a17e0251a1587e44ca1283dc6cade1aa642d4acea4",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E6%9C%AB"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/380-the-tip-%E6%9C%AB"
+        ]
+      ],
+      "atDraw": "KanjiDamage likewise associates the endpoint with a tree. Manabi’s long upper part can separate 末 from the nearby shape 未 if its position is highlighted as the far tip, and give the change in width a clear endpoint."
+    },
+    "却": {
+      "priorRevision": "fd398e33227e90c232ee97a8c10cfc0b80578da028dfdb06348748ed03d03ad2",
+      "approvedRevision": "cffa16d04738ccf05f67479ba0e6b1373db3104c74bf9c3a5ad25c41c97ccc15",
+      "decision": "revise",
+      "fingerprint": "5c51b9d35c7048b2eb523ed533e6fb75c3c8572ae7b0cdf0828f84625f05a9d1",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E5%8D%B4"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/1468-disregard-%E5%8D%B4"
+        ]
+      ],
+      "atDraw": "The public targets center on contrary action or disregard. Manabi’s seal issues a withdrawal after a remembered defeat, making a clear retreat cue. The action and 退却 are congruent despite the peer glosses."
+    },
+    "徴": {
+      "priorRevision": "cee65ed6971b6c0af7250f5fdf3cb4d9470a6541dde7790a92fa3963e3faaa7f",
+      "approvedRevision": "22e60ac8c15a3e31935cc8003637a2e58c4b265094a56b088fedfc870b2cedc5",
+      "decision": "revise",
+      "fingerprint": "85abb3d2ecf85d119d32553a369236026ee9f29eab706345d7724c65e0bdf9a3",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E5%BE%B4"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/1243-sign-indication-%E5%BE%B4"
+        ]
+      ],
+      "atDraw": "The public cards emphasize an indication. Manabi’s audible measure is closer to an agreed signal than an identifying feature. Clarify the event that the sign predicts if supporting indication, and check the current 特徴 example’s identifying-feature sense."
+    },
+    "成": {
+      "priorRevision": "f705c34a0e95c670bc5babde1986971e097c3435988ca167d7cfb7d1f0834de1",
+      "approvedRevision": "f705c34a0e95c670bc5babde1986971e097c3435988ca167d7cfb7d1f0834de1",
+      "decision": "retain",
+      "rationale": "The squire’s new rank shows the change. Each split form names one prop.",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E6%88%90"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/745-become-%E6%88%90"
+        ]
+      ],
+      "atDraw": "The public examples also teach becoming with different scenes. Manabi’s weapons are a plausible transformation from squire to knight. KanjiVG identifies one sling and one spear split across stroke groups. Their single appearance is correct.",
+      "otherReferences": [
+        "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/06210.svg"
+      ]
+    },
+    "守": {
+      "priorRevision": "aba16a511783ad2b1bafd4b03dd2032cbfe9ffec397556698610f131f9aa2996",
+      "approvedRevision": "66d62646f7a2c9dac202c97005382ed4bebbfb188a746ba29e68782a75e47a41",
+      "decision": "revise",
+      "fingerprint": "75537da076665bcb650869d99a949df0dd4188c48773e6f0a61ff1b68e84f053",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E5%AE%88"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/991-protect-%E5%AE%88"
+        ]
+      ],
+      "atDraw": "WaniKani also measures a roof or its coverage in relation to protection. Manabi’s roof, each inch, and guarding preserve unusually similar framing. The thieves and inspectors are unique, but a different protected asset or action using a measurable distance would make the cue sequence more independent."
+    },
+    "採": {
+      "priorRevision": "8b7511ef6f5b814897b5142f3dd552c4bab7cc71b1908041a09aa391643daa45",
+      "approvedRevision": "ad50d878b7b4e773818d57aaa20f40734371833e4cec0de4d9deb814a0116394",
+      "decision": "revise",
+      "fingerprint": "0d3cecb2abbc62b90df149953c2b0515800d643fe04317c57e6abe74bdcba779",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E6%8E%A1"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/607-gather-%E6%8E%A1"
+        ]
+      ],
+      "atDraw": "Both public cards teach gathering with a hand-and-tree system. Manabi’s dice create a different way to cue selective picking. The example 採用 concerns adoption or hiring, so make the selection consequential if relying on it for context.",
+      "vocabulary": {
+        "from": [
+          "採用",
+          "さいよう"
+        ],
+        "to": [
+          "採取",
+          "さいしゅ"
+        ],
+        "reference": "recall-jmdict-qualified-pairs",
+        "entryID": 1294800,
+        "sense": 1,
+        "rationale": "採取 sense 1 demonstrates physically picking or gathering, which is what the hand does at the apple tree. It has a formal register for everyday apple picking, where 採る is natural. It still gives a clear サイ example for the selected act. 採用 teaches adoption or hiring."
+      }
+    },
+    "順": {
+      "priorRevision": "a5fcc2883283a60f0fc74026a47f2cfb79c9ed9bb07c42d3dad21143e3f0940a",
+      "approvedRevision": "bb1608d581a5d461f083117a52543c6227ae730006dc97fea9c1f5e715b8318d",
+      "decision": "revise",
+      "fingerprint": "ee32718289d307be5ebf4e40a6ce74ba77a998feb796beb4f72bd9c738a1e1a5",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E9%A0%86"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/854-sequence-%E9%A0%86"
+        ]
+      ],
+      "atDraw": "KanjiDamage places heads and a river in its sequence mnemonic, the same unusual image pair selected in Manabi. Manabi’s single-file motion is clear, but it is worth testing a different event that explains why order matters while retaining the bound river and head cues."
+    },
+    "極": {
+      "priorRevision": "53e78c04bc3267d026f2f1fc19db5de18b2c3f708d829f6289b9d1cb6b400673",
+      "approvedRevision": "4195a87fc8f4deb768d6f8daf6ddbc5e3f561c6410800aede794d72cd0c5d8a2",
+      "decision": "revise",
+      "fingerprint": "9b403036dcbf21158d4bebd159d2db3928eade238a247181b2408aae2b14c048",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E6%A5%B5"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/654-extreme-%E6%A5%B5"
+        ]
+      ],
+      "atDraw": "The public cards also combine a tree image with extreme. Manabi uses speed and a climb, with altitude as the scale. 積極的 does not express the pictured physical limit. A close semantic example should demonstrate an endpoint or extreme condition.",
+      "vocabulary": {
+        "from": [
+          "積極的",
+          "せっきょくてき"
+        ],
+        "to": [
+          "極端",
+          "きょくたん"
+        ],
+        "reference": "recall-jmdict-qualified-pairs",
+        "entryID": 1240380,
+        "sense": 1,
+        "rationale": "極端（きょくたん）, JMdict 1240380 sense 1, fits the squirrel’s exaggerated speed. The adverbial 極端に速い expresses what the draft shows and preserves キョク."
+      }
+    },
+    "出": {
+      "priorRevision": "0710cf8ad9570ba993965d5db8a5b5beae523cccbce3a652a9623f49969c63fb",
+      "approvedRevision": "387aa55eb999c5501621554762852a7cbfbfa67a9393b37e8721a592afcc0ff3",
+      "decision": "revise",
+      "fingerprint": "65940052d85d275c8f5a04c83a8c9ce8687efcfbcc1b4d214348847bf0638c5e",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E5%87%BA"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/1024-pull-out-hand-over-%E5%87%BA"
+        ]
+      ],
+      "atDraw": "WaniKani emphasizes exit with a mountain cue. KanjiDamage treats a related outward or pulling action. Manabi’s mountain emerging from a basin supports directional change, though a visible boundary being crossed would distinguish coming out from rising in place."
+    },
+    "刮": {
+      "priorRevision": "dca109f149ec92c121c2e0ecef94387d18ef31ca9b6c8ef61e5e6c1760f53300",
+      "approvedRevision": "e6552a78005fcbb00d76da553187fdff284e92956a8489920aaae2162f584e10",
+      "decision": "revise",
+      "fingerprint": "b56db160d106cf60a74a592e6f05fc9187a53a40b410e11f6dbf55683afc9581",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E5%88%AE"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E5%88%AE"
+        ]
+      ]
+    },
+    "淘": {
+      "priorRevision": "d0b6b46ab7063275d86387804a1cefc3c1e27275f1b27cf4fc5eb2d67f863146",
+      "approvedRevision": "09082bfbc09d6bb54afc6ca1a73bd3ec965d515208a2e1a349a7ae91d51d57ce",
+      "decision": "revise",
+      "fingerprint": "79187b1839afd34a02b7e71318eed5869ef82b02a7add6a6e2b6d03477abd9c5",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E6%B7%98"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E6%B7%98"
+        ]
+      ]
+    },
+    "絢": {
+      "priorRevision": "ad082e66a4e3d92175075fc26144f4828d6b21c57df27c0d3030a5fd5bd66f16",
+      "approvedRevision": "0f50d80cea18b301d5e3d9ca485667511850783b6b74c17d679a312b4d9feda6",
+      "decision": "revise",
+      "fingerprint": "e64bb9be678d2bab4a882056dc7feef1d26c2196ad8f6a8418574692d7a480b3",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E7%B5%A2"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E7%B5%A2"
+        ]
+      ]
+    },
+    "嚥": {
+      "priorRevision": "1c67d4c9663b54e310dead29d6b1baa55310a5b1f672d851eebc3346941cbcba",
+      "approvedRevision": "6c990c62ec19135fe9706375f26762b646668141e7ed100063fb757cd9a2bb57",
+      "decision": "revise",
+      "fingerprint": "e6e4f52214bb26fdc4b39939c3f6b7d2eb9402c71db8aacd8d7bf515df9cd0e9",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E5%9A%A5"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E5%9A%A5"
+        ]
+      ]
+    },
+    "齬": {
+      "priorRevision": "3c6c8cdd26e832055faa815014776e28c7305b53bd58a85b127325ee0b67b5e4",
+      "approvedRevision": "78084b5ab5f59c28d210df18307fbded15816eeaad3f322d62c0a9002db6dde7",
+      "decision": "revise",
+      "fingerprint": "1aa03e39575cdaad55724bd7601edc2763ce5ef9f58ade5da0f838ceb2638161",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E9%BD%AC"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E9%BD%AC"
+        ]
+      ]
+    },
+    "疇": {
+      "priorRevision": "43bfe5fdc598a4efa17fe02a09a3ec886779d8b7f73b4664c3e9da1c2d468191",
+      "approvedRevision": "a7a1697aa2502ce7f6e320b8cae150cc399263fd59f6a71ff470eadf6120b5cf",
+      "decision": "revise",
+      "fingerprint": "3eaa4cf512be874108131e9713e13211d6607ef5fc79670dfcf763fb39b6f8b7",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E7%96%87"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E7%96%87"
+        ]
+      ]
+    },
+    "癌": {
+      "priorRevision": "686332a2f1f5dc62c7ddbbbe5d6c24655ce30540d9979fbe4aa9bc3b3eaa794b",
+      "approvedRevision": "7e02cca8c206c993c71b23ce5aae5a80f588d3acfe9cf422d885e907e80ca573",
+      "decision": "revise",
+      "fingerprint": "5a504b9ae8d8c9b7ac15874bcbd1c56d186f512941059a3faa49a6cb0f897197",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E7%99%8C"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E7%99%8C"
+        ]
+      ]
+    },
+    "姜": {
+      "priorRevision": "c470b59c565f4a2b3b8d673b22333b37270aed644edfcbc0f7376a329b36e32a",
+      "approvedRevision": "40dfe2b58b71470bcad0dff5a9924866395a203269d43a3f08d24d6d992cfab0",
+      "decision": "revise",
+      "fingerprint": "fe90b840f52db264218fa95989af9ccc7b9c1766b90eb287cc57ec0e495c68f3",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E5%A7%9C"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E5%A7%9C"
+        ]
+      ]
+    },
+    "聡": {
+      "priorRevision": "d200ea0e3a8c9597cf68cb862b1b4367dcf99aa8eeb449f196ffb04840c83add",
+      "approvedRevision": "2f696b79b620efee000e3f55818bbcced9171a2e4c93351a51d08b40b1852a15",
+      "decision": "revise",
+      "fingerprint": "befeced46009eafec34d1f016057f6e8841e50ff8a37f76eb92b5575eb6a2bd8",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E8%81%A1"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E8%81%A1"
+        ]
+      ],
+      "atDraw": "WaniKani combines the same ear, public, and heart forms but prioritizes wisdom. Manabi needs to show quick learning. Learning after the first explanation or applying it immediately would be stronger than simply absorbing a talk."
+    },
+    "憊": {
+      "priorRevision": "445b75c5f530288047a872185e94455be9a0aaff199f438b21fcebeb2546a4db",
+      "approvedRevision": "04f82973317446f4531882b4fb8d84051344efcc0219115d862568d5cdfebd55",
+      "decision": "revise",
+      "fingerprint": "261f69d870c5250bc4935982a4315b08e0636f52b826e09d02cbe6139c15a91c",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E6%86%8A"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E6%86%8A"
+        ]
+      ]
+    },
+    "騙": {
+      "priorRevision": "b8b4294f7573fa1c71af72015e2516a609a5438238b8803cbe38690ae1022fae",
+      "approvedRevision": "ff1bee9ed3a2b335180de02822a6cb8ddb34c2268846d0d097407780f9be76bb",
+      "decision": "revise",
+      "fingerprint": "683a9714f2f193b26f93e563b0a9feb85e8b07eb3df3571adbb5f65df9519387",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E9%A8%99"
+      ],
+      "kanjiDamage": [
+        [
+          "public_exact_with_mnemonic",
+          "https://www.kanjidamage.com/kanji/969-deceive-%E9%A8%99"
+        ]
+      ],
+      "atDraw": "WaniKani pairs the horse with a library, whereas KanjiDamage also uses a horse with a level-or-flat cue. In Manabi, clarify what false impression the dealer creates and why the level surface helps hide lameness."
+    },
+    "縋": {
+      "priorRevision": "279f5044165e24f07c11b5e20b130fd760bd4e0bcae347a4b083a22ae459a9ce",
+      "approvedRevision": "2f05a04b5450dc611f498571b7128507ce5dd9d0dc93a4adb4973b96ed7289be",
+      "decision": "revise",
+      "fingerprint": "5b112d3538cfc47911c98fa496179836b932b6cbcd0ad296a5830e7f3b87b0df",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E7%B8%8B"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E7%B8%8B"
+        ]
+      ]
+    },
+    "迄": {
+      "priorRevision": "59626808446ddb9ea0a4e24f95c3aaa616de67f7956305691197d7d0996bf46f",
+      "approvedRevision": "59626808446ddb9ea0a4e24f95c3aaa616de67f7956305691197d7d0996bf46f",
+      "decision": "retain",
+      "rationale": "The walk ends at a visible time boundary.",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E8%BF%84"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E8%BF%84"
+        ]
+      ]
+    },
+    "纏": {
+      "priorRevision": "e1ff78e9a5f5711db81562db6620b96f8195f5f730beec05d6a69f318a21097c",
+      "approvedRevision": "5c85c541a2e16f735402d8c8d112a705ba58fa408bb3d8ef5ebf5439be9a66c7",
+      "decision": "revise",
+      "fingerprint": "2e2abfdbdb75fc190d226fa2719ab81600d58b4cb797e505afc6b45972f725cb",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E7%BA%8F"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E7%BA%8F"
+        ]
+      ]
+    },
+    "嬲": {
+      "priorRevision": "d02d224a8ac841a52e3f8ecbcba4d3ffb903d949414bb647dabf294cc8a87657",
+      "approvedRevision": "fc5358ff93659114e5b4e253a11b36b6f45ed6cb518ba04155a52288bbc3004c",
+      "decision": "revise",
+      "fingerprint": "3caf65300e1e8a284cc795bc6e45dabc1a39f80847826e2428feaf0702421c10",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E5%AC%B2"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E5%AC%B2"
+        ]
+      ],
+      "atDraw": "KanjiVG records two complete 男 groups around the central 女. The two cousins are appropriate. Give their teasing a visible target or reaction so the group arrangement does more than describe who is present.",
+      "otherReferences": [
+        "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/05b32.svg"
+      ]
+    },
+    "餞": {
+      "priorRevision": "5d045b03f9c51e9874b63641d9e5f032eca2406e2425a6015c25bea8cdc25638",
+      "approvedRevision": "8f14003720dd58dd39133fe78a737460123c79630110288bfa1b13f81fc544be",
+      "decision": "revise",
+      "fingerprint": "d81cc0b1e06a1af89d29f46476e0a1df8029fb406a02d011526f64c0c08fc35e",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E9%A4%9E"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E9%A4%9E"
+        ]
+      ]
+    },
+    "汝": {
+      "priorRevision": "9852188c8cbb1485d97462f69eb159c497a79e2908f1345f4f6ab46c60dcc968",
+      "approvedRevision": "5e338a12eac01e23002e946a58fdd26b038f15a376ff5911c26f0cbe78e1fa52",
+      "decision": "revise",
+      "fingerprint": "c128cf8867a660fb35c06a601be0b190ab4f59494f9ee87bc3f4eeacfe30d1e5",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E6%B1%9D"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E6%B1%9D"
+        ]
+      ]
+    },
+    "蝶": {
+      "priorRevision": "b8eebbf0210b6f4dacaec8112f575e4a92ee619b92a2c3964a72704c0ed40ee3",
+      "approvedRevision": "ec313577f13f404e1a0c1322c68a484532884471081ebab755ce97c1a18f2ae5",
+      "decision": "revise",
+      "fingerprint": "a6b4e35f12461217dd14f141de0c345c251e17d53dab85321c44dda4a6096a84",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E8%9D%B6"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E8%9D%B6"
+        ]
+      ],
+      "atDraw": "WaniKani’s exact public lesson uses an insect and woody/contextual cues. Manabi’s foliage fits the depicted insect, but the comparison makes it sound like a butterfly lookalike. Show a recognizable wing pattern or wing motion on the actual butterfly."
+    },
+    "壬": {
+      "priorRevision": "6895da2972ea11ac3ab85ded9887e8148e309ca522229769aafccdf2417a25fd",
+      "approvedRevision": "0ac3dd71ed4bb8a609ba3bb5aef733568189d5aa79c699ec21802f6d8d5eabc0",
+      "decision": "revise",
+      "fingerprint": "ee3ffa0c77e98d98a2612770f0638cca70476c44593cd091da362ded48165363",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E5%A3%AC"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E5%A3%AC"
+        ]
+      ],
+      "atDraw": "The ramp and samurai form a picture, but no event establishes the ninth position or a calendar cycle. Put the ordinal in an observable sequence and distinguish a stem sign from the animal sign in 辰.",
+      "otherReferences": [
+        "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/058ec.svg"
+      ]
+    },
+    "播": {
+      "priorRevision": "6e6803a4d9bd15edeafb7355315b55e9e217bcb2f60abf124be6ec6d9b662283",
+      "approvedRevision": "4d8694237214cccde5285959d83d968f84ea7020de834470363f607319db946e",
+      "decision": "revise",
+      "fingerprint": "5370a7ab39e954df48f549e339aac81d4fe8e53c7c30b4e109c0c3b22a8096c8",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E6%92%AD"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E6%92%AD"
+        ]
+      ]
+    },
+    "侭": {
+      "priorRevision": "bc443826c254cd40c42a425eb6b763560b9a92d10bf21cf6648f9523999849c4",
+      "approvedRevision": "9c9b57e7ed00ee79d211e7a33446cb8cb361570dda60cdad1391ce1b52f8695b",
+      "decision": "revise",
+      "fingerprint": "549d3c5928da3211897589f49e0f073465306df1f0e2418c7a7d04eb64f282a0",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E4%BE%AD"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E4%BE%AD"
+        ]
+      ]
+    },
+    "蝕": {
+      "priorRevision": "594e3dcf2b7d5e78e2d593c4a6c5de9e3f17aecc08b857e7834bd1933fc1b7d2",
+      "approvedRevision": "7504d4103c1d725e36eae6f218d56c7c285fd4bb2f2786c69ff61356628876a3",
+      "decision": "revise",
+      "fingerprint": "fe729fdcee0c4c83495364d127473d54f878e3f5c7eb8cd4573f9b7bb6e80ef4",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E8%9D%95"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E8%9D%95"
+        ]
+      ]
+    },
+    "瞰": {
+      "priorRevision": "9b0d06f658f85c9cb1b57134864b76c03f8a70655230129d31e4aa67548a2b76",
+      "approvedRevision": "e3cb817a49c8d46c5773dc0a45c2305072ed029dde778f2c6eaa181b135159f5",
+      "decision": "revise",
+      "fingerprint": "52ba35ff3dc926f91d4697b045ae0f237cf30de25c6d8ae5f3826071876a2fc8",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E7%9E%B0"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E7%9E%B0"
+        ]
+      ]
+    },
+    "拮": {
+      "priorRevision": "2b01160c465ad7185d018e84fb195726ab1b7564ac29a3ebb7b2508babc7f4ea",
+      "approvedRevision": "ba48a6c43135f6c4a9b6d954bdf5df0531cd32af7d1a66d6e4016056c9ffaa81",
+      "decision": "revise",
+      "fingerprint": "dbbff2b7e5e6c780b444089f98b780f8f0f641ea35a63b1ec160d47388439e89",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E6%8B%AE"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E6%8B%AE"
+        ]
+      ]
+    },
+    "嵌": {
+      "priorRevision": "c5ea4e18d7bc210664e14341e2a03ba69edb9bfeca8ab7245034a756d8a84254",
+      "approvedRevision": "62be3b3a4de08ae01b878d4db85712a68daecc4ec8198089ba6855ece953c911",
+      "decision": "revise",
+      "fingerprint": "04ba11a2c65385d2a7373377be5796a56e11f84c36ce74cd6984bda34c3f186e",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E5%B5%8C"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E5%B5%8C"
+        ]
+      ]
+    },
+    "憔": {
+      "priorRevision": "a826659ec77a3b6b3878bb93e3f5909a3642d3e389f578982320052eeb89bd91",
+      "approvedRevision": "ead01c85849a5ff40c1cf33ad9825728bc553ac38d923029ba139e07ad3f5db1",
+      "decision": "revise",
+      "fingerprint": "4b7040b5bfe983b4fc3c6eeb4307cd178d5d34e205203e594dcde8173099353b",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E6%86%94"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E6%86%94"
+        ]
+      ]
+    },
+    "吼": {
+      "priorRevision": "93e673278327654a351b619eb76d045e7b7148ed39e9d1f1dd0d46b577c12b0a",
+      "approvedRevision": "9450e82510952ddf8176811bb35b24473322b432ef4217113a1d0c3902b3b570",
+      "decision": "revise",
+      "fingerprint": "2454f6fc5825c12b0b59c72c1bea3feab434a5008c9639c62b73460ab27e40ae",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E5%90%BC"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E5%90%BC"
+        ]
+      ]
+    },
+    "辰": {
+      "priorRevision": "599a9b09b52f8fab4b33d330ba58db9dc93d19079fba80b95bf23c6bc462e91d",
+      "approvedRevision": "599a9b09b52f8fab4b33d330ba58db9dc93d19079fba80b95bf23c6bc462e91d",
+      "decision": "retain",
+      "rationale": "The birth year distinguishes a calendar sign from the animal alone.",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E8%BE%B0"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E8%BE%B0"
+        ]
+      ],
+      "atDraw": "WaniKani teaches the same written form as a public radical for a landslide image, and its kanji page returns 404. The new Manabi birth-year detail points specifically to the zodiac sign and gives the cliff a separate role.",
+      "otherReferences": [
+        "https://www.wanikani.com/radicals/landslide"
+      ]
+    },
+    "蔭": {
+      "priorRevision": "ee60f9970cc87f521a1e6f632139387a9ea8d67aa0023079f78f68fd2449cc29",
+      "approvedRevision": "c2b4bf8e571110d7fec1480153471bedf1ce41a833668b367a948c6af11b8d8b",
+      "decision": "revise",
+      "fingerprint": "d41e30953bca3d544560b715b774ac05e3e4332e3d2cbbd350e8858451a64dde",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E8%94%AD"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E8%94%AD"
+        ]
+      ]
+    },
+    "蟹": {
+      "priorRevision": "3c3213f666e21f311380486d381af1c66c7a7ea92e74013024ebb53bfc26b5e2",
+      "approvedRevision": "3c3213f666e21f311380486d381af1c66c7a7ea92e74013024ebb53bfc26b5e2",
+      "decision": "retain",
+      "rationale": "The knot releases the crab, which moves independently of its prey.",
+      "wanikani": [
+        "public_exact_with_mnemonic",
+        "https://www.wanikani.com/kanji/%E8%9F%B9"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E8%9F%B9"
+        ]
+      ],
+      "atDraw": "WaniKani uses claws as a defining clue and assigns several stand-alone labels under the upper part. Manabi teaches the larger unravel unit, but its crab simply follows an insect once released. A sideways scuttle or claw action would make the species recoverable."
+    },
+    "葱": {
+      "priorRevision": "43b2b489657fd4f50c3f570e886b8dcb148e8376db2ecf8baf9bf7dd1f678cf5",
+      "approvedRevision": "eb5b25bbdf0cadaf83719151bc9ab7ab6456a3cd464a08afdcdd60afd19bc23a",
+      "decision": "revise",
+      "fingerprint": "4fc71143debf14938e89f292884fe64130de7554015902b0dfd79d1da49037bb",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E8%91%B1"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E8%91%B1"
+        ]
+      ]
+    },
+    "蝉": {
+      "priorRevision": "fd2806d8afbe21848f7d6580f6fc3fe63467ad1392fc33bd228e6f122bfd79f4",
+      "approvedRevision": "c5936c92133f05b2424ae121546b607b51d4f40296c291b4e9251b3c3e3e7ef5",
+      "decision": "revise",
+      "fingerprint": "262f0f852b75837e13b5bc462561d6bbf2096583dbb0563ceb8e5a9450ed7ba7",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E8%9D%89"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E8%9D%89"
+        ]
+      ]
+    },
+    "痔": {
+      "priorRevision": "cafa2e2c55e54ddbbba231553a9b41ea2cc7bad0acf87d9f5a64f2909f35e9e0",
+      "approvedRevision": "cafa2e2c55e54ddbbba231553a9b41ea2cc7bad0acf87d9f5a64f2909f35e9e0",
+      "decision": "retain",
+      "rationale": "Pacing sets this patient apart from everyone sitting.",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E7%97%94"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E7%97%94"
+        ]
+      ],
+      "atDraw": "The public lesson for 寺 supplies a setting only. Manabi uses that setting productively by contrasting patients who sit with the one who cannot. The consequence does more to identify this condition than a generic sickness reference.",
+      "otherReferences": [
+        "https://www.wanikani.com/kanji/%E5%AF%BA"
+      ]
+    },
+    "燵": {
+      "priorRevision": "0017cbb1804f2430a0a582c080b5ae55ac990049f9d280c9e5335952393194a0",
+      "approvedRevision": "e3de897118331a9b126f8e7a79b403465cf80ed3050c801479fe3623f62ff6fe",
+      "decision": "revise",
+      "fingerprint": "2e41553ab0353945a37cc7a4d8dc986b49f9d8864af8fe5073370add20c5b3e1",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E7%87%B5"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E7%87%B5"
+        ]
+      ],
+      "atDraw": "The public lesson for 火 provides component context only. Manabi can make the heated-object sense visible through warm feet under a cover. The current accomplished phrasing reads as an adjective for the day and has little role in the scene.",
+      "otherReferences": [
+        "https://www.wanikani.com/kanji/%E7%81%AB"
+      ]
+    },
+    "襷": {
+      "priorRevision": "b5fd8e9d3cd06604f4cc9aa39ae021904b86187415309d8d29513e01fdd9951c",
+      "approvedRevision": "f084a5439ea77bc90c005f05cc5f8048ccb070b5f18cbe272bf54a1a2129b579",
+      "decision": "revise",
+      "fingerprint": "a327c75865a9680ae8d74796ab2c4b726b4746eac115697421c76a4bf55aa91c",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E8%A5%B7"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E8%A5%B7"
+        ]
+      ]
+    },
+    "褻": {
+      "priorRevision": "35ba33f2f0be2f4493d34192c7b0a9724af3c77b49ff753b2cae4aa25505be45",
+      "approvedRevision": "131ccd7a52fee58bf63f5a21fc50a028b31de1732cf256c05f2705b94a320020",
+      "decision": "revise",
+      "fingerprint": "3bfd9c71735a0f752297513f1e499dad8a82920997a4491fb5be090a4ecefd1f",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E8%A4%BB"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E8%A4%BB"
+        ]
+      ],
+      "atDraw": "KanjiVG splits one 衣 across g1 and g16. Manabi currently presents two independent layers of clothing. One worn garment spattered across its upper and lower parts would teach the actual form and preserve the effect of messy art.",
+      "otherReferences": [
+        "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/0893b.svg"
+      ]
+    },
+    "梧": {
+      "priorRevision": "74d103afa8fee1b257d0619ee9e7e6fd4e99aad9466a7478027b77027e10d4b7",
+      "approvedRevision": "bb621f093689479fb010249ffc3ef490488ea873023b4ce5d71884fe76e0cb6a",
+      "decision": "revise",
+      "fingerprint": "91813c11b5a8f575b702ee6d0c2a33d71e5dd9d4595b8721c95266287efb43cc",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E6%A2%A7"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E6%A2%A7"
+        ]
+      ]
+    },
+    "薯": {
+      "priorRevision": "ec6329b7943c8c3964c3b3dddc859234991cd9bf57475eaeca0929a35b7fc159",
+      "approvedRevision": "8d917f446d8ffb4f68652699a9e12f4bb8e418c2b8ac16087d8d033f0ff7fefb",
+      "decision": "revise",
+      "fingerprint": "787ed193c9b4fe5209a44ebb45065910a6b61ea47dc831c1576e7070be7b0488",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E8%96%AF"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E8%96%AF"
+        ]
+      ],
+      "atDraw": "WaniKani teaches 署 through its government-office sense; Manabi uses signature in the potato scene. A signature on a delivery of distinctive tubers can link the cue to an observable action while keeping this word separate from the stand-alone component lesson.",
+      "otherReferences": [
+        "https://www.wanikani.com/kanji/%E7%BD%B2"
+      ]
+    },
+    "槙": {
+      "priorRevision": "04e33c3e141dfdb99b9d29372e52637b5066247536825ea72c66be63c201770f",
+      "approvedRevision": "bcc3ae1b48cf44359b643a02d9dc1663946e4fe09fe0b0cdb7b3d552b441ecdd",
+      "decision": "revise",
+      "fingerprint": "5cdb5fe1bcfb07a9b5b2c6ba73ddeee98c4149ba04ecbe411aa16396e941c820",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E6%A7%99"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E6%A7%99"
+        ]
+      ]
+    },
+    "殷": {
+      "priorRevision": "1cd8581ada0ce998cd0958546b2c6b6de35d7cb4e341d77c6a6a529a4f199a21",
+      "approvedRevision": "18f180a124766c9466f179f0f7bc7d90efb865870d1644351d341b128387e0d0",
+      "decision": "revise",
+      "fingerprint": "a273bd2c1959fd119ae18bf58961abcd833e182e9b66eeaf5713326e3719d66b",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E6%AE%B7"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E6%AE%B7"
+        ]
+      ]
+    },
+    "畦": {
+      "priorRevision": "b359a9d0f54643f64970d53a113578c19ad2e85ec539d889d7d00f9a1be59407",
+      "approvedRevision": "fa267a0bf55ca5ac6dff6372b81998f6435931d673e9001bd5590cab4a6b8e09",
+      "decision": "revise",
+      "fingerprint": "ab46318e638e9072ea2234b68b5985d4284754a3613a6037e147f9eff1e122a5",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E7%95%A6"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E7%95%A6"
+        ]
+      ],
+      "atDraw": "The border locates a paddy ridge, but decorative square-jewel tiles do not explain its shape or purpose. Let the narrow raised boundary keep water in one rice field or support somebody walking above the water.",
+      "otherReferences": [
+        "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/07566.svg"
+      ]
+    },
+    "梃": {
+      "priorRevision": "fb1efb9a030d9b0096252ad4ea4d9edde12bab48aee58b1c0a49a5814da7e8b9",
+      "approvedRevision": "b0231b5d406517484528759f10152fb5068289aa358b7a55418b253a4ef108fd",
+      "decision": "revise",
+      "fingerprint": "a2ac543c8da5522a7672e11a0025fb2ddd2d3d4719953730fdbc9c6775c218a9",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E6%A2%83"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E6%A2%83"
+        ]
+      ],
+      "atDraw": "WaniKani’s public court lesson for 廷 establishes a component comparison. Manabi’s prying action is a good lever cue, though the object called a court slab is vague. Name the thing stuck and let it move around the fulcrum.",
+      "otherReferences": [
+        "https://www.wanikani.com/kanji/%E5%BB%B7"
+      ]
+    },
+    "鵠": {
+      "priorRevision": "6fd590175cc6481166f6b51edfe200b22130f6e10f38b30d7150890b7f8bec82",
+      "approvedRevision": "6fd590175cc6481166f6b51edfe200b22130f6e10f38b30d7150890b7f8bec82",
+      "decision": "retain",
+      "rationale": "The shape of the neck distinguishes the swan.",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E9%B5%A0"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E9%B5%A0"
+        ]
+      ],
+      "atDraw": "The public component lessons identify a bird and an act of declaring. The Manabi curve of the neck is helpful, but the verb tell means discern here. Have a witness identify an actual swan aloud from a recognizable combination of traits.",
+      "otherReferences": [
+        "https://www.wanikani.com/kanji/%E9%B3%A5",
+        "https://www.wanikani.com/kanji/%E5%91%8A"
+      ]
+    },
+    "庚": {
+      "priorRevision": "d299efd7be4e281edf3296392012d6a2180a398f5e046ab92387f70724c03375",
+      "approvedRevision": "6f6cf4f96bffe40b6b822a917c026876bfc23e7d5338db3872f9a6095ae3428c",
+      "decision": "revise",
+      "fingerprint": "d3714d10f5b842533ae5fab8e83acb79b8007b309ae72e84df9ef0f611115f9a",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E5%BA%9A"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E5%BA%9A"
+        ]
+      ],
+      "atDraw": "The seven notches give an independent ordinal cue. A calendar list or ordered signs would explain why the number is calendrical, just as the birth-year clue does in 辰.",
+      "otherReferences": [
+        "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/05e9a.svg"
+      ]
+    },
+    "奕": {
+      "priorRevision": "37584ae0e5e2aa5499ae29d8a5dac7cba3a47bffc288b19acbd5da18ae3b8053",
+      "approvedRevision": "381328f94731fa839871d7a6ea5ff17ade13bb4e0c2d7f0b1f8e0b7bae7839a4",
+      "decision": "revise",
+      "fingerprint": "ef47eebedff62149e19b332ba1da59a98dd2987a4074658d66f05396773a449c",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E5%A5%95"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E5%A5%95"
+        ]
+      ]
+    },
+    "痰": {
+      "priorRevision": "1ec276917fa4c34aca81c22bfd1f73ae22bf3a43c1ecea3ee2c1281b572609fa",
+      "approvedRevision": "1ec276917fa4c34aca81c22bfd1f73ae22bf3a43c1ecea3ee2c1281b572609fa",
+      "decision": "retain",
+      "rationale": "The burning sensation leads to the material coughed up.",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E7%97%B0"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E7%97%B0"
+        ]
+      ]
+    },
+    "瑣": {
+      "priorRevision": "7581fcec18896c591946bc80e88195f334958ceb4b532cd1b1faf2d63273d577",
+      "approvedRevision": "7581fcec18896c591946bc80e88195f334958ceb4b532cd1b1faf2d63273d577",
+      "decision": "retain",
+      "rationale": "The tiny fragment and enclosing shell supply a scale comparison.",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E7%91%A3"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E7%91%A3"
+        ]
+      ]
+    },
+    "惟": {
+      "priorRevision": "def98ac869207b06d6d3a1337e324af219938e54759448265a649703faf6e22e",
+      "approvedRevision": "cb64e9aec8c8c47b145f8399ac4533320ea9e15ef6a09c66e647fb6e730c90fb",
+      "decision": "revise",
+      "fingerprint": "0053498befa0f990138d248a41f82d07dae0f6f330ef7b636bc581ecef8c604f",
+      "wanikani": [
+        "missing_exact_page",
+        "https://www.wanikani.com/kanji/%E6%83%9F"
+      ],
+      "kanjiDamage": [
+        [
+          "no_exact_index_or_search_result",
+          "https://www.kanjidamage.com/kanji/search?q=%E6%83%9F"
+        ]
+      ]
+    }
+  },
+  "related": {
+    "恋": {
+      "priorRevision": "f46ce4677edf6be185650ed2b8fa1fd98d6206cc5d14ca3139c90a8a4c2adbf8",
+      "approvedRevision": "e50db828820166c129503d9eb94a9cf980f4f7f7371596fe53d392f305bdcbb4",
+      "decision": "revise",
+      "fingerprint": "c94830039c558d4b7cd67c2a5c138bba7e9a2cf2645c19b84cbe762da72901bb",
+      "reason": "Shared visual nickname"
+    },
+    "蛮": {
+      "priorRevision": "aff9fcf7af1d833890145af41ed2963efe1678d3c387bfb5fc07b429b81c1bf4",
+      "approvedRevision": "cab7712d3a888dc8ca7e3c48947d2df2ba74865f23e109d6575aebd547937de5",
+      "decision": "revise",
+      "fingerprint": "5b794464f207a35d947f04b9645b69ee0346c79b366e08c2cc4f8f10443cc7bf",
+      "reason": "Shared visual nickname"
+    },
+    "湾": {
+      "priorRevision": "5ca6705786e6d3739bf0b287d85e4d60f8189856d4a2571c22cdc86bb3dc028d",
+      "approvedRevision": "91460544d90bc59562ec314234239aea0e552bb47d0ff73811205723dab5cb30",
+      "decision": "revise",
+      "fingerprint": "911dc8a115b665664d6693b6469d17effd5fb4225296bfe0efd6e81e55c5bbf8",
+      "reason": "Shared visual nickname"
+    },
+    "変": {
+      "priorRevision": "264b81839ee7839510352bcd34d985a1dc68da12b3e92b4472d0ee057f023766",
+      "approvedRevision": "14ea9d2632b8192577d66fad8da65390c9a5f7a7d8206fc4d0500cc96d4a0532",
+      "decision": "revise",
+      "fingerprint": "92a7ffc40f613349c746062d2e2e9f0fc2a0c9fc8cb6fdb323a910f971914797",
+      "reason": "Shared visual nickname"
+    },
+    "跡": {
+      "priorRevision": "13fdbee046a4535fe8af4069e3c70fe4d50f268b55fac26f7a6be9d2b3b912bb",
+      "approvedRevision": "cb057dba8d71ac8b1ba3779b14c85952400866338e7f69b7a6104032158ed3b7",
+      "decision": "revise",
+      "fingerprint": "c0c5337af450d96786dea9d17f39ef237d1cf927b44197c8266457bbb601341e",
+      "reason": "Shared visual nickname"
+    },
+    "彩": {
+      "priorRevision": "da8d698c2b8f3f2ff9a97277d298ad49653bc8fe0f4aa40433df624477afc0fa",
+      "approvedRevision": "cc94d5e394b7856a746da086106f59e86a7fb14cbd501f19564dd00e51f26a22",
+      "decision": "revise",
+      "fingerprint": "9d153d9aa0ad33951bff68c1061170347e206460e053ad5dbfda52eb701cc478",
+      "reason": "Shared visual nickname"
+    },
+    "菜": {
+      "priorRevision": "8ee48f55c5d350ebfc939d105da58d7e0877a629d464b2c9e0c8f0f592547a8b",
+      "approvedRevision": "e6bf5d85c62a2b8c6e58d37d66d7eddb8e46ba2e8d0d11a7698932a109596478",
+      "decision": "revise",
+      "fingerprint": "b22c4aeae0d69ae4b4a7447280fd92dc259891b291c746ef3c316df6ab79d701",
+      "reason": "Shared visual nickname"
+    },
+    "薄": {
+      "priorRevision": "edcbe0c95efaee7afa01bacd02b932be281b9988573544cd03fe71823d660f31",
+      "approvedRevision": "58d7eb69c102813a91c67e53f1c07a3bb9f23a41621e5f17bae6dc48b994a698",
+      "decision": "revise",
+      "fingerprint": "27b0f7462cb622bdb902970e76426624c1eae824f403fdfb5f028d45bda59f55",
+      "reason": "Prior vocabulary review",
+      "vocabulary": {
+        "from": [
+          "軽薄",
+          "けいはく"
+        ],
+        "to": [
+          "希薄",
+          "きはく"
+        ],
+        "reference": "recall-jmdict-qualified-pairs",
+        "entryID": 1591380,
+        "sense": 1,
+        "rationale": "希薄（きはく）, JMdict 1591380 sense 1, explicitly covers rarefied air. The uphill climb and breathlessness now demonstrate that exact use and preserve the ハク reading of the earlier example."
+      }
+    },
+    "福": {
+      "priorRevision": "171a3469bdf1757d3ff6817b4089fb34a00b8d576eb6c18e8e1f8ae4b2fff0cd",
+      "approvedRevision": "171a3469bdf1757d3ff6817b4089fb34a00b8d576eb6c18e8e1f8ae4b2fff0cd",
+      "decision": "retain",
+      "reason": "Prior vocabulary review",
+      "vocabulary": {
+        "from": [
+          "幸福",
+          "こうふく"
+        ],
+        "to": [
+          "祝福",
+          "しゅくふく"
+        ],
+        "reference": "recall-jmdict-qualified-pairs",
+        "entryID": 1337520,
+        "sense": 1,
+        "rationale": "祝福（しゅくふく）, JMdict 1337520 sense 1, includes giving or receiving a blessing in the general sense evoked by the altar offering. It preserves フク and is more directly aligned than the earlier 幸福."
+      }
+    }
+  }
+}

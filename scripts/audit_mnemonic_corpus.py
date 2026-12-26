@@ -46,27 +46,34 @@ def lexical_checks(conn, directory, examples, sound_readings):
     if not selected or not selected.keys() <= examples.keys():
         raise ValueError("missing card examples")
     pairs = {word_key(item) for item in examples.values()}
-    preferred, nonjoyo = {}, {}
+    preferred, december = {}, {}
+    december_refs = set()
     for c, item in selected.items():
         pair = word_key(item)
         locator = str(item["entryID"]), item["sense"]
-        locators = nonjoyo if item.get("cohort") == "frequent-non-joyo" else preferred
+        locators = preferred
+        if item.get("cohort") == "frequent-non-joyo" or "previous" in item:
+            locators = december
+            december_refs.add(learner_vocabulary.RECALL_JMDICT if "previous" in item
+                              else learner_vocabulary.NONJOYO_JMDICT)
         if word_key(examples[c]) != pair or locators.setdefault(pair, locator) != locator:
             raise ValueError(f"inconsistent example for {c}")
     with gzip.open(directory / INPUTS["compound-jmdict-permitted-pairs"]) as xml:
         allowed = current_pairs(xml, pairs, with_locators=True, preferred_senses=preferred)
     if allowed.keys() != pairs:
         raise ValueError(f"unattested example or sense: {sorted(pairs - allowed.keys())}")
-    if nonjoyo:
+    if december:
         # The October facts establish permitted pairs. Sense numbering belongs to December.
         path = directory / "JMdict_e-2026-12-25.gz"
         with path.open("rb") as stream:
             digest = hashlib.file_digest(stream, "sha256").hexdigest()
-        learner_vocabulary.check_sources(conn, {"sources": {learner_vocabulary.NONJOYO_JMDICT: digest}})
+        learner_vocabulary.check_sources(conn, {"sources": dict.fromkeys(december_refs, digest)})
         with gzip.open(path) as xml:
-            admitted = current_pairs(xml, nonjoyo, with_locators=True, preferred_senses=nonjoyo)
-        if admitted != nonjoyo:
-            raise ValueError(f"unattested non-Jōyō sense: {sorted(nonjoyo.keys() - admitted.keys())}")
+            admitted = current_pairs(xml, december, with_locators=True, preferred_senses=december)
+        if admitted != december:
+            missing = december.keys() - admitted.keys()
+            kind = "recall" if any("previous" in it and word_key(it) in missing for it in selected.values()) else "non-Jōyō"
+            raise ValueError(f"unattested {kind} sense: {sorted(missing)}")
 
     aligned = {}
     with ZipFile(directory / INPUTS["compound-furigana-alignments"]) as archive:
@@ -82,8 +89,12 @@ def lexical_checks(conn, directory, examples, sound_readings):
         raise ValueError(f"missing furigana: {sorted(pairs - aligned.keys())}")
     for c, item in selected.items():
         index, row = aligned[word_key(item)]
-        # Non-Jōyō selections pin normalized fact rows, not raw JmdictFurigana row numbers.
-        if ((item.get("cohort") != "frequent-non-joyo" and index != item["furiganaRow"])
+        # Selections with a factRow pin normalized rows instead of raw archive offsets.
+        if "previous" in item:
+            actual = [(part["ruby"], part.get("rt")) for part in row["furigana"]]
+            if actual != list(zip(item["word"], item["wordReadings"], strict=True)):
+                raise ValueError(f"incorrect recall spans for {c}")
+        if (("factRow" not in item and index != item["furiganaRow"])
                 or reading_offset(row, c, item["targetReading"]) != item["readingOffset"]):
             raise ValueError(f"incorrect furigana for {c}")
     for c, readings in sound_readings.items():
