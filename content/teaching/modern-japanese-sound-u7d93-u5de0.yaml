@@ -1,0 +1,51 @@
+---
+id: modern-japanese-sound-u7d93-u5de0
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-7d93
+  occurrence: kvg:07d93-g2
+revision: 10d522778b2bf01b11be5fe0300464a3328754244712656f876988069eacc00d
+localizedRevision: 1ee80b184100d7f51bd999c529d3888554ead74e00359e352e59621b77f79f1b
+status: approved
+claimText: 巠 signals キョウ in 經, as in 經文.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-7d93
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:07d93-g2
+- reference: cuhk-origin-u7d4c
+  claimField: claimText
+  supportType: historical-component-function
+  selector: character formation and phonetic component
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1251660; keb=經文; reb=きょうもん; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=15323; text=經文; reading=きょうもん; Unicode scalar index=0 (zero-based); ruby=經; rt=きょう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='經']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='キョウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 10d522778b2bf01b11be5fe0300464a3328754244712656f876988069eacc00d
+  sourceRevision: cuhk-lexis-kanji-history:形義通解 HTML table retrieved 2026-12-03; raw-sha256=0b34cb0d853d4e4a5157d947fc76e86381c71946c1d29a11060921dbc0c1abdb;
+    section-sha256=40d753794f663ebd190dcf233b0f07627d035262723a18a9ec0e241e47c865cc:40d753794f663ebd190dcf233b0f07627d035262723a18a9ec0e241e47c865cc|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:b225ed7e3e77fb4c4ad12a7acad180be9a140b4a8a388b465bac35e7e2e5a775
+  rationale: Verified kvg:07d93-g2 (巠, drawingComponent=巠) on non-Joyo no-example card 經 with JMdict 2026-10-31
+    and JmdictFurigana 2026-10-25. 巠 is the historical phonetic component giving the go-on reading キョウ (and kan-on
+    ケイ) in 經 (with 糸), and for the kyūjitai character 經 itself 經文 (きょうもん, traditional spelling of 経文, still seen
+    in Buddhist texts despite low corpus rank) is a real, non-offensive word using the exact キョウ on-reading.

@@ -1,0 +1,49 @@
+---
+id: modern-japanese-sound-u9d6c-u670b
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-9d6c
+  occurrence: kvg:09d6c-g1
+revision: 314dcd1ce441e1ad5fd543f585d823e1d9de0568235228f2e4c5ed6d0ee68a49
+localizedRevision: 6e96a36c630d83741c91ed1669340569dd92a68225bc8de14832a04281b8fcc3
+status: approved
+claimText: 朋 signals ホウ in 鵬, as in 大鵬.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-9d6c
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:09d6c-g1
+- reference: kanjipedia-priority-0006413300-u9d6c
+  claimField: claimText
+  supportType: japanese-dictionary-formation
+  selector: なりたち and 音・意味
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2671810; keb=大鵬; reb=たいほう; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=171793; text=大鵬; reading=たいほう; Unicode scalar index=1 (zero-based); ruby=鵬; rt=ほう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='鵬']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ホウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 314dcd1ce441e1ad5fd543f585d823e1d9de0568235228f2e4c5ed6d0ee68a49
+  sourceRevision: jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjipedia-citation-only:retrieved-2026-12-13:1c0b745d4c2e6b3ed6e8985e620de046d4aadc016429dc307f2b13cca9553f94|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:995153c731a5de645621023fccf51ff433c741d8190cc6fb7a479676d960655a
+  rationale: Verified kvg:09d6c-g1 (朋, drawingComponent=朋) on non-Joyo no-example card 鵬 with JMdict 2026-10-31
+    and JmdictFurigana 2026-10-25. 朋 (*bˤəŋ) is the historical phonetic component giving ホウ in 鵬 (with 鳥), and 大鵬
+    (たいほう, mythical giant bird) is a real, authentic, non-offensive JMdict entry using the exact ホウ on-reading.

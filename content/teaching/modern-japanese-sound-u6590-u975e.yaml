@@ -1,0 +1,51 @@
+---
+id: modern-japanese-sound-u6590-u975e
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-6590
+  occurrence: kvg:06590-g1
+revision: 9c3e8023211a6f97d92622e208687568cb8786d91a3e90880b5507d58caba30f
+localizedRevision: 5e86164203da7b4771e4dd9ff273ffea9fe921a56f3c07df86e9076e62b267de
+status: approved
+claimText: 非 signals ヒ in 斐, as in 有斐閣.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-6590
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:06590-g1
+- reference: kanjipedia-origin-u6590
+  claimField: claimText
+  supportType: japanese-dictionary-formation
+  selector: なりたち and 音・意味
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=5741508; keb=有斐閣; reb=ゆうひかく; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=235445; text=有斐閣; reading=ゆうひかく; Unicode scalar index=1 (zero-based); ruby=斐; rt=ひ
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='斐']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ヒ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 9c3e8023211a6f97d92622e208687568cb8786d91a3e90880b5507d58caba30f
+  sourceRevision: jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjipedia-citation-only:page
+    retrieved 2026-12-04; raw-sha256=c6b0f93198da232a06a831bf89571777bd5fc0042e122bdd6638ff4c21c98828:c6b0f93198da232a06a831bf89571777bd5fc0042e122bdd6638ff4c21c98828|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d7d02c331c5c3dc292522cc617e2c0ae10c6ddf6063f0dfcd59d46058e5b3265
+  rationale: Verified kvg:06590-g1 (非, drawingComponent=非) on non-Joyo no-example card 斐 with JMdict 2026-10-31
+    and JmdictFurigana 2026-10-25. 非 is confirmed as the historical phonetic component giving ヒ in 斐 (with 文), and
+    有斐閣 (ゆうひかく) is a real, active, non-offensive proper noun (major law/academic publisher) using the exact ヒ on-reading,
+    consistent with the repo's 阪/阪神 precedent.

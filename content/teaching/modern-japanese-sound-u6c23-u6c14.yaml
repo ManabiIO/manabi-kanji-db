@@ -1,0 +1,51 @@
+---
+id: modern-japanese-sound-u6c23-u6c14
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-6c23
+  occurrence: kvg:06c23-g1
+revision: d711b7a757a712bb7de55023bf54c2aa4c84f0244101f47b8186b6f2999357a2
+localizedRevision: 87fdef24c201e3ccab2be104254433f5031bf2a3b6951e95784a9fbc3886aa86
+status: approved
+claimText: 气 signals キ in 氣, as in 電氣.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-6c23
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:06c23-g1
+- reference: cuhk-origin-u6c17
+  claimField: claimText
+  supportType: historical-component-function
+  selector: character formation and phonetic component
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1443000; keb=電氣; reb=でんき; applicable sense indices=1,2
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=40778; text=電氣; reading=でんき; Unicode scalar index=1 (zero-based); ruby=氣; rt=き
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='氣']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='キ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: d711b7a757a712bb7de55023bf54c2aa4c84f0244101f47b8186b6f2999357a2
+  sourceRevision: cuhk-lexis-kanji-history:page retrieved 2026-12-04; raw-sha256=b6d6e4b495c49be720eb7ed353fcbb53a1bcd6cc2697680a98c9fe2e1c8bb5f1;
+    section-sha256=8903bc1a41fbdae47884b84b941accfa62fbe3c39b3f152b7f5d9429bc0cb63c:b6d6e4b495c49be720eb7ed353fcbb53a1bcd6cc2697680a98c9fe2e1c8bb5f1|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:08d93eefe356a996625340bddbafe2bcac2b662704a65656cde250adbf1e3aff
+  rationale: Verified kvg:06c23-g1 (气, drawingComponent=气) on non-Joyo no-example card 氣 with JMdict 2026-10-31
+    and JmdictFurigana 2026-10-25. 气 is the historical phonetic component giving キ in 氣 (with 米), and for the kyūjitai
+    character 氣 itself 電氣 (でんき, traditional/outdated spelling of 電気) is a real, non-offensive, widely recognized
+    Japanese form using the exact キ on-reading.

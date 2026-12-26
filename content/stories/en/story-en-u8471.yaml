@@ -5,14 +5,14 @@ subject:
   type: character
   literal: 葱
   codepoint: U+8471
-revision: eb5b25bbdf0cadaf83719151bc9ab7ab6456a3cd464a08afdcdd60afd19bc23a
-localizedRevision: 0c72ec0e8a66c9d86090a649e77955323e33a63bc09002be77ae150341439cfa
+revision: b880151235427c38941d792010ee68ac6b7cad22e8bd77490e4de6407f396b84
+localizedRevision: 97d828c813c5be88d1f187719dd93cdbba72563e643c1b31af8b4082e1fd83e2
 status: approved
-claimText: In my rush I snip grass. My heart sinks. Where’s that sharp Welsh onion smell?
+claimText: Hollow grass swells beside a scallion into a pungent Welsh onion.
 targetLanguage: ja
 locale: en
 author:
-  name: OpenAI Codex editorial agent (/root)
+  name: Antigravity editorial author
   type: agent
   recordedAt: '2026-12-26'
 license: CC-BY-SA-4.0
@@ -28,20 +28,16 @@ evidence:
 - reference: kanjivg-8471
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:08471-g3; strokes=kvg:08471-s4,kvg:08471-s5,kvg:08471-s6,kvg:08471-s7,kvg:08471-s8
-- reference: kanjivg-8471
-  claimField: story.occurrences[2]
-  supportType: exact-component-occurrence
-  selector: kvg:08471-g6; strokes=kvg:08471-s10,kvg:08471-s11,kvg:08471-s12,kvg:08471-s9
+  selector: kvg:08471-g2; strokes=kvg:08471-s10,kvg:08471-s11,kvg:08471-s12,kvg:08471-s4,kvg:08471-s5,kvg:08471-s6,kvg:08471-s7,kvg:08471-s8,kvg:08471-s9
 translationOf: null
 review:
   state: approved
-  reviewer: OpenAI Codex independent review agent (/root/comparative_dec25)
+  reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-26'
-  claimRevision: eb5b25bbdf0cadaf83719151bc9ab7ab6456a3cd464a08afdcdd60afd19bc23a
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06e9a03cda8eb542dc809049741b3a303bc101309cb660f522654e360e1ff943|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06e9a03cda8eb542dc809049741b3a303bc101309cb660f522654e360e1ff943|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06e9a03cda8eb542dc809049741b3a303bc101309cb660f522654e360e1ff943
-  rationale: The rush explains grabbing grass, and the missing sharp onion smell explains the cook’s sinking
-    heart.
+  claimRevision: b880151235427c38941d792010ee68ac6b7cad22e8bd77490e4de6407f396b84
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06e9a03cda8eb542dc809049741b3a303bc101309cb660f522654e360e1ff943|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:06e9a03cda8eb542dc809049741b3a303bc101309cb660f522654e360e1ff943
+  rationale: Pairs bound `grass` and `scallion` cleanly with hollow pungent imagery that distinguishes `Welsh onion`
+    in 11 crisp words.
 story:
   locale: en
   originality: original
@@ -50,18 +46,13 @@ story:
   occurrences:
   - structure: kv-8471
     occurrence: kvg:08471-g1
-    labelClaim: visual-u8279-grass
     authoredForm: 艹
+    labelClaim: visual-u8279-grass
     crosswalk: null
   - structure: kv-8471
-    occurrence: kvg:08471-g3
-    labelClaim: visual-u5306-rush
-    authoredForm: 匆
-    crosswalk: null
-  - structure: kv-8471
-    occurrence: kvg:08471-g6
-    labelClaim: visual-u5fc3-heart
-    authoredForm: 心
+    occurrence: kvg:08471-g2
+    authoredForm: 怱
+    labelClaim: visual-u6031-scallion
     crosswalk: null
   fiction: true
-  textRevision: 0c72ec0e8a66c9d86090a649e77955323e33a63bc09002be77ae150341439cfa
+  textRevision: 97d828c813c5be88d1f187719dd93cdbba72563e643c1b31af8b4082e1fd83e2
