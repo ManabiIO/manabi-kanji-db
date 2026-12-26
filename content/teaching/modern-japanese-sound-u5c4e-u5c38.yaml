@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u5c4e-u5c38
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-5c4e
+  occurrence: kvg:05c4e-g1
+revision: 0a9a44de9b635e0d8437a74e44f954c183bd8974c19b6ba56b5c7b18a9dbeef8
+localizedRevision: bbecd7442eb933c1d69fcc5f10e114baa33f329b645ea2319fe5d817c2fc5798
+status: approved
+claimText: 尸 signals シ in 屎, as in 屎尿.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-5c4e
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:05c4e-g1
+- reference: wikt-origin-93412448-1fa763b07887
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 屎; phonetic=尸
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1566370; keb=屎尿; reb=しにょう; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=56974; text=屎尿; reading=しにょう; Unicode scalar index=0 (zero-based); ruby=屎; rt=し
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='屎']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='シ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 0a9a44de9b635e0d8437a74e44f954c183bd8974c19b6ba56b5c7b18a9dbeef8
+  sourceRevision: enwiktionary-glyph-origin:93412448:1fa763b078875dd9351878cf39cfc9d812d657212625e218900c7aa94ffb7d02|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a6a2ebd472b78501c3b681c547040d83b6d5fd326dc2c2471885c6e3a41cee43
+  rationale: Wiktionary marks 尸 as phonetic (c1=p, ls2=psc) in 屎; both share シ, and 屎尿 is a standard, non-offensive
+    clinical/municipal Japanese term.

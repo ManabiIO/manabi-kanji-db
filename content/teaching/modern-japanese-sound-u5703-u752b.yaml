@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u5703-u752b
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-5703
+  occurrence: kvg:05703-g2
+revision: a5154e32ad52359508ae3e3a35e0096426534eae533f32a7281e11b28fdabfe4
+localizedRevision: 1efed22458ec0a918329d09451beb1eaf257183b2f9570940cdb6b0094786a2c
+status: approved
+claimText: 甫 signals ホ in 圃, as in 圃場.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-5703
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:05703-g2
+- reference: wikt-origin-93447707-e01efa171f4b
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 圃; phonetic=甫
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2034240; keb=圃場; reb=ほじょう; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=115411; text=圃場; reading=ほじょう; Unicode scalar index=0 (zero-based); ruby=圃; rt=ほ
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='圃']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ホ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: a5154e32ad52359508ae3e3a35e0096426534eae533f32a7281e11b28fdabfe4
+  sourceRevision: enwiktionary-glyph-origin:93447707:e01efa171f4bb6ea5d4773a3a40fb948a60a7f7857b7c8251698a047e7207263|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:aa81c87c8d75d5792cfc0eb076029a4e32b3b601afde6b62860128b966d6ab9a
+  rationale: Wiktionary marks 甫 as phonetic (c2=p, ls=psc) in 圃; both share ホ, and 圃場 is a standard modern agricultural
+    Japanese term.

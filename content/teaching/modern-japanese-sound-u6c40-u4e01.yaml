@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u6c40-u4e01
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-6c40
+  occurrence: kvg:06c40-g2
+revision: 071e1d52e82e1c6164952c9b8b04f7f26a827530418e3cf3bd52506e63f47a75
+localizedRevision: 0c8738fe386d05c728430472d8b9cb1b14d3b124b0511e5e3379f05f6ccbf491
+status: approved
+claimText: 丁 signals テイ in 汀, as in 長汀曲浦.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-6c40
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:06c40-g2
+- reference: wikt-origin-87588620-ee4e10ba8d15
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 汀; phonetic=丁
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2050320; keb=長汀曲浦; reb=ちょうていきょくほ; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=117235; text=長汀曲浦; reading=ちょうていきょくほ; Unicode scalar index=1 (zero-based); ruby=汀; rt=てい
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='汀']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='テイ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 071e1d52e82e1c6164952c9b8b04f7f26a827530418e3cf3bd52506e63f47a75
+  sourceRevision: enwiktionary-glyph-origin:87588620:ee4e10ba8d150457939ffb1bb3054c36cb00574cd8deb7501aa90d6ff271a865|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:acdbe8fdd4f4fd806620bea0391aa1638c1d155fff54cf0bd5b6dd7a27a01432
+  rationale: Wiktionary marks 丁 as phonetic (c2=p, ls=psc) in 汀; both share modern ja_on テイ, as in the standard
+    compound 長汀曲浦 (ちょうていきょくほ).

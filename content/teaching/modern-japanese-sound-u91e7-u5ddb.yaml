@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u91e7-u5ddb
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-91e7
+  occurrence: kvg:091e7-g2
+revision: 5322afe61d6957f2604d62de1906dd8b9a2aee5f472e23084838d62863606d4c
+localizedRevision: 51663a98407b24a76e0fe18a71361380bf0504934ae76c2ca4858c8120f33f7d
+status: approved
+claimText: 巛 signals セン in 釧, as in 腕釧.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-91e7
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:091e7-g2
+- reference: wikt-origin-93445425-24b976e4141c
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 釧; phonetic=巛
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2858280; keb=腕釧; reb=わんせん; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=217312; text=腕釧; reading=わんせん; Unicode scalar index=1 (zero-based); ruby=釧; rt=せん
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='釧']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='セン']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 5322afe61d6957f2604d62de1906dd8b9a2aee5f472e23084838d62863606d4c
+  sourceRevision: enwiktionary-glyph-origin:93445425:24b976e4141c86616ed51bd82844093b784a29ffaf55219965d1c4dc34d50f85|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7409dc65a3a69c4dbb27631044757a7f1b163477752458a9868a0bb5c4e9d134
+  rationale: Wiktionary marks 川 (canonical variant 巛) as phonetic (c2=p, ls=psc) in 釧; both share on-reading セン,
+    and 腕釧 (わんせん) is a real art-history term.

@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u6f13-u79bb
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-6f13
+  occurrence: kvg:06f13-g2
+revision: c3bfdd5b83c3fddb2fc49abcf1e4ea4213eb0509f3de7599a03c340760075bad
+localizedRevision: 8cdaa1bc2791845ff0f05097a115571cf2942ae056943c4ceb7256eb718e7bec
+status: approved
+claimText: 离 signals リ in 漓, as in 淋漓.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-6f13
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:06f13-g2
+- reference: wikt-origin-93449541-d0d367550364
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 漓; phonetic=离
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1838630; keb=淋漓; reb=りんり; applicable sense indices=1,2
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=96252; text=淋漓; reading=りんり; Unicode scalar index=1 (zero-based); ruby=漓; rt=り
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='漓']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='リ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: c3bfdd5b83c3fddb2fc49abcf1e4ea4213eb0509f3de7599a03c340760075bad
+  sourceRevision: enwiktionary-glyph-origin:93449541:d0d367550364008be0dcc0b3fa0906eaf3cf7d66326b8ef64692d961c928bb62|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d9146bc1827d5d4f62a735979ce9e8e0d9947421aaf840b127c25a25d52d12b8
+  rationale: Wiktionary marks 离 as phonetic (c2=p, ls=psc) in 漓; both share modern ja_on リ, as in the standard compound
+    淋漓 (りんり).

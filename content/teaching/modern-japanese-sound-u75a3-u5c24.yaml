@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u75a3-u5c24
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-75a3
+  occurrence: kvg:075a3-g2
+revision: aab05ea1d0c807165f9607e88fcca02e5e8d7b19c578848b113e6badf9ef3ee2
+localizedRevision: f9df9a37db704e6ad7977083bd7fa34dcd0792a7309229af16fbbdca50524d60
+status: approved
+claimText: 尤 signals ユウ in 疣, as in 疣贅.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-75a3
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:075a3-g2
+- reference: wikt-origin-93449957-9660bf36c844
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 疣; phonetic=尤
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2455150; keb=疣贅; reb=ゆうぜい; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=153935; text=疣贅; reading=ゆうぜい; Unicode scalar index=0 (zero-based); ruby=疣; rt=ゆう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='疣']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ユウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: aab05ea1d0c807165f9607e88fcca02e5e8d7b19c578848b113e6badf9ef3ee2
+  sourceRevision: enwiktionary-glyph-origin:93449957:9660bf36c8448adff50131a6e11d2e1da580ea6fd7d1a093ef4dd3a0cbbb0a74|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a5406ee0ad5d7ca13ab6ba0516c31ecfc1348dd86febff55af7f0ff58bf0cf9f
+  rationale: Wiktionary marks 尤 as phonetic (c2=p, ls=psc) in 疣; both share modern ja_on ユウ, as in the standard
+    medical term 疣贅 (ゆうぜい).

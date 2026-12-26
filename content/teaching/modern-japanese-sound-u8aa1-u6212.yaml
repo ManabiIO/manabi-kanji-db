@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u8aa1-u6212
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-8aa1
+  occurrence: kvg:08aa1-g3
+revision: 31d3cc07cf3de11a8ef59e8cbc21ee3d756035aeaa6549a8772de9e9e3c26b7e
+localizedRevision: a47f8af2239bc3c361bec12fff6a40481860155689d7175eeabe78c8ff0ae174
+status: approved
+claimText: 戒 signals カイ in 誡, as in 訓誡.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-8aa1
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:08aa1-g3
+- reference: wikt-origin-93444905-8b5305305d93
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 誡; phonetic=戒
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1247400; keb=訓誡; reb=くんかい; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=14837; text=訓誡; reading=くんかい; Unicode scalar index=1 (zero-based); ruby=誡; rt=かい
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='誡']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='カイ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 31d3cc07cf3de11a8ef59e8cbc21ee3d756035aeaa6549a8772de9e9e3c26b7e
+  sourceRevision: enwiktionary-glyph-origin:93444905:8b5305305d93c1e7660cbfbe271ceb98ef7eb09e5bba7ad9409b8379188fc308|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:682a360d3f5077cfb2efef51e997d4d08b9faedc3da2ba9e24a633501a7cef78
+  rationale: Wiktionary marks 戒 as phonetic (c2=p, ls2=psc) in 誡; both share on-reading カイ, and 訓誡 (くんかい) is a standard
+    formal word for admonition.

@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u6b3d-u91d1
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-6b3d
+  occurrence: kvg:06b3d-g1
+revision: c3d363dcd0cdca0eedfc8a3f6ea066ca20157866cad6f10055483e53e42939dd
+localizedRevision: 9831ab5385c477c3c0076015b40d7d0ddd70a1f6ac49269deed7c975f26c4712
+status: approved
+claimText: 金 signals キン in 欽, as in 欽定.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-6b3d
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:06b3d-g1
+- reference: wikt-origin-93444272-778c98b071ff
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 欽; phonetic=金
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1241430; keb=欽定; reb=きんてい; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=14011; text=欽定; reading=きんてい; Unicode scalar index=0 (zero-based); ruby=欽; rt=きん
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='欽']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='キン']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: c3d363dcd0cdca0eedfc8a3f6ea066ca20157866cad6f10055483e53e42939dd
+  sourceRevision: enwiktionary-glyph-origin:93444272:778c98b071ffba6149bf801b9c286677fd69913f6535f728dbd44dcff374e927|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ed1e0cf69ee5b9925c1ebe60090c6d6b67a8efbb367391e51c80de0d04fa0acb
+  rationale: Wiktionary marks 金 as phonetic (c1=p, ls=psc) in 欽; both share キン, and 欽定 is a real, ranked standard
+    historical/legal Japanese word.

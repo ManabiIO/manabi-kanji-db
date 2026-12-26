@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u67f5-u518a
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-67f5
+  occurrence: kvg:067f5-g2
+revision: d3f43f05c9e9d872772aaff27822e62f5d140fcc3bd8840d79bdd9cc0e5b1565
+localizedRevision: da8a7f27ba4d9368098c0d365cf7436f0a1958d0702d2339ccbff6626fd600f0
+status: approved
+claimText: 冊 signals サク in 柵, as in 柵.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-67f5
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:067f5-g2
+- reference: wikt-origin-93531027-20053a35f285
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 柵; phonetic=冊
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1298250; keb=柵; reb=さく; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=21468; text=柵; reading=さく; Unicode scalar index=0 (zero-based); ruby=柵; rt=さく
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='柵']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='サク']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: d3f43f05c9e9d872772aaff27822e62f5d140fcc3bd8840d79bdd9cc0e5b1565
+  sourceRevision: enwiktionary-glyph-origin:93531027:20053a35f2852b1bd5635c885c834a25c3d559ff7a4a83d891ff8a514db24e07|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:eb933c87570bc4ed42b0d84c4427f45ba1a42691f01aeed0b91d3f9f2b89ce41
+  rationale: Wiktionary marks 冊 as phonetic (c2=p, ls=psc) in 柵 citing Digital Shinjigen 2017; both share サク, and
+    柵 is a common modern Japanese word.

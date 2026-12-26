@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u5c6c-u8700
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-5c6c
+  occurrence: kvg:05c6c-g5
+revision: b48ec81c8df19e3b329f7cbbe7f0f716509a7e98a9b13c7642f96bfdc7d26ec1
+localizedRevision: c8b735ece53dc452347b8c38386d779b25b9c65e98581bb51c380d3e19225af3
+status: approved
+claimText: 蜀 signals ゾク in 屬, as in 卑屬.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-5c6c
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:05c6c-g5
+- reference: wikt-origin-93737633-5d06359911c2
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 屬; phonetic=蜀
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1601840; keb=卑屬; reb=ひぞく; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=65487; text=卑屬; reading=ひぞく; Unicode scalar index=1 (zero-based); ruby=屬; rt=ぞく
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='屬']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ゾク']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: b48ec81c8df19e3b329f7cbbe7f0f716509a7e98a9b13c7642f96bfdc7d26ec1
+  sourceRevision: enwiktionary-glyph-origin:93737633:5d06359911c2a48fd7b9ef0f15b26d5d8ea23e0c8bb04700909b34be83b1f379|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:38c1a3497bc8ecc33be2a1da8ae7621a795508f85b334b0b79b4282b1d6f759c
+  rationale: Wiktionary marks 蜀 as phonetic (c2=p, ls=psc), ゾク is a genuine shared ja_on reading, and 卑屬 (standard
+    legal term 卑属, here in traditional form matching 屬) is a recognizable modern Japanese word.

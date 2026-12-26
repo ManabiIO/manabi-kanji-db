@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u91c9-u7531
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-91c9
+  occurrence: kvg:091c9-g4
+revision: 5838b7a864fb8f59fc60ccc089634c6468c87e1f3f547c1fd568a676a4af5509
+localizedRevision: 82e9546c47bf69c1c368cbf07ad9798cd605d875047ca4881e5907c5917c3b18
+status: approved
+claimText: 由 signals ユウ in 釉, as in 施釉.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-91c9
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:091c9-g4
+- reference: wikt-origin-93444489-e0849a1ec8cd
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 釉; phonetic=由
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2701780; keb=施釉; reb=せゆう; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=174722; text=施釉; reading=せゆう; Unicode scalar index=1 (zero-based); ruby=釉; rt=ゆう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='釉']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ユウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 5838b7a864fb8f59fc60ccc089634c6468c87e1f3f547c1fd568a676a4af5509
+  sourceRevision: enwiktionary-glyph-origin:93444489:e0849a1ec8cd6c44b823f4f2f77d583383c5ba78c6ab53d5f5a05a21882f6947|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3d019f21215fdc1e23bdca4fa5b39627032ea9089682295013a4f9765e341141
+  rationale: Wiktionary marks 由 as phonetic (c2=p, ls=psc) in 釉; both share on-reading ユウ, and 施釉 (せゆう) is a standard
+    modern ceramics term.

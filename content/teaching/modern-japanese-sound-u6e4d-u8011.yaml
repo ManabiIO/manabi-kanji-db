@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u6e4d-u8011
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-6e4d
+  occurrence: kvg:06e4d-g2
+revision: e01d5f1ec57eeb60e64c08ff6956f5490bb489df6fadae167f1b476b6eee00cf
+localizedRevision: b3a156499da94d531b3f7c1729e00cbc86e398bede2516f6be280e702fbd43b4
+status: approved
+claimText: 耑 signals タン in 湍, as in 急湍.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-6e4d
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:06e4d-g2
+- reference: wikt-origin-90504212-949617f662c8
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 湍; phonetic=耑
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2872657; keb=急湍; reb=きゅうたん; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=231116; text=急湍; reading=きゅうたん; Unicode scalar index=1 (zero-based); ruby=湍; rt=たん
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='湍']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='タン']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: e01d5f1ec57eeb60e64c08ff6956f5490bb489df6fadae167f1b476b6eee00cf
+  sourceRevision: enwiktionary-glyph-origin:90504212:949617f662c82e6f630b5fe87886528aef39f565d62efb411bb4266283a3516d|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5d148a6bd24f33ae695ccb35c8a7519c6649bce1b5c980c67f6a7e2bd9f83881
+  rationale: Wiktionary marks 耑 as phonetic (c2=p, ls=psc) in 湍; both share modern ja_on タン, as in the standard
+    compound 急湍 (きゅうたん).

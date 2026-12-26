@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u73b3-u4ee3
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-73b3
+  occurrence: kvg:073b3-g2
+revision: 944fe0b8804bc6db4551f264f3a9a3f96a062319c2334ea66f5d4714452c3f3a
+localizedRevision: 3914d99ef109e76f578b5cddd75cd9620ef8030f7a95daa1fa155e34ddc5124c
+status: approved
+claimText: 代 signals タイ in 玳, as in 玳瑁.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-73b3
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:073b3-g2
+- reference: wikt-origin-93444735-68933418286c
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 玳; phonetic=代
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1569390; keb=玳瑁; reb=たいまい; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=57482; text=玳瑁; reading=たいまい; Unicode scalar index=0 (zero-based); ruby=玳; rt=たい
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='玳']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='タイ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 944fe0b8804bc6db4551f264f3a9a3f96a062319c2334ea66f5d4714452c3f3a
+  sourceRevision: enwiktionary-glyph-origin:93444735:68933418286c9c1dfddc8d5b720eea239f7e36f9af50acf3c60bf75ff6850504|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8a740309d14a5d982d37b59c95bd81df11dcabe3507e0d805418d1b0bd3dfbd4
+  rationale: Wiktionary marks 代 as phonetic (c2=p, ls=psc) in 玳; both share modern ja_on タイ, as in the standard
+    word 玳瑁 (たいまい).

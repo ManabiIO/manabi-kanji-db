@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u5283-u756b
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-5283
+  occurrence: kvg:05283-g1
+revision: 438e404ee5ac19ecaa7210a38e16be473ea0ec65c9041eac85b79ca2157d4bf7
+localizedRevision: 856ae9f79a917d31426d636b460a18dd47ade88b2d9097015c6bc0dbb40bdcb1
+status: approved
+claimText: 畫 signals カク in 劃, as in 劃.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-5283
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:05283-g1
+- reference: wikt-origin-93378394-cf5617f9f967
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 劃; phonetic=畫
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1197050; keb=劃; reb=かく; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=8284; text=劃; reading=かく; Unicode scalar index=0 (zero-based); ruby=劃; rt=かく
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='劃']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='カク']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 438e404ee5ac19ecaa7210a38e16be473ea0ec65c9041eac85b79ca2157d4bf7
+  sourceRevision: enwiktionary-glyph-origin:93378394:cf5617f9f967885baea9a43e3c21eebf75bb1476a93e6d50cf13541cbbea5417|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:86b92140cf3d0094ecaa7c0950f073cda44643cdd9eb9bfe3c49f0ccc83a7cfb
+  rationale: Wiktionary marks 畫 as phonetic (c1=p, ls=psc) in 劃; both share カク, and 劃 is a real, ranked standard
+    Japanese word.

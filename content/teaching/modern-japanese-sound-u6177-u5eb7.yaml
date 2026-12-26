@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u6177-u5eb7
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-6177
+  occurrence: kvg:06177-g2
+revision: 5454c75099a1cad6b0989e56a926886cb3135bf70b3192758b8bd19ca8404a2c
+localizedRevision: b77e522f03362f5a9ec972185dc42e9214bf94038c6c21708dc9b29ca1c3e0c8
+status: approved
+claimText: 康 signals コウ in 慷, as in 悲憤慷慨.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-6177
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:06177-g2
+- reference: wikt-origin-80117311-0fc2ba75755c
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 慷; phonetic=康
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1483330; keb=悲憤慷慨; reb=ひふんこうがい; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=46083; text=悲憤慷慨; reading=ひふんこうがい; Unicode scalar index=2 (zero-based); ruby=慷; rt=こう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='慷']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='コウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 5454c75099a1cad6b0989e56a926886cb3135bf70b3192758b8bd19ca8404a2c
+  sourceRevision: enwiktionary-glyph-origin:80117311:0fc2ba75755c496565295522fa18cd5c314b46ab77f3cf390f624a78bc20a329|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:170be9f3f21a101dd42984ab1737b473a1240ee6ee3f954546af3de6c6fb5a82
+  rationale: Wiktionary marks 康 as phonetic (c2=p, ls=psc) in 慷; both share コウ, and 悲憤慷慨 is a well-known modern
+    yojijukugo.

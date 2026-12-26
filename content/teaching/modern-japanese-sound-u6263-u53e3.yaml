@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u6263-u53e3
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-6263
+  occurrence: kvg:06263-g2
+revision: 627826148000c5c88f42a3bf84aecaae615398ca3ddece8a6b8366ce1f54da94
+localizedRevision: bc7e0376fb9306b3dc2f239e7f4078512b9f27fc78c2cf7950b85ba22046eb59
+status: approved
+claimText: 口 signals コウ in 扣, as in 扣除.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-6263
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:06263-g2
+- reference: wikt-origin-93377642-db0c80827e96
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 扣; phonetic=口
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1279080; keb=扣除; reb=こうじょ; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=18985; text=扣除; reading=こうじょ; Unicode scalar index=0 (zero-based); ruby=扣; rt=こう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='扣']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='コウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 627826148000c5c88f42a3bf84aecaae615398ca3ddece8a6b8366ce1f54da94
+  sourceRevision: enwiktionary-glyph-origin:93377642:db0c80827e96156f9cb67c5016887579f32922d1658e443a515f73d03ef7b55a|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ddda897659e6043c88e90b10de2b93dbff5c07ce0513a0d826ec038c8e4c4a08
+  rationale: Wiktionary marks 口 as phonetic (c2=p, ls=psc) in 扣; both share コウ, and 扣除 is a real, ranked standard
+    Japanese term (variant of 控除).

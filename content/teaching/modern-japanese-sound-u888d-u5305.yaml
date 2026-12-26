@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u888d-u5305
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-888d
+  occurrence: kvg:0888d-g2
+revision: bc3e85b018936680f604ae6749f0d15687aa960341002448d2f335fec83abb4a
+localizedRevision: b66c11b89edcc81c45871ab1c994712eac149cd92abd75f1e5f02b568a46eae4
+status: approved
+claimText: 包 signals ホウ in 袍, as in 袍.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-888d
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:0888d-g2
+- reference: wikt-origin-93444016-f5a8aea3a26c
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 袍; phonetic=包
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2180310; keb=袍; reb=ほう; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=130979; text=袍; reading=ほう; Unicode scalar index=0 (zero-based); ruby=袍; rt=ほう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='袍']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ホウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: bc3e85b018936680f604ae6749f0d15687aa960341002448d2f335fec83abb4a
+  sourceRevision: enwiktionary-glyph-origin:93444016:f5a8aea3a26c7332b1dc49f6d8e4696a06057769f656af8be28e95ce24239c91|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9d9e84b379da455a71a3018e3db7068a0c08e74f28612bd8d51627f614cb6f48
+  rationale: Wiktionary marks 包 as phonetic (c2=p, ls=psc) in 袍; both share on-reading ホウ, and 袍 (ほう) is a standard
+    historical/clothing term.

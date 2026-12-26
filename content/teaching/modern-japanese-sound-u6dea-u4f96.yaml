@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u6dea-u4f96
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-6dea
+  occurrence: kvg:06dea-g2
+revision: ec41022cd0bca48a461211c89a10a4033b66aa87bb09fe264448bc9b4db98b03
+localizedRevision: d8ba19a12ff7c6077cf22df81d0270ff575c6292abad36068cd4389f2fe8f59d
+status: approved
+claimText: 侖 signals リン in 淪, as in 沈淪.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-6dea
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:06dea-g2
+- reference: wikt-origin-93467032-c21739c4ea07
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 淪; phonetic=侖
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1431820; keb=沈淪; reb=ちんりん; applicable sense indices=1,2
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=39326; text=沈淪; reading=ちんりん; Unicode scalar index=1 (zero-based); ruby=淪; rt=りん
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='淪']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='リン']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: ec41022cd0bca48a461211c89a10a4033b66aa87bb09fe264448bc9b4db98b03
+  sourceRevision: enwiktionary-glyph-origin:93467032:c21739c4ea0704107cfaf06abd32768dfa055cbfde48e173977f3cc9b98a2027|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:762082895aec41c5b1368f5c3693c7062d2354d2f3e24b7f43e47f094eac125b
+  rationale: Wiktionary marks 侖 as phonetic (c2=p, ls=psc) in 淪; both share modern ja_on リン, as in the standard
+    compound 沈淪 (ちんりん).

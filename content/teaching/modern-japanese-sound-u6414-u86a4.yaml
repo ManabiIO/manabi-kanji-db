@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u6414-u86a4
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-6414
+  occurrence: kvg:06414-g2
+revision: 7738f35f2ec53892c6371e14ec8f6abee755dc699d2a10dc76aa8ce2bfe515ee
+localizedRevision: 23d11fde8ea4656655e33b3cc8766d3d5976bcc86236fcd07a6cdb9252eb957a
+status: approved
+claimText: 蚤 signals ソウ in 搔, as in 隔靴搔痒.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-variant-6414
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:06414-g2
+- reference: wikt-origin-92200590-9f509f230e66
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 搔; phonetic=蚤
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1206370; keb=隔靴搔痒; reb=かっかそうよう; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=9444; text=隔靴搔痒; reading=かっかそうよう; Unicode scalar index=2 (zero-based); ruby=搔; rt=そう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='搔']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ソウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 7738f35f2ec53892c6371e14ec8f6abee755dc699d2a10dc76aa8ce2bfe515ee
+  sourceRevision: enwiktionary-glyph-origin:92200590:9f509f230e66dbb87c22bb4d6912eaf28a62141bbc14b1826771864782690be0|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-priority-70a0b7ae:70a0b7ae0c18ceb5cb358274b029cce0234a43bc:6007cd61f2930c1c0f5787258a9ec828666f0e1710b4bcf88aa092fe1406fb30
+  rationale: Wiktionary marks 蚤 as phonetic (c2=p, ls=psc) in 搔; both share ソウ, and 隔靴搔痒 is a well-known modern
+    yojijukugo.

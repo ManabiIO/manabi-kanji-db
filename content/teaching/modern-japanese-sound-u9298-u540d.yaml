@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u9298-u540d
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-9298
+  occurrence: kvg:09298-g2
+revision: 1a13daadbf19b397a3a8017db499adb3dd6e39ed0d67e18a51eb617ca77d5f45
+localizedRevision: a68ca216830fcc5fb0f709ebb23c3d6202a4b17956c9174155f79478c3507f94
+status: approved
+claimText: 名 signals メイ in 銘, as in 銘.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-9298
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:09298-g2
+- reference: wikt-origin-92163060-b827ded35b10
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 銘; phonetic=名
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2096220; keb=銘; reb=めい; applicable sense indices=1,2,3
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=121967; text=銘; reading=めい; Unicode scalar index=0 (zero-based); ruby=銘; rt=めい
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='銘']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='メイ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 1a13daadbf19b397a3a8017db499adb3dd6e39ed0d67e18a51eb617ca77d5f45
+  sourceRevision: enwiktionary-glyph-origin:92163060:b827ded35b1092ce66cea1f94acbdd4bdc87b1b4e18f386c0585a4c01dcb3566|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ff3e72cc06d069afb33fda23476a4c628d411450f6af82a802415bfe1c1363d
+  rationale: Wiktionary marks 名 as phonetic (c2=p, ls2=psc) in 銘; both share メイ, and 銘 is a standard modern Japanese
+    word.
