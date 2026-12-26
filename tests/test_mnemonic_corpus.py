@@ -1290,3 +1290,66 @@ class CorpusScreenTests(unittest.TestCase):
             if gloss and not has_target_gloss(text, gloss):
                 offenders.append((lit, gloss, text))
         self.assertEqual(offenders, [], f"approved English stories missing KANJIDIC2 target gloss: {offenders}")
+
+    def test_retired_round7b_clunky_visual_labels_stay_retired(self):
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        retired = {
+            "insert between", "spit out", "put together", "rise high",
+            "at ease", "measure out", "three hooked arms", "fork in road", "what?",
+        }
+        root = Path(__file__).resolve().parents[1]
+        offenders = []
+        for path in sorted((root / "content/labels").glob("*.yaml")):
+            claim = load(path)
+            if claim.get("status") == "approved" and claim.get("locale") == "en" and claim.get("kind") == "visual-name":
+                txt = claim.get("claimText", "").strip().casefold()
+                if txt in retired:
+                    offenders.append((claim["id"], claim["claimText"]))
+        self.assertEqual(offenders, [], f"retired Round 7B clunky visual-name labels reappeared: {offenders}")
+
+    def test_reviewed_semantic_component_selections_floor(self):
+        import json
+        from pathlib import Path
+
+        root = Path(__file__).resolve().parents[1]
+        selections = json.loads((root / "data/learner/semantic-component-selections.json").read_text(encoding="utf-8"))
+        self.assertIsInstance(selections, list)
+        self.assertGreaterEqual(
+            len(selections),
+            820,
+            f"semantic-component-selections.json regressed below 820 items: {len(selections)}",
+        )
+
+    def test_story_stroke_binding_and_chunking_floor(self):
+        from pathlib import Path
+        from kanjidb.validation import _story_occurrence_strokes
+        from kanjidb.yamlio import load
+
+        root = Path(__file__).resolve().parents[1]
+        structures = {s["id"]: s for s in load(root / "data/structures.yaml")["items"]}
+        occ_maps = {sid: {o["id"]: o for o in s["occurrences"]} for sid, s in structures.items()}
+        total_bound_strokes = 0
+        total_cues = 0
+        for path in sorted((root / "content/stories/en").glob("*.yaml")):
+            claim = load(path)
+            if claim.get("status") != "approved" or claim.get("kind") != "mnemonic" or claim.get("locale") != "en":
+                continue
+            occs = claim["story"]["occurrences"]
+            total_cues += len(occs)
+            bound = set()
+            for occ in occs:
+                st = structures[occ["structure"]]
+                bound.update(_story_occurrence_strokes(st, occ_maps[occ["structure"]][occ["occurrence"]]))
+            total_bound_strokes += len(bound)
+        self.assertGreaterEqual(
+            total_bound_strokes,
+            41508,
+            f"total unique bound strokes regressed below 41508: {total_bound_strokes}",
+        )
+        self.assertLessEqual(
+            total_cues,
+            7863,
+            f"total story cue occurrences regressed above 7863: {total_cues}",
+        )
