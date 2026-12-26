@@ -1066,3 +1066,227 @@ class CorpusScreenTests(unittest.TestCase):
         for pair in (("鳴る", "なく"), ("鳴く", "なる")):
             with self.subTest(pair=pair), self.assertRaisesRegex(ValueError, "furigana"):
                 check_row(row, pair)
+
+    def test_approved_english_stories_have_no_third_person_pronoun_openers(self):
+        import re
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        root = Path(__file__).resolve().parents[1]
+        pronoun_opener = re.compile(r"^(?:He|She|They|It|His|Her|Their|Its)\b")
+        offenders = []
+        for path in sorted((root / "content/stories/en").glob("*.yaml")):
+            claim = load(path)
+            if claim.get("status") != "approved" or claim.get("kind") != "mnemonic" or claim.get("locale") != "en":
+                continue
+            text = claim.get("claimText", "").strip()
+            if pronoun_opener.search(text):
+                offenders.append((claim["subject"]["literal"], text))
+        self.assertEqual(offenders, [], f"approved English stories opening with third-person pronoun: {offenders}")
+
+    def test_approved_english_stories_have_no_generic_placeholder_actors(self):
+        import gzip
+        import re
+        import xml.etree.ElementTree as ET
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        root = Path(__file__).resolve().parents[1]
+        labels = {
+            claim["id"]: claim["claimText"].strip().casefold()
+            for path in sorted((root / "content/labels").glob("*.yaml"))
+            for claim in (load(path),)
+            if claim.get("status") == "approved" and claim.get("locale") == "en" and claim.get("kind") == "visual-name"
+        }
+        meanings = {}
+        with gzip.open(root / "sources/kanjidic2-2026-332.xml.gz", "rb") as fh:
+            for _, el in ET.iterparse(fh, events=("end",)):
+                if el.tag == "character":
+                    lit = el.findtext("literal")
+                    rm = el.find("reading_meaning")
+                    if rm is not None and lit:
+                        for ri, rmg in enumerate(rm.findall("rmgroup"), 1):
+                            mi = 0
+                            for m in rmg.findall("meaning"):
+                                if m.attrib.get("m_lang") is None:
+                                    mi += 1
+                                    meanings[(lit, ri, mi)] = (m.text or "").strip().casefold()
+                    el.clear()
+
+        generic_actor = re.compile(r"\b(?:someone|somebody|everyone|anyone|people)\b", re.IGNORECASE)
+        locked_exempt = {"推"}  # pinned in data/learner/card-vocabulary-priority.json
+        offenders = []
+        for path in sorted((root / "content/stories/en").glob("*.yaml")):
+            claim = load(path)
+            if claim.get("status") != "approved" or claim.get("kind") != "mnemonic" or claim.get("locale") != "en":
+                continue
+            lit = claim["subject"]["literal"]
+            if lit in locked_exempt:
+                continue
+            text = claim.get("claimText", "").strip()
+            hits = generic_actor.findall(text)
+            if not hits:
+                continue
+            story = claim["story"]
+            target_gloss = ""
+            if story.get("targetReference", "").startswith("kanjidic2-"):
+                sel_match = re.search(r"rmgroup\[(\d+)\]/meaning\[(\d+)\]", story.get("targetSelector", ""))
+                if sel_match:
+                    target_gloss = meanings.get((lit, int(sel_match.group(1)), int(sel_match.group(2))), "")
+            cues = {labels.get(occ["labelClaim"], "") for occ in story["occurrences"]}
+            for hit in hits:
+                token = hit.casefold()
+                if token in target_gloss or any(token in cue for cue in cues):
+                    continue
+                offenders.append((lit, hit, text))
+        self.assertEqual(offenders, [], f"approved English stories with generic placeholder actors: {offenders}")
+
+    def test_approved_english_stories_have_no_slop_ly_adverbs(self):
+        import gzip
+        import re
+        import xml.etree.ElementTree as ET
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        root = Path(__file__).resolve().parents[1]
+        labels = {
+            claim["id"]: claim["claimText"].strip().casefold()
+            for path in sorted((root / "content/labels").glob("*.yaml"))
+            for claim in (load(path),)
+            if claim.get("status") == "approved" and claim.get("locale") == "en" and claim.get("kind") == "visual-name"
+        }
+        meanings = {}
+        with gzip.open(root / "sources/kanjidic2-2026-332.xml.gz", "rb") as fh:
+            for _, el in ET.iterparse(fh, events=("end",)):
+                if el.tag == "character":
+                    lit = el.findtext("literal")
+                    rm = el.find("reading_meaning")
+                    if rm is not None and lit:
+                        for ri, rmg in enumerate(rm.findall("rmgroup"), 1):
+                            mi = 0
+                            for m in rmg.findall("meaning"):
+                                if m.attrib.get("m_lang") is None:
+                                    mi += 1
+                                    meanings[(lit, ri, mi)] = (m.text or "").strip().casefold()
+                    el.clear()
+
+        slop_ly = re.compile(
+            r"\b(?:quietly|gently|softly|suddenly|slowly|carefully|silently|simply|merely|"
+            r"truly|really|actually|literally|clearly|vividly|fiercely|bravely|proudly|"
+            r"calmly|deeply|tightly|firmly|swiftly|neatly|cleanly|steadily|boldly|keenly|"
+            r"eagerly|warmly|coldly|sharply|brightly|dimly|heavily|lightly)\b",
+            re.IGNORECASE,
+        )
+        offenders = []
+        for path in sorted((root / "content/stories/en").glob("*.yaml")):
+            claim = load(path)
+            if claim.get("status") != "approved" or claim.get("kind") != "mnemonic" or claim.get("locale") != "en":
+                continue
+            lit = claim["subject"]["literal"]
+            text = claim.get("claimText", "").strip()
+            hits = slop_ly.findall(text)
+            if not hits:
+                continue
+            story = claim["story"]
+            target_gloss = ""
+            if story.get("targetReference", "").startswith("kanjidic2-"):
+                sel_match = re.search(r"rmgroup\[(\d+)\]/meaning\[(\d+)\]", story.get("targetSelector", ""))
+                if sel_match:
+                    target_gloss = meanings.get((lit, int(sel_match.group(1)), int(sel_match.group(2))), "")
+            cues = {labels.get(occ["labelClaim"], "") for occ in story["occurrences"]}
+            for hit in hits:
+                token = hit.casefold()
+                if token in target_gloss or any(token in cue for cue in cues):
+                    continue
+                offenders.append((lit, hit, text))
+        self.assertEqual(offenders, [], f"approved English stories with filler -ly adverbs: {offenders}")
+
+    def test_approved_english_stories_stay_within_16_words(self):
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        root = Path(__file__).resolve().parents[1]
+        offenders = []
+        for path in sorted((root / "content/stories/en").glob("*.yaml")):
+            claim = load(path)
+            if claim.get("status") != "approved" or claim.get("kind") != "mnemonic" or claim.get("locale") != "en":
+                continue
+            text = claim.get("claimText", "").strip()
+            word_count = len(text.split())
+            if word_count > 16:
+                offenders.append((claim["subject"]["literal"], word_count, text))
+        self.assertEqual(offenders, [], f"approved English stories exceeding 16 words: {offenders}")
+
+    def test_approved_english_stories_include_kanjidic2_target_gloss(self):
+        import gzip
+        import re
+        import xml.etree.ElementTree as ET
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        root = Path(__file__).resolve().parents[1]
+        meanings = {}
+        with gzip.open(root / "sources/kanjidic2-2026-332.xml.gz", "rb") as fh:
+            for _, el in ET.iterparse(fh, events=("end",)):
+                if el.tag == "character":
+                    lit = el.findtext("literal")
+                    rm = el.find("reading_meaning")
+                    if rm is not None and lit:
+                        for ri, rmg in enumerate(rm.findall("rmgroup"), 1):
+                            mi = 0
+                            for m in rmg.findall("meaning"):
+                                if m.attrib.get("m_lang") is None:
+                                    mi += 1
+                                    meanings[(lit, ri, mi)] = (m.text or "").strip()
+                    el.clear()
+
+        stop = {
+            "a", "an", "the", "to", "of", "in", "on", "at", "for", "by", "with", "from",
+            "be", "is", "are", "as", "or", "and", "one", "ones", "someone", "something",
+            "up", "out", "off", "down", "into", "over", "back",
+        }
+
+        def has_target_gloss(text, gloss):
+            if not gloss:
+                return True
+            tl = text.casefold()
+            gl = re.sub(r"\([^)]*\)", "", gloss).strip().casefold()
+            if gl and gl in tl:
+                return True
+            twords = set(re.findall(r"[a-z]+", tl))
+            gwords = [w for w in re.findall(r"[a-z]+", gl) if w not in stop and len(w) >= 3]
+            if not gwords:
+                return True
+            for gw in gwords:
+                if gw in twords:
+                    return True
+                stems = {gw}
+                for suf in ("s", "es", "ed", "ing", "er", "ly", "y", "e"):
+                    if gw.endswith(suf) and len(gw) - len(suf) >= 3:
+                        stems.add(gw[:-len(suf)])
+                for st in stems:
+                    for tw in twords:
+                        if tw.startswith(st) and abs(len(tw) - len(st)) <= 4:
+                            return True
+            return False
+
+        locked_exempt = {"果"}  # pinned in data/learner/mnemonic-recall.json ("peaches" for "fruit")
+        offenders = []
+        for path in sorted((root / "content/stories/en").glob("*.yaml")):
+            claim = load(path)
+            if claim.get("status") != "approved" or claim.get("kind") != "mnemonic" or claim.get("locale") != "en":
+                continue
+            lit = claim["subject"]["literal"]
+            if lit in locked_exempt:
+                continue
+            story = claim["story"]
+            if not story.get("targetReference", "").startswith("kanjidic2-"):
+                continue
+            sel_match = re.search(r"rmgroup\[(\d+)\]/meaning\[(\d+)\]", story.get("targetSelector", ""))
+            if not sel_match:
+                continue
+            gloss = meanings.get((lit, int(sel_match.group(1)), int(sel_match.group(2))), "")
+            text = claim.get("claimText", "").strip()
+            if gloss and not has_target_gloss(text, gloss):
+                offenders.append((lit, gloss, text))
+        self.assertEqual(offenders, [], f"approved English stories missing KANJIDIC2 target gloss: {offenders}")
