@@ -28,12 +28,12 @@ INHERITED_SHA256 = "cdef1ed568eb4382e3a902b5fe312cb29d121f7c1ea3c3fac97b7481d2b5
 COUNT_FIELDS = ("cardVocabularyExamples", "joyoCardVocabularyAdditions")
 NONJOYO_COUNT = "nonJoyoCardVocabularyAdditions"
 NONJOYO_ASSET = "card-vocabulary-nonjoyo.json"
-NONJOYO_SHA256 = "e0867da5a43bc6ffa779689d31272c1003e462472b48def4d7bbcb0639b31513"
+NONJOYO_SHA256 = "42ca73b8948427385a9592ab925deeed3762fae576b5c78bbfd3d7dffde06c9a"
 NONJOYO_JMDICT = "nonjoyo-jmdict-qualified-pairs"
 RANKED_PAIR_SOURCES = tuple(COMPOUND_SOURCE_REFERENCES[k] for k in ("permittedPair", "alignedReading", "globalRank"))
 NONJOYO_SOURCES = (*RANKED_PAIR_SOURCES, NONJOYO_JMDICT)
 READER_ASSET = "card-vocabulary-reader.json"
-READER_SHA256 = "0399b8049946168bc9b720239aba2a65527cc758957ea00f013200ec22eabf60"
+READER_SHA256 = "89f362f93d2f7bd720fb0ff5edde65f8baffeaac1a24fa936c5935d692b51e3a"
 READER_SOURCES = (*NONJOYO_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"])
 
 RECALL_ASSET = "mnemonic-recall.json"
@@ -41,6 +41,12 @@ RECALL_SHA256 = "1de5eafffe71b169d88f30556ff1ff256974d6dd1d6e7162a9809c2d01c2e13
 RECALL_COUNT = "mnemonicExampleReplacements"
 RECALL_JMDICT = "recall-jmdict-qualified-pairs"
 RECALL_SOURCES = (*RANKED_PAIR_SOURCES, RECALL_JMDICT)
+
+PRIORITY_ASSET = "card-vocabulary-priority.json"
+PRIORITY_SHA256 = "fdba2d53f159a230af0aa79d04c8dcf49cb15dd6682d0412532c8d9e7ad8b379"
+PRIORITY_COUNT = "reviewedPriorityExamples"
+PRIORITY_JMDICT = "priority-jmdict-qualified-pairs"
+PRIORITY_SOURCES = (*RANKED_PAIR_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"], PRIORITY_JMDICT)
 
 
 def available_for_general_example(record):
@@ -347,6 +353,9 @@ def counts(inherited, selected):
     replacements = sum("previous" in item for item in selected.values())
     if replacements:
         result[RECALL_COUNT] = replacements
+    priority = sum(item.get("priorityAddition", False) for item in selected.values())
+    if priority:
+        result[PRIORITY_COUNT] = priority
     return result
 
 
@@ -370,11 +379,11 @@ def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None, 
 
 
 MATCH_ASSET = "mnemonic-examples.json"
-MATCH_SHA256 = "6292457067df01222131e95805351f6a56e40f17aee475795a6eb44a0e9081d4"
+MATCH_SHA256 = "2df9567f097a3429f7379fa85115b9eb627f29cd321958acd2f10f5951ec00dc"
 CONTEXT_ASSET = "mnemonic-context.json"
-CONTEXT_SHA256 = "3d60f148dacc3597dcebb5d1a6d920589c8c29906adb7c6b083df1d57b69b66c"
+CONTEXT_SHA256 = "af5c588ef0f879e674698a7b427d71b3a0fc1f2f248b86f175723179f82336a4"
 READING_ASSET = "mnemonic-readings.json"
-READING_SHA256 = "13f8640751cea6ff71144874304a2c88d7a8ddcbdbf332950b67630624215d34"
+READING_SHA256 = "dc819c4a7cc4ea4d9d9c2322e9eb0491c14667ed8ac7430ad90e6bb14128b8a5"
 
 
 def mnemonic_target(conn, c):
@@ -541,6 +550,61 @@ def recall_examples(conn, selected, data):
     return selected | evidence["characters"]
 
 
+def reviewed_rows(candidates, review):
+    approved, held = review["approved"], review["withheld"]
+    if (review["reference"] != PRIORITY_JMDICT or not review["reviewedAt"]
+            or review["proposed"] != len(candidates) or approved.keys() & held.keys()
+            or approved.keys() | held.keys() != candidates.keys()):
+        raise ValueError("incomplete priority review")
+    for c, row in approved.items():
+        original = candidates[c]
+        if (not row["reviewer"].strip() or not row["rationale"].strip()
+                or any(row[k] != original[k] for k in original if k not in {"priorRevision", "binding"})):
+            raise ValueError(f"unreviewed priority choice for {c}")
+    return approved
+
+
+def check_priority_review(conn, approved, rows):
+    """Require the exact reviewed story and evidence even on offline builds."""
+    if approved.keys() != rows.keys():
+        raise ValueError("priority vocabulary differs from the approved set")
+    for c, review in approved.items():
+        revision = conn.execute("""
+            SELECT revision FROM approved_claim WHERE kind='mnemonic' AND locale='en' AND subject_literal=?
+        """, (c,)).fetchall()
+        if (revision != [(review["storyRevision"],)]
+                or any(rows[c].get(key) != value for key, value in review.items()
+                       if key not in {"storyRevision", "reviewer", "rationale"})):
+            raise ValueError(f"stale priority vocabulary approval for {c}")
+
+
+def check_priority_cohort(conn, c, cohort):
+    if cohort not in ("joyo", "frequent-non-joyo") or not conn.execute("""
+        SELECT 1 FROM learner_priority_character WHERE scalar=? AND cohort=?
+        AND cohort_position BETWEEN 1 AND CASE WHEN cohort='joyo' THEN 2136 ELSE 1000 END
+    """, (ord(c), cohort)).fetchone():
+        raise ValueError(f"outside selected priority cohort for {c}")
+
+
+def priority_examples(conn, selected, data):
+    """Apply additions only to vacant cards in the two reviewed priority cohorts."""
+    if not isinstance(data, bytes) or hashlib.sha256(data).hexdigest() != PRIORITY_SHA256:
+        raise ValueError("priority vocabulary evidence digest mismatch")
+    evidence = json.loads(data)
+    if set(evidence["sources"]) != set(PRIORITY_SOURCES):
+        raise ValueError("missing priority vocabulary source")
+    check_sources(conn, evidence)
+    additions = {}
+    for c, item in evidence["characters"].items():
+        if c in selected or "inheritedExample" in item:
+            raise ValueError(f"priority example needs a vacant slot for {c}")
+        cohort = item["cohort"]
+        check_priority_cohort(conn, c, cohort)
+        check_reader_word(conn, c, item, cohort=cohort)
+        additions[c] = item | {"priorityAddition": True}
+    return selected | additions
+
+
 def install(conn, root):
     files = {name: (root / "data/learner" / name).read_bytes() for name in ALL_ASSETS}
     selected = combined(conn, *(files[name] for name in ALL_ASSETS))
@@ -555,7 +619,15 @@ def install(conn, root):
         selected = nonjoyo_examples(conn, selected, data, reader=name == READER_ASSET)
     data = (root / "data/learner" / RECALL_ASSET).read_bytes()
     conn.execute("INSERT INTO asset VALUES (?,?)", (RECALL_ASSET, data))
-    return recall_examples(conn, selected, data)
+    selected = recall_examples(conn, selected, data)
+    data = (root / "data/learner" / PRIORITY_ASSET).read_bytes()
+    result = priority_examples(conn, selected, data)
+    coverage = root / "data/coverage"
+    candidates = json.loads((coverage / "priority-vocabulary-2026-12-26.json").read_bytes())["candidates"]
+    decisions = json.loads((coverage / "priority-review-2026-12-26.json").read_bytes())
+    check_priority_review(conn, reviewed_rows(candidates, decisions), json.loads(data)["characters"])
+    conn.execute("INSERT INTO asset VALUES (?,?)", (PRIORITY_ASSET, data))
+    return result
 
 
 def project(records, selected):
@@ -580,10 +652,14 @@ def verification_inputs(conn, manifest):
         SELECT name, CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END
         FROM asset WHERE name IN ({slots})
     """, ALL_ASSETS))
-    overlays = dict(conn.execute("""
+    names = (MATCH_ASSET, CONTEXT_ASSET, READING_ASSET, NONJOYO_ASSET, READER_ASSET, RECALL_ASSET, PRIORITY_ASSET)
+    marks = ",".join("?" for _ in names)
+    overlays = dict(conn.execute(f"""
         SELECT name, CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END
-        FROM asset WHERE name IN (?,?,?,?,?,?)
-    """, (MATCH_ASSET, CONTEXT_ASSET, READING_ASSET, NONJOYO_ASSET, READER_ASSET, RECALL_ASSET)))
+        FROM asset WHERE name IN ({marks})
+    """, names))
+    if (PRIORITY_ASSET in overlays) != (PRIORITY_COUNT in manifest):
+        raise ValueError("priority vocabulary evidence and count must occur together")
     if (RECALL_ASSET in overlays) != (RECALL_COUNT in manifest):
         raise ValueError("mnemonic recall evidence and count must occur together")
     if READER_ASSET in overlays and NONJOYO_ASSET not in overlays:
@@ -617,8 +693,7 @@ def verification_inputs(conn, manifest):
         selected = nonjoyo_examples(conn, selected, overlays[NONJOYO_ASSET])
         if READER_ASSET in overlays:
             selected = nonjoyo_examples(conn, selected, overlays[READER_ASSET], reader=True)
-        if type(manifest[NONJOYO_COUNT]) is not int or manifest[NONJOYO_COUNT] != len(selected) - previous:
-            raise ValueError("incorrect non-Jōyō vocabulary count")
+        nonjoyo = len(selected) - previous
     if RECALL_ASSET in overlays:
         if READER_ASSET not in overlays:
             raise ValueError("mnemonic recall requires the previous vocabulary layers")
@@ -626,4 +701,16 @@ def verification_inputs(conn, manifest):
         if type(manifest[RECALL_COUNT]) is not int or manifest[RECALL_COUNT] != sum(
                 "previous" in item for item in selected.values()):
             raise ValueError("incorrect mnemonic recall count")
+    if PRIORITY_ASSET in overlays:
+        if RECALL_ASSET not in overlays:
+            raise ValueError("priority vocabulary requires the previous vocabulary layers")
+        previous = len(selected)
+        selected = priority_examples(conn, selected, overlays[PRIORITY_ASSET])
+        if type(manifest[PRIORITY_COUNT]) is not int or manifest[PRIORITY_COUNT] != len(selected) - previous:
+            raise ValueError("incorrect priority vocabulary count")
+    if NONJOYO_ASSET in overlays:
+        nonjoyo += sum(bool(row.get("priorityAddition")) and row["cohort"] == "frequent-non-joyo"
+                       for row in selected.values())
+        if type(manifest[NONJOYO_COUNT]) is not int or manifest[NONJOYO_COUNT] != nonjoyo:
+            raise ValueError("incorrect non-Jōyō vocabulary count")
     return selected

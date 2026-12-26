@@ -1,10 +1,12 @@
-"""Negative checks for proposed examples. Candidate data never enter the published asset set."""
+"""Check proposal history and the reviewed examples promoted into learner cards."""
+import hashlib
 import json
 from pathlib import Path
 import sqlite3
 import unittest
 from unittest.mock import patch
 
+from kanjidb import learner_vocabulary as v, yamlio
 from scripts import build_priority_vocabulary as build
 
 
@@ -62,3 +64,148 @@ class PriorityExamples(unittest.TestCase):
             if c in cards:
                 source = report["restored"].get(c, {}).get("toRevision", cards[c]["revision"])
                 self.assertEqual(proposal["priorRevision"], source)
+
+
+RAW = (ROOT / "data/learner" / v.PRIORITY_ASSET).read_bytes()
+DATA = json.loads(RAW)
+WORDS = DATA["characters"]
+
+
+class ReviewedExamples(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        db = cls.db = sqlite3.connect(":memory:")
+        cls.addClassCleanup(db.close)
+        db.executescript("""
+            CREATE TABLE asset(name PRIMARY KEY, data);
+            CREATE TABLE source(id,sha256);
+            CREATE TABLE reference(id,source_id,snapshot_hash);
+            CREATE TABLE learner_priority_character(scalar,cohort,cohort_position);
+            CREATE TABLE kanjidic_reading(scalar,kind,reading);
+            CREATE TABLE story(claim_id,target_reference_id,target_selector,fictional,text_revision);
+            CREATE TABLE approved_claim(id,subject_literal,kind,subject_type,locale,
+                                        target_language,status,review_state,text_revision,revision);
+        """)
+        for ref, digest in DATA["sources"].items():
+            db.execute("INSERT INTO source VALUES (?,?)", (ref, digest))
+            db.execute("INSERT INTO reference VALUES (?,?,?)", (ref, ref, digest))
+        for c, row in WORDS.items():
+            claim = yamlio.load(ROOT / f"content/stories/en/story-en-u{ord(c):x}.yaml")
+            story = claim["story"]
+            db.execute("INSERT INTO story VALUES (?,?,?,1,?)",
+                       (c, story["targetReference"], story["targetSelector"], story["textRevision"]))
+            db.execute("INSERT INTO approved_claim VALUES (?,?,'mnemonic','character','en','ja','approved','approved',?,?)",
+                       (c, c, story["textRevision"], claim["revision"]))
+            db.execute("INSERT INTO learner_priority_character VALUES (?,?,1)", (ord(c), row["cohort"]))
+            kind = "ja_on" if v.katakana(row["targetReading"]) == row["dictionaryReading"] else "ja_kun"
+            db.execute("INSERT INTO kanjidic_reading VALUES (?,?,?)", (ord(c), kind, row["dictionaryReading"]))
+
+    def test_exact_words_senses_approvals_and_counts(self):
+        selected = v.priority_examples(self.db, {}, RAW)
+        decisions = json.loads(build.DECISIONS.read_bytes())
+        candidates = json.loads(build.SELECTION.read_bytes())["candidates"]
+        reviewed = v.reviewed_rows(candidates, decisions)
+        v.check_priority_review(self.db, reviewed, WORDS)
+        row = next(iter(reviewed.values()))
+        for change in ({"storyRevision": "wrong"}, {"binding": "wrong"}, {"sense": 0}):
+            with patch.dict(row, change), self.assertRaisesRegex(ValueError, "stale"):
+                v.check_priority_review(self.db, reviewed, WORDS)
+        with self.assertRaisesRegex(ValueError, "approved set"):
+            v.check_priority_review(self.db, reviewed, {})
+        self.assertEqual(selected.keys(), reviewed.keys())
+        self.assertEqual(decisions["proposed"], len(selected) + len(decisions["withheld"]))
+        self.assertFalse(selected.keys() & set(decisions["withheld"]))
+        for c, row in selected.items():
+            review = decisions["approved"][c]
+            for key in ("binding", "entryID", "sense", "word", "reading", "cohort", "dictionaryReading",
+                        "soundLesson", "factRow"):
+                self.assertEqual(review[key], row[key], c)
+            scene = yamlio.load(ROOT / f"content/stories/en/story-en-u{ord(c):x}.yaml")
+            self.assertEqual(scene["revision"], review["storyRevision"], c)
+            self.assertNotEqual(scene["author"]["name"], review["reviewer"], c)
+            self.assertTrue(review["rationale"].strip())
+        self.assertNotIn("楓", selected)  # Sweetgum is a different sense.
+        self.assertNotIn("仔", selected)  # 仔細 does not illustrate animal offspring.
+        with patch.object(v, "INHERITED_SHA256", hashlib.sha256(b"{}").hexdigest()):
+            counts = v.counts({}, selected)
+        self.assertEqual(counts[v.PRIORITY_COUNT], len(selected))
+        for cohort, key in (("joyo", "joyoCardVocabularyAdditions"), ("frequent-non-joyo", v.NONJOYO_COUNT)):
+            self.assertEqual(counts[key], sum(item["cohort"] == cohort for item in selected.values()))
+
+    def test_replay_rejects_unreviewed_sense_and_incomplete_coverage(self):
+        candidates = json.loads(build.SELECTION.read_bytes())["candidates"]
+        review = json.loads(build.DECISIONS.read_bytes())
+        row = next(iter(review["approved"].values()))
+        for change in ({"sense": row["sense"] + 1}, {"rationale": ""}, {"reviewer": " "}):
+            with patch.dict(row, change), self.assertRaisesRegex(ValueError, "unreviewed"):
+                v.reviewed_rows(candidates, review)
+        with patch.dict(review, {"withheld": {}}), self.assertRaisesRegex(ValueError, "incomplete"):
+            v.reviewed_rows(candidates, review)
+
+    def test_sound_lesson_requires_the_exact_useful_example(self):
+        c, row = next((c, r) for c, r in WORDS.items() if r["soundLesson"])
+        pair = dict(word=row["word"], reading=row["reading"])
+        useful = pair | {"kanjiReading": row["targetReading"]}
+        rel = dict(defaultReading=v.katakana(row["targetReading"]), usefulExamples=[useful])
+        record = dict(character=c, components=[dict(roles=["Sound"], readingRelationship=rel)])
+        self.assertEqual(v.example(record, row), pair)
+        for change in ({"defaultReading": None}, {"usefulExamples": [useful | {"kanjiReading": "ず"}]},
+                       {"usefulExamples": []}):
+            with patch.dict(rel, change), self.assertRaises(ValueError):
+                v.example(record, row)
+        with patch.object(build, "card_records", return_value=[(c, record)]):
+            with self.assertRaisesRegex(ValueError, "installed"):
+                build.check_cards(self.db, {c: row}, installed=True)
+            record["example"] = pair
+            build.check_cards(self.db, {c: row}, installed=True)
+
+    def test_counts_include_earlier_and_new_nonjoyo_words(self):
+        db = self.db
+        db.execute("SAVEPOINT counts")
+        self.addCleanup(db.execute, "ROLLBACK TO counts")
+        db.executemany("INSERT INTO asset VALUES (?,?)", [(name, b"test") for name in (
+            v.ASSET, v.MATCH_ASSET, v.CONTEXT_ASSET, v.READING_ASSET, v.NONJOYO_ASSET, v.READER_ASSET, v.RECALL_ASSET)])
+        db.execute("INSERT INTO asset VALUES (?,?)", (v.PRIORITY_ASSET, RAW))
+        earlier = {"嬉": {"cohort": "frequent-non-joyo"}}
+        combined = v.priority_examples(db, earlier, RAW)
+        total = 1 + sum(it["cohort"] == "frequent-non-joyo" for it in WORDS.values())
+        meta = dict.fromkeys(v.COUNT_FIELDS, 0) | {
+            v.RECALL_COUNT: 0, v.NONJOYO_COUNT: total, v.PRIORITY_COUNT: len(WORDS)}
+        with (patch.object(v, "combined", return_value={}), patch.object(v, "match_examples", return_value={}),
+              patch.object(v, "nonjoyo_examples", return_value=earlier),
+              patch.object(v, "recall_examples", return_value=earlier)):
+            self.assertEqual(v.verification_inputs(db, meta), combined)
+            for change in ({v.PRIORITY_COUNT: True}, {v.PRIORITY_COUNT: len(WORDS) - 1}, {v.NONJOYO_COUNT: 1}):
+                with self.assertRaisesRegex(ValueError, "count"):
+                    v.verification_inputs(db, meta | change)
+
+    def test_missing_evidence_stale_scene_and_cohort_drift(self):
+        with self.assertRaisesRegex(ValueError, "vacant"):
+            v.priority_examples(self.db, {next(iter(WORDS)): {}}, RAW)
+        with self.assertRaisesRegex(ValueError, "digest"):
+            v.priority_examples(self.db, {}, RAW + b" ")
+        for sql in ("UPDATE source SET sha256='wrong'", "UPDATE story SET text_revision='wrong'",
+                    "UPDATE kanjidic_reading SET kind='nanori'",
+                    "UPDATE learner_priority_character SET cohort_position=1001 WHERE cohort='frequent-non-joyo'",
+                    "UPDATE learner_priority_character SET cohort_position=2137 WHERE cohort='joyo'",
+                    "UPDATE learner_priority_character SET cohort='joyo'"):
+            with self.subTest(sql=sql):
+                self.db.execute("SAVEPOINT before_edit")
+                self.db.execute(sql)
+                with self.assertRaises(ValueError):
+                    v.priority_examples(self.db, {}, RAW)
+                self.db.execute("ROLLBACK TO before_edit")
+                self.db.execute("RELEASE before_edit")
+
+    def test_verifier_requires_counts_evidence_and_preceding_overlays(self):
+        with self.assertRaisesRegex(ValueError, "occur together"):
+            v.verification_inputs(self.db, {v.PRIORITY_COUNT: len(WORDS)})
+        self.db.execute("SAVEPOINT overlay")
+        self.addCleanup(self.db.execute, "ROLLBACK TO overlay")
+        self.db.execute("INSERT INTO asset VALUES (?,?)", (v.PRIORITY_ASSET, RAW))
+        self.db.execute("INSERT INTO asset VALUES (?,?)", (v.ASSET, b"test"))
+        with self.assertRaisesRegex(ValueError, "occur together"):
+            v.verification_inputs(self.db, {})
+        with patch.object(v, "combined", return_value={}):
+            with self.assertRaisesRegex(ValueError, "previous vocabulary"):
+                v.verification_inputs(self.db, dict.fromkeys(v.COUNT_FIELDS, 0) | {v.PRIORITY_COUNT: len(WORDS)})
