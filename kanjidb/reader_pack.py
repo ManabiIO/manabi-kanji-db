@@ -30,8 +30,7 @@ SOURCE_SCHEMA_VERSION = 1
 READER_SCHEMA_VERSION = 2
 GLYPHS_PER_BLOCK = 16
 MAX_KANJIDIC_BLOCK_BYTES = 64 * 1024
-EXPLAINER_SPLIT_THRESHOLD = 384 * 1024
-EXPLAINER_TARGET_BYTES = 256 * 1024
+EXPLAINER_TARGET_BYTES = 128 * 1024
 EXPLAINER_TARGET_GLYPHS = 32
 
 
@@ -164,7 +163,7 @@ def _decode_source_explainer(payload, size, label):
 
 
 def _write_explainer_block(packed, block_id, data, codec):
-    payload = codec.compress(data, quality=6, lgwin=20)
+    payload = codec.compress(data, quality=10, lgwin=18)
     packed.execute("""
         INSERT INTO explainer_block VALUES (?,?,?) ON CONFLICT(id) DO UPDATE
             SET decoded_size=excluded.decoded_size,payload=excluded.payload
@@ -174,13 +173,14 @@ def _write_explainer_block(packed, block_id, data, codec):
 def _pack_explanations(source, packed, codec):
     next_block_id = source.execute("SELECT max(id) FROM explainer_block").fetchone()[0] + 1
     for block_id, data, ranges in _explanation_blocks(source, _decode_source_explainer):
-        if len(data) <= EXPLAINER_SPLIT_THRESHOLD:
+        if len(data) <= EXPLAINER_TARGET_BYTES and len(ranges) <= EXPLAINER_TARGET_GLYPHS:
             _write_explainer_block(packed, block_id, data, codec)
             continue
         start = 0
         glyphs = 0
         for scalar, offset, length in ranges:
-            if glyphs == EXPLAINER_TARGET_GLYPHS or offset + length - start > EXPLAINER_TARGET_BYTES:
+            # One unusually large but legal glyph gets its own block.
+            if glyphs and (glyphs == EXPLAINER_TARGET_GLYPHS or offset + length - start > EXPLAINER_TARGET_BYTES):
                 _write_explainer_block(packed, block_id, data[start:offset], codec)
                 block_id = next_block_id
                 next_block_id += 1

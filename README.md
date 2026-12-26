@@ -647,8 +647,8 @@ keeps the scalar primary key and each record's decoded size. Its `block_id`
 and zero-based `byte_offset` identify the record in `kanjidic_block`. Each
 block uses raw DEFLATE (RFC 1951, without a zlib header or checksum) and contains
 up to 16 records or 64 KiB of decoded data. Explainer blocks use Brotli. Blocks
-larger than 384 KiB are split at glyph boundaries, into blocks of up to 32
-glyphs and 256 KiB of decoded data. `explainer_glyph` retains its original
+are split at glyph boundaries to target at most 32 glyphs and 128 KiB of
+decoded data. A larger individual glyph occupies its own block. `explainer_glyph` retains its original
 schema and indexes the resulting blocks by ID, zero-based byte offset, and
 record byte length.
 
@@ -658,13 +658,13 @@ views, and verifies a full transfer round trip. The dataset generation,
 readings, citations, provenance, notices, and licenses carry through from the
 selected source.
 
-### Published standalone learner artifact receipt
+### Historical standalone learner artifact receipt (2026-12-01)
 
-The live Reader asset is
+Reader previously used
 [`manabi-kanji-ec6b7ae600625daac138f13022529d23b4da9dcb43d8c948f46b406f94cb813a.sqlite`](https://manabi.io/media/dictionaries/kanji/manabi-kanji-ec6b7ae600625daac138f13022529d23b4da9dcb43d8c948f46b406f94cb813a.sqlite),
 22,401,024 bytes with SHA-256
 `ec6b7ae600625daac138f13022529d23b4da9dcb43d8c948f46b406f94cb813a`.
-It is pinned by `ManabiDictionaries` commit
+It was pinned by `ManabiDictionaries` commit
 `a252d8f1b1cf9341e92699b5898b0a58a320191d` in
 `Sources/ManabiDictionaries/DebugKanjiAssets.generated.swift`. The server
 returned HTTP 200 with the expected content length on 2026-12-01. The installed
@@ -677,7 +677,7 @@ Producer source is merged commit
 `e166a441dd59ed1f3db4103f7f210debcafed62b`), the merge of [PR #17](https://github.com/ManabiIO/manabi-kanji-db/pull/17), whose head
 was `d40569ebe06ed54f926f34e200f4c3f823357327`. Two task-owned rebuilds of
 that exact source tree on macOS 27.0.1 arm64 using Python 3.14.6, PyYAML 6.0.3,
-SQLite 3.53.4, and zlib 1.2.12 were byte-identical to the live asset at the
+SQLite 3.53.4, and zlib 1.2.12 were byte-identical to the published asset at the
 same SHA; the output passed `verify-learner`. The build inputs were
 KANJIDIC2 `65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4`,
 the explainer archive `707c16fb4fbf0ce4301052bdee86bf7effcd349c5006e7fd935e97062296134d`,

@@ -84,7 +84,7 @@ class ReaderPackTests(unittest.TestCase):
                     SELECT count(*) FROM kanjidic_glyph GROUP BY block_id ORDER BY block_id
                 """)]
                 self.assertEqual(sizes, [16, 3, 1])
-                self.assertEqual(conn.execute("SELECT count(*) FROM explainer_block").fetchone(), (3,))
+                self.assertEqual(conn.execute("SELECT count(*) FROM explainer_block").fetchone(), (5,))
                 self.assertLessEqual(conn.execute("SELECT max(decoded_size) FROM explainer_block").fetchone()[0],
                                      reader_pack.EXPLAINER_TARGET_BYTES)
                 rows = conn.execute("""
@@ -101,6 +101,22 @@ class ReaderPackTests(unittest.TestCase):
                                                 for scalar, offset, size, payload in rows})
             with self.assertRaises(FileExistsError):
                 reader_pack.pack_reader(original, digest, output)
+
+    def test_single_glyph_larger_than_the_target_does_not_create_an_empty_block(self):
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            original = root / "input.sqlite"
+            make_source(original)
+            digest = hashlib.sha256(original.read_bytes()).hexdigest()
+            with patch.object(reader_pack, "EXPLAINER_TARGET_BYTES", 1024):
+                receipt = reader_pack.pack_reader(original, digest, root / "packed")
+            installed = root / "packed" / receipt["sqlite"]["filename"]
+            with closing(sqlite3.connect(installed.as_uri() + "?mode=ro", uri=True)) as conn:
+                count, smallest = conn.execute("SELECT count(*),min(decoded_size) FROM explainer_block").fetchone()
+                self.assertEqual(count, 20)
+                self.assertGreater(smallest, 1024)
 
     def test_rejects_truncated_and_extended_source_blocks_and_invalid_offsets(self):
         with tempfile.TemporaryDirectory() as temp:
