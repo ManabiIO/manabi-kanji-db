@@ -44,7 +44,7 @@ RECALL_JMDICT = "recall-jmdict-qualified-pairs"
 RECALL_SOURCES = (*RANKED_PAIR_SOURCES, RECALL_JMDICT)
 
 PRIORITY_ASSET = "card-vocabulary-priority.json"
-PRIORITY_SHA256 = "746262031e47cd4a08a5e068a4915fa42a43157ddccf4ffd24503fbe50228e6e"
+PRIORITY_SHA256 = "d0bd829bcda316d82857e4944f4cf9d236a54b0fada1f975f492a87b68fe3b16"
 PRIORITY_COUNT = "reviewedPriorityExamples"
 PRIORITY_JMDICT = "priority-jmdict-qualified-pairs"
 PRIORITY_SOURCES = (*RANKED_PAIR_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"], PRIORITY_JMDICT)
@@ -574,14 +574,48 @@ def ranked_candidates(characters, coverage):
     return selected
 
 
+SENSE_REVIEW = "priority-senses-3b12ec41.json"
+SENSE_DIGEST = "029677f37406d809a0e7bc18f01b637357e811443774674542b2365d9018d1c9"
+
+
+def sense_candidates(coverage, candidates, approved, held):
+    """Replay decisions across all matching senses, including previous rejections."""
+    raw = (coverage / SENSE_REVIEW).read_bytes()
+    if hashlib.sha256(raw).hexdigest() != SENSE_DIGEST:
+        raise ValueError("priority sense review digest mismatch")
+    report = json.loads(raw)
+    choices = report["characters"]
+    superseded = report["superseded"].keys()
+    selected = {c for c, row in choices.items() if row["choice"] is not None}
+    if (report["reference"] != PRIORITY_JMDICT or report["status"] != "reviewed"
+            or selected & candidates.keys() != superseded
+            or not superseded <= candidates.keys() or superseded & held.keys()
+            or (approved.keys() & choices.keys()) != selected):
+        raise ValueError("unexpected priority sense decisions")
+    additions = {}
+    for c in sorted(selected):
+        item = choices[c]
+        word = item["selected"]
+        if (item["locators"][item["choice"]] != [word["factRow"], word["entryID"], word["sense"]]
+                or any(approved[c].get(k) != item[k]
+                       for k in ("storyRevision", "binding", "reviewer", "rationale"))):
+            raise ValueError(f"unreviewed priority sense for {c}")
+        additions[c] = word | {"binding": item["binding"]}
+    return additions
+
+
 def reviewed_rows(candidates, review, *, coverage=None):
     approved, held = review["approved"], review["withheld"]
+    directory = coverage or Path(__file__).resolve().parents[1] / "data/coverage"
     if "rankedCharacters" in review:
-        directory = coverage or Path(__file__).resolve().parents[1] / "data/coverage"
         ranked = ranked_candidates(review["rankedCharacters"], directory)
         if ranked.keys() & candidates.keys() or not ranked.keys() <= approved.keys():
             raise ValueError("duplicate or unreviewed ranked priority choice")
         candidates = candidates | ranked
+    if "senseReview" in review:
+        if review["senseReview"] != SENSE_REVIEW:
+            raise ValueError("unknown priority sense review")
+        candidates = candidates | sense_candidates(directory, candidates, approved, held)
     if (review["reference"] != PRIORITY_JMDICT or not review["reviewedAt"]
             or review["proposed"] != len(candidates) or approved.keys() & held.keys()
             or approved.keys() | held.keys() != candidates.keys()):

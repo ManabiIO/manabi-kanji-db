@@ -248,17 +248,19 @@ Consumers of earlier snapshots should treat these three fields as optional.
 
 ### Vocabulary on the kanji card
 
-The learner build supplies 2,592 cards with a vocabulary example. Of the
-3,136 priority characters, 2,534 have examples and 602 still need one.
+The learner build supplies 2,614 cards with a vocabulary example. Of the
+3,136 priority characters, 2,556 have examples and 580 still need one.
 
 | Group | Cards with examples | Still open |
 | --- | ---: | ---: |
-| Jōyō | 1,962 of 2,136 | 174 |
-| First 1,000 frequent non-Jōyō | 572 of 1,000 | 428 |
+| Jōyō | 1,970 of 2,136 | 166 |
+| First 1,000 frequent non-Jōyō | 586 of 1,000 | 414 |
 
 Another 58 examples fall outside those two groups. The
 [gap audit](docs/mnemonic-review.md#finding-words-for-the-remaining-cards)
 separates missing reading evidence from words that need an editorial decision.
+The [sense review](docs/mnemonic-review.md#checking-alternative-senses)
+records why 305 cards still need a different word or a clearer scene.
 
 The initial selection combines 118 inherited words, 229 compounds from sound lessons,
 454 kun words with okurigana, 237 single-kanji words without okurigana
@@ -268,8 +270,8 @@ replace 313 words (including 91 inherited ones), fill 249 empty slots and
 verify 27 unchanged inherited examples. These 589 choices and the 587
 non-Jōyō additions cite the exact approved story revision and its selected
 meaning. The [priority review](data/coverage/priority-review-2026-12-26.json)
-fills 113 more slots, including 43 where the word must also demonstrate the
-sound lesson. All 2,592 examples have
+fills 135 more slots, including 51 where the word must also demonstrate the
+sound lesson. All 2,614 examples have
 a JMdict entry and sense and an aligned reading for the target character.
 For example, 空 shows 空（から）for the empty space carved in a rock.
 The evidence records the dictionary sense. Reader receives the spelling and reading.
@@ -308,8 +310,8 @@ explicitly withhold a sound suggestion. The `binding` field is the SHA-256
 of the compact UTF-8 JSON array of reference ID, selector and story text
 revision. Recheck the word against the scene before renewing a binding.
 
-The manifest counts 627 new slots in `nonJoyoCardVocabularyAdditions`,
-including 40 from the priority review. The three earlier
+The manifest counts 641 new slots in `nonJoyoCardVocabularyAdditions`,
+including 54 from the priority review. The three earlier
 non-Jōyō slots (桐, 躾 and 辻) are among the 118 inherited words.
 The two addition counts exclude all inherited slots.
 

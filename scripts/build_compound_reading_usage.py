@@ -88,8 +88,16 @@ def reading_selections(database):
 def current_pairs(xml, candidates, *, with_locators=False, preferred_senses=None):
     """A selected entry and sense must still pass spelling, reading and modern usage checks."""
     preferred_senses = preferred_senses or {}
-    surfaces = {surface for surface, _ in candidates}
     modern = {}
+    for pair, locator in current_senses(xml, candidates):
+        if pair not in modern and preferred_senses.get(pair) in (None, locator):
+            modern[pair] = locator
+    return modern if with_locators else set(modern)
+
+
+def current_senses(xml, candidates):
+    """Yield every eligible (spelling, reading) and (entry, sense) in source order."""
+    surfaces = {surface for surface, _ in candidates}
     parser = ET.iterparse(xml, events=("start", "end"))
     _, root = next(parser)
     for event, entry in parser:
@@ -114,16 +122,11 @@ def current_pairs(xml, candidates, *, with_locators=False, preferred_senses=None
                 allowed = {tag.text for tag in reading.findall("re_restr")}
                 for surface in (spellings & allowed if allowed else spellings):
                     pair = surface, kana
-                    if pair in candidates and pair not in modern:
+                    if pair in candidates:
                         for number, written, heard in senses:
-                            preferred = preferred_senses.get(pair)
-                            if preferred is not None and (entry.findtext("ent_seq"), number) != preferred:
-                                continue
                             if (not written or surface in written) and (not heard or kana in heard):
-                                modern[pair] = (entry.findtext("ent_seq"), number)
-                                break
+                                yield pair, (entry.findtext("ent_seq"), number)
         root.clear()
-    return modern if with_locators else set(modern)
 
 
 def can_geminate(base, observed, following):

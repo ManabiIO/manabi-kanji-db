@@ -116,9 +116,9 @@ the animal sense. The first applicable sense is a locator for review.
 The last group includes previously withheld pairs. The audit cannot approve
 a word. The [follow-up decisions](../data/coverage/priority-review-2026-12-26.json)
 add 13 ranked matches to existing stories and 21 previously withheld words to
-independently reviewed new scenes. That leaves 602 empty slots. Across the
+independently reviewed new scenes. That left 602 empty slots. Across the
 two passes, 73 Jōyō and 40 non-Jōyō additions were accepted. The remaining
-22 of the 135 proposals stay outside the learner database.
+22 of the 135 proposals were held at that point.
 
 The `rankedCharacters` list points to the frozen screening report. For each
 of those characters, the build checks the chosen spelling, reading, sense
@@ -148,6 +148,47 @@ agent review approved 35 new scenes. The receipt records the revisions
 that needed another pass. Only the final approved fingerprints appear
 in the review ledger. For 蛭, the insect overhead cues 虫 while the
 leech clings to an ankle.
+
+### Checking alternative senses
+
+The [sense review](../data/coverage/priority-senses-3b12ec41.json)
+covers the 327 empty cards that had a ranked match in the
+[previous learner database](https://github.com/ManabiIO/manabi-kanji-db/releases/tag/snapshot-c7b92c0a190135249a1692a9b2cefdcc5cabc302).
+We reviewed the current story text after the edits through 3b12ec41 and
+checked the six restored stories against their final wording. Agent reviews
+selected eight Jōyō and fourteen non-Jōyō examples. The remaining 305
+decisions point to words or scenes that need more work. Another 221 cards
+fell outside the frequency samples and 54 stopped earlier in the audit.
+
+Each `locators` tuple gives the one-based reading fact row, JMdict entry
+number and one-based sense. The zero-based `choice` selects a tuple. A null
+choice withholds every candidate for that character. To reproduce all 663
+tuples from the previous database and the pinned archives, compare the
+output below to each character’s `locators` array.
+
+```sh
+python -m scripts.audit_priority_gaps --senses manabi-kanji.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz
+```
+
+For 徐, walking slowly made 徐々に a better example than the earlier
+proposal 徐行. For 又, the extra bridge fits the fourth sense of また.
+For 油, 油断 means carelessness and leaves the oil unexplained. It stays
+out. The two cards for 魑 and 魍 share the same sense of 魑魅魍魎, each
+with its own reading span. An example illustrates a particular spelling
+and reading. Other spellings may be more usual, as with 犬 for 狗.
+
+The [comparison sample](../data/coverage/mnemonic-followup-3b12ec41.json)
+uses the two recorded seeds. Sort the 327 characters by Unicode scalar
+within each cohort and draw 12 with Python’s `random.Random(seed).sample`.
+All eight exact WaniKani and five exact KanjiDamage matches were Jōyō.
+Six Koohii pages required sign-in. No comparison text was imported.
+
+For 縮, the two public lessons divide the right side at different levels.
+Our card uses the whole inn as the place where washing makes a sweater
+shrink. For 混, a shared family tea blend gives descendants a reason to
+mix something with water. For 嘯, the wolf gives the howl an audible source
+even without a public comparison. These are editorial judgments. The
+sample does not measure recall.
 
 ### Naming a shape for a story
 
