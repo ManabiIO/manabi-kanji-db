@@ -28,12 +28,12 @@ INHERITED_SHA256 = "cdef1ed568eb4382e3a902b5fe312cb29d121f7c1ea3c3fac97b7481d2b5
 COUNT_FIELDS = ("cardVocabularyExamples", "joyoCardVocabularyAdditions")
 NONJOYO_COUNT = "nonJoyoCardVocabularyAdditions"
 NONJOYO_ASSET = "card-vocabulary-nonjoyo.json"
-NONJOYO_SHA256 = "dcfbff1d0af3a016ab6deefca937b1208af094d7f6879c99fec18810cbf6260f"
+NONJOYO_SHA256 = "654b7a87f9803fb82a60bc86a817c2a6cb25faaf5da3bda2c1d6c2ae0e819d8e"
 NONJOYO_JMDICT = "nonjoyo-jmdict-qualified-pairs"
 RANKED_PAIR_SOURCES = tuple(COMPOUND_SOURCE_REFERENCES[k] for k in ("permittedPair", "alignedReading", "globalRank"))
 NONJOYO_SOURCES = (*RANKED_PAIR_SOURCES, NONJOYO_JMDICT)
 READER_ASSET = "card-vocabulary-reader.json"
-READER_SHA256 = "727b14afc43e013843f59022fd2210f017e80fdcdd954bbd01995c98d61d12dd"
+READER_SHA256 = "a36601f4e6a15f8df1495c032f8aa9beafb2dbbb09fb20bbef60e8267b842fc5"
 READER_SOURCES = (*NONJOYO_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"])
 
 RECALL_ASSET = "mnemonic-recall.json"
@@ -370,11 +370,11 @@ def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None, 
 
 
 MATCH_ASSET = "mnemonic-examples.json"
-MATCH_SHA256 = "80095de29efd89e884d23faf245719fc0602b08850a4dc2ba425609f5075d52d"
+MATCH_SHA256 = "9ce04a905e7f99e699dcc905962839eb31db198858575836aab5fe84034f4f52"
 CONTEXT_ASSET = "mnemonic-context.json"
 CONTEXT_SHA256 = "e446b0ebb38fcafecf0c2a7def360d89f742a987fa81a61494836bab0d3a12ba"
 READING_ASSET = "mnemonic-readings.json"
-READING_SHA256 = "f3f43366337adda7d178601c5edc77c5bb13503435502ed5612953bf8f610ad5"
+READING_SHA256 = "b6379ee49ab5674dc8290cc417b41f4e819de3e2540e0ac58905ccf3c0368529"
 
 
 def mnemonic_target(conn, c):
@@ -418,7 +418,7 @@ def scene_binding(conn, c):
     return hashlib.sha256(payload.encode()).hexdigest()
 
 
-def check_reader_word(conn, c, item):
+def check_reader_word(conn, c, item, *, cohort="frequent-non-joyo"):
     word, reading, target = item["word"], item["reading"], item["targetReading"]
     segments = item["segments"]
     if (word.count(c) != 1 or not re.fullmatch("[ぁ-ゖ]+", reading)
@@ -439,9 +439,9 @@ def check_reader_word(conn, c, item):
         raise ValueError(f"incorrect dictionary form for {c}")
     if not conn.execute("""
         SELECT 1 FROM learner_priority_character p JOIN kanjidic_reading k USING(scalar)
-        WHERE p.scalar=? AND p.cohort='frequent-non-joyo' AND k.kind=? AND k.reading=?
-    """, (ord(c), kind, indexed)).fetchone():
-        raise ValueError(f"missing frequent non-Jōyō character or dictionary reading for {c}")
+        WHERE p.scalar=? AND p.cohort=? AND k.kind=? AND k.reading=?
+    """, (ord(c), cohort, kind, indexed)).fetchone():
+        raise ValueError(f"missing {cohort} character or dictionary reading for {c}")
     if scene_binding(conn, c) != item["binding"]:
         raise ValueError(f"mnemonic target or wording changed for {c}")
     ranks = [item[k] for k in ("globalRank", "novelRank") if item[k] is not None]
