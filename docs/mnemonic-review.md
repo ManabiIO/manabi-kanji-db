@@ -62,6 +62,20 @@ glyph bindings. The offering in the story for 贄 stays without an example
 because the selected JMdict sense is archaic. Recheck each binding when
 the scene, selected meaning or lexical evidence changes.
 
+In the second selection, independent agent review covered 301 additional
+examples and the exact wording of 22 revised stories. The examples include
+words seen in novels. Check the sense even when both the spelling and the
+reading are familiar.
+
+| Card | What to check |
+| --- | --- |
+| 痺 | The kneeling helper loses sensation in the shins. 麻痺（まひ）takes sense 2, numbness. |
+| 洩 | Pulling the plug lets liquid escape. 漏洩（ろうえい）takes sense 2. Sense 1 concerns information. |
+| 藁 | The threshed stalks become straw. Mown grass would point to hay. |
+| 湛 | The reservoir holds a full supply through drought. Spilling over would cue 溢れる. |
+| 躊 and 躇 | Both show 躊躇（ちゅうちょ）. The first character takes ちゅう and the second takes ちょ. |
+| 楓 | Leave the example open. The card depicts a maple, while the lesson's 楓（ふう）is a sweetgum. |
+
 The [example matches](../data/learner/mnemonic-examples.json) replace
 135 general vocabulary choices and fill 105 empty slots after ranking. A word
 can be common and have the right reading while still cueing an unrelated

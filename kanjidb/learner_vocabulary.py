@@ -32,6 +32,9 @@ NONJOYO_SHA256 = "50dace909f7dcd230508aaa51fbfa6ecf65f7eb10d2a4ad08cd3337cb76990
 NONJOYO_JMDICT = "nonjoyo-jmdict-qualified-pairs"
 NONJOYO_SOURCES = (COMPOUND_SOURCE_REFERENCES["permittedPair"], COMPOUND_SOURCE_REFERENCES["alignedReading"],
                    COMPOUND_SOURCE_REFERENCES["globalRank"], NONJOYO_JMDICT)
+READER_ASSET = "card-vocabulary-reader.json"
+READER_SHA256 = "e1c8d4372235c5a64e9ae47349c38d76dccae3cd9f6057b1aac86063a93fc67d"
+READER_SOURCES = (*NONJOYO_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"])
 
 
 def available_for_general_example(record):
@@ -241,6 +244,12 @@ def meaning_only(record):
 
 def example(record, item):
     word, reading, rt = item["word"], item["reading"], item["targetReading"]
+    if item.get("soundLesson") is False:
+        if available_for_general_example(record) or meaning_only(record):
+            return {"word": word, "reading": reading}
+        raise ValueError(f"new sound lesson requires review for {record['character']}")
+    if item.get("soundLesson") and default_sounds(record) != {katakana(rt)}:
+        raise ValueError(f"conflicting default sound for {record['character']}")
     if item.get("retained") or "wordReadings" in item:
         pair = {"word": word, "reading": reading}
         if item.get("retained"):
@@ -356,18 +365,61 @@ def check_nonjoyo(conn, c, item):
         raise ValueError(f"invalid non-Jōyō vocabulary evidence for {c}")
 
 
-def nonjoyo_examples(conn, selected, data):
-    if not isinstance(data, bytes) or hashlib.sha256(data).hexdigest() != NONJOYO_SHA256:
+def scene_binding(conn, c):
+    """Bind a selection to the same approved reference, selector and wording."""
+    payload = json.dumps(mnemonic_target(conn, c), ensure_ascii=False, separators=(",", ":"))
+    return hashlib.sha256(payload.encode()).hexdigest()
+
+
+def check_reader_word(conn, c, item):
+    word, reading, target = item["word"], item["reading"], item["targetReading"]
+    segments = item["segments"]
+    if (word.count(c) != 1 or not re.fullmatch("[ぁ-ゖ]+", reading)
+            or "".join(form for form, _ in segments) != word
+            or "".join(kana for _, kana in segments) != reading
+            or any(not form or not kana or (re.search("[ぁ-ゖ]", form) and form != kana)
+                   for form, kana in segments)
+            or [c, target] not in segments):
+        raise ValueError(f"incorrect reading segments for {c}")
+    i = segments.index([c, target])
+    if type(item["readingOffset"]) is not int or item["readingOffset"] != sum(len(s[1]) for s in segments[:i]):
+        raise ValueError(f"incorrect target reading offset for {c}")
+    indexed = item["dictionaryReading"]
+    kind = "ja_on" if indexed == katakana(target) else "ja_kun"
+    suffix = word.split(c)[1]
+    if kind == "ja_kun" and indexed != target and not (
+            re.fullmatch("[ぁ-ゖ]+", suffix) and indexed == target + "." + suffix):
+        raise ValueError(f"incorrect dictionary form for {c}")
+    if not conn.execute("""
+        SELECT 1 FROM learner_priority_character p JOIN kanjidic_reading k USING(scalar)
+        WHERE p.scalar=? AND p.cohort='frequent-non-joyo' AND k.kind=? AND k.reading=?
+    """, (ord(c), kind, indexed)).fetchone():
+        raise ValueError(f"missing frequent non-Jōyō character or dictionary reading for {c}")
+    if scene_binding(conn, c) != item["binding"]:
+        raise ValueError(f"mnemonic target or wording changed for {c}")
+    ranks = [item[k] for k in ("globalRank", "novelRank") if item[k] is not None]
+    if (not ranks or any(type(rank) is not int or not 0 < rank <= 50_000 for rank in ranks)
+            or type(item["soundLesson"]) is not bool
+            or any(type(item[k]) is not int or item[k] <= 0 for k in ("entryID", "sense", "factRow"))):
+        raise ValueError(f"invalid reader vocabulary evidence for {c}")
+
+
+def nonjoyo_examples(conn, selected, data, *, reader=False):
+    pin = READER_SHA256 if reader else NONJOYO_SHA256
+    if not isinstance(data, bytes) or hashlib.sha256(data).hexdigest() != pin:
         raise ValueError("non-Jōyō vocabulary evidence digest mismatch")
     evidence = json.loads(data)
-    if set(evidence["sources"]) != set(NONJOYO_SOURCES):
+    if set(evidence["sources"]) != set(READER_SOURCES if reader else NONJOYO_SOURCES):
         raise ValueError("missing non-Jōyō vocabulary source")
     check_sources(conn, evidence)
     additions = {}
     for c, item in evidence["characters"].items():
         if c in selected or "inheritedExample" in item:
             raise ValueError(f"non-Jōyō example needs a vacant slot for {c}")
-        check_nonjoyo(conn, c, item)
+        if reader:
+            check_reader_word(conn, c, item)
+        else:
+            check_nonjoyo(conn, c, item)
         additions[c] = item | {"cohort": "frequent-non-joyo"}
     return selected | additions
 
@@ -425,9 +477,11 @@ def install(conn, root):
         data = (root / "data/learner" / name).read_bytes()
         conn.execute("INSERT INTO asset VALUES (?,?)", (name, data))
         selected = match_examples(conn, selected, data, context=name == CONTEXT_ASSET, readings=name == READING_ASSET)
-    data = (root / "data/learner" / NONJOYO_ASSET).read_bytes()
-    conn.execute("INSERT INTO asset VALUES (?,?)", (NONJOYO_ASSET, data))
-    return nonjoyo_examples(conn, selected, data)
+    for name in (NONJOYO_ASSET, READER_ASSET):
+        data = (root / "data/learner" / name).read_bytes()
+        conn.execute("INSERT INTO asset VALUES (?,?)", (name, data))
+        selected = nonjoyo_examples(conn, selected, data, reader=name == READER_ASSET)
+    return selected
 
 
 def project(records, selected):
@@ -452,8 +506,10 @@ def verification_inputs(conn, manifest):
     """, ALL_ASSETS))
     overlays = dict(conn.execute("""
         SELECT name, CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END
-        FROM asset WHERE name IN (?,?,?,?)
-    """, (MATCH_ASSET, CONTEXT_ASSET, READING_ASSET, NONJOYO_ASSET)))
+        FROM asset WHERE name IN (?,?,?,?,?)
+    """, (MATCH_ASSET, CONTEXT_ASSET, READING_ASSET, NONJOYO_ASSET, READER_ASSET)))
+    if READER_ASSET in overlays and NONJOYO_ASSET not in overlays:
+        raise ValueError("reader vocabulary requires earlier non-Jōyō examples")
     if (NONJOYO_ASSET in overlays) != (NONJOYO_COUNT in manifest):
         raise ValueError("non-Jōyō vocabulary evidence and count must occur together")
     if ASSET not in files:
@@ -481,6 +537,8 @@ def verification_inputs(conn, manifest):
             raise ValueError("non-Jōyō vocabulary requires mnemonic readings")
         previous = len(selected)
         selected = nonjoyo_examples(conn, selected, overlays[NONJOYO_ASSET])
+        if READER_ASSET in overlays:
+            selected = nonjoyo_examples(conn, selected, overlays[READER_ASSET], reader=True)
         if type(manifest[NONJOYO_COUNT]) is not int or manifest[NONJOYO_COUNT] != len(selected) - previous:
             raise ValueError("incorrect non-Jōyō vocabulary count")
     return selected

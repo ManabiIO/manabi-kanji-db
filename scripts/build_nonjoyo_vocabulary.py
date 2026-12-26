@@ -348,7 +348,7 @@ def select(conn, facts, xml, choices):
     return result
 
 
-def generate(conn, facts, audit):
+def load_inputs(facts, audit):
     registry = yamlio.load(Path(__file__).resolve().parents[1] / "sources/registry.yaml")
     refs = {item["id"]: item for item in registry["references"]}
     archive = facts.read_bytes()
@@ -359,10 +359,15 @@ def generate(conn, facts, audit):
     if normalized["sourceHashes"] != hashes:
         raise ValueError("normalized reading facts disagree with the registered input snapshots")
     xml, _ = load_lexical_audit(audit, refs[vocabulary.NONJOYO_JMDICT])
+    return refs, normalized["pairs"], xml
+
+
+def generate(conn, facts, audit):
+    refs, pairs, xml = load_inputs(facts, audit)
     return {
         "sources": {ref: refs[ref]["snapshotHash"] for ref in vocabulary.NONJOYO_SOURCES},
         "normalizedFactsSHA256": FACTS_SHA256,
-        "characters": select(conn, normalized["pairs"], xml, CHOICES),
+        "characters": select(conn, pairs, xml, CHOICES),
     }
 
 
