@@ -10,7 +10,7 @@ import sqlite3
 
 from kanjidb import learner_vocabulary as v
 from scripts.build_card_vocabulary import card_records
-from scripts.build_compound_reading_usage import FACTS_SHA256, RANK_LIMIT, RANKS, current_pairs
+from scripts.build_compound_reading_usage import FACTS_SHA256, RANK_LIMIT, RANKS, current_pairs, current_senses
 from scripts.build_nonjoyo_vocabulary import load_inputs
 
 
@@ -37,8 +37,8 @@ def gaps(conn):
     return empty
 
 
-def screen(conn, empty, pairs, xml):
-    """Assign each character the furthest stage reached by any of its pairs."""
+def aligned_candidates(conn, empty, pairs):
+    """Keep all eligible alignments until the dictionary has checked each sense."""
     readings = defaultdict(set)
     for scalar, kind, reading in conn.execute("""
         SELECT scalar,kind,reading FROM kanjidic_reading WHERE kind IN ('ja_on','ja_kun')
@@ -84,6 +84,24 @@ def screen(conn, empty, pairs, xml):
             item.update(dictionaryReading=indexed, factRow=number, bestRank=min(ranks, default=None))
             candidates[word, kana].append((c, item))
 
+    return progress, candidates
+
+
+def sense_locators(conn, empty, pairs, xml):
+    """Keep exact alternative senses, including lower-ranked words and later entries."""
+    _, candidates = aligned_candidates(conn, empty, pairs)
+    by_character = defaultdict(list)
+    for pair, (entry, sense) in current_senses(xml, candidates):
+        for c, item in candidates[pair]:
+            rank = item["bestRank"]
+            if rank is not None and rank <= RANK_LIMIT:
+                by_character[c].append((rank, item["factRow"], int(entry), sense))
+    return {c: [list(row[1:]) for row in sorted(rows)] for c, rows in sorted(by_character.items())}
+
+
+def screen(conn, empty, pairs, xml):
+    """Assign each character the furthest stage reached by any of its pairs."""
+    progress, candidates = aligned_candidates(conn, empty, pairs)
     matched = defaultdict(list)
     for pair, (entry, sense) in current_pairs(xml, candidates, with_locators=True).items():
         for c, item in candidates[pair]:
@@ -102,13 +120,15 @@ def screen(conn, empty, pairs, xml):
     return result
 
 
-def generate(database, facts, audit):
+def generate(database, facts, audit, *, senses=False):
     refs, pairs, xml = load_inputs(facts, audit, v.PRIORITY_JMDICT)
     uri = database.resolve(strict=True).as_uri() + "?mode=ro"
     with closing(sqlite3.connect(uri, uri=True)) as conn:
         conn.execute("PRAGMA trusted_schema=OFF")
         sources = {key: refs[key]["snapshotHash"] for key in v.PRIORITY_SOURCES}
         v.check_sources(conn, {"sources": sources})
+        if senses:
+            return sense_locators(conn, gaps(conn), pairs, xml)
         rows = screen(conn, gaps(conn), pairs, xml)
         for c, row in rows.items():
             if row["reason"] == "needsReview":
@@ -125,5 +145,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("learner", "facts", "audit"):
         parser.add_argument(name, type=Path)
+    parser.add_argument("--senses", action="store_true",
+                        help="output all ranked [fact row, entry ID, one-based sense] choices")
     args = parser.parse_args()
-    print(json.dumps(generate(args.learner, args.facts, args.audit), ensure_ascii=False, indent=2))
+    print(json.dumps(generate(args.learner, args.facts, args.audit, senses=args.senses), ensure_ascii=False, indent=2))

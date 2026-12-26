@@ -43,6 +43,17 @@ class GapScreenTests(unittest.TestCase):
         for change in ({}, {"globalRank": None, "novelRank": 50000}):
             self.assertEqual(self.result(wrong, self.row | change)["reason"], "needsReview")
 
+    def test_ranked_locators_preserve_later_senses_and_homographs(self):
+        xml = self.xml.replace("<sense/>", """
+            <sense/><sense><stagk>違う</stagk></sense><sense><stagr>べつ</stagr></sense>
+            <sense/>""").replace("</JMdict>", """
+            <entry><ent_seq>21</ent_seq><k_ele><keb>読む</keb></k_ele>
+            <r_ele><reb>よむ</reb></r_ele><sense/></entry></JMdict>""")
+        rows = [self.row | {"globalRank": 50001}, self.row]
+        locators = audit.sense_locators(self.db, {"読": ("joyo", self.card)}, rows, io.BytesIO(xml.encode()))
+        self.assertEqual(locators, {"読": [[2, 20, 2], [2, 20, 5], [2, 21, 1]]})
+        self.assertEqual(self.result(*rows, xml=xml)["firstByRank"]["firstApplicableSense"], 2)
+
     def test_requires_exact_sound_example(self):
         rel = dict(defaultReading="ドク", usefulExamples=[])
         self.card["components"] = [dict(roles=["Sound"], readingRelationship=rel)]

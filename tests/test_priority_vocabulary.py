@@ -156,6 +156,41 @@ class ReviewedExamples(unittest.TestCase):
             with patch.dict(row, change), self.assertRaisesRegex(ValueError, "unreviewed"):
                 v.reviewed_rows(candidates, review)
 
+    def test_sense_review_keeps_alternatives_and_excludes_unselected_entries(self):
+        candidates = json.loads(build.SELECTION.read_bytes())["candidates"]
+        review = json.loads(build.DECISIONS.read_bytes())
+        path = build.SELECTION.parent / v.SENSE_REVIEW
+        report = json.loads(path.read_bytes())
+        rows = report["characters"]
+        self.assertEqual(len(rows), 327)
+        self.assertEqual(sum(len(row["locators"]) for row in rows.values()), 663)
+        self.assertEqual(set(report["superseded"]), {"徐"})
+        self.assertEqual(candidates["徐"]["word"], "徐行")
+        self.assertEqual(WORDS["徐"]["word"], "徐々に")
+        self.assertEqual(WORDS["又"]["sense"], 4)
+        self.assertNotIn("油", WORDS)
+        self.assertNotIn("仔", WORDS)
+        for c, item in rows.items():
+            self.assertTrue(item["reviewer"].strip() and item["rationale"].strip())
+            self.assertTrue(item["locators"])
+            if item["choice"] is None:
+                self.assertNotIn(c, WORDS)
+                self.assertNotIn("selected", item)
+                continue
+            word = WORDS[c]
+            self.assertEqual(item["locators"][item["choice"]],
+                             [word["factRow"], word["entryID"], word["sense"]])
+        with patch.object(v, "SENSE_DIGEST", "0" * 64), self.assertRaisesRegex(ValueError, "digest"):
+            v.reviewed_rows(candidates, review)
+        with patch.dict(review, {"senseReview": "../other.json"}), self.assertRaisesRegex(ValueError, "unknown"):
+            v.reviewed_rows(candidates, review)
+        for change in ({"reviewer": "other"}, {"binding": "old"}, {"storyRevision": "old"},
+                       {"sense": 1}, {"word": "別"}):
+            with patch.dict(review["approved"]["又"], change), self.assertRaisesRegex(ValueError, "unreviewed"):
+                v.reviewed_rows(candidates, review)
+        with patch.dict(review["approved"], {"油": {}}), self.assertRaisesRegex(ValueError, "unexpected"):
+            v.reviewed_rows(candidates, review)
+
     def test_replay_rejects_unreviewed_sense_and_incomplete_coverage(self):
         candidates = json.loads(build.SELECTION.read_bytes())["candidates"]
         review = json.loads(build.DECISIONS.read_bytes())
