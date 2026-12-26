@@ -38,6 +38,10 @@ def check_sound_example(c, readings, row):
         raise ValueError(f"example for {c} does not demonstrate {sorted(readings)}")
 
 
+def priority_word(item):
+    return any(item.get(key) for key in ("priorityAddition", "tableAddition", "patternAddition", "sceneAddition"))
+
+
 def lexical_checks(conn, directory, examples, sound_readings):
     """Verify all pairs. Only project character offsets where the asset pins one."""
     check_sources(conn, directory)
@@ -52,7 +56,7 @@ def lexical_checks(conn, directory, examples, sound_readings):
         pair = word_key(item)
         locator = str(item["entryID"]), item["sense"]
         locators = preferred
-        if item.get("priorityAddition") or item.get("tableAddition") or item.get("patternAddition"):
+        if priority_word(item):
             locators = december
             december_refs.add(learner_vocabulary.PRIORITY_JMDICT)
         elif item.get("cohort") == "frequent-non-joyo" or "previous" in item:
@@ -77,7 +81,7 @@ def lexical_checks(conn, directory, examples, sound_readings):
             missing = december.keys() - admitted.keys()
             item = next(it for it in selected.values() if word_key(it) in missing)
             kind = "recall" if "previous" in item else "non-Jōyō"
-            if item.get("priorityAddition") or item.get("tableAddition") or item.get("patternAddition"):
+            if priority_word(item):
                 kind = "priority"
             raise ValueError(f"unattested {kind} sense: {sorted(missing)}")
 
@@ -96,7 +100,7 @@ def lexical_checks(conn, directory, examples, sound_readings):
     for c, item in selected.items():
         index, row = aligned[word_key(item)]
         # Selections with a factRow pin normalized rows instead of raw archive offsets.
-        if item.get("priorityAddition") or item.get("tableAddition") or item.get("patternAddition"):
+        if priority_word(item):
             segments = [[part["ruby"], part.get("rt") or part["ruby"]] for part in row["furigana"]]
             if segments != item["segments"]:
                 raise ValueError(f"incorrect priority spans for {c}")
