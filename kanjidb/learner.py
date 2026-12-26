@@ -305,6 +305,7 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
             references.add(codh_history.REFERENCE_ID)
             references.update(learner_vocabulary.NONJOYO_SOURCES)
             references.add(learner_vocabulary.RECALL_JMDICT)
+            references.update(learner_vocabulary.PRIORITY_SOURCES)
             references.update(codh_catalogue.reference_ids())
             references.update((learner_priority.REFERENCE_ID, learner_structure.REFERENCE_ID))
             approved_projection(conn, review, references)

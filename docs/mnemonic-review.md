@@ -51,26 +51,40 @@ look for. Compare 哭, where the two 口 groups each have their own strokes.
 
 The follow-up checked all 126 stories with interleaved parts. It flagged
 16 possible overcounts. The receipt records the exact historical revision
-and review fingerprint for each of 41 restored scenes. Its
-[proposals](../data/coverage/mnemonic-proposals-2026-12-26.json) are separate
-from the approved stories. For a proposed scene, first check the current
-claim against `priorRevision`, then review the exact new text against its
-target and every cited occurrence. A change to the text or any binding
-requires a fresh fingerprint and review.
+and review fingerprint for each of 41 restored scenes. The
+[114 proposals](../data/coverage/mnemonic-proposals-2026-12-26.json)
+preserve the original drafts. Independent agent review and comparison with
+the intervening Round 5 edits led to 83 updates. Of these, 66 use the
+proposed text and 17 use separately reviewed revisions. We kept the
+current scenes for 31 characters, including 表 and several whose component
+bindings changed. Review the current YAML and its fingerprint before
+reusing a draft.
 
-The [word candidates](../data/coverage/priority-vocabulary-2026-12-26.json)
-also await editorial review. Replay them using the snapshot containing
-the 41 restorations and the same pinned inputs as the non-Jōyō examples.
+### Checking vocabulary against the final story
+
+We checked [122 word candidates](../data/coverage/priority-vocabulary-2026-12-26.json)
+against the final scenes. The [review decisions](../data/coverage/priority-review-2026-12-26.json)
+admit 63 Jōyō and 16 non-Jōyō examples. The other 43 stay out of the learner
+database. For example, 哭 uses the empty bed of a lost dog to make the
+grief in 慟哭 apparent. In 眈, a player watches the goalie for a chance
+to shoot, the opportunity that makes 虎視眈々 a good fit. A high rank
+alone can be misleading. For instance, 仔細 means details and gives
+little help recalling the animal offspring in 仔.
+
+The original packet records the pending state at intake. To replay it,
+use `--proposals` with the [pre-review SQLite](https://github.com/ManabiIO/manabi-kanji-db/releases/tag/snapshot-81f26e754a1ffae1dcf32df585e0c0ac22c58701).
+For the approved subset, use the corresponding current release and the
+[pinned inputs](../README.md#frequent-non-jōyō-examples).
 
 ```sh
-python -m scripts.build_priority_vocabulary manabi-kanji.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz
+python -m scripts.build_priority_vocabulary manabi-kanji.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz | cmp - data/learner/card-vocabulary-priority.json
 ```
 
-This command checks the scene revision, selected JMdict entry and sense,
-rank, ruby segments, dictionary reading and sound lesson. It rejects
-occupied slots. Compare the Japanese use with the scene before approving
-a word. A high rank can be misleading. For instance, 仔細 means details
-and gives little help recalling the animal offspring in 仔.
+Replay checks the scene revision, JMdict entry and sense, ranks, ruby
+segments, dictionary reading and sound lesson. An installation needs an
+empty slot. On an already built database the displayed example must match
+exactly. The manifest count `reviewedPriorityExamples` overlaps the two
+cohort addition counts. Do not add it to the total.
 
 ### Naming a shape for a story
 

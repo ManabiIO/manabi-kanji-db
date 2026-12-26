@@ -52,7 +52,10 @@ def lexical_checks(conn, directory, examples, sound_readings):
         pair = word_key(item)
         locator = str(item["entryID"]), item["sense"]
         locators = preferred
-        if item.get("cohort") == "frequent-non-joyo" or "previous" in item:
+        if item.get("priorityAddition"):
+            locators = december
+            december_refs.add(learner_vocabulary.PRIORITY_JMDICT)
+        elif item.get("cohort") == "frequent-non-joyo" or "previous" in item:
             locators = december
             december_refs.add(learner_vocabulary.RECALL_JMDICT if "previous" in item
                               else learner_vocabulary.NONJOYO_JMDICT)
@@ -72,7 +75,10 @@ def lexical_checks(conn, directory, examples, sound_readings):
             admitted = current_pairs(xml, december, with_locators=True, preferred_senses=december)
         if admitted != december:
             missing = december.keys() - admitted.keys()
-            kind = "recall" if any("previous" in it and word_key(it) in missing for it in selected.values()) else "non-Jōyō"
+            item = next(it for it in selected.values() if word_key(it) in missing)
+            kind = "recall" if "previous" in item else "non-Jōyō"
+            if item.get("priorityAddition"):
+                kind = "priority"
             raise ValueError(f"unattested {kind} sense: {sorted(missing)}")
 
     aligned = {}
@@ -90,6 +96,10 @@ def lexical_checks(conn, directory, examples, sound_readings):
     for c, item in selected.items():
         index, row = aligned[word_key(item)]
         # Selections with a factRow pin normalized rows instead of raw archive offsets.
+        if item.get("priorityAddition"):
+            segments = [[part["ruby"], part.get("rt") or part["ruby"]] for part in row["furigana"]]
+            if segments != item["segments"]:
+                raise ValueError(f"incorrect priority spans for {c}")
         if "previous" in item:
             actual = [(part["ruby"], part.get("rt")) for part in row["furigana"]]
             if actual != list(zip(item["word"], item["wordReadings"], strict=True)):
