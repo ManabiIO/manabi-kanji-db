@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u7009-u5beb
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-7009
+  occurrence: kvg:07009-g2
+revision: 14dba776257aff3e85aa4e4cd2858f5ebde2bae319e5df05cb69ce1e404f6c98
+localizedRevision: 8d81613ddaeb930d2ba56453dbdceefcd8ae9b850288e7db98e0357a9bed06d2
+status: approved
+claimText: 寫 signals シャ in 瀉, as in 吐瀉物.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-7009
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:07009-g2
+- reference: wikt-origin-93429655-0d3a6d08b231
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 瀉; phonetic=寫
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1943550; keb=吐瀉物; reb=としゃぶつ; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=106506; text=吐瀉物; reading=としゃぶつ; Unicode scalar index=1 (zero-based); ruby=瀉; rt=しゃ
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='瀉']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='シャ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 14dba776257aff3e85aa4e4cd2858f5ebde2bae319e5df05cb69ce1e404f6c98
+  sourceRevision: enwiktionary-glyph-origin:93429655:0d3a6d08b231f8b72092ec5f27e31f5412f3fb42820560bec7fd36a0ff5eda3e|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:5af693261f2d0709658d0a3d54d8b38fb3beed7e3ede627a1c5b886127b9a932
+  rationale: Wiktionary marks 寫 as phonetic (c2=p in ls=psc), シャ is a genuine shared ja_on reading of 瀉 and 寫, and
+    吐瀉物 is a standard modern Japanese medical/hygiene term.

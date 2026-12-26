@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u8925-u8fb1
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-8925
+  occurrence: kvg:08925-g2
+revision: 4927f1d9a85fd798bf1036f6826c3575025f8e65c443f92d211425dced23d00b
+localizedRevision: 3e0db7141f7a6b4a70e5e5c6ca03f0167fd03a035b9b3bf1b0bf6f029490fe05
+status: approved
+claimText: 辱 signals ジョク in 褥, as in 産褥.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-8925
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:08925-g2
+- reference: wikt-origin-93444423-b36edb4a5a78
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 褥; phonetic=辱
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1754990; keb=産褥; reb=さんじょく; applicable sense indices=1,2
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=85730; text=産褥; reading=さんじょく; Unicode scalar index=1 (zero-based); ruby=褥; rt=じょく
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='褥']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ジョク']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 4927f1d9a85fd798bf1036f6826c3575025f8e65c443f92d211425dced23d00b
+  sourceRevision: enwiktionary-glyph-origin:93444423:b36edb4a5a78796ed0412b87cb7138a2da322e01e8ddda196321e880e7b9414c|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:26063bbd8eade3992f0eff45105a45ffb845b0e0d92bbffe5105de147e6eb700
+  rationale: Wiktionary marks 辱 as phonetic (c2=p in ls=psc) in 褥, both share the modern ja_on reading ジョク, and
+    産褥 (さんじょく) is a standard modern Japanese medical term.

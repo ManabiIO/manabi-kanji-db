@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u694a-u661c
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-694a
+  occurrence: kvg:0694a-g2
+revision: aee3a6cfbdb3cfc636dafdb21867386d77ecd25de4cde07ccdba8fa9cccd8e92
+localizedRevision: 396f5ff3eaceb535ff450edacc7b86bd789f5dee0763b2cbd87091ac78d5499e
+status: approved
+claimText: 昜 signals ヨウ in 楊, as in 爪楊枝.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-694a
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:0694a-g2
+- reference: wikt-origin-93449802-93d3f6762778
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 楊; phonetic=昜
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1433940; keb=爪楊枝; reb=つまようじ; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=39656; text=爪楊枝; reading=つまようじ; Unicode scalar index=1 (zero-based); ruby=楊; rt=よう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='楊']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ヨウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: aee3a6cfbdb3cfc636dafdb21867386d77ecd25de4cde07ccdba8fa9cccd8e92
+  sourceRevision: enwiktionary-glyph-origin:93449802:93d3f67627780928167454ef2ea43b6dc866f54d28f74f47df404ab4253bd3b7|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1ad2b4a9ccdfda7fd558c132d27e3d0f00db1f60e7be9eecf717689c1ec59807
+  rationale: Wiktionary marks 昜 as phonetic (c2=p in ls=psc), ヨウ is a genuine shared ja_on reading of 楊 and 昜, and
+    爪楊枝 is an everyday modern Japanese word.

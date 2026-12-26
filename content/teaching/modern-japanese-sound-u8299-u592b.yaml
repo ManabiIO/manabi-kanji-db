@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u8299-u592b
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-8299
+  occurrence: kvg:08299-g2
+revision: 207255baeb2e1f2e7723580571aa633eb0cd370811753531eb85bca04d5e6e95
+localizedRevision: 2af91ce37efcb90bb60a07049e1b60a7a6695a36ae9c856607b2892bf056f26d
+status: approved
+claimText: 夫 signals フ in 芙, as in 芙蓉.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-8299
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:08299-g2
+- reference: wikt-origin-93444708-035dc0cb0c47
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 芙; phonetic=夫
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1625090; keb=芙蓉; reb=ふよう; applicable sense indices=1,2
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=69299; text=芙蓉; reading=ふよう; Unicode scalar index=0 (zero-based); ruby=芙; rt=ふ
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='芙']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='フ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 207255baeb2e1f2e7723580571aa633eb0cd370811753531eb85bca04d5e6e95
+  sourceRevision: enwiktionary-glyph-origin:93444708:035dc0cb0c47bd0558cdf2822d1b95de1f2fb56e2ef05c89e59c9b11f27afc32|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:bfdc276d944f4c6241f377ef97781720cb07a9e51ecffcafb5c4b5c58135fff2
+  rationale: Wiktionary marks 夫 as phonetic (c2=p in ls=psc) in 芙, both share the modern ja_on reading フ, and 芙蓉
+    (ふよう) is a standard modern Japanese word.

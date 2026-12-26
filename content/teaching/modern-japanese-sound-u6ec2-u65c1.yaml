@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u6ec2-u65c1
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-6ec2
+  occurrence: kvg:06ec2-g2
+revision: 2badc28d323d9d153ea35d25e1751366820635f9c911cd65d29b38387230b92a
+localizedRevision: e60ee334f0d3db8bebe3efda3297fdbe1b711cc10d0a9610fc8cfd51d4d45dc7
+status: approved
+claimText: 旁 signals ボウ in 滂, as in 滂沱.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-6ec2
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:06ec2-g2
+- reference: wikt-origin-93443708-36f569f76926
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 滂; phonetic=旁
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2010670; keb=滂沱; reb=ぼうだ; applicable sense indices=1,2
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=112873; text=滂沱; reading=ぼうだ; Unicode scalar index=0 (zero-based); ruby=滂; rt=ぼう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='滂']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ボウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 2badc28d323d9d153ea35d25e1751366820635f9c911cd65d29b38387230b92a
+  sourceRevision: enwiktionary-glyph-origin:93443708:36f569f76926aedf73f8185dd7bdf1fc9f63025497507ac3eb6f20977a1f1533|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4cf3bf8d3b91630b3c4b034b5eccbd08d78219c1580259de8194c5e4e90f777d
+  rationale: Wiktionary marks 旁 as phonetic (c2=p in ls=psc), ボウ is a genuine shared ja_on reading of 滂 and 旁, and
+    滂沱 is a standard modern Japanese word.

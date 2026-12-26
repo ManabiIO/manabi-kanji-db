@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u6f51-u767c
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-6f51
+  occurrence: kvg:06f51-g2
+revision: 3fa180d8df8216dbf0466b5546ed33731a0dc0024552cd6e0fc6b0f19bbbfaa9
+localizedRevision: 8db92336742536c5c62d82de4358ec4a05487d77e568b2cf3df5d9bc865299c6
+status: approved
+claimText: 發 signals ハツ in 潑, as in 潑剌.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-variant-6f51
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:06f51-g2
+- reference: wikt-origin-86566400-e7c7e3392f71
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 潑; phonetic=發
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1679860; keb=潑剌; reb=はつらつ; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=76445; text=潑剌; reading=はつらつ; Unicode scalar index=0 (zero-based); ruby=潑; rt=はつ
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='潑']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ハツ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 3fa180d8df8216dbf0466b5546ed33731a0dc0024552cd6e0fc6b0f19bbbfaa9
+  sourceRevision: enwiktionary-glyph-origin:86566400:e7c7e3392f713d1cdbcea2008b5757c35ca124710637292212007f744707e153|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-priority-70a0b7ae:70a0b7ae0c18ceb5cb358274b029cce0234a43bc:f0424a09eb7c844e24e84c3fb9d0e499217e2c8a0dce70d37ddf014be4ac6f15
+  rationale: Wiktionary marks 發 as phonetic (c2=p in ls=psc), ハツ is a genuine shared ja_on reading of 潑 and 發, and
+    潑剌 is a standard modern Japanese word.

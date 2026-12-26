@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u88b1-u4f0f
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-88b1
+  occurrence: kvg:088b1-g2
+revision: 7368aee3901ca899f5de1fec92a00a8fa635b1a51500b5c043db716d7bb81bb9
+localizedRevision: c27610767ea4f728091e4f6d34e9f3d1aadc5880d480d89d710d490f72773f9d
+status: approved
+claimText: 伏 signals フク in 袱, as in 袱紗.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-88b1
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:088b1-g2
+- reference: wikt-origin-87591666-e95393dbfc17
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 袱; phonetic=伏
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1010990; keb=袱紗; reb=ふくさ; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=1052; text=袱紗; reading=ふくさ; Unicode scalar index=0 (zero-based); ruby=袱; rt=ふく
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='袱']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='フク']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 7368aee3901ca899f5de1fec92a00a8fa635b1a51500b5c043db716d7bb81bb9
+  sourceRevision: enwiktionary-glyph-origin:87591666:e95393dbfc176cee4ddd56d9b411631d40acf19fdcccf141bc298f507f170b1b|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3bff0a4650c64faae8ac7e39cfd61ff2b2839d0a7c91e9ce7743f93cc123d52c
+  rationale: Wiktionary marks 伏 as phonetic (c2=p in ls=psc) in 袱, both share the modern ja_on reading フク, and 袱紗
+    (ふくさ) is a standard modern Japanese word.

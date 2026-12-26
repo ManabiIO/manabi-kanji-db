@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u55e3-u53f8
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-55e3
+  occurrence: kvg:055e3-g9
+revision: 489e51b16817445e06545e5a18c17f1f4fbf44acd4e64b3122d3002f440958ed
+localizedRevision: 3143fc9f50a93dcf758a0946530d5c282f5ab22105a96a670b89490233dfca64
+status: approved
+claimText: 司 signals シ in 嗣, as in 嗣子.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-55e3
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:055e3-g9
+- reference: wikt-origin-93447582-3e762d13a440
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 嗣; phonetic=司
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1307030; keb=嗣子; reb=しし; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=22701; text=嗣子; reading=しし; Unicode scalar index=0 (zero-based); ruby=嗣; rt=し
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='嗣']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='シ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 489e51b16817445e06545e5a18c17f1f4fbf44acd4e64b3122d3002f440958ed
+  sourceRevision: enwiktionary-glyph-origin:93447582:3e762d13a440dc3f4e5bb8fb53a751f1cca15a5026802baa9c347624fe51cdfa|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:0b5fbadb6704c4d1f7bd0102fde85e3111bd356a76412b08af150006bd1bb621
+  rationale: Wiktionary marks 司 as phonetic (c3=p in ls=psc), シ is a genuine shared ja_on reading of 嗣 and 司, and
+    嗣子 is a standard formal Japanese word.

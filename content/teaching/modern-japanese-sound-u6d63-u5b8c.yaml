@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u6d63-u5b8c
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-6d63
+  occurrence: kvg:06d63-g2
+revision: 86003715389e8cad9bffd0afa8845d7be0b211e73d011654ab92077a8cc01ff3
+localizedRevision: d45111a4bcef952b11903bd2aa56b4b54ccefc5eb62d773a86bf058679c62b78
+status: approved
+claimText: 完 signals カン in 浣, as in 浣腸.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-6d63
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:06d63-g2
+- reference: wikt-origin-91474204-a69dd4cf0eb3
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 浣; phonetic=完
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1568700; keb=浣腸; reb=かんちょう; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=57356; text=浣腸; reading=かんちょう; Unicode scalar index=0 (zero-based); ruby=浣; rt=かん
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='浣']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='カン']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 86003715389e8cad9bffd0afa8845d7be0b211e73d011654ab92077a8cc01ff3
+  sourceRevision: enwiktionary-glyph-origin:91474204:a69dd4cf0eb3638e6007e44f295e7ded2ead8a0a55947de479dc6707e3855d15|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6a6b7e217e53e887e6b231eb049a37d6ee9807a0320c2945393224a0d3833bed
+  rationale: Wiktionary marks 完 as phonetic (c2=p in ls=psc), カン is a genuine shared ja_on reading of 浣 and 完, and
+    浣腸 is a standard modern Japanese medical term.

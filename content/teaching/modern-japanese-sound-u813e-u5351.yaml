@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u813e-u5351
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-813e
+  occurrence: kvg:0813e-g2
+revision: f9cc093acea9232e4e4160d86d785227086bbaed236b61003d99007218eac387
+localizedRevision: 9377b50fb72d260e4b37dcb80085f9421a90fb6d5e3a9a4ec56c7a9a1b4d50b8
+status: approved
+claimText: 卑 signals ヒ in 脾, as in 脾臓.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-813e
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:0813e-g2
+- reference: wikt-origin-93382318-39ff16ce8216
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 脾; phonetic=卑
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1570920; keb=脾臓; reb=ひぞう; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=57732; text=脾臓; reading=ひぞう; Unicode scalar index=0 (zero-based); ruby=脾; rt=ひ
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='脾']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ヒ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: f9cc093acea9232e4e4160d86d785227086bbaed236b61003d99007218eac387
+  sourceRevision: enwiktionary-glyph-origin:93382318:39ff16ce8216fa7a6b23305576b8473dbd3d05a18ec9aaa556b5a646532f2fd1|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:966d099924647b4f18186479d49d1073d3d81ee2fb20c228347d4401445bd950
+  rationale: Wiktionary marks 卑 as phonetic (c2=p in ls=psc) in 脾, both share the modern ja_on reading ヒ, and 脾臓
+    (ひぞう) is the standard modern Japanese word for spleen.

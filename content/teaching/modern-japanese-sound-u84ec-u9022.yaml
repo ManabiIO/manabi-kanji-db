@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u84ec-u9022
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-84ec
+  occurrence: kvg:084ec-g2
+revision: 3089d7f6808605e7814b50c5bd71fbdd4a51a9e10ebe0c9b40b999e69b41666c
+localizedRevision: 44218d44460c79114600896c4c7d726dc5b11b10c467ef220f94cc615a4f95bd
+status: approved
+claimText: 逢 signals ホウ in 蓬, as in 蓬莱.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-84ec
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:084ec-g2
+- reference: wikt-origin-92705640-aaeb41881ab5
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 蓬; phonetic=逢
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2564450; keb=蓬莱; reb=ほうらい; applicable sense indices=1,2,3,4
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=160101; text=蓬莱; reading=ほうらい; Unicode scalar index=0 (zero-based); ruby=蓬; rt=ほう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='蓬']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ホウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 3089d7f6808605e7814b50c5bd71fbdd4a51a9e10ebe0c9b40b999e69b41666c
+  sourceRevision: enwiktionary-glyph-origin:92705640:aaeb41881ab5113c91f3eac5587ebb11ce031bb22ea4cfd7e1d8e40ff95431e3|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:d150d2fca92e619de76f5b16b33bd971c094530aba8472208d0c2dbbb037964f
+  rationale: Wiktionary marks 逢 as phonetic (c2=p in ls=psc) in 蓬, both share the modern ja_on reading ホウ, and 蓬莱
+    (ほうらい) is a standard Japanese word.

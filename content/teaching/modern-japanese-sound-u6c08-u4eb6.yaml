@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u6c08-u4eb6
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-6c08
+  occurrence: kvg:06c08-g1
+revision: 620028561b9539b51fa0b486411daf61c853cc0100d50d927649eeaae2ef189c
+localizedRevision: 10aaad8f2ff4f85e06bc93d885ab0c86c67034de12717f1e8c7b5ee6ac19e09c
+status: approved
+claimText: 亶 signals セン in 氈, as in 毛氈.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-6c08
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:06c08-g1
+- reference: wikt-origin-92587992-1f186ed34cdf
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 氈; phonetic=亶
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1810010; keb=毛氈; reb=もうせん; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=92598; text=毛氈; reading=もうせん; Unicode scalar index=1 (zero-based); ruby=氈; rt=せん
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='氈']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='セン']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 620028561b9539b51fa0b486411daf61c853cc0100d50d927649eeaae2ef189c
+  sourceRevision: enwiktionary-glyph-origin:92587992:1f186ed34cdff4ac1b1f0df9fbc2fe2342895d5dcb99f304ae46061b2dbaceff|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c40d7e833c60eab2dbe71ac665389950fe2203ef329653d3fa9f8bb30b58cd32
+  rationale: Wiktionary marks 亶 as phonetic (c1=p in ls=psc), セン is a recorded shared ja_on reading of 氈 and 亶,
+    and 毛氈 is a standard modern Japanese word.

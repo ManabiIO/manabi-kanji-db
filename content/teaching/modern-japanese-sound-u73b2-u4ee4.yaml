@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u73b2-u4ee4
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-73b2
+  occurrence: kvg:073b2-g2
+revision: d0192d90481fdbd1edb0c45ab4fc4a3535db55ca7367b57e1262cd45b826bd35
+localizedRevision: b0d1d5382affa3a4ddd3ea571a2c42c6b95691f1067354181883fa6ea89764d5
+status: approved
+claimText: 令 signals レイ in 玲, as in 玲瓏.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-73b2
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:073b2-g2
+- reference: wikt-origin-89748138-31a41378bc17
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 玲; phonetic=令
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1757820; keb=玲瓏; reb=れいろう; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=86121; text=玲瓏; reading=れいろう; Unicode scalar index=0 (zero-based); ruby=玲; rt=れい
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='玲']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='レイ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: d0192d90481fdbd1edb0c45ab4fc4a3535db55ca7367b57e1262cd45b826bd35
+  sourceRevision: enwiktionary-glyph-origin:89748138:31a41378bc179bc0b16f0df5c611783fd7071549751284ee1003287e25ddaf64|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:74e1192aafbb7c1584ac912a5573a049825e6d3fd63587b2741313accae6f260
+  rationale: Wiktionary marks 令 as phonetic (c2=p in ls=psc) in 玲, both share the modern ja_on reading レイ, and 玲瓏
+    (れいろう) is a standard Japanese word.

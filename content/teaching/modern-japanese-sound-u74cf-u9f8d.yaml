@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u74cf-u9f8d
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-74cf
+  occurrence: kvg:074cf-g2
+revision: 963f3960ac08c331250f369e1f7c9fd94aae193c255a1a66dd6241c290fe8de1
+localizedRevision: 8281659df442308201d03a503a412ed08334ee480a8ff7b8b78b38a4d7656250
+status: approved
+claimText: 龍 signals ロウ in 瓏, as in 玲瓏.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-74cf
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:074cf-g2
+- reference: wikt-origin-93449570-be709ca32d7e
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 瓏; phonetic=龍
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1757820; keb=玲瓏; reb=れいろう; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=86121; text=玲瓏; reading=れいろう; Unicode scalar index=1 (zero-based); ruby=瓏; rt=ろう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='瓏']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ロウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 963f3960ac08c331250f369e1f7c9fd94aae193c255a1a66dd6241c290fe8de1
+  sourceRevision: enwiktionary-glyph-origin:93449570:be709ca32d7e9e477f9f047f29ff672437e1e28568bb80d65fdc62ca085d69bf|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f99bc94a996c49cc9b514fdba7acf8654dbe53d77365904c7c631facf32a61a4
+  rationale: Wiktionary marks 龍 as phonetic (c2=p in ls=psc|ls2=ic) in 瓏, both share the ja_on reading ロウ, and 玲瓏
+    (れいろう) is a standard Japanese word.

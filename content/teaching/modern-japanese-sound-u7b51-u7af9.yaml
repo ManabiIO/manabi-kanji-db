@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u7b51-u7af9
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-7b51
+  occurrence: kvg:07b51-g1
+revision: a86c221527fe37d10ae99657aec7c82502149b6247486e5a936bce07f250f864
+localizedRevision: 7d0f22577aff19381e1dcac6740294c07add02e18c73068592b9740eda1534df
+status: approved
+claimText: 竹 signals チク in 筑, as in 筑前煮.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-7b51
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:07b51-g1
+- reference: wikt-origin-87974833-2de099d34f5d
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 筑; phonetic=竹
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1984210; keb=筑前煮; reb=ちくぜんに; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=110611; text=筑前煮; reading=ちくぜんに; Unicode scalar index=0 (zero-based); ruby=筑; rt=ちく
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='筑']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='チク']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: a86c221527fe37d10ae99657aec7c82502149b6247486e5a936bce07f250f864
+  sourceRevision: enwiktionary-glyph-origin:87974833:2de099d34f5d4bb524f116bf82f54d11a6c852381a79b6a940ebcf5b18655687|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c8f4d55ccc4e0532bab8077c2e25741d9af4807ec014c5468fb092a642d573b9
+  rationale: Wiktionary marks 竹 as phonetic (c1=p in ls=ic|ls2=psc) in 筑, both share the modern ja_on reading チク,
+    and 筑前煮 (ちくぜんに) is an everyday modern Japanese word.

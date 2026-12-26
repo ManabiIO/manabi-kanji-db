@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u8153-u975e
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-8153
+  occurrence: kvg:08153-g2
+revision: b9e700bca638bb7d3f25d1343fd51b30074dbafd7b0ab00bece6750bd0f79b73
+localizedRevision: 3085eb7d1e3932f352c0e31f1a65ba71e1fc0813cd3ea4adb9e1672ca5bf96f3
+status: approved
+claimText: 非 signals ヒ in 腓, as in 腓骨.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-8153
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:08153-g2
+- reference: wikt-origin-93444352-7eb41fba1fdb
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 腓; phonetic=非
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1570930; keb=腓骨; reb=ひこつ; applicable sense indices=1,2
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=57734; text=腓骨; reading=ひこつ; Unicode scalar index=0 (zero-based); ruby=腓; rt=ひ
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='腓']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ヒ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: b9e700bca638bb7d3f25d1343fd51b30074dbafd7b0ab00bece6750bd0f79b73
+  sourceRevision: enwiktionary-glyph-origin:93444352:7eb41fba1fdbdba1ec1736e4ed0279454b1304aa300f7605c73cd8e6ed71f5a3|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a361e9a502f39cb99329afd7a10f41d4edfa8f3a90b23a82de45144227fb336f
+  rationale: Wiktionary marks 非 as phonetic (c2=p in ls=psc) in 腓, both share the modern ja_on reading ヒ, and 腓骨
+    (ひこつ) is the standard modern Japanese anatomical term for fibula.

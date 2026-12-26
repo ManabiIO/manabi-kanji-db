@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u701f-u856d
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-701f
+  occurrence: kvg:0701f-g2
+revision: ad200aae116dc94fabefa9f4a27627cd63c56b3be480c9e67112daf72041f950
+localizedRevision: ed7063615897df8844e2fbb5c83e199cd1751b323aef397a2114fde038779545
+status: approved
+claimText: 蕭 signals ショウ in 瀟, as in 瀟洒.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-701f
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:0701f-g2
+- reference: wikt-origin-83516695-e65254b0cefe
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 瀟; phonetic=蕭
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1568880; keb=瀟洒; reb=しょうしゃ; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=57385; text=瀟洒; reading=しょうしゃ; Unicode scalar index=0 (zero-based); ruby=瀟; rt=しょう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='瀟']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ショウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: ad200aae116dc94fabefa9f4a27627cd63c56b3be480c9e67112daf72041f950
+  sourceRevision: enwiktionary-glyph-origin:83516695:e65254b0cefe9e5dde46a4e4b30517453d5b0ae6b947b0e71e644b0bb5020dba|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4255236653898c2202842ee0067a7f35718c7af672831397bac8cd3200994c0b
+  rationale: Wiktionary marks 蕭 as phonetic (c2=p in ls=psc), ショウ is a genuine shared ja_on reading of 瀟 and 蕭,
+    and 瀟洒 is a standard modern Japanese word.

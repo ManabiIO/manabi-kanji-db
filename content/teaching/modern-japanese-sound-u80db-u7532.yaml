@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u80db-u7532
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-80db
+  occurrence: kvg:080db-g2
+revision: 8da52fdad7e076b5265398e4300bdcaf9edc7cc4be2ccf2734cbc533fdd54694
+localizedRevision: a9188a238f74216c53d2617faf0b75f72908181e315b99b2ab2ccd41b6d4373b
+status: approved
+claimText: 甲 signals コウ in 胛, as in 肩胛骨.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-80db
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:080db-g2
+- reference: wikt-origin-93444969-9854761a5218
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 胛; phonetic=甲
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1578340; keb=肩胛骨; reb=けんこうこつ; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=59156; text=肩胛骨; reading=けんこうこつ; Unicode scalar index=1 (zero-based); ruby=胛; rt=こう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='胛']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='コウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 8da52fdad7e076b5265398e4300bdcaf9edc7cc4be2ccf2734cbc533fdd54694
+  sourceRevision: enwiktionary-glyph-origin:93444969:9854761a5218001101ca2389494de828c22b5acf551bc75bd6cad925f8eef47b|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:631215c3f070198239d5ff29de95978f706e0e4355296ea134cb72cf504db8bb
+  rationale: Wiktionary marks 甲 as phonetic (c1=p in ls=psc) in 胛, both share the modern ja_on reading コウ, and 肩胛骨
+    (けんこうこつ) is a standard Japanese anatomical term.

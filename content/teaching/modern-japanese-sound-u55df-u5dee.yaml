@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u55df-u5dee
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-55df
+  occurrence: kvg:055df-g2
+revision: 5f834069e29177fb32bb98ae8adbb806969a9cb22fe6d7d1338bf41fc82b794b
+localizedRevision: 6b16cc037ceca418f405cc9a001169fd14796ac2c461528c354781b51fc08505
+status: approved
+claimText: 差 signals サ in 嗟, as in 咄嗟.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-55df
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:055df-g2
+- reference: wikt-origin-93447579-680e4cdb9d74
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 嗟; phonetic=差
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1565170; keb=咄嗟; reb=とっさ; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=56704; text=咄嗟; reading=とっさ; Unicode scalar index=1 (zero-based); ruby=嗟; rt=さ
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='嗟']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='サ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 5f834069e29177fb32bb98ae8adbb806969a9cb22fe6d7d1338bf41fc82b794b
+  sourceRevision: enwiktionary-glyph-origin:93447579:680e4cdb9d74fa77e881b350331f85959369f1f17e4f39850e87aee896d85fb3|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:58359ce2a633321c1e90bc7761be39f01ce0f1caf0404360d9f1f8a5582cae05
+  rationale: Wiktionary marks 差 as phonetic (c2=p in ls=psc; only the semantic 言 shifted to 口), サ is a genuine shared
+    ja_on reading, and 咄嗟 is a common modern Japanese word.

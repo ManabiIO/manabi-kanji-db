@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u746f-u90ce
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-746f
+  occurrence: kvg:0746f-g2
+revision: f0bcd911ba85c58037b64565e0a2125b1afcbcfbfe6bba9fd074133b80d12a3d
+localizedRevision: 4a1b78ceabde0ff2f3f840b7a7b44a5a0a4ecfd22fc6192fc32746653b76f473
+status: approved
+claimText: 郎 signals ロウ in 瑯, as in 琺瑯.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-746f
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:0746f-g2
+- reference: wikt-origin-93449568-f8ba662f8019
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 瑯; phonetic=郎
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1569430; keb=琺瑯; reb=ほうろう; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=57488; text=琺瑯; reading=ほうろう; Unicode scalar index=1 (zero-based); ruby=瑯; rt=ろう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='瑯']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ロウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: f0bcd911ba85c58037b64565e0a2125b1afcbcfbfe6bba9fd074133b80d12a3d
+  sourceRevision: enwiktionary-glyph-origin:93449568:f8ba662f8019984ba2aa916c3c852c98ec49d9117d5f10ef795b8aa1d667d3a8|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1da89f99b89c64642e17313a0a30f1fce643c4e4f5cb11a06709e035a796ae21
+  rationale: Wiktionary marks 郎 as phonetic (c2=p in ls=psc) in 瑯, both share the modern ja_on reading ロウ, and 琺瑯
+    (ほうろう) is a standard modern Japanese word for enamelware.
