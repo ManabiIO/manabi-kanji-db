@@ -248,15 +248,18 @@ Consumers of earlier snapshots should treat these three fields as optional.
 
 ### Vocabulary on the kanji card
 
-The learner build supplies 2,663 cards with a vocabulary example. Of the
-3,136 priority characters, 2,605 have examples and 531 still need one.
+The learner build supplies 2,692 cards with a vocabulary example. Of the
+3,136 priority characters, 2,634 have examples and 502 still need one.
 
 | Group | Cards with examples | Still open |
 | --- | ---: | ---: |
-| Jōyō | 2,020 of 2,136 | 116 |
-| First 1,000 frequent non-Jōyō | 585 of 1,000 | 415 |
+| Jōyō | 2,029 of 2,136 | 107 |
+| First 1,000 frequent non-Jōyō | 605 of 1,000 | 395 |
 
-Another 58 examples fall outside those two groups. The
+Another 58 examples fall outside those two groups. Of the 502 open
+slots, 245 have a candidate awaiting editorial review, 203 fall outside
+the frequency cutoff, 14 conflict with a lesson and 40 lack a matching
+pair, dictionary reading, modern sense or unique alignment. The
 [gap audit](docs/mnemonic-review.md#finding-words-for-the-remaining-cards)
 separates missing reading evidence from words that need an editorial decision.
 The [sense review](docs/mnemonic-review.md#checking-alternative-senses)
@@ -278,7 +281,11 @@ It can qualify even when neither frequency sample ranks it in the top 50,000.
 The [sound pattern review](docs/mnemonic-review.md#choosing-another-word-for-the-same-sound)
 adds 18 more Jōyō examples. These keep the lesson’s existing example
 and use a second word to connect the same reading to the scene.
-All 2,663 examples have
+A [review of 35 revised stories](docs/mnemonic-review.md#matching-revised-scenes-to-words)
+adds 29 examples and renews three existing choices. Ten of the new
+examples also illustrate the reading of a sound component. For example,
+油 pairs a squeaky hinge with 潤滑油（じゅんかつゆ）, lubricating oil.
+All 2,692 examples have
 a JMdict entry and sense and an aligned reading for the target character.
 For example, 空 shows 空（から）for the empty space carved in a rock.
 The evidence records the dictionary sense. Reader receives the spelling and reading.
@@ -317,10 +324,11 @@ explicitly withhold a sound suggestion. The `binding` field is the SHA-256
 of the compact UTF-8 JSON array of reference ID, selector and story text
 revision. Recheck the word against the scene before renewing a binding.
 
-The manifest counts 640 new slots in `nonJoyoCardVocabularyAdditions`,
-including 53 from the priority review. The three earlier
+The manifest counts 660 new slots in `nonJoyoCardVocabularyAdditions`,
+including 53 from the priority review and 20 from the revised stories.
+Those 20 also count toward the 29 `reviewedSceneExamples`. The three earlier
 non-Jōyō slots (桐, 躾 and 辻) are among the 118 inherited words.
-The two addition counts exclude all inherited slots.
+These counts exclude all inherited slots.
 
 To reproduce the selection, use the [ManabiDictionaries reading facts](https://github.com/ManabiIO/ManabiDictionaries/blob/796e891ec485bae8749fb6a6b660a0d632cc24d3/SourceData/KanjiExplanation/japanese-reading-facts.json.gz)
 and the December 25, 2026 `JMdict_e.gz` archive saved as `JMdict_e-2026-12-25.gz`.
@@ -334,6 +342,7 @@ python -m scripts.build_reader_vocabulary LEARNER.sqlite japanese-reading-facts.
 python -m scripts.build_priority_vocabulary LEARNER.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz | cmp - data/learner/card-vocabulary-priority.json
 python -m scripts.build_priority_vocabulary LEARNER.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz --table | cmp - data/learner/card-vocabulary-joyo-table.json
 python -m scripts.build_priority_vocabulary LEARNER.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz --pattern | cmp - data/learner/card-vocabulary-sound-pattern.json
+python -m scripts.build_priority_vocabulary LEARNER.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz --scenes | cmp - data/learner/card-vocabulary-scenes.json
 ```
 
 #### On readings in compounds

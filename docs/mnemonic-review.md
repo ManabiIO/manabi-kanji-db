@@ -192,10 +192,9 @@ the same occurrence and meaning bindings. The scene for 倒 returns to
 a collapsing shelf from 03ba6c35. The stories for 油 and 肝 from 825ca54d
 use rainbow swirls on harbor water and a personal vow to stay dry.
 The latter removes an overstatement about clearing every toxin.
-[Fourteen new drafts](../data/coverage/sound-scene-proposals-fb7b14a4.json)
-remain separate from the approved cards. Each targets the same meaning
-and occurrence bindings as its current claim. A draft needs fresh review
-before its scene or suggested example can replace a decision.
+The [fourteen drafts](../data/coverage/sound-scene-proposals-fb7b14a4.json)
+were pending at that snapshot. The [follow-up](#matching-revised-scenes-to-words)
+records the outcome for each one.
 
 For an independent comparison of cue choices, Python
 `Random("manabi-2026-12-26-sound").sample(sorted(characters), 16)`
@@ -212,6 +211,54 @@ wording or measuring retention.
   wave and [KanjiDamage](https://www.kanjidamage.com/kanji/1522-melt-溶)
   uses liquid. Our water cue lets a learner visualize dissolution.
   The exact JMdict sense matters because 溶解 can also mean melting.
+
+### Matching revised scenes to words
+
+The [review record](../data/coverage/scene-review-ba217162.json) follows
+14 proposed revisions and 21 more frequent non-Jōyō scenes from
+[ba217162](https://github.com/ManabiIO/manabi-kanji-db/releases/tag/snapshot-ba2171622529d6c4ce700680144d00156911b899).
+A different agent reviewed each author's work against the selected
+meaning, stroke groups, labels and proposed word. Seven scenes changed
+before final approval, including three from the original fourteen.
+In 張 the archer draws the bow and feels their nerves stretch through
+a long silence. 緊張感 describes that tension. In 紙 the pen catches
+on a loose thread as the writer signs a surname, tearing the sheet.
+
+The [new choices](../data/coverage/scene-choices.yaml) fill nine Jōyō
+and twenty frequent non-Jōyō slots. Each locator in the review records
+the one-based reading fact row, JMdict entry and one-based sense.
+Ten words also pass the sound pattern checks above. 倫, 型 and 紙
+retain their previous words with [renewed bindings](../data/coverage/sound-pattern-choices.yaml).
+Three stories still have no card example. The available sense for 呷る
+means gulping, while the knight in 呷 can only sip. The screened sense
+of 尤も expresses degree, while the story for 尤 makes a safety measure
+seem reasonable. 肝 retains its formation lesson on flesh. The sound
+projection for 肝臓 would require a reading takeaway on 干.
+
+To replay the new asset, use
+[`build_priority_vocabulary --scenes`](../README.md#frequent-non-jōyō-examples).
+The review file records the disposition at that point in time.
+Current approvals and exact bindings live in the claim and choice YAML.
+
+#### Public cue comparison
+
+Using one Python `Random("manabi-refine-ba217162")` instance, sample ten
+sorted characters from the 21 additional scenes, then six from the
+sorted fourteen original drafts. The draw was 愾烏尤咥拗撼函呷嬲淹
+and 悲踏肝港褒紙. We found seven WaniKani lessons and five KanjiDamage
+lessons. All six Koohii probes required sign-in. The comparison covers
+visible cues only. No competitor stories entered the collection.
+
+* [WaniKani](https://www.wanikani.com/kanji/踏) uses foot, water and
+  sun for 踏. Our foot lands in a birdbath during a garden waltz,
+  connecting the final step to the dance sense of 舞踏.
+* For 港, [WaniKani](https://www.wanikani.com/kanji/港) uses three cues
+  and [KanjiDamage](https://www.kanjidamage.com/kanji/1555-harbor-港)
+  uses water. The ferry follows a lane marked by buoys into the harbor.
+  The direction of travel distinguishes 入港 from departure.
+* [WaniKani](https://www.wanikani.com/kanji/烏) also uses a bird for
+  烏. A single stolen fry gets the whole flock scrambling. That gives
+  the learner a picture for the disorder in 烏合の衆.
 
 ### Using the official example for the exact reading
 

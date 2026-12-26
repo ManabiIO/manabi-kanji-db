@@ -58,10 +58,18 @@ PRIORITY_SOURCES = (*RANKED_PAIR_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"
 TABLE_SOURCES = (*PRIORITY_SOURCES, *joyo_main_table.REFERENCE_IDS)
 
 PATTERN_ASSET = "card-vocabulary-sound-pattern.json"
-PATTERN_SHA256 = "33bd9c22b80e982e95fa69f6c7438f86345b548545915d64104c8cb37a9ada42"
+PATTERN_SHA256 = "041a1b558f8454dd1ab040cf8dcf236dd9be5e9066a5f30c568462138e6f23b2"
 PATTERN_COUNT = "reviewedPatternExamples"
 PATTERN_REVIEW = "sound-pattern-choices.yaml"
-PATTERN_REVIEW_SHA256 = "5026f248873d1934f67aad95343ed6389778d8b9bca42ff9eb5e0a3753215cab"
+PATTERN_REVIEW_SHA256 = "e320772d5b93535ab9520311e36d69c8d4beb170ff9d8864155c00b21cf86b72"
+
+
+SCENE_ASSET = "card-vocabulary-scenes.json"
+SCENE_SHA256 = "24e02f3a02a303f532566e1fe5ff4dfc71288b3014f65520244d3c729854bd3c"
+SCENE_COUNT = "reviewedSceneExamples"
+SCENE_REVIEW = "scene-choices.yaml"
+SCENE_REVIEW_SHA256 = "27c6204bbbde27cf376b433fcf74d6aa445e1e88794d9abd17df71428530f6ec"
+LESSON_FIELDS = {"soundGroup", "soundShape", "lessonPair"}
 
 
 def available_for_general_example(record):
@@ -381,6 +389,9 @@ def counts(inherited, selected):
     pattern = sum(item.get("patternAddition", False) for item in selected.values())
     if pattern:
         result[PATTERN_COUNT] = pattern
+    scenes = sum(item.get("sceneAddition", False) for item in selected.values())
+    if scenes:
+        result[SCENE_COUNT] = scenes
     return result
 
 
@@ -687,9 +698,12 @@ def check_priority_cohort(conn, c, cohort):
         raise ValueError(f"outside selected priority cohort for {c}")
 
 
-def priority_examples(conn, selected, data, *, pattern=False):
+def priority_examples(conn, selected, data, *, pattern=False, scene=False):
     """Apply additions only to vacant cards in the two reviewed priority cohorts."""
-    pin = PATTERN_SHA256 if pattern else PRIORITY_SHA256
+    if scene and pattern:
+        raise ValueError("choose one priority vocabulary asset")
+    pin = SCENE_SHA256 if scene else PATTERN_SHA256 if pattern else PRIORITY_SHA256
+    marker = "sceneAddition" if scene else "patternAddition" if pattern else "priorityAddition"
     if not isinstance(data, bytes) or hashlib.sha256(data).hexdigest() != pin:
         raise ValueError("priority vocabulary evidence digest mismatch")
     evidence = json.loads(data)
@@ -703,11 +717,13 @@ def priority_examples(conn, selected, data, *, pattern=False):
         cohort = item["cohort"]
         check_priority_cohort(conn, c, cohort)
         check_reader_word(conn, c, item, cohort=cohort)
-        if pattern:
+        if scene and ("previous" in item or (not item["soundLesson"] and LESSON_FIELDS.intersection(item))):
+            raise ValueError(f"unexpected scene evidence for {c}")
+        if pattern or (scene and item["soundLesson"]):
             check_pattern_fields(c, item)
             if item["globalRank"] is None or "previous" in item:
                 raise ValueError(f"invalid sound pattern addition for {c}")
-        additions[c] = item | {("patternAddition" if pattern else "priorityAddition"): True}
+        additions[c] = item | {marker: True}
     return selected | additions
 
 
@@ -745,8 +761,13 @@ def table_decisions(root):
     return choice_decisions(root, pattern=False)
 
 
-def choice_decisions(root, *, pattern):
-    name, digest = (PATTERN_REVIEW, PATTERN_REVIEW_SHA256) if pattern else (TABLE_REVIEW, TABLE_REVIEW_SHA256)
+def choice_decisions(root, *, pattern=False, scene=False):
+    if scene and pattern:
+        raise ValueError("choose one review packet")
+    if scene:
+        name, digest = SCENE_REVIEW, SCENE_REVIEW_SHA256
+    else:
+        name, digest = (PATTERN_REVIEW, PATTERN_REVIEW_SHA256) if pattern else (TABLE_REVIEW, TABLE_REVIEW_SHA256)
     path = root / "data/coverage" / name
     if path.is_symlink() or hashlib.sha256(path.read_bytes()).hexdigest() != digest:
         raise ValueError(f"{name} review digest mismatch")
@@ -758,10 +779,15 @@ def choice_decisions(root, *, pattern):
         raise ValueError(f"invalid review in {name}")
     fields = {"word", "reading", "targetReading", "dictionaryReading", "factRow", "entryID", "sense",
               "soundLesson", "reviewer", "rationale", "storyRevision", "binding"}
-    fields |= {"soundGroup", "soundShape", "lessonPair", "cohort"} if pattern else {"readingOrdinal"}
-    numbers = ("factRow", "entryID", "sense") if pattern else ("factRow", "entryID", "sense", "readingOrdinal")
+    fields |= {"cohort"} if pattern or scene else {"readingOrdinal"}
+    numbers = ("factRow", "entryID", "sense") if pattern or scene else ("factRow", "entryID", "sense", "readingOrdinal")
     for c, row in decisions["approved"].items():
-        if (len(c) != 1 or not isinstance(row, dict) or set(row) != fields
+        if not isinstance(row, dict):
+            raise ValueError(f"expected a decision for {c} in {name}")
+        extended = pattern or (scene and row.get("soundLesson") is True)
+        expected = fields | LESSON_FIELDS if extended else fields
+        if (len(c) != 1 or set(row) != expected
+                or (scene and row["cohort"] not in ("joyo", "frequent-non-joyo"))
                 or not all(isinstance(row[k], str) and row[k].strip() for k in (
                     "reviewer", "rationale", "word", "reading", "targetReading", "dictionaryReading"))
                 or not all(isinstance(row[k], str) and re.fullmatch("[a-f0-9]{64}", row[k])
@@ -769,7 +795,7 @@ def choice_decisions(root, *, pattern):
                 or type(row["soundLesson"]) is not bool
                 or any(type(row[k]) is not int or row[k] < 1 for k in numbers)):
             raise ValueError(f"invalid decision for {c} in {name}")
-        if pattern:
+        if extended:
             check_pattern_fields(c, row)
     return decisions["approved"]
 
@@ -804,6 +830,10 @@ def install(conn, root):
     result = priority_examples(conn, result, data, pattern=True)
     check_priority_review(conn, choice_decisions(root, pattern=True), json.loads(data)["characters"])
     conn.execute("INSERT INTO asset VALUES (?,?)", (PATTERN_ASSET, data))
+    data = (root / "data/learner" / SCENE_ASSET).read_bytes()
+    result = priority_examples(conn, result, data, scene=True)
+    check_priority_review(conn, choice_decisions(root, scene=True), json.loads(data)["characters"])
+    conn.execute("INSERT INTO asset VALUES (?,?)", (SCENE_ASSET, data))
     return result
 
 
@@ -830,12 +860,14 @@ def verification_inputs(conn, manifest):
         FROM asset WHERE name IN ({slots})
     """, ALL_ASSETS))
     names = (MATCH_ASSET, CONTEXT_ASSET, READING_ASSET, NONJOYO_ASSET, READER_ASSET, RECALL_ASSET,
-             PRIORITY_ASSET, TABLE_ASSET, PATTERN_ASSET)
+             PRIORITY_ASSET, TABLE_ASSET, PATTERN_ASSET, SCENE_ASSET)
     marks = ",".join("?" for _ in names)
     overlays = dict(conn.execute(f"""
         SELECT name, CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END
         FROM asset WHERE name IN ({marks})
     """, names))
+    if (SCENE_ASSET in overlays) != (SCENE_COUNT in manifest):
+        raise ValueError("scene evidence and count must occur together")
     if (PATTERN_ASSET in overlays) != (PATTERN_COUNT in manifest):
         raise ValueError("sound pattern evidence and count must occur together")
     if (TABLE_ASSET in overlays) != (TABLE_COUNT in manifest):
@@ -904,8 +936,15 @@ def verification_inputs(conn, manifest):
         selected = priority_examples(conn, selected, overlays[PATTERN_ASSET], pattern=True)
         if type(manifest[PATTERN_COUNT]) is not int or manifest[PATTERN_COUNT] != len(selected) - previous:
             raise ValueError("incorrect sound pattern count")
+    if SCENE_ASSET in overlays:
+        if PATTERN_ASSET not in overlays:
+            raise ValueError("scene vocabulary requires previous layers")
+        previous = len(selected)
+        selected = priority_examples(conn, selected, overlays[SCENE_ASSET], scene=True)
+        if type(manifest[SCENE_COUNT]) is not int or manifest[SCENE_COUNT] != len(selected) - previous:
+            raise ValueError("incorrect scene vocabulary count")
     if NONJOYO_ASSET in overlays:
-        nonjoyo += sum(bool(row.get("priorityAddition") or row.get("patternAddition"))
+        nonjoyo += sum(bool(row.get("priorityAddition") or row.get("patternAddition") or row.get("sceneAddition"))
                        and row["cohort"] == "frequent-non-joyo"
                        for row in selected.values())
         if type(manifest[NONJOYO_COUNT]) is not int or manifest[NONJOYO_COUNT] != nonjoyo:

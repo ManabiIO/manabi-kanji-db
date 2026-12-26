@@ -75,6 +75,8 @@ TABLE_RAW = (ROOT / "data/learner" / v.TABLE_ASSET).read_bytes()
 TABLE = json.loads(TABLE_RAW)["characters"]
 PATTERN_RAW = (ROOT / "data/learner" / v.PATTERN_ASSET).read_bytes()
 PATTERNS = json.loads(PATTERN_RAW)["characters"]
+SCENE_RAW = (ROOT / "data/learner" / v.SCENE_ASSET).read_bytes()
+SCENES = json.loads(SCENE_RAW)["characters"]
 
 
 class ReviewedExamples(unittest.TestCase):
@@ -97,7 +99,7 @@ class ReviewedExamples(unittest.TestCase):
         for ref, digest in (DATA["sources"] | json.loads(TABLE_RAW)["sources"]).items():
             db.execute("INSERT INTO source VALUES (?,?)", (ref, digest))
             db.execute("INSERT INTO reference VALUES (?,?,?)", (ref, ref, digest))
-        for c, row in (WORDS | TABLE | PATTERNS).items():
+        for c, row in (WORDS | TABLE | PATTERNS | SCENES).items():
             claim = yamlio.load(ROOT / f"content/stories/en/story-en-u{ord(c):x}.yaml")
             story = claim["story"]
             db.execute("INSERT INTO story VALUES (?,?,?,1,?)",
@@ -204,6 +206,84 @@ class ReviewedExamples(unittest.TestCase):
             if "candidate" in draft:
                 self.assertIn(draft["candidate"], rows[c]["locators"])
 
+    def test_scene_review_accounts_for_all_drafts_and_renewals(self):
+        coverage = ROOT / "data/coverage"
+        drafts = json.loads((coverage / "sound-scene-proposals-fb7b14a4.json").read_bytes())["drafts"]
+        record = json.loads((coverage / "scene-review-ba217162.json").read_bytes())
+        self.assertEqual(record["reference"], v.PRIORITY_JMDICT)
+        reviewed = record["characters"]
+        self.assertEqual(len(reviewed), 35)
+        self.assertLessEqual(drafts.keys(), reviewed.keys())
+        self.assertEqual({c for c, row in reviewed.items() if row["example"] == "withheld"}, set("呷尤肝"))
+        self.assertEqual({c for c, row in reviewed.items() if row["example"] == "renewed"}, set("倫型紙"))
+        self.assertEqual({c for c, row in reviewed.items() if "revisionReason" in row}, set("倫張紙婉愾拗琢"))
+        for c, row in reviewed.items():
+            self.assertNotEqual(row["priorRevision"], row["approvedRevision"])
+            self.assertEqual(row["proposalRevision"] != row["approvedRevision"], "revisionReason" in row)
+            if c in drafts:
+                self.assertEqual(row["priorRevision"], drafts[c]["priorRevision"])
+                self.assertEqual(row["proposalRevision"], drafts[c]["proposedRevision"])
+                self.assertEqual(row["fingerprint"] != drafts[c]["fingerprint"], "revisionReason" in row)
+                self.assertEqual(row.get("locator"), drafts[c].get("candidate"))
+            if row["example"] == "withheld":
+                self.assertNotIn("locator", row)
+                self.assertTrue(row["reason"].strip())
+            else:
+                item = (PATTERNS if row["example"] == "renewed" else SCENES)[c]
+                self.assertEqual(row["locator"], [item["factRow"], item["entryID"], item["sense"]])
+
+    def test_scene_packet_does_not_mix_review_modes(self):
+        with self.assertRaisesRegex(ValueError, "choose one"):
+            v.choice_decisions(ROOT, pattern=True, scene=True)
+        with self.assertRaisesRegex(ValueError, "choose one"):
+            build.generate(self.db, None, None, table=True, scene=True)
+        with patch.object(v, "SCENE_REVIEW_SHA256", "0" * 64), self.assertRaisesRegex(ValueError, "digest"):
+            v.choice_decisions(ROOT, scene=True)
+        for c, change in (("柊", {"soundGroup": "kvg:067ca-g1"}), ("油", {"soundLesson": False}),
+                          ("柊", {"cohort": "other"}), ("油", {"entryID": True})):
+            with self.subTest(c=c, change=change):
+                packet = yamlio.load(ROOT / "data/coverage" / v.SCENE_REVIEW)
+                packet["approved"][c].update(change)
+                with patch.object(yamlio, "load", return_value=packet), self.assertRaisesRegex(ValueError, c):
+                    v.choice_decisions(ROOT, scene=True)
+
+    def test_scene_choices_revisit_held_words_and_preserve_sound_requirements(self):
+        rows = v.priority_examples(self.db, {}, SCENE_RAW, scene=True)
+        decisions = v.choice_decisions(ROOT, scene=True)
+        v.check_priority_review(self.db, decisions, rows)
+        self.assertFalse((WORDS.keys() | TABLE.keys() | PATTERNS.keys()) & rows.keys())
+        self.assertEqual((rows["油"]["word"], rows["油"]["sense"]), ("潤滑油", 1))
+        self.assertEqual(rows["油"]["lessonPair"], ["油断", "ゆだん"])
+        self.assertEqual(rows["柊"]["reading"], "ひいらぎ")
+        self.assertNotIn("lessonPair", rows["柊"])
+        self.assertNotIn("呷", rows)  # Gulping and sipping differ.
+        directory = ROOT / "data/coverage"
+        sound = json.loads((directory / "sound-pattern-review-fb7b14a4.json").read_bytes())["characters"]
+        ordinary = json.loads((directory / v.SENSE_REVIEW).read_bytes())["characters"]
+        for c, item in rows.items():
+            prior = (sound if item["soundLesson"] else ordinary)[c]
+            self.assertIsNone(prior["choice"])
+            self.assertIn([item["factRow"], item["entryID"], item["sense"]], prior["locators"])
+            decision = decisions[c]
+            self.assertNotEqual(decision["storyRevision"], prior["storyRevision"])
+            claim = yamlio.load(ROOT / f"content/stories/en/story-en-u{ord(c):x}.yaml")
+            self.assertNotEqual(claim["author"]["name"], decision["reviewer"])
+            self.assertEqual(claim["revision"], decision["storyRevision"])
+        with self.assertRaisesRegex(ValueError, "vacant"):
+            v.priority_examples(self.db, {"油": {}}, SCENE_RAW, scene=True)
+        with self.assertRaisesRegex(ValueError, "digest"):
+            v.priority_examples(self.db, {}, SCENE_RAW + b" ", scene=True)
+        with patch.dict(decisions["柊"], {"sense": 99}), self.assertRaisesRegex(ValueError, "stale"):
+            v.check_priority_review(self.db, decisions, rows)
+        for c, change in (("油", {"lessonPair": []}), ("油", {"globalRank": None}),
+                          ("柊", {"soundShape": "冬"}), ("柊", {"previous": ["柊", "ひいらぎ"]})):
+            with self.subTest(c=c, change=change):
+                data = json.loads(SCENE_RAW)
+                data["characters"][c].update(change)
+                raw = json.dumps(data).encode()
+                with patch.object(v, "SCENE_SHA256", hashlib.sha256(raw).hexdigest()), self.assertRaises(ValueError):
+                    v.priority_examples(self.db, {}, raw, scene=True)
+
     def test_pattern_projection_requires_the_same_group_span_and_global_rank(self):
         c, row = "溶", PATTERNS["溶"]
         group, shape, rt = row["soundGroup"], row["soundShape"], row["targetReading"]
@@ -284,7 +364,7 @@ class ReviewedExamples(unittest.TestCase):
             card["components"].append(dict(roles=["Sound"], readingRelationship=relation))
         # Projected pattern examples require an existing donor readingPattern.
         # Replacing its lesson with a compact claim would remove that evidence.
-        self.assertFalse(PATTERNS.keys() & lessons.keys())
+        self.assertFalse((PATTERNS.keys() | SCENES.keys()) & lessons.keys())
         for asset in (v.PRIORITY_ASSET, v.TABLE_ASSET, v.READER_ASSET, v.NONJOYO_ASSET):
             words = json.loads((ROOT / "data/learner" / asset).read_bytes())["characters"]
             for c in sorted(lessons.keys() & words.keys()):
@@ -411,7 +491,14 @@ class ReviewedExamples(unittest.TestCase):
             meta[v.NONJOYO_COUNT] += sum(i["cohort"] == "frequent-non-joyo" for i in PATTERNS.values())
             verified = v.verification_inputs(db, meta)
             self.assertEqual(verified.keys(), combined.keys() | TABLE.keys() | PATTERNS.keys())
-            for change in ({v.PATTERN_COUNT: True}, {v.PATTERN_COUNT: len(PATTERNS) - 1},
+            db.execute("INSERT INTO asset VALUES (?,?)", (v.SCENE_ASSET, SCENE_RAW))
+            with self.assertRaisesRegex(ValueError, "occur together"):
+                v.verification_inputs(db, meta)
+            meta[v.SCENE_COUNT] = len(SCENES)
+            meta[v.NONJOYO_COUNT] += sum(i["cohort"] == "frequent-non-joyo" for i in SCENES.values())
+            self.assertEqual(v.verification_inputs(db, meta).keys(), verified.keys() | SCENES.keys())
+            for change in ({v.SCENE_COUNT: True}, {v.SCENE_COUNT: len(SCENES) - 1},
+                           {v.PATTERN_COUNT: True}, {v.PATTERN_COUNT: len(PATTERNS) - 1},
                            {v.PRIORITY_COUNT: True}, {v.PRIORITY_COUNT: len(WORDS) - 1}, {v.NONJOYO_COUNT: 1}):
                 with self.assertRaisesRegex(ValueError, "count"):
                     v.verification_inputs(db, meta | change)
