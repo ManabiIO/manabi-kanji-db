@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u758f-u758b
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-758f
+  occurrence: kvg:0758f-g1
+revision: 05c4d9e3e0b32c383a14e3f3c1b479e594d783876834bc487a03a2f6c29f37ab
+localizedRevision: 3a2f8f10992afb85cf40e6911f03370721229c898c7c589169b30f4e94851eef
+status: approved
+claimText: 疋 signals ソ in 疏, as in 疏.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-758f
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:0758f-g1
+- reference: wikt-origin-93443867-f7a34a76a778
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 疏; phonetic=疋
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2843153; keb=疏; reb=そ; applicable sense indices=1,2
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=203321; text=疏; reading=そ; Unicode scalar index=0 (zero-based); ruby=疏; rt=そ
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='疏']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ソ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 05c4d9e3e0b32c383a14e3f3c1b479e594d783876834bc487a03a2f6c29f37ab
+  sourceRevision: enwiktionary-glyph-origin:93443867:f7a34a76a7783b94b83a4115be95682414a0145d6578073e51dfbab5b15fdf6b|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:322ee93f1a7f5db786d1fd4ab0e435c2b826b5d1fbbf9a92460c84f1cc71bf95
+  rationale: Wiktionary marks 疋 as phonetic (c1=p, ls2=psc) in 疏; both share the genuine ja_on ソ, as in the standard
+    dictionary word 疏 (そ).

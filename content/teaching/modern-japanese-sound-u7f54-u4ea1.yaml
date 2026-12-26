@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u7f54-u4ea1
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-7f54
+  occurrence: kvg:07f54-g3
+revision: 4aa9b034675c29f1631631300b422d1dd172f3604e401f30024c2d4a9e8e0a19
+localizedRevision: 3d96b6e6e20d0432733514a9f3127069cc8c8cca6721a8db71bd7594a10162f6
+status: approved
+claimText: 亡 signals モウ in 罔, as in 罔両.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-7f54
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:07f54-g3
+- reference: wikt-origin-93611407-fa0e7c4c3d70
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 罔; phonetic=亡
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1574760; keb=罔両; reb=もうりょう; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=58372; text=罔両; reading=もうりょう; Unicode scalar index=0 (zero-based); ruby=罔; rt=もう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='罔']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='モウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 4aa9b034675c29f1631631300b422d1dd172f3604e401f30024c2d4a9e8e0a19
+  sourceRevision: enwiktionary-glyph-origin:93611407:fa0e7c4c3d70ae029d211bd7165dfd18a2ede28ce64dde0f141be89ba8248199|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:00fd5eaa0116b2ef62b8d3f4b0eb569d5b97ab9434fbde88c338da8e1544091f
+  rationale: Wiktionary marks 亡 as phonetic (c2=p, ls=psc) in 罔; both share modern ja_on モウ, as in the standard
+    word 罔両 (もうりょう).

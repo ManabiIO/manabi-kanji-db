@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u8587-u5fae
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-8587
+  occurrence: kvg:08587-g2
+revision: 32c14d824971218cf6a62d71b248d079034c9b6b7d021683cfa4e34c988b345a
+localizedRevision: 242d35198e0fa075d54a265b8e4dd9feed2571ea28240f72004072517ac01bba
+status: approved
+claimText: 微 signals ビ in 薇, as in 冬薔薇.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-8587
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:08587-g2
+- reference: wikt-origin-92676467-223dbe37dc89
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 薇; phonetic=微
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2826507; keb=冬薔薇; reb=ふゆそうび; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=187866; text=冬薔薇; reading=ふゆそうび; Unicode scalar index=2 (zero-based); ruby=薇; rt=び
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='薇']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ビ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 32c14d824971218cf6a62d71b248d079034c9b6b7d021683cfa4e34c988b345a
+  sourceRevision: enwiktionary-glyph-origin:92676467:223dbe37dc899e7ec1c41856fade5d55b5f53c0ff7d25758ef8a5dd1ad9d5816|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:1cf877a0a25539c14205b22d9e06380d7ef22de643907997673efdafc46ee6e2
+  rationale: Wiktionary marks 微 as phonetic (c2=p, ls=psc) in 薇; both share on-reading ビ, and 冬薔薇 (ふゆそうび) is a real
+    poetic/kigo word using the genuine on-reading.

@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u6417-u5cf6
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-6417
+  occurrence: kvg:06417-g2
+revision: 570c618efcd25035d1e5c43a2debf2394617c611541b30e0d96902d4791438b5
+localizedRevision: 8b92e3851e5e06d5fbb2c4e9407380a484c7183f4aa75ba5b535c0c26397d7f6
+status: approved
+claimText: 島 signals トウ in 搗, as in 搗精.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-6417
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:06417-g2
+- reference: wikt-origin-83516371-39f49ade232a
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 搗; phonetic=島
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2614480; keb=搗精; reb=とうせい; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=165820; text=搗精; reading=とうせい; Unicode scalar index=0 (zero-based); ruby=搗; rt=とう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='搗']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='トウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 570c618efcd25035d1e5c43a2debf2394617c611541b30e0d96902d4791438b5
+  sourceRevision: enwiktionary-glyph-origin:83516371:39f49ade232a39730476dfb30a159e7927e7c21c1fdf56ae31f258dc28e4be5f|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:8485cfe523ebee3db4b99da899863b4075c0cd0c5523543c4ef098e42dbd4cdb
+  rationale: Wiktionary marks 島 as phonetic (c2=p, ls=psc) in 搗; both share トウ, and 搗精 is a real, ranked Japanese
+    agricultural/milling term.

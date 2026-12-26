@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u53e5-u53e3
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-53e5
+  occurrence: kvg:053e5-g3
+revision: ea2d7fbdea5b10ac4ed07653309b2c9f6f8fa634b0b954988cfe64a4bc7b65cd
+localizedRevision: 9ee8a99ea325a4ab05ecb3e0ed2b875c5d9221ec59fed4eecdc0bb07fe1e2894
+status: approved
+claimText: 口 signals ク in 句, as in 句.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-53e5
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:053e5-g3
+- reference: wikt-origin-92438746-b59ed94cc697
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 句; phonetic=口
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1243940; keb=句; reb=く; applicable sense indices=1,2,3,4,5,6
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=14313; text=句; reading=く; Unicode scalar index=0 (zero-based); ruby=句; rt=く
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='句']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ク']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: ea2d7fbdea5b10ac4ed07653309b2c9f6f8fa634b0b954988cfe64a4bc7b65cd
+  sourceRevision: enwiktionary-glyph-origin:92438746:b59ed94cc697b5ebcb351b9daf3839f334f508e3a9f616e5aa5ad20bff11e6b9|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:ca7ced7edf427784cc1d2365f6aeefe7a28be81e069f1acfcc91ac8ec42ad669
+  rationale: Wiktionary unambiguously marks 口 as phonetic (c2=p, ls=psc) in 句; both share the genuine on-reading
+    ク (口 go-on ク), and 句 is a standard common Japanese word.

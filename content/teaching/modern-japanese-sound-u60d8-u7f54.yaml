@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u60d8-u7f54
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-60d8
+  occurrence: kvg:060d8-g2
+revision: ff537aacb628a21deed1f7cbe251675877547bca1a008a61753a86b83b09283c
+localizedRevision: 6917037eee5c473e480f0989f101c5a1c140a05bae04b3e7f9b62992d7d20881
+status: approved
+claimText: 罔 signals ボウ in 惘, as in 惘然.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-60d8
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:060d8-g2
+- reference: wikt-origin-78896023-3d499d4111fa
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 惘; phonetic=罔
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1515610; keb=惘然; reb=ぼうぜん; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=50264; text=惘然; reading=ぼうぜん; Unicode scalar index=0 (zero-based); ruby=惘; rt=ぼう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='惘']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ボウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: ff537aacb628a21deed1f7cbe251675877547bca1a008a61753a86b83b09283c
+  sourceRevision: enwiktionary-glyph-origin:78896023:3d499d4111fa117c5dbf012f8d71e3353c63c3e907775ff1f7ee7cc8a527f976|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:e6e45c3aff01a74410b4c886df92269f6eb55c9a3a1f8b0284901e5868495482
+  rationale: Wiktionary marks 罔 as phonetic (c2=p, ls=psc) in 惘; both share ボウ, and 惘然 is a real, ranked standard
+    Japanese word.

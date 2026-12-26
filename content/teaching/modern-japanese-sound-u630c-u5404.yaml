@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u630c-u5404
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-630c
+  occurrence: kvg:0630c-g2
+revision: 5789f8acd5ea76bfba5bf88ecf6ebcaaba1aa9f7446fddac018ffd1fbda7bfa2
+localizedRevision: 056934c4ce0299d54301abb42c8b852acbf7340b3663fa796b34969d6908d011
+status: approved
+claimText: 各 signals カク in 挌, as in 挌闘.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-630c
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:0630c-g2
+- reference: wikt-origin-92200562-be68bfe9a189
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 挌; phonetic=各
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1205440; keb=挌闘; reb=かくとう; applicable sense indices=1,2
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=9335; text=挌闘; reading=かくとう; Unicode scalar index=0 (zero-based); ruby=挌; rt=かく
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='挌']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='カク']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 5789f8acd5ea76bfba5bf88ecf6ebcaaba1aa9f7446fddac018ffd1fbda7bfa2
+  sourceRevision: enwiktionary-glyph-origin:92200562:be68bfe9a189de4cb68338eb7705a789d9e319820d8da5ae75dc1ca18ec01049|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:3caa39eaa839508453acc7a52fa7b76183136abf62bccde21cbca7a4cbd735e0
+  rationale: Wiktionary marks 各 as phonetic (c2=p, ls=psc) in 挌; both share カク, and 挌闘 is a real, ranked standard
+    Japanese word (variant of 格闘).

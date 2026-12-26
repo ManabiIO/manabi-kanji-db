@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u7396-u4e45
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-7396
+  occurrence: kvg:07396-g2
+revision: 9e709b957c634cf5933547a5faed69e2930391fbc1fb47ede72eb0be2f7c6941
+localizedRevision: eb8d00d0edaad0e42446b354183f428a4cf11e50368b9772357a7b9297de81cb
+status: approved
+claimText: 久 signals キュウ in 玖, as in 玖.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-7396
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:07396-g2
+- reference: wikt-origin-93444201-0e530809fa6a
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 玖; phonetic=久
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1578150; keb=玖; reb=きゅう; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=59111; text=玖; reading=きゅう; Unicode scalar index=0 (zero-based); ruby=玖; rt=きゅう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='玖']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='キュウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 9e709b957c634cf5933547a5faed69e2930391fbc1fb47ede72eb0be2f7c6941
+  sourceRevision: enwiktionary-glyph-origin:93444201:0e530809fa6ae658a5d2d2743f7765f3dbc943c7f3fc0154396a2dd662fa262b|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:2df6f69245c739569d7fc1007340f3e023887976b6e5fe0255a9dcc640fe6bb2
+  rationale: Wiktionary marks 久 as phonetic (c2=p, ls=psc) in 玖; both share modern ja_on キュウ, as in the standard
+    word 玖 (きゅう, nine).

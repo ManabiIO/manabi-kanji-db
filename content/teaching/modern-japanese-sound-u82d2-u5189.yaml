@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u82d2-u5189
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-82d2
+  occurrence: kvg:082d2-g2
+revision: a8a873c99f15991ae69d03474d84428d79bfd02bf062b3a3e6d9acf5bb195810
+localizedRevision: bbe2d4a216d0e33b317119c54d88e1f7f049b68a0a5a4cd5d136531f8ae706be
+status: approved
+claimText: 冉 signals ゼン in 苒, as in 荏苒.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-82d2
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:082d2-g2
+- reference: wikt-origin-93449138-4ce84a8e5f62
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 苒; phonetic=冉
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1173330; keb=荏苒; reb=じんぜん; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=5228; text=荏苒; reading=じんぜん; Unicode scalar index=1 (zero-based); ruby=苒; rt=ぜん
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='苒']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ゼン']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: a8a873c99f15991ae69d03474d84428d79bfd02bf062b3a3e6d9acf5bb195810
+  sourceRevision: enwiktionary-glyph-origin:93449138:4ce84a8e5f62c9ac6548c6f10d4ed5c7a50c894a1d7d2bed9e1cf24c4a175697|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:4f2fac56daee9195a95c10001fd89e0b7bef47b9186b112f478c433dad7c2989
+  rationale: Wiktionary marks 冉 as phonetic (c2=p, ls=psc) in 苒; both share modern ja_on ゼン, as in the standard
+    literary word 荏苒 (じんぜん).

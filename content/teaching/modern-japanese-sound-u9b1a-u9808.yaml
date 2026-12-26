@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u9b1a-u9808
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-9b1a
+  occurrence: kvg:09b1a-g5
+revision: 1337f45c014e8c791a6435385567089255b32437dd481c0b8b5d4c4a6da36215
+localizedRevision: fc2e7b86994ddaa1a7ab09e863e729bef48f1cb121c179e1b756fd10c609b945
+status: approved
+claimText: 須 signals シュ in 鬚, as in 触鬚.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-9b1a
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:09b1a-g5
+- reference: wikt-origin-92202220-6d472f053dae
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 鬚; phonetic=須
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2241470; keb=触鬚; reb=しょくしゅ; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=137213; text=触鬚; reading=しょくしゅ; Unicode scalar index=1 (zero-based); ruby=鬚; rt=しゅ
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='鬚']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='シュ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 1337f45c014e8c791a6435385567089255b32437dd481c0b8b5d4c4a6da36215
+  sourceRevision: enwiktionary-glyph-origin:92202220:6d472f053dae9faaae7bb933881993443a89d76e0b0b33e9e9146045783f27d9|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:301210a0286fc798e6b3eaf25848868e0a3b5e1fb5993246839ee3edd4eba261
+  rationale: Wiktionary marks 須 as phonetic (c2=p, ls2=psc) in 鬚; both share on-reading シュ, and 触鬚 (しょくしゅ) is a
+    real biological term for barbel or palp.

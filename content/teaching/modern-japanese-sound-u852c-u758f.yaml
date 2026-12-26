@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u852c-u758f
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-852c
+  occurrence: kvg:0852c-g2
+revision: 93a48be9b2d0100187629417b61b42fe3bb0ac11abdb50dd7b5da17895c0c556
+localizedRevision: 1d7eb74a546c1c224d686d13f2a7365646c7c32141aa58948d20229711b3ef43
+status: approved
+claimText: 疏 signals ソ in 蔬, as in 蔬菜.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-852c
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:0852c-g2
+- reference: wikt-origin-93444508-9034e919b2d5
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 蔬; phonetic=疏
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1571700; keb=蔬菜; reb=そさい; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=57863; text=蔬菜; reading=そさい; Unicode scalar index=0 (zero-based); ruby=蔬; rt=そ
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='蔬']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ソ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 93a48be9b2d0100187629417b61b42fe3bb0ac11abdb50dd7b5da17895c0c556
+  sourceRevision: enwiktionary-glyph-origin:93444508:9034e919b2d52c47a2960549c783cb19675250935f0130f617bfa282da974e01|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:7e66b05f30781b47dbff4aba3619d2f6b49bbe6c9849de66e50541e6b0e1d86e
+  rationale: Wiktionary marks 疏 as phonetic (c2=p, ls=psc) in 蔬; both share on-reading ソ, and 蔬菜 (そさい) is a standard
+    modern Japanese word for vegetables.

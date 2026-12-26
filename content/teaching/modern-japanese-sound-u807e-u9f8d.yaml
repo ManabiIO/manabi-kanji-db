@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u807e-u9f8d
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-807e
+  occurrence: kvg:0807e-g1
+revision: cb6d255fb7d4aadaaa5b050a8f2f16e23f00918612a63ae629bcc7c285abf79f
+localizedRevision: d44388555ac8411cfba8247375f93081dfcd090448728b573dc846b754050343
+status: approved
+claimText: 龍 signals ロウ in 聾, as in 聾.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-807e
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:0807e-g1
+- reference: wikt-origin-93449634-7a64c9bfacde
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 聾; phonetic=龍
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2844256; keb=聾; reb=ろう; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=204349; text=聾; reading=ろう; Unicode scalar index=0 (zero-based); ruby=聾; rt=ろう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='聾']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ロウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: cb6d255fb7d4aadaaa5b050a8f2f16e23f00918612a63ae629bcc7c285abf79f
+  sourceRevision: enwiktionary-glyph-origin:93449634:7a64c9bfacde5af93a3c73decdffdccded7171b37254455a54d3ebbe193d9e72|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:296025c1227849185b3b9d187760a8da200bedc2c98897c5402d92cca3bc61a7
+  rationale: Wiktionary marks 龍 as phonetic (c1=p, ls=psc) in 聾; both share modern ja_on ロウ, as in the standard
+    word 聾 (ろう).

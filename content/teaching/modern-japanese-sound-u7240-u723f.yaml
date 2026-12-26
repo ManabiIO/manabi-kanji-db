@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u7240-u723f
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-7240
+  occurrence: kvg:07240-g1
+revision: def450bbe0abd68d61e3438ef77edb8f5bd1b16dbe6450b2352d7e0cf44ad311
+localizedRevision: 1cabc3e5f756de96983b9e519ed89385bcd66b778cd14e26c003eea3c63a0db3
+status: approved
+claimText: 爿 signals ショウ in 牀, as in 病牀.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-7240
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:07240-g1
+- reference: wikt-origin-92201036-ce880ff26f64
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 牀; phonetic=爿
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1490330; keb=病牀; reb=びょうしょう; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=46982; text=病牀; reading=びょうしょう; Unicode scalar index=1 (zero-based); ruby=牀; rt=しょう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='牀']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ショウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: def450bbe0abd68d61e3438ef77edb8f5bd1b16dbe6450b2352d7e0cf44ad311
+  sourceRevision: enwiktionary-glyph-origin:92201036:ce880ff26f64b7b3f623c64d3db0006efff6465e22db68ef4695dd6051321478|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:30a186a89434447787ac0798a6fd7053022c5999a530da09e9548fc2687d3dc8
+  rationale: Wiktionary marks 爿 as phonetic (c1=p, ls=psc) in 牀; both share modern ja_on ショウ, as in the standard
+    word 病牀 (びょうしょう).

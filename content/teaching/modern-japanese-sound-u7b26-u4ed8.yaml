@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u7b26-u4ed8
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-7b26
+  occurrence: kvg:07b26-g4
+revision: 13b1c98bd4c4c8d3fa1f6b3600b0ab3f7252e8358ebec62b5f4d7ad159adc7e5
+localizedRevision: 50c5fa92322bbc47aa0469377a69afe6a6bd6864afca493d2c2c6edfbcde0575
+status: approved
+claimText: 付 signals フ in 符, as in 符.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-7b26
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:07b26-g4
+- reference: wikt-origin-92049589-5083713ba937
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 符; phonetic=付
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2703290; keb=符; reb=ふ; applicable sense indices=1,2,3,4
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=174909; text=符; reading=ふ; Unicode scalar index=0 (zero-based); ruby=符; rt=ふ
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='符']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='フ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 13b1c98bd4c4c8d3fa1f6b3600b0ab3f7252e8358ebec62b5f4d7ad159adc7e5
+  sourceRevision: enwiktionary-glyph-origin:92049589:5083713ba93728629a02e7018bd9b4a459d03cb93b7a3cefb5d17da42ad7079d|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:9a13d1c2d69a87e570653443a4ff0676502f96fb894d6c5485bc51d9370b6f96
+  rationale: Wiktionary identifies 付 as phonetic (c2=p, ls=psc) in 符; both share フ, and 符 is a standard modern Japanese
+    word.

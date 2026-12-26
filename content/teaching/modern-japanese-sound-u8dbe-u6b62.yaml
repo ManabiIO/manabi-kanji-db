@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u8dbe-u6b62
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-8dbe
+  occurrence: kvg:08dbe-g3
+revision: 08489cf1e6cce88f7bd6317195451b1e409f792712d7ea61a6c90666de0178d3
+localizedRevision: 871f52171794603a2708fe2c65fae45d6929c7526e6fd44548f6c6701ef8e79b
+status: approved
+claimText: 止 signals シ in 趾, as in 外反母趾.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-8dbe
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:08dbe-g3
+- reference: wikt-origin-93444126-33f591b412af
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 趾; phonetic=止
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2273070; keb=外反母趾; reb=がいはんぼし; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=140738; text=外反母趾; reading=がいはんぼし; Unicode scalar index=3 (zero-based); ruby=趾; rt=し
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='趾']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='シ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 08489cf1e6cce88f7bd6317195451b1e409f792712d7ea61a6c90666de0178d3
+  sourceRevision: enwiktionary-glyph-origin:93444126:33f591b412aff3f278d6c84eb22bd7c6c78f288ba5820224cd7107277b757b03|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6776c6d7044ca54fda064f9771dac285658b68dc39cb6b717574f8eab84e88cc
+  rationale: Wiktionary marks 止 as phonetic (c2=p, ls2=psc) in 趾; both share on-reading シ, and 外反母趾 (がいはんぼし) is
+    an everyday modern medical term.

@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u85e9-u6f58
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-85e9
+  occurrence: kvg:085e9-g2
+revision: a41797ab5360d94712381903c2b841a08dacca3ce30118d8a036de643e8d5283
+localizedRevision: 8628bd3a8176a72cbde3028889c7df57174e91eee1e453e474a700237fd67381
+status: approved
+claimText: 潘 signals ハン in 藩, as in 藩.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-85e9
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:085e9-g2
+- reference: wikt-origin-93444057-9d87b36502d6
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 藩; phonetic=潘
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=1481760; keb=藩; reb=はん; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=45852; text=藩; reading=はん; Unicode scalar index=0 (zero-based); ruby=藩; rt=はん
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='藩']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ハン']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: a41797ab5360d94712381903c2b841a08dacca3ce30118d8a036de643e8d5283
+  sourceRevision: enwiktionary-glyph-origin:93444057:9d87b36502d6eba3ec44870cfc7f5d730f9d366b68fc46c3ba61822ee62151a4|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f3ff5593796e777503a7fe8d87093207955685b6a41909cf94da5ec3b61335aa
+  rationale: Wiktionary marks 潘 as phonetic (c2=p, ls=psc) in 藩; both share ハン, and 藩 is a standard modern Japanese
+    word.

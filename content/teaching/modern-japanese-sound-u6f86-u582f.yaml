@@ -1,0 +1,48 @@
+---
+id: modern-japanese-sound-u6f86-u582f
+kind: modern-japanese-sound
+subject:
+  type: occurrence
+  structure: kv-6f86
+  occurrence: kvg:06f86-g2
+revision: 297cfd5545461b4289b4a4e0c34739abba49dbe50d76ee01abd0db2bb76d1a73
+localizedRevision: fdd73357a8a174cee6db434ee04ace233825890937b8a5eb491e24e89c80e1e5
+status: approved
+claimText: 堯 signals ギョウ in 澆, as in 澆季.
+targetLanguage: ja
+locale: en
+author:
+  name: Antigravity editorial author
+  type: agent
+  recordedAt: '2026-12-26'
+license: CC-BY-SA-4.0
+evidence:
+- reference: kanjivg-6f86
+  claimField: subject.occurrence
+  supportType: exact-component-occurrence
+  selector: kvg:06f86-g2
+- reference: wikt-origin-93444481-1b481dbbc0ff
+  claimField: claimText
+  supportType: formation-account
+  selector: Chinese / Glyph origin; 澆; phonetic=堯
+- reference: compound-jmdict-permitted-pairs
+  claimField: claimText
+  supportType: exact-jmdict-spelling-reading-pair
+  selector: ent_seq=2581030; keb=澆季; reb=ぎょうき; applicable sense indices=1
+- reference: jmdict-furigana-2.3.1-2026-10-25-ruby
+  claimField: claimText
+  supportType: exact-single-character-ruby
+  selector: row=161995; text=澆季; reading=ぎょうき; Unicode scalar index=0 (zero-based); ruby=澆; rt=ぎょう
+- reference: kanjidic2-selected-japanese-readings
+  claimField: claimText
+  supportType: selected-japanese-on-reading
+  selector: character[literal='澆']/reading_meaning/rmgroup/reading[@r_type='ja_on' and text()='ギョウ']
+translationOf: null
+review:
+  state: approved
+  reviewer: Manabi independent editorial reviewer
+  reviewedAt: '2026-12-26'
+  claimRevision: 297cfd5545461b4289b4a4e0c34739abba49dbe50d76ee01abd0db2bb76d1a73
+  sourceRevision: enwiktionary-glyph-origin:93444481:1b481dbbc0ff7433a3c05a5acd9d46d63bbcfb2f72d09c660ae60b6709db5ffb|jmdict-e-2026-10-31:2026-10-31:7cbacefaf3264a72476327c7bff837348b239ea605ad7818d5cf79c7f5ea9dcb|jmdict-furigana-2.3.1-2026-10-25:2.3.1+2026-10-25:e208c2b398821332303fc561f0b6afab2d79c84175b57bef2bd0af59b3e12472|kanjidic2-2026-331:2026-331:af6fafd267da4c807914420ca2393836e26efa66bf8fe911f6dc967a71283773|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f7d6379296418dd097ce52b4fee4b5a539d6f6827d1dfee28af4222734e54937
+  rationale: Wiktionary marks 堯 as phonetic (c2=p, ls=psc) in 澆; both share modern ja_on ギョウ, as in the standard
+    literary word 澆季 (ぎょうき).
