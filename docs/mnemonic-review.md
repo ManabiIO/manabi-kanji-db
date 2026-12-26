@@ -156,9 +156,14 @@ covers the 327 empty cards that had a ranked match in the
 [previous learner database](https://github.com/ManabiIO/manabi-kanji-db/releases/tag/snapshot-c7b92c0a190135249a1692a9b2cefdcc5cabc302).
 We reviewed the current story text after the edits through 3b12ec41 and
 checked the six restored stories against their final wording. Agent reviews
-selected eight Jōyō and fourteen non-Jōyō examples. The remaining 305
+selected eight Jōyō and thirteen non-Jōyō examples. The remaining 306
 decisions point to words or scenes that need more work. Another 221 cards
 fell outside the frequency samples and 54 stopped earlier in the audit.
+
+After projecting the current sound lessons, 伍, 咽 and 沽 no longer have a
+ranked pair that fits their lesson. The updated screening counts are 303
+cards with a ranked match, 224 outside the samples and 54 with other gaps.
+The total is still 581. Screening counts include previously rejected pairs.
 
 Each `locators` tuple gives the one-based reading fact row, JMdict entry
 number and one-based sense. The zero-based `choice` selects a tuple. A null
@@ -175,7 +180,12 @@ proposal 徐行. For 又, the extra bridge fits the fourth sense of また.
 For 油, 油断 means carelessness and leaves the oil unexplained. It stays
 out. The two cards for 魑 and 魍 share the same sense of 魑魅魍魎, each
 with its own reading span. An example illustrates a particular spelling
-and reading. Other spellings may be more usual, as with 犬 for 狗.
+and reading. A common spelling can differ from the selected one.
+
+Cross-check the proposed sound selections even when the last published
+database shows no lesson. For 狗, the newer 句 lesson teaches ク as in
+走狗. The family dog in the story fits いぬ, but that reading would not
+illustrate ク. We withheld the example and kept the sound lesson.
 
 The [comparison sample](../data/coverage/mnemonic-followup-3b12ec41.json)
 uses the two recorded seeds. Sort the 327 characters by Unicode scalar

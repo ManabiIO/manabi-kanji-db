@@ -44,7 +44,7 @@ RECALL_JMDICT = "recall-jmdict-qualified-pairs"
 RECALL_SOURCES = (*RANKED_PAIR_SOURCES, RECALL_JMDICT)
 
 PRIORITY_ASSET = "card-vocabulary-priority.json"
-PRIORITY_SHA256 = "d0bd829bcda316d82857e4944f4cf9d236a54b0fada1f975f492a87b68fe3b16"
+PRIORITY_SHA256 = "8cf47a15e43fa9181501bd9a1b4389cb057b0324aa045f0ac926b782a467d295"
 PRIORITY_COUNT = "reviewedPriorityExamples"
 PRIORITY_JMDICT = "priority-jmdict-qualified-pairs"
 PRIORITY_SOURCES = (*RANKED_PAIR_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"], PRIORITY_JMDICT)
@@ -575,7 +575,7 @@ def ranked_candidates(characters, coverage):
 
 
 SENSE_REVIEW = "priority-senses-3b12ec41.json"
-SENSE_DIGEST = "029677f37406d809a0e7bc18f01b637357e811443774674542b2365d9018d1c9"
+SENSE_DIGEST = "477bb5ce720ceead82ffbba6dd6ba3d5b3f92325081b1b05cda70a08003c6f74"
 
 
 def sense_candidates(coverage, candidates, approved, held):
