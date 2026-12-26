@@ -125,9 +125,9 @@ def split_count_warnings(story, bindings):
                 or len({a.get("number") for a, _ in rows}) != 1):
             continue
         for label in sorted({s for _, s in rows}):
-            # Exclude adjectives and numbers. In 齎 it is the chests that
+            # Exclude modifiers, numbers and the verb “go”. In 齎 it is the chests that
             # are counted in “two chests filled alike”.
-            if label in {"alike", "both", "two", "three", "equal"}:
+            if label in {"alike", "both", "two", "three", "equal", "go"}:
                 continue
             cue = re.escape(label)
             counted = r"\b(?:two|three|twin|second|another|pair of)\s+(?:\w+\s+){0,2}" + cue + r"(?:s|es)?\b"
@@ -135,7 +135,19 @@ def split_count_warnings(story, bindings):
             # cue also introduces separate objects: "an open crate atop an open crate".
             copy = rf"\b(?:a|an|one)\s+{cue}\b"
             relation = r"(?:above|atop|below|beneath|beside|inside|next to|on(?: top of)?|over|under|within)"
-            if re.search(counted, story, re.I) or re.search(rf"{copy}\s+{relation}\s+{copy}", story, re.I):
+            # A pair of explicit positions or distinct indefinite objects can
+            # also double a shape without a numeral (e.g. one split 隹 in 雀).
+            contrast = (
+                rf"\b(?:left|outer|upper|top)\s+{cue}\b[^.!?]*"
+                rf"\b(?:right|inner|lower|base)\s+{cue}\b"
+            )
+            distinct = (
+                rf"\b(?:one|a|an)\s+(?:\w+\s+)?{cue}\b"
+                rf"[^.!?]*?\b(?:and|opposite|crosses|beside)\s+(?:an?|one)\s+(?:\w+\s+)?{cue}\b"
+            )
+            sequence = rf"\b{cue}\s+(?:after|meets|to)\s+{cue}\b"
+            if any(re.search(pattern, story, re.I) for pattern in (
+                    counted, rf"{copy}\s+{relation}\s+{copy}", contrast, distinct, sequence)):
                 warnings.append((form, label))
     return warnings
 

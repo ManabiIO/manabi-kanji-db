@@ -44,6 +44,34 @@ can recover the profession from the observation. For 越, the raiders carry
 stolen arms across a drawbridge. Check an ambiguous English cue against the
 cited sense of the component before drafting.
 
+The [next 96 cards](../data/coverage/mnemonic-recall-2026-12-26b.json)
+included 雀. In its drawing, stroke 4 and strokes 5–11 form **one** 隹.
+A perching bird and a nesting bird would give the learner two objects to
+look for. Compare 哭, where the two 口 groups each have their own strokes.
+
+The follow-up checked all 126 stories with interleaved parts. It flagged
+16 possible overcounts. The receipt records the exact historical revision
+and review fingerprint for each of 41 restored scenes. Its
+[proposals](../data/coverage/mnemonic-proposals-2026-12-26.json) are separate
+from the approved stories. For a proposed scene, first check the current
+claim against `priorRevision`, then review the exact new text against its
+target and every cited occurrence. A change to the text or any binding
+requires a fresh fingerprint and review.
+
+The [word candidates](../data/coverage/priority-vocabulary-2026-12-26.json)
+also await editorial review. Replay them using the snapshot containing
+the 41 restorations and the same pinned inputs as the non-Jōyō examples.
+
+```sh
+python -m scripts.build_priority_vocabulary manabi-kanji.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz
+```
+
+This command checks the scene revision, selected JMdict entry and sense,
+rank, ruby segments, dictionary reading and sound lesson. It rejects
+occupied slots. Compare the Japanese use with the scene before approving
+a word. A high rank can be misleading. For instance, 仔細 means details
+and gives little help recalling the animal offspring in 仔.
+
 ### Naming a shape for a story
 
 Use `mnemonic-visual-name` on every `claimText` binding for a nickname
