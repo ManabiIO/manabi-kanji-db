@@ -5,10 +5,10 @@ subject:
   type: character
   literal: 堵
   codepoint: U+5835
-revision: 53d00db4075a49c3dce4ebf7cce5aff985550d3e3a25225a9f1dc5c94d06e6a5
-localizedRevision: 1b83dad825064afff6eb191f70d11edd0f6719fdfad67072ce19717e93d59d64
+revision: ab355ff24d19af05abd0e2f09ffb70eeb28db8faa5e23aeeb25e4cc625162d14
+localizedRevision: 45db000309ae6771d8d65243757c57c6e115c89cd661753b9c7add18dfe0f7a6
 status: approved
-claimText: Someone drives tall pickets into packed soil to close a tight yard fence.
+claimText: An old man hammers posts into soil under midday sun to raise a fence.
 targetLanguage: ja
 locale: en
 author:
@@ -28,16 +28,20 @@ evidence:
 - reference: kanjivg-5835
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:05835-g2; strokes=kvg:05835-s10,kvg:05835-s11,kvg:05835-s12,kvg:05835-s4,kvg:05835-s5,kvg:05835-s6,kvg:05835-s7,kvg:05835-s8,kvg:05835-s9
+  selector: kvg:05835-g3; strokes=kvg:05835-s4,kvg:05835-s5,kvg:05835-s6,kvg:05835-s7
+- reference: kanjivg-5835
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:05835-g5; strokes=kvg:05835-s10,kvg:05835-s11,kvg:05835-s12,kvg:05835-s9
 translationOf: null
 review:
   state: approved
   reviewer: Manabi independent editorial reviewer
   reviewedAt: '2026-12-26'
-  claimRevision: 53d00db4075a49c3dce4ebf7cce5aff985550d3e3a25225a9f1dc5c94d06e6a5
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f9d8a853c8beae9ee06b42d3dba3e68dadbf36b15fb648951338ef820ea4866b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f9d8a853c8beae9ee06b42d3dba3e68dadbf36b15fb648951338ef820ea4866b
-  rationale: Shows someone driving tall pickets into packed soil to close a tight yard fence rather than a mud wall
-    in 13 crisp active words.
+  claimRevision: ab355ff24d19af05abd0e2f09ffb70eeb28db8faa5e23aeeb25e4cc625162d14
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f9d8a853c8beae9ee06b42d3dba3e68dadbf36b15fb648951338ef820ea4866b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f9d8a853c8beae9ee06b42d3dba3e68dadbf36b15fb648951338ef820ea4866b|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:f9d8a853c8beae9ee06b42d3dba3e68dadbf36b15fb648951338ef820ea4866b
+  rationale: Replaces the generic "someone" with an old man hammering posts under midday sun, cleanly clearing the
+    defect with vivid cause-and-effect for fence.
 story:
   locale: en
   originality: original
@@ -50,9 +54,14 @@ story:
     labelClaim: visual-u571f-soil
     crosswalk: null
   - structure: kv-5835
-    occurrence: kvg:05835-g2
-    authoredForm: 者
-    labelClaim: visual-u8005-someone
+    occurrence: kvg:05835-g3
+    authoredForm: 耂
+    labelClaim: visual-u8001-old-man
+    crosswalk: null
+  - structure: kv-5835
+    occurrence: kvg:05835-g5
+    authoredForm: 日
+    labelClaim: visual-u65e5-sun
     crosswalk: null
   fiction: true
-  textRevision: 1b83dad825064afff6eb191f70d11edd0f6719fdfad67072ce19717e93d59d64
+  textRevision: 45db000309ae6771d8d65243757c57c6e115c89cd661753b9c7add18dfe0f7a6
