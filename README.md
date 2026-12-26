@@ -625,6 +625,39 @@ offline consumers.
 The Linux/amd64 Python image is pinned by digest because the SQLite writer
 and zlib can change the raw download hash across environments.
 
+### Packing a published snapshot for Reader
+
+The optional Reader packer converts an already qualified v1 SQLite release to
+schema v2. Install it in a virtual environment with `pip install '.[reader-pack]'`.
+Use the published SHA-256 of the original raw SQLite and a new output directory.
+
+```sh
+python -m kanjidb.reader_pack /path/to/published.sqlite \
+  --sha256 SOURCE_SQLITE_SHA256 --output /path/to/reader-pack
+```
+
+The output contains the content-addressed SQLite, its `.br` transfer, and a
+`receipt.json` with the original and packed hashes and sizes. The installed
+SQLite remains a single file. Standard builds and release publications continue
+to generate v1.
+
+The Reader v2 SQLite keeps application ID `0x4D4B4442` and sets both
+`PRAGMA user_version` and the manifest `formatVersion` to `2`. `kanjidic_glyph`
+keeps the scalar primary key and each record's decoded size. Its `block_id`
+and zero-based `byte_offset` identify the record in `kanjidic_block`. Each
+block uses raw DEFLATE (RFC 1951, without a zlib header or checksum) and contains
+up to 16 records or 64 KiB of decoded data. Explainer blocks use Brotli. Blocks
+larger than 384 KiB are split at glyph boundaries, into blocks of up to 32
+glyphs and 256 KiB of decoded data. `explainer_glyph` retains its original
+schema and indexes the resulting blocks by ID, zero-based byte offset, and
+record byte length.
+
+Before writing output, the packer verifies SQLite integrity and foreign keys,
+compares each decoded glyph to its source bytes, checks the other tables and
+views, and verifies a full transfer round trip. The dataset generation,
+readings, citations, provenance, notices, and licenses carry through from the
+selected source.
+
 ### Published standalone learner artifact receipt
 
 The live Reader asset is
