@@ -1,0 +1,129 @@
+"""Explain unfilled vocabulary slots in a released learner snapshot. Never approve words."""
+import argparse
+from collections import Counter, defaultdict
+from contextlib import closing
+import hashlib
+import json
+from pathlib import Path
+import re
+import sqlite3
+
+from kanjidb import learner_vocabulary as v
+from scripts.build_card_vocabulary import card_records
+from scripts.build_compound_reading_usage import FACTS_SHA256, RANK_LIMIT, RANKS, current_pairs
+from scripts.build_nonjoyo_vocabulary import load_inputs
+
+
+STAGES = ("noPair", "noUniqueSpan", "noDictionaryMatch", "lessonConflict",
+          "noModernPair", "outsideRankLimit", "needsReview")
+
+
+def gaps(conn):
+    """Use the actual displayed examples, including all inherited slots."""
+    priority = {chr(scalar): cohort for scalar, cohort in conn.execute("""
+        SELECT scalar,cohort FROM learner_priority_character
+        WHERE (cohort='joyo' AND cohort_position BETWEEN 1 AND 2136)
+           OR (cohort='frequent-non-joyo' AND cohort_position BETWEEN 1 AND 1000)
+    """)}
+    if Counter(priority.values()) != {"joyo": 2136, "frequent-non-joyo": 1000}:
+        raise ValueError("incomplete learner priority cohorts")
+    empty = {}
+    for c, card in card_records(conn, set()):
+        cohort = priority.pop(c, None)
+        if cohort is not None and card.get("example") is None:
+            empty[c] = cohort, card
+    if priority:
+        raise ValueError(f"missing priority cards: {sorted(priority)}")
+    return empty
+
+
+def screen(conn, empty, pairs, xml):
+    """Assign each character the furthest stage reached by any of its pairs."""
+    readings = defaultdict(set)
+    for scalar, kind, reading in conn.execute("""
+        SELECT scalar,kind,reading FROM kanjidic_reading WHERE kind IN ('ja_on','ja_kun')
+    """):
+        if chr(scalar) in empty:
+            readings[chr(scalar)].add((kind, reading))
+    progress = dict.fromkeys(empty, 0)
+    candidates = defaultdict(list)
+    targets = set(progress)
+    for number, row in enumerate(pairs, 1):
+        word, kana = row["surface"], row["reading"]
+        for c in sorted(targets.intersection(word)):
+            progress[c] = max(progress[c], 1)
+            segments = row["segments"]
+            if word.count(c) != 1 or row["alignmentStatus"] != "unique" or not segments:
+                continue
+            spans = [rt for form, rt in segments if form == c]
+            if (len(spans) != 1 or not spans[0] or not re.fullmatch("[ぁ-ゖ]+", kana)
+                    or "".join(form for form, _ in segments) != word
+                    or "".join(part for _, part in segments) != kana
+                    or any(not form or not part or (re.search("[ぁ-ゖ]", form) and form != part)
+                           for form, part in segments)):
+                continue
+            rt = spans[0]
+            progress[c] = max(progress[c], 2)
+            suffix = word.partition(c)[2]
+            possible = [("ja_on", v.katakana(rt)), ("ja_kun", rt)]
+            if suffix and all("ぁ" <= ch <= "ゖ" for ch in suffix):
+                possible.append(("ja_kun", rt + "." + suffix))
+            indexed = next((value for key, value in possible if (key, value) in readings[c]), None)
+            if indexed is None:
+                continue
+            progress[c] = max(progress[c], 3)
+            _, card = empty[c]
+            sound = not (v.available_for_general_example(card) or v.meaning_only(card))
+            item = dict(word=word, reading=kana, targetReading=rt, soundLesson=sound)
+            try:
+                v.example(card, item)
+            except ValueError:
+                continue
+            progress[c] = max(progress[c], 4)
+            ranks = [row[k] for k in RANKS if row[k] and row[k] > 0]
+            item.update(dictionaryReading=indexed, factRow=number, bestRank=min(ranks, default=None))
+            candidates[word, kana].append((c, item))
+
+    matched = defaultdict(list)
+    for pair, (entry, sense) in current_pairs(xml, candidates, with_locators=True).items():
+        for c, item in candidates[pair]:
+            ranked = item["bestRank"] is not None and item["bestRank"] <= RANK_LIMIT
+            progress[c] = max(progress[c], 6 if ranked else 5)
+            matched[c].append(item | {"entryID": int(entry), "firstApplicableSense": sense})
+
+    result = {}
+    for c, stage in sorted(progress.items()):
+        row = {"cohort": empty[c][0], "reason": STAGES[stage]}
+        if matched[c]:
+            row["matches"] = len(matched[c])
+            row["firstByRank"] = min(matched[c], key=lambda x: (
+                x["bestRank"] or float("inf"), x["word"], x["reading"], x["factRow"]))
+        result[c] = row
+    return result
+
+
+def generate(database, facts, audit):
+    refs, pairs, xml = load_inputs(facts, audit, v.PRIORITY_JMDICT)
+    uri = database.resolve(strict=True).as_uri() + "?mode=ro"
+    with closing(sqlite3.connect(uri, uri=True)) as conn:
+        conn.execute("PRAGMA trusted_schema=OFF")
+        sources = {key: refs[key]["snapshotHash"] for key in v.PRIORITY_SOURCES}
+        v.check_sources(conn, {"sources": sources})
+        rows = screen(conn, gaps(conn), pairs, xml)
+        for c, row in rows.items():
+            if row["reason"] == "needsReview":
+                row["binding"] = v.scene_binding(conn, c)
+    with database.open("rb") as stream:
+        digest = hashlib.file_digest(stream, "sha256").hexdigest()
+    return dict(status="intake", learnerSHA256=digest, normalizedFactsSHA256=FACTS_SHA256,
+                sources=sources, rankLimit=RANK_LIMIT, gaps=len(rows),
+                counts={group: dict(Counter(r["reason"] for r in rows.values() if r["cohort"] == group))
+                        for group in ("joyo", "frequent-non-joyo")}, characters=rows)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    for name in ("learner", "facts", "audit"):
+        parser.add_argument(name, type=Path)
+    args = parser.parse_args()
+    print(json.dumps(generate(args.learner, args.facts, args.audit), ensure_ascii=False, indent=2))

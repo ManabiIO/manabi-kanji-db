@@ -132,6 +132,30 @@ class ReviewedExamples(unittest.TestCase):
         for cohort, key in (("joyo", "joyoCardVocabularyAdditions"), ("frequent-non-joyo", v.NONJOYO_COUNT)):
             self.assertEqual(counts[key], sum(item["cohort"] == cohort for item in selected.values()))
 
+    def test_ranked_choices_require_exact_screening_and_review(self):
+        candidates = json.loads(build.SELECTION.read_bytes())["candidates"]
+        review = json.loads(build.DECISIONS.read_bytes())
+        ranked = review["rankedCharacters"]
+        c = ranked[0]
+        coverage = build.SELECTION.parent
+        report = json.loads((coverage / v.GAP_REPORT).read_bytes())
+        outside = next(key for key, r in report["characters"].items() if r["reason"] == "outsideRankLimit")
+        missing = next(key for key, r in report["characters"].items() if r["reason"] == "noPair")
+        for invalid in (c, None, [1], [c + c], [c, c], [outside], [missing], ["x"]):
+            with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                v.ranked_candidates(invalid, coverage)
+        with patch.object(v, "GAP_DIGEST", "0" * 64), self.assertRaisesRegex(ValueError, "digest"):
+            v.reviewed_rows(candidates, review)
+        with self.assertRaisesRegex(ValueError, "duplicate"):
+            v.reviewed_rows(candidates | {c: {}}, review)
+        with patch.dict(review["approved"], {}, clear=True), self.assertRaisesRegex(ValueError, "unreviewed"):
+            v.reviewed_rows(candidates, review)
+        row = review["approved"][c]
+        for change in ({"binding": "stale"}, {"sense": float(row["sense"])},
+                       {"soundLesson": int(row["soundLesson"])}, {"entryID": row["entryID"] + 1}):
+            with patch.dict(row, change), self.assertRaisesRegex(ValueError, "unreviewed"):
+                v.reviewed_rows(candidates, review)
+
     def test_replay_rejects_unreviewed_sense_and_incomplete_coverage(self):
         candidates = json.loads(build.SELECTION.read_bytes())["candidates"]
         review = json.loads(build.DECISIONS.read_bytes())

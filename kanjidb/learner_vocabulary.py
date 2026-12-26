@@ -4,6 +4,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+from pathlib import Path
 
 from .learner_metadata import COMPOUND_SOURCE_REFERENCES, katakana
 
@@ -28,12 +29,12 @@ INHERITED_SHA256 = "cdef1ed568eb4382e3a902b5fe312cb29d121f7c1ea3c3fac97b7481d2b5
 COUNT_FIELDS = ("cardVocabularyExamples", "joyoCardVocabularyAdditions")
 NONJOYO_COUNT = "nonJoyoCardVocabularyAdditions"
 NONJOYO_ASSET = "card-vocabulary-nonjoyo.json"
-NONJOYO_SHA256 = "42ca73b8948427385a9592ab925deeed3762fae576b5c78bbfd3d7dffde06c9a"
+NONJOYO_SHA256 = "31f4bdf9530dc4fbea20512066cd9af260de09e81c5ff4f8f84ae975fe66ed76"
 NONJOYO_JMDICT = "nonjoyo-jmdict-qualified-pairs"
 RANKED_PAIR_SOURCES = tuple(COMPOUND_SOURCE_REFERENCES[k] for k in ("permittedPair", "alignedReading", "globalRank"))
 NONJOYO_SOURCES = (*RANKED_PAIR_SOURCES, NONJOYO_JMDICT)
 READER_ASSET = "card-vocabulary-reader.json"
-READER_SHA256 = "89f362f93d2f7bd720fb0ff5edde65f8baffeaac1a24fa936c5935d692b51e3a"
+READER_SHA256 = "b505dbc223771b11c890fbebff913427dbdc9cdff85a6adbc3edd48c6a10e74d"
 READER_SOURCES = (*NONJOYO_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"])
 
 RECALL_ASSET = "mnemonic-recall.json"
@@ -43,7 +44,7 @@ RECALL_JMDICT = "recall-jmdict-qualified-pairs"
 RECALL_SOURCES = (*RANKED_PAIR_SOURCES, RECALL_JMDICT)
 
 PRIORITY_ASSET = "card-vocabulary-priority.json"
-PRIORITY_SHA256 = "fdba2d53f159a230af0aa79d04c8dcf49cb15dd6682d0412532c8d9e7ad8b379"
+PRIORITY_SHA256 = "746262031e47cd4a08a5e068a4915fa42a43157ddccf4ffd24503fbe50228e6e"
 PRIORITY_COUNT = "reviewedPriorityExamples"
 PRIORITY_JMDICT = "priority-jmdict-qualified-pairs"
 PRIORITY_SOURCES = (*RANKED_PAIR_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"], PRIORITY_JMDICT)
@@ -379,11 +380,11 @@ def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None, 
 
 
 MATCH_ASSET = "mnemonic-examples.json"
-MATCH_SHA256 = "2df9567f097a3429f7379fa85115b9eb627f29cd321958acd2f10f5951ec00dc"
+MATCH_SHA256 = "b7962cac86df4cb21e174c4a5ae8e56062ae9827083f10d9a44868c488c6f38b"
 CONTEXT_ASSET = "mnemonic-context.json"
-CONTEXT_SHA256 = "af5c588ef0f879e674698a7b427d71b3a0fc1f2f248b86f175723179f82336a4"
+CONTEXT_SHA256 = "07835fbcd951b335c2b58933bc7eb106187baf5afc29b0a64552ef04970cbd03"
 READING_ASSET = "mnemonic-readings.json"
-READING_SHA256 = "dc819c4a7cc4ea4d9d9c2322e9eb0491c14667ed8ac7430ad90e6bb14128b8a5"
+READING_SHA256 = "30c04c4b0ac8752375211f4f0d962f8223932c05007c717d00979147dd7c9e9f"
 
 
 def mnemonic_target(conn, c):
@@ -550,8 +551,37 @@ def recall_examples(conn, selected, data):
     return selected | evidence["characters"]
 
 
-def reviewed_rows(candidates, review):
+GAP_REPORT = "priority-gaps-35147426.json"
+GAP_DIGEST = "d1ed58363967bd3f3e9b2d60428ba5ef57eeab4734609636338d65d3b95bf448"
+
+
+def ranked_candidates(characters, coverage):
+    """Reconstruct only the explicitly selected rows of the frozen screening run."""
+    if not isinstance(characters, list) or not all(isinstance(c, str) and len(c) == 1 for c in characters):
+        raise ValueError("expected a list of single ranked priority characters")
+    raw = (coverage / GAP_REPORT).read_bytes()
+    if hashlib.sha256(raw).hexdigest() != GAP_DIGEST:
+        raise ValueError("priority gap report digest mismatch")
+    report = json.loads(raw)
+    selected = {}
+    for c in characters:
+        row = report["characters"].get(c)
+        if not row or row["reason"] != "needsReview" or c in selected:
+            raise ValueError(f"invalid ranked priority candidate for {c}")
+        item = row["firstByRank"]
+        selected[c] = {k: value for k, value in item.items() if k not in {"firstApplicableSense", "bestRank"}}
+        selected[c].update(cohort=row["cohort"], binding=row["binding"], sense=item["firstApplicableSense"])
+    return selected
+
+
+def reviewed_rows(candidates, review, *, coverage=None):
     approved, held = review["approved"], review["withheld"]
+    if "rankedCharacters" in review:
+        directory = coverage or Path(__file__).resolve().parents[1] / "data/coverage"
+        ranked = ranked_candidates(review["rankedCharacters"], directory)
+        if ranked.keys() & candidates.keys() or not ranked.keys() <= approved.keys():
+            raise ValueError("duplicate or unreviewed ranked priority choice")
+        candidates = candidates | ranked
     if (review["reference"] != PRIORITY_JMDICT or not review["reviewedAt"]
             or review["proposed"] != len(candidates) or approved.keys() & held.keys()
             or approved.keys() | held.keys() != candidates.keys()):
@@ -559,7 +589,9 @@ def reviewed_rows(candidates, review):
     for c, row in approved.items():
         original = candidates[c]
         if (not row["reviewer"].strip() or not row["rationale"].strip()
-                or any(row[k] != original[k] for k in original if k not in {"priorRevision", "binding"})):
+                or ("priorRevision" not in original and row["binding"] != original["binding"])
+                or any(type(row.get(k)) is not type(value) or row[k] != value
+                       for k, value in original.items() if k not in {"priorRevision", "binding"})):
             raise ValueError(f"unreviewed priority choice for {c}")
     return approved
 
@@ -625,7 +657,7 @@ def install(conn, root):
     coverage = root / "data/coverage"
     candidates = json.loads((coverage / "priority-vocabulary-2026-12-26.json").read_bytes())["candidates"]
     decisions = json.loads((coverage / "priority-review-2026-12-26.json").read_bytes())
-    check_priority_review(conn, reviewed_rows(candidates, decisions), json.loads(data)["characters"])
+    check_priority_review(conn, reviewed_rows(candidates, decisions, coverage=coverage), json.loads(data)["characters"])
     conn.execute("INSERT INTO asset VALUES (?,?)", (PRIORITY_ASSET, data))
     return result
 

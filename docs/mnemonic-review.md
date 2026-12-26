@@ -63,9 +63,9 @@ reusing a draft.
 ### Checking vocabulary against the final story
 
 We checked [122 word candidates](../data/coverage/priority-vocabulary-2026-12-26.json)
-against the final scenes. The [review decisions](../data/coverage/priority-review-2026-12-26.json)
-admit 63 Jōyō and 16 non-Jōyō examples. The other 43 stay out of the learner
-database. For example, 哭 uses the empty bed of a lost dog to make the
+against the scenes in the December 26 snapshot. The first pass admitted
+63 Jōyō and 16 non-Jōyō examples. We held 43 for further review.
+For example, 哭 uses the empty bed of a lost dog to make the
 grief in 慟哭 apparent. In 眈, a player watches the goalie for a chance
 to shoot, the opportunity that makes 虎視眈々 a good fit. A high rank
 alone can be misleading. For instance, 仔細 means details and gives
@@ -85,6 +85,69 @@ segments, dictionary reading and sound lesson. An installation needs an
 empty slot. On an already built database the displayed example must match
 exactly. The manifest count `reviewedPriorityExamples` overlaps the two
 cohort addition counts. Do not add it to the total.
+
+### Finding words for the remaining cards
+
+The [screening report](../data/coverage/priority-gaps-35147426.json)
+starts with all 636 empty slots in the [December 26 snapshot](https://github.com/ManabiIO/manabi-kanji-db/releases/tag/snapshot-351474268659b3b86e9fbadba06ef655215dc86c).
+To reproduce that report, use that SQLite with the same pinned reading
+facts and JMdict archive used above. For an updated worklist substitute a
+newer learner database and save the output separately.
+
+```sh
+python -m scripts.audit_priority_gaps manabi-kanji.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz
+```
+
+Each character gets the furthest stage reached by any spelling and reading
+in the pinned inputs. A candidate can advance without agreeing with the
+scene. For example, 仔細 passes the reading checks for 仔 while missing
+the animal sense. The first applicable sense is a locator for review.
+
+| Reason | Cards | What remains to check |
+| --- | ---: | --- |
+| noPair | 1 | Find the glyph in another spelling and reading source. |
+| noUniqueSpan | 9 | Check for repeated glyphs, grouped ruby or ambiguous alignment. |
+| noDictionaryMatch | 7 | Resolve the target span against a Japanese dictionary reading. |
+| lessonConflict | 14 | Find a pair demonstrating the sound actually taught. |
+| noModernPair | 23 | Check spelling, reading and sense restrictions in the selected JMdict edition. |
+| outsideRankLimit | 221 | No qualifying rank in either sample. This says nothing about whether the reading exists. |
+| needsReview | 361 | Check the scene, specific sense and current Japanese usage. |
+
+The last group includes previously withheld pairs. The audit cannot approve
+a word. The [follow-up decisions](../data/coverage/priority-review-2026-12-26.json)
+add 13 ranked matches to existing stories and 21 previously withheld words to
+independently reviewed new scenes. That leaves 602 empty slots. Across the
+two passes, 73 Jōyō and 40 non-Jōyō additions were accepted. The remaining
+22 of the 135 proposals stay outside the learner database.
+
+The `rankedCharacters` list points to the frozen screening report. For each
+of those characters, the build checks the chosen spelling, reading, sense
+and scene binding against that report. A change in rank never renews an
+approval.
+
+For 感 the speaker experiences an emotion, and 感じる gives the matching verb.
+For 滲 the dye spreads through cloth. The spelling 滲む demonstrates
+にじ with the written ending む. Kana spelling is common too.
+
+The [follow-up story sample](../data/coverage/mnemonic-followup-35147426.json)
+draws 24 characters from stories changed between 81f26e75 and 35147426.
+Take the sorted Git paths, exclude the recorded characters, then call
+Python's `random.Random(seed).sample(pool, 24)`. WaniKani had 14 exact
+lessons and KanjiDamage had 10. The four sampled Koohii pages required
+sign-in. The comparisons concern the clarity of the cue, with no
+measurement of learner retention.
+
+For 泣, both courses connect wetness to standing. Our puddle comes from
+the tears, so the learner can work back from the water to crying. For 頑,
+the courses use different cues for 頁. Here a hiker shakes their head at
+every detour, making stubbornness visible at the trail’s starting point.
+
+The receipt records eleven earlier scenes selected after rechecking their
+bindings, including two follow-up corrections outside the draw. Independent
+agent review approved 35 new scenes. The receipt records the revisions
+that needed another pass. Only the final approved fingerprints appear
+in the review ledger. For 蛭, the insect overhead cues 虫 while the
+leech clings to an ankle.
 
 ### Naming a shape for a story
 
