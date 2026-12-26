@@ -625,13 +625,46 @@ offline consumers.
 The Linux/amd64 Python image is pinned by digest because the SQLite writer
 and zlib can change the raw download hash across environments.
 
-### Published standalone learner artifact receipt
+### Packing a published snapshot for Reader
 
-The live Reader asset is
+The optional Reader packer converts an already qualified v1 SQLite release to
+schema v2. Install it in a virtual environment with `pip install '.[reader-pack]'`.
+Use the published SHA-256 of the original raw SQLite and a new output directory.
+
+```sh
+python -m kanjidb.reader_pack /path/to/published.sqlite \
+  --sha256 SOURCE_SQLITE_SHA256 --output /path/to/reader-pack
+```
+
+The output contains the content-addressed SQLite, its `.br` transfer, and a
+`receipt.json` with the original and packed hashes and sizes. The installed
+SQLite remains a single file. Standard builds and release publications continue
+to generate v1.
+
+The Reader v2 SQLite keeps application ID `0x4D4B4442` and sets both
+`PRAGMA user_version` and the manifest `formatVersion` to `2`. `kanjidic_glyph`
+keeps the scalar primary key and each record's decoded size. Its `block_id`
+and zero-based `byte_offset` identify the record in `kanjidic_block`. Each
+block uses raw DEFLATE (RFC 1951, without a zlib header or checksum) and contains
+up to 16 records or 64 KiB of decoded data. Explainer blocks use Brotli. Blocks
+are split at glyph boundaries to target at most 32 glyphs and 128 KiB of
+decoded data. A larger individual glyph occupies its own block. `explainer_glyph` retains its original
+schema and indexes the resulting blocks by ID, zero-based byte offset, and
+record byte length.
+
+Before writing output, the packer verifies SQLite integrity and foreign keys,
+compares each decoded glyph to its source bytes, checks the other tables and
+views, and verifies a full transfer round trip. The dataset generation,
+readings, citations, provenance, notices, and licenses carry through from the
+selected source.
+
+### Historical standalone learner artifact receipt (2026-12-01)
+
+Reader previously used
 [`manabi-kanji-ec6b7ae600625daac138f13022529d23b4da9dcb43d8c948f46b406f94cb813a.sqlite`](https://manabi.io/media/dictionaries/kanji/manabi-kanji-ec6b7ae600625daac138f13022529d23b4da9dcb43d8c948f46b406f94cb813a.sqlite),
 22,401,024 bytes with SHA-256
 `ec6b7ae600625daac138f13022529d23b4da9dcb43d8c948f46b406f94cb813a`.
-It is pinned by `ManabiDictionaries` commit
+It was pinned by `ManabiDictionaries` commit
 `a252d8f1b1cf9341e92699b5898b0a58a320191d` in
 `Sources/ManabiDictionaries/DebugKanjiAssets.generated.swift`. The server
 returned HTTP 200 with the expected content length on 2026-12-01. The installed
@@ -644,7 +677,7 @@ Producer source is merged commit
 `e166a441dd59ed1f3db4103f7f210debcafed62b`), the merge of [PR #17](https://github.com/ManabiIO/manabi-kanji-db/pull/17), whose head
 was `d40569ebe06ed54f926f34e200f4c3f823357327`. Two task-owned rebuilds of
 that exact source tree on macOS 27.0.1 arm64 using Python 3.14.6, PyYAML 6.0.3,
-SQLite 3.53.4, and zlib 1.2.12 were byte-identical to the live asset at the
+SQLite 3.53.4, and zlib 1.2.12 were byte-identical to the published asset at the
 same SHA; the output passed `verify-learner`. The build inputs were
 KANJIDIC2 `65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4`,
 the explainer archive `707c16fb4fbf0ce4301052bdee86bf7effcd349c5006e7fd935e97062296134d`,
