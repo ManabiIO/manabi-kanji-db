@@ -73,6 +73,8 @@ DATA = json.loads(RAW)
 WORDS = DATA["characters"]
 TABLE_RAW = (ROOT / "data/learner" / v.TABLE_ASSET).read_bytes()
 TABLE = json.loads(TABLE_RAW)["characters"]
+PATTERN_RAW = (ROOT / "data/learner" / v.PATTERN_ASSET).read_bytes()
+PATTERNS = json.loads(PATTERN_RAW)["characters"]
 
 
 class ReviewedExamples(unittest.TestCase):
@@ -95,7 +97,7 @@ class ReviewedExamples(unittest.TestCase):
         for ref, digest in (DATA["sources"] | json.loads(TABLE_RAW)["sources"]).items():
             db.execute("INSERT INTO source VALUES (?,?)", (ref, digest))
             db.execute("INSERT INTO reference VALUES (?,?,?)", (ref, ref, digest))
-        for c, row in (WORDS | TABLE).items():
+        for c, row in (WORDS | TABLE | PATTERNS).items():
             claim = yamlio.load(ROOT / f"content/stories/en/story-en-u{ord(c):x}.yaml")
             story = claim["story"]
             db.execute("INSERT INTO story VALUES (?,?,?,1,?)",
@@ -153,6 +155,83 @@ class ReviewedExamples(unittest.TestCase):
                     db.execute("ROLLBACK TO bad_table")
                     db.execute("RELEASE bad_table")
 
+    def test_pattern_additions_keep_the_original_lesson_and_pin_the_new_word(self):
+        selected = v.priority_examples(self.db, {}, PATTERN_RAW, pattern=True)
+        decisions = v.choice_decisions(ROOT, pattern=True)
+        v.check_priority_review(self.db, decisions, selected)
+        self.assertFalse((WORDS.keys() | TABLE.keys()) & selected.keys())
+        self.assertEqual(selected["溶"]["word"], "溶解")
+        self.assertEqual(selected["溶"]["lessonPair"], ["溶岩", "ようがん"])
+        with self.assertRaisesRegex(ValueError, "vacant"):
+            v.priority_examples(self.db, {"溶": {}}, PATTERN_RAW, pattern=True)
+        with self.assertRaisesRegex(ValueError, "digest"):
+            v.priority_examples(self.db, {}, PATTERN_RAW + b" ", pattern=True)
+        with patch.object(v, "PATTERN_REVIEW_SHA256", "0" * 64), self.assertRaisesRegex(ValueError, "digest"):
+            v.choice_decisions(ROOT, pattern=True)
+        for c, item in selected.items():
+            self.assertNotIn("previous", item)
+            self.assertTrue(item["patternAddition"])
+            self.assertTrue(item["soundLesson"])
+            self.assertEqual(item["dictionaryReading"], v.katakana(item["targetReading"]))
+            with patch.dict(decisions[c], {"lessonPair": ["別", "べつ"]}), self.assertRaisesRegex(ValueError, "stale"):
+                v.check_priority_review(self.db, decisions, selected)
+        item = selected["溶"]
+        for change in ({"lessonPair": [item["word"], item["reading"]]}, {"lessonPair": ["別", "べつ"]},
+                       {"soundGroup": "kvg:06cb9-g2"}, {"soundLesson": False}, {"dictionaryReading": "と.ける"}):
+            with self.assertRaises(ValueError):
+                v.check_pattern_fields("溶", item | change)
+        with patch.object(v, "INHERITED_SHA256", hashlib.sha256(b"{}").hexdigest()):
+            counts = v.counts({}, selected)
+            self.assertNotIn(v.RECALL_COUNT, counts)
+            self.assertEqual(counts[v.PATTERN_COUNT], len(selected))
+
+    def test_pattern_history_identifies_the_selected_sense_and_keeps_drafts_out(self):
+        coverage = ROOT / "data/coverage"
+        review = json.loads((coverage / "sound-pattern-review-fb7b14a4.json").read_bytes())
+        rows = review["characters"]
+        self.assertEqual(review["reference"], v.PRIORITY_JMDICT)
+        self.assertEqual(len(rows), 57)
+        self.assertEqual(sum(len(r["locators"]) for r in rows.values()), 196)
+        self.assertEqual({c for c, r in rows.items() if r["choice"] is not None}, set(PATTERNS))
+        for c, row in PATTERNS.items():
+            review = rows[c]
+            self.assertEqual(review["locators"][review["choice"]], [row["factRow"], row["entryID"], row["sense"]])
+        proposals = json.loads((coverage / "sound-scene-proposals-fb7b14a4.json").read_bytes())
+        self.assertEqual(proposals["status"], "pending")
+        for c, draft in proposals["drafts"].items():
+            self.assertEqual(draft["claimId"], f"story-en-u{ord(c):x}")
+            self.assertNotEqual(draft["proposedRevision"], draft["priorRevision"])
+            if "candidate" in draft:
+                self.assertIn(draft["candidate"], rows[c]["locators"])
+
+    def test_pattern_projection_requires_the_same_group_span_and_global_rank(self):
+        c, row = "溶", PATTERNS["溶"]
+        group, shape, rt = row["soundGroup"], row["soundShape"], row["targetReading"]
+        old = dict(word=row["lessonPair"][0], reading=row["lessonPair"][1], kanjiReading=rt)
+        new = dict(word=row["word"], reading=row["reading"], kanjiReading=rt)
+        source = dict(character=c, surface=row["word"], reading=row["reading"], alignedReading=rt,
+                      position=row["word"].index(c), rank=row["globalRank"])
+        rel = dict(component=shape, defaultReading="ヨウ", readings=["ヨウ"], usefulReadings=["ヨウ"],
+                   readingPattern=dict(examples=[source]), usefulExamples=[old])
+        part = dict(id=group, shape=shape, roles=["Sound"], groups=[group], strokes=[1], readingRelationship=rel)
+        card = dict(character=c, components=[part], takeaway=dict(kind="reading", componentID=group),
+                    groups=[dict(id=group, strokes=[1], attributes=dict(element=shape))])
+        with self.assertRaisesRegex(ValueError, "unexpected"):
+            v.example(card, row)
+        for change in ({"position": 1}, {"rank": 0}, {"rank": True}, {"character": "容"}, {"alignedReading": "と"}):
+            with patch.dict(source, change), self.assertRaisesRegex(ValueError, "pattern"):
+                v.checked_sound_lesson(card, row, projecting=True)
+        for change in ({"soundGroup": "kvg:06eb6-g1"}, {"soundShape": "氵"}, {"lessonPair": ["別", "べつ"]}):
+            with self.assertRaises(ValueError):
+                v.checked_sound_lesson(card, row | change, projecting=True)
+        with patch.object(v, "INHERITED_SHA256", hashlib.sha256(b"{}").hexdigest()):
+            v.project({c: card}, {c: row})
+        self.assertEqual(card["example"], {"word": "溶解", "reading": "ようかい"})
+        self.assertEqual(rel["usefulExamples"], [old, new])
+        self.assertEqual(v.example(card, row), card["example"])
+        with self.assertRaisesRegex(ValueError, "unexpected"):
+            v.checked_sound_lesson(card, row, projecting=True)
+
     def test_exact_words_senses_approvals_and_counts(self):
         selected = v.priority_examples(self.db, {}, RAW)
         decisions = json.loads(build.DECISIONS.read_bytes())
@@ -203,6 +282,9 @@ class ReviewedExamples(unittest.TestCase):
             relation = dict(defaultReading=v.katakana(pair["kanjiReading"]), usefulExamples=[pair])
             card = lessons.setdefault(c, dict(character=c, components=[]))
             card["components"].append(dict(roles=["Sound"], readingRelationship=relation))
+        # Projected pattern examples require an existing donor readingPattern.
+        # Replacing its lesson with a compact claim would remove that evidence.
+        self.assertFalse(PATTERNS.keys() & lessons.keys())
         for asset in (v.PRIORITY_ASSET, v.TABLE_ASSET, v.READER_ASSET, v.NONJOYO_ASSET):
             words = json.loads((ROOT / "data/learner" / asset).read_bytes())["characters"]
             for c in sorted(lessons.keys() & words.keys()):
@@ -322,7 +404,15 @@ class ReviewedExamples(unittest.TestCase):
             self.assertEqual(v.verification_inputs(db, meta), v.table_examples(db, combined, TABLE_RAW))
             with self.assertRaisesRegex(ValueError, "count"):
                 v.verification_inputs(db, meta | {v.TABLE_COUNT: True})
-            for change in ({v.PRIORITY_COUNT: True}, {v.PRIORITY_COUNT: len(WORDS) - 1}, {v.NONJOYO_COUNT: 1}):
+            db.execute("INSERT INTO asset VALUES (?,?)", (v.PATTERN_ASSET, PATTERN_RAW))
+            with self.assertRaisesRegex(ValueError, "occur together"):
+                v.verification_inputs(db, meta)
+            meta[v.PATTERN_COUNT] = len(PATTERNS)
+            meta[v.NONJOYO_COUNT] += sum(i["cohort"] == "frequent-non-joyo" for i in PATTERNS.values())
+            verified = v.verification_inputs(db, meta)
+            self.assertEqual(verified.keys(), combined.keys() | TABLE.keys() | PATTERNS.keys())
+            for change in ({v.PATTERN_COUNT: True}, {v.PATTERN_COUNT: len(PATTERNS) - 1},
+                           {v.PRIORITY_COUNT: True}, {v.PRIORITY_COUNT: len(WORDS) - 1}, {v.NONJOYO_COUNT: 1}):
                 with self.assertRaisesRegex(ValueError, "count"):
                     v.verification_inputs(db, meta | change)
 

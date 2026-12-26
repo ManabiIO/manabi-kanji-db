@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter, defaultdict
 from contextlib import closing
+from copy import deepcopy
 import hashlib
 import json
 from pathlib import Path
@@ -99,6 +100,45 @@ def sense_locators(conn, empty, pairs, xml):
     return {c: [list(row[1:]) for row in sorted(rows)] for c, rows in sorted(by_character.items())}
 
 
+def pattern_locators(conn, empty, pairs, xml):
+    """Screen alternatives on disposable copies. Leave the approved examples untouched."""
+    alternatives = {}
+    cards = {}
+    for c, (cohort, original) in empty.items():
+        if len(v.default_sounds(original)) != 1:
+            continue
+        card = deepcopy(original)
+        for relationship in v.sound_relationships(card):
+            default = relationship.get("defaultReading")
+            useful = relationship.get("usefulExamples") or []
+            if not default or not useful:
+                continue
+            for example in (relationship.get("readingPattern") or {}).get("examples") or []:
+                word, reading = example["surface"], example["reading"]
+                rt, rank, pos = example["alignedReading"], example["rank"], example["position"]
+                if (example["character"] != c or type(pos) is not int or not 0 <= pos < len(word)
+                        or word[pos] != c or type(rank) is not int or not 0 < rank <= RANK_LIMIT
+                        or v.katakana(rt) != default
+                        or any((r["word"], r["reading"]) == (word, reading) for r in useful)):
+                    continue
+                alternatives[c, word, reading] = rank
+                useful.append(dict(word=word, reading=reading, kanjiReading=rt))
+                cards[c] = cohort, card
+    _, candidates = aligned_candidates(conn, cards, pairs)
+    matched = defaultdict(list)
+    for pair, rows in candidates.items():
+        for c, item in rows:
+            rank = alternatives.get((c, *pair))
+            if (rank and pairs[item["factRow"] - 1]["globalRank"] == rank
+                    and item["dictionaryReading"] == v.katakana(item["targetReading"])):
+                matched[pair].append((c, item["factRow"]))
+    locators = defaultdict(list)
+    for pair, (entry, sense) in current_senses(xml, matched):
+        for c, number in matched[pair]:
+            locators[c].append([number, int(entry), sense])
+    return {c: sorted(rows) for c, rows in sorted(locators.items())}
+
+
 def screen(conn, empty, pairs, xml):
     """Assign each character the furthest stage reached by any of its pairs."""
     progress, candidates = aligned_candidates(conn, empty, pairs)
@@ -120,13 +160,15 @@ def screen(conn, empty, pairs, xml):
     return result
 
 
-def generate(database, facts, audit, *, senses=False):
+def generate(database, facts, audit, *, senses=False, patterns=False):
     refs, pairs, xml = load_inputs(facts, audit, v.PRIORITY_JMDICT)
     uri = database.resolve(strict=True).as_uri() + "?mode=ro"
     with closing(sqlite3.connect(uri, uri=True)) as conn:
         conn.execute("PRAGMA trusted_schema=OFF")
         sources = {key: refs[key]["snapshotHash"] for key in v.PRIORITY_SOURCES}
         v.check_sources(conn, {"sources": sources})
+        if patterns:
+            return pattern_locators(conn, gaps(conn), pairs, xml)
         if senses:
             return sense_locators(conn, gaps(conn), pairs, xml)
         rows = screen(conn, gaps(conn), pairs, xml)
@@ -145,7 +187,10 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("learner", "facts", "audit"):
         parser.add_argument(name, type=Path)
-    parser.add_argument("--senses", action="store_true",
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--patterns", action="store_true", help="screen alternate sound examples for editorial review")
+    mode.add_argument("--senses", action="store_true",
                         help="output all ranked [fact row, entry ID, one-based sense] choices")
     args = parser.parse_args()
-    print(json.dumps(generate(args.learner, args.facts, args.audit, senses=args.senses), ensure_ascii=False, indent=2))
+    print(json.dumps(generate(args.learner, args.facts, args.audit, senses=args.senses, patterns=args.patterns),
+                     ensure_ascii=False, indent=2))
