@@ -30,12 +30,12 @@ INHERITED_SHA256 = "cdef1ed568eb4382e3a902b5fe312cb29d121f7c1ea3c3fac97b7481d2b5
 COUNT_FIELDS = ("cardVocabularyExamples", "joyoCardVocabularyAdditions")
 NONJOYO_COUNT = "nonJoyoCardVocabularyAdditions"
 NONJOYO_ASSET = "card-vocabulary-nonjoyo.json"
-NONJOYO_SHA256 = "bbd513bff520cd2dacad20c5a3dedb54e32b8093462723c770c2d10024b08f6b"
+NONJOYO_SHA256 = "e8db29bd37dfa6a5a0b61aae555b1f045acd81c6da342d8f46cdeaa6cca233c6"
 NONJOYO_JMDICT = "nonjoyo-jmdict-qualified-pairs"
 RANKED_PAIR_SOURCES = tuple(COMPOUND_SOURCE_REFERENCES[k] for k in ("permittedPair", "alignedReading", "globalRank"))
 NONJOYO_SOURCES = (*RANKED_PAIR_SOURCES, NONJOYO_JMDICT)
 READER_ASSET = "card-vocabulary-reader.json"
-READER_SHA256 = "585593c85f84dcf0e0150a8965f64f17ba08897e2206119ad024a5fb16008232"
+READER_SHA256 = "3ce1dca40a489208d03a412ad38fc62d5300cec6b2dac376e5ecbef5ffa80e1e"
 READER_SOURCES = (*NONJOYO_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"])
 
 RECALL_ASSET = "mnemonic-recall.json"
