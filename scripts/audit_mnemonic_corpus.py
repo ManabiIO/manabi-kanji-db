@@ -39,7 +39,8 @@ def check_sound_example(c, readings, row):
 
 
 def priority_word(item):
-    return any(item.get(key) for key in ("priorityAddition", "tableAddition", "patternAddition", "sceneAddition"))
+    return any(item.get(key) for key in (
+        "priorityAddition", "tableAddition", "patternAddition", "sceneAddition", "revisitedAddition"))
 
 
 def lexical_checks(conn, directory, examples, sound_readings):
