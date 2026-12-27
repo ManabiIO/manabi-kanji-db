@@ -16,7 +16,7 @@ def values(element, key):
     return {tag.text for tag in element.findall(key)}
 
 
-def check_entry(entry, item):
+def check_entry(entry, item, spelling=None):
     """A keb and reb coexisting in an entry is insufficient. Check both restriction lists."""
     word, kana, index = item["word"], item["reading"], item["sense"]
     forms = {k.findtext("keb"): values(k, "ke_inf") for k in entry.findall("k_ele")}
@@ -25,9 +25,19 @@ def check_entry(entry, item):
         raise ValueError("missing or search-only display spelling")
     if item["lookupKey"] and search not in forms.get(item["lookupKey"], set()):
         raise ValueError("lookup key must be search-only in the same entry")
+    keys = {word}
+    if item["lookupKey"]:
+        keys.add(item["lookupKey"])
+    if spelling is not None:
+        wc.validate_spelling(word, spelling, item)
+        if spelling["kind"] == "spelling":
+            form = spelling["form"]
+            if form not in forms or forms[form]:
+                raise ValueError("alternate spelling must be an unflagged keb in this entry")
+            keys.add(form)
     allowed = [r for r in entry.findall("r_ele") if r.findtext("reb") == kana
                and r.find("re_nokanji") is None and not OLD_READING.intersection(values(r, "re_inf"))
-               and (not values(r, "re_restr") or word in values(r, "re_restr"))]
+               and (not values(r, "re_restr") or keys <= values(r, "re_restr"))]
     if len(allowed) != 1:
         raise ValueError("unavailable or restricted reading")
     senses = entry.findall("sense")
@@ -35,7 +45,7 @@ def check_entry(entry, item):
         raise ValueError("missing sense")
     sense = senses[index - 1]
     misc = values(sense, "misc")
-    if (OLD_SENSE.intersection(misc) or (values(sense, "stagk") and word not in values(sense, "stagk"))
+    if (OLD_SENSE.intersection(misc) or (values(sense, "stagk") and not keys <= values(sense, "stagk"))
             or (values(sense, "stagr") and kana not in values(sense, "stagr"))):
         raise ValueError("obsolete or restricted sense")
     if item.get("authorType") == "project" and item["gloss"] not in values(sense, "gloss"):
@@ -46,7 +56,10 @@ def check_entry(entry, item):
         raise ValueError(f"expected usage flags {tags}")
 
 
-def audit(rows, archive):
+def audit(rows, archive, spellings):
+    expected = wc.spelling_subjects(rows)
+    if expected != spellings.keys():
+        raise ValueError(f"spelling replay mismatch: {sorted(expected ^ spellings.keys())}")
     _, url, _, digest = wc.REFERENCES[wc.JMDICT]
     xml, _ = load_lexical_audit(archive, {"id": wc.JMDICT, "url": url, "snapshotHash": digest})
     pending = defaultdict(dict)
@@ -64,7 +77,7 @@ def audit(rows, archive):
             continue
         for c, item in pending.pop(entry.findtext("ent_seq"), {}).items():
             try:
-                check_entry(entry, item)
+                check_entry(entry, item, spellings.get(c))
             except ValueError as exc:
                 errors[c] = str(exc)
         root.clear()
@@ -79,5 +92,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("jmdict", type=Path)
     args = parser.parse_args()
-    verified, manual = audit(wc.load(Path.cwd()), args.jmdict)
-    print(f"{verified} JMdict locators verified. Review non-JMdict citations separately: {manual}.")
+    contexts = wc.load(Path.cwd())
+    spellings = wc.load_spellings(Path.cwd(), contexts)
+    verified, manual = audit(contexts, args.jmdict, spellings)
+    print(f"{verified} JMdict locators and {len(spellings)} alternative spellings verified. "
+          f"Review non-JMdict citations separately: {manual}.")

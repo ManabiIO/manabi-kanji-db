@@ -607,7 +607,8 @@ def build(root: Path, output: Path) -> str:
     try:
         conn = sqlite3.connect(temporary)
         try:
-            conn.executescript(DDL + joyo_main_table.DDL + joyo_main_table.READING_INDEX_DDL + word_context.schema())
+            conn.executescript(DDL + joyo_main_table.DDL + joyo_main_table.READING_INDEX_DDL + word_context.schema()
+                               + word_context.spelling_schema())
             conn.execute(f"PRAGMA user_version = {SCHEMA_VERSION}")
             conn.execute("INSERT INTO metadata VALUES (?,?)", ("schemaVersion", str(SCHEMA_VERSION)))
             conn.execute("INSERT INTO metadata VALUES (?,?)", ("inputManifest", _json(input_manifest(root))))
@@ -624,7 +625,10 @@ def build(root: Path, output: Path) -> str:
                 ))
             for item in chars:
                 conn.execute("INSERT INTO character VALUES (?,?,?,?,?)", (item["literal"], item["codepoint"], item["source"], item["revision"], item["reference"]))
-            conn.executemany(word_context.INSERT, word_context.projection(word_context.research_rows(root), learner=False))
+            contexts = word_context.research_rows(root)
+            conn.executemany(word_context.INSERT, word_context.projection(contexts, learner=False))
+            spellings = word_context.load_spellings(root, contexts)
+            conn.executemany(word_context.SPELLING_INSERT, word_context.spelling_projection(spellings, learner=False))
             for item in components:
                 conn.execute("INSERT INTO component VALUES (?,?,?,?,?,?)", (item["id"], item["form"], item["kind"], item["source"], item["revision"], item["reference"]))
             for item in structures:

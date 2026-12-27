@@ -289,7 +289,8 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
             conn.executescript(f"PRAGMA page_size=8192; PRAGMA foreign_keys=ON; PRAGMA application_id={APPLICATION_ID}; PRAGMA user_version={SCHEMA_VERSION};")
             conn.executescript(learner_kanjidic.SCHEMA + learner_explainer.SCHEMA
                                + codh_history.SCHEMA + codh_catalogue.SCHEMA
-                               + learner_priority.SCHEMA + learner_structure.SCHEMA + word_context.schema(learner=True))
+                               + learner_priority.SCHEMA + learner_structure.SCHEMA + word_context.schema(learner=True)
+                               + word_context.spelling_schema(learner=True))
             ranked_characters = set()
             literals = learner_kanjidic.import_baseline(
                 conn, paths["kanjidic2.xml.gz"], policy["records"], ranked_characters=ranked_characters
@@ -366,6 +367,7 @@ def verify_optional_projections(
     conn, root, *, require_visual_names=False, require_official_joyo_examples=False,
     require_historical_references=False, require_historical_catalogue=False,
     require_priority_cohort=False, require_japanese_structure=False, require_word_contexts=False,
+    require_word_spellings=False,
 ):
     """Check additive data when present and require each current projection on request."""
     row = conn.execute("SELECT data FROM asset WHERE name='manifest.json'").fetchone()
@@ -419,10 +421,14 @@ def verify_optional_projections(
     )
     if structure:
         learner_structure.verify_source_binding(conn)
-    contexts = word_context.verify(
-        conn, root, required=require_word_contexts or any(key in manifest for key in word_context.COUNT_FIELDS)
+    spellings = word_context.verify_spellings(
+        conn, root, required=require_word_spellings or word_context.SPELLING_COUNT in manifest
     )
-    counts = official | historical | catalogue | priority | structure | contexts
+    contexts = word_context.verify(
+        conn, root, required=require_word_contexts or bool(spellings)
+        or any(key in manifest for key in word_context.COUNT_FIELDS)
+    )
+    counts = official | historical | catalogue | priority | structure | contexts | spellings
     if any(type(manifest.get(key)) is not int or manifest[key] != count for key, count in counts.items()):
         raise ValueError("learner source projection counts differ from the manifest")
     return visual | counts
@@ -432,6 +438,7 @@ def verify_learner(
     path: Path, expected_sha256: str, *, require_current_history_ids=False, require_visual_names=False,
     require_official_joyo_examples=False, require_historical_references=False, require_historical_catalogue=False,
     require_priority_cohort=False, require_japanese_structure=False, require_word_contexts=False,
+    require_word_spellings=False,
 ) -> dict[str, int]:
     """Qualify the exact standalone file a learner will open, without writing to it."""
     if not re.fullmatch(r"[0-9a-fA-F]{64}", expected_sha256):
@@ -480,6 +487,7 @@ def verify_learner(
                 require_historical_catalogue=require_historical_catalogue,
                 require_priority_cohort=require_priority_cohort,
                 require_japanese_structure=require_japanese_structure, require_word_contexts=require_word_contexts,
+                require_word_spellings=require_word_spellings,
             )
             history_projections = None
             if require_current_history_ids:
