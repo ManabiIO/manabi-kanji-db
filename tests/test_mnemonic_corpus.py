@@ -46,6 +46,26 @@ class CorpusScreenTests(unittest.TestCase):
                 self.assertIn(selector, claim["story"]["targetSelector"])
                 self.assertRegex(claim["claimText"].casefold(), recall)
 
+    def test_split_strokes_do_not_turn_one_object_into_several(self):
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        directory = Path(__file__).resolve().parents[1] / "content/stories/en"
+        # Each repeated form below is one KanjiVG object, interrupted by
+        # other strokes. Keep every binding without multiplying its cue.
+        for literal, form, parts, plural in (
+            ("卵", "卯", 2, "hares"),
+            ("堰", "匚", 2, "crates"),
+            ("戚", "戊", 2, "scythes"),
+            ("截", "戈", 2, "spears"),
+            ("輿", "臼", 3, "mortars"),
+        ):
+            with self.subTest(literal=literal):
+                claim = load(directory / f"story-en-u{ord(literal):04x}.yaml")
+                forms = [item["authoredForm"] for item in claim["story"]["occurrences"]]
+                self.assertEqual(forms.count(form), parts)
+                self.assertNotRegex(claim["claimText"].casefold(), rf"\b{plural}\b")
+
     def test_distinguish_partial_and_repeated_shapes_in_reviewed_stories(self):
         from pathlib import Path
         from kanjidb.yamlio import load
