@@ -71,6 +71,13 @@ SCENE_REVIEW = "scene-choices.yaml"
 SCENE_REVIEW_SHA256 = "27c6204bbbde27cf376b433fcf74d6aa445e1e88794d9abd17df71428530f6ec"
 LESSON_FIELDS = {"soundGroup", "soundShape", "lessonPair"}
 
+# These use an existing lesson verbatim or a vacant meaning card. No lesson projection.
+REVISITED_ASSET = "card-vocabulary-revisited.json"
+REVISITED_SHA256 = "bba594e1d4e0d7ecbbc417e44cd722f7a097e5cfc899019252e006ce6afb6224"
+REVISITED_COUNT = "reviewedRevisitedExamples"
+REVISITED_REVIEW = "revisited-choices.yaml"
+REVISITED_REVIEW_SHA256 = "c8a00e454fdea3ac6af083c1125843511c0fc6b90af64c8a1d4c554caae6ac9e"
+
 
 def available_for_general_example(record):
     """Leave cards teaching a sound free to select a matching sound example."""
@@ -389,9 +396,10 @@ def counts(inherited, selected):
     pattern = sum(item.get("patternAddition", False) for item in selected.values())
     if pattern:
         result[PATTERN_COUNT] = pattern
-    scenes = sum(item.get("sceneAddition", False) for item in selected.values())
-    if scenes:
-        result[SCENE_COUNT] = scenes
+    for marker, key in (("sceneAddition", SCENE_COUNT), ("revisitedAddition", REVISITED_COUNT)):
+        count = sum(item.get(marker, False) for item in selected.values())
+        if count:
+            result[key] = count
     return result
 
 
@@ -698,12 +706,17 @@ def check_priority_cohort(conn, c, cohort):
         raise ValueError(f"outside selected priority cohort for {c}")
 
 
-def priority_examples(conn, selected, data, *, pattern=False, scene=False):
+def priority_examples(conn, selected, data, *, pattern=False, scene=False, revisited=False):
     """Apply additions only to vacant cards in the two reviewed priority cohorts."""
-    if scene and pattern:
+    if sum((scene, pattern, revisited)) > 1:
         raise ValueError("choose one priority vocabulary asset")
-    pin = SCENE_SHA256 if scene else PATTERN_SHA256 if pattern else PRIORITY_SHA256
-    marker = "sceneAddition" if scene else "patternAddition" if pattern else "priorityAddition"
+    pin, marker = PRIORITY_SHA256, "priorityAddition"
+    if pattern:
+        pin, marker = PATTERN_SHA256, "patternAddition"
+    elif scene:
+        pin, marker = SCENE_SHA256, "sceneAddition"
+    elif revisited:
+        pin, marker = REVISITED_SHA256, "revisitedAddition"
     if not isinstance(data, bytes) or hashlib.sha256(data).hexdigest() != pin:
         raise ValueError("priority vocabulary evidence digest mismatch")
     evidence = json.loads(data)
@@ -714,6 +727,10 @@ def priority_examples(conn, selected, data, *, pattern=False, scene=False):
     for c, item in evidence["characters"].items():
         if c in selected or "inheritedExample" in item:
             raise ValueError(f"priority example needs a vacant slot for {c}")
+        if revisited and set(item) != {
+                "word", "reading", "dictionaryReading", "targetReading", "readingOffset", "segments",
+                "entryID", "sense", "factRow", "globalRank", "novelRank", "soundLesson", "binding", "cohort"}:
+            raise ValueError(f"unexpected revisited vocabulary fields for {c}")
         cohort = item["cohort"]
         check_priority_cohort(conn, c, cohort)
         check_reader_word(conn, c, item, cohort=cohort)
@@ -761,10 +778,12 @@ def table_decisions(root):
     return choice_decisions(root, pattern=False)
 
 
-def choice_decisions(root, *, pattern=False, scene=False):
-    if scene and pattern:
+def choice_decisions(root, *, pattern=False, scene=False, revisited=False):
+    if sum((scene, pattern, revisited)) > 1:
         raise ValueError("choose one review packet")
-    if scene:
+    if revisited:
+        name, digest = REVISITED_REVIEW, REVISITED_REVIEW_SHA256
+    elif scene:
         name, digest = SCENE_REVIEW, SCENE_REVIEW_SHA256
     else:
         name, digest = (PATTERN_REVIEW, PATTERN_REVIEW_SHA256) if pattern else (TABLE_REVIEW, TABLE_REVIEW_SHA256)
@@ -779,15 +798,16 @@ def choice_decisions(root, *, pattern=False, scene=False):
         raise ValueError(f"invalid review in {name}")
     fields = {"word", "reading", "targetReading", "dictionaryReading", "factRow", "entryID", "sense",
               "soundLesson", "reviewer", "rationale", "storyRevision", "binding"}
-    fields |= {"cohort"} if pattern or scene else {"readingOrdinal"}
-    numbers = ("factRow", "entryID", "sense") if pattern or scene else ("factRow", "entryID", "sense", "readingOrdinal")
+    by_cohort = pattern or scene or revisited
+    fields |= {"cohort"} if by_cohort else {"readingOrdinal"}
+    numbers = ("factRow", "entryID", "sense") if by_cohort else ("factRow", "entryID", "sense", "readingOrdinal")
     for c, row in decisions["approved"].items():
         if not isinstance(row, dict):
             raise ValueError(f"expected a decision for {c} in {name}")
         extended = pattern or (scene and row.get("soundLesson") is True)
         expected = fields | LESSON_FIELDS if extended else fields
         if (len(c) != 1 or set(row) != expected
-                or (scene and row["cohort"] not in ("joyo", "frequent-non-joyo"))
+                or (by_cohort and row["cohort"] not in ("joyo", "frequent-non-joyo"))
                 or not all(isinstance(row[k], str) and row[k].strip() for k in (
                     "reviewer", "rationale", "word", "reading", "targetReading", "dictionaryReading"))
                 or not all(isinstance(row[k], str) and re.fullmatch("[a-f0-9]{64}", row[k])
@@ -797,7 +817,22 @@ def choice_decisions(root, *, pattern=False, scene=False):
             raise ValueError(f"invalid decision for {c} in {name}")
         if extended:
             check_pattern_fields(c, row)
+    if revisited:
+        check_revisited_choices(path.parent, decisions["approved"])
     return decisions["approved"]
+
+
+def check_revisited_choices(directory, approved):
+    """An earlier hold can only be revisited at one of its exact screened locators."""
+    raw = (directory / SENSE_REVIEW).read_bytes()
+    if hashlib.sha256(raw).hexdigest() != SENSE_DIGEST:
+        raise ValueError("priority sense review digest mismatch")
+    earlier = json.loads(raw)["characters"]
+    for c, row in approved.items():
+        locator = [row["factRow"], row["entryID"], row["sense"]]
+        prior = earlier.get(c)
+        if not prior or prior["choice"] is not None or locator not in prior["locators"]:
+            raise ValueError(f"no prior hold at this sense for {c}")
 
 
 def install(conn, root):
@@ -826,14 +861,12 @@ def install(conn, root):
     result = table_examples(conn, result, data)
     check_priority_review(conn, table_decisions(root), json.loads(data)["characters"])
     conn.execute("INSERT INTO asset VALUES (?,?)", (TABLE_ASSET, data))
-    data = (root / "data/learner" / PATTERN_ASSET).read_bytes()
-    result = priority_examples(conn, result, data, pattern=True)
-    check_priority_review(conn, choice_decisions(root, pattern=True), json.loads(data)["characters"])
-    conn.execute("INSERT INTO asset VALUES (?,?)", (PATTERN_ASSET, data))
-    data = (root / "data/learner" / SCENE_ASSET).read_bytes()
-    result = priority_examples(conn, result, data, scene=True)
-    check_priority_review(conn, choice_decisions(root, scene=True), json.loads(data)["characters"])
-    conn.execute("INSERT INTO asset VALUES (?,?)", (SCENE_ASSET, data))
+    for name, options in ((PATTERN_ASSET, {"pattern": True}), (SCENE_ASSET, {"scene": True}),
+                          (REVISITED_ASSET, {"revisited": True})):
+        data = (root / "data/learner" / name).read_bytes()
+        result = priority_examples(conn, result, data, **options)
+        check_priority_review(conn, choice_decisions(root, **options), json.loads(data)["characters"])
+        conn.execute("INSERT INTO asset VALUES (?,?)", (name, data))
     return result
 
 
@@ -860,12 +893,14 @@ def verification_inputs(conn, manifest):
         FROM asset WHERE name IN ({slots})
     """, ALL_ASSETS))
     names = (MATCH_ASSET, CONTEXT_ASSET, READING_ASSET, NONJOYO_ASSET, READER_ASSET, RECALL_ASSET,
-             PRIORITY_ASSET, TABLE_ASSET, PATTERN_ASSET, SCENE_ASSET)
+             PRIORITY_ASSET, TABLE_ASSET, PATTERN_ASSET, SCENE_ASSET, REVISITED_ASSET)
     marks = ",".join("?" for _ in names)
     overlays = dict(conn.execute(f"""
         SELECT name, CASE WHEN length(data) BETWEEN 1 AND 131072 THEN data END
         FROM asset WHERE name IN ({marks})
     """, names))
+    if (REVISITED_ASSET in overlays) != (REVISITED_COUNT in manifest):
+        raise ValueError("revisited evidence and count must occur together")
     if (SCENE_ASSET in overlays) != (SCENE_COUNT in manifest):
         raise ValueError("scene evidence and count must occur together")
     if (PATTERN_ASSET in overlays) != (PATTERN_COUNT in manifest):
@@ -943,9 +978,16 @@ def verification_inputs(conn, manifest):
         selected = priority_examples(conn, selected, overlays[SCENE_ASSET], scene=True)
         if type(manifest[SCENE_COUNT]) is not int or manifest[SCENE_COUNT] != len(selected) - previous:
             raise ValueError("incorrect scene vocabulary count")
+    if REVISITED_ASSET in overlays:
+        if SCENE_ASSET not in overlays:
+            raise ValueError("revisited vocabulary requires previous layers")
+        previous = len(selected)
+        selected = priority_examples(conn, selected, overlays[REVISITED_ASSET], revisited=True)
+        if type(manifest[REVISITED_COUNT]) is not int or manifest[REVISITED_COUNT] != len(selected) - previous:
+            raise ValueError("incorrect revisited vocabulary count")
     if NONJOYO_ASSET in overlays:
-        nonjoyo += sum(bool(row.get("priorityAddition") or row.get("patternAddition") or row.get("sceneAddition"))
-                       and row["cohort"] == "frequent-non-joyo"
+        markers = ("priorityAddition", "patternAddition", "sceneAddition", "revisitedAddition")
+        nonjoyo += sum(any(row.get(key) for key in markers) and row["cohort"] == "frequent-non-joyo"
                        for row in selected.values())
         if type(manifest[NONJOYO_COUNT]) is not int or manifest[NONJOYO_COUNT] != nonjoyo:
             raise ValueError("incorrect non-Jōyō vocabulary count")

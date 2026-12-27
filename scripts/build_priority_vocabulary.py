@@ -35,14 +35,14 @@ def check_cards(conn, rows, *, installed=False):
         raise ValueError(f"missing priority cards: {sorted(remaining)}")
 
 
-def generate(conn, facts, audit, *, proposals=False, table=False, pattern=False, scene=False):
-    if sum((proposals, table, pattern, scene)) > 1:
+def generate(conn, facts, audit, *, proposals=False, table=False, pattern=False, scene=False, revisited=False):
+    if sum((proposals, table, pattern, scene, revisited)) > 1:
         raise ValueError("choose one review packet")
     ref = vocabulary.PRIORITY_JMDICT
     refs, pairs, xml = load_inputs(facts, audit, ref)
     sources = vocabulary.TABLE_SOURCES if table else vocabulary.PRIORITY_SOURCES
-    if table or pattern or scene:
-        cards = vocabulary.choice_decisions(SELECTION.parents[2], pattern=pattern, scene=scene)
+    if table or pattern or scene or revisited:
+        cards = vocabulary.choice_decisions(SELECTION.parents[2], pattern=pattern, scene=scene, revisited=revisited)
     else:
         proposed = json.loads(SELECTION.read_bytes())
         if proposed["status"] != "pending" or proposed["reference"] != ref:
@@ -65,7 +65,8 @@ def generate(conn, facts, audit, *, proposals=False, table=False, pattern=False,
         if (revision != [(expected["priorRevision" if proposals else "storyRevision"],)]
                 or any(item[key] != expected[key] for key in ("binding", "factRow", "targetReading"))):
             raise ValueError(f"review no longer matches scene or fact row for {c}")
-    asset = (vocabulary.SCENE_ASSET if scene else vocabulary.TABLE_ASSET if table
+    asset = (vocabulary.REVISITED_ASSET if revisited else vocabulary.SCENE_ASSET if scene
+             else vocabulary.TABLE_ASSET if table
              else vocabulary.PATTERN_ASSET if pattern else vocabulary.PRIORITY_ASSET)
     installed = not proposals and conn.execute(
         "SELECT 1 FROM asset WHERE name=?", (asset,)
@@ -88,9 +89,10 @@ if __name__ == "__main__":
     parser.add_argument("--table", action="store_true", help="replay reviewed 2010 Jōyō table examples")
     parser.add_argument("--pattern", action="store_true", help="replay additional sound pattern examples")
     parser.add_argument("--scenes", action="store_true", help="replay words approved after a scene revision")
+    parser.add_argument("--revisited", action="store_true", help="replay held senses with fresh approvals")
     args = parser.parse_args()
     uri = args.learner.resolve(strict=True).as_uri() + "?mode=ro"
     with closing(sqlite3.connect(uri, uri=True)) as connection:
         result = generate(connection, args.facts, args.audit, proposals=args.proposals, table=args.table,
-                          pattern=args.pattern, scene=args.scenes)
+                          pattern=args.pattern, scene=args.scenes, revisited=args.revisited)
         print(json.dumps(result, ensure_ascii=False, indent=2) if args.proposals else serialize(result))

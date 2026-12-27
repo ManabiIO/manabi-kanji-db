@@ -248,17 +248,17 @@ Consumers of earlier snapshots should treat these three fields as optional.
 
 ### Vocabulary on the kanji card
 
-The learner build supplies 2,692 cards with a vocabulary example. Of the
-3,136 priority characters, 2,634 have examples and 502 still need one.
+The learner build supplies 2,756 cards with a vocabulary example. Of the
+3,136 priority characters, 2,698 have examples and 438 still need one.
 
 | Group | Cards with examples | Still open |
 | --- | ---: | ---: |
-| Jōyō | 2,029 of 2,136 | 107 |
-| First 1,000 frequent non-Jōyō | 605 of 1,000 | 395 |
+| Jōyō | 2,045 of 2,136 | 91 |
+| First 1,000 frequent non-Jōyō | 653 of 1,000 | 347 |
 
-Another 58 examples fall outside those two groups. Of the 502 open
-slots, 245 have a candidate awaiting editorial review, 203 fall outside
-the frequency cutoff, 14 conflict with a lesson and 40 lack a matching
+Another 58 examples fall outside those two groups. Of the 438 open
+slots, 179 have a candidate that still needs approval, 204 fall outside
+the frequency cutoff, 14 conflict with a lesson and 41 lack a matching
 pair, dictionary reading, modern sense or unique alignment. The
 [gap audit](docs/mnemonic-review.md#finding-words-for-the-remaining-cards)
 separates missing reading evidence from words that need an editorial decision.
@@ -269,8 +269,8 @@ The initial selection combines 118 inherited words, 229 compounds from sound les
 454 kun words with okurigana, 237 single-kanji words without okurigana
 and 605 examples with separate readings for both kanji.
 Three [mnemonic reviews](docs/mnemonic-review.md#checking-the-word-against-the-scene)
-replace 313 words (including 91 inherited ones), fill 249 empty slots and
-verify 27 unchanged inherited examples. These 589 choices and the 587
+replace 418 spelling and reading pairs (including 91 inherited ones),
+fill 249 empty slots and verify 30 unchanged pairs. These 697 choices and the 587
 non-Jōyō additions cite the exact approved story revision and its selected
 meaning. The [priority review](data/coverage/priority-review-2026-12-26.json)
 fills 134 more slots, including 51 where the word must also demonstrate the
@@ -285,7 +285,10 @@ A [review of 35 revised stories](docs/mnemonic-review.md#matching-revised-scenes
 adds 29 examples and renews three existing choices. Ten of the new
 examples also illustrate the reading of a sound component. For example,
 油 pairs a squeaky hinge with 潤滑油（じゅんかつゆ）, lubricating oil.
-All 2,692 examples have
+A [follow-up review](docs/mnemonic-review.md#revisiting-held-senses-without-changing-a-lesson)
+fills 64 slots with words previously held back. For example, 慕 now
+shows a dancer the narrator longs for, giving 恋慕（れんぼ）a romantic context.
+All 2,756 examples have
 a JMdict entry and sense and an aligned reading for the target character.
 For example, 空 shows 空（から）for the empty space carved in a rock.
 The evidence records the dictionary sense. Reader receives the spelling and reading.
@@ -324,9 +327,9 @@ explicitly withhold a sound suggestion. The `binding` field is the SHA-256
 of the compact UTF-8 JSON array of reference ID, selector and story text
 revision. Recheck the word against the scene before renewing a binding.
 
-The manifest counts 660 new slots in `nonJoyoCardVocabularyAdditions`,
-including 53 from the priority review and 20 from the revised stories.
-Those 20 also count toward the 29 `reviewedSceneExamples`. The three earlier
+The manifest counts 708 new slots in `nonJoyoCardVocabularyAdditions`,
+including 53 from the priority review, 20 of the 29 `reviewedSceneExamples`
+and 48 of the 64 `reviewedRevisitedExamples`. The three earlier
 non-Jōyō slots (桐, 躾 and 辻) are among the 118 inherited words.
 These counts exclude all inherited slots.
 
@@ -343,6 +346,7 @@ python -m scripts.build_priority_vocabulary LEARNER.sqlite japanese-reading-fact
 python -m scripts.build_priority_vocabulary LEARNER.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz --table | cmp - data/learner/card-vocabulary-joyo-table.json
 python -m scripts.build_priority_vocabulary LEARNER.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz --pattern | cmp - data/learner/card-vocabulary-sound-pattern.json
 python -m scripts.build_priority_vocabulary LEARNER.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz --scenes | cmp - data/learner/card-vocabulary-scenes.json
+python -m scripts.build_priority_vocabulary LEARNER.sqlite japanese-reading-facts.json.gz JMdict_e-2026-12-25.gz --revisited | cmp - data/learner/card-vocabulary-revisited.json
 ```
 
 #### On readings in compounds
