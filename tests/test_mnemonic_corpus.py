@@ -1356,8 +1356,8 @@ class CorpusScreenTests(unittest.TestCase):
         self.assertIsInstance(selections, list)
         self.assertGreaterEqual(
             len(selections),
-            1976,
-            f"semantic-component-selections.json regressed below 1976 items: {len(selections)}",
+            2095,
+            f"semantic-component-selections.json regressed below 2095 items: {len(selections)}",
         )
 
     def test_story_stroke_binding_and_chunking_floor(self):
