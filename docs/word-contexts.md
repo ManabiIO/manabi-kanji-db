@@ -31,6 +31,22 @@ company or organization. Absence of a flag is no frequency guarantee.
 The current selection includes 86 usually-kana entries, 24 rare spellings
 and eight older spellings. Categories overlap.
 
+## Another spelling for the same word
+
+Keep the rare or older form visible when it contains the character the
+reader is learning. Use `word_context_spelling` alongside it. For example,
+show “Also written 醤油” beside 醬油（しょうゆ）. The 27 rows with
+`kind='spelling'` give another written form without a JMdict spelling
+warning. The five rows with `kind='kana'` give the selected reading as a
+written form, such as において for に於いて, when the sense explicitly
+carries `usually-kana`. Keep that flag even when the alternative contains
+kanji, as with 蝦 and 海老.
+
+A spelling link makes no frequency comparison. Never apply it to a whole
+character inventory. For instance 斃れる and 倒れる share the reading
+たおれる in the cited sense of dying. In another context, 倒れる can simply
+mean falling over.
+
 ## Evidence and review
 
 Edit the literal's record in `data/coverage/word-contexts-*.yaml`.
@@ -65,7 +81,17 @@ digest in `kanjidb/word_context.py`. The digest covers the ordered JSON
 serialization of all reviewed rows, including the date. Inspect the
 changed rows before accepting the new digest. Re-run the source replay.
 
-Qualification with `verify-learner --require-word-contexts` checks both
+For a spelling change, edit `data/coverage/word-spellings.yaml`. Bind
+`contextRevision` to the reviewed word's revision and retain the exact
+JMdict citation through that parent. The replay checks the alternate
+against both reading and sense restrictions. It also checks these
+restrictions on lookup keys. Obtain an independent review of the spelling
+in this sense and update the rationale, reviewer and date. The spelling
+approval digest covers the complete sorted JSON document using
+`json.dumps(doc, ensure_ascii=False, sort_keys=True).encode()`. Review
+the diff before accepting a new digest.
+
+Qualification with `verify-learner --require-word-contexts --require-word-spellings` checks both
 the table and the compressed cards. Exactly one path must cover each
 requested scalar. `scripts.audit_priority_gaps` keeps its aligned reading
 worklist and reports the extra counts under `contextCounts` and
@@ -88,3 +114,43 @@ concrete size contrast. This review kept it. For 轡 the two independent
 thread groups now hitch a toy car to the bit. These comparisons inform
 editorial choices only. The source of each visual binding remains its
 versioned Japanese structure.
+
+## Follow-up story review
+
+The next review covered 435 stories from the
+[December 27 snapshot](https://github.com/ManabiIO/manabi-kanji-db/releases/tag/snapshot-e0cfac63b33423200457553c9808a81410840052).
+Start with the 71 stories whose target reference does not begin with
+`kanjidic2-`, plus 境, 逓, 榴 and 汰. Exclude these from the two requested
+cohorts above. With Python's `random.Random(0xe0cfac63)`, draw 180 from
+the remaining sorted Jōyō literals and then 180 from the remaining sorted
+non-Jōyō literals. For the public comparison, reset the generator to that
+seed and draw 12 from each sorted sample in the same order.
+
+The draw was 覆渋償且郷兼千否可村謙萎 and 亮倶筐喋涜謗吊炙壕燭茫焉.
+We could inspect 13 WaniKani lessons and ten KanjiDamage lessons. The
+first three Koohii pages in each group required sign-in. The comparison
+looked at which shapes authors chose to name and whether their cues could
+be recalled as a scene. No outside story text entered the dataset. This
+was an editorial comparison without learner retention measurements.
+
+* [WaniKani](https://www.wanikani.com/kanji/%E6%B8%8B) and
+  [KanjiDamage](https://www.kanjidamage.com/kanji/1649-bitter-flavor-%E6%B8%8B)
+  both use a stop cue for 渋. Here, the drinker stops because astringent tea
+  puckers their lips. Ice and water play different parts in that experience.
+* For 償, [KanjiDamage](https://www.kanjidamage.com/kanji/1629-compensate-for-%E5%84%9F)
+  also uses a person and a prize. [WaniKani](https://www.wanikani.com/kanji/%E5%84%9F)
+  gives the person a more specific role. Our revision makes the prize
+  something the person can offer to replace the meal they spoiled.
+* [WaniKani's 兼](https://www.wanikani.com/kanji/%E5%85%BC) uses one
+  visual cue. Our structure has two independent poles. They get different
+  jobs during simultaneous tent pitching. In contrast, the two pieces of
+  丁 around the mouth in 可 still stand for a single city block.
+
+The review changed 158 scenes, including 81 Jōyō, 72 of the first
+1,000 non-Jōyō and five others. A distinct agent reviewed each accepted
+revision against its target sense and the existing occurrence bindings.
+The edits preserve the target selectors and vocabulary examples. For
+instance, the new birthmark story for 痣 has a patient show a birthmark
+to a nurse during a visit for an illness. It avoids suggesting that an
+illness caused the birthmark. The cork in 膣 supports an anatomical model.
+It no longer represents a physical obstruction.

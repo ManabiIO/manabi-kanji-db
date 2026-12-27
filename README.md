@@ -274,6 +274,20 @@ For a `dictionary-redirect`, show the dictionary headword, such as 写真 for
 a Japanese reading and a Nipponica citation. Older snapshots may lack this table.
 The research SQLite uses `literal` in place of `scalar`.
 
+For all 24 rare and eight older spellings, the optional
+`word_context_spelling` table adds a way to recognize the same word.
+For instance, 廣告 and 広告 both read こうこく and mean “advertisement”.
+Keep the original card and its usage warning. The link applies to this
+word and sense only.
+
+```sql
+SELECT c.word, c.reading, c.gloss, c.usage_json, s.kind, s.form
+FROM word_context AS c
+LEFT JOIN word_context_spelling AS s
+  ON s.scalar = c.scalar AND s.context_revision = c.revision
+WHERE c.scalar = unicode('廣');
+```
+
 The [recognition review](docs/word-contexts.md) explains the spelling cautions,
 editorial review and archive replay. The [gap audit](docs/mnemonic-review.md#finding-words-for-the-remaining-cards)
 still reports the 438 characters without aligned examples. It also counts

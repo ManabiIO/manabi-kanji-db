@@ -4,6 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import unicodedata
 
 from . import yamlio
 
@@ -52,6 +53,13 @@ def kind(item):
     return "dictionary-redirect" if item["lookupKey"] else "whole-word"
 
 
+def reviewer_id(name):
+    """Compare attributed agent paths independently of display names and layout."""
+    name = " ".join(name.casefold().split())
+    path = re.search(r"(?<!\w)/root(?:/[\w.-]+)*(?![\w/.-])", name)
+    return path.group() if path else name
+
+
 def validate_choice(c, item):
     if not isinstance(item, dict) or set(item) != FIELDS or len(c) != 1:
         raise ValueError(f"{c}: expected one literal and exact word context fields")
@@ -64,7 +72,7 @@ def validate_choice(c, item):
     if item["authorType"] not in ("agent", "project") or (item["authorType"] == "project") != (
             item["author"] == "JMdict contributors" and item["reference"] == JMDICT):
         raise ValueError(f"{c}: unsupported context author")
-    if item["author"].casefold() == item["reviewer"].casefold():
+    if reviewer_id(item["author"]) == reviewer_id(item["reviewer"]):
         raise ValueError(f"{c}: independent review required")
     tags = item["usage"]
     if (not isinstance(tags, list) or not all(isinstance(t, str) and t in TAGS.values() for t in tags)
@@ -122,6 +130,7 @@ def validate(root, refs, characters):
     rows = research_rows(root)
     if not rows:
         return
+    load_spellings(root, rows)
     for key, pin in REFERENCES.items():
         ref = refs.get(key, {})
         if tuple(ref.get(k) for k in ("source", "url", "revision", "snapshotHash")) != pin:
@@ -168,7 +177,10 @@ INSERT = "INSERT INTO word_context VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)"
 def install(conn, review):
     conn.executemany(INSERT, ((ord(c), *row) for c, *row in review.execute(
         "SELECT * FROM word_context ORDER BY literal")))
-    return counts(conn)
+    conn.executemany(SPELLING_INSERT, ((ord(c), *row) for c, *row in review.execute(
+        "SELECT * FROM word_context_spelling ORDER BY literal")))
+    total, = conn.execute("SELECT count(*) FROM word_context_spelling").fetchone()
+    return counts(conn) | {SPELLING_COUNT: total}
 
 
 def counts(conn):
@@ -192,12 +204,117 @@ def verify(conn, root, *, required=False):
 
 def verify_coverage(conn, examples):
     """Check the disjoint union against the actual decoded cards, not a historical gap list."""
-    requested = {chr(scalar) for scalar, in conn.execute("""
-        SELECT scalar FROM learner_priority_character
-        WHERE (cohort='joyo' AND cohort_position BETWEEN 1 AND 2136)
-           OR (cohort='frequent-non-joyo' AND cohort_position BETWEEN 1 AND 1000)
-    """)}
+    requested = set()
+    for cohort, size in (("joyo", 2136), ("frequent-non-joyo", 1000)):
+        entries = conn.execute("""
+            SELECT scalar,cohort_position FROM learner_priority_character
+            WHERE cohort=? AND cohort_position BETWEEN 1 AND ? ORDER BY cohort_position
+        """, (cohort, size)).fetchall()
+        if [rank for _, rank in entries] != list(range(1, size + 1)):
+            raise ValueError(f"incomplete or overlapping {cohort} vocabulary ranks")
+        requested.update(chr(scalar) for scalar, _ in entries)
     contexts = {chr(scalar) for scalar, in conn.execute("SELECT scalar FROM word_context")}
     differences = (requested - examples) ^ contexts
     if len(requested) != 3136 or differences:
         raise ValueError(f"priority vocabulary incomplete or overlapping: {sorted(differences)}")
+
+
+# Spellings are a separate, optional projection in older learner snapshots.
+# Their citation and sense come from the exact word context named by contextRevision.
+SPELLING_SHA256 = "065b1a4515712e7a7f4ddff8ccb68f1c254496f9059f9bf346e9c168d3c56082"
+SPELLING_COUNT = "alternateWordSpellings"
+SPELLING_HEADER = HEADER | {"author": "JMdict contributors", "authorType": "project", "reference": JMDICT}
+
+
+def spelling_subjects(rows):
+    return {c for c, row in rows.items() if {"rare-spelling", "old-spelling"}.intersection(row["usage"])}
+
+
+def validate_spelling(c, item, context):
+    if (not isinstance(item, dict) or set(item) != {"form", "kind", "contextRevision", "rationale", "reviewer", "reviewedAt"}
+            or context["reference"] != JMDICT or kind(context) != "whole-word"
+            or not {"rare-spelling", "old-spelling"}.intersection(context["usage"])):
+        raise ValueError(f"{c}: invalid spelling fields or ineligible word")
+    if item["contextRevision"] != context["revision"]:
+        raise ValueError(f"{c}: stale context revision")
+    for field in ("reviewer", "rationale", "reviewedAt"):
+        value = item[field]
+        if not isinstance(value, str) or not value or value.strip() != value or not value.isprintable():
+            raise ValueError(f"{c}: invalid {field}")
+    if reviewer_id(item["reviewer"]) == reviewer_id(SPELLING_HEADER["author"]):
+        raise ValueError(f"{c}: independent spelling review required")
+    if date.fromisoformat(item["reviewedAt"]).isoformat() != item["reviewedAt"]:
+        raise ValueError(f"{c}: expected YYYY-MM-DD")
+    form = item["form"]
+    if item["kind"] == "kana":
+        if form != context["reading"] or "usually-kana" not in context["usage"]:
+            raise ValueError(f"{c}: kana requires the selected reading and a usually-kana sense")
+    else:
+        non_kana = re.sub("[ぁ-ゖァ-ヶー々]", "", form) if isinstance(form, str) else ""
+        if (item["kind"] != "spelling" or form == context["word"] or not non_kana
+                or not all(unicodedata.name(ch, "").startswith("CJK UNIFIED IDEOGRAPH-") for ch in non_kana)):
+            raise ValueError(f"{c}: invalid alternate spelling")
+
+
+def load_spellings(root, contexts):
+    if not contexts:
+        return {}
+    path = root / DIRECTORY / "word-spellings.yaml"
+    if not path.is_file():
+        raise ValueError(f"{path}: missing spelling reviews")
+    doc = yamlio.load(path)
+    if (not isinstance(doc, dict) or doc.keys() != SPELLING_HEADER.keys() | {"items"}
+            or any(doc[k] != val for k, val in SPELLING_HEADER.items())
+            or not isinstance(doc["items"], dict)):
+        raise ValueError(f"{path}: invalid spelling header")
+    expected = spelling_subjects(contexts)
+    if expected != doc["items"].keys():
+        raise ValueError(f"{path}: spelling review mismatch for {sorted(expected ^ doc['items'].keys())}")
+    for c, item in doc["items"].items():
+        try:
+            validate_spelling(c, item, contexts[c])
+        except ValueError as exc:
+            raise ValueError(f"{path}: {exc}") from exc
+    digest = hashlib.sha256(json.dumps(doc, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+    if digest != SPELLING_SHA256:
+        raise ValueError(f"{path}: spelling approvals differ from reviewed set: {digest}")
+    return doc["items"]
+
+
+def spelling_schema(*, learner=False):
+    key, dtype = ("scalar", "INTEGER") if learner else ("literal", "TEXT")
+    return f"""
+CREATE UNIQUE INDEX word_context_identity_revision ON word_context({key},revision);
+CREATE TABLE word_context_spelling(
+  {key} {dtype} PRIMARY KEY,
+  kind TEXT NOT NULL CHECK(kind IN ('spelling','kana')),
+  form TEXT NOT NULL, context_revision TEXT NOT NULL,
+  author TEXT NOT NULL, author_type TEXT NOT NULL, reviewer TEXT NOT NULL, reviewer_type TEXT NOT NULL,
+  reviewed_at TEXT NOT NULL, rationale TEXT NOT NULL, CHECK(author<>reviewer),
+  FOREIGN KEY ({key},context_revision) REFERENCES word_context({key},revision)
+) STRICT;
+CREATE INDEX word_context_by_spelling ON word_context_spelling(form);
+"""
+
+
+SPELLING_INSERT = "INSERT INTO word_context_spelling VALUES (?,?,?,?,?,?,?,?,?,?)"
+
+
+def spelling_projection(rows, *, learner):
+    for c, item in sorted(rows.items()):
+        yield (ord(c) if learner else c, item["kind"], item["form"], item["contextRevision"],
+               SPELLING_HEADER["author"], SPELLING_HEADER["authorType"], item["reviewer"],
+               SPELLING_HEADER["reviewerType"], item["reviewedAt"], item["rationale"])
+
+
+def verify_spellings(conn, root, *, required=False):
+    table = conn.execute("SELECT type FROM sqlite_schema WHERE name='word_context_spelling'").fetchone()
+    if not table and not required:
+        return {}
+    if table != ("table",):
+        raise ValueError("missing word context spelling table")
+    rows = load_spellings(root, load(root))
+    actual = conn.execute("SELECT * FROM word_context_spelling ORDER BY scalar").fetchall()
+    if actual != list(spelling_projection(rows, learner=True)):
+        raise ValueError("learner spelling choices differ from reviewed set")
+    return {SPELLING_COUNT: len(rows)}
