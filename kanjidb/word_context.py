@@ -110,12 +110,23 @@ def load(root):
     return rows
 
 
+def research_rows(root):
+    # Standalone research extracts may omit both the coverage and learner collections.
+    # Once either is present, require the entire pinned review, even for an empty directory.
+    if not (root / DIRECTORY).exists() and not (root / "data/learner").exists():
+        return {}
+    return load(root)
+
+
 def validate(root, refs, characters):
+    rows = research_rows(root)
+    if not rows:
+        return
     for key, pin in REFERENCES.items():
         ref = refs.get(key, {})
         if tuple(ref.get(k) for k in ("source", "url", "revision", "snapshotHash")) != pin:
             raise ValueError(f"{key}: word context reference differs from pinned edition")
-    unknown = load(root).keys() - characters
+    unknown = rows.keys() - characters
     if unknown:
         raise ValueError(f"word context outside character inventory: {sorted(unknown)}")
 

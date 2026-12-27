@@ -2,6 +2,7 @@
 from copy import deepcopy
 from pathlib import Path
 import sqlite3
+import tempfile
 import unittest
 import xml.etree.ElementTree as ET
 
@@ -16,6 +17,20 @@ class RecognitionTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.rows = wc.load(ROOT)
+
+    def test_partial_research_extracts_and_missing_production_batches(self):
+        with tempfile.TemporaryDirectory() as work:
+            root = Path(work)
+            wc.validate(root, {}, set())
+            self.assertEqual(wc.research_rows(root), {})
+            with self.assertRaisesRegex(ValueError, "approvals"):
+                wc.load(root)
+            (root / "data/learner").mkdir(parents=True)
+            with self.assertRaisesRegex(ValueError, "approvals"):
+                wc.validate(root, {}, set())
+            (root / wc.DIRECTORY).mkdir()
+            with self.assertRaisesRegex(ValueError, "approvals"):
+                wc.research_rows(root)
 
     def test_exact_word_and_non_bmp_identity(self):
         for c in "珈琲":

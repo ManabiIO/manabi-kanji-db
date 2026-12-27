@@ -624,7 +624,7 @@ def build(root: Path, output: Path) -> str:
                 ))
             for item in chars:
                 conn.execute("INSERT INTO character VALUES (?,?,?,?,?)", (item["literal"], item["codepoint"], item["source"], item["revision"], item["reference"]))
-            conn.executemany(word_context.INSERT, word_context.projection(word_context.load(root), learner=False))
+            conn.executemany(word_context.INSERT, word_context.projection(word_context.research_rows(root), learner=False))
             for item in components:
                 conn.execute("INSERT INTO component VALUES (?,?,?,?,?,?)", (item["id"], item["form"], item["kind"], item["source"], item["revision"], item["reference"]))
             for item in structures:
