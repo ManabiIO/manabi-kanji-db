@@ -1336,8 +1336,8 @@ class CorpusScreenTests(unittest.TestCase):
         self.assertIsInstance(selections, list)
         self.assertGreaterEqual(
             len(selections),
-            1705,
-            f"semantic-component-selections.json regressed below 1705 items: {len(selections)}",
+            1976,
+            f"semantic-component-selections.json regressed below 1976 items: {len(selections)}",
         )
 
     def test_story_stroke_binding_and_chunking_floor(self):
@@ -1401,6 +1401,6 @@ class CorpusScreenTests(unittest.TestCase):
         )
         self.assertGreaterEqual(
             total,
-            693,
-            f"combined curated mnemonic vocabulary overlay count regressed below 693: {total}",
+            697,
+            f"combined curated mnemonic vocabulary overlay count regressed below 697: {total}",
         )
