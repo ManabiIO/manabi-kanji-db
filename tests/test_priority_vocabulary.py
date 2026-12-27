@@ -77,6 +77,8 @@ PATTERN_RAW = (ROOT / "data/learner" / v.PATTERN_ASSET).read_bytes()
 PATTERNS = json.loads(PATTERN_RAW)["characters"]
 SCENE_RAW = (ROOT / "data/learner" / v.SCENE_ASSET).read_bytes()
 SCENES = json.loads(SCENE_RAW)["characters"]
+REVISITED_RAW = (ROOT / "data/learner" / v.REVISITED_ASSET).read_bytes()
+REVISITED = json.loads(REVISITED_RAW)["characters"]
 
 
 class ReviewedExamples(unittest.TestCase):
@@ -99,7 +101,7 @@ class ReviewedExamples(unittest.TestCase):
         for ref, digest in (DATA["sources"] | json.loads(TABLE_RAW)["sources"]).items():
             db.execute("INSERT INTO source VALUES (?,?)", (ref, digest))
             db.execute("INSERT INTO reference VALUES (?,?,?)", (ref, ref, digest))
-        for c, row in (WORDS | TABLE | PATTERNS | SCENES).items():
+        for c, row in (WORDS | TABLE | PATTERNS | SCENES | REVISITED).items():
             claim = yamlio.load(ROOT / f"content/stories/en/story-en-u{ord(c):x}.yaml")
             story = claim["story"]
             db.execute("INSERT INTO story VALUES (?,?,?,1,?)",
@@ -284,6 +286,78 @@ class ReviewedExamples(unittest.TestCase):
                 with patch.object(v, "SCENE_SHA256", hashlib.sha256(raw).hexdigest()), self.assertRaises(ValueError):
                     v.priority_examples(self.db, {}, raw, scene=True)
 
+    def test_revisited_senses_preserve_the_lesson_and_exact_prior_locator(self):
+        chosen = v.choice_decisions(ROOT, revisited=True)
+        rows = v.priority_examples(self.db, {}, REVISITED_RAW, revisited=True)
+        v.check_priority_review(self.db, chosen, rows)
+        self.assertFalse(rows.keys() & (WORDS.keys() | TABLE.keys() | PATTERNS.keys() | SCENES.keys()))
+        self.assertEqual((rows["慕"]["word"], rows["慕"]["reading"]), ("恋慕", "れんぼ"))
+        self.assertEqual((rows["蓮"]["word"], rows["蓮"]["sense"]), ("紅蓮", 2))
+        self.assertEqual((rows["蓑"]["word"], rows["蓑"]["sense"]), ("隠れ蓑", 3))
+        self.assertNotIn("翠", rows)
+        self.assertNotIn("呷", rows)
+        for c, row in rows.items():
+            self.assertTrue(row["revisitedAddition"])
+            self.assertFalse(v.LESSON_FIELDS.intersection(row))
+            claim = yamlio.load(ROOT / f"content/stories/en/story-en-u{ord(c):x}.yaml")
+            self.assertNotEqual(claim["author"]["name"], chosen[c]["reviewer"])
+            self.assertEqual(claim["revision"], chosen[c]["storyRevision"])
+        with patch.dict(chosen["蓮"], {"sense": 99}):
+            with self.assertRaisesRegex(ValueError, "no prior hold"):
+                v.check_revisited_choices(ROOT / "data/coverage", chosen)
+            with self.assertRaisesRegex(ValueError, "stale"):
+                v.check_priority_review(self.db, chosen, rows)
+        with patch.object(v, "SENSE_DIGEST", "0" * 64), self.assertRaisesRegex(ValueError, "digest"):
+            v.choice_decisions(ROOT, revisited=True)
+        with self.assertRaisesRegex(ValueError, "vacant"):
+            v.priority_examples(self.db, {"慕": {}}, REVISITED_RAW, revisited=True)
+        with self.assertRaisesRegex(ValueError, "choose one"):
+            build.generate(self.db, None, None, revisited=True, scene=True)
+        for key, value in (("soundGroup", "kvg:06155-g1"), ("previous", ["慕う", "したう"]),
+                           ("lessonPair", ["恋慕", "れんぼ"]), ("retained", True)):
+            with self.subTest(field=key):
+                data = json.loads(REVISITED_RAW)
+                data["characters"]["慕"][key] = value
+                raw = json.dumps(data).encode()
+                with patch.object(v, "REVISITED_SHA256", hashlib.sha256(raw).hexdigest()):
+                    with self.assertRaisesRegex(ValueError, "unexpected revisited"):
+                        v.priority_examples(self.db, {}, raw, revisited=True)
+
+    def test_revisited_review_accounts_for_the_original_245_cards(self):
+        directory = ROOT / "data/coverage"
+        report = json.loads((directory / "revisited-review-5c1aade2.json").read_bytes())
+        prior = json.loads((directory / v.SENSE_REVIEW).read_bytes())["characters"]
+        decisions = report["characters"]
+        pending = report["withoutNewApproval"]
+        self.assertEqual(report["reference"], v.PRIORITY_JMDICT)
+        self.assertEqual(len(decisions), 86)
+        self.assertEqual(len(decisions) + len(pending), report["screened"])
+        self.assertEqual(len(decisions.keys() | set(pending)), 245)
+        for c in decisions.keys() | set(pending):
+            self.assertIsNone(prior[c]["choice"])
+        for c, row in decisions.items():
+            self.assertNotEqual(row["priorRevision"], row["approvedRevision"])
+            if row["example"] == "withheld":
+                self.assertTrue(row["reason"].strip())
+                self.assertNotIn("locator", row)
+            else:
+                self.assertEqual(row["example"], "added")
+                item = REVISITED[c]
+                self.assertEqual(row["locator"], [item["factRow"], item["entryID"], item["sense"]])
+                self.assertIn(row["locator"], prior[c]["locators"])
+
+    def test_existing_lesson_requires_its_own_example(self):
+        row = REVISITED["慕"]
+        self.assertTrue(row["soundLesson"])
+        pair = dict(word=row["word"], reading=row["reading"])
+        rel = dict(defaultReading="ボ", usefulExamples=[pair | {"kanjiReading": "ぼ"}])
+        card = dict(character="慕", components=[dict(roles=["Sound"], readingRelationship=rel)])
+        self.assertEqual(v.example(card, row), pair)
+        for change in ({"word": "別"}, {"reading": "こいしたう"}, {"kanjiReading": "した"}):
+            with patch.dict(rel["usefulExamples"][0], change), self.assertRaises(ValueError):
+                v.example(card, row)
+        self.assertEqual(rel["usefulExamples"], [pair | {"kanjiReading": "ぼ"}])
+
     def test_pattern_projection_requires_the_same_group_span_and_global_rank(self):
         c, row = "溶", PATTERNS["溶"]
         group, shape, rt = row["soundGroup"], row["soundShape"], row["targetReading"]
@@ -365,7 +439,7 @@ class ReviewedExamples(unittest.TestCase):
         # Projected pattern examples require an existing donor readingPattern.
         # Replacing its lesson with a compact claim would remove that evidence.
         self.assertFalse((PATTERNS.keys() | SCENES.keys()) & lessons.keys())
-        for asset in (v.PRIORITY_ASSET, v.TABLE_ASSET, v.READER_ASSET, v.NONJOYO_ASSET):
+        for asset in (v.PRIORITY_ASSET, v.TABLE_ASSET, v.READER_ASSET, v.NONJOYO_ASSET, v.REVISITED_ASSET):
             words = json.loads((ROOT / "data/learner" / asset).read_bytes())["characters"]
             for c in sorted(lessons.keys() & words.keys()):
                 with self.subTest(asset=asset, character=c):
@@ -497,7 +571,14 @@ class ReviewedExamples(unittest.TestCase):
             meta[v.SCENE_COUNT] = len(SCENES)
             meta[v.NONJOYO_COUNT] += sum(i["cohort"] == "frequent-non-joyo" for i in SCENES.values())
             self.assertEqual(v.verification_inputs(db, meta).keys(), verified.keys() | SCENES.keys())
-            for change in ({v.SCENE_COUNT: True}, {v.SCENE_COUNT: len(SCENES) - 1},
+            db.execute("INSERT INTO asset VALUES (?,?)", (v.REVISITED_ASSET, REVISITED_RAW))
+            with self.assertRaisesRegex(ValueError, "occur together"):
+                v.verification_inputs(db, meta)
+            meta[v.REVISITED_COUNT] = len(REVISITED)
+            meta[v.NONJOYO_COUNT] += sum(i["cohort"] == "frequent-non-joyo" for i in REVISITED.values())
+            self.assertEqual(v.verification_inputs(db, meta).keys(), verified.keys() | SCENES.keys() | REVISITED.keys())
+            for change in ({v.REVISITED_COUNT: True}, {v.REVISITED_COUNT: len(REVISITED) - 1},
+                           {v.SCENE_COUNT: True}, {v.SCENE_COUNT: len(SCENES) - 1},
                            {v.PATTERN_COUNT: True}, {v.PATTERN_COUNT: len(PATTERNS) - 1},
                            {v.PRIORITY_COUNT: True}, {v.PRIORITY_COUNT: len(WORDS) - 1}, {v.NONJOYO_COUNT: 1}):
                 with self.assertRaisesRegex(ValueError, "count"):

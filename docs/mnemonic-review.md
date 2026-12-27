@@ -260,6 +260,69 @@ visible cues only. No competitor stories entered the collection.
   烏. A single stolen fry gets the whole flock scrambling. That gives
   the learner a picture for the disorder in 烏合の衆.
 
+### Revisiting held senses without changing a lesson
+
+The [5c1aade2 snapshot](https://github.com/ManabiIO/manabi-kanji-db/releases/tag/snapshot-5c1aade286efbc1608700fc4f5ff22fe286a6383)
+had 245 empty vocabulary slots with at least one ranked candidate.
+The [review record](../data/coverage/revisited-review-5c1aade2.json)
+accounts for all 245. An agent other than the author approved 86 revised
+stories, including 64 with a [new word](../data/coverage/revisited-choices.yaml).
+The other 22 stories keep their vocabulary slots open. The remaining
+159 characters have no new approval from this review.
+
+Rerunning the audit after [the new component lessons](https://github.com/ManabiIO/manabi-kanji-db/pull/167)
+leaves 179 ranked candidates. Two of the earlier 245, 撥 and 葵, now
+need examples that also match ハツ and キ. Their matching words
+撥弦楽器 and 葵花 fall outside the ranking cutoff. The word for 廣
+also changed screening categories. Its lesson still uses 廣告, but we
+found no eligible modern pair for the card under the current rules.
+
+The earlier decision remains in the [sense review](../data/coverage/priority-senses-3b12ec41.json).
+For each new word, follow the one-based reading fact row, JMdict entry
+and one-based sense back to its earlier hold. Check the story, spelling
+and reading together. The learner sees the spelling and reading without
+a sense number. An exact locator can still leave a learner guessing.
+
+| Card | Decision | What changed |
+| --- | --- | --- |
+| 慕 | 恋慕（れんぼ） | At dusk the narrator longs for the dancer who stole their heart. The earlier longing for family missed the romantic sense. |
+| 紀 | 世紀（せいき） | Thread binds a hundred years of diaries. The chronicle now covers a century. |
+| 昂 | 昂揚（こうよう） | The reader breaks the letter’s seal and learns of an acceptance. Their spirits rise. |
+| 蓑 | 隠れ蓑（かくれみの） | The raincoat makes its wearer invisible. Sense 3 supplies this particular garment. |
+| 翠 | Withhold 翡翠（ひすい） | The story shows a kingfisher. The same spelling and reading can lead the learner to jade. |
+| 羹 | Withhold 羊羹（ようかん） | The dessert would distract from the hot soup. |
+
+For the 26 words with a sound lesson, the existing component example
+must already supply the exact spelling, reading and kana aligned to
+the character. The remaining 38 words require a card eligible for a
+general example or a meaning card that withholds pronunciation.
+Neither route adds a reading to a component. Replay with
+[`build_priority_vocabulary --revisited`](../README.md#frequent-non-jōyō-examples).
+A new approval must cite the story revision and binding. Recheck both
+when a contributor edits the scene.
+
+#### Comparing cues on the open cards
+
+Using one Python `Random("manabi-5c1aade2-review")` instance, call
+`sample(sorted(characters), 12)` on the Jōyō portion of the original
+245, then the frequent non-Jōyō portion. The samples were 嫁諧慕混般梗何紀雌沸瞭弦
+and 傅惣戮檀几隕楚辟誅杞翡嗟. We found ten public WaniKani lessons
+and six KanjiDamage lessons. All were in the Jōyō sample. Six Koohii
+probes required sign-in. This comparison concerns cue selection only.
+
+* For 紀, [WaniKani](https://www.wanikani.com/kanji/紀) and
+  [KanjiDamage](https://www.kanjidamage.com/kanji/722-century-紀)
+  both connect string or thread to the self. A bound run of diaries
+  lets us keep those cues and show the difference between a chronicle
+  and a century.
+* For 何, [WaniKani](https://www.wanikani.com/kanji/何) uses a leader
+  and a lip ring. [KanjiDamage](https://www.kanjidamage.com/kanji/62-what-何)
+  uses a person and possibility. Our masked visitor needs permission
+  to enter. The demand for identification gives 誰何 a specific use.
+* For 沸, [WaniKani](https://www.wanikani.com/kanji/沸) uses a large
+  wave and a dollar. A kettle and a wager keep the scale small enough
+  to see the water bubbling before it boils.
+
 ### Using the official example for the exact reading
 
 The [table decisions](../data/coverage/joyo-table-choices.yaml) add 32
