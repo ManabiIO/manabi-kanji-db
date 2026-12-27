@@ -599,9 +599,9 @@ sources:
   license: CC-BY-SA
   licenseVersion: '4.0'
   licenseEvidenceURL: https://www.edrdg.org/edrdg/licence.html
-  scope: Spellings, readings, entry identifiers and sense numbers for selected Jōyō and non-Jōyō examples.
+  scope: Spellings, readings, entry and sense identifiers, usage flags and adapted English senses for selected Japanese words.
   attribution: JMdict, EDRDG and contributors; https://www.edrdg.org/edrdg/licence.html
-  modifications: Selected modern senses for ranked pairs and excluded disallowed forms and readings. No glosses copied.
+  modifications: Selected modern senses for ranked pairs. Separate whole-word contexts adapt short glosses, preserve usage cautions and use search-only forms exclusively as lookup keys.
   sourceLanguage: ja
   upstream: []
   revision: snapshot-2026-12-25
@@ -1137,13 +1137,13 @@ sources:
   license: LicenseRef-Citation-Only
   licenseVersion: reference-only
   licenseEvidenceURL: https://kotobank.jp/word/%E5%8A%89%E9%82%A6-149785
-  scope: Citation to the credited 劉氏 family-tree caption for Liu Bang; no text or illustration imported.
+  scope: Citation to the credited 劉氏 family-tree caption and headword reading for Liu Bang. No encyclopedia prose or illustrations imported.
   attribution: Shogakukan; Nipponica, 劉邦 via Kotobank.
-  modifications: Cited exact passages to support independently authored English mnemonic text.
+  modifications: Cited the surname, full name, Japanese reading and historical identification for original English text.
   sourceLanguage: ja
   upstream: []
   revision: retrieved-2026-12-04
-  acquisitionMethod: Verified the public entry and recorded its response SHA-256.
+  acquisitionMethod: Verified the public entry and recorded its response SHA-256. Later checks have individual reference hashes.
   retrievedAt: '2026-12-04T00:37:44.070Z'
 - id: wikisource-xunzi-priority
   author: Xunzi; Chinese Wikisource contributors
@@ -69379,6 +69379,26 @@ references:
   retrievedAt: '2026-12-25T20:43:09Z'
   supports:
   - "Attested spelling, reading and applicable sense for each replacement in the mnemonic recall review."
+- id: context-jmdict-2026-12-25
+  source: jmdict-e-2026-12-25-nonjoyo
+  url: https://www.edrdg.org/pub/Nihongo/JMdict_e.gz
+  externalId: JMdict_e.gz
+  locator: "data/coverage/word-contexts*.yaml per literal. entry/ent_seq=entryID, k_ele/keb=word, r_ele/reb=reading, sense[sense] (one-based), ke_inf, re_inf and misc. lookupKey, if present, is a search-only keb of the same entry."
+  revision: snapshot-2026-12-25
+  snapshotHash: 65f686bf82c1345c2f39a13100a861e44f4a843648437e6035bc2b6b73134ce4
+  retrievedAt: '2026-12-25T20:43:09Z'
+  supports:
+  - Complete word readings and adapted senses with spelling and usage restrictions. No isolated kanji readings inferred.
+- id: context-liu-bang
+  source: nipponica-priority-name
+  url: https://kotobank.jp/word/%E5%8A%89%E9%82%A6-149785
+  externalId: 日本大百科全書, 劉邦
+  locator: Nipponica heading 劉邦, kana line りゅうほう, opening identification as Han founder, and family tree caption 漢（劉氏）
+  revision: retrieved-2026-12-27
+  snapshotHash: 685538336bcafbe69f278bb6b28a1c25ad2985ef3d481a5d2bafcd9d364039d9
+  retrievedAt: '2026-12-27T06:46:51.695Z'
+  supports:
+  - Full historical name, Japanese reading and identification of Liu Bang. Citation only.
 - id: priority-jmdict-qualified-pairs
   source: jmdict-e-2026-12-25-nonjoyo
   url: https://www.edrdg.org/pub/Nihongo/JMdict_e.gz

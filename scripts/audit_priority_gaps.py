@@ -1,4 +1,4 @@
-"""Explain unfilled vocabulary slots in a released learner snapshot. Never approve words."""
+"""Explain missing aligned examples. Report independent whole-word coverage separately."""
 import argparse
 from collections import Counter, defaultdict
 from contextlib import closing
@@ -172,13 +172,21 @@ def generate(database, facts, audit, *, senses=False, patterns=False):
         if senses:
             return sense_locators(conn, gaps(conn), pairs, xml)
         rows = screen(conn, gaps(conn), pairs, xml)
+        contexts = {}
+        if conn.execute("SELECT 1 FROM sqlite_schema WHERE name='word_context' AND type='table'").fetchone():
+            contexts = {chr(scalar): kind for scalar, kind in conn.execute("SELECT scalar,kind FROM word_context")}
+            if contexts.keys() - rows.keys():
+                raise ValueError("word context overlaps an aligned example or exceeds priority scope")
         for c, row in rows.items():
+            if c in contexts:
+                row["contextKind"] = contexts[c]
             if row["reason"] == "needsReview":
                 row["binding"] = v.scene_binding(conn, c)
     with database.open("rb") as stream:
         digest = hashlib.file_digest(stream, "sha256").hexdigest()
     return dict(status="intake", learnerSHA256=digest, normalizedFactsSHA256=FACTS_SHA256,
                 sources=sources, rankLimit=RANK_LIMIT, gaps=len(rows),
+                contextCounts=dict(sorted(Counter(contexts.values()).items())), withoutEither=len(rows) - len(contexts),
                 counts={group: dict(Counter(r["reason"] for r in rows.values() if r["cohort"] == group))
                         for group in ("joyo", "frequent-non-joyo")}, characters=rows)
 

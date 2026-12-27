@@ -54,6 +54,8 @@ def main() -> int:
                                        help="require the all-dictionary CODH historical print catalogue")
     verify_learner_parser.add_argument("--require-priority-cohort", action="store_true",
                                        help="require the frozen Jōyō and frequent non-Jōyō priority index")
+    verify_learner_parser.add_argument("--require-word-contexts", action="store_true",
+                                       help="require reviewed word contexts for priority cards without aligned examples")
     verify_learner_parser.add_argument("--require-japanese-structure", action="store_true",
                                        help="require the pinned Japanese-source IDS structure index")
     args = parser.parse_args()
@@ -79,6 +81,7 @@ def main() -> int:
                 require_historical_catalogue=args.require_historical_catalogue,
                 require_priority_cohort=args.require_priority_cohort,
                 require_japanese_structure=args.require_japanese_structure,
+                require_word_contexts=args.require_word_contexts,
             )
             summary = ", ".join(f"{key}={count}" for key, count in results.items())
             print(f"qualified {args.path} sha256={args.sha256.lower()} ({summary})")

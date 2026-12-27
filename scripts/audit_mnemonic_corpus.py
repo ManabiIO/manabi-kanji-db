@@ -311,15 +311,25 @@ def screen(conn, directory):
     if after.keys() != before.keys() or not examples.keys() <= before.keys():
         raise ValueError("story and example populations do not match")
     selected = lexical_checks(conn, directory, examples, sound_readings)
+    contexts = {}
+    if conn.execute("SELECT 1 FROM sqlite_schema WHERE type='table' AND name='word_context'").fetchone():
+        contexts = {chr(k): dict(kind=kind, word=w, reading=r, gloss=g, usage=json.loads(tags))
+                    for k, kind, w, r, g, tags in conn.execute(
+                        "SELECT scalar,kind,word,reading,gloss,usage_json FROM word_context")}
+        if not contexts.keys() <= before.keys() - examples.keys():
+            raise ValueError("recognition context overlaps an example or has no story")
     records = []
     for c in sorted(before):
         record = dict(character=c, approved=before[c], example=examples.get(c))
+        if c in contexts:
+            record["wordContext"] = contexts[c]
         if c in claims:
             record["pending"] = after[c]
         if c in selected:
             record["evidence"] = selected[c]
         records.append(record)
     return dict(approved=summarize(before.values()), withCandidates=summarize(after.values()),
+                recognitionContexts=dict(sorted(Counter(x["kind"] for x in contexts.values()).items())),
                 replacements=len(claims), examples=len(examples), pinnedSenses=len(selected),
                 wholeWordOnly=len(examples) - len(selected), soundExamples=len(sound_readings),
                 distinctPairs=len({word_key(e) for e in examples.values()}), characters=records)

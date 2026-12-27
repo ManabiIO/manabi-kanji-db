@@ -33,6 +33,7 @@ class CorpusScreenTests(unittest.TestCase):
         for literal, selector, recall in (
             ("由", "経由", r"\b(via|through|by way of)\b"),
             ("呂", "music", r"\b(scale|pitch|music|notes)\b"),
+            ("劉", "劉氏", r"\bliu\b"),
             ("那", "刹那", r"\bsetsuna\b"),
             ("鎬", "cooking pot", r"\b(pot|cauldron)\b"),
             ("于", "comparison", r"\b(compar\w*|than)\b"),

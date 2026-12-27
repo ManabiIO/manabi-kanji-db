@@ -248,22 +248,37 @@ Consumers of earlier snapshots should treat these three fields as optional.
 
 ### Vocabulary on the kanji card
 
-The learner build supplies 2,756 cards with a vocabulary example. Of the
-3,136 priority characters, 2,698 have examples and 438 still need one.
+All 3,136 requested characters have an English mnemonic and a way to see
+the character in use or look up its dictionary spelling. The type matters.
 
-| Group | Cards with examples | Still open |
-| --- | ---: | ---: |
-| Jōyō | 2,045 of 2,136 | 91 |
-| First 1,000 frequent non-Jōyō | 653 of 1,000 | 347 |
+| Group | Aligned example | Whole word | Historical name | Dictionary redirect |
+| --- | ---: | ---: | ---: | ---: |
+| 2,136 Jōyō | 2,045 | 91 | 0 | 0 |
+| First 1,000 frequent non-Jōyō | 653 | 343 | 1 | 3 |
 
-Another 58 examples fall outside those two groups. Of the 438 open
-slots, 179 have a candidate that still needs approval, 204 fall outside
-the frequency cutoff, 14 conflict with a lesson and 41 lack a matching
-pair, dictionary reading, modern sense or unique alignment. The
-[gap audit](docs/mnemonic-review.md#finding-words-for-the-remaining-cards)
-separates missing reading evidence from words that need an editorial decision.
-The [sense review](docs/mnemonic-review.md#checking-alternative-senses)
-records the earlier decisions. The [table review](docs/mnemonic-review.md#using-the-official-example-for-the-exact-reading) revisits eleven of the withheld cards.
+The original `example` field remains limited to words with a supported reading
+for the individual character. Another 58 such examples fall outside the two
+groups, for 2,756 in total. For the other 438 priority cards, consumers can
+query `word_context` in the learner SQLite by Unicode scalar.
+
+```sql
+SELECT kind, word, reading, gloss, usage_json, reference_id, entry_id, sense
+FROM word_context WHERE scalar = unicode('珈');
+```
+
+Display the word, its full reading and gloss together, with the usage flags.
+For example, 珈琲（コーヒー）means coffee. Its pronunciation belongs to the
+whole word. Keep it separate from a sound lesson or a mnemonic for 珈.
+For a `dictionary-redirect`, show the dictionary headword, such as 写真 for
+眞. The search key 寫眞 only locates the entry. The historical name 劉邦 has
+a Japanese reading and a Nipponica citation. Older snapshots may lack this table.
+The research SQLite uses `literal` in place of `scalar`.
+
+The [recognition review](docs/word-contexts.md) explains the spelling cautions,
+editorial review and archive replay. The [gap audit](docs/mnemonic-review.md#finding-words-for-the-remaining-cards)
+still reports the 438 characters without aligned examples. It also counts
+those without either kind of support. The [sense review](docs/mnemonic-review.md#checking-alternative-senses)
+preserves earlier choices.
 
 The initial selection combines 118 inherited words, 229 compounds from sound lessons,
 454 kun words with okurigana, 237 single-kanji words without okurigana

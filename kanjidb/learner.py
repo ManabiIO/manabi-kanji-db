@@ -15,7 +15,7 @@ from urllib.request import urlopen
 
 from . import (
     codh_catalogue, codh_history, database, joyo_main_table, learner_explainer, learner_geometry, learner_kanjidic,
-    learner_priority, learner_provenance, learner_structure, learner_vocabulary,
+    learner_priority, learner_provenance, learner_structure, learner_vocabulary, word_context,
 )
 from .learner_metadata import (
     ASSET_NAME, COMPOUND_EVIDENCE_ASSET, project_compound_readings, release_metadata,
@@ -289,7 +289,7 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
             conn.executescript(f"PRAGMA page_size=8192; PRAGMA foreign_keys=ON; PRAGMA application_id={APPLICATION_ID}; PRAGMA user_version={SCHEMA_VERSION};")
             conn.executescript(learner_kanjidic.SCHEMA + learner_explainer.SCHEMA
                                + codh_history.SCHEMA + codh_catalogue.SCHEMA
-                               + learner_priority.SCHEMA + learner_structure.SCHEMA)
+                               + learner_priority.SCHEMA + learner_structure.SCHEMA + word_context.schema(learner=True))
             ranked_characters = set()
             literals = learner_kanjidic.import_baseline(
                 conn, paths["kanjidic2.xml.gz"], policy["records"], ranked_characters=ranked_characters
@@ -306,6 +306,7 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
             references.update(learner_vocabulary.NONJOYO_SOURCES)
             references.add(learner_vocabulary.RECALL_JMDICT)
             references.update(learner_vocabulary.PRIORITY_SOURCES)
+            references.update(word_context.REFERENCES)
             references.update(codh_catalogue.reference_ids())
             references.update((learner_priority.REFERENCE_ID, learner_structure.REFERENCE_ID))
             approved_projection(conn, review, references)
@@ -326,6 +327,7 @@ def build_learner(root: Path, output: Path, cache: Path) -> str:
             )
             info.update(inputHashes={k: pin[0] for k, pin in INPUTS.items()}, dictionaryCharacters=len(literals))
             info.update(official | historical | catalogue | priority | structure)
+            info.update(word_context.install(conn, review))
             conn.execute("INSERT INTO metadata VALUES ('explainer',?)", (compact_json(info),))
             for path in sorted((root / "source-notices").rglob("*")):
                 if path.is_file():
@@ -363,7 +365,7 @@ def verify_integrity(conn):
 def verify_optional_projections(
     conn, root, *, require_visual_names=False, require_official_joyo_examples=False,
     require_historical_references=False, require_historical_catalogue=False,
-    require_priority_cohort=False, require_japanese_structure=False,
+    require_priority_cohort=False, require_japanese_structure=False, require_word_contexts=False,
 ):
     """Check additive data when present and require each current projection on request."""
     row = conn.execute("SELECT data FROM asset WHERE name='manifest.json'").fetchone()
@@ -417,7 +419,10 @@ def verify_optional_projections(
     )
     if structure:
         learner_structure.verify_source_binding(conn)
-    counts = official | historical | catalogue | priority | structure
+    contexts = word_context.verify(
+        conn, root, required=require_word_contexts or any(key in manifest for key in word_context.COUNT_FIELDS)
+    )
+    counts = official | historical | catalogue | priority | structure | contexts
     if any(type(manifest.get(key)) is not int or manifest[key] != count for key, count in counts.items()):
         raise ValueError("learner source projection counts differ from the manifest")
     return visual | counts
@@ -426,7 +431,7 @@ def verify_optional_projections(
 def verify_learner(
     path: Path, expected_sha256: str, *, require_current_history_ids=False, require_visual_names=False,
     require_official_joyo_examples=False, require_historical_references=False, require_historical_catalogue=False,
-    require_priority_cohort=False, require_japanese_structure=False,
+    require_priority_cohort=False, require_japanese_structure=False, require_word_contexts=False,
 ) -> dict[str, int]:
     """Qualify the exact standalone file a learner will open, without writing to it."""
     if not re.fullmatch(r"[0-9a-fA-F]{64}", expected_sha256):
@@ -474,7 +479,7 @@ def verify_learner(
                 require_historical_references=require_historical_references,
                 require_historical_catalogue=require_historical_catalogue,
                 require_priority_cohort=require_priority_cohort,
-                require_japanese_structure=require_japanese_structure,
+                require_japanese_structure=require_japanese_structure, require_word_contexts=require_word_contexts,
             )
             history_projections = None
             if require_current_history_ids:
@@ -591,6 +596,7 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
 
     vocabulary = learner_vocabulary.verification_inputs(conn, manifest)
     inherited_examples = {}
+    coverage = set() if any(key in manifest for key in word_context.COUNT_FIELDS) else None
     confirmed_examples = set()
     story_fields = {"memoryAids", "unmappedMemoryAids"}
     check_stories = bool(story_fields.intersection(manifest)) or conn.execute(
@@ -631,6 +637,8 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
                 raise ValueError(f"missing learner strokes for U+{scalar:04X}")
             if strokes is not None and (not isinstance(strokes, list) or len(strokes) > MAX_EXPLAINER_STROKES):
                 raise ValueError(f"invalid learner strokes for U+{scalar:04X}: maximum {MAX_EXPLAINER_STROKES}")
+            if coverage is not None and record.get("example") is not None:
+                coverage.add(chr(scalar))
             if vocabulary is not None:
                 c = chr(scalar)
                 if c in vocabulary:
@@ -681,6 +689,8 @@ def verify_lookup_payloads(conn, *, require_strokes=False, require_generation=Fa
     if version is not None and (type(manifest.get("projectedVisualNames")) is not int
                                 or projected_names != manifest["projectedVisualNames"]):
         raise ValueError("projected visual-name count differs from the manifest")
+    if coverage is not None:
+        word_context.verify_coverage(conn, coverage)
     if vocabulary is not None:
         if confirmed_examples != vocabulary.keys():
             raise ValueError("missing card vocabulary glyph")
