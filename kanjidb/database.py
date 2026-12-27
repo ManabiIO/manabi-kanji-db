@@ -11,7 +11,7 @@ import unicodedata
 from pathlib import Path
 from typing import Any
 
-from . import codh_catalogue, codh_history, joyo_main_table
+from . import codh_catalogue, codh_history, joyo_main_table, word_context
 from .validation import (
     ValidationError, load_project, validate, need, exact_keys, nonempty, is_scalar,
     parse_reading_example_evidence,
@@ -607,7 +607,7 @@ def build(root: Path, output: Path) -> str:
     try:
         conn = sqlite3.connect(temporary)
         try:
-            conn.executescript(DDL + joyo_main_table.DDL + joyo_main_table.READING_INDEX_DDL)
+            conn.executescript(DDL + joyo_main_table.DDL + joyo_main_table.READING_INDEX_DDL + word_context.schema())
             conn.execute(f"PRAGMA user_version = {SCHEMA_VERSION}")
             conn.execute("INSERT INTO metadata VALUES (?,?)", ("schemaVersion", str(SCHEMA_VERSION)))
             conn.execute("INSERT INTO metadata VALUES (?,?)", ("inputManifest", _json(input_manifest(root))))
@@ -624,6 +624,7 @@ def build(root: Path, output: Path) -> str:
                 ))
             for item in chars:
                 conn.execute("INSERT INTO character VALUES (?,?,?,?,?)", (item["literal"], item["codepoint"], item["source"], item["revision"], item["reference"]))
+            conn.executemany(word_context.INSERT, word_context.projection(word_context.research_rows(root), learner=False))
             for item in components:
                 conn.execute("INSERT INTO component VALUES (?,?,?,?,?,?)", (item["id"], item["form"], item["kind"], item["source"], item["revision"], item["reference"]))
             for item in structures:
