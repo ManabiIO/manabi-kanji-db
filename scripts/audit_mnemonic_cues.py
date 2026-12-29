@@ -21,8 +21,12 @@ def describe_card(record, bindings, labels):
     for (group_id, form, _), (label_id, text) in zip(bindings, labels, strict=True):
         group = groups[group_id]
         covered.update(group["strokes"])
-        cues.append({"group": group_id, "form": form, "position": group["attributes"].get("position"),
-                     "labelClaim": label_id, "label": text})
+        attrs = group["attributes"]
+        cue = {"group": group_id, "form": form, "position": attrs.get("position"),
+               "labelClaim": label_id, "label": text}
+        if attrs.get("part"):
+            cue.update(part=attrs["part"], element=attrs["element"], number=attrs.get("number"))
+        cues.append(cue)
     # Compare the teaching label to the exact same group's meaning in both versions.
     for cue in cues:
         for part in record.get("components", ()):
@@ -36,19 +40,42 @@ def describe_card(record, bindings, labels):
             "unboundStrokeIDs": [stroke["id"] for i, stroke in enumerate(record["strokes"]) if i not in covered]}
 
 
+def object_cues(card):
+    """Use the first bound part of each split object for story comparisons.
+
+    Keep every group on the card for selectors, positions and role evidence.
+    Equal labels on separate whole objects or separately numbered sets still
+    count more than once. Never hide inconsistent labels across parts.
+    """
+    seen = {}
+    for cue in card["cues"]:
+        if cue.get("part"):
+            key = cue["element"], cue.get("number")
+            identity = cue["form"], cue["labelClaim"]
+            if key in seen:
+                if seen[key] != identity:
+                    raise ValueError(f"conflicting split cues for {card['character']} at {cue['group']}")
+                continue
+            seen[key] = identity
+        yield cue
+
+
 def summarize(cards, *, form=None, position=None):
     selected = []
     peers = defaultdict(list)
+    objects = 0
     for card in sorted(cards, key=lambda row: row["character"]):
         if not any((form is None or cue["form"] == form) and
                    (position is None or cue["position"] == position) for cue in card["cues"]):
             continue
         selected.append(card)
-        key = tuple((cue["form"], cue["labelClaim"]) for cue in card["cues"])
+        key = tuple((cue["form"], cue["labelClaim"]) for cue in object_cues(card))
+        objects += len(key)
         peers[key].append(card["character"])
     shared = [chars for chars in peers.values() if len(chars) > 1]
     shared.sort(key=lambda chars: (-len(chars), chars))
     return {"form": form, "position": position, "storyCount": len(selected),
+            "boundGroups": sum(len(c["cues"]) for c in selected), "cueObjects": objects,
             "boundStrokes": sum(c["boundStrokes"] for c in selected),
             "totalStrokes": sum(c["totalStrokes"] for c in selected),
             "storiesWithSharedCues": sum(map(len, shared)), "sharedSequences": shared,
@@ -81,7 +108,7 @@ def competing_cues(population, drafts, field):
     """Find the same visible forms or learner-facing words in any order, retaining repeats."""
     groups = defaultdict(list)
     for card in population:
-        key = tuple(sorted(cue[field] for cue in card["cues"]))
+        key = tuple(sorted(cue[field] for cue in object_cues(card)))
         if key:
             groups[key].append(card["character"])
     return sorted(sorted(chars) for chars in groups.values()

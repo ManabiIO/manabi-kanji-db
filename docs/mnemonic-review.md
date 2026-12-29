@@ -8,6 +8,33 @@ Start with the exact Japanese target and the visible occurrences in the learner�
 4. For a reading mnemonic, identify the exact reading and verify it against the cited Japanese source. The stories screened in this review all targeted meanings. Historical sound roles and modern Japanese readings have their own evidence.
 5. Draft from the project’s sourced cues. A reviewer can compare another course’s treatment of the same character and give a cue-level brief to a separate author. Use original wording and scenes. Record the target, occurrence IDs, exact text revision, outcome, and reviewer.
 
+## When a rewrite loses a clue
+
+In 驕 the tall horse looks down on the ponies. Refusing to share their
+bucket also suggests haughtiness, but loses the link between height and
+attitude. We kept the earlier scene. In 閉 the goat has a talent for
+undoing latches. The reader has a reason to keep the gate closed with
+a padlock.
+
+The [December 29 review](../data/coverage/mnemonic-recall-2026-12-29.json)
+sampled 180 Jōyō and 180 frequent non-Jōyō stories. A separate check of
+16 stories that use three revised visual names brought the total to
+373 distinct stories. An agent compared 68 anonymous pairs and preferred
+59 rewrites and nine originals. We restored seven originals. The record
+explains the two other decisions. These judgments concern editorial
+quality. They do not measure how much learners remember.
+
+For the first 12 draws in each cohort, we found nine exact public
+WaniKani lessons and six on KanjiDamage, all in the Jōyō draw.
+[WaniKani](https://www.wanikani.com/kanji/%E9%96%89) and
+[KanjiDamage](https://www.kanjidamage.com/kanji/587-close-store-%E9%96%89)
+both connect the gate in 閉 with a skill. For 飛,
+[one lesson](https://www.wanikani.com/kanji/%E9%A3%9B) uses a single cue
+and [the other](https://www.kanjidamage.com/kanji/1533-fly-%E9%A3%9B)
+uses several. Our measuring box gives the trapped moth something to
+fly out of. All six Koohii study links required sign-in. The comparison
+record contains only lookup results and editorial decisions.
+
 ## Repeating a random review
 
 Choose a seed before opening any cards. Keep the output with the snapshot
@@ -1146,8 +1173,21 @@ Omit the filters to include all English character stories. Omit `--summary-only`
 to see the story, ordered labels, group IDs and strokes outside the bound groups.
 Both filters apply to the same occurrence. A 月 shape keeps its displayed form
 even when its label refers to flesh. The comparison uses the ordered pairs of
-visible form and label claim ID, retaining repeated groups. It compares only
-the selected stories and counts a stroke once even when nested cues overlap.
+visible form and label claim ID. It compares only the selected stories
+and counts a stroke once even when nested cues overlap.
+
+`boundGroups` counts the exact groups. `cueObjects` counts a split shape
+once, at its first bound part. In 束 the brush leaves 木 to draw 口 and
+then returns to 木. The comparison now finds 杏 as another tree and
+mouth scene. Filters still see both parts of 木. Interleaved sets with
+different KanjiVG numbers stay separate, as do the two whole trees in 林.
+If parts of one shape cite different labels, the audit reports the conflict.
+
+Check the nickname against the highlighted shape. In 傘 each 从 group
+shows two hikers, one pair on either side of the shaft. In 朝, the box
+between crossbars on the left suggests a lamppost. In 鱗 a firework
+reflects off the fish’s scales. These are invented visual cues. Keep any
+claim about formation or meaning in its own evidence record.
 
 A shared sequence is a reason to read the scenes side by side. A distinctive
 gesture, a short stroke, or a contrast in viewpoint may already separate them.
