@@ -20,6 +20,44 @@ class MnemonicCueTests(unittest.TestCase):
         self.assertEqual(summarize([card], form="木", position="left")["storyCount"], 1)
         self.assertEqual(summarize([card], form="林", position="left")["storyCount"], 0)
 
+    def test_split_parts_compare_as_one_object_but_remain_selectable(self):
+        # Synthetic stroke IDs isolate the group boundaries. The two 木 groups
+        # of 束 surround 口 in the drawing and belong to the same tree.
+        drawing = {"character": "束", "memoryAid": "A bundle.",
+                   "groups": [
+                       {"id": "first", "attributes": {"element": "木", "part": "1"}, "strokes": [0]},
+                       {"id": "middle", "attributes": {"element": "口"}, "strokes": [1]},
+                       {"id": "last", "attributes": {"element": "木", "part": "2",
+                                                     "position": "bottom"}, "strokes": [2, 3]}],
+                   "strokes": [{"id": str(i)} for i in range(4)]}
+        tree, mouth = ("tree", "tree"), ("mouth", "mouth")
+        split = describe_card(drawing, [("first", "木", ""), ("middle", "口", ""), ("last", "木", "")],
+                              [tree, mouth, tree])
+        whole = dict(split, character="杏", cues=[{"form": "木", "labelClaim": "tree", "label": "tree"},
+                                                split["cues"][1]])
+        report = summarize([split, whole])
+        self.assertEqual(report["sharedSequences"], [sorted("杏束")])
+        self.assertEqual((report["boundGroups"], report["cueObjects"]), (5, 4))
+        self.assertEqual(competing_cues([split, whole], {"杏"}, "label"), [sorted("杏束")])
+        filtered = summarize([split], form="木", position="bottom")
+        self.assertEqual(filtered["boundStrokes"], 4)
+        self.assertEqual([g["group"] for g in filtered["characters"][0]["cues"]], ["first", "middle", "last"])
+        self.assertEqual(summarize([split], form="口", position="bottom")["storyCount"], 0)
+        split["cues"][-1]["labelClaim"] = "timber"
+        with self.assertRaisesRegex(ValueError, "conflicting split cues for 束 at last"):
+            summarize([split])
+
+    def test_separately_numbered_split_sets_keep_independent_occurrences(self):
+        tree = {"form": "木", "labelClaim": "tree", "label": "tree"}
+        base = {"character": "林", "cues": [tree, tree], "boundStrokes": 8, "totalStrokes": 8}
+        interleaved = dict(base, character="A", cues=[
+            dict(tree, element="木", number=n, part=p) for p in ("1", "2") for n in ("1", "2")])
+        single = dict(base, character="木", cues=[tree])
+        cards = [interleaved, single, base]
+        self.assertEqual(summarize(cards)["sharedSequences"], [["A", "林"]])
+        for field in ("label", "form"):
+            self.assertEqual(competing_cues(cards, {"A"}, field), [["A", "林"]])
+
     def test_order_form_and_label_distinguish_sequences(self):
         def card(c, *cues):
             return {"character": c, "cues": list(cues), "boundStrokes": 1, "totalStrokes": 2}
