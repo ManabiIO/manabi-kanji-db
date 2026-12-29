@@ -30,12 +30,12 @@ INHERITED_SHA256 = "cdef1ed568eb4382e3a902b5fe312cb29d121f7c1ea3c3fac97b7481d2b5
 COUNT_FIELDS = ("cardVocabularyExamples", "joyoCardVocabularyAdditions")
 NONJOYO_COUNT = "nonJoyoCardVocabularyAdditions"
 NONJOYO_ASSET = "card-vocabulary-nonjoyo.json"
-NONJOYO_SHA256 = "9db4d734e71e21cfb1eefb40ede1f7c2ccc2faa67a112b43bf56d0ccb93d9acf"
+NONJOYO_SHA256 = "23b67a1cf4a1e33aa57da70fd123713200da7c029fb2ed2e7b75c8b05911386e"
 NONJOYO_JMDICT = "nonjoyo-jmdict-qualified-pairs"
 RANKED_PAIR_SOURCES = tuple(COMPOUND_SOURCE_REFERENCES[k] for k in ("permittedPair", "alignedReading", "globalRank"))
 NONJOYO_SOURCES = (*RANKED_PAIR_SOURCES, NONJOYO_JMDICT)
 READER_ASSET = "card-vocabulary-reader.json"
-READER_SHA256 = "879071da03896567423a24d9d4385dcdeb8eba473a0a1d20a572d3e16a6e841f"
+READER_SHA256 = "12f8e65076d050244f6a5db035c877da265f359028443632253ae2adb0409fd5"
 READER_SOURCES = (*NONJOYO_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"])
 
 RECALL_ASSET = "mnemonic-recall.json"
@@ -423,9 +423,9 @@ def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None, 
 
 
 MATCH_ASSET = "mnemonic-examples.json"
-MATCH_SHA256 = "500ffb0761da4123cf25f413a4d2e2595c8660542fd761292c34d0858ffe883b"
+MATCH_SHA256 = "507c79147b2e1e1a4cd5f7f5449f7dc9aa42ecd16130791dcdbd5def30e7e60d"
 CONTEXT_ASSET = "mnemonic-context.json"
-CONTEXT_SHA256 = "61721d1cd12337ee90f5c9f16604fafa58ead8c6429dc010a4ed73c9fbdeb83e"
+CONTEXT_SHA256 = "4b55e2b5dffedc12f9ba5b6bbcebc1833da4d90db308b833320da112f98daee4"
 READING_ASSET = "mnemonic-readings.json"
 READING_SHA256 = "3b97c9875750eba50634ac53a113d27f6fbb08c2f9f4379cdc77c11efd387c09"
 
