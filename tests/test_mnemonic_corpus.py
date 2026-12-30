@@ -38,6 +38,8 @@ class CorpusScreenTests(unittest.TestCase):
             ("鎬", "cooking pot", r"\b(pot|cauldron)\b"),
             ("于", "comparison", r"\b(compar\w*|than)\b"),
             ("曜", "kmeaning", r"\bday of the week\b"),
+            # The general word overlap check has no alphabetic tokens for “?”.
+            ("乎", "meaning", r"\?|\bquestion mark\b"),
             ("犬", "meaning", r"\b(above|upper|shoulder)\b"),
             ("太", "meaning", r"\b(between|below|under)\b"),
             ("未", "meaning", r"\bshort\w*\b.*\b(upper|top|treetop)\b"),

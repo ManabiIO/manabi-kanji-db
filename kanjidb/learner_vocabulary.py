@@ -30,12 +30,12 @@ INHERITED_SHA256 = "cdef1ed568eb4382e3a902b5fe312cb29d121f7c1ea3c3fac97b7481d2b5
 COUNT_FIELDS = ("cardVocabularyExamples", "joyoCardVocabularyAdditions")
 NONJOYO_COUNT = "nonJoyoCardVocabularyAdditions"
 NONJOYO_ASSET = "card-vocabulary-nonjoyo.json"
-NONJOYO_SHA256 = "96a5c4caa471e80b6f28e46896518cd4f5da8c0ae1804c0570ca33db17cdc8ad"
+NONJOYO_SHA256 = "5bd8ec861969a8512c0431b01f18d992f417790279911cbf05963768c9ba69c6"
 NONJOYO_JMDICT = "nonjoyo-jmdict-qualified-pairs"
 RANKED_PAIR_SOURCES = tuple(COMPOUND_SOURCE_REFERENCES[k] for k in ("permittedPair", "alignedReading", "globalRank"))
 NONJOYO_SOURCES = (*RANKED_PAIR_SOURCES, NONJOYO_JMDICT)
 READER_ASSET = "card-vocabulary-reader.json"
-READER_SHA256 = "12f8e65076d050244f6a5db035c877da265f359028443632253ae2adb0409fd5"
+READER_SHA256 = "65f647a171e504f30ee96896bdf271fcebc8aae03632fd9af21b407936e25881"
 READER_SOURCES = (*NONJOYO_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"])
 
 RECALL_ASSET = "mnemonic-recall.json"
@@ -51,7 +51,7 @@ TABLE_REVIEW = "joyo-table-choices.yaml"
 TABLE_REVIEW_SHA256 = "4f915a64eca76df447cf3cb916b2f25f35fdf6ebc49bd7cd494b4d88ceafa1a6"
 
 PRIORITY_ASSET = "card-vocabulary-priority.json"
-PRIORITY_SHA256 = "82addcd645be3a81df7096328b246e4c3de8ac2b387196b112da67833fe2d76a"
+PRIORITY_SHA256 = "5ea022dca2639341a2d3561936286ad8ba05a8ed369496820041d62f15d42501"
 PRIORITY_COUNT = "reviewedPriorityExamples"
 PRIORITY_JMDICT = "priority-jmdict-qualified-pairs"
 PRIORITY_SOURCES = (*RANKED_PAIR_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"], PRIORITY_JMDICT)
@@ -423,11 +423,11 @@ def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None, 
 
 
 MATCH_ASSET = "mnemonic-examples.json"
-MATCH_SHA256 = "ffc50b8dfce07272a4516bcfdb36f8ddcf4561257754ea3bbd6f532d325ba5c3"
+MATCH_SHA256 = "cf01311df3cb6423b972a9eba1af642b97b3009ff3f78da4e0774b3a27afa31f"
 CONTEXT_ASSET = "mnemonic-context.json"
-CONTEXT_SHA256 = "13a593483764d69f867bc59e5673c64f7e1464ad8374208519d65c70f9a4f29a"
+CONTEXT_SHA256 = "7f3832c9591224a6c35bd058a25f81b95e63d22c86c2a5b6db2ef25c92ee1515"
 READING_ASSET = "mnemonic-readings.json"
-READING_SHA256 = "20dd63df4133463f5d6464bda0a1dd58f929738037dcecf01abbef0c235298ae"
+READING_SHA256 = "6b874a8b5bd9e7cb195da22f494b1ae18be250e18c78e80b0a9432d73275fae4"
 
 
 def mnemonic_target(conn, c):
