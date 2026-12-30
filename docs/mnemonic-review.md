@@ -1194,6 +1194,43 @@ gesture, a short stroke, or a contrast in viewpoint may already separate them.
 The bound stroke count tells you which part of the drawing the review covers.
 It does not measure how well a person will remember a character.
 
+### Looking beyond stroke order
+
+```sh
+python scripts/audit_mnemonic_cues.py dist/manabi-kanji.sqlite --neighbors 束
+```
+
+This shows the selected story and direct matches on either visible forms
+or English labels in any order. Repetitions matter. In 呆 the mouth sits
+above the tree. In 杏 it waits underneath. In 束 it wraps around the
+middle. Looking only at the first two strokes or reading a list of props
+can hide a useful difference. Check a scene against the actual positions.
+
+A visible shape can also have a different label form. For example, in 久
+and 角 the drawing shows 𠂊. KanjiVG gives 勹 as its original form. A draft
+can use the sling label for 勹 when the mapping cites that attribute, the
+right drawing and both codepoints. The comparison keeps 𠂊 as the visible
+shape and checks the complete stroke selector.
+
+The [shared cue review](../data/coverage/shared-cues-2026-12-29.json)
+covered 123 stories in 54 ordered groups. We changed 30 scenes after
+independent agent review. The [54 proposed alternatives](../data/coverage/shared-cue-proposals-2026-12-29.json)
+remain outside the approved stories. To review a proposal, start from
+its `priorRevision` in the named base commit. Preserve the target and
+occurrences. Check the scene against the neighbors and example, then
+bind any approval to the exact revised fingerprint. For the priority
+vocabulary cards 唄, 峰 and 釜, also recheck the reviewed word sense.
+The broader screen found 73 more characters to examine by ignoring order
+or comparing label text across forms.
+
+For instance, [WaniKani](https://www.wanikani.com/kanji/%E9%87%8C) treats
+里 as a whole village cue. [KanjiDamage](https://www.kanjidamage.com/kanji/236-village-%E9%87%8C)
+breaks it into smaller shapes. The selected Japanese drawing in this
+project binds 日, so the sun lights the terraces from the top down.
+The random sample of 24 characters yielded 15 public WaniKani lessons
+and 14 KanjiDamage lessons. The six Koohii study links required sign-in.
+These editorial comparisons give no estimate of learner retention.
+
 ### Separating water scenes in Reader
 
 The [December 12 review](../data/coverage/mnemonic-water-review-2026-12-12.json)

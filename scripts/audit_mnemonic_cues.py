@@ -11,6 +11,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from kanjidb import learner, learner_explainer
+from kanjidb.validation import validate_story_crosswalk
 
 
 def describe_card(record, bindings, labels):
@@ -87,11 +88,30 @@ def proposed_card(record, claim, labels):
     literal = record["character"]
     if claim["subject"]["literal"] != literal:
         raise ValueError(f"wrong candidate subject for {literal}")
-    evidence = {e["claimField"]: e["selector"] for e in claim["evidence"]}
+    evidence = {}
+    for item in claim["evidence"]:
+        field = item["claimField"]
+        if field.startswith("story.occurrences["):
+            if field in evidence:
+                raise ValueError(f"duplicate candidate evidence for {literal} at {field}")
+            evidence[field] = item
+    groups = {g["id"]: g["attributes"] for g in record["groups"]}
     bindings, names = [], []
     for i, cue in enumerate(claim["story"]["occurrences"]):
-        selector = evidence.get(f"story.occurrences[{i}]")
-        bindings.append((cue["occurrence"], cue["authoredForm"], selector))
+        field = f"story.occurrences[{i}]"
+        citation = evidence.get(field, {})
+        form = cue["authoredForm"]
+        if cue.get("crosswalk") is not None:
+            # Match approved_memory_aids' visible_form, but only when the
+            # original attribute justifies using the authored label here.
+            attrs = groups.get(cue["occurrence"], {})
+            reference = f"kanjivg-{ord(literal):x}"
+            if citation.get("reference") != reference or cue.get("structure") != f"kv-{ord(literal):x}":
+                raise ValueError(f"{literal}:{field}: crosswalk must cite this drawing")
+            validate_story_crosswalk(Path(literal), field, cue["crosswalk"], attrs.get("element"),
+                                     form, reference, attrs.get("original"))
+            form = attrs["element"]
+        bindings.append((cue["occurrence"], form, citation.get("selector")))
         label = cue["labelClaim"]
         if label not in labels:
             raise ValueError(f"missing visual label {label} for {literal}")
@@ -113,6 +133,20 @@ def competing_cues(population, drafts, field):
             groups[key].append(card["character"])
     return sorted(sorted(chars) for chars in groups.values()
                   if len(chars) > 1 and any(c in drafts for c in chars))
+
+
+def neighbors(cards, literal):
+    """Compare a single card with direct peers, including reversed cues and aliases."""
+    cards = list(cards)
+    selected = {literal}
+    if not any(card["character"] == literal for card in cards):
+        raise ValueError(f"no approved English story for {literal}")
+    forms = competing_cues(cards, selected, "form")
+    labels = competing_cues(cards, selected, "label")
+    related = selected | {c for group in forms + labels for c in group}
+    report = summarize(card for card in cards if card["character"] in related)
+    report.update(subject=literal, sameFormsAnyOrder=forms, sameLabelsAnyOrder=labels)
+    return report
 
 
 def compare_candidates(cards, drafts):
@@ -160,8 +194,10 @@ def contrast_claims(conn):
     return claims, labels
 
 
-def audit(conn, *, form=None, position=None, compare=False):
+def audit(conn, *, form=None, position=None, compare=False, neighbor=None):
     """Check the actual displayed stories and their citations before comparing them."""
+    if neighbor is not None and (compare or form is not None or position is not None):
+        raise ValueError("compare neighbors across the full approved corpus without other filters or candidates")
     if compare and (form is not None or position is not None):
         raise ValueError("compare candidates across all characters without form or position filters")
     pending, visual_labels = contrast_claims(conn) if compare else ({}, {})
@@ -206,12 +242,16 @@ def audit(conn, *, form=None, position=None, compare=False):
         raise ValueError(f"missing approved story for {min(pending)}")
     if compare:
         return compare_candidates(cards, drafts)
+    if neighbor is not None:
+        return neighbors(cards, neighbor)
     return summarize(cards, form=form, position=position)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("database", type=Path)
+    parser.add_argument("--neighbors", metavar="CHARACTER",
+                        help="show stories with the same visible forms or label words in any order")
     parser.add_argument("--form", help="exact visible form in a bound group, e.g. 土")
     parser.add_argument("--position", help="KanjiVG position of the same bound group, e.g. left")
     parser.add_argument("--summary-only", action="store_true", help="omit individual cards")
@@ -221,7 +261,8 @@ if __name__ == "__main__":
     try:
         path = args.database.resolve(strict=True)
         with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as conn:
-            report = audit(conn, form=args.form, position=args.position, compare=args.compare_candidates)
+            report = audit(conn, form=args.form, position=args.position,
+                           compare=args.compare_candidates, neighbor=args.neighbors)
     except (OSError, sqlite3.Error, ValueError) as exc:
         parser.error(str(exc))
     if args.summary_only:

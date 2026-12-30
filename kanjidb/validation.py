@@ -545,6 +545,20 @@ def repeated_fragments(bindings):
     return sorted(complete & fragments)
 
 
+def validate_story_crosswalk(root, field, crosswalk, actual_form, authored_form, reference, original):
+    """Validate a claimed mapping against the exact KanjiVG group used for the scene."""
+    crosswalk_field = f"{field}.crosswalk"
+    exact_keys(crosswalk, {"fromCodepoint", "toCodepoint", "sourceAttribute", "reference"}, root, crosswalk_field)
+    need(is_scalar(actual_form) and crosswalk.get("fromCodepoint") == f"U+{ord(actual_form):04X}", root,
+         f"{crosswalk_field}.fromCodepoint", "must identify the rendered group form exactly")
+    need(is_scalar(authored_form) and crosswalk.get("toCodepoint") == f"U+{ord(authored_form):04X}", root,
+         f"{crosswalk_field}.toCodepoint", "must identify the authored selector glyph exactly")
+    need(crosswalk.get("sourceAttribute") == "original" and crosswalk.get("reference") == reference, root,
+         crosswalk_field, "must cite the exact KanjiVG original attribute on the same structure")
+    need(original == authored_form, root, crosswalk_field,
+         "authored glyph must match the bound occurrence's recorded original attribute")
+
+
 def _validate_story(
     root: Path,
     claim: dict,
@@ -598,16 +612,10 @@ def _validate_story(
         need(authored_form == actual_form or crosswalk is not None, root, f"{field}.authoredForm",
              "a different authored glyph must have an explicit source crosswalk")
         if crosswalk is not None:
-            crosswalk_field = f"{field}.crosswalk"
-            exact_keys(crosswalk, {"fromCodepoint", "toCodepoint", "sourceAttribute", "reference"}, root, crosswalk_field)
-            need(is_scalar(actual_form) and crosswalk.get("fromCodepoint") == f"U+{ord(actual_form):04X}", root,
-                 f"{crosswalk_field}.fromCodepoint", "must identify the rendered group form exactly")
-            need(crosswalk.get("toCodepoint") == f"U+{ord(authored_form):04X}", root,
-                 f"{crosswalk_field}.toCodepoint", "must identify the authored selector glyph exactly")
-            need(crosswalk.get("sourceAttribute") == "original" and crosswalk.get("reference") == struct["reference"], root,
-                 crosswalk_field, "must cite the exact KanjiVG original attribute on the same structure")
-            need(struct["source"].startswith("kanjivg-") and occurrence["attributes"].get("original") == authored_form, root, crosswalk_field,
-                 "authored glyph must match the bound occurrence's recorded original attribute")
+            validate_story_crosswalk(
+                root, field, crosswalk, actual_form, authored_form, struct["reference"],
+                occurrence["attributes"].get("original") if struct["source"].startswith("kanjivg-") else None,
+            )
         label = claims.get(binding["labelClaim"])
         need(label is not None, root, f"{field}.labelClaim", "unknown label claim")
         need(label["kind"] == "visual-name" and label["subject"]["type"] == "component", root,
