@@ -1,6 +1,8 @@
 import unittest
 
-from scripts.audit_mnemonic_cues import compare_candidates, competing_cues, describe_card, proposed_card, summarize
+from scripts.audit_mnemonic_cues import (
+    audit, compare_candidates, competing_cues, describe_card, neighbors, proposed_card, summarize,
+)
 
 
 class MnemonicCueTests(unittest.TestCase):
@@ -105,6 +107,62 @@ class MnemonicCueTests(unittest.TestCase):
         drafts = {"飼", "朦"}
         self.assertEqual(competing_cues(cards, drafts, "label"), [sorted("喰飼")])
         self.assertEqual(competing_cues(reversed(cards), drafts, "form"), [sorted("朦臓")])
+
+    def test_neighbors_only_include_direct_matches_and_preserve_ordered_sequences(self):
+        def card(c, *parts):
+            return {"character": c, "boundStrokes": 1, "totalStrokes": 2,
+                    "cues": [dict(form=g, label=word, labelClaim=word) for g, word in parts]}
+
+        mouth, tree = ("口", "mouth"), ("木", "tree")
+        cards = [card("杏", tree, mouth), card("束", tree, mouth), card("呆", mouth, tree),
+                 card("A", mouth, ("木", "trunk")), card("B", ("朩", "tree"), mouth),
+                 card("C", ("朩", "trunk"), mouth), card("D", tree, tree, mouth)]
+        report = neighbors(iter(cards), "束")
+        self.assertEqual(report["sharedSequences"], [sorted("杏束")])
+        self.assertEqual(report["sameFormsAnyOrder"], [sorted("杏束呆A")])
+        self.assertEqual(report["sameLabelsAnyOrder"], [sorted("杏束呆B")])
+        self.assertEqual([c["character"] for c in report["characters"]], sorted("杏束呆AB"))
+        self.assertEqual(neighbors(cards, "D")["storyCount"], 1)
+        with self.assertRaisesRegex(ValueError, "no approved"):
+            neighbors(cards, "未")
+        for option in ({"form": "木"}, {"position": "top"}, {"compare": True}):
+            with self.assertRaisesRegex(ValueError, "neighbors"):
+                audit(None, neighbor="束", **option)
+
+    def test_candidate_crosswalk_matches_rendered_form_and_cited_original(self):
+        # 久 uses the supplementary-plane 𠂊 with the original form 勹.
+        group = {"id": "kvg:04e45-g1", "strokes": [0, 1],
+                 "attributes": {"element": "𠂊", "original": "勹"}}
+        record = {"character": "久", "memoryAid": "Approved.", "groups": [group],
+                  "strokes": [{"id": "s1"}, {"id": "s2"}]}
+        link = {"fromCodepoint": "U+2008A", "toCodepoint": "U+52F9",
+                "sourceAttribute": "original", "reference": "kanjivg-4e45"}
+        binding = {"occurrence": group["id"], "structure": "kv-4e45", "authoredForm": "勹",
+                   "labelClaim": "sling", "crosswalk": link}
+        evidence = {"claimField": "story.occurrences[0]", "reference": link["reference"],
+                    "selector": "kvg:04e45-g1; strokes=s1,s2"}
+        claim = {"subject": {"literal": "久"}, "claimText": "Draft.",
+                 "evidence": [evidence], "story": {"occurrences": [binding]}}
+        labels = {"sling": "sling"}
+        card = proposed_card(record, claim, labels)
+        self.assertEqual(card["cues"][0]["form"], "𠂊")
+        self.assertEqual(card["cues"][0]["label"], "sling")
+        self.assertEqual(summarize([card], form="勹")["storyCount"], 0)
+        self.assertEqual(summarize([card], form="𠂊")["storyCount"], 1)
+        self.assertEqual(binding["authoredForm"], "勹")
+        for change in (None, {}, link | {"fromCodepoint": "U+52F9"}, link | {"toCodepoint": "U+2008A"},
+                       link | {"sourceAttribute": "variant"}, link | {"reference": "kanjivg-89d2"}):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                proposed_card(record, claim | {"story": {"occurrences": [binding | {"crosswalk": change}]}}, labels)
+        with self.assertRaisesRegex(ValueError, "this drawing"):
+            proposed_card(record, claim | {"evidence": [evidence | {"reference": "kanjivg-89d2"}]}, labels)
+        with self.assertRaisesRegex(ValueError, "drawing"):
+            proposed_card(record, claim | {"evidence": [evidence | {"selector": "kvg:04e45-g1; strokes=s1"}]}, labels)
+        with self.assertRaisesRegex(ValueError, "duplicate candidate evidence"):
+            proposed_card(record, claim | {"evidence": [evidence, evidence]}, labels)
+        group["attributes"].pop("original")
+        with self.assertRaisesRegex(ValueError, "original attribute"):
+            proposed_card(record, claim, labels)
 
     def test_candidate_requires_exact_drawing_and_shows_matching_meaning_only(self):
         record = {"character": "理", "memoryAid": "Approved.",
