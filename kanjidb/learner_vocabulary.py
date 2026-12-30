@@ -30,7 +30,7 @@ INHERITED_SHA256 = "cdef1ed568eb4382e3a902b5fe312cb29d121f7c1ea3c3fac97b7481d2b5
 COUNT_FIELDS = ("cardVocabularyExamples", "joyoCardVocabularyAdditions")
 NONJOYO_COUNT = "nonJoyoCardVocabularyAdditions"
 NONJOYO_ASSET = "card-vocabulary-nonjoyo.json"
-NONJOYO_SHA256 = "23b67a1cf4a1e33aa57da70fd123713200da7c029fb2ed2e7b75c8b05911386e"
+NONJOYO_SHA256 = "96a5c4caa471e80b6f28e46896518cd4f5da8c0ae1804c0570ca33db17cdc8ad"
 NONJOYO_JMDICT = "nonjoyo-jmdict-qualified-pairs"
 RANKED_PAIR_SOURCES = tuple(COMPOUND_SOURCE_REFERENCES[k] for k in ("permittedPair", "alignedReading", "globalRank"))
 NONJOYO_SOURCES = (*RANKED_PAIR_SOURCES, NONJOYO_JMDICT)
@@ -51,7 +51,7 @@ TABLE_REVIEW = "joyo-table-choices.yaml"
 TABLE_REVIEW_SHA256 = "4f915a64eca76df447cf3cb916b2f25f35fdf6ebc49bd7cd494b4d88ceafa1a6"
 
 PRIORITY_ASSET = "card-vocabulary-priority.json"
-PRIORITY_SHA256 = "8cf47a15e43fa9181501bd9a1b4389cb057b0324aa045f0ac926b782a467d295"
+PRIORITY_SHA256 = "82addcd645be3a81df7096328b246e4c3de8ac2b387196b112da67833fe2d76a"
 PRIORITY_COUNT = "reviewedPriorityExamples"
 PRIORITY_JMDICT = "priority-jmdict-qualified-pairs"
 PRIORITY_SOURCES = (*RANKED_PAIR_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"], PRIORITY_JMDICT)
@@ -423,11 +423,11 @@ def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None, 
 
 
 MATCH_ASSET = "mnemonic-examples.json"
-MATCH_SHA256 = "8037dd76c208e676d9a703013983418359bf584581f85f3cd731315d271dce3a"
+MATCH_SHA256 = "ffc50b8dfce07272a4516bcfdb36f8ddcf4561257754ea3bbd6f532d325ba5c3"
 CONTEXT_ASSET = "mnemonic-context.json"
-CONTEXT_SHA256 = "8979bc70a2929bc5f9e7f0c8d6b8eb4cdb8c17a4b3d3cdd2efc0ebc648ed7c5d"
+CONTEXT_SHA256 = "13a593483764d69f867bc59e5673c64f7e1464ad8374208519d65c70f9a4f29a"
 READING_ASSET = "mnemonic-readings.json"
-READING_SHA256 = "9de4ced3fdc0a4193cc940160584cf57b8cd1d9ad9b817a01b8e2e04fd5f1f69"
+READING_SHA256 = "20dd63df4133463f5d6464bda0a1dd58f929738037dcecf01abbef0c235298ae"
 
 
 def mnemonic_target(conn, c):
