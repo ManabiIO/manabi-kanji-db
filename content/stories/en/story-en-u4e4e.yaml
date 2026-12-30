@@ -5,22 +5,22 @@ subject:
   type: character
   literal: 乎
   codepoint: U+4E4E
-revision: 3060c90ec18c6f26d739dbf071d5fcd38c024eae67837d71c899cf5bd2fdfcda
-localizedRevision: 5bf45f31ae7d532c134b354955adf7073312aa7d8f14edf543abeb37775207cb
+revision: 1cb49941cf07e81d31c27b169909bcba844ecb58ad67c4c97dc8af2d7af0d4e9
+localizedRevision: 5c0599a53a4fce61164d8ad0f7acd9bdec76bb689d4a715a1b1da916ddcb9523
 status: approved
-claimText: A ramp curls over a barb like a question hook.
+claimText: My sled leaves the ramp, snags a barb, and draws a “?” in powder.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial author
+  name: OpenAI Codex editorial agent (/root/joyo_recall)
   type: agent
-  recordedAt: '2026-12-26'
+  recordedAt: '2026-12-29'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-mnemonic-meanings-2026-332
   claimField: story.targetReference
   supportType: exact-source-meaning-selector
-  selector: character[literal='乎']/reading_meaning/rmgroup[1]/meaning[1]
+  selector: character[literal='乎']/reading_meaning/rmgroup[1]/meaning[2]
 - reference: kanjivg-4e4e
   claimField: story.occurrences[0]
   supportType: exact-component-occurrence
@@ -32,17 +32,17 @@ evidence:
 translationOf: null
 review:
   state: approved
-  reviewer: Manabi independent editorial reviewer
-  reviewedAt: '2026-12-26'
-  claimRevision: 3060c90ec18c6f26d739dbf071d5fcd38c024eae67837d71c899cf5bd2fdfcda
+  reviewer: OpenAI Codex independent review agent (/root)
+  reviewedAt: '2026-12-29'
+  claimRevision: 1cb49941cf07e81d31c27b169909bcba844ecb58ad67c4c97dc8af2d7af0d4e9
   sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:153e3c232e62a5751ff6033c4b5a5c56579968a2e328b344a55accb59688e151|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:153e3c232e62a5751ff6033c4b5a5c56579968a2e328b344a55accb59688e151
-  rationale: Keeps 'ramp' and 'barb' cleanly in active 10-word prose and satisfies the system constraint allowing
-    'question hook'.
+  rationale: The upper ramp launches the sled and the central barb bends its path. The track in powder
+    draws the exact punctuation in KANJIDIC2 sense 2, equivalent to the earlier verbal gloss.
 story:
   locale: en
   originality: original
   targetReference: kanjidic2-mnemonic-meanings-2026-332
-  targetSelector: character[literal='乎']/reading_meaning/rmgroup[1]/meaning[1]
+  targetSelector: character[literal='乎']/reading_meaning/rmgroup[1]/meaning[2]
   occurrences:
   - structure: kv-4e4e
     occurrence: kvg:04e4e-g1
@@ -55,4 +55,4 @@ story:
     labelClaim: visual-u4e85-ka-radical
     crosswalk: null
   fiction: true
-  textRevision: 5bf45f31ae7d532c134b354955adf7073312aa7d8f14edf543abeb37775207cb
+  textRevision: 5c0599a53a4fce61164d8ad0f7acd9bdec76bb689d4a715a1b1da916ddcb9523

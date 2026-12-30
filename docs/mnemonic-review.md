@@ -1213,15 +1213,14 @@ right drawing and both codepoints. The comparison keeps 𠂊 as the visible
 shape and checks the complete stroke selector.
 
 The [shared cue review](../data/coverage/shared-cues-2026-12-29.json)
-covered 123 stories in 54 ordered groups. We changed 30 scenes after
-independent agent review. The [54 proposed alternatives](../data/coverage/shared-cue-proposals-2026-12-29.json)
-remain outside the approved stories. To review a proposal, start from
-its `priorRevision` in the named base commit. Preserve the target and
-occurrences. Check the scene against the neighbors and example, then
-bind any approval to the exact revised fingerprint. For the priority
-vocabulary cards 唄, 峰 and 釜, also recheck the reviewed word sense.
-The broader screen found 73 more characters to examine by ignoring order
-or comparing label text across forms.
+covered 123 stories in 54 ordered groups. The first pass changed 30
+scenes. An independent agent then reviewed all [54 alternatives](../data/coverage/shared-cue-proposals-2026-12-29.json)
+against the previous scenes, drawings and targets. The
+[decisions](../data/coverage/shared-cue-decisions-2026-12-29.json)
+select 46 revisions and keep eight previous scenes. For example, the
+heavy pot of boiling broth in 釜 better fits the vocabulary example
+than the proposed tea scene. Each decision records the chosen revision
+and the fingerprint of the proposal. A later edit needs a fresh review.
 
 For instance, [WaniKani](https://www.wanikani.com/kanji/%E9%87%8C) treats
 里 as a whole village cue. [KanjiDamage](https://www.kanjidamage.com/kanji/236-village-%E9%87%8C)
@@ -1230,6 +1229,42 @@ project binds 日, so the sun lights the terraces from the top down.
 The random sample of 24 characters yielded 15 public WaniKani lessons
 and 14 KanjiDamage lessons. The six Koohii study links required sign-in.
 These editorial comparisons give no estimate of learner retention.
+
+### When the same parts change places
+
+The [follow-up review](../data/coverage/neighbor-review-2026-12-29.json)
+covered the remaining 73 characters in 40 groups, including neighbors
+from the first pass for comparison. Two agents drafted alternatives.
+A separate agent checked the exact highlighted strokes and selected
+meaning for each change. We revised 51 stories and kept 22. Across
+both passes that covers 196 distinct characters.
+
+* In 島, a bird circles **above** the mountain before it lands. In 嶋,
+  the mountain stands on the **left** and the bird dives on the right.
+* In 氷, a single drop of dye freezes **inside** the water. In 永, the
+  drop hangs **above** the water and the wait for a splash feels endless.
+* In 珀, moving jade aside reveals honey-colored amber on a white tray.
+  This keeps the stones separate. The earlier polishing scene could
+  suggest that jade produces amber.
+* In 乎, a sled leaves a ramp and catches on a barb. Its track in the
+  snow draws “?”. The second KANJIDIC2 gloss gives that exact symbol.
+  The first spells out the punctuation. Neither adds another component.
+
+A fresh random sample of 24 of these characters yielded 19 public
+WaniKani lessons and 15 KanjiDamage lessons. All six Koohii lookups
+required sign-in. For [火 on WaniKani](https://www.wanikani.com/kanji/%E7%81%AB)
+the whole form serves as one cue. [KanjiDamage](https://www.kanjidamage.com/kanji/47-fire-%E7%81%AB)
+breaks it down further. In our drawing, look for two sparks to the sides
+of the flame. In 馬 and 鳥 the lower strokes run across the bottom.
+The review records the draw and page results. No learner testing was involved.
+
+Check the meaning of the example separately from its reading. 反省
+demonstrates セイ, 吟味 demonstrates ギン and 架空 demonstrates カ. The
+selected senses of those words differ from conserving power, a recital
+and erecting a lookout. Their alternative examples remain in the
+review record. In particular, 省エネ has a separately aligned 省 and a
+literal エネ. 詩吟 and 架橋 are outside this selection’s frequency range.
+Frequency affects selection and does not invalidate a reading.
 
 ### Separating water scenes in Reader
 
