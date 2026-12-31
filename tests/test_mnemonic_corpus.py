@@ -98,7 +98,8 @@ class CorpusScreenTests(unittest.TestCase):
         from kanjidb.yamlio import load
 
         content = Path(__file__).resolve().parents[1] / "content"
-        for c, form in (("祖", "且"), ("阻", "且"), ("嫌", "兼"), ("謙", "兼")):
+        for c, form in (("祖", "且"), ("阻", "且"), ("嫌", "兼"), ("謙", "兼"),
+                        ("疫", "殳"), ("設", "殳"), ("遷", "覀"), ("盲", "亡")):
             with self.subTest(character=c):
                 claim = load(content / f"stories/en/story-en-u{ord(c):x}.yaml")
                 bindings = claim["story"]["occurrences"]
@@ -108,6 +109,34 @@ class CorpusScreenTests(unittest.TestCase):
                 evidence, = [e for e in claim["evidence"] if e["claimField"] == f"story.occurrences[{index}]"]
                 self.assertIn(dict(evidence, claimField="claimText", supportType="mnemonic-visual-name"),
                               label["evidence"])
+
+    def test_plant_and_river_senses_have_japanese_lexical_support(self):
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        root = Path(__file__).resolve().parents[1]
+        references = {row["id"]: row for row in load(root / "sources/registry.yaml")["references"]}
+        for c, entries in (("桔", {"kanji/0001341400", "kotoba/0001341700"}),
+                           ("湘", {"kanji/0003411100"})):
+            with self.subTest(character=c):
+                doc = load(root / f"content/stories/en/story-en-u{ord(c):x}.yaml")
+                self.assertEqual(doc["story"]["targetSelector"],
+                                 f"character[literal='{c}']/reading_meaning/rmgroup[1]/meaning[1]")
+                sources = set()
+                for item in doc["evidence"]:
+                    if item["claimField"] != "claimText" or item["supportType"] != "lexical-context":
+                        continue
+                    ref = references[item["reference"]]
+                    self.assertEqual(ref["source"], "kanjipedia-citation-only")
+                    self.assertEqual(item["selector"], ref["locator"])
+                    self.assertEqual(ref["url"], "https://www.kanjipedia.jp/" + ref["externalId"])
+                    sources.add(ref["externalId"])
+                self.assertTrue(entries <= sources)
+                if c == "湘":
+                    self.assertIn("Xiang", doc["claimText"])
+                    self.assertNotIn("Sagami", doc["claimText"])
+                else:
+                    self.assertNotIn("bellflower tree", doc["claimText"].casefold())
 
     def test_smaller_cues_cover_the_complete_right_side_of_taste_and_fin(self):
         from pathlib import Path

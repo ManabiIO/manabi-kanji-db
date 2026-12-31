@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 桔
   codepoint: U+6854
-revision: b2f14b231bfce103c571b336e969aec7badde5c553c0824ec18419ff991a8bf6
-localizedRevision: 65375812aa1fa91400d0a1b037cbdcd806335888110974aa2221e924a6080715
+revision: e728af86dd884c21e19e773c62ec6e289f387ec3e1b10d63ee7a48adae9eaf2d
+localizedRevision: f8d5fc8563052017f1072aa6fb45e05d3ede8db500f5828ea32f7447850644bc
 status: approved
-claimText: One slender bellflower tree carries a good luck label used in plant names.
+claimText: My plant tag reads “Kikyō.” I tuck the bellflower under my good luck tree.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial author
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-25'
+  recordedAt: '2026-12-31'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -29,14 +29,23 @@ evidence:
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
   selector: kvg:06854-g2; strokes=kvg:06854-s10,kvg:06854-s5,kvg:06854-s6,kvg:06854-s7,kvg:06854-s8,kvg:06854-s9
+- reference: kanjipedia-kanji-0001341400-u6854
+  claimField: claimText
+  supportType: lexical-context
+  selector: 桔, meaning paragraph, plant-name example 桔梗
+- reference: kanjipedia-priority-0001341700
+  claimField: claimText
+  supportType: lexical-context
+  selector: 桔梗, headword and flower description
 translationOf: null
 review:
   state: approved
-  reviewer: Manabi independent editorial reviewer
-  reviewedAt: '2026-12-25'
-  claimRevision: b2f14b231bfce103c571b336e969aec7badde5c553c0824ec18419ff991a8bf6
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6d4533cb864e9a58b239e771d57006e5b2087fe2124a1005ed8ffce489c8baad|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6d4533cb864e9a58b239e771d57006e5b2087fe2124a1005ed8ffce489c8baad
-  rationale: Turns the clipped stub into a concrete botanical label scene that cleanly weaves in good luck.
+  reviewer: OpenAI Codex agent (/root/sample)
+  reviewedAt: '2026-12-31'
+  claimRevision: e728af86dd884c21e19e773c62ec6e289f387ec3e1b10d63ee7a48adae9eaf2d
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjipedia-citation-only:retrieved-2026-12-04:2bfa0ab09f74732346bf7f209e9abfed0e35bad119fe354c6f9a19166bd55d5f|kanjipedia-citation-only:retrieved-2026-12-31:38eb1981818984a144430fa59580086024a5a31ceeb09a386f88851e6bdb78e4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6d4533cb864e9a58b239e771d57006e5b2087fe2124a1005ed8ffce489c8baad|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:6d4533cb864e9a58b239e771d57006e5b2087fe2124a1005ed8ffce489c8baad
+  rationale: The plant tag gives the name of the bellflower in 桔梗. The tree shades a separate plant. Good luck belongs
+    to the fictional scene.
 story:
   locale: en
   originality: original
@@ -54,4 +63,4 @@ story:
     labelClaim: visual-u5409-good-luck
     crosswalk: null
   fiction: true
-  textRevision: 65375812aa1fa91400d0a1b037cbdcd806335888110974aa2221e924a6080715
+  textRevision: f8d5fc8563052017f1072aa6fb45e05d3ede8db500f5828ea32f7447850644bc

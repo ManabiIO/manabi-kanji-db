@@ -30,12 +30,12 @@ INHERITED_SHA256 = "cdef1ed568eb4382e3a902b5fe312cb29d121f7c1ea3c3fac97b7481d2b5
 COUNT_FIELDS = ("cardVocabularyExamples", "joyoCardVocabularyAdditions")
 NONJOYO_COUNT = "nonJoyoCardVocabularyAdditions"
 NONJOYO_ASSET = "card-vocabulary-nonjoyo.json"
-NONJOYO_SHA256 = "f1dd10dc0b6e6382d8dfccf7eb2bd6270c185f7b9d9244aa449d7e587b1d8948"
+NONJOYO_SHA256 = "5588327d3132c0ad0b23688a7df57ec5c7bdf72057a5a1fbf27d0ee25e43c917"
 NONJOYO_JMDICT = "nonjoyo-jmdict-qualified-pairs"
 RANKED_PAIR_SOURCES = tuple(COMPOUND_SOURCE_REFERENCES[k] for k in ("permittedPair", "alignedReading", "globalRank"))
 NONJOYO_SOURCES = (*RANKED_PAIR_SOURCES, NONJOYO_JMDICT)
 READER_ASSET = "card-vocabulary-reader.json"
-READER_SHA256 = "3c3d2f3abfaabf380f6022a88e596bb6701f6443d820fdf343d69de791e9ea07"
+READER_SHA256 = "6402cd57ef356d320faf90499c55b2f3bfe2cbea392a1eedf508ebd281e945a9"
 READER_SOURCES = (*NONJOYO_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"])
 
 RECALL_ASSET = "mnemonic-recall.json"
@@ -51,7 +51,7 @@ TABLE_REVIEW = "joyo-table-choices.yaml"
 TABLE_REVIEW_SHA256 = "53e2e5719dc08cc46d98c3f63080a6031ad3dc4b71638036712478b1a7fe3f27"
 
 PRIORITY_ASSET = "card-vocabulary-priority.json"
-PRIORITY_SHA256 = "f9ee6c3a82418daa4897c645a4c513e010be3190e6fb13e1c79109c0a8defc91"
+PRIORITY_SHA256 = "462a78240d725ec2ea95886dfc2abd5e5512793b5f27b8fce22aa2f562337dac"
 PRIORITY_COUNT = "reviewedPriorityExamples"
 PRIORITY_JMDICT = "priority-jmdict-qualified-pairs"
 PRIORITY_SOURCES = (*RANKED_PAIR_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"], PRIORITY_JMDICT)
@@ -423,9 +423,9 @@ def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None, 
 
 
 MATCH_ASSET = "mnemonic-examples.json"
-MATCH_SHA256 = "ee7ce585fc1fa0502234009dec64ba7bd88d1caf6c6fdc06798df41a8193363a"
+MATCH_SHA256 = "995fd20b6b7dc3babda75de679ba9191739d921711215e63f3df92c73c75ead8"
 CONTEXT_ASSET = "mnemonic-context.json"
-CONTEXT_SHA256 = "e338d73ccd9d176a555cd379b73756be57405f32b8b9369ebad24ef6e43d9844"
+CONTEXT_SHA256 = "60fc2d165a23584723b201a02a09f869aee8afa7d0d2f46020ab4466344b5c8e"
 READING_ASSET = "mnemonic-readings.json"
 READING_SHA256 = "d6bd876671d8728fcc5c6e45258f01739f6c1c4c9c6d8f08e43558f6bb89222c"
 
