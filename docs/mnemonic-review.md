@@ -66,9 +66,10 @@ folding the wings explains how the butterfly disappears into the foliage.
 
 The [component review](../data/coverage/mnemonic-cues-2026-12-31.json)
 revisited all 73 questions from the corpus review. We revised 36 of
-those stories and 14 others that used the same cues. The remaining 37
-entries in `openCueQuestions` record what to check next. Their previous
-stories remain in the learner database.
+those stories and 14 others that used the same cues. The [follow-up](../data/coverage/mnemonic-recall-eca684be.json)
+records the decisions on the remaining 37 entries. See its
+`openCueQuestions` for any unresolved drafts. A draft that still needs
+review leaves the previous approved story in place.
 
 * In 祖, “My ancestor’s portrait rests on a shelf beside the altar.”
   The crossbars of 且 support that image. In 阻 a shelf of rock juts
@@ -86,6 +87,28 @@ remain in the source tree with their previous reviews and a withheld
 status. The selected meanings of standalone characters remain unchanged.
 In 廉 the story still targets “bargain” while 清廉 illustrates the reading
 レン in a different sense.
+
+### Checking the sense against Japanese usage
+
+In [桔](../content/stories/en/story-en-u6854.yaml), the label on the plant
+gives the full name *kikyō*. Kanjipedia’s entries for
+[桔](https://www.kanjipedia.jp/kanji/0001341400) and
+[桔梗](https://www.kanjipedia.jp/kotoba/0001341700) identify the plant
+name and its reading. The flower grows beneath the tree in the story.
+
+In [湘](../content/stories/en/story-en-u6e58.yaml), the selected
+KANJIDIC2 meaning changed from the second to the first. The Japanese
+[湘 entry](https://www.kanjipedia.jp/kanji/0003411100) identifies a
+river in China. We retained the ショウ example 湘南電車. The two
+child groups of 相 each play a role in the new scene. The eye follows
+the tree as the water rises.
+
+In 匹, both parts of 匸 form a single pen. The two tips inside let the
+reader count kittens. We compared a random sample of twelve flagged
+cards against public listings. We found three exact WaniKani entries
+and one KanjiDamage entry, covering three distinct characters. Kanji
+Koohii required sign-in. The follow-up records the seed and URLs.
+These comparisons informed review questions only.
 
 ## When a rewrite loses a clue
 

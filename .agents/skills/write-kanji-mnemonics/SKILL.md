@@ -56,7 +56,13 @@ Try removing the name from the scene. If all that disappears is a word like “m
 
 1. Look at the Japanese strokes together. In 祖 the two sides, crossbars and broad foot of 且 suggest a shelf. “My ancestor’s portrait rests on a shelf beside the altar.” The shelf now holds something.
 2. Try one level deeper. In 鰭, 耆 contains 老 and 日. “The old man spots a fish. Its fin glints in the sun.” The glint picks out the fin. Verify that the child groups cover the intended strokes exactly once. Keep the parent out of the story bindings when using its children.
-3. Check every affected card, including those outside your sample. Follow the [nickname evidence rules](../../../docs/mnemonic-review.md#naming-a-shape-for-a-story). Keep the nickname local to the drawings reviewed. Leave the standalone meaning and historical roles alone.
+3. Check every affected card, including those outside your sample. Follow the [nickname evidence rules](../../../docs/mnemonic-review.md#naming-a-shape-for-a-story). Keep the nickname local to the drawings reviewed. Leave the standalone meaning and historical roles alone. Before introducing a new name, search the whole story collection for the phrase. In 瓢 the ballot box already belongs to a story about 票 and 瓜. Reusing “ballot box” for 尚 in 党 would point readers to a different shape.
+
+## Check what the word actually names
+
+A compound can make a usage note concrete. In 桔, “used in plant names” leaves the reader looking for a plant. The tag on a bellflower can supply the name *kikyō* (桔梗). Keep the tree nearby as a separate cue. Check the whole word and its reading before using it. A flower named in a compound need not grow on the tree in the drawing.
+
+Check place names with the same care. In 湘, the train name 湘南電車 illustrates ショウ. It cannot decide which river the story should name. Check the Japanese headword, pin the exact target sense, and cite the extra evidence for the choice. Try covering just the proper name. Does the rest of the line still show the reader what kind of thing to remember?
 
 ## Decide what to keep
 
