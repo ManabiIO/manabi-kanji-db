@@ -93,6 +93,38 @@ class CorpusScreenTests(unittest.TestCase):
                     # locate the drop. Keep the line's final beat on drool.
                     self.assertRegex(text, r"\bdrool[.!]$")
 
+    def test_scene_specific_nicknames_stay_on_cited_drawings(self):
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        content = Path(__file__).resolve().parents[1] / "content"
+        for c, form in (("祖", "且"), ("阻", "且"), ("嫌", "兼"), ("謙", "兼")):
+            with self.subTest(character=c):
+                claim = load(content / f"stories/en/story-en-u{ord(c):x}.yaml")
+                bindings = claim["story"]["occurrences"]
+                index, = [i for i, cue in enumerate(bindings) if cue["authoredForm"] == form]
+                label = load(content / "labels" / (bindings[index]["labelClaim"] + ".yaml"))
+                self.assertIn(label["claimText"], claim["claimText"].casefold())
+                evidence, = [e for e in claim["evidence"] if e["claimField"] == f"story.occurrences[{index}]"]
+                self.assertIn(dict(evidence, claimField="claimText", supportType="mnemonic-visual-name"),
+                              label["evidence"])
+
+    def test_smaller_cues_cover_the_complete_right_side_of_taste_and_fin(self):
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        directory = Path(__file__).resolve().parents[1] / "content/stories/en"
+        for c, left, start in (("嗜", "口", 4), ("鰭", "魚", 12)):
+            with self.subTest(character=c):
+                claim = load(directory / f"story-en-u{ord(c):x}.yaml")
+                cues = claim["story"]["occurrences"]
+                self.assertEqual([cue["authoredForm"] for cue in cues], [left, "老", "日"])
+                selectors = {e["claimField"]: e["selector"] for e in claim["evidence"]}
+                for index, strokes in ((1, range(start, start + 6)), (2, range(start + 6, start + 10))):
+                    group, ids = selectors[f"story.occurrences[{index}]"].split("; strokes=")
+                    self.assertEqual(group, cues[index]["occurrence"])
+                    self.assertCountEqual(ids.split(","), [f"kvg:{ord(c):05x}-s{n}" for n in strokes])
+
     def test_split_strokes_do_not_turn_one_object_into_several(self):
         from pathlib import Path
         from kanjidb.yamlio import load

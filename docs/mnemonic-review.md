@@ -40,7 +40,8 @@ including the names the bamboo cover keeps dry in 簿. The names tell you
 what kind of book it is and connect it to 名簿. A separate review of
 eight outstanding proposals accepted six and kept the original lines for
 旦 and 花. See `followUp` in the review record for the decisions and
-disagreements. The earlier questions about labels and senses remain open.
+disagreements. We reviewed the earlier questions about labels and senses
+separately below.
 
 ## December 31 corpus review
 
@@ -61,11 +62,30 @@ sidewalk” uses a familiar sight to make the tree and the lift part of one
 image. We kept the middle bar shorter than its neighbors in 三. In 蝶,
 folding the wings explains how the butterfly disappears into the foliage.
 
-For the next pass, start with the 73 unchanged entries in
-`openCueQuestions`. For example, “moreover” gives the reader little to
-picture in 祖 or 畳. Check the individual drawing before proposing a
-different visual name. Any label change needs its own review and a fresh
-check of the stories that use it.
+## When a dictionary meaning makes a poor visual cue
+
+The [component review](../data/coverage/mnemonic-cues-2026-12-31.json)
+revisited all 73 questions from the corpus review. We revised 36 of
+those stories and 14 others that used the same cues. The remaining 37
+entries in `openCueQuestions` record what to check next. Their previous
+stories remain in the learner database.
+
+* In 祖, “My ancestor’s portrait rests on a shelf beside the altar.”
+  The crossbars of 且 support that image. In 阻 a shelf of rock juts
+  from the hill and obstructs the path. We checked all 18 drawings
+  individually before using [shelf](../content/labels/visual-u4e14-shelf.yaml).
+* In 嫌 the woman dislikes the tickle of beetle feet. The two short
+  strokes above 兼 suggest antennae. Four drawings support the
+  [beetle](../content/labels/visual-u517c-beetle.yaml) image.
+* In 嗜 and 鰭, the smaller groups 老 and 日 give us an old man and
+  the sun. Using both groups covers exactly the strokes previously
+  bound to 耆. Each image works without attributing any impairment to age.
+
+The new names have occurrence-level evidence. The old component labels
+remain in the source tree with their previous reviews and a withheld
+status. The selected meanings of standalone characters remain unchanged.
+In 廉 the story still targets “bargain” while 清廉 illustrates the reading
+レン in a different sense.
 
 ## When a rewrite loses a clue
 

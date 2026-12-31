@@ -30,12 +30,12 @@ INHERITED_SHA256 = "cdef1ed568eb4382e3a902b5fe312cb29d121f7c1ea3c3fac97b7481d2b5
 COUNT_FIELDS = ("cardVocabularyExamples", "joyoCardVocabularyAdditions")
 NONJOYO_COUNT = "nonJoyoCardVocabularyAdditions"
 NONJOYO_ASSET = "card-vocabulary-nonjoyo.json"
-NONJOYO_SHA256 = "1732b90f15ebad383637e174dbea6e273d28e2ce467a3a3f44d90cedbee4fc4b"
+NONJOYO_SHA256 = "f1dd10dc0b6e6382d8dfccf7eb2bd6270c185f7b9d9244aa449d7e587b1d8948"
 NONJOYO_JMDICT = "nonjoyo-jmdict-qualified-pairs"
 RANKED_PAIR_SOURCES = tuple(COMPOUND_SOURCE_REFERENCES[k] for k in ("permittedPair", "alignedReading", "globalRank"))
 NONJOYO_SOURCES = (*RANKED_PAIR_SOURCES, NONJOYO_JMDICT)
 READER_ASSET = "card-vocabulary-reader.json"
-READER_SHA256 = "1085fcd08f34be9f11cb6dee072d821ce71edf74d5edae77d35918babd79c08d"
+READER_SHA256 = "3c3d2f3abfaabf380f6022a88e596bb6701f6443d820fdf343d69de791e9ea07"
 READER_SOURCES = (*NONJOYO_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"])
 
 RECALL_ASSET = "mnemonic-recall.json"
@@ -45,13 +45,13 @@ RECALL_JMDICT = "recall-jmdict-qualified-pairs"
 RECALL_SOURCES = (*RANKED_PAIR_SOURCES, RECALL_JMDICT)
 
 TABLE_ASSET = "card-vocabulary-joyo-table.json"
-TABLE_SHA256 = "4ecbe2ac66d7d7fe82b0a43a0ebe1a4d5df610ed486d4b7a76327288cce09e91"
+TABLE_SHA256 = "9de7a0b42ffa59dbbcaa129b8ef240a811cc93747894b0a2b64c81d3af38c9bc"
 TABLE_COUNT = "reviewedTableExamples"
 TABLE_REVIEW = "joyo-table-choices.yaml"
-TABLE_REVIEW_SHA256 = "1e08e3b869f66784d58a2a065d9ce260fd7aba9ef3aefffe9e9e3d3dd52a24e8"
+TABLE_REVIEW_SHA256 = "53e2e5719dc08cc46d98c3f63080a6031ad3dc4b71638036712478b1a7fe3f27"
 
 PRIORITY_ASSET = "card-vocabulary-priority.json"
-PRIORITY_SHA256 = "eca299b7c686c7d86ec0d07704f5eeb4679c21ca5893fad29369182ed0bc2fa2"
+PRIORITY_SHA256 = "f9ee6c3a82418daa4897c645a4c513e010be3190e6fb13e1c79109c0a8defc91"
 PRIORITY_COUNT = "reviewedPriorityExamples"
 PRIORITY_JMDICT = "priority-jmdict-qualified-pairs"
 PRIORITY_SOURCES = (*RANKED_PAIR_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"], PRIORITY_JMDICT)
@@ -73,10 +73,10 @@ LESSON_FIELDS = {"soundGroup", "soundShape", "lessonPair"}
 
 # These use an existing lesson verbatim or a vacant meaning card. No lesson projection.
 REVISITED_ASSET = "card-vocabulary-revisited.json"
-REVISITED_SHA256 = "a94c12544086f0b11dbc2ed00a1318b7c2d6fe8174308133b75ac523d5519aaf"
+REVISITED_SHA256 = "1e96b7c4b75cee3b39b1fe4d85b9af19bf9295c8fef2e817860f0ceef0c60406"
 REVISITED_COUNT = "reviewedRevisitedExamples"
 REVISITED_REVIEW = "revisited-choices.yaml"
-REVISITED_REVIEW_SHA256 = "d8f0de64ebcfb414cdf756e6bb2db609268680dd5c9da5cb30c3a3be90da9f2f"
+REVISITED_REVIEW_SHA256 = "67418caa96638f89df03e1b1e3700c1ee13f542acc6e49bdb517d86327fa9d64"
 
 
 def available_for_general_example(record):
@@ -423,11 +423,11 @@ def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None, 
 
 
 MATCH_ASSET = "mnemonic-examples.json"
-MATCH_SHA256 = "9799906884d72f649aac55e1dc7a1f1c8db776c4554a63a32c9436383e7fdfa7"
+MATCH_SHA256 = "ee7ce585fc1fa0502234009dec64ba7bd88d1caf6c6fdc06798df41a8193363a"
 CONTEXT_ASSET = "mnemonic-context.json"
-CONTEXT_SHA256 = "fe1c2f4404216eab6165b1b9da40a40e8e0400ae232fc98ada90dcea5e043131"
+CONTEXT_SHA256 = "e338d73ccd9d176a555cd379b73756be57405f32b8b9369ebad24ef6e43d9844"
 READING_ASSET = "mnemonic-readings.json"
-READING_SHA256 = "94cb2cc9213503898ade8ffdd9ea1fecafb8c4c95771fa11e0c391b9bf972497"
+READING_SHA256 = "d6bd876671d8728fcc5c6e45258f01739f6c1c4c9c6d8f08e43558f6bb89222c"
 
 
 def mnemonic_target(conn, c):
@@ -609,7 +609,7 @@ GAP_REPORT = "priority-gaps-35147426.json"
 GAP_DIGEST = "d1ed58363967bd3f3e9b2d60428ba5ef57eeab4734609636338d65d3b95bf448"
 
 
-REFRESH_DIGEST = "6d13ebb3fea2426f69427bcc025d8ac8b1c5353aa91d6c77b9bdf0e13b2e57b7"
+REFRESH_DIGEST = "e6b0469a104bada711a904e0d16fdf0755199c00181fdbaf05412449c015ded0"
 
 
 def refreshed_bindings(coverage):

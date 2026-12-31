@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 鰭
   codepoint: U+9C2D
-revision: 2a568bd156b87a6635171798a25fa92e2166753424038731facd1139e573b748
-localizedRevision: 2843ee8d233b121013b116f8d33629551ae7ca81f8ed53390771509329be8b03
+revision: fd91776f1e61a32c04f6d2b92b8eac6b173a548fc06b93c6f44e419c8a8c6838
+localizedRevision: 196e47023ffb990c97762d9573840a9f3b42aa579e1df35387e287a3cc3194ad
 status: approved
-claimText: A fish wobbles from senility until it steadies itself with one fin.
+claimText: The old man spots a fish. Its fin glints in the sun.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial author
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-26'
+  recordedAt: '2026-12-31'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,15 +28,19 @@ evidence:
 - reference: kanjivg-9c2d
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:09c2d-g6; strokes=kvg:09c2d-s12,kvg:09c2d-s13,kvg:09c2d-s14,kvg:09c2d-s15,kvg:09c2d-s16,kvg:09c2d-s17,kvg:09c2d-s18,kvg:09c2d-s19,kvg:09c2d-s20,kvg:09c2d-s21
+  selector: kvg:09c2d-g7; strokes=kvg:09c2d-s12,kvg:09c2d-s13,kvg:09c2d-s14,kvg:09c2d-s15,kvg:09c2d-s16,kvg:09c2d-s17
+- reference: kanjivg-9c2d
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:09c2d-g11; strokes=kvg:09c2d-s18,kvg:09c2d-s19,kvg:09c2d-s20,kvg:09c2d-s21
 translationOf: null
 review:
   state: approved
-  reviewer: Manabi independent editorial reviewer
-  reviewedAt: '2026-12-26'
-  claimRevision: 2a568bd156b87a6635171798a25fa92e2166753424038731facd1139e573b748
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a881e024424ae0b1e3aab6298d69d824787fdecf71b423ee052d7dbc20cf0a61|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a881e024424ae0b1e3aab6298d69d824787fdecf71b423ee052d7dbc20cf0a61
-  rationale: Exact cues ('fish', 'senility') present; steadying a wobbling fish physically earns 'fin' in 12 words.
+  reviewer: OpenAI Codex agent (/root/quill)
+  reviewedAt: '2026-12-31'
+  claimRevision: fd91776f1e61a32c04f6d2b92b8eac6b173a548fc06b93c6f44e419c8a8c6838
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a881e024424ae0b1e3aab6298d69d824787fdecf71b423ee052d7dbc20cf0a61|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a881e024424ae0b1e3aab6298d69d824787fdecf71b423ee052d7dbc20cf0a61|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:a881e024424ae0b1e3aab6298d69d824787fdecf71b423ee052d7dbc20cf0a61
+  rationale: The flash of sunlight singles out the fin. The old man gives the sighting a viewpoint.
 story:
   locale: en
   originality: original
@@ -49,9 +53,14 @@ story:
     labelClaim: visual-u9b5a-fish
     crosswalk: null
   - structure: kv-9c2d
-    occurrence: kvg:09c2d-g6
-    authoredForm: 耆
-    labelClaim: visual-u8006-senility
+    occurrence: kvg:09c2d-g7
+    authoredForm: 老
+    labelClaim: visual-u8001-old-man
+    crosswalk: null
+  - structure: kv-9c2d
+    occurrence: kvg:09c2d-g11
+    authoredForm: 日
+    labelClaim: visual-u65e5-sun
     crosswalk: null
   fiction: true
-  textRevision: 2843ee8d233b121013b116f8d33629551ae7ca81f8ed53390771509329be8b03
+  textRevision: 196e47023ffb990c97762d9573840a9f3b42aa579e1df35387e287a3cc3194ad
