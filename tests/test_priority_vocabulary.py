@@ -449,6 +449,27 @@ class ReviewedExamples(unittest.TestCase):
         self.assertEqual(v.example(lessons["狗"], dict(word="走狗", reading="そうく", targetReading="く",
                                                       soundLesson=True)), dict(word="走狗", reading="そうく"))
 
+    def test_wording_refresh_preserves_original_ranking_and_sense_evidence(self):
+        coverage = build.SELECTION.parent
+        rows = v.refreshed_bindings(coverage)
+        decisions = json.loads(build.DECISIONS.read_bytes())
+        ranked = json.loads((coverage / v.GAP_REPORT).read_bytes())["characters"]
+        senses = json.loads((coverage / v.SENSE_REVIEW).read_bytes())["characters"]
+        self.assertTrue(rows)
+        for c, change in rows.items():
+            with self.subTest(c=c):
+                previous = (ranked if c in decisions["rankedCharacters"] else senses)[c]
+                current = v.refresh_decision(rows, c, previous)
+                self.assertEqual(current["binding"], WORDS[c]["binding"])
+                self.assertNotEqual(current["binding"], previous["binding"])
+                for field in ("storyRevision", "reviewer", "rationale"):
+                    self.assertEqual(current[field], decisions["approved"][c][field])
+                for extra in ({"priorBinding": "stale"}, {"sense": 42}):
+                    with self.assertRaisesRegex(ValueError, "wrong source"):
+                        v.refresh_decision({c: change | extra}, c, previous)
+        with patch.object(v, "REFRESH_DIGEST", "0" * 64), self.assertRaisesRegex(ValueError, "digest"):
+            v.refreshed_bindings(coverage)
+
     def test_ranked_choices_require_exact_screening_and_review(self):
         candidates = json.loads(build.SELECTION.read_bytes())["candidates"]
         review = json.loads(build.DECISIONS.read_bytes())
