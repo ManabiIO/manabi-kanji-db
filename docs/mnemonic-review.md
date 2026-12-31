@@ -31,14 +31,16 @@ python -m scripts.audit_mnemonic_cues "$LEARNER_SQLITE" --context --neighbors �
 The [follow-up review](../data/coverage/mnemonic-context-2026-12-31.json)
 screened all 3,669 cards. Of these, 1,822 have nearby explanatory text or
 a caption, and 163 have a whole-character lesson. An agent compared
-possible cuts on 1,521 cards written by other contributors. We shortened
-126 stories including 犬. Each new review records what the omitted words
-were doing. Compare 美, where the sheep’s curls are enough, with 永,
-where the wait for the splash is the only link to eternity.
+possible cuts on 1,521 cards written by other contributors. We also read
+the remaining 2,148 stories. The final 126 cuts include 87 Jōyō, 33 of
+the first thousand frequent non-Jōyō and six others.
 
-Eight additional proposals in `pendingReview` await an independent reader.
-They are outside the published story set. Check the prior revision before
-reviewing one. The earlier questions about labels and senses remain open.
+A second reader checked 104 of the initial cuts. We restored six clues,
+including the names the bamboo cover keeps dry in 簿. The names tell you
+what kind of book it is and connect it to 名簿. A separate review of
+eight outstanding proposals accepted six and kept the original lines for
+旦 and 花. See `followUp` in the review record for the decisions and
+disagreements. The earlier questions about labels and senses remain open.
 
 ## December 31 corpus review
 

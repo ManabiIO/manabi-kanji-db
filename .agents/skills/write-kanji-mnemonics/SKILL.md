@@ -27,6 +27,12 @@ Put the drawing, component names, meaning, example and any picture or origin not
 
 Read the line aloud and try cutting its last phrase. Does the reader lose a useful association, a sound, or a way to distinguish a likely mix-up? If the same image still comes to mind from the card and ordinary experience, stop at the earlier word. Try the same test on opening scene-setting, adjective pairs, and explanations after a good punchline. Keep a detail that changes the answer. In 未 and 末 the relative lengths of the branches matter. In 永 the wait for a splash gives the drop a sense of eternity.
 
+Then read the shorter version with the answer covered. What might the reader wonder about now?
+
+* **Can I supply that myself?** In 卯 the rabbit stamps a seal. The paw comes to mind on its own.
+* **Why did that happen?** In 逡 the nails groan underfoot. Without the sound the reader has to invent a reason to hesitate.
+* **Which one?** Compare neighboring cards and the example word again. The old dragon in 瀧 and the young one in 滝 help separate two forms of “waterfall”. In 旦 the New Year’s Day setting ties dawn to 元旦.
+
 ## Find the smallest useful detail
 
 * **Name what is missing.** If a reader asks “a drop of what?”, try answering with one noun. A familiar association, distinctive texture or sound can connect the cues without a plot.
