@@ -5,16 +5,16 @@ subject:
   type: character
   literal: 嗜
   codepoint: U+55DC
-revision: eba635db726f3bc050b9c2850c40c31338ce14a3d2f773a48af3a0dd5e577fb2
-localizedRevision: b1804543812362bd2f431a85efee41603ba3739a6d29c79ed53cec5313817b37
+revision: 7956d7d40b2291dd6a2a555d9b9aa39ae39dc66eed5f2dc44c825b61dc0e96e1
+localizedRevision: b9fcd5777669fb68e4d85ea0ae1aefeb5ba4cd3a171ddbbe99ddaa4e0208a03a
 status: approved
-claimText: Deep in senility, her mouth still reaches for flavors she will always like.
+claimText: The old man likes to pop sun-warmed cherries into his mouth.
 targetLanguage: ja
 locale: en
 author:
-  name: Antigravity editorial author
+  name: OpenAI Codex agent (/root)
   type: agent
-  recordedAt: '2026-12-25'
+  recordedAt: '2026-12-31'
 license: CC-BY-SA-4.0
 evidence:
 - reference: kanjidic2-priority-mnemonic-meanings-2026-332
@@ -28,16 +28,19 @@ evidence:
 - reference: kanjivg-55dc
   claimField: story.occurrences[1]
   supportType: exact-component-occurrence
-  selector: kvg:055dc-g2; strokes=kvg:055dc-s10,kvg:055dc-s11,kvg:055dc-s12,kvg:055dc-s13,kvg:055dc-s4,kvg:055dc-s5,kvg:055dc-s6,kvg:055dc-s7,kvg:055dc-s8,kvg:055dc-s9
+  selector: kvg:055dc-g3; strokes=kvg:055dc-s4,kvg:055dc-s5,kvg:055dc-s6,kvg:055dc-s7,kvg:055dc-s8,kvg:055dc-s9
+- reference: kanjivg-55dc
+  claimField: story.occurrences[2]
+  supportType: exact-component-occurrence
+  selector: kvg:055dc-g7; strokes=kvg:055dc-s10,kvg:055dc-s11,kvg:055dc-s12,kvg:055dc-s13
 translationOf: null
 review:
   state: approved
-  reviewer: Manabi independent editorial reviewer
-  reviewedAt: '2026-12-25'
-  claimRevision: eba635db726f3bc050b9c2850c40c31338ce14a3d2f773a48af3a0dd5e577fb2
-  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c899b9cac1442f736ceccd29e5f445bb9280e54ccb61830791ef96066d6495d1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c899b9cac1442f736ceccd29e5f445bb9280e54ccb61830791ef96066d6495d1
-  rationale: Natural 13-word scene binds 'senility' and 'mouth' verbatim with clear emotional imagery retrieving
-    'like'.
+  reviewer: OpenAI Codex agent (/root/quill)
+  reviewedAt: '2026-12-31'
+  claimRevision: 7956d7d40b2291dd6a2a555d9b9aa39ae39dc66eed5f2dc44c825b61dc0e96e1
+  sourceRevision: kanjidic2-selected-meanings-2026-332:file-4/database-2026-332:65f1fd6bac364ceab956b4b3716a9951edf89308e4ec43afdd91d7984e9034b4|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c899b9cac1442f736ceccd29e5f445bb9280e54ccb61830791ef96066d6495d1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c899b9cac1442f736ceccd29e5f445bb9280e54ccb61830791ef96066d6495d1|kanjivg-r20260714:d95a97627fd9fe5b2c8d06ca81e38149609c0c1e:c899b9cac1442f736ceccd29e5f445bb9280e54ccb61830791ef96066d6495d1
+  rationale: The sun warms the cherries. Popping them into his mouth makes the old man’s liking for them concrete.
 story:
   locale: en
   originality: original
@@ -50,9 +53,14 @@ story:
     authoredForm: 口
     crosswalk: null
   - structure: kv-55dc
-    occurrence: kvg:055dc-g2
-    labelClaim: visual-u8006-senility
-    authoredForm: 耆
+    occurrence: kvg:055dc-g3
+    authoredForm: 老
+    labelClaim: visual-u8001-old-man
+    crosswalk: null
+  - structure: kv-55dc
+    occurrence: kvg:055dc-g7
+    authoredForm: 日
+    labelClaim: visual-u65e5-sun
     crosswalk: null
   fiction: true
-  textRevision: b1804543812362bd2f431a85efee41603ba3739a6d29c79ed53cec5313817b37
+  textRevision: b9fcd5777669fb68e4d85ea0ae1aefeb5ba4cd3a171ddbbe99ddaa4e0208a03a

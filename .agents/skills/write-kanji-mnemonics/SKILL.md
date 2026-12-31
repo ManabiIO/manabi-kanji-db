@@ -50,6 +50,14 @@ The [drawing](https://github.com/KanjiVG/kanjivg/blob/d95a97627fd9fe5b2c8d06ca81
 
 Compare 太. Thick paint caught between bristles gives the same two shapes a different use. Check both drawings and their exact bindings even when the prose can leave the position implicit.
 
+## When the component name gets in the way
+
+Try removing the name from the scene. If all that disappears is a word like “moreover”, reconsider the cue before adding plot. A dictionary meaning can be correct for a standalone character and give a reader nothing to point to in this drawing.
+
+1. Look at the Japanese strokes together. In 祖 the two sides, crossbars and broad foot of 且 suggest a shelf. “My ancestor’s portrait rests on a shelf beside the altar.” The shelf now holds something.
+2. Try one level deeper. In 鰭, 耆 contains 老 and 日. “The old man spots a fish. Its fin glints in the sun.” The glint picks out the fin. Verify that the child groups cover the intended strokes exactly once. Keep the parent out of the story bindings when using its children.
+3. Check every affected card, including those outside your sample. Follow the [nickname evidence rules](../../../docs/mnemonic-review.md#naming-a-shape-for-a-story). Keep the nickname local to the drawings reviewed. Leave the standalone meaning and historical roles alone.
+
 ## Decide what to keep
 
 Cover the target word. What comes to mind first? Read the line once, then point to the cues on the drawing. Try the closest confusing form. If the old wording works as well, keep it. Preserve a good clue even when a rewrite is shorter.
