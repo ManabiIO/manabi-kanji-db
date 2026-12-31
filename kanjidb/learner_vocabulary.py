@@ -30,53 +30,53 @@ INHERITED_SHA256 = "cdef1ed568eb4382e3a902b5fe312cb29d121f7c1ea3c3fac97b7481d2b5
 COUNT_FIELDS = ("cardVocabularyExamples", "joyoCardVocabularyAdditions")
 NONJOYO_COUNT = "nonJoyoCardVocabularyAdditions"
 NONJOYO_ASSET = "card-vocabulary-nonjoyo.json"
-NONJOYO_SHA256 = "5bd8ec861969a8512c0431b01f18d992f417790279911cbf05963768c9ba69c6"
+NONJOYO_SHA256 = "9dc3a843fd07471fbe4962d9d7bb3f29024921ce2ee3b76fe540c0f3787269ac"
 NONJOYO_JMDICT = "nonjoyo-jmdict-qualified-pairs"
 RANKED_PAIR_SOURCES = tuple(COMPOUND_SOURCE_REFERENCES[k] for k in ("permittedPair", "alignedReading", "globalRank"))
 NONJOYO_SOURCES = (*RANKED_PAIR_SOURCES, NONJOYO_JMDICT)
 READER_ASSET = "card-vocabulary-reader.json"
-READER_SHA256 = "65f647a171e504f30ee96896bdf271fcebc8aae03632fd9af21b407936e25881"
+READER_SHA256 = "fb2fab0f28bb2b1886b6c92f9d6991059ad7eed8de75d60086d44288cfc9129d"
 READER_SOURCES = (*NONJOYO_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"])
 
 RECALL_ASSET = "mnemonic-recall.json"
-RECALL_SHA256 = "1de5eafffe71b169d88f30556ff1ff256974d6dd1d6e7162a9809c2d01c2e130"
+RECALL_SHA256 = "fe39ee30872ed6a8d0785c42cdcc8fcd267dc69f00abdd879f0b1c0f4269235b"
 RECALL_COUNT = "mnemonicExampleReplacements"
 RECALL_JMDICT = "recall-jmdict-qualified-pairs"
 RECALL_SOURCES = (*RANKED_PAIR_SOURCES, RECALL_JMDICT)
 
 TABLE_ASSET = "card-vocabulary-joyo-table.json"
-TABLE_SHA256 = "67ee2cb7e094f5df5c41e1fd480275e16f4eeccc734356f02e5a89591fe0625a"
+TABLE_SHA256 = "870db4e2103a794591a0bd4a47544051f7b6d73729cc264a29216053e11ec313"
 TABLE_COUNT = "reviewedTableExamples"
 TABLE_REVIEW = "joyo-table-choices.yaml"
-TABLE_REVIEW_SHA256 = "4f915a64eca76df447cf3cb916b2f25f35fdf6ebc49bd7cd494b4d88ceafa1a6"
+TABLE_REVIEW_SHA256 = "43e5c0b7f65ea025b7d399871eb5e3bbe90d6b4eebb55f80de7a4945a151245c"
 
 PRIORITY_ASSET = "card-vocabulary-priority.json"
-PRIORITY_SHA256 = "5ea022dca2639341a2d3561936286ad8ba05a8ed369496820041d62f15d42501"
+PRIORITY_SHA256 = "0c0e3d64d77bf8d01e0d58356cc64a237a01d66cd919ab63c1e3b866a9fd11e5"
 PRIORITY_COUNT = "reviewedPriorityExamples"
 PRIORITY_JMDICT = "priority-jmdict-qualified-pairs"
 PRIORITY_SOURCES = (*RANKED_PAIR_SOURCES, COMPOUND_SOURCE_REFERENCES["novelRank"], PRIORITY_JMDICT)
 TABLE_SOURCES = (*PRIORITY_SOURCES, *joyo_main_table.REFERENCE_IDS)
 
 PATTERN_ASSET = "card-vocabulary-sound-pattern.json"
-PATTERN_SHA256 = "041a1b558f8454dd1ab040cf8dcf236dd9be5e9066a5f30c568462138e6f23b2"
+PATTERN_SHA256 = "23d720d159c61a87a1b7860c0cd0f97e0c144fb1a4cf1294b51e0698c340ab69"
 PATTERN_COUNT = "reviewedPatternExamples"
 PATTERN_REVIEW = "sound-pattern-choices.yaml"
-PATTERN_REVIEW_SHA256 = "e320772d5b93535ab9520311e36d69c8d4beb170ff9d8864155c00b21cf86b72"
+PATTERN_REVIEW_SHA256 = "05c1fa56b054efa7c542f19744b7c71a46243550270367cfa10674cbdc68eef4"
 
 
 SCENE_ASSET = "card-vocabulary-scenes.json"
-SCENE_SHA256 = "24e02f3a02a303f532566e1fe5ff4dfc71288b3014f65520244d3c729854bd3c"
+SCENE_SHA256 = "d2fe731db361c780d6ce6dfe8a090e50bf97980cb64adda03e9541d41065230e"
 SCENE_COUNT = "reviewedSceneExamples"
 SCENE_REVIEW = "scene-choices.yaml"
-SCENE_REVIEW_SHA256 = "27c6204bbbde27cf376b433fcf74d6aa445e1e88794d9abd17df71428530f6ec"
+SCENE_REVIEW_SHA256 = "ec30d85050a0f1e5e301e4f440e83b3e44b772d0590b908de5f88c170f3fa50f"
 LESSON_FIELDS = {"soundGroup", "soundShape", "lessonPair"}
 
 # These use an existing lesson verbatim or a vacant meaning card. No lesson projection.
 REVISITED_ASSET = "card-vocabulary-revisited.json"
-REVISITED_SHA256 = "bba594e1d4e0d7ecbbc417e44cd722f7a097e5cfc899019252e006ce6afb6224"
+REVISITED_SHA256 = "97527dc9418540fb822608580017e61a04effd903836a738d6ab82f6956eec63"
 REVISITED_COUNT = "reviewedRevisitedExamples"
 REVISITED_REVIEW = "revisited-choices.yaml"
-REVISITED_REVIEW_SHA256 = "c8a00e454fdea3ac6af083c1125843511c0fc6b90af64c8a1d4c554caae6ac9e"
+REVISITED_REVIEW_SHA256 = "a06337227c6334aa1b9ce5965f4ad3d13d059921a302dfe02e822343951590f9"
 
 
 def available_for_general_example(record):
@@ -423,11 +423,11 @@ def combined(conn, on_data, kun_data, standalone_data=None, compound_data=None, 
 
 
 MATCH_ASSET = "mnemonic-examples.json"
-MATCH_SHA256 = "cf01311df3cb6423b972a9eba1af642b97b3009ff3f78da4e0774b3a27afa31f"
+MATCH_SHA256 = "83388bd0c585f19ee6afeb08f6cb542a66a2d3b6e39978ac095ec906305d797d"
 CONTEXT_ASSET = "mnemonic-context.json"
-CONTEXT_SHA256 = "7f3832c9591224a6c35bd058a25f81b95e63d22c86c2a5b6db2ef25c92ee1515"
+CONTEXT_SHA256 = "f5da25ac5ae3f96c3dec7a0204cf5443dcf4fb6ea59687e731623f2b104c1dd7"
 READING_ASSET = "mnemonic-readings.json"
-READING_SHA256 = "6b874a8b5bd9e7cb195da22f494b1ae18be250e18c78e80b0a9432d73275fae4"
+READING_SHA256 = "5f456112ec3914dfe8f30a0726d7269b997f52e01e00a541769bc47a84a93a39"
 
 
 def mnemonic_target(conn, c):
@@ -609,6 +609,30 @@ GAP_REPORT = "priority-gaps-35147426.json"
 GAP_DIGEST = "d1ed58363967bd3f3e9b2d60428ba5ef57eeab4734609636338d65d3b95bf448"
 
 
+REFRESH_DIGEST = "6d13ebb3fea2426f69427bcc025d8ac8b1c5353aa91d6c77b9bdf0e13b2e57b7"
+
+
+def refreshed_bindings(coverage):
+    """Keep the original ranked and sense screens immutable across wording reviews."""
+    path = coverage / "refreshed-mnemonic-bindings.json"
+    raw = path.read_bytes()
+    if path.is_symlink() or hashlib.sha256(raw).hexdigest() != REFRESH_DIGEST:
+        raise ValueError("mnemonic binding review digest mismatch")
+    return json.loads(raw)["characters"]
+
+
+def refresh_decision(changes, c, original):
+    # Only the wording and approval can change. The lexical locator, eligible
+    # senses and ranking must still come from the independently pinned report.
+    if c not in changes:
+        return original
+    row = changes[c]
+    fields = {"binding", "storyRevision", "reviewer", "rationale"}
+    if set(row) != fields | {"priorBinding"} or row["priorBinding"] != original["binding"]:
+        raise ValueError(f"wrong source for refreshed mnemonic binding for {c}")
+    return original | {field: row[field] for field in fields}
+
+
 def ranked_candidates(characters, coverage):
     """Reconstruct only the explicitly selected rows of the frozen screening run."""
     if not isinstance(characters, list) or not all(isinstance(c, str) and len(c) == 1 for c in characters):
@@ -618,10 +642,12 @@ def ranked_candidates(characters, coverage):
         raise ValueError("priority gap report digest mismatch")
     report = json.loads(raw)
     selected = {}
+    changes = refreshed_bindings(coverage)
     for c in characters:
         row = report["characters"].get(c)
         if not row or row["reason"] != "needsReview" or c in selected:
             raise ValueError(f"invalid ranked priority candidate for {c}")
+        row = refresh_decision(changes, c, row)
         item = row["firstByRank"]
         selected[c] = {k: value for k, value in item.items() if k not in {"firstApplicableSense", "bestRank"}}
         selected[c].update(cohort=row["cohort"], binding=row["binding"], sense=item["firstApplicableSense"])
@@ -647,8 +673,9 @@ def sense_candidates(coverage, candidates, approved, held):
             or (approved.keys() & choices.keys()) != selected):
         raise ValueError("unexpected priority sense decisions")
     additions = {}
+    changes = refreshed_bindings(coverage)
     for c in sorted(selected):
-        item = choices[c]
+        item = refresh_decision(changes, c, choices[c])
         word = item["selected"]
         if (item["locators"][item["choice"]] != [word["factRow"], word["entryID"], word["sense"]]
                 or any(approved[c].get(k) != item[k]

@@ -34,7 +34,7 @@ The [modern drawing](https://github.com/KanjiVG/kanjivg/blob/d95a97627fd9fe5b2c8
 
 > A big dog with a drop of drool.
 
-“Drool” explains the drop and brings the dog to mind. The repeated sounds help. The drawing can carry the placement. Adding a walk, a rainstorm or a reason for the dog to be big would introduce more to remember. This example is a draft.
+“Drool” explains the drop and brings the dog to mind. The repeated sounds help. The short draft works alongside the drawing. The [approved card](../../../content/stories/en/story-en-u72ac.yaml) adds “on its upper lip” to keep the dot high even when the reader has to picture 犬 from memory. Adding a walk, a rainstorm or a reason for the dog to be big would introduce more to remember.
 
 ## Decide what to keep
 
