@@ -40,14 +40,33 @@ class CorpusScreenTests(unittest.TestCase):
             ("曜", "kmeaning", r"\bday of the week\b"),
             # The general word overlap check has no alphabetic tokens for “?”.
             ("乎", "meaning", r"\?|\bquestion mark\b"),
-            ("犬", "meaning", r"\b(above|upper|shoulder)\b"),
-            ("太", "meaning", r"\b(between|below|under)\b"),
             ("未", "meaning", r"\bshort\w*\b.*\b(upper|top|treetop)\b"),
         ):
             with self.subTest(literal=literal):
                 claim = load(directory / f"story-en-u{ord(literal):04x}.yaml")
                 self.assertIn(selector, claim["story"]["targetSelector"])
                 self.assertRegex(claim["claimText"].casefold(), recall)
+
+    def test_big_and_drop_keep_distinct_images_on_their_own_drawings(self):
+        from pathlib import Path
+        from kanjidb.yamlio import load
+
+        # The drawing carries the dot's position. The two stories need a
+        # memorable distinction without having to narrate that position.
+        directory = Path(__file__).resolve().parents[1] / "content/stories/en"
+        for c, meaning, image, other in (("犬", "dog", "drool", "paint"),
+                                         ("太", "thick", "paint", "drool")):
+            with self.subTest(character=c):
+                claim = load(directory / f"story-en-u{ord(c):04x}.yaml")
+                story = claim["story"]
+                self.assertIn(f"literal='{c}'", story["targetSelector"])
+                self.assertIn("meaning", story["targetSelector"])
+                self.assertEqual([(o["authoredForm"], o["occurrence"]) for o in story["occurrences"]],
+                                 [("大", f"kvg:{ord(c):05x}-g1"), ("丶", f"kvg:{ord(c):05x}-g2")])
+                text = claim["claimText"].casefold()
+                for cue in ("big", "drop", meaning, image):
+                    self.assertRegex(text, rf"\b{cue}\b")
+                self.assertNotIn(other, text)
 
     def test_split_strokes_do_not_turn_one_object_into_several(self):
         from pathlib import Path
