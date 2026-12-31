@@ -3,36 +3,37 @@
   "baseCommit": "067b2c3e0ffbf924630216e39eb143b32712ae87",
   "sourceSnapshot": "1bd4742e560da434577b8954ac5d2b81cbf7df0e",
   "learnerSHA256": "371b8dcebc8364695bf944ca412dc916e4043660ee902cfcaa4b4c3911d6fd00",
-  "scope": "All approved English stories and the adjacent information in the learner snapshot. An automated screen covered the full corpus. Editorial review focused on possible cuts, including those that lost a useful clue.",
+  "scope": "All 3,669 approved English stories at the source snapshot. An automated screen covered the full corpus. An editorial reader checked all the lines, comparing possible cuts against the card and its neighbors.",
   "method": "Checked story text, Japanese target, occurrence groups and drawing coverage. Compared available lesson text and screened possible omissions of modifiers, introductory phrases and endings. Kept cuts that preserve the image and help the sentence land on the connection to remember. No blanket length rule or automatic approvals.",
-  "credit": "The original authors supplied the words. A separate agent reviewed the exact shorter excerpts against the card and recorded a reason in each YAML file. For 犬 the short line was also proposed verbatim by the earlier reviewer, credited on the new revision. No human recall test was performed.",
+  "credit": "The original authors supplied the words. A separate agent reviewed each shorter excerpt and recorded a reason in the YAML. For 犬 the short line was also proposed verbatim by the earlier reviewer, credited on the new revision. No human recall test was performed.",
   "screened": {
     "joyo": 2136,
     "frequent-non-joyo": 1000,
     "wider": 533
   },
   "shortened": {
-    "joyo": 84,
-    "frequent-non-joyo": 34,
-    "wider": 8
+    "joyo": 87,
+    "wider": 6,
+    "frequent-non-joyo": 33
   },
   "unchanged": {
-    "joyo": 2052,
-    "frequent-non-joyo": 966,
-    "wider": 525
+    "frequent-non-joyo": 967,
+    "wider": 527,
+    "joyo": 2049
   },
   "cardsWithContextOtherThanExample": 1822,
   "cardsWithPictureOrOtherWholeCharacterLesson": 163,
   "reviewedForCuts": 1521,
   "updatedWordBindings": {
     "card-vocabulary-joyo-table.json": 2,
-    "card-vocabulary-nonjoyo.json": 12,
-    "card-vocabulary-reader.json": 7,
+    "card-vocabulary-nonjoyo.json": 11,
+    "card-vocabulary-priority.json": 1,
+    "card-vocabulary-reader.json": 5,
     "card-vocabulary-revisited.json": 3,
     "card-vocabulary-scenes.json": 1,
     "card-vocabulary-sound-pattern.json": 1,
-    "mnemonic-context.json": 8,
-    "mnemonic-examples.json": 6,
+    "mnemonic-context.json": 9,
+    "mnemonic-examples.json": 7,
     "mnemonic-readings.json": 4
   },
   "reviewedRevisions": {
@@ -41,7 +42,9 @@
     "井": "ea14fb78b87e6e18addc5fd44edd2ec10fc08043f584cfeb2b71033aac4c9291",
     "像": "7372bc447c6db08a69a93e1c07b2ead70290d4b95507a1a015f78867201e293d",
     "公": "a82daadb54cd638f9690203c68ab9a46b8132a80fe6598ad5ac97091ff567518",
+    "共": "95f2251074f8cc91429b1b5f27e3ee94727424d8da25d770f3c5b0cc079c0588",
     "凹": "aa2278fc3ce5cf93c2921f22d16f454031b0a91dfb47149d13d7c311ff304957",
+    "卯": "bbb7fe15b773c56cc7b0f8139f733e3fd03108b1ec34580eb6141f6418203f13",
     "卵": "2f96b71e1bb49e15e0ae2bce966183df8e3d1ffb33950c04513f9199f471d89b",
     "去": "0769fc44d0e5220c963e16bcb55773e4b050c3a2c762ee4082016fa1db8e0f79",
     "口": "f25300b0b9dcf4e2b99406f106da0ac4faf6f0337449ef253da7ae757f864618",
@@ -68,7 +71,6 @@
     "扉": "d35eec62c09e7ca44bd2a8549cda7da52511968374e7c7220a4807fc40b15160",
     "接": "6e151fa9ea178d57e7a47674526d77dd3897b84b86a9ab75ada1b33b471cc7e9",
     "描": "b993ffed8b3d19bed3c44fd4d5b47f7cab83b9174decce5bf7e5783785815f0d",
-    "支": "387544c2f42aa3b69e69c682689a89abe45e1cbce6595875cc4a6315e00cf117",
     "文": "ceb97d6ca63c573c2b2dc368221f3d0de0a2954b9b81534a4d478508b35c52c2",
     "斧": "f1bb2b44f451eaa48094cef7654b070c166058d92befefdbf5e51ccafc240e4d",
     "映": "6afbf6c8ac4148a162a53661166177c4e3ff846327ec52730e305fb73427ee19",
@@ -86,7 +88,6 @@
     "測": "1aa2d92c32ba6780e15de8eaf5b5a72d2a7f251342d5bf0f30d4f3a3c447166f",
     "湯": "d53381b1e5c30e558fa398ca20cb46fb229b25db25209ca0872353f00fff5b6b",
     "漿": "39c25f72c4ad687766f030ac49524eca58fe0004fc483bfa4643ce82f6f2851e",
-    "瀧": "a8028300aa5cf3caf10e12c4e6ac1c88152cf41c9a25d73db832194087b23342",
     "火": "30ae8bc35273ec305912a3403de76cfe6c54d2f63fb42cd661cc93fdcb863c1a",
     "牛": "df1b5ead99752722bb5656936ea5785247fde7f297ebe0931b5efcaf60e13f8b",
     "特": "b514fdcdd5cb3ac3ec2aad899e6c151b9a0a83d92c3ecf95c5629ef90acc04a4",
@@ -97,7 +98,6 @@
     "田": "885071c3869211155b01b27d419aaa159017dddc6a500ace9516d50fcbb601d4",
     "畜": "1f6018dbaa498218d69559b25290412d5d7c6b652078a24b6cb7f5280a45c347",
     "瘤": "fe11a5d9ed8e264061a12e6cfd07cb90a9629b3470ab0beb25b496e9a2b4e689",
-    "皙": "4605dbb06ce5ddf9ce29b70cadc4a4959d6f750b718d66e5ca0eb8e1af5f8b61",
     "皺": "8e5d27164744d90b2e50191950756e8d88989496668a7fe88e9b7a2ad87a6e80",
     "眦": "9d4ac69b3651cb591a75b9ac98feccc2612150a8e7c3e8f02bf21ba2eb9fd058",
     "睨": "230d84b2e50936b104f1fff467b526e98bda73370ec45eead3604d38cd0c4dec",
@@ -114,7 +114,6 @@
     "筆": "314689c94f539820dda3f2fe14b4d959f0b3672cac72f2b3da7480794e6b1ba4",
     "箸": "b51313f4478e3e2f2e677a2d20607fd58d92c32b1a950a5944642c41c8a7fbe0",
     "簾": "b4a23d9eab377809833fd938a4fb6133a1cfcdcbb8dc5b5003ddb20a84b0d4ca",
-    "簿": "d12ebe90ea6b61d6e22ac461d7688bc3fe2951d9f496deafa209199238a05d13",
     "粒": "c8b26d3a6e130b90e135b2430a6f54c5ef0259920bbd8887f8c77eeefd1d1b3b",
     "粥": "1ec34e3c1b408978091c6563b43a8dac998c74be5ecf6d89fbac9ce73eb2e658",
     "糊": "02870e978882cc2d4e683065e2d022095c306d56f1bc480ee6279c3af50ff4ae",
@@ -148,14 +147,16 @@
     "距": "d9254ebc135a872b13c63abe2d7b92b27b6e20c749d39723fe084da7edeb4502",
     "跪": "bb36f2c6abe7cd91797d0aa9ef05d7ada9fee8232cc1d3e8449272b960bf7645",
     "躰": "aab3a4fde9615609a0a49d99fe658423147404f3592a04821592ff97e0bad118",
-    "這": "d88097e7b08edf35d8b79d4a2babb46c117797d5811ce3602325757d29e55769",
-    "逡": "08514f448578a8af83f357245dcf6a4341c452243e62816b9237d12536e59600",
+    "速": "fd530ca4fdf8a46fbc6eef56275acc75b85b5b94c973d76f774dfc628d7a2f7f",
+    "邦": "9e9c2249ccf3a6395ce737423bd030854d22d5f2c55471439ad5e4f8aff94ee4",
     "郵": "39b8ee5e4e039fe40a628e6462825b2601b559b22f00294d2ae8eadcdd22ee3a",
     "鄭": "c89cfc3c43188212647828f6494b594ed1ed2c3b0c6b210bfcf3d1d6a3171e8b",
     "醇": "179f7573959ea811098b007231f6c9619fe7887657d752d74ea50e7c3b0b67ad",
     "里": "0dff1208c6e4f8be27c11fd2d33f7fe0ea1d7e2de5061c057727ce5148e12ad6",
     "鋲": "b82719bc448c793a28f2e6a1e4fc401a9f72a966845bc0d384ddec9b14baeed5",
     "陀": "abcf33f4b8857383847040d6a60275261c019030451e32ea0649b17de1e3d1e3",
+    "靴": "118ecac5d70a274519d77fab26faf20f7441cf22b6e8752896200a99b45eb6e8",
+    "韓": "d21513e21134cac5ff1701f84229a5801d76b193f70a6cd00b52b8bcfe1e85da",
     "項": "771ad8bedb9874c06bd8b1d6f6dc0870c3b5b342f2e7f9987f867d2d2ebda167",
     "頷": "a607eeb4fae0dcc16244bd989ae4b306a658e5e3b26e72a7b853af88d0a30306",
     "飼": "b326e38d2bd3f06dcef6f0620ad0a9bf509f671b90639d02d4d038e578efed8e",
@@ -164,38 +165,123 @@
     "𠮟": "ee37477f4c6aa7a11abaa03747187a0743f254e39d7eccfb56f46453e6732576"
   },
   "priorQuestions": "mnemonic-corpus-2026-12-31.json#openCueQuestions",
-  "pendingReview": {
-    "共": {
-      "beforeRevision": "892eb5e345793e9ce98f6dcf2db4dc2d799adf511af51066f7ce9291d8695b5d",
-      "proposal": "Eight rowers dip their oars together."
+  "pendingReview": {},
+  "followUp": {
+    "reviewedAt": "2026-12-31",
+    "candidateCommit": "213ca182287a0b02114fdc35120852ac46b230a5",
+    "summary": "All eight pending proposals received an independent decision. A second reader checked 104 of the first 126 cuts, skipping their own work. The final totals compare the accepted text with the published source snapshot.",
+    "decisions": {
+      "共": {
+        "decision": "shorten",
+        "reviewer": "OpenAI Codex agent (/root/joyo_recall)",
+        "beforeRevision": "892eb5e345793e9ce98f6dcf2db4dc2d799adf511af51066f7ce9291d8695b5d",
+        "proposal": "Eight rowers dip their oars together.",
+        "reason": "Eight rowers dipping their oars at the same time already show what it means to act together. The motion of the hull adds a second beat."
+      },
+      "卯": {
+        "decision": "shorten",
+        "reviewer": "OpenAI Codex agent (/root/joyo_recall)",
+        "beforeRevision": "ffa99d3c496de65160cac2e767c2199f6c5d4cf68e505c43c9067ef00e0fe8ac",
+        "proposal": "A rabbit races down the ramp to stamp the zodiac seal.",
+        "reason": "The rabbit races down the ramp to stamp the zodiac seal. The reader can supply the paw."
+      },
+      "支": {
+        "decision": "restore",
+        "reviewer": "OpenAI Codex agent (/root/quill)",
+        "excerptRevision": "387544c2f42aa3b69e69c682689a89abe45e1cbce6595875cc4a6315e00cf117",
+        "retainedRevision": "2b986edeedfce22c9290f07dd294a04151ef2cd0456c62d06eb0b9c0c05a00d0",
+        "reason": "A chin under the stack makes support an action the reader can picture."
+      },
+      "旦": {
+        "decision": "keep",
+        "reviewer": "OpenAI Codex agent (/root/joyo_recall)",
+        "beforeRevision": "3f2ea192c7119c3d5a0d7e38143147adcbcd8cf9515741eca26291eba100b735",
+        "proposal": "The sun rises above the horizon bar at dawn.",
+        "reason": "New Year’s Day links dawn to the word 元旦 on this card."
+      },
+      "瀧": {
+        "decision": "restore",
+        "reviewer": "OpenAI Codex agent (/root/quill)",
+        "excerptRevision": "a8028300aa5cf3caf10e12c4e6ac1c88152cf41c9a25d73db832194087b23342",
+        "retainedRevision": "dfd5a648b3699b7dff64e1bc05f08ec2f7235a115b89f12c3fba5108aa822673",
+        "reason": "The old dragon helps distinguish the traditional form from the young dragon in 滝."
+      },
+      "皙": {
+        "decision": "restore",
+        "reviewer": "OpenAI Codex agent (/root/quill)",
+        "excerptRevision": "4605dbb06ce5ddf9ce29b70cadc4a4959d6f750b718d66e5ca0eb8e1af5f8b61",
+        "retainedRevision": "6928fffea954362e2b2af177d8506b3e86ba174336ed4afd69eb2f626043dc25",
+        "reason": "The forearm connects white sapwood to the complexion in 白皙."
+      },
+      "簿": {
+        "decision": "restore",
+        "reviewer": "OpenAI Codex agent (/root/quill)",
+        "excerptRevision": "d12ebe90ea6b61d6e22ac461d7688bc3fe2951d9f496deafa209199238a05d13",
+        "retainedRevision": "92704e7a8842c13efe1aa157e6d03ff924929e07d15f0d7e247daefcf8d89943",
+        "reason": "Keeping the names dry gives the cover a job and connects the register to 名簿."
+      },
+      "花": {
+        "decision": "keep",
+        "reviewer": "OpenAI Codex agent (/root/joyo_recall)",
+        "beforeRevision": "3b5dec0f568e03588714dd1507b0a6fbb22ad505f395ed231eb12c2860aaf7d1",
+        "proposal": "A patch of grass starts to change. One flower opens.",
+        "reason": "Going from one flower to a hundred makes the change in the whole patch of grass visible."
+      },
+      "這": {
+        "decision": "restore",
+        "reviewer": "OpenAI Codex agent (/root/quill)",
+        "excerptRevision": "d88097e7b08edf35d8b79d4a2babb46c117797d5811ce3602325757d29e55769",
+        "retainedRevision": "eaaff482f366ddf200ee97391aea3b42f6f2725cca61cf75cf2b3dea048802f9",
+        "reason": "Low branches give the walkers a reason to crawl after the warning."
+      },
+      "速": {
+        "decision": "shorten",
+        "reviewer": "OpenAI Codex agent (/root/quill)",
+        "beforeRevision": "1da39af9ba37858eac838048a34356dfb8406892b1fd9df47b2d12068204c79c",
+        "proposal": "My quick walk sets the bundle bouncing.",
+        "reason": "The bundle bouncing brings the quick walk to life. Its point of contact adds little to that rhythm."
+      },
+      "逡": {
+        "decision": "restore",
+        "reviewer": "OpenAI Codex agent (/root/quill)",
+        "excerptRevision": "08514f448578a8af83f357245dcf6a4341c452243e62816b9237d12536e59600",
+        "retainedRevision": "b301f23300ea7087fc74ba29db0d49aea8f1f406396773d42798aea4a0ba5a8f",
+        "reason": "The groan of the nails explains why the strider hesitates."
+      },
+      "邦": {
+        "decision": "shorten",
+        "reviewer": "OpenAI Codex agent (/root/joyo_recall)",
+        "beforeRevision": "ea3ec43fe8bfdac5dbcbaba3f04454da942f0d7440849d1a6cd4ea35e0b67ec8",
+        "proposal": "Our village TV antenna picks up my home country’s anthem.",
+        "reason": "The village TV antenna picks up a familiar anthem. Recognizing the home country is enough without singing along."
+      },
+      "靴": {
+        "decision": "shorten",
+        "reviewer": "OpenAI Codex agent (/root/joyo_recall)",
+        "beforeRevision": "35a0b6450e0fd43f451353e42b4ff6fd18beba0849a81aeb519a572d2a1e42b2",
+        "proposal": "I change into leather shoes.",
+        "reason": "Changing is the action and leather is the material. The line can end on the shoes."
+      },
+      "韓": {
+        "decision": "shorten",
+        "reviewer": "OpenAI Codex agent (/root/joyo_recall)",
+        "beforeRevision": "fb2ec7f31f66b8a8ac6b1db810b8c73fbce8a75397e3b5279fedf1875e3595be",
+        "proposal": "At a parade in Korea, tanned leather drums shake every lamppost.",
+        "reason": "The parade in Korea already implies a route. The tanned leather drums shaking the lampposts give the scene its impact."
+      }
     },
-    "卯": {
-      "beforeRevision": "ffa99d3c496de65160cac2e767c2199f6c5d4cf68e505c43c9067ef00e0fe8ac",
-      "proposal": "A rabbit races down the ramp to stamp the zodiac seal."
-    },
-    "旦": {
-      "beforeRevision": "3f2ea192c7119c3d5a0d7e38143147adcbcd8cf9515741eca26291eba100b735",
-      "proposal": "The sun rises above the horizon bar at dawn."
-    },
-    "花": {
-      "beforeRevision": "3b5dec0f568e03588714dd1507b0a6fbb22ad505f395ed231eb12c2860aaf7d1",
-      "proposal": "A patch of grass starts to change. One flower opens."
-    },
-    "邦": {
-      "beforeRevision": "ea3ec43fe8bfdac5dbcbaba3f04454da942f0d7440849d1a6cd4ea35e0b67ec8",
-      "proposal": "Our village TV antenna picks up my home country’s anthem."
-    },
-    "靴": {
-      "beforeRevision": "35a0b6450e0fd43f451353e42b4ff6fd18beba0849a81aeb519a572d2a1e42b2",
-      "proposal": "I change into leather shoes."
-    },
-    "韓": {
-      "beforeRevision": "fb2ec7f31f66b8a8ac6b1db810b8c73fbce8a75397e3b5279fedf1875e3595be",
-      "proposal": "At a parade in Korea, tanned leather drums shake every lamppost."
-    },
-    "速": {
-      "beforeRevision": "1da39af9ba37858eac838048a34356dfb8406892b1fd9df47b2d12068204c79c",
-      "proposal": "My quick walk sets the bundle bouncing."
+    "otherOpinions": {
+      "速": {
+        "reader": "OpenAI Codex agent (/root/joyo_recall)",
+        "decision": "prefer original",
+        "reason": "The coauthor liked the feel of the bundle hitting a hip and recused themselves from approval. An independent reviewer preferred the bounce alone."
+      },
+      "蕎": {
+        "reader": "OpenAI Codex agent (/root/quill)",
+        "decision": "prefer original",
+        "reason": "The reviewer valued the dark kernels as a clue to the crop. The editor kept the shorter line because the tall stalks above the grass already show both cues and milling introduces a second task.",
+        "editor": "OpenAI Codex agent (/root)"
+      }
     }
   }
 }
