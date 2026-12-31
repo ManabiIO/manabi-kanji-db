@@ -8,6 +8,18 @@ Start with the exact Japanese target and the visible occurrences in the learner�
 4. For a reading mnemonic, identify the exact reading and verify it against the cited Japanese source. The stories screened in this review all targeted meanings. Historical sound roles and modern Japanese readings have their own evidence.
 5. Draft from the project’s sourced cues. A reviewer can compare another course’s treatment of the same character and give a cue-level brief to a separate author. Use original wording and scenes. Record the target, occurrence IDs, exact text revision, outcome, and reviewer.
 
+## What can the reader supply?
+
+Read the mnemonic alongside the glyph, the visible parts and any picture
+lesson. Cover the last phrase and read it again. If the same image and
+target survive, prefer the shorter line. Try this on 犬. The [picture
+lesson](https://en.wiktionary.org/w/index.php?title=%E7%8A%AC&oldid=94100401#Glyph_origin)
+already supplies the profile, and the glyph shows where the dot sits.
+“A big dog with a drop of drool” answers the open question about the drop.
+Specifying a lip asks the reader to remember a new detail without helping
+them recognize a dog. In 未 and 末, by contrast, the length of the upper
+branch helps distinguish the two drawings. Keep that clue.
+
 ## December 31 corpus review
 
 The [review record](../data/coverage/mnemonic-corpus-2026-12-31.json)
@@ -22,8 +34,7 @@ no learner recall measurements for these changes.
 | First 1,000 frequent non-Jōyō | 1,000 | 583 | 417 |
 | Other approved stories | 533 | 365 | 168 |
 
-In 犬, “A big dog with a drop of drool on its upper lip” gives the drop
-a substance and a place. In 欅, “The roots of the zelkova tree hoist the
+In 欅, “The roots of the zelkova tree hoist the
 sidewalk” uses a familiar sight to make the tree and the lift part of one
 image. We kept the middle bar shorter than its neighbors in 三. In 蝶,
 folding the wings explains how the butterfly disappears into the foliage.
@@ -1419,7 +1430,7 @@ often learners forget a character.
 | 売 and 買 | The last action in 売 was a customer buying. | The seller uncovers the peaches, sells out and leaves with the proceeds. |
 | 本 and 木 | Making paper or covers from a tree works for either drawing. | A short mark near the roots opens the hidden bookshelf. |
 | 王, 主 and 玉 | A gate with three bars alone cues 王. | The master leaves a mark above the gate. A jade ball comes to rest at the lower right. |
-| 太 and 犬 | A dot without a position fits both. | A toothpick tests thickness between the legs. A dog shakes a drop above its right shoulder. |
+| 太 and 犬 | Both drawings have a large shape and a dot. | Compare a drop of thick paint between bristles with a dog’s drool. The drawing carries the position. |
 | 目 and 自 | Two crossbars fit both the shutter and the mirror. | A slanted clip holds the mirror. The reflection winks in sync. |
 | 不 | Rubbing out the upright taught the reader to remove a stroke. | Both the barrier and the post remain when the guard says no. |
 | 乃 and 伊 | A printed answer let the reader skip the cue. | Ownership on a bookplate and a journey to Rome supply the meaning. |

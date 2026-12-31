@@ -21,20 +21,28 @@ python -m scripts.audit_mnemonic_cues "$LEARNER_SQLITE" --neighbors 犬
 
 Look for useful historical imagery in cited formation records or a verified early form, especially for pictographs. Ask what the original picture makes easier to see today. Some characters changed substantially. Leave uncertain connections out. Keep this background in the writer’s notes unless it earns a place in the scene.
 
+## Read the card as the learner sees it
+
+Put the drawing, component names, meaning, example and any picture or origin note next to the line. In learner records check `takeaway` and `wholeCharacterLessons` as well as `history`. Verify what is actually present. The drawing shows where the parts sit. An adjacent lesson may already tell the reader what an early form depicted. Use those details to choose the image. The mnemonic can spend its few words on the connection the reader still needs.
+
+Read the line aloud and try cutting its last phrase. Does the reader lose a useful association, a sound, or a way to distinguish a likely mix-up? If the same image still comes to mind from the card and ordinary experience, stop at the earlier word. Try the same test on opening scene-setting, adjective pairs, and explanations after a good punchline. Keep a detail that changes the answer. In 未 and 末 the relative lengths of the branches matter. In 永 the wait for a splash gives the drop a sense of eternity.
+
 ## Find the smallest useful detail
 
 * **Name what is missing.** If a reader asks “a drop of what?”, try answering with one noun. A familiar association, distinctive texture or sound can connect the cues without a plot.
 * **Let the drawing help.** A verb like “peeks through” locates an object and gives it a role. Compare the mouth above the tree in 呆 with the mouth catching an apricot below it in 杏. Put a position in the prose when the reader needs it to tell two characters apart.
-* **Give abstract targets something observable.** For 永 a drop hangs above water and the wait for the splash feels like eternity. The waiting earns its place. Avoid explaining the lesson again at the end.
+* **Give abstract targets something observable.** Let a tremor show fear or a kept promise show trust. Leave room for the reader to make the connection.
 * **Read it aloud.** Cut stage directions, gratuitous danger, decorative adjectives and punchlines. An odd image can work if the reader can picture it immediately. Prefer ordinary English to forcing label words into awkward grammar. When a cue itself makes a good line impossible, flag the label and its exact occurrence for separate review.
 
 ### Worked example · 犬
 
-The [modern drawing](https://github.com/KanjiVG/kanjivg/blob/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/072ac.svg) gives 大 “big” and an upper-right 丶 “drop”. [CUHK’s 犬 entry](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%8A%AC) describes early depictions of a dog in profile. For this memory aid, imagine a big dog facing right, muzzle high, with a droplet at its lip. The direction and drool are invented. Compare 太, where the dot sits between the legs.
+The [drawing](https://github.com/KanjiVG/kanjivg/blob/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/kanji/072ac.svg) shows 大 “big” and an upper-right 丶 “drop”. The [picture lesson](https://en.wiktionary.org/w/index.php?title=%E7%8A%AC&oldid=94100401#Glyph_origin) already describes a dog seen from the side. A reader who sees a big dog and a drop might still wonder what the drop is.
 
 > A big dog with a drop of drool.
 
-“Drool” explains the drop and brings the dog to mind. The repeated sounds help. The short draft works alongside the drawing. The [approved card](../../../content/stories/en/story-en-u72ac.yaml) adds “on its upper lip” to keep the dot high even when the reader has to picture 犬 from memory. Adding a walk, a rainstorm or a reason for the dog to be big would introduce more to remember.
+“Drool” answers that question and ends the line on a sound that echoes “dog” and “drop”. Try adding “on its upper lip”. You already pictured the mouth. The drawing supplies the location. Now you have to decide which lip, and the sentence lands on “lip”. Cut the phrase. The drool is an invention for recall. Keep it out of the origin note.
+
+Compare 太. Thick paint caught between bristles gives the same two shapes a different use. Check both drawings and their exact bindings even when the prose can leave the position implicit.
 
 ## Decide what to keep
 
