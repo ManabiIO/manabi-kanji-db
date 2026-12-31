@@ -1416,27 +1416,50 @@ class CorpusScreenTests(unittest.TestCase):
         structures = {s["id"]: s for s in load(root / "data/structures.yaml")["items"]}
         occ_maps = {sid: {o["id"]: o for o in s["occurrences"]} for sid, s in structures.items()}
         total_bound_strokes = 0
-        total_cues = 0
+        # Two reviewed cards can use the whole 耆 group or its two complete
+        # children. Keep a separate limit for the other stories so the extra
+        # occurrence on each card cannot be spent on an unrelated character.
+        layouts = {
+            "嗜": ("口", 2, 3, 7, 13),
+            "鰭": ("魚", 6, 7, 11, 21),
+        }
+        checked = set()
+        other_cues = 0
         for path in sorted((root / "content/stories/en").glob("*.yaml")):
             claim = load(path)
             if claim.get("status") != "approved" or claim.get("kind") != "mnemonic" or claim.get("locale") != "en":
                 continue
             occs = claim["story"]["occurrences"]
-            total_cues += len(occs)
+            literal = claim["subject"]["literal"]
             bound = set()
             for occ in occs:
                 st = structures[occ["structure"]]
                 bound.update(_story_occurrence_strokes(st, occ_maps[occ["structure"]][occ["occurrence"]]))
             total_bound_strokes += len(bound)
+            if literal not in layouts:
+                other_cues += len(occs)
+                continue
+            with self.subTest(literal=literal):
+                self.assertNotIn(literal, checked)
+                checked.add(literal)
+                left, parent, elder, sun, count = layouts[literal]
+                prefix = f"kvg:{ord(literal):05x}"
+                self.assertIn(
+                    [(b["authoredForm"], b["occurrence"]) for b in occs],
+                    ([(left, prefix + "-g1"), ("耆", f"{prefix}-g{parent}")],
+                     [(left, prefix + "-g1"), ("老", f"{prefix}-g{elder}"), ("日", f"{prefix}-g{sun}")]),
+                )
+                self.assertEqual(bound, {f"{prefix}-s{i}" for i in range(1, count + 1)})
+        self.assertEqual(checked, set(layouts))
         self.assertGreaterEqual(
             total_bound_strokes,
             41508,
             f"total unique bound strokes regressed below 41508: {total_bound_strokes}",
         )
         self.assertLessEqual(
-            total_cues,
-            7863,
-            f"total story cue occurrences regressed above 7863: {total_cues}",
+            other_cues,
+            7863 - 4,  # The two original layouts each used two groups.
+            f"story cue occurrences outside 嗜 and 鰭 regressed above 7859: {other_cues}",
         )
 
     def test_retired_round8c_clunky_visual_labels_stay_retired(self):
