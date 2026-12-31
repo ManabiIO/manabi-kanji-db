@@ -20,6 +20,26 @@ Specifying a lip asks the reader to remember a new detail without helping
 them recognize a dog. In 未 and 末, by contrast, the length of the upper
 branch helps distinguish the two drawings. Keep that clue.
 
+Use the published learner snapshot to see the story next to the example,
+whole-character lessons, takeaway and captions. Equivalent text appears
+once. Omit `--neighbors 犬` to include the entire corpus.
+
+```sh
+python -m scripts.audit_mnemonic_cues "$LEARNER_SQLITE" --context --neighbors 犬
+```
+
+The [follow-up review](../data/coverage/mnemonic-context-2026-12-31.json)
+screened all 3,669 cards. Of these, 1,822 have nearby explanatory text or
+a caption, and 163 have a whole-character lesson. An agent compared
+possible cuts on 1,521 cards written by other contributors. We shortened
+126 stories including 犬. Each new review records what the omitted words
+were doing. Compare 美, where the sheep’s curls are enough, with 永,
+where the wait for the splash is the only link to eternity.
+
+Eight additional proposals in `pendingReview` await an independent reader.
+They are outside the published story set. Check the prior revision before
+reviewing one. The earlier questions about labels and senses remain open.
+
 ## December 31 corpus review
 
 The [review record](../data/coverage/mnemonic-corpus-2026-12-31.json)

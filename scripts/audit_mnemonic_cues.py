@@ -194,12 +194,38 @@ def contrast_claims(conn):
     return claims, labels
 
 
-def audit(conn, *, form=None, position=None, compare=False, neighbor=None):
+def adjacent_context(record):
+    """Return the text next to the story, without importing source or media payloads."""
+    context = {}
+    if record.get("example"):
+        context["example"] = {k: record["example"][k] for k in ("word", "reading") if k in record["example"]}
+    texts = []
+    # The takeaway can repeat a whole-character lesson, or be the only
+    # available clue. A history caption can also be just a written-form pair.
+    for field, objects, key in (
+        ("wholeCharacterLessons", record.get("wholeCharacterLessons") or [], "text"),
+        ("takeaway", [record.get("takeaway")], "text"),
+        ("history", [record.get("history")], "caption"),
+        ("educationalHistory", [record.get("educationalHistory")], "caption"),
+    ):
+        for obj in objects:
+            text = (obj or {}).get(key)
+            if text and text not in texts:
+                texts.append(text)
+                context.setdefault(field, []).append(text)
+    if record.get("explanation") and record["explanation"] not in texts:
+        context["explanation"] = record["explanation"]
+    return context
+
+
+def audit(conn, *, form=None, position=None, compare=False, neighbor=None, context=False):
     """Check the actual displayed stories and their citations before comparing them."""
     if neighbor is not None and (compare or form is not None or position is not None):
         raise ValueError("compare neighbors across the full approved corpus without other filters or candidates")
     if compare and (form is not None or position is not None):
         raise ValueError("compare candidates across all characters without form or position filters")
+    if context and compare:
+        raise ValueError("card context is available for approved stories only")
     pending, visual_labels = contrast_claims(conn) if compare else ({}, {})
     drafts = {}
     stories = learner_explainer.approved_memory_aids(conn)
@@ -234,6 +260,8 @@ def audit(conn, *, form=None, position=None, compare=False, neighbor=None):
                     or not learner_explainer.story_matches_drawing(record, story[1])):
                 raise ValueError(f"unmapped or inconsistent memory aid for {literal}")
             cards.append(describe_card(record, story[1], labels[literal]))
+            if context:
+                cards[-1]["context"] = adjacent_context(record)
             if literal in pending:
                 drafts[literal] = proposed_card(record, pending.pop(literal), visual_labels)
     if stories:
@@ -254,15 +282,19 @@ if __name__ == "__main__":
                         help="show stories with the same visible forms or label words in any order")
     parser.add_argument("--form", help="exact visible form in a bound group, e.g. 土")
     parser.add_argument("--position", help="KanjiVG position of the same bound group, e.g. left")
+    parser.add_argument("--context", action="store_true",
+                        help="include the example, lessons and captions beside each approved story")
     parser.add_argument("--summary-only", action="store_true", help="omit individual cards")
     parser.add_argument("--compare-candidates", action="store_true",
                         help="compare pending contrast drafts with the full approved English corpus")
     args = parser.parse_args()
+    if args.context and args.summary_only:
+        parser.error("--context needs individual cards")
     try:
         path = args.database.resolve(strict=True)
         with closing(sqlite3.connect(path.as_uri() + "?mode=ro", uri=True)) as conn:
             report = audit(conn, form=args.form, position=args.position,
-                           compare=args.compare_candidates, neighbor=args.neighbors)
+                           compare=args.compare_candidates, neighbor=args.neighbors, context=args.context)
     except (OSError, sqlite3.Error, ValueError) as exc:
         parser.error(str(exc))
     if args.summary_only:

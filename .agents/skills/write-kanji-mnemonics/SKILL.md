@@ -16,7 +16,7 @@ Inspect the actual Japanese drawing. Follow `story.occurrences` to the labels in
 With the corresponding **learner** SQLite, compare the visible cues and their neighbors, including reversed arrangements.
 
 ```sh
-python -m scripts.audit_mnemonic_cues "$LEARNER_SQLITE" --neighbors 犬
+python -m scripts.audit_mnemonic_cues "$LEARNER_SQLITE" --neighbors 犬 --context
 ```
 
 Look for useful historical imagery in cited formation records or a verified early form, especially for pictographs. Ask what the original picture makes easier to see today. Some characters changed substantially. Leave uncertain connections out. Keep this background in the writer’s notes unless it earns a place in the scene.

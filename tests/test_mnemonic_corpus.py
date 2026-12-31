@@ -23,6 +23,27 @@ class CorpusScreenTests(unittest.TestCase):
                                   [("tree", "tree"), ("tree", "tree")])
         self.card["target"] = {"source": EDITION}
 
+    def test_context_includes_picture_lessons_even_without_history(self):
+        from scripts.audit_mnemonic_cues import adjacent_context
+
+        picture = {"kind": "picture", "text": "A picture of a dog seen from the side."}
+        example = {"word": "犬", "reading": "いぬ"}
+        card = dict(takeaway=picture, wholeCharacterLessons=[picture], history=None,
+                    example=example, memoryAid="A big dog with a drop of drool.")
+        self.assertEqual(adjacent_context(card), {"wholeCharacterLessons": [picture["text"]], "example": example})
+        self.assertEqual(adjacent_context({"takeaway": picture}), {"takeaway": [picture["text"]]})
+        self.assertEqual(adjacent_context({"history": None, "wholeCharacterLessons": None}), {})
+
+    def test_context_separates_captions_and_omits_media_and_unreviewed_material(self):
+        from scripts.audit_mnemonic_cues import adjacent_context
+
+        card = dict(history={"caption": "Older spelling", "paths": [1, 2]},
+                    educationalHistory={"caption": "Teaching drawing", "paths": [3]},
+                    explanation="Part used for sound", formationEvidence=[{"text": "candidate"}])
+        self.assertEqual(adjacent_context(card), {"history": ["Older spelling"],
+                                                "educationalHistory": ["Teaching drawing"],
+                                                "explanation": "Part used for sound"})
+
     def test_selected_senses_and_lookalikes_keep_their_distinguishing_cues(self):
         from pathlib import Path
         from kanjidb.yamlio import load
@@ -67,6 +88,10 @@ class CorpusScreenTests(unittest.TestCase):
                 for cue in ("big", "drop", meaning, image):
                     self.assertRegex(text, rf"\b{cue}\b")
                 self.assertNotIn(other, text)
+                if c == "犬":
+                    # The visible dot and adjacent profile lesson already
+                    # locate the drop. Keep the line's final beat on drool.
+                    self.assertRegex(text, r"\bdrool[.!]$")
 
     def test_split_strokes_do_not_turn_one_object_into_several(self):
         from pathlib import Path
